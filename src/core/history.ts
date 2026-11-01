@@ -93,7 +93,7 @@ export function appendHistory(
   // 内容核 -> 已有条目（同核可能有多条：隔月重发的同名通知）
   const buckets = new Map<string, HistoryItem[]>();
   for (const item of history.items) {
-    const core = contentCore(item.title);
+    const core = `${item.school}\u001f${contentCore(item.title)}`;
     const list = buckets.get(core);
     if (list) list.push(item);
     else buckets.set(core, [item]);
@@ -105,7 +105,7 @@ export function appendHistory(
     if (known.has(notice.id)) continue;
     known.add(notice.id);
 
-    const core = contentCore(notice.title);
+    const core = `${notice.school}\u001f${contentCore(notice.title)}`;
     const twin = (buckets.get(core) ?? []).find((item) => sameEvent(item, notice));
     if (twin) {
       const others = twin.alsoIn ?? [];

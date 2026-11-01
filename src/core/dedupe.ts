@@ -9,17 +9,17 @@ import { contentCore, sameEvent } from './normalize.ts';
  */
 export interface RadarState {
   version: number;
-  /** sourceId -> 已见过的 ID 列表（滚动窗口） */
+  /** 学校:sourceId -> 已见过的 ID 列表（滚动窗口）；旧 uestc 键兼容读取 */
   seen: Record<string, string[]>;
   /**
-   * 内容级记账（`内容核|日期`）。与 `seen` 的区别：
+   * 内容级记账（新记录含学校、内容核、日期、原文链接；兼容旧 `内容核|日期`）。与 `seen` 的区别：
    *
    * `seen` 的键是 **ID**，而 ID 里含 sourceId —— 同一份通知从教务处和研究生院
    * 各来一次，就是两个不同的 ID。于是只要两个源不同轮成功（实测 uestc 的几个
    * 源成功率 15–25%，几乎不会同轮成功），同一条通知就会被"各报一次"。
    *
    * 这就是"同一个消息标上两个不同的标签，却分别通知"的成因。
-   * `seenEvents` 不看来源、只看内容：报过就不算新。
+   * `seenEvents` 不看栏目来源，但保留学校与日期：同校报过才不算新。
    *
    * 旧 state.json 没有这个字段，按空数组处理（升级时自动补齐）。
    */
@@ -49,19 +49,25 @@ export function saveState(file: string, state: RadarState): void {
   fs.writeFileSync(file, `${JSON.stringify(state, null, 2)}\n`, 'utf8');
 }
 
-/** `内容核|日期` —— contentCore 已剔除 `|`，可以安全用单分隔符拆。 */
-const eventKey = (n: { title: string; date?: string | null }): string => `${contentCore(n.title)}|${n.date ?? ''}`;
+/** v2 记录保留学校与原文链接；旧格式仅当作 uestc 记录读取。 */
+const eventKey = (n: Notice): string => JSON.stringify([n.school, contentCore(n.title), n.date ?? '', n.url]);
 
-const splitEventKey = (key: string): { core: string; date: string } => {
+const splitEventKey = (key: string): { school: string; core: string; date: string; url: string } => {
+  if (key.startsWith('[')) {
+    try {
+      const [school, core, date, url] = JSON.parse(key) as string[];
+      return { school, core, date, url };
+    } catch { /* 旧记录或损坏记录按保守方式处理 */ }
+  }
   const at = key.lastIndexOf('|');
-  return at < 0 ? { core: key, date: '' } : { core: key.slice(0, at), date: key.slice(at + 1) };
+  return { school: 'uestc', core: at < 0 ? key : key.slice(0, at), date: at < 0 ? '' : key.slice(at + 1), url: '' };
 };
 
 /** 日期容差：同一件事在不同栏目挂出时，列表页日期常差一两天。 */
 const DATE_TOLERANCE_DAYS = 2;
 
-const withinTolerance = (a: string, b: string): boolean => {
-  if (!a || !b) return true; // 缺日期时只看内容核
+const withinTolerance = (a: string, b: string, urlA: string, urlB: string): boolean => {
+  if (!a || !b) return Boolean(urlA && urlB && urlA === urlB);
   const diff = Math.abs(Date.parse(a) - Date.parse(b));
   return Number.isFinite(diff) && diff <= DATE_TOLERANCE_DAYS * 86400000;
 };
@@ -71,25 +77,29 @@ const withinTolerance = (a: string, b: string): boolean => {
  *
  * 两道判断：
  *   1. 本源的 ID 见过 → 跳过（同一源重复抓到）
- *   2. 内容报过 → 跳过（换个栏目/换个学校抓到同一件事）
+ *   2. 同校内容报过 → 跳过（换个栏目抓到同一件事）
  * 第 2 条是本轮修的重复推送问题：原来只有第 1 条，跨源轮换抓取时会反复"新"。
  */
 export function splitNew(items: Notice[], state: RadarState): Notice[] {
   const events = (state.seenEvents ?? []).map(splitEventKey);
   return items.filter((n) => {
-    if ((state.seen[n.sourceId] ?? []).includes(n.id)) return false;
+    if ((state.seen[`${n.school}:${n.sourceId}`] ?? []).includes(n.id)) return false;
+    if (n.school === 'uestc' && (state.seen[n.sourceId] ?? []).includes(n.id)) return false;
     const core = contentCore(n.title);
     const date = n.date ?? '';
-    return !events.some((e) => e.core === core && withinTolerance(e.date, date));
+    return !events.some((e) => e.school === n.school && e.core === core &&
+      (core.length >= 6 || Boolean(e.url && e.url === n.url)) &&
+      withinTolerance(e.date, date, e.url, n.url));
   });
 }
 
 /** 把通知标记为已见，并按窗口裁剪历史，避免 state 无限膨胀。 */
 export function markSeen(items: Notice[], state: RadarState, window = 800, eventWindow = 2000): void {
   for (const n of items) {
-    const list = state.seen[n.sourceId] ?? [];
+    const key = `${n.school}:${n.sourceId}`;
+    const list = state.seen[key] ?? [];
     if (!list.includes(n.id)) list.push(n.id);
-    state.seen[n.sourceId] = list.slice(-window);
+    state.seen[key] = list.slice(-window);
   }
 
   const events = state.seenEvents ?? [];
@@ -110,11 +120,11 @@ export function markSeen(items: Notice[], state: RadarState, window = 800, event
  */
 export function dedupeAcrossSources(items: Notice[]): Notice[] {
   const out: Notice[] = [];
-  // 内容核 -> out 里可能同事件的条目下标（同一核可能对应隔月重发的两条，所以是列表）
+  // 学校 + 内容核 -> out 里可能同事件的条目下标
   const buckets = new Map<string, number[]>();
 
   for (const item of items) {
-    const core = contentCore(item.title);
+    const core = `${item.school}\u001f${contentCore(item.title)}`;
     const candidates = buckets.get(core) ?? [];
     const hit = candidates.find((idx) => sameEvent(out[idx], item));
 

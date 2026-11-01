@@ -673,7 +673,13 @@ export function renderDashboard(history: History, options: DashboardOptions = {}
     var bf = document.getElementById('badge-fav');
     bf.hidden = state.fav.size === 0; bf.textContent = String(state.fav.size);
     document.getElementById('meta-line').textContent =
-      '数据生成时间：' + BOOT.generatedAt.replace('T', ' ').slice(0, 16) + ' UTC · 归档 ' + BOOT.total + ' 条';
+      '数据生成时间：' + BOOT.generatedAt.replace('T', ' ').slice(0, 16) + ' UTC · 归档 ' + BOOT.total + ' 条' +
+      (dataIsStale() ? ' · 数据已超过 6 小时未更新' : '');
+  }
+
+  function dataIsStale() {
+    var generated = Date.parse(BOOT.generatedAt || '');
+    return Number.isFinite(generated) && Date.now() - generated > 6 * 60 * 60 * 1000;
   }
 
   function showView(view) {
@@ -1081,7 +1087,8 @@ export function renderDashboard(history: History, options: DashboardOptions = {}
     var el = document.getElementById('data-info');
     if (!el) return;
     var when = String(BOOT.generatedAt || '').replace('T', ' ').slice(0, 16);
-    el.textContent = '数据时间 ' + when + ' UTC · 来源：' + (BOOT.dataSource || '内置数据');
+    el.textContent = '数据时间 ' + when + ' UTC · 来源：' + (BOOT.dataSource || '内置数据') +
+      (dataIsStale() ? ' · 超过 6 小时未更新，请检查网络或稍后再试' : '');
   }
   function refreshFromNetwork(manual) {
     var urls = [BOOT.dataPath].concat(BOOT.dataUrls || []);

@@ -84,6 +84,11 @@ test('deadline：正文里的时间区间取结束日（标题里抽不到的那
 
 test('deadline：正文里的「前/截止」写法', () => {
   assert.equal(extractDeadlineFromBody('请于10月12日前将材料交至教务处。', NOW)?.date, '2026-10-12');
+  assert.equal(
+    extractDeadlineFromBody('活动时间：10月10日至10月12日。报名截止时间：10月8日。', NOW)?.date,
+    '2026-10-08',
+    '活动日期不能盖过明确的报名截止日',
+  );
 });
 
 test('deadline：正文没有日期就不猜', () => {

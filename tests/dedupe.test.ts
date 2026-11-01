@@ -37,13 +37,24 @@ test('sameEvent：标题相同、日期差一两天仍算同一件事', () => {
     ),
     '不同栏目挂出时间常差一天',
   );
-  // 缺日期时只看标题
-  assert.ok(sameEvent({ title: '关于X的通知', date: null }, { title: '关于X的通知', date: '2026-09-02' }));
+  // 缺日期时必须能核对到同一原文链接
+  assert.ok(sameEvent(
+    { title: '关于X的通知', date: null, url: 'https://x.edu.cn/1' },
+    { title: '关于X的通知', date: '2026-09-02', url: 'https://x.edu.cn/1' },
+  ));
+  assert.equal(sameEvent(
+    { title: '关于X的通知', date: null, url: 'https://x.edu.cn/1' },
+    { title: '关于X的通知', date: '2026-09-02', url: 'https://x.edu.cn/2' },
+  ), false);
 });
 
 test('sameEvent：隔个月重发的同名通知不算同一件事', () => {
-  assert.equal(sameEvent({ title: '关于停电的通知', date: '2026-09-14' }, { title: '关于停电的通知', date: '2026-10-14' }), false);
-  assert.equal(sameEvent({ title: '关于停电的通知', date: '2026-09-14' }, { title: '关于停电的通知', date: '2026-09-16' }), true);
+  assert.equal(sameEvent({ title: '关于2026年秋季校区停电的通知', date: '2026-09-14' }, { title: '关于2026年秋季校区停电的通知', date: '2026-10-14' }), false);
+  assert.equal(sameEvent({ title: '关于2026年秋季校区停电的通知', date: '2026-09-14' }, { title: '关于2026年秋季校区停电的通知', date: '2026-09-16' }), true);
+  assert.equal(sameEvent(
+    { title: '关于停电的通知', date: '2026-09-14', url: 'https://x.edu.cn/1' },
+    { title: '关于停电的通知', date: '2026-09-14', url: 'https://x.edu.cn/2' },
+  ), false);
 });
 
 test('dedupeAcrossSources：同一件事挂两个栏目 → 并成一条，另一个来源记进 alsoIn', () => {
@@ -63,6 +74,28 @@ test('dedupeAcrossSources：不同通知不会被误合并', () => {
     notice({ id: 'c', title: '关于选课的通知', date: '2026-11-02' }),
   ]);
   assert.equal(out.length, 3, '隔了两个月的同名通知是另一件事');
+});
+
+test('同名公告跨学校、或缺日期却指向不同原文时，不能合并', () => {
+  const a = notice({ id: 'a', title: '关于报名的通知', date: '2026-09-02', school: 'uestc' });
+  const b = notice({ id: 'b', title: '关于报名的通知', date: '2026-09-02', school: 'zzu' });
+  const c = notice({ id: 'c', title: '关于报名的通知', date: null, url: 'https://x.edu.cn/other' });
+  assert.equal(dedupeAcrossSources([a, b, c]).length, 3);
+  const history = emptyHistory();
+  appendHistory(history, [a, b, c]);
+  assert.equal(history.items.length, 3);
+  const state = emptyState();
+  markSeen([a], state);
+  assert.deepEqual(splitNew([b, c], state).map((n) => n.id), ['b', 'c']);
+});
+
+test('同校跨栏目、缺日期但原文链接相同时仍然去重', () => {
+  const a = notice({ id: 'a', sourceId: 'jwc-important', date: null });
+  const b = notice({ id: 'b', sourceId: 'jwc-student', date: null });
+  const state = emptyState();
+  markSeen([a], state);
+  assert.deepEqual(splitNew([b], state), []);
+  assert.equal(dedupeAcrossSources([a, b]).length, 1);
 });
 
 test('splitNew：换个栏目抓到同一件事，不再当新通知（重复推送的根因）', () => {

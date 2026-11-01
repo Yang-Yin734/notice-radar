@@ -29,7 +29,15 @@ jobs:
           node-version: '24'
 
       - name: 检查网页版是否还在、是否最新
-        run: node tools/pages-watch.ts --retry=6 --wait=30000 2>&1 | tee pages-watch.log
+        run: |
+          set -o pipefail
+          node tools/pages-watch.ts --retry=6 --wait=30000 2>&1 | tee pages-watch.log
+
+      - name: 检查线上通知数据是否新鲜
+        if: always()
+        run: |
+          set -o pipefail
+          node tools/data-watch.ts 2>&1 | tee data-watch.log
 
       - name: 出问题时给出恢复办法
         if: failure()
@@ -39,6 +47,7 @@ jobs:
             echo ''
             echo '```'
             cat pages-watch.log
+            cat data-watch.log
             echo '```'
             echo ''
             echo '最常见的原因就是 Pages 被停用（整站 404）。恢复办法二选一：'
@@ -58,5 +67,7 @@ jobs:
         if: always()
         with:
           name: pages-watch
-          path: pages-watch.log
+          path: |
+            pages-watch.log
+            data-watch.log
           if-no-files-found: warn

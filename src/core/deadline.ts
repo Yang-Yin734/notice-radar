@@ -102,15 +102,15 @@ export function extractDeadline(title: string, now: Date = new Date()): Deadline
  *   甚至日期与"月/日"之间有空格。标题那套（要求紧跟"前/截止"）一条都抓不到。
  */
 const BODY_RULES: { re: RegExp; pick: (m: RegExpExecArray) => { y: string | null; m: string; d: string } }[] = [
+  // 明确截止语优先于时间区间：正文可能先写活动日期，再写报名截止日。
+  {
+    re: new RegExp(String.raw`(?:截止|截至)(?:时间|日期)?[^0-9]{0,10}(?:(\d{4})\s*年)?\s*(\d{1,2})\s*月\s*(\d{1,2})\s*[日号]`),
+    pick: (m) => ({ y: m[1] ?? null, m: m[2], d: m[3] }),
+  },
   // 区间取结束日：10月26日12时至10月30日12时 / 9月4日至5日 / 8月31日9:00至9月4日
   {
     re: new RegExp(String.raw`(\d{1,2})\s*月\s*(\d{1,2})\s*[日号]?\s*${TIME_GAP}\s*(?:至|到|—|－|~|-)\s*(?:(\d{1,2})\s*月\s*)?(\d{1,2})\s*[日号]`),
     pick: (m) => ({ y: null, m: m[3] ?? m[1], d: m[4] }),
-  },
-  // 明确截止语 + 日期：报名截止时间：11月1日 / 截止日期 2026年9月30日
-  {
-    re: new RegExp(String.raw`(?:截止|截至)(?:时间|日期)?[^0-9]{0,10}(?:(\d{4})\s*年)?\s*(\d{1,2})\s*月\s*(\d{1,2})\s*[日号]`),
-    pick: (m) => ({ y: m[1] ?? null, m: m[2], d: m[3] }),
   },
   // 办事动作 + 时间/日期 + 日期：退课时间：10月26日 / 报名时间：9月1日
   {

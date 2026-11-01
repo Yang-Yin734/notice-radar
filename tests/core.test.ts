@@ -58,7 +58,7 @@ test('dedupe：第二次运行不该重复报同一条通知', () => {
   assert.equal(splitNew([notice], state).length, 1, '第一次应视为新通知');
   markSeen([notice], state);
   assert.equal(splitNew([notice], state).length, 0, '标记后再跑不该重复');
-  assert.equal(state.seen.s1.length, 1);
+  assert.equal(state.seen['x:s1'].length, 1);
 });
 
 test('dedupe：窗口裁剪后状态不会无限增长', () => {
@@ -68,8 +68,8 @@ test('dedupe：窗口裁剪后状态不会无限增长', () => {
     title: `通知 ${i}`, url: `https://x.edu.cn/${i}`, date: null, tag: null,
   }));
   markSeen(many, state, 5);
-  assert.equal(state.seen.s1.length, 5, '只保留最近 5 条');
-  assert.equal(state.seen.s1.at(-1), 'id9');
+  assert.equal(state.seen['x:s1'].length, 5, '只保留最近 5 条');
+  assert.equal(state.seen['x:s1'].at(-1), 'id9');
 });
 
 const notice = (over: Partial<Notice>): Notice => ({
