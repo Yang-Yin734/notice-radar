@@ -94,19 +94,19 @@ jobs:
         run: |
           # 境内学校站点在境外 runner 上偶发整体不可达（跨境网络抖动，实测约每 3 次 1 次）。
           # 单源失败不影响退出码，只有全部源都失败才返回非零，所以重试放在这一层。
-          # 6 次 + 逐步拉长间隔：尽量"抖过去"，让通知晚到一点而不是丢掉（状态没写，成功那轮会补发）。
+          # 主抓取最多 3 次；再多会挤掉后面的数据提交和报告上传（2026-11-01 的实测运行因此被取消）。
           # --timeout=25000：跨境链路常是"连上了但迟迟不回"。15s 会把"慢但能通"的源误杀
           #   （fetch.ts 默认 40s，注释里就写着 20s 以下会显著抬高失败率），这里取 25s 折中：
-          #   整轮实测只有 95 秒左右，离 15 分钟的 job 上限很远，没必要压这么狠。
+          #   每次的单源超时仍为 25 秒，失败时交给下一轮调度继续尝试。
           # --concurrency=4：4 个 worker 并行领号，整轮耗时从"30 源 × 平均耗时"压到约 1/4；
           #   源之间仍保留 1500ms 间隔（首轮按 worker 序号错开），对学校站点保持客气。
-          for attempt in 1 2 3 4 5 6; do
+          for attempt in 1 2 3; do
             if node src/cli.ts run --json=data/latest.json --delay=1500 --timeout=25000 --concurrency=4; then
               echo "outcome=ok" >> "$GITHUB_OUTPUT"
               exit 0
             fi
-            if [ "$attempt" -lt 6 ]; then
-              wait=$((attempt * 30))   # 30 / 60 / 90 / 120 / 150 秒
+            if [ "$attempt" -lt 3 ]; then
+              wait=$((attempt * 15))   # 15 / 30 秒
               echo "::warning::第 ${attempt} 次抓取失败（可能所有源都不可达），${wait} 秒后重试"
               sleep "$wait"
             fi
@@ -170,10 +170,22 @@ jobs:
         if: always() && steps.outlet.outputs.skip != 'yes'
         run: |
           shopt -s nullglob
+          # 其它学校按运行号分成 4 组轮巡。单轮全跑 18 校曾超过 10 分钟，
+          # 新一轮调度把当前轮取消，核心源结果和抓取报告都来不及发布。
+          # 每组最多约 5 校；轮巡不影响主学校的抓取频率。
+          bucket=$((GITHUB_RUN_NUMBER % 4))
+          index=0
+          selected=0
           for cfg in config/schools/*.yaml; do
             case "$cfg" in
               *uestc.yaml|*uestc-math.yaml) continue ;;   # 主链路已经抓过
             esac
+            if [ $((index % 4)) -ne "$bucket" ]; then
+              index=$((index + 1))
+              continue
+            fi
+            index=$((index + 1))
+            selected=$((selected + 1))
             echo "▸ 其它学校：$cfg"
             # collectOnly 的源：12s 超时，最多试 2 次。
             #
@@ -183,7 +195,7 @@ jobs:
             # 同一轮内也一样：主链路 jwc-important / news-notice / news-academic 三个源第一次全失败，
             # 「补抓」再试一次，news-notice 与 news-academic 都回来了（3 个救回 2 个）。
             # 所以重试确实有效，只是要限次数，别把整轮拖到 10 分钟 job 上限被下一轮顶掉。
-            # 12s × 2 次 × 19 校最坏不到 8 分钟，实际快校 1–2 秒返回，整步 1–3 分钟。
+            # 每轮最多约 5 校，12s × 2 次 + 5s 退避，最坏约 2.5 分钟。
             ok=no
             for attempt in 1 2; do
               if node src/cli.ts run --config="$cfg" --delay=0 --timeout=12000 --concurrency=2; then
@@ -195,9 +207,10 @@ jobs:
               fi
             done
             if [ "$ok" = no ]; then
-              echo "::warning::$cfg 抓取失败（collectOnly，不影响主链路；下一轮还会再试）"
+              echo "::warning::$cfg 抓取失败（collectOnly，不影响主链路；下次轮到本组时再试）"
             fi
           done
+          echo "▸ 本轮巡检其它学校 $selected / $index 校（第 $bucket 组，共 4 组）"
 
       - name: 失败时打印体检表（便于定位）
         if: failure()
