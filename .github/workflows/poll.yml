@@ -42,6 +42,8 @@ permissions:
 jobs:
   poll:
     runs-on: ubuntu-latest
+    env:
+      NOTICE_RADAR_REPORT_DIR: run-reports
     # 与 cron 间隔对齐：一轮最多 10 分钟，超过就是卡住了，留着只会堵住下一轮。
     timeout-minutes: 10
     steps:
@@ -273,3 +275,15 @@ jobs:
             echo "::error::推送状态失败。查两处：① Settings → Actions → General → Workflow permissions 要为 Read and write；② 若开了 main 保护规则，Secret STATE_DEPLOY_KEY 必须与规则白名单里的部署密钥配对"
             exit 1
           fi
+
+      - name: 汇总本轮抓取指标
+        if: always()
+        run: node tools/summarize-run-reports.mjs
+
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: poll-reports
+          path: run-reports/
+          if-no-files-found: ignore
+          retention-days: 14

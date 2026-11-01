@@ -6,6 +6,14 @@ import org.json.JSONObject
 import java.io.BufferedReader
 import java.net.HttpURLConnection
 import java.net.URL
+import java.text.SimpleDateFormat
+import java.util.Date
+import java.util.Locale
+import java.util.TimeZone
+
+private fun utcNowIso(): String = SimpleDateFormat("yyyy-MM-dd'T'HH:mm:ss.SSS'Z'", Locale.US).apply {
+    timeZone = TimeZone.getTimeZone("UTC")
+}.format(Date())
 
 /**
  * org.json 的 optString 在字段为 JSON null 时返回字符串 "null"（不是空串），
@@ -388,7 +396,11 @@ class Store(private val ctx: Context) {
     /** 已选学校 id（空 = 没主动选过 → 继续显示默认数据，老用户不受影响） */
     var schoolId: String
         get() = prefs.getString("schoolId", "") ?: ""
-        set(value) = prefs.edit().putString("schoolId", value).apply()
+        set(value) {
+            val editor = prefs.edit().putString("schoolId", value)
+            if (value != schoolId) editor.remove("notifyScope").putString("notifySince", utcNowIso())
+            editor.apply()
+        }
 
     /**
      * 已选学校的数据文件名（如 uestc.json）。
@@ -396,13 +408,20 @@ class Store(private val ctx: Context) {
      */
     var schoolFile: String
         get() = prefs.getString("schoolFile", "") ?: ""
-        set(value) = prefs.edit().putString("schoolFile", value).apply()
+        set(value) {
+            val editor = prefs.edit().putString("schoolFile", value)
+            if (value != schoolFile) editor.remove("notifyScope").putString("notifySince", utcNowIso())
+            editor.apply()
+        }
 
     /** 已勾选的学院/栏目（空集合 = 全不选，这是产品要求的默认值） */
     fun schoolUnits(): Set<String> = HashSet(prefs.getStringSet("schoolUnits", emptySet()) ?: emptySet())
 
-    fun saveSchoolUnits(units: Set<String>) =
-        prefs.edit().putStringSet("schoolUnits", HashSet(units)).apply()
+    fun saveSchoolUnits(units: Set<String>) {
+        val editor = prefs.edit().putStringSet("schoolUnits", HashSet(units))
+        if (units != schoolUnits()) editor.remove("notifyScope").putString("notifySince", utcNowIso())
+        editor.apply()
+    }
 
     /** 学校目录：先按 DATA_URLS 的镜像顺序试，全失败就退回**内置目录**（离线也要能选校） */
     fun fetchSchoolIndex(): List<SchoolInfo> {
@@ -518,7 +537,21 @@ class Store(private val ctx: Context) {
     /** 后台提醒开关。默认关：装上就先安安静静，要不要闹钟由用户在设置里决定。 */
     var notifyEnabled: Boolean
         get() = prefs.getBoolean("notifyEnabled", false)
-        set(value) = prefs.edit().putBoolean("notifyEnabled", value).apply()
+        set(value) {
+            val editor = prefs.edit().putBoolean("notifyEnabled", value)
+            if (value && !notifyEnabled) editor.remove("notifyScope").putString("notifySince", utcNowIso())
+            editor.apply()
+        }
+
+    /** 当前已建立提醒基线的学校及栏目；切换订阅范围后要重新建立基线。 */
+    var notifyScope: String
+        get() = prefs.getString("notifyScope", "") ?: ""
+        set(value) = prefs.edit().putString("notifyScope", value).apply()
+
+    /** 开启提醒或切换订阅范围的时间；仅提醒在这之后首次发现的条目。 */
+    var notifySince: String
+        get() = prefs.getString("notifySince", "") ?: ""
+        set(value) = prefs.edit().putString("notifySince", value).apply()
 
     /** 已经弹过系统通知的条目 id。与"已读"分开记：看过不等于被提醒过，反之亦然。 */
     fun notifiedIds(): MutableSet<String> = HashSet(prefs.getStringSet("notified", emptySet()) ?: emptySet())

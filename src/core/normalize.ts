@@ -41,15 +41,19 @@ export function contentCore(title: string): string {
  * 真·重发（隔周/隔月再发一次同名通知）会远超出容差，仍会各报一次。
  */
 export function sameEvent(
-  a: { title: string; date?: string | null },
-  b: { title: string; date?: string | null },
+  a: { title: string; date?: string | null; school?: string; url?: string },
+  b: { title: string; date?: string | null; school?: string; url?: string },
   toleranceDays = 2,
 ): boolean {
-  if (contentCore(a.title) !== contentCore(b.title)) return false;
+  if (a.school && b.school && a.school !== b.school) return false;
+  const core = contentCore(a.title);
+  if (core !== contentCore(b.title)) return false;
+  // 「停电」「报名」这类短标题不足以证明是同一件事，即使发布日期接近也要核对原文。
+  if (core.length < 6 && (!a.url || a.url !== b.url)) return false;
   const da = a.date ?? null;
   const db = b.date ?? null;
-  // 缺日期时只看标题：同一标题来自不同栏目，几乎肯定是同一件事
-  if (!da || !db) return true;
+  // 缺日期时只凭标题会误并隔周重发的同名公告，须有相同的原文链接。
+  if (!da || !db) return Boolean(a.url && b.url && a.url === b.url);
   const diff = Math.abs(Date.parse(da) - Date.parse(db));
   return Number.isFinite(diff) && diff <= toleranceDays * 86400000;
 }

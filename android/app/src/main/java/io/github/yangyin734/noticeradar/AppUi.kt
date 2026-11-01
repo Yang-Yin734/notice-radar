@@ -1721,6 +1721,14 @@ private fun SettingsScreen(
                     )
                 }
                 Spacer(Modifier.height(4.dp))
+                if (snapshot?.generatedAt?.let { stamp ->
+                        val at = parseTime(stamp)
+                        at > 0 && System.currentTimeMillis() - at > 6 * 60 * 60 * 1000L
+                    } == true
+                ) {
+                    Text("数据已超过 6 小时未更新，请检查网络或稍后再试", style = Type.label, color = AppColors.accent)
+                    Spacer(Modifier.height(4.dp))
+                }
                 Text(
                     if (schoolId.isNotEmpty()) {
                         "来源：$schoolName 的学校数据 · ${store.schoolSource().ifEmpty { "本机缓存" }}（打开应用不联网，联网时按镜像自动刷新）"

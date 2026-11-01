@@ -36,7 +36,8 @@ object NoticeNotify {
     private const val NOTIFY_ID = 3401
 
     /** SharedPreferences 里最多留多少个已通知 id，防止无限增长 */
-    const val MAX_IDS = 600
+    // 与服务端归档上限 3000 对齐；低于归档容量会把仍在列表里的旧 ID 挤掉，导致重复提醒。
+    const val MAX_IDS = 3000
 
     fun ensureChannel(ctx: Context) {
         if (Build.VERSION.SDK_INT < Build.VERSION_CODES.O) return
@@ -51,9 +52,13 @@ object NoticeNotify {
 
     /** Android 13+ 没授权就发不出去，调用方要先请求权限 */
     fun canPost(ctx: Context): Boolean =
-        if (Build.VERSION.SDK_INT < Build.VERSION_CODES.TIRAMISU) true
-        else ContextCompat.checkSelfPermission(ctx, Manifest.permission.POST_NOTIFICATIONS) ==
-            PackageManager.PERMISSION_GRANTED
+        (Build.VERSION.SDK_INT < Build.VERSION_CODES.TIRAMISU ||
+            ContextCompat.checkSelfPermission(ctx, Manifest.permission.POST_NOTIFICATIONS) ==
+                PackageManager.PERMISSION_GRANTED) &&
+            NotificationManagerCompat.from(ctx).areNotificationsEnabled() &&
+            (Build.VERSION.SDK_INT < Build.VERSION_CODES.O ||
+                ctx.getSystemService(NotificationManager::class.java)
+                    ?.getNotificationChannel(CHANNEL_ID)?.importance != NotificationManager.IMPORTANCE_NONE)
 
     fun schedule(ctx: Context, enabled: Boolean) {
         val wm = WorkManager.getInstance(ctx)
@@ -72,9 +77,10 @@ object NoticeNotify {
     /**
      * 发一条汇总通知。挑最靠前的三条列出来，其余只在标题里计数——正文里塞不下也不该塞。
      */
-    internal fun post(ctx: Context, picks: List<Notice>, total: Int) {
-        if (picks.isEmpty() || !canPost(ctx)) return
+    internal fun post(ctx: Context, picks: List<Notice>, total: Int): Boolean {
+        if (picks.isEmpty()) return false
         ensureChannel(ctx)
+        if (!canPost(ctx)) return false
 
         val intent = Intent(ctx, MainActivity::class.java).apply {
             flags = Intent.FLAG_ACTIVITY_NEW_TASK or Intent.FLAG_ACTIVITY_CLEAR_TOP
@@ -96,7 +102,7 @@ object NoticeNotify {
             .setAutoCancel(true)
             .setContentIntent(pending)
             .build()
-        runCatching { NotificationManagerCompat.from(ctx).notify(NOTIFY_ID, built) }
+        return runCatching { NotificationManagerCompat.from(ctx).notify(NOTIFY_ID, built) }.isSuccess
     }
 }
 
@@ -106,18 +112,47 @@ class NoticeWorker(ctx: Context, params: WorkerParameters) : CoroutineWorker(ctx
         if (!store.notifyEnabled) return Result.success()
 
         // 拉数据这一步是阻塞 IO（HttpURLConnection），挪到 IO 线程
-        val snapshot = withContext(Dispatchers.IO) { store.refresh()?.first } ?: return Result.retry()
+        val schoolId = store.schoolId
+        val schoolFile = store.schoolFile
+        val units = store.schoolUnits()
+        if (schoolId.isNotEmpty() && schoolFile.isEmpty()) return Result.retry()
+        val fetched = withContext(Dispatchers.IO) {
+            if (schoolId.isNotEmpty()) store.refreshSchool(schoolFile) else store.refresh()
+        } ?: return Result.retry()
+        // 后台提醒只依据在线数据建立基线与发现新增；离线缓存用于浏览，不能当成新一轮抓取。
+        if (fetched.second == "本机缓存" || fetched.second == "内置数据") return Result.retry()
+        val snapshot = fetched.first
+
+        val visible = if (schoolId.isEmpty()) snapshot.items else snapshot.items.filter { unitOf(it) in units }
+        val scope = notificationScope(schoolId, schoolFile, units)
+        var since = store.notifySince
+        if (store.notifyScope != scope) {
+            // 旧版已开启提醒但没有起点时间：只在升级后的第一轮建立静默基线。
+            if (since.isEmpty()) {
+                since = snapshot.generatedAt
+                store.notifySince = since
+                store.saveNotified(visible.sortedBy { it.firstSeenAt }.map { it.id }.takeLast(NoticeNotify.MAX_IDS).toSet())
+                store.notifyScope = scope
+                return Result.success()
+            }
+            // 新开启或换校：保留开启之后、首次后台运行之前发现的新条目。
+            store.saveNotified(emptySet())
+            store.notifyScope = scope
+        }
 
         val notified = store.notifiedIds()
         val read = store.readIds()
-        val fresh = snapshot.items.filter { it.id !in notified && it.id !in read }
+        val fresh = visible.filter { isFreshSince(it.firstSeenAt, since) && it.id !in notified && it.id !in read }
 
         // 只取最新的几条做汇总；剩下的靠记账静默带过，避免第一次开启时几十条糊一脸
         val picks = fresh.sortedByDescending { it.date }.take(3)
-        if (picks.isNotEmpty()) NoticeNotify.post(applicationContext, picks, fresh.size)
+        if (picks.isNotEmpty() && !NoticeNotify.post(applicationContext, picks, fresh.size)) {
+            // 权限、频道或系统服务阻止发送时，不把通知记成已送达；下轮仍可再试。
+            return Result.success()
+        }
 
-        // 记账：把本次看到的全部 id 并入已通知集合，只留最近 600 个
-        val merged = (notified + snapshot.items.map { it.id }).toList()
+        // 记账：按首次发现时间保留归档窗口内最近的 ID，避免列表按日期倒序时误留最老的一批。
+        val merged = (notified + visible.sortedBy { it.firstSeenAt }.map { it.id }).toList()
             .takeLast(NoticeNotify.MAX_IDS)
             .toSet()
         store.saveNotified(merged)

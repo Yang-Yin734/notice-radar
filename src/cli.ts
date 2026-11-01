@@ -678,6 +678,7 @@ function cmdSchools(flags: Flags): number {
 }
 
 async function cmdRun(flags: Flags): Promise<number> {
+  const startedAt = new Date().toISOString();
   const cfg = loadCfg(flags);
   const state = loadState(flags.state);
 
@@ -911,6 +912,33 @@ async function cmdRun(flags: Flags): Promise<number> {
   }
 
   const okCount = results.filter((r) => r.ok).length;
+  const reportDir = process.env.NOTICE_RADAR_REPORT_DIR;
+  if (reportDir) {
+    fs.mkdirSync(reportDir, { recursive: true });
+    const report = {
+      schema: 1,
+      runId: process.env.GITHUB_RUN_ID ?? null,
+      runAttempt: process.env.GITHUB_RUN_ATTEMPT ?? null,
+      startedAt,
+      completedAt: new Date().toISOString(),
+      school: cfg.school,
+      outcome: okCount === 0 ? 'fail' : 'ok',
+      newCount: fresh.length,
+      sources: results.map((r) => ({
+        id: r.sourceId,
+        name: r.sourceName,
+        outcome: r.skipped ? 'skipped' : r.ok && r.items.length > 0 ? 'ok' : 'fail',
+        status: r.status,
+        items: r.items.length,
+        newCount: fresh.filter((n) => n.sourceId === r.sourceId).length,
+        tookMs: r.tookMs,
+        bytes: r.bytes,
+        error: r.error,
+      })),
+    };
+    const filename = `${cfg.school}-${startedAt.replace(/[:.]/g, '-')}-${process.pid}.json`;
+    fs.writeFileSync(path.join(reportDir, filename), `${JSON.stringify(report, null, 2)}\n`, 'utf8');
+  }
   return okCount === 0 ? 1 : 0;
 }
 
