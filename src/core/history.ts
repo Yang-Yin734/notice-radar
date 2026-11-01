@@ -88,7 +88,12 @@ export function appendHistory(
 ): { history: History; added: number; merged: number } {
   const at = options.at ?? new Date().toISOString();
   const cap = options.cap ?? DEFAULT_CAP;
-  const known = new Set(history.items.map((i) => i.id));
+  // 旧 ID 只哈希「源 id + 标题 + 日期」，没有学校。跨校同名公告可能撞 ID。
+  // 归档按学校+原始 ID 判重；新撞车条目再给一个带学校前缀的展示 ID。
+  const originalId = (item: { school: string; id: string }) =>
+    item.id.startsWith(`${item.school}:`) ? item.id.slice(item.school.length + 1) : item.id;
+  const known = new Set(history.items.map((i) => `${i.school}:${originalId(i)}`));
+  const usedIds = new Set(history.items.map((i) => i.id));
 
   // 内容核 -> 已有条目（同核可能有多条：隔月重发的同名通知）
   const buckets = new Map<string, HistoryItem[]>();
@@ -102,8 +107,9 @@ export function appendHistory(
   let added = 0;
   let merged = 0;
   for (const notice of notices) {
-    if (known.has(notice.id)) continue;
-    known.add(notice.id);
+    const identity = `${notice.school}:${notice.id}`;
+    if (known.has(identity)) continue;
+    known.add(identity);
 
     const core = `${notice.school}\u001f${contentCore(notice.title)}`;
     const twin = (buckets.get(core) ?? []).find((item) => sameEvent(item, notice));
@@ -115,7 +121,9 @@ export function appendHistory(
       continue;
     }
 
-    const fresh: HistoryItem = { ...notice, firstSeenAt: at };
+    const id = usedIds.has(notice.id) ? `${notice.school}:${notice.id}` : notice.id;
+    usedIds.add(id);
+    const fresh: HistoryItem = { ...notice, id, firstSeenAt: at };
     history.items.push(fresh);
     const list = buckets.get(core);
     if (list) list.push(fresh);

@@ -89,6 +89,17 @@ test('同名公告跨学校、或缺日期却指向不同原文时，不能合�
   assert.deepEqual(splitNew([b, c], state).map((n) => n.id), ['b', 'c']);
 });
 
+test('跨校旧 ID 撞车时两条都入档，重跑仍不重复', () => {
+  const history = emptyHistory();
+  const a = notice({ id: 'same-hash', sourceId: 'jwc-tzgg', school: 'uestc', title: '关于报名的通知' });
+  const b = notice({ id: 'same-hash', sourceId: 'jwc-tzgg', school: 'zzu', title: '关于报名的通知' });
+  appendHistory(history, [a, b]);
+  assert.equal(history.items.length, 2);
+  assert.equal(new Set(history.items.map((n) => n.id)).size, 2, '界面用的 ID 也必须唯一');
+  appendHistory(history, [a, b]);
+  assert.equal(history.items.length, 2);
+});
+
 test('同校跨栏目、缺日期但原文链接相同时仍然去重', () => {
   const a = notice({ id: 'a', sourceId: 'jwc-important', date: null });
   const b = notice({ id: 'b', sourceId: 'jwc-student', date: null });
