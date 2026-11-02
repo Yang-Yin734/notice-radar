@@ -3,9 +3,14 @@
  "name": "电子科技大学",
  "province": "四川省",
  "city": "成都市",
- "generatedAt": "2026-11-01T23:56:20.804Z",
- "total": 87,
+ "generatedAt": "2026-11-02T04:38:13.825Z",
+ "total": 88,
  "bySource": [
+  {
+   "sourceId": "math-xsgz",
+   "sourceName": "数学科学学院·学生工作",
+   "count": 13
+  },
   {
    "sourceId": "news-notice",
    "sourceName": "新闻网·公告",
@@ -15,11 +20,6 @@
    "sourceId": "math-jwgg",
    "sourceName": "数学科学学院·教务公告",
    "count": 18
-  },
-  {
-   "sourceId": "math-xsgz",
-   "sourceName": "数学科学学院·学生工作",
-   "count": 12
   },
   {
    "sourceId": "news-academic",
@@ -39,20 +39,20 @@
  ],
  "units": [
   {
+   "id": "数学科学学院",
+   "name": "数学科学学院",
+   "sources": [
+    "数学科学学院·学生工作",
+    "数学科学学院·教务公告"
+   ],
+   "count": 31
+  },
+  {
    "id": "教务处",
    "name": "教务处",
    "sources": [
     "教务处·学生事务公告",
     "教务处·重要公告"
-   ],
-   "count": 30
-  },
-  {
-   "id": "数学科学学院",
-   "name": "数学科学学院",
-   "sources": [
-    "数学科学学院·教务公告",
-    "数学科学学院·学生工作"
    ],
    "count": 30
   },
@@ -73,6 +73,21 @@
   }
  ],
  "items": [
+  {
+   "id": "e41c0898f853192f",
+   "sourceId": "math-xsgz",
+   "sourceName": "数学科学学院·学生工作",
+   "school": "uestc",
+   "title": "关于开展2026年度电子科技大学研究生专项奖学金评定的通知",
+   "url": "https://www.math.uestc.edu.cn/info/1044/10348.htm",
+   "date": "2026-11-02",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-11-02T04:26:17.999Z",
+   "unit": "数学科学学院"
+  },
   {
    "id": "3a2bef5b92863703",
    "sourceId": "news-notice",
