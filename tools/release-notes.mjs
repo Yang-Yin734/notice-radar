@@ -12,16 +12,20 @@ import { readFileSync } from 'node:fs';
 
 const version = (process.argv[2] || '').replace(/^v/, '').trim();
 if (!version) {
-  console.error('用法：node tools/release-notes.mjs <版本号，例 0.15.4>');
+  console.error('用法：node tools/release-notes.mjs <版本号，例 0.15.4> [--title]');
+  console.error('  --title  只输出 Release 标题（`v0.15.4 — 一句话摘要`），不带正文');
   process.exit(1);
 }
+// Release 标题也从 CHANGELOG 的版本标题取，保证「标题」和「正文」出自同一段文字。
+const titleOnly = process.argv.includes('--title');
 
 const changelog = readFileSync(new URL('../CHANGELOG.md', import.meta.url), 'utf8');
 
-// 按二级标题切段，找标题以 `v<version>` 开头的那一段。
-// 不能用 `^## v0\.15\.4` 这种正则硬匹配：版本号里的点要转义，标题后面还可能带日期。
+// 按二级标题切段，找标题正好是 `v<version>` 的那一段。
+// 不能用 `startsWith('v0.10.1')` —— v0.10.1 是 v0.10.19 的前缀，会串到后一个版本去（踩过）。
+const esc = version.replace(/\./g, '\\.');
 const sections = changelog.split(/\n## /);
-const hit = sections.find((s) => s.startsWith(`v${version}`));
+const hit = sections.find((s) => new RegExp(`^v${esc}(?:\\s*—|\\s*$)`).test(s));
 
 const header = [
   '## 下载',
@@ -46,6 +50,10 @@ const footer = [
 if (!hit) {
   // 版本号在 CHANGELOG 里找不到时不要吐半截文档 —— 说明脚本或版本号错了，让人一眼看见。
   process.stderr.write(`CHANGELOG.md 里没有 v${version} 的条目。\n`);
+  if (titleOnly) {
+    process.stdout.write(`v${version}\n`);
+    process.exit(0);
+  }
   process.stdout.write(
     header +
       `（CHANGELOG.md 里没找到 v${version} 的条目，请看 [CHANGELOG.md](https://github.com/Yang-Yin734/notice-radar/blob/main/CHANGELOG.md)。）` +
@@ -55,7 +63,21 @@ if (!hit) {
   process.exit(0);
 }
 
-// 第一行是标题（`v0.15.4 — 2026-11-01`），正文从第二行开始。
+// 第一行是标题（`v0.15.4 — 2026-11-01 · 一句话摘要`），正文从第二行开始。
+const firstLine = (hit.split('\n')[0] || '').trim();
 const body = hit.replace(/^[^\n]*\n/, '').trim();
+
+if (titleOnly) {
+  // `·` 后面才是摘要；老格式没有 `·` 时退化成「版本号 — 标题剩余部分」。
+  const m = firstLine.match(/^(v\d+\.\d+\.\d+)\s*—\s*(.+)$/);
+  let title = `v${version}`;
+  if (m) {
+    const rest = m[2];
+    const summary = rest.includes('·') ? rest.split('·').slice(1).join('·').trim() : rest.trim();
+    title = summary ? `${m[1]} — ${summary}` : m[1];
+  }
+  process.stdout.write(`${title}\n`);
+  process.exit(0);
+}
 
 process.stdout.write(`${header}${body}${footer}\n`);

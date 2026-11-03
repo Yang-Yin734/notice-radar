@@ -212,12 +212,16 @@ jobs:
             exit 0
           fi
           node tools/release-notes.mjs "$V" > /tmp/notes.md
+          # 标题也从 CHANGELOG 那行取（`v0.15.4 — 一句话摘要`），不要只写版本号：
+          # 发布页上一串光秃秃的 v0.15.3 谁也不想点开。
+          TITLE=$(node tools/release-notes.mjs "$V" --title)
+          echo "Release 标题：$TITLE"
           echo "--- 说明开头 ---"; head -8 /tmp/notes.md
           # tag 可能已被人手动建过：先试 --target（建 tag + Release），失败再试 --verify-tag（tag 已存在）
           gh release create "$TAG" notice-radar.apk \
-            --title "$TAG" --notes-file /tmp/notes.md --target "${{ github.sha }}" \
+            --title "$TITLE" --notes-file /tmp/notes.md --target "${{ github.sha }}" \
           || gh release create "$TAG" notice-radar.apk \
-            --title "$TAG" --notes-file /tmp/notes.md --verify-tag
+            --title "$TITLE" --notes-file /tmp/notes.md --verify-tag
           echo "✓ 已发布 $TAG：https://github.com/${{ github.repository }}/releases/tag/$TAG"
 
       - name: 同步 APK 到国内对象存储（可选）

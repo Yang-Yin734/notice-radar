@@ -145,14 +145,18 @@ for (const p of todo) {
   const body = execFileSync('node', [new URL('./release-notes.mjs', import.meta.url).pathname.replace(/^\/([A-Za-z]:)/, '$1'), p.v], {
     encoding: 'utf8',
   });
-  const title = (readFileSync(new URL('../CHANGELOG.md', import.meta.url), 'utf8').match(new RegExp(`^## v${p.v.replace(/\./g, '\\.')}([^\\n]*)`, 'm')) || [])[1] || '';
+  const title = execFileSync(
+    'node',
+    [new URL('./release-notes.mjs', import.meta.url).pathname.replace(/^\/([A-Za-z]:)/, '$1'), p.v, '--title'],
+    { encoding: 'utf8' },
+  ).trim();
   try {
     const rel = await api(`/repos/${REPO}/releases`, {
       method: 'POST',
       body: JSON.stringify({
         tag_name: p.tag,
         target_commitish: p.sha,
-        name: `${p.tag}${title.trim() ? ` —— ${title.replace(/^\s*—\s*/, '')}` : ''}`.slice(0, 120),
+        name: title.slice(0, 120),
         body,
         draft: false,
         prerelease: false,
