@@ -8,7 +8,8 @@ on:
   workflow_dispatch:
   push:
     branches: [main]
-    tags: ['v*']
+    # 不再由 tag 触发：下面的「打版本 tag 并发布版本 Release」会在分支构建成功后自己打 tag，
+    # 若 tag 也触发构建就会自己触发自己（多跑一轮 40 分钟的打包，还可能撞 release asset）。
     paths:
       - 'android/**'
       - 'src/dashboard.ts'
@@ -188,6 +189,36 @@ jobs:
           done
           echo "::error::多次重试仍无法上传 APK"
           exit 1
+
+      - name: 读版本号
+        id: ver
+        run: |
+          V=$(node -p "require('./package.json').version")
+          echo "version=$V" >> "$GITHUB_OUTPUT"
+          echo "本次构建的版本号：$V"
+
+      - name: 打版本 tag 并发布版本 Release
+        # 为什么要有这一步：此前只在 android-latest（滚动 Release）上传 APK，从不打 tag，
+        # 于是 Releases 页面停在 v0.10.0、而代码已经到 0.15.x —— 来的人会以为项目没在维护。
+        # 而 App 的「查看更新说明」指向 releases/tag/v<version>，没有这条 Release 就是 404。
+        # 说明正文从 CHANGELOG 派生（tools/release-notes.mjs），不手写，避免两处再次分叉。
+        env:
+          GH_TOKEN: ${{ github.token }}
+          V: ${{ steps.ver.outputs.version }}
+        run: |
+          TAG="v$V"
+          if gh release view "$TAG" >/dev/null 2>&1; then
+            echo "✓ $TAG 的 Release 已存在，跳过"
+            exit 0
+          fi
+          node tools/release-notes.mjs "$V" > /tmp/notes.md
+          echo "--- 说明开头 ---"; head -8 /tmp/notes.md
+          # tag 可能已被人手动建过：先试 --target（建 tag + Release），失败再试 --verify-tag（tag 已存在）
+          gh release create "$TAG" notice-radar.apk \
+            --title "$TAG" --notes-file /tmp/notes.md --target "${{ github.sha }}" \
+          || gh release create "$TAG" notice-radar.apk \
+            --title "$TAG" --notes-file /tmp/notes.md --verify-tag
+          echo "✓ 已发布 $TAG：https://github.com/${{ github.repository }}/releases/tag/$TAG"
 
       - name: 同步 APK 到国内对象存储（可选）
         # 国内学生直连 GitHub Release 经常只有几十 KB/s。把同一份 APK 推到阿里云 OSS，
