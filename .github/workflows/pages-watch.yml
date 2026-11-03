@@ -2,7 +2,7 @@ name: pages-watch
 
 # 网页版看门狗：站点会不会又悄悄消失。
 #
-# 2026-10-11 真事：仓库的 Pages 被停用后 `https://yang-yin734.github.io/notice-radar/` 直接 404，
+# 2026-10-11 真事：仓库的 Pages 被停用后 `https://yang-yin734.github.io/notice-radar-site/` 直接 404，
 # 而本机因为 Service Worker 缓存了外壳照样打得开，只有别人的电脑会发现打不开。
 # Pages 由 GitHub 内置 branch builder 发布（source = main 的 /docs），没有我们自己的工作流，
 # 所以它出事时 Actions 里没有任何红灯 —— 只能靠这个定时任务替我们盯。

@@ -2,7 +2,7 @@
 //
 // 为什么需要它：这个仓库的网页版靠 GitHub 内置的 branch builder 发布（source = main 的 /docs，
 // build_type = legacy），没有自己的发布工作流。这种站点有个安静的死法 —— 被停用后
-//   https://yang-yin734.github.io/notice-radar/
+//   https://yang-yin734.github.io/notice-radar-site/
 // 直接 404，而**本机因为 Service Worker 缓存了外壳照样打得开**，于是只有"别人的电脑"会发现打不开。
 // 2026-10-11 就是这么踩到的：Pages 站点被停用（API 里 has_pages=false），本机正常、别的电脑 404。
 //
