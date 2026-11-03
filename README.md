@@ -8,15 +8,17 @@
 
 配置驱动 · 零服务器 · 不登录 · 任何学校 5 分钟接入
 
-[![ci](https://github.com/Yang-Yin734/notice-radar/actions/workflows/ci.yml/badge.svg)](https://github.com/Yang-Yin734/notice-radar/actions/workflows/ci.yml)
-[![android-apk](https://github.com/Yang-Yin734/notice-radar/actions/workflows/android.yml/badge.svg)](https://github.com/Yang-Yin734/notice-radar/actions/workflows/android.yml)
 [![license](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 [![node](https://img.shields.io/badge/node-%3E%3D22.18-339933.svg)](package.json)
-[![version](https://img.shields.io/github/package-json/v/Yang-Yin734/notice-radar?label=version&color=B23A2E)](CHANGELOG.md)
+[![version](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fyang-yin734.github.io%2Fnotice-radar-site%2Fversion.json&query=%24.version&label=version&color=B23A2E)](CHANGELOG.md)
+[![网页版](https://img.shields.io/badge/%E7%BD%91%E9%A1%B5%E7%89%88-%E6%89%93%E5%BC%80-B23A2E.svg)](https://yang-yin734.github.io/notice-radar-site/)
 
-### 📲 [**下载 Android 安装包（APK）**](https://github.com/Yang-Yin734/notice-radar/releases/download/android-latest/notice-radar.apk)
+> 源码仓库自 2026-11-03 起为私有（构建日志不再对外）。网页版、通知数据与 APK 都在公开的产物仓库
+> [notice-radar-site](https://github.com/Yang-Yin734/notice-radar-site)，下面所有下载与在线阅读入口都指向它。
 
-装到手机上就是独立应用；也可以直接用网页版 → **<https://yang-yin734.github.io/notice-radar/>**（打不开？见[排查清单](#网页版打不开最常见的原因pages-被停用)）
+### 📲 [**下载 Android 安装包（APK）**](https://yang-yin734.github.io/notice-radar-site/notice-radar.apk)
+
+装到手机上就是独立应用；也可以直接用网页版 → **<https://yang-yin734.github.io/notice-radar-site/>**（打不开？见[排查清单](#网页版打不开最常见的原因pages-被停用)）
 
 </div>
 
@@ -26,8 +28,8 @@
 
 | | 怎么用 | 适合 |
 |---|---|---|
-| **下载 APK（独立应用）** | [点这里下载](https://github.com/Yang-Yin734/notice-radar/releases/download/android-latest/notice-radar.apk) → 手机上安装。首次会提示"允许安装未知来源应用" | 想把它当成一个正常 App：桌面图标、**打开不需要联网**、没有地址栏、不跳浏览器 |
-| **直接用网页** | 打开 <https://yang-yin734.github.io/notice-radar/>，可"添加到主屏幕" | 不想装东西，或者用 iPhone |
+| **下载 APK（独立应用）** | [点这里下载](https://yang-yin734.github.io/notice-radar-site/notice-radar.apk) → 手机上安装。首次会提示"允许安装未知来源应用" | 想把它当成一个正常 App：桌面图标、**打开不需要联网**、没有地址栏、不跳浏览器 |
+| **直接用网页** | 打开 <https://yang-yin734.github.io/notice-radar-site/>，可"添加到主屏幕" | 不想装东西，或者用 iPhone |
 
 > **APK 是纯原生应用**（Kotlin + Jetpack Compose 写的界面，不是网页壳）：
 > - 界面与数据都打包在 APK 内（`android/app/src/main/assets/data`，约 75 KB：通知 + 学校目录 + 已接入学校的数据），**打开零网络、断网可用**
@@ -60,7 +62,7 @@
 | **截止日期倒计时** | 办事类通知（选课/报名/缴费/注册…）自动从**正文**里抠出截止日期，网页与 App 显示「剩 N 天」，还能一键**按截止排序**分成「今天 / 明天 / 一周内 / 再往后」 |
 | **手机端真通知** | Android 应用接入 WorkManager + NotificationManager，每 30 分钟在后台比对一次，有新通知直接落系统通知栏（打开开关即可，不用装第三方） |
 | **归档与检索** | `data/history.json` 按时间倒序，网页/应用里可搜关键词、按来源筛、收藏、标记已读 |
-| **网页版（PWA）** | <https://yang-yin734.github.io/notice-radar/>：深浅色一键切换、首屏秒开、可添加到主屏幕、离线可看已加载内容 |
+| **网页版（PWA）** | <https://yang-yin734.github.io/notice-radar-site/>：深浅色一键切换、首屏秒开、可添加到主屏幕、离线可看已加载内容 |
 | **Android 原生应用** | Kotlin + Compose，数据打包在 APK 内，打开零网络；选学校/学院、收藏、推送设置全在本地 |
 | **抓取成功率体检** | `radr rate`：逐校给出「正常 / 无条目 / 失败 / 跳过」与合计成功率，`--min` 可当 CI 门槛 |
 | **健康告警 + 看门狗** | 连续失败才报红（跨境抖动不刷邮件）；`pages-watch` 每 6 小时探测线上站点，掉线即红 |
@@ -97,15 +99,19 @@
 
 需要 Node ≥ 22.18（利用 Node 原生的 TypeScript 支持，仓库里跑无需编译步骤）。
 
-**只想试试看**（不用 clone）：
+**只想试试看**（不碰源码）：直接装 APK 或用网页版 —— 见页面顶部两个入口，那是公开的。
+
+仓库自 2026-11-03 起为私有：下面的 `git clone` 与 `npm i -g github:` 需要你自己的 GitHub 凭据
+（`gh auth login` 或 PAT）才有权限。没被授权的话，能拿到的只有产物仓库
+[notice-radar-site](https://github.com/Yang-Yin734/notice-radar-site) 里的网页、数据与 APK。
 
 ```bash
 # 从仓库跑（CLI 目前只从这里拿 —— 还没发布到 npm registry）
 git clone https://github.com/Yang-Yin734/notice-radar.git
 cd notice-radar && npm install && npm link
 
-# 手机装 Android 版（滚动更新的最新构建）
-# https://github.com/Yang-Yin734/notice-radar/releases/tag/android-latest
+# 手机装 Android 版（滚动更新的最新构建，公开可下）
+# https://yang-yin734.github.io/notice-radar-site/notice-radar.apk
 ```
 
 装好后可用两个命令名（`notice-radar` 与 `radr`）：
@@ -122,10 +128,10 @@ notice-radar stats      # 归档频次统计（来源/标签/周/星期分布）
 > - `npm i -g github:Yang-Yin734/notice-radar`（从 git 直装）在 **Windows 上不可靠**——npm 的
 >   git 依赖准备阶段会因 `EPERM` 清理失败导致构建缺 typescript，已实测；Linux/macOS 上没有这个问题。
 
-**要改配置、加自己学校**（推荐 clone）：
+**要改配置、加自己学校**（推荐 clone，需要仓库权限）：
 
 ```bash
-git clone https://github.com/Yang-Yin734/notice-radar.git
+git clone https://github.com/Yang-Yin734/notice-radar.git   # 私有仓库，需凭据
 cd notice-radar
 npm install
 
@@ -667,7 +673,7 @@ config/
 |---|---|
 | ![手机版](docs/app-mobile.png) | ![电脑版](docs/app-desktop.png) |
 
-- **在线打开**：[yang-yin734.github.io/notice-radar](https://yang-yin734.github.io/notice-radar/)
+- **在线打开**：[yang-yin734.github.io/notice-radar-site](https://yang-yin734.github.io/notice-radar-site/)
 - **装到手机上**（PWA，可离线）：
   - Android：Chrome 菜单 → **安装应用 / 添加到主屏幕**
   - iPhone：Safari → 分享 → **添加到主屏幕**
@@ -686,7 +692,7 @@ config/
 ### 网页版打不开？（最常见的原因：Pages 被停用）
 
 网页版外壳（`docs/index.html`）**只有 `github.io` 这一个来源**——数据有四个镜像，外壳没有。所以
-`https://yang-yin734.github.io/notice-radar/` 一旦整站 404，就是"别人电脑全打不开"。
+`https://yang-yin734.github.io/notice-radar-site/` 一旦整站 404，就是"别人电脑全打不开"。
 
 **最坑的一点：在自己电脑上可能看起来是好的。** 因为 `sw.js` 把外壳缓存了，本机断网也能打开旧页面，
 只有**没有缓存的电脑**会看到 404。所以判断"是不是真挂了"要用别的设备，或者硬刷新一次（清除缓存重载）。
@@ -737,7 +743,7 @@ v0.11.3 之前有两个真问题，都已经修掉；如果你还在旧版本上
 关键词为空时给的是「已接入 + 重点高校」，不是把 3167 所全倒出来 —— 名单是用来搜的，不是用来翻的。
 **重点** = 教育部的官方「双一流」名单（144 所，2022 年第二轮）∪ 人工挑选的知名高校，共 196 所；
 列表里会给双一流 / 民办打上标签。偏好只存本机（网页版 `localStorage`，应用 `SharedPreferences`），不上传。
-网页版还能用深链 `https://yang-yin734.github.io/notice-radar/#school` 直接打开选择器。
+网页版还能用深链 `https://yang-yin734.github.io/notice-radar-site/#school` 直接打开选择器。
 
 几条刻意的设计（都是为了避免"看起来能用、其实在骗人"）：
 

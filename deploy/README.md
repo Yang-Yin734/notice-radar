@@ -80,6 +80,7 @@
 ```bash
 # 服务器上，root
 apt-get update && apt-get install -y git        # 只是为了让下一步能 clone
+# 私有仓库：需要部署机上先配好凭据（部署密钥或 PAT），否则这一步会 401
 git clone --depth 1 https://github.com/Yang-Yin734/notice-radar.git /opt/notice-radar
 sudo bash /opt/notice-radar/deploy/install.sh
 ```
