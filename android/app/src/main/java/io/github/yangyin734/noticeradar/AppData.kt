@@ -215,7 +215,7 @@ fun requestIssueUrl(schoolName: String): String {
     val school = java.net.URLEncoder.encode(schoolName, "UTF-8")
     // 源码仓库已转私有，匿名用户打不开它的 issues —— 改到公开的站点仓库，
     // 谁都能提（工单仍由我这边看），链接不会因为仓库私有而变成死链。
-    return "https://github.com/$SITE_SLUG/issues/new?title=$title&body=$school"
+    return "https://github.com/Yang-Yin734/$SITE_SLUG/issues/new?title=$title&body=$school"
 }
 
 /** 解析某校的数据文件，返回 (条目数, 学院名列表) —— 切换后用来确认真拿到了数据 */

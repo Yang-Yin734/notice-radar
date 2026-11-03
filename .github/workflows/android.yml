@@ -196,19 +196,15 @@ jobs:
         # 这步失败不影响发版，只 warning。
         continue-on-error: true
         env:
-          SITE_DEPLOY_KEY: ${{ secrets.SITE_DEPLOY_KEY }}
+          SITE_PUSH_TOKEN: ${{ secrets.SITE_PUSH_TOKEN }}
         run: |
-          if [ -z "$SITE_DEPLOY_KEY" ]; then
-            echo "没有 SITE_DEPLOY_KEY，跳过站点 APK 同步"
+          if [ -z "$SITE_PUSH_TOKEN" ]; then
+            echo "没有 SITE_PUSH_TOKEN，跳过站点 APK 同步"
             exit 0
           fi
-          mkdir -p ~/.ssh
-          printf '%s\n' "$SITE_DEPLOY_KEY" > ~/.ssh/site_key
-          chmod 600 ~/.ssh/site_key
-          ssh-keyscan -t ed25519 github.com >> ~/.ssh/known_hosts 2>/dev/null
-          export GIT_SSH_COMMAND="ssh -i ~/.ssh/site_key -o StrictHostKeyChecking=no"
+          remote="https://x-access-token:${SITE_PUSH_TOKEN}@github.com/Yang-Yin734/notice-radar-site.git"
           tmp=$(mktemp -d)/site
-          git clone --depth 1 git@github.com:Yang-Yin734/notice-radar-site.git "$tmp" \
+          git clone --depth 1 "$remote" "$tmp" \
             || { echo "::warning::克隆站点仓库失败，跳过"; exit 0; }
           cp notice-radar.apk "$tmp"/notice-radar.apk
           cd "$tmp"

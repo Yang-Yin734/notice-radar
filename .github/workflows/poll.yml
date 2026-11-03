@@ -229,22 +229,18 @@ jobs:
         # 源码仓库是私有的，而 GitHub Free 的私有仓库不能用 Pages —— 网页版和
         # App 读取的数据必须落在一个公开仓库上。所以 docs/ 同步到
         # notice-radar-site，由它开 Pages 对外提供网页、数据与 APK。
-        # 没配 SITE_DEPLOY_KEY 就跳过，不影响主链路。
+        # 没配 SITE_PUSH_TOKEN 就跳过，不影响主链路。
         if: always() && steps.outlet.outputs.skip != 'yes'
         env:
-          SITE_DEPLOY_KEY: ${{ secrets.SITE_DEPLOY_KEY }}
+          SITE_PUSH_TOKEN: ${{ secrets.SITE_PUSH_TOKEN }}
         run: |
-          if [ -z "$SITE_DEPLOY_KEY" ]; then
-            echo "没有 SITE_DEPLOY_KEY，跳过产物同步"
+          if [ -z "$SITE_PUSH_TOKEN" ]; then
+            echo "没有 SITE_PUSH_TOKEN，跳过产物同步"
             exit 0
           fi
-          mkdir -p ~/.ssh
-          printf '%s\n' "$SITE_DEPLOY_KEY" > ~/.ssh/site_key
-          chmod 600 ~/.ssh/site_key
-          ssh-keyscan -t ed25519 github.com >> ~/.ssh/known_hosts 2>/dev/null
-          export GIT_SSH_COMMAND="ssh -i ~/.ssh/site_key -o StrictHostKeyChecking=no"
+          remote="https://x-access-token:${SITE_PUSH_TOKEN}@github.com/Yang-Yin734/notice-radar-site.git"
           tmp=$(mktemp -d)/site
-          git clone --depth 1 git@github.com:Yang-Yin734/notice-radar-site.git "$tmp"
+          git clone --depth 1 "$remote" "$tmp"
           # 清掉上一轮产物；README/.nojekyll/APK 不是 docs 的产物，留着
           find "$tmp" -mindepth 1 -maxdepth 1 \
             ! -name .git ! -name README.md ! -name .nojekyll ! -name notice-radar.apk \
