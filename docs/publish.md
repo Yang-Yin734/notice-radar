@@ -1,17 +1,17 @@
 # 发布到 npm
 
-## 安装方式（按可靠性排序，均已实测）
+## 安装方式（截至 2026-11-03 的实际情况）
+
+**npm registry 上还没有这个包**（`notice-radar` 仍是 404），Release 里的 `.tgz` 只到 v0.10.0。
+所以现在唯一可靠的方式是从仓库跑：
 
 ```bash
-# ① 从 Release 装：现在就能用，不需要 npm 账号（4 秒装完）
-npm i -g https://github.com/Yang-Yin734/notice-radar/releases/download/v0.6.0/notice-radar-0.6.0.tgz
-
-# ② 从 npm 装：配上 NPM_TOKEN 发布后可用
-npx notice-radar schools
-
-# ③ 从 git 直装：Linux/macOS 可用；Windows 上 npm 的 git 依赖准备会 EPERM 失败（见文末）
-npm i -g github:Yang-Yin734/notice-radar
+git clone https://github.com/Yang-Yin734/notice-radar.git
+cd notice-radar && npm install && npm link
 ```
+
+配好 `NPM_TOKEN` 并按本文流程发一次之后，`npx notice-radar schools` 才可用；
+Windows 上用 `npm i -g github:...` 会在 git 依赖准备阶段 EPERM 失败（见文末）。
 
 装好后提供两个命令名：`notice-radar` 与 `radr`。
 
