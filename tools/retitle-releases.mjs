@@ -19,6 +19,8 @@ import { execFileSync } from 'node:child_process';
 const REPO = 'Yang-Yin734/notice-radar';
 const TOKEN = process.env.GITHUB_TOKEN || process.env.GH_TOKEN;
 const DRY = process.argv.includes('--dry-run');
+// --body 时连说明正文一起重刷（改了 CHANGELOG 正文之后要同步线上就得用它）。
+const ALSO_BODY = process.argv.includes('--body');
 
 if (!TOKEN) {
   console.error('缺少 GITHUB_TOKEN（需要有 repo 权限）');
@@ -82,23 +84,35 @@ for (const rel of releases) {
     continue;
   }
 
-  if (rel.name === want) {
+  const nameChanged = rel.name !== want;
+  // GitHub 存回来的正文与本地生成的可能只差行尾空白，按「逐行去尾空格后相等」判断
+  const norm = (s) => (s || '').replace(/\r\n/g, '\n').split('\n').map((l) => l.trimEnd()).join('\n').trim();
+  const wantBody = ALSO_BODY ? execFileSync('node', [releaseNotes, version], { encoding: 'utf8' }) : null;
+  const bodyChanged = ALSO_BODY && norm(rel.body) !== norm(wantBody);
+
+  if (!nameChanged && !bodyChanged) {
     skipped += 1;
     continue;
   }
 
+  const what = [nameChanged ? '标题' : null, bodyChanged ? '正文' : null].filter(Boolean).join(' + ');
+
   if (DRY) {
-    console.log(`~ ${tag}\n    旧：${rel.name}\n    新：${want}`);
+    console.log(`~ ${tag}  改${what}`);
+    if (nameChanged) console.log(`    旧：${rel.name}\n    新：${want}`);
     changed += 1;
     continue;
   }
 
   try {
+    const payload = {};
+    if (nameChanged) payload.name = want;
+    if (bodyChanged) payload.body = wantBody;
     await api(`/repos/${REPO}/releases/${rel.id}`, {
       method: 'PATCH',
-      body: JSON.stringify({ name: want }),
+      body: JSON.stringify(payload),
     });
-    console.log(`✓ ${tag}  ${want}`);
+    console.log(`✓ ${tag}  ${what}${nameChanged ? `  ${want}` : ''}`);
     changed += 1;
   } catch (e) {
     console.log(`✗ ${tag}  ${e.message}`);
