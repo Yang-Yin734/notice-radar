@@ -2,6 +2,22 @@
 
 本项目遵循 [语义化版本](https://semver.org/lang/zh-CN/)。
 
+## v0.16.0 — 2026-11-03 · 源码转为私有，产物迁到公开站点仓库
+
+仓库改为私有后，GitHub Free 的私有仓库不能用 Pages、Release 附件也要登录才能下载 ——
+网页版、通知数据、APK 三条通道会同时断。所以把「产物」和「源码」分开：
+
+- 新建公开仓库 `notice-radar-site`，只放 `docs/` 的静态产物（网页版、按校数据、`version.json`）
+  与根目录的 `notice-radar.apk`，由它开 Pages 对外提供服务：<https://yang-yin734.github.io/notice-radar-site/>。
+- `poll` 与 `android-apk` 两个 workflow 各加一步同步：抓取/构建完成后用部署密钥把产物推到站点仓库。
+  产物无变化时跳过推送，不产生空提交。
+- App 的数据源全部改到站点仓库（`DATA_URLS` 四个镜像 + `version.json` + 按校数据），
+  不再有任何指向私有仓库的请求 —— 否则装上新版会一直转圈。
+- `apkUrl` 从 `releases/download/android-latest/...` 改成站点根目录的 `notice-radar.apk`：
+  私有仓库的 Release 附件对匿名用户返回 401，应用内「下载」会失败。
+- 「申请接入这所学校」的 issue 链接改到公开的站点仓库，避免私有化后变成死链。
+- `CHANGELOG.md` 一并同步到站点，让「查看更新说明」与 Release 正文里的链接仍然可读。
+
 ## v0.15.4 — 2026-11-01 · 后台提醒更可靠、跨校去重不误合并、抓取报告可查
 
 - 后台提醒按所选学校和栏目读取数据；开启提醒或切换订阅范围时，以操作时间为起点，避免存量通知轰炸，也保留首次后台运行前的新通知。

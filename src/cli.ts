@@ -448,7 +448,7 @@ async function cmdDigest(flags: Flags): Promise<number> {
         : yesterdayRange();
 
   let name = '校园通知雷达';
-  let appUrl = 'https://yang-yin734.github.io/notice-radar/';
+  let appUrl = 'https://yang-yin734.github.io/notice-radar-site/';
   let channels = null as ReturnType<typeof loadCfg>['notify'] | null;
   let cfg: ReturnType<typeof loadCfg> | null = null;
   try {
@@ -981,9 +981,9 @@ function cmdDashboard(flags: Flags): number {
       {
         app: 'notice-radar',
         version: pkgVersion,
-        apkUrl: 'https://github.com/Yang-Yin734/notice-radar/releases/download/android-latest/notice-radar.apk',
+        apkUrl: 'https://yang-yin734.github.io/notice-radar-site/notice-radar.apk',
         publishedAt: generatedAt,
-        notes: `https://github.com/Yang-Yin734/notice-radar/releases/tag/v${pkgVersion}`,
+        notes: `https://github.com/Yang-Yin734/notice-radar-site/blob/main/CHANGELOG.md`,
       },
       null,
       2,

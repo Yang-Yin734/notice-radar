@@ -225,6 +225,45 @@ jobs:
           # 同时重建"学校目录 + 按校拆分的数据"（网页/应用的选校功能读它）
           node tools/build-schools.mjs
 
+      - name: 同步产物到公开站点仓库
+        # 源码仓库是私有的，而 GitHub Free 的私有仓库不能用 Pages —— 网页版和
+        # App 读取的数据必须落在一个公开仓库上。所以 docs/ 同步到
+        # notice-radar-site，由它开 Pages 对外提供网页、数据与 APK。
+        # 没配 SITE_DEPLOY_KEY 就跳过，不影响主链路。
+        if: always() && steps.outlet.outputs.skip != 'yes'
+        env:
+          SITE_DEPLOY_KEY: ${{ secrets.SITE_DEPLOY_KEY }}
+        run: |
+          if [ -z "$SITE_DEPLOY_KEY" ]; then
+            echo "没有 SITE_DEPLOY_KEY，跳过产物同步"
+            exit 0
+          fi
+          mkdir -p ~/.ssh
+          printf '%s\n' "$SITE_DEPLOY_KEY" > ~/.ssh/site_key
+          chmod 600 ~/.ssh/site_key
+          ssh-keyscan -t ed25519 github.com >> ~/.ssh/known_hosts 2>/dev/null
+          export GIT_SSH_COMMAND="ssh -i ~/.ssh/site_key -o StrictHostKeyChecking=no"
+          tmp=$(mktemp -d)/site
+          git clone --depth 1 git@github.com:Yang-Yin734/notice-radar-site.git "$tmp"
+          # 清掉上一轮产物；README/.nojekyll/APK 不是 docs 的产物，留着
+          find "$tmp" -mindepth 1 -maxdepth 1 \
+            ! -name .git ! -name README.md ! -name .nojekyll ! -name notice-radar.apk \
+            -exec rm -rf {} +
+          cp -r docs/. "$tmp"/
+          # CHANGELOG 一起放过去：App 的「查看更新说明」和 Release 正文都指向它，
+          # 源码仓库私有后那些 github.com 链接对匿名用户就是死链。
+          cp CHANGELOG.md "$tmp"/CHANGELOG.md
+          cd "$tmp"
+          git add -A
+          if git diff --cached --quiet; then
+            echo "产物无变化，跳过推送"
+            exit 0
+          fi
+          git -c user.name='notice-radar-bot' -c user.email='notice-radar-bot@users.noreply.github.com' \
+            commit -q -m "chore(site): 同步产物 $(date -u +%Y-%m-%dT%H:%M:%SZ)"
+          git push -q origin main
+          echo "✓ 已同步到 notice-radar-site（网页/数据对外可读）"
+
       - name: 配置状态推送密钥
         # main 受规则集保护（必须走 PR），但定时抓取要把 data/ 与 docs/ 写回 main。
         # 解决办法：用一把「部署密钥」推送，它在保护规则里是白名单成员。

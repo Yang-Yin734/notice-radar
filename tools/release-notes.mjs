@@ -30,9 +30,9 @@ const hit = sections.find((s) => new RegExp(`^v${esc}(?:\\s*—|\\s*$)`).test(s)
 const header = [
   '## 下载',
   '',
-  '- **[notice-radar.apk](https://github.com/Yang-Yin734/notice-radar/releases/download/android-latest/notice-radar.apk)** —— Android 7.0+；首次安装需在系统设置里允许安装未知来源应用。',
+  '- **[notice-radar.apk](https://yang-yin734.github.io/notice-radar-site/notice-radar.apk)** —— Android 7.0+；首次安装需在系统设置里允许安装未知来源应用。',
   '  这是**滚动更新**的地址，永远指向最新构建；本页附件是打 tag 当时的那一份。',
-  '- 网页版：<https://yang-yin734.github.io/notice-radar/> —— 可以「添加到主屏幕」当轻应用用。',
+  '- 网页版：<https://yang-yin734.github.io/notice-radar-site/> —— 可以「添加到主屏幕」当轻应用用。',
   '',
   '## 这一版改了什么',
   '',
@@ -43,8 +43,8 @@ const footer = [
   '',
   '---',
   '',
-  '> 更早的版本看 [CHANGELOG.md](https://github.com/Yang-Yin734/notice-radar/blob/main/CHANGELOG.md)；',
-  '> 抓取与调度现状看 [docs/monitoring.md](https://github.com/Yang-Yin734/notice-radar/blob/main/docs/monitoring.md)。',
+  '> 更早的版本看 [CHANGELOG.md](https://github.com/Yang-Yin734/notice-radar-site/blob/main/CHANGELOG.md)；',
+  '> 抓取与调度现状看 [docs/monitoring.md](https://github.com/Yang-Yin734/notice-radar-site/blob/main/docs/monitoring.md)。',
 ].join('\n');
 
 if (!hit) {
@@ -56,7 +56,7 @@ if (!hit) {
   }
   process.stdout.write(
     header +
-      `（CHANGELOG.md 里没找到 v${version} 的条目，请看 [CHANGELOG.md](https://github.com/Yang-Yin734/notice-radar/blob/main/CHANGELOG.md)。）` +
+      `（CHANGELOG.md 里没找到 v${version} 的条目，请看 [CHANGELOG.md](https://github.com/Yang-Yin734/notice-radar-site/blob/main/CHANGELOG.md)。）` +
       footer +
       '\n',
   );

@@ -52,24 +52,26 @@ data class Snapshot(
 /**
  * 数据源候选，**按新鲜度排**，可达性垫底。
  *
- * 顺序为什么这么定（2026-10-31 实测）：
- *   · raw.githack —— `cache-control: max-age=60`，一分钟就换新，是唯一接近实时的镜像
- *   · statically  —— 走 Cloudflare，时效性尚可
- *   · github.io   —— `max-age=600`，但国内经常连不上
- *   · jsDelivr    —— 最快最稳，但 `@main` 分支别名的响应头是
- *                    `max-age=604800, s-maxage=43200`（7 天 / 12 小时）：
- *                    实测 0.15.0 发布 3 小时后它还在返 0.13.0，而旧版顺序把它放第一位，
- *                    于是「检查更新」拿到比当前还旧的号 → 判"已是最新" → 新版永远推不出去；
- *                    通知数据也跟着晚了半天。所以它降为兜底。
+ * 2026-11-03 源码仓库转私有后，数据不再从源码仓库读 —— 私有仓库的 Raw / Pages /
+ * jsDelivr 全都要登录（Free 账号的私有仓库也开不了 Pages）。所以所有镜像统一指向
+ * 公开的产物仓库 `notice-radar-site`，由 CI 每轮抓完把 `docs/` 同步过去。
  *
- * 真正的兜底逻辑在 [refresh]：按顺序试，第一个能解析的就用 —— 前面都挂了才轮到 jsDelivr 的旧数据，
- * 旧数据总好过没有。
+ * 顺序为什么这么定：
+ *   · notice-radar-site（Pages）—— 唯一真实来源，CI 推完一两分钟就构建好
+ *   · raw.githack —— 读同一个仓库，`cache-control: max-age=60`，最近的备份
+ *   · statically  —— 走 Cloudflare，时效性尚可
+ *   · jsDelivr    —— 最快最稳，但 `@main` 分支别名的响应头是
+ *                    `max-age=604800, s-maxage=43200`（7 天 / 12 小时）：实测
+ *                    0.15.0 发布 3 小时后它还在返 0.13.0。所以只做兜底，
+ *                    旧数据总好过没有。
+ *
+ * 真正的兜底逻辑在 [refresh]：按顺序试，拿到的 `generatedAt` 比本机还旧就继续试下一个。
  */
 val DATA_URLS = listOf(
-    "https://raw.githack.com/Yang-Yin734/notice-radar/main/docs/dashboard-data.json",
-    "https://cdn.statically.io/gh/Yang-Yin734/notice-radar/main/docs/dashboard-data.json",
-    "https://yang-yin734.github.io/notice-radar/dashboard-data.json",
-    "https://cdn.jsdelivr.net/gh/Yang-Yin734/notice-radar@main/docs/dashboard-data.json",
+    "https://yang-yin734.github.io/notice-radar-site/dashboard-data.json",
+    "https://raw.githack.com/Yang-Yin734/notice-radar-site/main/dashboard-data.json",
+    "https://cdn.statically.io/gh/Yang-Yin734/notice-radar-site/main/dashboard-data.json",
+    "https://cdn.jsdelivr.net/gh/Yang-Yin734/notice-radar-site@main/dashboard-data.json",
 )
 
 val VERSION_URLS = DATA_URLS.map { it.substringBefore("dashboard-data.json") + "version.json" }
@@ -92,6 +94,13 @@ internal fun bust(url: String, slotMinutes: Int = 5): String {
     return "$url${sep}v=$slot"
 }
 
+/** 公开产物仓库：网页版、通知数据、APK 都落在这里，App 的数据源就是它 */
+const val SITE_SLUG = "notice-radar-site"
+
+/** 站点的公开根地址 */
+const val SITE_BASE = "https://yang-yin734.github.io/$SITE_SLUG"
+
+/** 源码仓库（2026-11-03 起为私有，只用于拼需要登录才能打开的链接） */
 const val REPO_SLUG = "Yang-Yin734/notice-radar"
 
 // ---------------------------------------------------------------- 学校目录（选校功能）
@@ -204,7 +213,9 @@ fun searchSchools(list: List<SchoolInfo>, query: String, limit: Int = 40): List<
 fun requestIssueUrl(schoolName: String): String {
     val title = java.net.URLEncoder.encode("[adapter] $schoolName", "UTF-8")
     val school = java.net.URLEncoder.encode(schoolName, "UTF-8")
-    return "https://github.com/$REPO_SLUG/issues/new?template=adapter-request.yml&title=$title&school=$school"
+    // 源码仓库已转私有，匿名用户打不开它的 issues —— 改到公开的站点仓库，
+    // 谁都能提（工单仍由我这边看），链接不会因为仓库私有而变成死链。
+    return "https://github.com/$SITE_SLUG/issues/new?title=$title&body=$school"
 }
 
 /** 解析某校的数据文件，返回 (条目数, 学院名列表) —— 切换后用来确认真拿到了数据 */
@@ -525,7 +536,14 @@ class Store(private val ctx: Context) {
         get() = prefs.getString("dismissedUpdateVersion", "") ?: ""
         set(value) = prefs.edit().putString("dismissedUpdateVersion", value).apply()
 
-    fun apkUrl(): String = "https://github.com/$REPO_SLUG/releases/download/android-latest/notice-radar.apk"
+    /**
+     * 下载地址。
+     *
+     * 不能再指向 `releases/download/android-latest/...` —— 源码仓库私有后，
+     * Release 附件要登录才能下，App 里点「下载」会拿到 401。
+     * 站点仓库根目录放的就是同一份 APK，匿名可下。
+     */
+    fun apkUrl(): String = "$SITE_BASE/notice-radar.apk"
 
     // ---------- 已读 / 收藏 ----------
     fun readIds(): MutableSet<String> = HashSet(prefs.getStringSet("read", emptySet()) ?: emptySet())

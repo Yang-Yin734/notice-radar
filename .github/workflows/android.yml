@@ -190,6 +190,38 @@ jobs:
           echo "::error::多次重试仍无法上传 APK"
           exit 1
 
+      - name: 同步 APK 到公开站点仓库
+        # 仓库已转私有，Release 附件要登录才能下载，App 内「检查更新→下载」会拿到 401。
+        # 所以同一份 APK 再推到公开的 notice-radar-site，应用从站点目录下载。
+        # 这步失败不影响发版，只 warning。
+        continue-on-error: true
+        env:
+          SITE_DEPLOY_KEY: ${{ secrets.SITE_DEPLOY_KEY }}
+        run: |
+          if [ -z "$SITE_DEPLOY_KEY" ]; then
+            echo "没有 SITE_DEPLOY_KEY，跳过站点 APK 同步"
+            exit 0
+          fi
+          mkdir -p ~/.ssh
+          printf '%s\n' "$SITE_DEPLOY_KEY" > ~/.ssh/site_key
+          chmod 600 ~/.ssh/site_key
+          ssh-keyscan -t ed25519 github.com >> ~/.ssh/known_hosts 2>/dev/null
+          export GIT_SSH_COMMAND="ssh -i ~/.ssh/site_key -o StrictHostKeyChecking=no"
+          tmp=$(mktemp -d)/site
+          git clone --depth 1 git@github.com:Yang-Yin734/notice-radar-site.git "$tmp" \
+            || { echo "::warning::克隆站点仓库失败，跳过"; exit 0; }
+          cp notice-radar.apk "$tmp"/notice-radar.apk
+          cd "$tmp"
+          git add notice-radar.apk
+          if git diff --cached --quiet; then
+            echo "APK 与站点上的一致，跳过"
+            exit 0
+          fi
+          git -c user.name='notice-radar-bot' -c user.email='notice-radar-bot@users.noreply.github.com' \
+            commit -q -m "chore(site): 更新 APK $(date -u +%Y-%m-%dT%H:%M:%SZ)"
+          git push -q origin main
+          echo "✓ APK 已同步到站点：https://yang-yin734.github.io/notice-radar-site/notice-radar.apk"
+
       - name: 读版本号
         id: ver
         run: |

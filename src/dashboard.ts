@@ -43,9 +43,9 @@ export function renderDashboard(history: History, options: DashboardOptions = {}
     title = '校园通知雷达',
     maxItems = 800,
     generatedAt = new Date().toISOString(),
-    repoUrl = 'https://github.com/Yang-Yin734/notice-radar',
+    repoUrl = 'https://github.com/Yang-Yin734/notice-radar-site',
     dataPath = 'dashboard-data.json',
-    apkUrl = 'https://github.com/Yang-Yin734/notice-radar/releases/download/android-latest/notice-radar.apk',
+    apkUrl = 'https://yang-yin734.github.io/notice-radar-site/notice-radar.apk',
     version = '0.0.0',
     versionFile = 'version.json',
     dataUrls = [
@@ -53,7 +53,7 @@ export function renderDashboard(history: History, options: DashboardOptions = {}
       'https://cdn.jsdelivr.net/gh/Yang-Yin734/notice-radar@main/docs/dashboard-data.json',
       'https://cdn.statically.io/gh/Yang-Yin734/notice-radar/main/docs/dashboard-data.json',
       'https://raw.githack.com/Yang-Yin734/notice-radar/main/docs/dashboard-data.json',
-      'https://yang-yin734.github.io/notice-radar/dashboard-data.json',
+      'https://yang-yin734.github.io/notice-radar-site/dashboard-data.json',
     ],
   } = options;
 
@@ -948,7 +948,7 @@ export function renderDashboard(history: History, options: DashboardOptions = {}
     renderUnitChips(null);
     var el = document.getElementById('school-note');
     if (!el) return;
-    var url = 'https://github.com/Yang-Yin734/notice-radar/issues/new?template=adapter-request.yml' +
+    var url = 'https://github.com/Yang-Yin734/notice-radar-site/issues/new?template=adapter-request.yml' +
       '&title=' + encodeURIComponent('[adapter] ' + s.name) + '&school=' + encodeURIComponent(s.name);
     el.innerHTML =
       esc('「' + s.name + '」还没有接入：需要有该校栏目的选择器配置才能抓取。') +
