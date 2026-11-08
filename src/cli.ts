@@ -911,6 +911,9 @@ async function cmdRun(flags: Flags): Promise<number> {
     }
   }
 
+  // 健康快照也记录连续成功；保留原有滚动统计的记账口径。
+  if (!flags.dry && results.some((r) => !r.skipped)) saveRuns(runsRecord.state, runsFile);
+
   const okCount = results.filter((r) => r.ok).length;
   const reportDir = process.env.NOTICE_RADAR_REPORT_DIR;
   if (reportDir) {

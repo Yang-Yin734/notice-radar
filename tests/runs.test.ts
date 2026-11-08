@@ -175,3 +175,18 @@ test('runs：没有记录的源返回空串，坏文件不影响程序', () => {
   assert.deepEqual(loadRuns(file).sources.jwc, ['ok']);
   fs.rmSync(path.dirname(file), { recursive: true, force: true });
 });
+
+test('栏目健康记录连续成功、保留最近成功时间，并区分失败和跳过', () => {
+  const opts = (minutes: number) => ({ at: at(minutes), prefix: 'zzu:' });
+  let state = recordRun([result({})], emptyRuns(), opts(0)).state;
+  state = recordRun([result({})], state, opts(1)).state;
+  assert.deepEqual(state.sources['zzu:jwc'], ['ok']);
+  assert.equal(state.checks?.['zzu:jwc'].lastSuccessAt, at(1));
+  state = recordRun([failed()], state, opts(2)).state;
+  assert.equal(state.checks?.['zzu:jwc'].outcome, 'network');
+  assert.equal(state.checks?.['zzu:jwc'].lastSuccessAt, at(1));
+  state = recordRun([result({ skipped: true })], state, opts(3)).state;
+  assert.equal(state.checks?.['zzu:jwc'].checkedAt, at(2));
+  state = recordRun([result({ items: [] })], state, opts(4)).state;
+  assert.equal(state.checks?.['zzu:jwc'].outcome, 'empty');
+});

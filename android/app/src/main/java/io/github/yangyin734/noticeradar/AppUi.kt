@@ -1437,7 +1437,7 @@ private fun SchoolPickerCard(
                         color = AppColors.muted,
                     )
                 }
-                ActionButton(if (open) "收起" else "选择") {
+                ActionButton(if (open) "收起" else "展开选择") {
                     open = !open
                     if (open) onNeedIndex()
                 }
@@ -1445,6 +1445,55 @@ private fun SchoolPickerCard(
 
             if (open) {
                 Spacer(Modifier.height(Space.m))
+                val ready = pending
+                if (ready != null && ready.active) {
+                    Spacer(Modifier.height(Space.m))
+                    ActionButton("确认切换到「${ready.name}」", primary = true) { asking = true }
+                }
+                viewing?.let { s ->
+                    if (s.units.isNotEmpty()) {
+                        Spacer(Modifier.height(Space.m))
+                        Text(
+                            "${s.name} · 学院 / 栏目",
+                            style = Type.label.copy(fontWeight = FontWeight.SemiBold),
+                            color = AppColors.ink,
+                        )
+                        Spacer(Modifier.height(2.dp))
+                        Text("默认全不选，勾选你关心的（可多选）", style = Type.micro, color = AppColors.muted)
+                        Spacer(Modifier.height(8.dp))
+                        unitRows(s.units).forEach { row ->
+                            Row(
+                                modifier = Modifier
+                                    .fillMaxWidth()
+                                    .padding(bottom = 6.dp),
+                            ) {
+                                row.forEach { u ->
+                                    FilterChip(
+                                        text = if (u.count > 0) "${u.name} ${u.count}" else u.name,
+                                        active = u.name in units,
+                                        onClick = {
+                                            onUnitsChange(if (u.name in units) units - u.name else units + u.name)
+                                        },
+                                    )
+                                    Spacer(Modifier.width(6.dp))
+                                }
+                            }
+                        }
+                        Row(verticalAlignment = Alignment.CenterVertically) {
+                            TextLink("全选") { onUnitsChange(s.units.map { it.name }.toSet()) }
+                            Spacer(Modifier.width(Space.m))
+                            TextLink("全不选") { onUnitsChange(emptySet()) }
+                        }
+                    } else if (s.active) {
+                        Spacer(Modifier.height(8.dp))
+                        Text(
+                            "这所学校没有学院/栏目数据，选中后直接显示该校全部通知。",
+                            style = Type.micro,
+                            color = AppColors.muted,
+                        )
+                    }
+                }
+
                 OutlinedTextField(
                     value = query,
                     onValueChange = { query = it },
@@ -1501,50 +1550,6 @@ private fun SchoolPickerCard(
                     }
                 }
 
-                viewing?.let { s ->
-                    if (s.units.isNotEmpty()) {
-                        Spacer(Modifier.height(Space.m))
-                        Text(
-                            "${s.name} · 学院 / 栏目",
-                            style = Type.label.copy(fontWeight = FontWeight.SemiBold),
-                            color = AppColors.ink,
-                        )
-                        Spacer(Modifier.height(2.dp))
-                        Text("默认全不选，勾选你关心的（可多选）", style = Type.micro, color = AppColors.muted)
-                        Spacer(Modifier.height(8.dp))
-                        unitRows(s.units).forEach { row ->
-                            Row(
-                                modifier = Modifier
-                                    .fillMaxWidth()
-                                    .padding(bottom = 6.dp),
-                            ) {
-                                row.forEach { u ->
-                                    FilterChip(
-                                        text = if (u.count > 0) "${u.name} ${u.count}" else u.name,
-                                        active = u.name in units,
-                                        onClick = {
-                                            onUnitsChange(if (u.name in units) units - u.name else units + u.name)
-                                        },
-                                    )
-                                    Spacer(Modifier.width(6.dp))
-                                }
-                            }
-                        }
-                        Row(verticalAlignment = Alignment.CenterVertically) {
-                            TextLink("全选") { onUnitsChange(s.units.map { it.name }.toSet()) }
-                            Spacer(Modifier.width(Space.m))
-                            TextLink("全不选") { onUnitsChange(emptySet()) }
-                        }
-                    } else if (s.active) {
-                        Spacer(Modifier.height(8.dp))
-                        Text(
-                            "这所学校没有学院/栏目数据，选中后直接显示该校全部通知。",
-                            style = Type.micro,
-                            color = AppColors.muted,
-                        )
-                    }
-                }
-
                 note?.let {
                     Spacer(Modifier.height(6.dp))
                     Text(it, style = Type.micro, color = AppColors.muted)
@@ -1562,11 +1567,7 @@ private fun SchoolPickerCard(
                     )
                 }
 
-                val ready = pending
-                if (ready != null && ready.active) {
-                    Spacer(Modifier.height(Space.m))
-                    ActionButton("确认切换到「${ready.name}」", primary = true) { asking = true }
-                }
+
             }
         }
     }
