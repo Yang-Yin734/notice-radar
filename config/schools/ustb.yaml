@@ -1,0 +1,16 @@
+school: ustb
+name: 北京科技大学
+sources:
+  - id: jwc-tztg
+    name: 教务处·通知通告
+    url: https://jwc.ustb.edu.cn/tztg/index1.htm
+    adapter: html-list
+    category: 教务
+    collectOnly: true
+    selectors:
+      item: .list02 li
+      title: .title
+      link: a@href
+      date: .time
+    include: [选课, 学籍, 考试, 报名, 推免, 学位, 成绩, 转专业, 竞赛]
+    exclude: [招标, 采购, 招聘]
