@@ -181,21 +181,22 @@ function unitOf(sourceName) {
  * 比如研究生院近期没发通知）就会从选择列表里消失 —— 用户就选不到它了。
  * 所以以配置为准：配置里有这个源，就必须能选。
  */
-function unitsFromConfig(schoolId) {
-  const file = path.join(repo, 'config', 'schools', `${schoolId}.yaml`);
-  if (!fs.existsSync(file)) return [];
-  const cfg = parseYaml(fs.readFileSync(file, 'utf8'));
-  const names = [];
-  for (const s of cfg.sources ?? []) {
-    const unit = unitOf(s.name ?? s.id);
-    if (!names.includes(unit)) names.push(unit);
-  }
-  return names;
+function sourcesFromConfig(schoolId) {
+  const files = [schoolId, ...(schoolId === 'uestc' ? ['uestc-math'] : [])];
+  return files.flatMap(id => {
+    const file = path.join(repo, 'config', 'schools', id + '.yaml');
+    if (!fs.existsSync(file)) return [];
+    return (parseYaml(fs.readFileSync(file, 'utf8')).sources ?? [])
+      .filter(s => s.enabled !== false)
+      .map(s => ({ id: s.id, name: s.name ?? s.id, url: s.url, unit: unitOf(s.name ?? s.id) }));
+  });
 }
 
 function build() {
   if (!fs.existsSync(dataFile)) throw new Error(`找不到 ${dataFile}，先跑 node src/cli.ts dashboard`);
   const data = JSON.parse(fs.readFileSync(dataFile, 'utf8'));
+  const runsFile = path.join(repo, 'data', 'runs.json');
+  const checks = fs.existsSync(runsFile) ? JSON.parse(fs.readFileSync(runsFile, 'utf8')).checks ?? {} : {};
   fs.mkdirSync(outDir, { recursive: true });
 
   // ---- 已接入的学校：按 school 分组，再按学院/栏目分组 ----
@@ -214,7 +215,7 @@ function build() {
     const id = meta.id;
 
     const units = [];
-    for (const name of unitsFromConfig(id)) units.push({ id: name, name, sources: [], count: 0 });
+    for (const name of new Set(sourcesFromConfig(id).map(s => s.unit))) units.push({ id: name, name, sources: [], count: 0 });
     for (const item of items) {
       const unitName = unitOf(item.sourceName);
       let unit = units.find((u) => u.name === unitName);
@@ -252,6 +253,8 @@ function build() {
           total: items.length,
           bySource,
           units,
+          sourceCatalog: sourcesFromConfig(id),
+          sourceChecks: Object.fromEntries(Object.entries(checks).filter(([key]) => key.startsWith(id + ":")).map(([key, value]) => [key.slice(id.length + 1), value])),
           items: items.map((it) => ({ ...it, unit: unitOf(it.sourceName) })),
         },
         null,

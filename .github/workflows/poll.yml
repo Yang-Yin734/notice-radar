@@ -24,6 +24,8 @@ on:
     branches: [main]
     paths:
       - 'config/**'
+      - 'src/dashboard.ts'
+      - 'tools/build-schools.mjs'
       - '.github/workflows/poll.yml'
   workflow_dispatch:
 
