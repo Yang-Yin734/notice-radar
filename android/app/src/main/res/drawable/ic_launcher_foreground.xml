@@ -3,10 +3,13 @@
   自适应图标前景层：雷达。
   背景由 drawable/ic_launcher_background.xml 提供（深蓝对角渐变 #2B3A55 → #16202F）。
 
-  几何与 tools/make-icon.py 完全一致（108×108 设计网格，1 单位 = 108dp 的 1/108）：
-    圆心 (54, 57.375)、三环半径 35.4375 / 24.8906 / 14.34375、环宽 2.109、
-    扇形从 -90° 扫到 -30.256°、圆心点 r=2.742、红点 r=4.219 带一圈 r=7.172 的光晕。
-  PNG 用的是真渐变 + 真抗锯齿，矢量这两项只能用纯色近似，但形状必须对得上。
+  几何与 tools/make-icon.py 完全一致（108×108 设计网格）：
+    圆心 (54, 54) —— 正对画布中心，不是原 SVG 的 57.375（那个偏下 3.375 单位，
+    缩成桌面图标后肉眼就是"额头高、下巴短"）；
+    三环半径 37.918 / 26.633 / 15.348、环宽 2.257（等于原图的 R×1.07，即 ZOOM）；
+    扇形从 -90° 扫到 -30.256°、圆心点 r=2.934、红点 r=4.514 带一圈 r=7.674 的光晕，
+    红点位置 (76.80, 36.85)。
+  PNG 用的是真渐变 + 真抗锯齿，矢量这两项只能用纯色近似，但形状与坐标必须对得上。
 
   为什么是雷达：这 App 干的事就是"一直扫，扫到就亮一个点"。
   为什么 PNG 与矢量同参：两条渲染路径只要差一个数字，用户在不同启动器下会看到两个图标。
@@ -20,42 +23,42 @@
     <!-- 三道同心圆环 -->
     <path
         android:strokeColor="#4DABF7"
-        android:strokeWidth="2.109"
+        android:strokeWidth="2.257"
         android:strokeAlpha="0.55"
         android:fillColor="@android:color/transparent"
-        android:pathData="M54,21.9375 A35.4375,35.4375 0 1 1 54,93.8125 A35.4375,35.4375 0 1 1 54,21.9375 Z" />
+        android:pathData="M54,16.082 A37.918,37.918 0 1 1 54,91.918 A37.918,37.918 0 1 1 54,16.082 Z" />
     <path
         android:strokeColor="#4DABF7"
-        android:strokeWidth="2.109"
+        android:strokeWidth="2.257"
         android:strokeAlpha="0.55"
         android:fillColor="@android:color/transparent"
-        android:pathData="M54,32.4844 A24.8906,24.8906 0 1 1 54,82.2656 A24.8906,24.8906 0 1 1 54,32.4844 Z" />
+        android:pathData="M54,27.367 A26.633,26.633 0 1 1 54,80.633 A26.633,26.633 0 1 1 54,27.367 Z" />
     <path
         android:strokeColor="#4DABF7"
-        android:strokeWidth="2.109"
+        android:strokeWidth="2.257"
         android:strokeAlpha="0.55"
         android:fillColor="@android:color/transparent"
-        android:pathData="M54,43.0313 A14.3438,14.3438 0 1 1 54,71.7188 A14.3438,14.3438 0 1 1 54,43.0313 Z" />
+        android:pathData="M54,38.652 A15.348,15.348 0 1 1 54,69.348 A15.348,15.348 0 1 1 54,38.652 Z" />
 
     <!-- 扫描扇形：圆心 → 正上方 → 弧到 1 点钟方向，填充取渐变亮端 -->
     <path
         android:fillColor="#74C0FC"
         android:fillAlpha="0.38"
-        android:pathData="M54,57.375 L54,21.9375 A35.4375,35.4375 0 0 1 84.375,39.656 Z" />
+        android:pathData="M54,54 L54,16.082 A37.918,37.918 0 0 1 86.75,34.90 Z" />
 
     <!-- 圆心 -->
     <path
         android:fillColor="#E9ECEF"
-        android:pathData="M54,54.633 A2.742,2.742 0 1 1 54,60.117 A2.742,2.742 0 1 1 54,54.633 Z" />
+        android:pathData="M54,51.066 A2.934,2.934 0 1 1 54,56.934 A2.934,2.934 0 1 1 54,51.066 Z" />
 
     <!-- 红点光晕（先画，压在最下层） -->
     <path
         android:fillColor="#FF6B6B"
         android:fillAlpha="0.28"
-        android:pathData="M75.305,34.172 A7.172,7.172 0 1 1 75.305,48.516 A7.172,7.172 0 1 1 75.305,34.172 Z" />
+        android:pathData="M76.80,29.176 A7.674,7.674 0 1 1 76.80,44.524 A7.674,7.674 0 1 1 76.80,29.176 Z" />
 
     <!-- 红点：扫到的那个通知 -->
     <path
         android:fillColor="#FF6B6B"
-        android:pathData="M75.305,37.125 A4.219,4.219 0 1 1 75.305,45.563 A4.219,4.219 0 1 1 75.305,37.125 Z" />
+        android:pathData="M76.80,32.336 A4.514,4.514 0 1 1 76.80,41.364 A4.514,4.514 0 1 1 76.80,32.336 Z" />
 </vector>

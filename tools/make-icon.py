@@ -30,13 +30,23 @@ N = BASE * SS                   # 432
 SCALE = BASE / 512.0            # 512 SVG 坐标 -> 108 网格
 
 # ---- 几何（原 SVG 的 512 网格参数）----
-CX, CY = 256.0, 272.0
+# 画布中心：512 网格的对角交点是 (256, 256)。
+# 原 icon-source.html 的雷达圆心在 (256, 272)，比画布中心低 16 —— 在网页大图上不明显，
+# 缩成手机桌面图标后就是"上边留白 21、下边留白 15"，肉眼一眼看出偏下。
+# 所以这里把圆心对到画布中心，DOT_Y 同步减 16，保持红点相对雷达的位置不变。
+CENTER = 256.0
+CX, CY = CENTER, CENTER
 R_OUT, R_MID, R_IN = 168.0, 118.0, 68.0
 STROKE = 10.0
 CORNER = 112.0
-DOT_X, DOT_Y, DOT_R = 357.0, 196.0, 20.0
+DOT_X, DOT_Y, DOT_R = 357.0, 180.0, 20.0
 HALO_R = 34.0
 CORE_R = 13.0
+
+# 雷达相对底色放大。底色（圆角矩形渐变）不动，只放大雷达本身：
+# 自适应图标的前景会被系统按 72/108 裁切，若雷达只占安全区 66，四周就空一大圈，
+# 看起来"比原版小"。放大到外环顶住裁切边，视觉上才和满幅的原版一致。
+ZOOM = 1.07
 # 扇形：从圆心到 (256,104)，弧扫到 (400,188) —— 约 59.7°
 SWEEP_FROM = -90.0
 SWEEP_TO = -30.256
@@ -105,6 +115,10 @@ def draw_icon(scale=1.0, rounded=True):
     xs = c + (xs - c) / scale
     ys = c + (ys - c) / scale
 
+    # 雷达专用坐标系：围绕画布中心放大 ZOOM 倍，底色不受影响
+    xs2 = CENTER + (xs - CENTER) / ZOOM
+    ys2 = CENTER + (ys - CENTER) / ZOOM
+
     rgb = np.zeros((n, n, 3), np.float32)
     alpha = np.zeros((n, n), np.float32)
 
@@ -127,14 +141,14 @@ def draw_icon(scale=1.0, rounded=True):
         alpha[:] = 1.0
 
     # ---- 2) 三环 ----
-    dist = np.sqrt((xs - CX) ** 2 + (ys - CY) ** 2)
+    dist = np.sqrt((xs2 - CX) ** 2 + (ys2 - CY) ** 2)
     ring = np.zeros_like(dist)
     for r in (R_OUT, R_MID, R_IN):
         ring = np.maximum(ring, (np.abs(dist - r) <= STROKE / 2.0).astype(np.float32))
     over(RING, ring * RING_ALPHA)
 
     # ---- 3) 扇形波束（对角渐变，越往外越淡）----
-    ang = np.degrees(np.arctan2(ys - CY, xs - CX))
+    ang = np.degrees(np.arctan2(ys2 - CY, xs2 - CX))
     in_wedge = (ang >= SWEEP_FROM) & (ang <= SWEEP_TO) & (dist <= R_OUT)
     sweep_t = np.clip((xs + ys) / 1024.0, 0.0, 1.0)
     sweep_a = in_wedge.astype(np.float32) * (1.0 - sweep_t) * SWEEP_ALPHA
@@ -148,7 +162,7 @@ def draw_icon(scale=1.0, rounded=True):
     over(CORE, (dist <= CORE_R).astype(np.float32))
 
     # ---- 5) 红点 + 光晕 ----
-    ddot = np.sqrt((xs - DOT_X) ** 2 + (ys - DOT_Y) ** 2)
+    ddot = np.sqrt((xs2 - DOT_X) ** 2 + (ys2 - DOT_Y) ** 2)
     over(DOT, (ddot <= HALO_R).astype(np.float32) * HALO_ALPHA)
     over(DOT, (ddot <= DOT_R).astype(np.float32))
 
@@ -193,11 +207,13 @@ def main():
 
     corner = px[1, 1]
 
-    # 512 坐标 -> 108 网格
+    # 512 坐标 -> 108 网格（雷达放大了 ZOOM 倍：512 坐标 v 落在画布 CENTER+(v-CENTER)*ZOOM）
     def g(x512, y512):
-        return at(x512 * SCALE, y512 * SCALE)
+        return at((CENTER + (x512 - CENTER) * ZOOM) * SCALE,
+                  (CENTER + (y512 - CENTER) * ZOOM) * SCALE)
 
-    ring = g(CX, CY - R_MID)          # 中环正中
+    # 取样点避开正上方：那里被扫描扇形叠了一层，颜色会偏浅蓝而不是环本身的蓝
+    ring = g(CX + R_MID, CY)          # 中环正右方
     core = g(CX, CY)                  # 圆心
     dot = g(DOT_X, DOT_Y)             # 红点
     print(f"check corner={corner} ring={ring} core={core} dot={dot}")
@@ -205,17 +221,23 @@ def main():
     assert corner[3] == 0, f"corner should be transparent, got {corner}"
     assert core[0] > 220 and core[1] > 220 and core[2] > 220, f"core not #E9ECEF: {core}"
     assert dot[0] > 200 and dot[1] < 140 and dot[2] < 140, f"dot not red: {dot}"
-    assert ring[2] > 180 and ring[0] < 140, f"ring not blue: {ring}"
+    # 环形是半透明蓝叠在深蓝底上（#4DABF7 α0.55 over #2B3A55 → 约 (55,112,163)），
+    # 不能要求"纯亮蓝"，只要求明显比底色更亮更蓝
+    assert ring[2] > 130 and ring[2] > ring[0] + 60, f"ring not blue: {ring}"
 
     # ---- 48px 可读性：中环那一圈必须还在（沿水平半径数亮度跃迁）----
     for size in (48, 96):
         small = full.resize((size, size), Image.LANCZOS).convert("RGB")
         p = small.load()
-        cy = int(round(CY * SCALE * size / BASE))
+
+        def to_px(v512):
+            gx = CENTER + (v512 - CENTER) * ZOOM
+            return int(round(gx * SCALE * size / BASE))
+
+        cy = to_px(CY)
         row = [p[x, cy] for x in range(size)]
         # 环的位置：R_MID 半径处应比两侧更蓝更亮
-        xr = int(round((CX + R_MID) * SCALE * size / BASE))
-        xr = min(max(xr, 1), size - 2)
+        xr = min(max(to_px(CX + R_MID), 1), size - 2)
         lum = lambda c: 0.299 * c[0] + 0.587 * c[1] + 0.114 * c[2]
         peak = lum(row[xr])
         side = (lum(row[max(xr - 3, 0)]) + lum(row[min(xr + 3, size - 1)])) / 2
