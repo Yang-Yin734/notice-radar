@@ -1,0 +1,16 @@
+school: ynu
+name: 云南大学
+sources:
+  - id: jwc-tzgg
+    name: 教务·通知公告
+    url: https://jwc.ynu.edu.cn/
+    adapter: html-list
+    category: 教务
+    collectOnly: true
+    selectors:
+      item: '.index-row3 .c2 .text-list li'
+      title: a@title
+      link: a@href
+      date: 'span.date'
+    include: [毕业, 学籍, 教学, 选课, 退课, 考试, 报名, 推免, 成绩, 学位, 辅修]
+    exclude: [招聘, 招标, 采购]
