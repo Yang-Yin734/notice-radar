@@ -1,0 +1,15 @@
+school: jnu
+name: 暨南大学
+sources:
+  - id: notice-list
+    name: 官网·学校公告
+    url: https://www.jnu.edu.cn/xxgg/list.htm
+    adapter: html-list
+    collectOnly: true
+    selectors:
+      item: 'li:has(> p > a[href$="/page.htm"]):has(> p > span)'
+      title: a@title
+      link: a@href
+      date: p > span
+    include: [公告, 报名, 考试, 教学, 学籍, 毕业, 学位, 讲座, 竞赛]
+    exclude: [招聘, 招标, 采购, 处分, 退学, 名单]
