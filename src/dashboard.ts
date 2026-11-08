@@ -376,7 +376,6 @@ export function renderDashboard(history: History, options: DashboardOptions = {}
       <div id="school-picker" hidden>
         <input id="school-search" placeholder="搜索学校：校名 / 省份 / 城市（如 成都、电子科技）" autocomplete="off">
         <div id="school-count" class="hint" style="margin:6px 0 2px"></div>
-        <div id="school-list"></div>
         <div id="unit-box" hidden>
           <div class="row">
             <div class="row-main"><b id="unit-title">学院 / 栏目</b><span>默认全不选，勾选你关心的（可多选）</span></div>
@@ -385,6 +384,7 @@ export function renderDashboard(history: History, options: DashboardOptions = {}
           </div>
           <div id="unit-list"></div>
         </div>
+        <div id="school-list"></div>
         <p id="school-note" class="hint"></p>
       </div>
     </div>
@@ -534,27 +534,29 @@ export function renderDashboard(history: History, options: DashboardOptions = {}
       .sort(function (a, b) { return daysLeftOf(a) - daysLeftOf(b); });
   }
 
-  var schoolChecks = {};
+  var schoolChecks = {}, schoolCatalog = [];
   function renderSourceHealth() {
     var box = document.getElementById('source-health');
-    box.hidden = state.school !== 'zzu';
+    box.hidden = !state.school;
     if (box.hidden) return;
-    var sources = {
-      'jwc-tzgg':['教务部通知','https://www5.zzu.edu.cn/jwc/index/tzgg.htm'],
-      'jwc-xwkd':['教务部新闻','https://www5.zzu.edu.cn/jwc/index/xwkd.htm'],
-      'gs-gg':['研究生院公告','https://gs.zzu.edu.cn/index/yjsygg.htm'],
-      'gs-xw':['研究生院新闻','https://gs.zzu.edu.cn/index/yjsyxw.htm'],
-      'rsc-tzgg':['人事部通知','https://www5.zzu.edu.cn/rsc/xwgg1/tzgg.htm'],
-      'news':['郑大新闻网','https://news.zzu.edu.cn/']
-    };
+    var sources = new Map();
+    BOOT.bySource.forEach(function(s) { sources.set(s.sourceId, [s.sourceName, '']); });
+    schoolCatalog.forEach(function(s) { sources.set(s.id, [s.name, s.url]); });
+    Object.keys(schoolChecks).forEach(function(id) {
+      var known = sources.get(id);
+      sources.set(id, [schoolChecks[id].name || (known && known[0]) || id, known ? known[1] : '']);
+    });
     var labels = {ok:'解析成功',network:'连接失败或超时',http:'HTTP 请求失败',empty:'页面返回但无解析结果',error:'抓取异常'};
     function time(v) { return v ? esc(new Date(v).toLocaleString('zh-CN',{timeZone:'Asia/Shanghai'})) : '暂无记录'; }
-    box.innerHTML = '<summary>郑州大学 · 栏目抓取状态</summary><p>时间为北京时间。抓取异常时仍可查看已有归档，也可到官网核对。</p>' +
-      Object.keys(sources).map(function(id) {
-        var c = schoolChecks[id], s = sources[id];
+    box.innerHTML = '<summary>栏目抓取状态</summary><p>时间为北京时间。抓取异常时仍可查看已有归档，也可到官网核对。</p>' +
+      (Object.keys(schoolChecks).length ? '' : '<p>该校还没有逐次检查记录，抓取后会显示。</p>') +
+      Array.from(sources.keys()).map(function(id) {
+        var c = schoolChecks[id], s = sources.get(id);
         var detail = c ? esc(labels[c.outcome] || '未知') + (c.status ? ' · HTTP ' + esc(c.status) : '') +
           ' · 解析 ' + esc(c.items) + ' 条 · 检查于 ' + time(c.checkedAt) + ' · 上次成功 ' + time(c.lastSuccessAt) : '暂无逐次检查记录';
-        return '<p><a href="' + s[1] + '" target="_blank" rel="noreferrer">' + s[0] + '原栏目</a> · ' + detail + '</p>';
+        var name = esc(s[0]);
+        var link = /^https?:[/][/]/i.test(s[1]) ? '<a href="' + esc(s[1]) + '" target="_blank" rel="noreferrer">' + name + '原栏目</a>' : name;
+        return '<p>' + link + ' · ' + detail + '</p>';
       }).join('');
   }
   function renderChips() {
@@ -609,7 +611,7 @@ export function renderDashboard(history: History, options: DashboardOptions = {}
           '<a class="title" href="' + esc(it.url) + '" target="_blank" rel="noreferrer" data-open="' + esc(it.id) + '">' +
             (it.tag ? '<span class="tag" style="--c:' + tagColor(it.tag) + '">' + esc(it.tag) + '</span>' : '') + esc(it.title) + '</a>' +
           (it.url === 'https://www5.zzu.edu.cn/jwc/info/1125/5413.htm' ?
-            '<details class="card"><summary>办事卡 · 微专业报名（已结束）</summary>' +
+            '<details class="card"><summary>办事卡 · 已人工核对 · 2026-10-20 郑大微专业报名案例（已结束）</summary>' +
             '<p>资格：全日制在校且已注册的本科生；原则上主修与微专业不属同一专业，另须满足招生简章。</p>' +
             '<p>时间：2026 年 10 月 20–31 日。每人限报一个微专业。</p>' +
             '<p>入口：校园网主页 → 本科教育教学服务平台 → 微专业申请。请自行登录官网办理。</p>' +
@@ -1011,6 +1013,7 @@ export function renderDashboard(history: History, options: DashboardOptions = {}
       state.source = 'all';
       state.school = id;
       schoolChecks = data.sourceChecks || {};
+      schoolCatalog = Array.isArray(data.sourceCatalog) ? data.sourceCatalog : [];
       state.pendingSchool = null;
       lsWrite(KEY_SCHOOL, [id]);
       // 渠道 chips 要跟着新数据重建（不同学校的源完全不同）
@@ -1044,9 +1047,12 @@ export function renderDashboard(history: History, options: DashboardOptions = {}
     confirmBtn.className = 'iconbtn';
     confirmBtn.textContent = '确认切换';
     confirmBtn.hidden = true;
-    picker.appendChild(confirmBtn);
+    picker.insertBefore(confirmBtn, document.getElementById('unit-box'));
+    function syncPickerLabel() { pick.textContent = picker.hidden ? '展开选择' : '收起'; }
+    syncPickerLabel();
     pick.addEventListener('click', function () {
       picker.hidden = !picker.hidden;
+      syncPickerLabel();
       if (!picker.hidden) ensureIndex();
     });
     search.addEventListener('input', function () { renderSchoolList(search.value); });
@@ -1055,7 +1061,7 @@ export function renderDashboard(history: History, options: DashboardOptions = {}
       if (!s) { note('先在上面选一所学校。'); return; }
       var unitText = state.units.length ? '（' + state.units.join('、') + '）' : '（尚未勾选学院，列表会提示你先勾选）';
       if (!confirm('切换到「' + s.name + '」？\\n\\n将立即刷新为该学校的通知' + unitText)) return;
-      applySchool(s.id).then(function (ok) { if (ok) picker.hidden = true; });
+      applySchool(s.id).then(function (ok) { if (ok) { picker.hidden = true; syncPickerLabel(); } });
     });
     document.getElementById('unit-all').addEventListener('click', function () {
       // 注意：确认切换后 pendingSchool 会被清空，所以这里两个都要看
