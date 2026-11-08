@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  自适应图标背景层：深蓝对角渐变，左上是 #2B3A55，右下沉到 #16202F。
+  与 tools/make-icon.py 的 BG_A / BG_B 同一组值，也和 docs/icon-source.html 那份原始 SVG 一致。
+
+  为什么不用 values/colors.xml 的纯色：原来那版是单色墨黑，雷达盘需要一点纵深，
+  纯色会让圆环浮在一个平面上，看起来像 PPT 配图。渐变比它便宜，也更像仪表盘。
+-->
+<shape xmlns:android="http://schemas.android.com/apk/res/android"
+    android:shape="rectangle">
+    <gradient
+        android:type="linear"
+        android:angle="315"
+        android:startColor="#2B3A55"
+        android:endColor="#16202F" />
+</shape>

@@ -2,47 +2,56 @@
 
 设计说明
 --------
-深墨黑底上贴着一张米白的通知单：左侧不留竖边，右上折一个角，纸上是三行
-粗细递减的墨线，右下压一枚朱红实心小印。纸的右下露出一圈侧面 —— 那点"厚度"
-是它看起来像实物而不是色块的全部原因。
+雷达图：深蓝底上一组同心圆环，一道从圆心扫出去的扇形波束，波束末端一个红点。
+红点是"扫到了新通知"。
 
-配色取自 App 深色模式的暖黑（#151311 / #231F1B 一族），不是冷灰蓝：
-底 #1C1917、纸 #FBFAF7、印 #BE4234、折角背面 #E2D8C6。
+这份几何严格移植自项目最初那版 `docs/icon-source.html`（512×512 SVG），
+2026-11 换回它：比起"通知单"，雷达更能说明这个 App 在干什么 —— 一直在扫，
+扫到就亮一个点。
 
-为什么是这套：见 docs/icon-design.md。三条硬约束 ——
-  · 元素之间的间隙必须够（Helena Zhang《7 Principles of Icon Design》）
-  · 任何方案要在 48dp 下看，不许只看 512px 就下结论
-  · 用"厚度/受光"这些结构性事实造层次，别靠往上堆细节
-
-为什么用 PIL 超采样而不是直接画：斜线（折角）与圆角在小尺寸下必须抗锯齿，
-4 倍超采样再 LANCZOS 缩下来，边缘比任何 drawable 都干净，且不依赖任何运行时。
+为什么用 numpy 逐像素算而不是拿 Pillow 画圆画弧：
+  · 三环的 55% 透明度、扇形的对角渐变，Pillow 的 draw 做不出来
+  · 逐像素 + 4 倍超采样，边缘比任何 drawable 都干净，且不依赖运行时
+  · 参数全部来自原 SVG，改一个数字就等于改了设计，可复现
 
 用法：
     python tools/make-icon.py
 """
-from PIL import Image, ImageDraw, ImageFilter
 import os
 import sys
 
-# ---- 深色主题（与 Android 深色模式同一族暖黑）----
-BG = (28, 25, 23, 255)          # #1C1917 墨黑
-BG_DEEP = (18, 16, 14, 255)     # #12100E 四角
-PAPER = (251, 250, 247, 255)    # #FBFAF7
-FOLD = (226, 216, 198, 255)     # #E2D8C6 折角背面
-FOLD_EDGE = (176, 163, 142, 255)  # #B0A38E 折线
-THICK = (196, 184, 164, 255)    # #C4B8A4 纸的侧面
-RED_INK = (190, 66, 52, 255)    # #BE4234 朱印
-INK = (23, 21, 15, 255)         # #17150F 墨
-HILIGHT = (255, 255, 255, 215)
+import numpy as np
+from PIL import Image
 
-SS = 4                          # 超采样倍数
+# ---- 超采样 ----
+SS = 4
 BASE = 108                      # 设计网格：与 VectorDrawable 的 viewport 一致
-CENTER = BASE / 2
+N = BASE * SS                   # 432
+SCALE = BASE / 512.0            # 512 SVG 坐标 -> 108 网格
 
-# 纸的四边 / 折角 / 三行墨线（x, y, 宽, 高）
-BOX = (24, 21, 84, 87)
-FOLD_SIZE = 13
-LINES = [(32, 44, 46, 6.0), (32, 57, 34, 4.0), (32, 67, 40, 4.0)]
+# ---- 几何（原 SVG 的 512 网格参数）----
+CX, CY = 256.0, 272.0
+R_OUT, R_MID, R_IN = 168.0, 118.0, 68.0
+STROKE = 10.0
+CORNER = 112.0
+DOT_X, DOT_Y, DOT_R = 357.0, 196.0, 20.0
+HALO_R = 34.0
+CORE_R = 13.0
+# 扇形：从圆心到 (256,104)，弧扫到 (400,188) —— 约 59.7°
+SWEEP_FROM = -90.0
+SWEEP_TO = -30.256
+
+# ---- 配色（原 SVG 原值）----
+BG_A = (0x2B, 0x3A, 0x55)       # 左上
+BG_B = (0x16, 0x20, 0x2F)       # 右下
+RING = (0x4D, 0xAB, 0xF7)
+SWEEP_A = (0x74, 0xC0, 0xFC)
+SWEEP_B = (0x1C, 0x7E, 0xD6)
+CORE = (0xE9, 0xEC, 0xEF)
+DOT = (0xFF, 0x6B, 0x6B)
+RING_ALPHA = 0.55
+SWEEP_ALPHA = 0.85
+HALO_ALPHA = 0.28
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 RES = os.path.join(ROOT, "android", "app", "src", "main", "res")
@@ -57,125 +66,105 @@ SIZES = {
 }
 
 
-def _radial(n):
-    """径向遮罩：中心 0、四角 255（手算，不用已弃用的 Image.radial_gradient）。"""
-    s = 72
-    small = Image.new("L", (s, s))
-    px = small.load()
-    c = (s - 1) / 2.0
-    for y in range(s):
-        for x in range(s):
-            d = (((x - c) ** 2 + (y - c) ** 2) ** 0.5) / (c * 1.4142)
-            px[x, y] = int(min(1.0, d) ** 2.6 * 255 * 0.5)
-    return small.resize((n, n), Image.BILINEAR)
+def _canvas():
+    """返回 432×432 上每个像素中心的 512 坐标系 (xs, ys)。"""
+    y, x = np.mgrid[0:N, 0:N]
+    xs = ((x + 0.5) / SS / SCALE).astype(np.float32)
+    ys = ((y + 0.5) / SS / SCALE).astype(np.float32)
+    return xs, ys
 
 
-def background(n):
-    """墨黑底 + 极淡径向暗角：中心略亮，四角沉下去。"""
-    base = Image.new("RGBA", (n, n), BG)
-    deep = Image.new("RGBA", (n, n), BG_DEEP)
-    return Image.composite(deep, base, _radial(n))
+def _rounded_mask(xs, ys, radius=CORNER):
+    """512 网格上的圆角矩形遮罩（0..1）。"""
+    r = radius
+    # 到最近圆心的距离：只在四角区域才起作用
+    dx = np.clip(np.maximum(r - xs, xs - (512.0 - r)), 0, None)
+    dy = np.clip(np.maximum(r - ys, ys - (512.0 - r)), 0, None)
+    d = np.sqrt(dx * dx + dy * dy)
+    inside = d <= r
+    # 边缘一像素做线性过渡（超采样后还会再缩，够用）
+    edge = np.clip((r - d) / (512.0 / N), 0.0, 1.0)
+    return np.where(inside, np.clip(edge, 0.0, 1.0), 0.0).astype(np.float32)
 
 
-def poly(scale=1.0, dx=0.0, dy=0.0):
-    x0, y0, x1, y1 = BOX
-    r = 3.0 * scale
-    fold = FOLD_SIZE * scale
-
-    def T(x, y):
-        return (CENTER + (x - CENTER) * scale + dx, CENTER + (y - CENTER) * scale + dy)
-
-    x0, y0 = T(x0, y0)
-    x1, y1 = T(x1, y1)
-    return [
-        (x0 + r, y0), (x1 - fold, y0), (x1, y0 + fold),
-        (x1, y1 - r), (x1 - r, y1), (x0 + r, y1), (x0, y1 - r), (x0, y0 + r),
-    ]
+def _lerp(a, b, t):
+    return a + (b - a) * t
 
 
-def draw_icon(scale_content=1.0):
-    """在 108×108 网格上画一张图（超采样后返回 Image）。
+def draw_icon(scale=1.0, rounded=True):
+    """画一张 432×432 的 RGBA 图。
 
-    scale_content < 1 时把内容整体缩到中心 —— 给 adaptive icon 的 safe zone
-    以及 maskable 用图准备（圆/方裁切都不会切掉内容）。
+    scale < 1 把内容整体缩到中心（maskable 用）；rounded=False 时底色铺满全幅
+    （adaptive icon / maskable 的底不能有透明角）。
     """
-    n = BASE * SS
-    im = background(n)
-    d = ImageDraw.Draw(im)
-    s = scale_content
+    xs, ys = _canvas()
+    n = N
 
-    def S(v):
-        return v * SS
+    # 内容坐标系：围绕网格中心缩放
+    c = 54.0 / SCALE                     # 512 坐标下的网格中心
+    xs = c + (xs - c) / scale
+    ys = c + (ys - c) / scale
 
-    def P(seq):
-        return [(S(x), S(y)) for x, y in seq]
+    rgb = np.zeros((n, n, 3), np.float32)
+    alpha = np.zeros((n, n), np.float32)
 
-    def T(x, y):
-        return (CENTER + (x - CENTER) * s, CENTER + (y - CENTER) * s)
+    def over(color, a):
+        """把一层颜色按 alpha 合成到画布上。"""
+        a = np.clip(a, 0.0, 1.0)
+        for i in range(3):
+            rgb[..., i] = rgb[..., i] * (1 - a) + color[i] * a
+        alpha[:] = alpha * (1 - a) + a
 
-    def rect(x, y, w, h, fill):
-        a, b = T(x, y), T(x + w, y + h)
-        d.rectangle([S(a[0]), S(a[1]), S(b[0]), S(b[1])], fill=fill)
+    # ---- 1) 底：对角线性渐变 #2b3a55 -> #16202f ----
+    t = np.clip((xs + ys) / 1024.0, 0.0, 1.0)[..., None]
+    base_rgb = _lerp(np.array(BG_A, np.float32), np.array(BG_B, np.float32), t)
+    if rounded:
+        mask = _rounded_mask(xs, ys)
+        rgb[:] = base_rgb
+        alpha[:] = mask
+    else:
+        rgb[:] = base_rgb
+        alpha[:] = 1.0
 
-    # ---- 投影：模糊才有"贴上去"的意思，硬投影看着像第二张纸 ----
-    shadow = Image.new("RGBA", (n, n), (0, 0, 0, 0))
-    ImageDraw.Draw(shadow).polygon(P(poly(s, 0.8, 4.4 * s)), fill=(0, 0, 0, 165))
-    im.alpha_composite(shadow.filter(ImageFilter.GaussianBlur(2.4 * SS)))
+    # ---- 2) 三环 ----
+    dist = np.sqrt((xs - CX) ** 2 + (ys - CY) ** 2)
+    ring = np.zeros_like(dist)
+    for r in (R_OUT, R_MID, R_IN):
+        ring = np.maximum(ring, (np.abs(dist - r) <= STROKE / 2.0).astype(np.float32))
+    over(RING, ring * RING_ALPHA)
 
-    # ---- 纸的厚度：右下露一圈侧面，一个几何事实交代"这是实物" ----
-    d.polygon(P(poly(s, 2.6 * s, 2.6 * s)), fill=THICK)
+    # ---- 3) 扇形波束（对角渐变，越往外越淡）----
+    ang = np.degrees(np.arctan2(ys - CY, xs - CX))
+    in_wedge = (ang >= SWEEP_FROM) & (ang <= SWEEP_TO) & (dist <= R_OUT)
+    sweep_t = np.clip((xs + ys) / 1024.0, 0.0, 1.0)
+    sweep_a = in_wedge.astype(np.float32) * (1.0 - sweep_t) * SWEEP_ALPHA
+    sweep_rgb = _lerp(np.array(SWEEP_A, np.float32), np.array(SWEEP_B, np.float32), sweep_t[..., None])
+    # 扇形要一层单独的颜色，这里手动合成
+    for i in range(3):
+        rgb[..., i] = rgb[..., i] * (1 - sweep_a) + sweep_rgb[..., i] * sweep_a
+    alpha[:] = alpha * (1 - sweep_a) + sweep_a
 
-    body = poly(s)
-    d.polygon(P(body), fill=PAPER)
+    # ---- 4) 圆心 ----
+    over(CORE, (dist <= CORE_R).astype(np.float32))
 
-    # 顶部受光边：最省笔墨的材质感
-    x0, y0, x1, y1 = BOX
-    a, b = T(x0 + 3, y0), T(x1 - FOLD_SIZE, y0)
-    d.line([(S(a[0]), S(a[1])), (S(b[0]), S(b[1]))],
-           fill=HILIGHT, width=max(1, int(1.1 * SS * s)))
+    # ---- 5) 红点 + 光晕 ----
+    ddot = np.sqrt((xs - DOT_X) ** 2 + (ys - DOT_Y) ** 2)
+    over(DOT, (ddot <= HALO_R).astype(np.float32) * HALO_ALPHA)
+    over(DOT, (ddot <= DOT_R).astype(np.float32))
 
-    # ---- 折角 ----
-    fold = FOLD_SIZE * s
-    fx, fy = T(x1 - FOLD_SIZE, y0)
-    ex, ey = T(x1, y0 + FOLD_SIZE)
-    bx, by = T(x1 - FOLD_SIZE, y0 + FOLD_SIZE)
-    d.polygon([(S(fx), S(fy)), (S(ex), S(ey)), (S(bx), S(by))], fill=FOLD)
-    d.line([(S(fx), S(fy)), (S(ex), S(ey))],
-           fill=FOLD_EDGE, width=max(1, int(0.9 * SS * s)))
-
-    # ---- 三行墨线：粗细与长短递减，只给"这里有字"的节奏 ----
-    for lx, ly, w, h in LINES:
-        rect(lx, ly, w, h, INK)
-
-    # ---- 朱红实心小印：小尺寸下唯一清楚的重音 ----
-    sx0, sy0 = T(64, 70)
-    sx1, sy1 = T(78, 84)
-    d.rounded_rectangle([S(sx0), S(sy0), S(sx1), S(sy1)],
-                        radius=int(2 * SS * s), fill=RED_INK)
-    for ly in (74.5, 79.0):
-        a, b = T(67.5, ly), T(74.5, ly + 1.6)
-        d.rectangle([S(a[0]), S(a[1]), S(b[0]), S(b[1])], fill=PAPER)
-
-    return im
+    arr = np.dstack([rgb, alpha * 255.0]).clip(0, 255).astype(np.uint8)
+    return Image.fromarray(arr, "RGBA")
 
 
-def save_square(im, size, path, round_ratio=0.0):
-    """缩放保存。round_ratio>0 时把四角削圆。"""
+def save_square(im, size, path):
     out = im.resize((size, size), Image.LANCZOS)
-    if round_ratio > 0:
-        mask = Image.new("L", (size * 4, size * 4), 0)
-        ImageDraw.Draw(mask).rounded_rectangle(
-            [0, 0, size * 4 - 1, size * 4 - 1], radius=int(size * 4 * round_ratio), fill=255,
-        )
-        mask = mask.resize((size, size), Image.LANCZOS)
-        out.putalpha(mask)
     out.save(path, "PNG", optimize=True)
     return out
 
 
 def main():
-    full = draw_icon(1.0)          # 满幅
-    safe = draw_icon(0.72)         # 缩进安全区（maskable 用）
+    full = draw_icon(1.0, rounded=True)        # 传统图标：圆角 + 透明角
+    safe = draw_icon(0.78, rounded=False)      # maskable：满幅底 + 内容进安全区
 
     for folder, size in SIZES.items():
         d = os.path.join(RES, folder)
@@ -197,35 +186,42 @@ def main():
     )
     print("  docs/favicon.ico")
 
-    # ---- 自检：底色是墨黑系、纸在、印是朱红 ----
+    # ---- 自检：环、扇形、圆心、红点、透明角 ----
     px = full.load()
-    corner = px[2 * SS, 2 * SS]
-    paper = px[40 * SS, 40 * SS]
-    seal = px[71 * SS, 77 * SS]
-    print(f"check corner={corner} paper={paper} seal={seal}")
-    lo = (BG_DEEP[0], BG_DEEP[1], BG_DEEP[2])
-    hi = (BG[0], BG[1], BG[2])
-    assert all(lo[i] <= corner[i] <= hi[i] for i in range(3)), f"corner not ink-black: {corner[:3]}"
-    assert paper[:3] == PAPER[:3], f"paper not #FBFAF7: {paper[:3]}"
-    assert seal[:3] == RED_INK[:3], f"seal not #BE4234: {seal[:3]}"
+    def at(gx, gy):
+        return px[int(gx * SS), int(gy * SS)][:3]
 
-    # ---- 48dp 可读性：沿纸内一列数暗块，三段墨线必须都在 ----
+    corner = px[1, 1]
+
+    # 512 坐标 -> 108 网格
+    def g(x512, y512):
+        return at(x512 * SCALE, y512 * SCALE)
+
+    ring = g(CX, CY - R_MID)          # 中环正中
+    core = g(CX, CY)                  # 圆心
+    dot = g(DOT_X, DOT_Y)             # 红点
+    print(f"check corner={corner} ring={ring} core={core} dot={dot}")
+
+    assert corner[3] == 0, f"corner should be transparent, got {corner}"
+    assert core[0] > 220 and core[1] > 220 and core[2] > 220, f"core not #E9ECEF: {core}"
+    assert dot[0] > 200 and dot[1] < 140 and dot[2] < 140, f"dot not red: {dot}"
+    assert ring[2] > 180 and ring[0] < 140, f"ring not blue: {ring}"
+
+    # ---- 48px 可读性：中环那一圈必须还在（沿水平半径数亮度跃迁）----
     for size in (48, 96):
         small = full.resize((size, size), Image.LANCZOS).convert("RGB")
         p = small.load()
-        x = int(round(42 * size / BASE))
-        runs, cur = [], 0
-        for y in range(int(round(34 * size / BASE)), int(round(86 * size / BASE))):
-            r, g, b = p[x, y]
-            if r < 110 and g < 110 and b < 110:
-                cur += 1
-            elif cur:
-                runs.append(cur)
-                cur = 0
-        if cur:
-            runs.append(cur)
-        print(f"  {size}px lines={len(runs)} runs={runs}")
-        assert len(runs) == 3, f"at {size}px only {len(runs)} line(s) left"
+        cy = int(round(CY * SCALE * size / BASE))
+        row = [p[x, cy] for x in range(size)]
+        # 环的位置：R_MID 半径处应比两侧更蓝更亮
+        xr = int(round((CX + R_MID) * SCALE * size / BASE))
+        xr = min(max(xr, 1), size - 2)
+        lum = lambda c: 0.299 * c[0] + 0.587 * c[1] + 0.114 * c[2]
+        peak = lum(row[xr])
+        side = (lum(row[max(xr - 3, 0)]) + lum(row[min(xr + 3, size - 1)])) / 2
+        print(f"  {size}px ring lum peak={peak:.0f} side={side:.0f} delta={peak - side:.0f}")
+        assert peak > side, f"at {size}px the ring is not visible"
+
     print("OK: icon generated")
 
 

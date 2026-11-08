@@ -1,12 +1,15 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!--
-  自适应图标前景层：墨黑底上的一张通知单。
-  背景色由 values/colors.xml 的 ic_launcher_background 提供（#1C1917 墨黑），
-  所以这里只画纸、纸的厚度、折角、三行墨线和那枚朱红小印。
-  几何参数与 tools/make-icon.py 完全一致（108×108 设计网格），PNG 与矢量不会打架。
+  自适应图标前景层：雷达。
+  背景由 drawable/ic_launcher_background.xml 提供（深蓝对角渐变 #2B3A55 → #16202F）。
 
-  为什么只有三行墨线：48dp 下四条会有一条塌成一个像素，连成灰带。
-  为什么不画投影：深底上模糊投影几乎看不见，矢量里做模糊要么失真要么变重。
+  几何与 tools/make-icon.py 完全一致（108×108 设计网格，1 单位 = 108dp 的 1/108）：
+    圆心 (54, 57.375)、三环半径 35.4375 / 24.8906 / 14.34375、环宽 2.109、
+    扇形从 -90° 扫到 -30.256°、圆心点 r=2.742、红点 r=4.219 带一圈 r=7.172 的光晕。
+  PNG 用的是真渐变 + 真抗锯齿，矢量这两项只能用纯色近似，但形状必须对得上。
+
+  为什么是雷达：这 App 干的事就是"一直扫，扫到就亮一个点"。
+  为什么 PNG 与矢量同参：两条渲染路径只要差一个数字，用户在不同启动器下会看到两个图标。
 -->
 <vector xmlns:android="http://schemas.android.com/apk/res/android"
     android:width="108dp"
@@ -14,47 +17,45 @@
     android:viewportWidth="108"
     android:viewportHeight="108">
 
-    <!-- 纸的侧面：右下露出 2.6 单位厚的一圈，是"这是实物不是色块"的全部依据 -->
+    <!-- 三道同心圆环 -->
     <path
-        android:fillColor="#C4B8A4"
-        android:pathData="M29.6,23.6 H73.6 L86.6,36.6 V86.6 A3,3 0 0 1 83.6,89.6 H29.6 A3,3 0 0 1 26.6,86.6 V26.6 A3,3 0 0 1 29.6,23.6 Z" />
+        android:strokeColor="#4DABF7"
+        android:strokeWidth="2.109"
+        android:strokeAlpha="0.55"
+        android:fillColor="@android:color/transparent"
+        android:pathData="M54,21.9375 A35.4375,35.4375 0 1 1 54,93.8125 A35.4375,35.4375 0 1 1 54,21.9375 Z" />
+    <path
+        android:strokeColor="#4DABF7"
+        android:strokeWidth="2.109"
+        android:strokeAlpha="0.55"
+        android:fillColor="@android:color/transparent"
+        android:pathData="M54,32.4844 A24.8906,24.8906 0 1 1 54,82.2656 A24.8906,24.8906 0 1 1 54,32.4844 Z" />
+    <path
+        android:strokeColor="#4DABF7"
+        android:strokeWidth="2.109"
+        android:strokeAlpha="0.55"
+        android:fillColor="@android:color/transparent"
+        android:pathData="M54,43.0313 A14.3438,14.3438 0 1 1 54,71.7188 A14.3438,14.3438 0 1 1 54,43.0313 Z" />
 
-    <!-- 纸：右上切出 13×13 折角，其余三角圆角 -->
+    <!-- 扫描扇形：圆心 → 正上方 → 弧到 1 点钟方向，填充取渐变亮端 -->
     <path
-        android:fillColor="#FBFAF7"
-        android:pathData="M27,21 H71 L84,34 V84 A3,3 0 0 1 81,87 H27 A3,3 0 0 1 24,84 V24 A3,3 0 0 1 27,21 Z" />
+        android:fillColor="#74C0FC"
+        android:fillAlpha="0.38"
+        android:pathData="M54,57.375 L54,21.9375 A35.4375,35.4375 0 0 1 84.375,39.656 Z" />
 
-    <!-- 顶边受光：一像素的亮线，交代光从上方来 -->
+    <!-- 圆心 -->
     <path
-        android:strokeColor="#FFFFFF"
-        android:strokeWidth="1.1"
-        android:strokeAlpha="0.84"
-        android:pathData="M27,21 L71,21" />
+        android:fillColor="#E9ECEF"
+        android:pathData="M54,54.633 A2.742,2.742 0 1 1 54,60.117 A2.742,2.742 0 1 1 54,54.633 Z" />
 
-    <!-- 折角 -->
+    <!-- 红点光晕（先画，压在最下层） -->
     <path
-        android:fillColor="#E2D8C6"
-        android:pathData="M71,21 L84,34 L71,34 Z" />
+        android:fillColor="#FF6B6B"
+        android:fillAlpha="0.28"
+        android:pathData="M75.305,34.172 A7.172,7.172 0 1 1 75.305,48.516 A7.172,7.172 0 1 1 75.305,34.172 Z" />
 
-    <!-- 墨线：标题粗，正文渐短，只给"这里有字"的节奏 -->
+    <!-- 红点：扫到的那个通知 -->
     <path
-        android:fillColor="#17150F"
-        android:pathData="M32,44 h46 v6 h-46 z" />
-    <path
-        android:fillColor="#17150F"
-        android:pathData="M32,57 h34 v4 h-34 z" />
-    <path
-        android:fillColor="#17150F"
-        android:pathData="M32,67 h40 v4 h-40 z" />
-
-    <!-- 朱红小印：小尺寸下唯一清楚的重音 -->
-    <path
-        android:fillColor="#BE4234"
-        android:pathData="M66,70 h10 a2,2 0 0 1 2,2 v10 a2,2 0 0 1 -2,2 h-10 a2,2 0 0 1 -2,-2 v-10 a2,2 0 0 1 2,-2 z" />
-    <path
-        android:fillColor="#FBFAF7"
-        android:pathData="M67.5,74.5 h7 v1.6 h-7 z" />
-    <path
-        android:fillColor="#FBFAF7"
-        android:pathData="M67.5,79 h7 v1.6 h-7 z" />
+        android:fillColor="#FF6B6B"
+        android:pathData="M75.305,37.125 A4.219,4.219 0 1 1 75.305,45.563 A4.219,4.219 0 1 1 75.305,37.125 Z" />
 </vector>

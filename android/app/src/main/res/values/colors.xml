@@ -6,8 +6,10 @@
     <color name="appBackground">#FFFBFAF7</color>
     <color name="appSurface">#FFFFFFFF</color>
 
-    <!-- 应用图标底色：墨黑。取自 App 深色模式那一族暖黑（Tokens.kt 的 Night 系），
-         不是冷灰蓝 —— 冷底配米白纸会显脏。前景层 drawable/ic_launcher_foreground.xml
-         只画那张纸、三行墨线和一枚朱红小印。 -->
-    <color name="ic_launcher_background">#FF1C1917</color>
+    <!-- 应用图标底色：深蓝。
+         adaptive icon 实际用的是 drawable/ic_launcher_background.xml 的对角渐变
+         （#2B3A55 → #16202F），这里留的是那个渐变的中点色，给需要单色的场合兜底
+         （通知小图标、某些启动器的占位）。前景层 drawable/ic_launcher_foreground.xml
+         画的是雷达：三环 + 扫描扇形 + 圆心 + 一个红点。 -->
+    <color name="ic_launcher_background">#FF202D42</color>
 </resources>

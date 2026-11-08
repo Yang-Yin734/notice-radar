@@ -1,10 +1,13 @@
 <?xml version="1.0" encoding="utf-8"?>
 <!--
-  自适应图标（Android 8.0+）：朱红底 + 一张通知单。
-  前景与背景分开画，系统按各家启动器的形状裁切（圆形/方形/圆角矩形/水滴），
-  所以内容全部落在中间 66×66 的安全区内，任何形状都不会切到纸。
+  自适应图标（Android 8.0+）：深蓝雷达盘。
+  前景与背景分开画，系统按各家启动器的形状裁切（圆形/方形/圆角矩形/水滴）。
+
+  背景用 drawable/ic_launcher_background.xml 的对角渐变，不再用纯色 —— 雷达盘需要
+  一点纵深。values/colors.xml 里的 ic_launcher_background 保留为渐变的中点色，
+  只给需要单色的地方（通知小图标等）兜底。
 -->
 <adaptive-icon xmlns:android="http://schemas.android.com/apk/res/android">
-    <background android:drawable="@color/ic_launcher_background" />
+    <background android:drawable="@drawable/ic_launcher_background" />
     <foreground android:drawable="@drawable/ic_launcher_foreground" />
 </adaptive-icon>
