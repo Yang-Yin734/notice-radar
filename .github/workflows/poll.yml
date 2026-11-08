@@ -241,11 +241,17 @@ jobs:
           remote="https://x-access-token:${SITE_PUSH_TOKEN}@github.com/Yang-Yin734/notice-radar-site.git"
           tmp=$(mktemp -d)/site
           git clone --depth 1 "$remote" "$tmp"
+          # 站点上的 version.json 由 android-apk 写（APK 真的传上去之后才写），
+          # 这里必须原样保住 —— 否则会出现「清单说 0.16.1、下到的包还是 0.16.0」：
+          # dashboard 一 push、本步就把新版本号推上站点，而 APK 还要再等六分钟才构建完。
+          if [ -f "$tmp/version.json" ]; then cp "$tmp/version.json" /tmp/version.keep; fi
           # 清掉上一轮产物；README/.nojekyll/APK 不是 docs 的产物，留着
           find "$tmp" -mindepth 1 -maxdepth 1 \
             ! -name .git ! -name README.md ! -name .nojekyll ! -name notice-radar.apk \
             -exec rm -rf {} +
           cp -r docs/. "$tmp"/
+          rm -f "$tmp"/version.json
+          if [ -f /tmp/version.keep ]; then mv /tmp/version.keep "$tmp/version.json"; fi
           # CHANGELOG 一起放过去：App 的「查看更新说明」和 Release 正文都指向它，
           # 源码仓库私有后那些 github.com 链接对匿名用户就是死链。
           cp CHANGELOG.md "$tmp"/CHANGELOG.md
