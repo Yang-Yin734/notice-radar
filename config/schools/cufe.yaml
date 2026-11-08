@@ -1,0 +1,16 @@
+school: cufe
+name: 中央财经大学
+sources:
+  - id: jwc-tzgg
+    name: 教务处·通知公告
+    url: https://jwc.cufe.edu.cn/tzgg.htm
+    adapter: html-list
+    category: 教务
+    collectOnly: true
+    selectors:
+      item: .lm_list li
+      title: a
+      link: a@href
+      date: span
+    include: [毕业, 学籍, 教学, 选课, 退课, 考试, 报名, 推免, 成绩, 学位, 辅修]
+    exclude: [招聘, 招标, 采购, 处分, 退学, 名单]

@@ -1,0 +1,15 @@
+school: seu
+name: 东南大学
+sources:
+  - id: notice-list
+    name: 教务处·教务信息
+    url: https://jwc.seu.edu.cn/jwxx/list.htm
+    adapter: html-list
+    collectOnly: true
+    selectors:
+      item: '.news-list-item'
+      title: a
+      link: a@href
+      date: '.news-item-date-ym'
+    include: [毕业, 学籍, 教学, 排课, 选课, 退课, 考试, 报名, 推免, 成绩, 学位, 辅修, 讲坛, 竞赛, 讲座]
+    exclude: [招聘, 招标, 采购, 处分, 退学, 名单]
