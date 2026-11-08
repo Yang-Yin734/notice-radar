@@ -196,6 +196,8 @@ function unitsFromConfig(schoolId) {
 function build() {
   if (!fs.existsSync(dataFile)) throw new Error(`找不到 ${dataFile}，先跑 node src/cli.ts dashboard`);
   const data = JSON.parse(fs.readFileSync(dataFile, 'utf8'));
+  const runsFile = path.join(repo, 'data', 'runs.json');
+  const checks = fs.existsSync(runsFile) ? JSON.parse(fs.readFileSync(runsFile, 'utf8')).checks ?? {} : {};
   fs.mkdirSync(outDir, { recursive: true });
 
   // ---- 已接入的学校：按 school 分组，再按学院/栏目分组 ----
@@ -252,6 +254,7 @@ function build() {
           total: items.length,
           bySource,
           units,
+          sourceChecks: Object.fromEntries(Object.entries(checks).filter(([key]) => key.startsWith(id + ":")).map(([key, value]) => [key.slice(id.length + 1), value])),
           items: items.map((it) => ({ ...it, unit: unitOf(it.sourceName) })),
         },
         null,

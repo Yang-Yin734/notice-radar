@@ -28,6 +28,7 @@ export const DEFAULT_PERIOD_MINUTES = 15;
 export interface RunsState {
   version: number;
   updatedAt: string;
+  checks?: Record<string, { name: string; checkedAt: string; lastSuccessAt: string | null; outcome: 'ok' | 'network' | 'http' | 'empty' | 'error'; status: number | null; items: number }>;
   /**
    * 「学校:源id」→ 最近的抓取结果（旧的在前面，新的在后面）。
    *
@@ -116,11 +117,19 @@ export function recordRun(
 
   const sources: Record<string, ('ok' | 'fail')[]> = { ...state.sources };
   let appended = false;
+  const checks = { ...state.checks };
 
   for (const r of results) {
     if (r.skipped) continue;
     const outcome: 'ok' | 'fail' = r.ok && r.items.length > 0 ? 'ok' : 'fail';
     const key = `${prefix}${r.sourceId}`;
+    const network = /fetch failed|timeout|ENOTFOUND|EAI_AGAIN|ECONN|ETIMEDOUT|socket|aborted/i.test(r.error ?? '');
+    checks[key] = {
+      name: r.sourceName, checkedAt: at,
+      lastSuccessAt: outcome === 'ok' ? at : checks[key]?.lastSuccessAt ?? null,
+      outcome: outcome === 'ok' ? 'ok' : r.ok ? 'empty' : network ? 'network' : r.status && r.status >= 400 ? 'http' : 'error',
+      status: r.status, items: r.items.length,
+    };
     const list = sources[key] ?? [];
     const prev = list[list.length - 1];
 
@@ -136,7 +145,7 @@ export function recordRun(
   return {
     // 没有真正需要记的东西时，保持 updatedAt 不变 ——
     // 它同时是"失败期"的锚点，乱动会让持续故障被错误地合并掉
-    state: { version: 1, updatedAt: appended ? at : state.updatedAt, sources },
+    state: { version: 1, updatedAt: appended ? at : state.updatedAt, sources, checks },
     changed: appended,
   };
 }

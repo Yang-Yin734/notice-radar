@@ -336,6 +336,7 @@ export function renderDashboard(history: History, options: DashboardOptions = {}
       <span>点星标收藏，设置里只看已接入的学校</span>
       <button id="tips-close" type="button">知道了</button>
     </div>
+    <details id="source-health" class="card" hidden></details>
     <div id="list"></div>
   </section>
 
@@ -533,7 +534,31 @@ export function renderDashboard(history: History, options: DashboardOptions = {}
       .sort(function (a, b) { return daysLeftOf(a) - daysLeftOf(b); });
   }
 
+  var schoolChecks = {};
+  function renderSourceHealth() {
+    var box = document.getElementById('source-health');
+    box.hidden = state.school !== 'zzu';
+    if (box.hidden) return;
+    var sources = {
+      'jwc-tzgg':['教务部通知','https://www5.zzu.edu.cn/jwc/index/tzgg.htm'],
+      'jwc-xwkd':['教务部新闻','https://www5.zzu.edu.cn/jwc/index/xwkd.htm'],
+      'gs-gg':['研究生院公告','https://gs.zzu.edu.cn/index/yjsygg.htm'],
+      'gs-xw':['研究生院新闻','https://gs.zzu.edu.cn/index/yjsyxw.htm'],
+      'rsc-tzgg':['人事部通知','https://www5.zzu.edu.cn/rsc/xwgg1/tzgg.htm'],
+      'news':['郑大新闻网','https://news.zzu.edu.cn/']
+    };
+    var labels = {ok:'解析成功',network:'连接失败或超时',http:'HTTP 请求失败',empty:'页面返回但无解析结果',error:'抓取异常'};
+    function time(v) { return v ? esc(new Date(v).toLocaleString('zh-CN',{timeZone:'Asia/Shanghai'})) : '暂无记录'; }
+    box.innerHTML = '<summary>郑州大学 · 栏目抓取状态</summary><p>时间为北京时间。抓取异常时仍可查看已有归档，也可到官网核对。</p>' +
+      Object.keys(sources).map(function(id) {
+        var c = schoolChecks[id], s = sources[id];
+        var detail = c ? esc(labels[c.outcome] || '未知') + (c.status ? ' · HTTP ' + esc(c.status) : '') +
+          ' · 解析 ' + esc(c.items) + ' 条 · 检查于 ' + time(c.checkedAt) + ' · 上次成功 ' + time(c.lastSuccessAt) : '暂无逐次检查记录';
+        return '<p><a href="' + s[1] + '" target="_blank" rel="noreferrer">' + s[0] + '原栏目</a> · ' + detail + '</p>';
+      }).join('');
+  }
   function renderChips() {
+    renderSourceHealth();
     var counts = {};
     state.items.forEach(function (it) { counts[it.sourceId] = (counts[it.sourceId] || 0) + 1; });
     var rows = [['all', '全部', state.items.length]];
@@ -583,6 +608,12 @@ export function renderDashboard(history: History, options: DashboardOptions = {}
           '<div class="meta"><span class="from">' + esc(it.sourceName) + '</span><span>' + esc(host(it.url)) + '</span>' + dueBadge(it) + '</div>' +
           '<a class="title" href="' + esc(it.url) + '" target="_blank" rel="noreferrer" data-open="' + esc(it.id) + '">' +
             (it.tag ? '<span class="tag" style="--c:' + tagColor(it.tag) + '">' + esc(it.tag) + '</span>' : '') + esc(it.title) + '</a>' +
+          (it.url === 'https://www5.zzu.edu.cn/jwc/info/1125/5413.htm' ?
+            '<details class="card"><summary>办事卡 · 微专业报名（已结束）</summary>' +
+            '<p>资格：全日制在校且已注册的本科生；原则上主修与微专业不属同一专业，另须满足招生简章。</p>' +
+            '<p>时间：2026 年 10 月 20–31 日。每人限报一个微专业。</p>' +
+            '<p>入口：校园网主页 → 本科教育教学服务平台 → 微专业申请。请自行登录官网办理。</p>' +
+            '<a href="https://www5.zzu.edu.cn/jwc/info/1125/5413.htm" target="_blank" rel="noreferrer">核对教务部原文：第二、三节</a></details>' : '') +
           '<button class="star' + (isFav ? ' on' : '') + '" data-fav="' + esc(it.id) + '" aria-label="收藏">' + ICON.star + '</button>' +
         '</article>';
       });
@@ -979,6 +1010,7 @@ export function renderDashboard(history: History, options: DashboardOptions = {}
       state.items = data.items;
       state.source = 'all';
       state.school = id;
+      schoolChecks = data.sourceChecks || {};
       state.pendingSchool = null;
       lsWrite(KEY_SCHOOL, [id]);
       // 渠道 chips 要跟着新数据重建（不同学校的源完全不同）
