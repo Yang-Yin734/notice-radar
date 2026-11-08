@@ -1,0 +1,16 @@
+school: pku
+name: 北京大学
+sources:
+  - id: jwc-tzgg
+    name: 教务·通知公告
+    url: https://dean.pku.edu.cn/web/notice.php
+    adapter: html-list
+    category: 教务
+    collectOnly: true
+    selectors:
+      item: '.notice_box'
+      title: a
+      link: a@href
+      date: span
+    include: [毕业, 学籍, 教学, 排课, 选课, 退课, 考试, 报名, 推免, 成绩, 学位, 辅修, 转专业]
+    exclude: [招聘, 招标, 采购, 处分, 退学, 名单]

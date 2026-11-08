@@ -1,0 +1,15 @@
+school: whu
+name: 武汉大学
+sources:
+  - id: notice-list
+    name: 官网·通知公告
+    url: https://www.whu.edu.cn/tzgg.htm
+    adapter: html-list
+    collectOnly: true
+    selectors:
+      item: 'div.table tr[id^="line_"]'
+      title: a
+      link: a@href
+      date: 'td:nth-child(3)'
+    include: [毕业, 学籍, 教学, 排课, 选课, 退课, 考试, 报名, 推免, 成绩, 学位, 辅修, 讲坛, 竞赛, 讲座]
+    exclude: [招聘, 招标, 采购, 处分, 退学, 名单]
