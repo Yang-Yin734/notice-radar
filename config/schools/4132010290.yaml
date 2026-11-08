@@ -1,0 +1,15 @@
+school: "4132010290"
+name: 中国矿业大学
+sources:
+  - id: jwc-tzgg
+    name: 教务·通知公告
+    url: https://jwb.cumt.edu.cn/tzgg/zh.htm
+    adapter: html-list
+    collectOnly: true
+    selectors:
+      item: '.list_main li'
+      title: 'a@title'
+      link: a@href
+      date: '.time'
+    include: [毕业, 学籍, 教学, 排课, 选课, 退课, 考试, 报名, 推免, 成绩, 学位, 辅修, 竞赛]
+    exclude: [招聘, 招标, 采购, 处分, 退学, 名单, 人员信息, 身份证, 公示]
