@@ -1,0 +1,16 @@
+school: dlut
+name: 大连理工大学
+sources:
+  - id: jwc-tzgg
+    name: 教务·通知公告
+    url: https://teach.dlut.edu.cn/
+    adapter: html-list
+    category: 教务
+    collectOnly: true
+    selectors:
+      item: '.index_news03 .list tr'
+      title: a@title
+      link: a@href
+      date: 'td:last-child'
+    include: [毕业, 学籍, 教学, 选课, 退课, 考试, 报名, 推免, 成绩, 学位, 辅修]
+    exclude: [招聘, 招标, 采购]
