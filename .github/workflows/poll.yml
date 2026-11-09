@@ -30,24 +30,20 @@ on:
   workflow_dispatch:
 
 concurrency:
-  # cancel-in-progress: true —— 不是任性，是被卡住过。
-  # 实测出现过一轮 poll 停在 in_progress 十几分钟不结束，于是后面排队的
-  # workflow_dispatch 一直 pending（10 分钟没开始），整个调度被一轮僵住的 job 顶死。
-  # 抓取是幂等的（状态只在成功时写入、成功那轮会补抓全量列表），
-  # 所以宁可让新一轮顶掉旧的，也不要让"卡住"传染给后续每一轮。
+  # 保留正在采集和发布的一轮；后续触发在同一并发组等待。
   group: poll
-  cancel-in-progress: true
+  cancel-in-progress: false
 
 permissions:
   contents: write
 
 jobs:
   poll:
-    runs-on: ubuntu-latest
+    runs-on: ${{ vars.POLL_RUNNER || 'ubuntu-latest' }}
     env:
       NOTICE_RADAR_REPORT_DIR: run-reports
-    # 与 cron 间隔对齐：一轮最多 10 分钟，超过就是卡住了，留着只会堵住下一轮。
-    timeout-minutes: 10
+    # 给主来源重试、每校 25 秒的硬上限和最后的发布留出时间。
+    timeout-minutes: 30
     steps:
       - uses: actions/checkout@v4
 
@@ -174,36 +170,26 @@ jobs:
 
       - name: 轮询其他已接入学校
         # 按校归档和发布，Android 端按用户选择的学校和学院判断是否提醒。
-        # 每轮最多 5 个预设，保留生成数据和发布的时间。
+        # 定时触发可能间隔数小时，每次都检查全部预设。
         if: always() && steps.outlet.outputs.skip != 'yes' && vars.POLL_OTHER_SCHOOLS != 'false'
         run: |
           shopt -s nullglob
-          configs=()
+          selected=0
           for cfg in config/schools/*.yaml; do
             case "$cfg" in
               config/schools/uestc.yaml|config/schools/uestc-math.yaml) continue ;;
             esac
-            configs+=("$cfg")
-          done
-          count=${#configs[@]}
-          if [ "$count" -eq 0 ]; then exit 0; fi
-          size=5
-          groups=$(((count + size - 1) / size))
-          group=$((GITHUB_RUN_NUMBER % groups))
-          start=$((group * size))
-          selected=0
-          for cfg in "${configs[@]:start:size}"; do
             selected=$((selected + 1))
             echo "▸ 其它学校：$cfg"
-            if ! timeout 28s node src/cli.ts run --config="$cfg" --no-notify --delay=1000 --timeout=12000 --concurrency=3 --fetch-retries=0; then
+            if ! timeout 25s node src/cli.ts run --config="$cfg" --no-notify --delay=1000 --timeout=12000 --concurrency=3 --fetch-retries=0; then
               echo "::warning::$cfg 本轮未完成，保留上次归档，下一轮再试"
             fi
           done
-          echo "▸ 本轮巡检其它学校 $selected / $count 校（第 $((group + 1)) 组，共 $groups 组）"
+          echo "▸ 本轮巡检其它学校 $selected 校"
 
       - name: 失败时打印体检表（便于定位）
         if: failure()
-        run: node src/cli.ts doctor --delay=1500 || true
+        run: node src/cli.ts doctor --delay=1500 --timeout=12000 --concurrency=3 --fetch-retries=0 || true
 
       - name: 重建通知归档仪表盘（GitHub Pages）
         # always()：其它学校那步是 collectOnly，它失败不该让仪表盘停更 ——
