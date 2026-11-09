@@ -193,26 +193,24 @@ jobs:
       - name: 同步 APK 到公开站点仓库
         # 仓库已转私有，Release 附件要登录才能下载，App 内「检查更新→下载」会拿到 401。
         # 所以同一份 APK 再推到公开的 notice-radar-site，应用从站点目录下载。
-        # 这步失败不影响发版，只 warning。
+        # App 依赖公开站点更新，站点同步失败时应让工作流失败。
         #
         # 版本清单 version.json 也在这里写 —— 它必须和 APK 同一个提交推上去。
         # 之前它是随 docs/ 由 poll 每十分钟同步的：代码一 push，dashboard 就把新版本号
         # 生成进 docs/version.json，站点立刻对外宣布"有 0.16.1"，而 APK 还要再等六分钟
         # 才构建完 —— 用户点更新、下到的还是旧包，装完一看版本号没变。
         # 现在只有 APK 真的传上去了，清单才会动。
-        continue-on-error: true
         env:
           SITE_PUSH_TOKEN: ${{ secrets.SITE_PUSH_TOKEN }}
           APK_SHA256: ${{ steps.pack.outputs.sha256 }}
         run: |
           if [ -z "$SITE_PUSH_TOKEN" ]; then
-            echo "没有 SITE_PUSH_TOKEN，跳过站点 APK 同步"
-            exit 0
+            echo "::error::没有 SITE_PUSH_TOKEN，无法发布 App 更新"
+            exit 1
           fi
           remote="https://x-access-token:${SITE_PUSH_TOKEN}@github.com/Yang-Yin734/notice-radar-site.git"
           tmp=$(mktemp -d)/site
-          git clone --depth 1 "$remote" "$tmp" \
-            || { echo "::warning::克隆站点仓库失败，跳过"; exit 0; }
+          git clone --depth 1 "$remote" "$tmp"
           cp notice-radar.apk "$tmp"/notice-radar.apk
 
           V=$(node -p "require('./package.json').version")
@@ -239,8 +237,19 @@ jobs:
           fi
           git -c user.name='notice-radar-bot' -c user.email='notice-radar-bot@users.noreply.github.com' \
             commit -q -m "chore(site): 更新 APK 与版本清单 v$V $(date -u +%Y-%m-%dT%H:%M:%SZ)"
-          git push -q origin main
-          echo "✓ APK 与 version.json 已同步到站点：https://yang-yin734.github.io/notice-radar-site/notice-radar.apk"
+          # 抓取任务可能在构建期间更新站点，保留它的数据提交后再推送。
+          for attempt in 1 2 3; do
+            if git push -q origin main; then
+              echo "✓ APK 与 version.json 已同步到站点：https://yang-yin734.github.io/notice-radar-site/notice-radar.apk"
+              exit 0
+            fi
+            if [ "$attempt" -lt 3 ]; then
+              sleep "$((attempt * 5))"
+              git pull --rebase origin main
+            fi
+          done
+          echo "::error::站点 APK 与版本清单同步失败"
+          exit 1
 
       - name: 读版本号
         id: ver

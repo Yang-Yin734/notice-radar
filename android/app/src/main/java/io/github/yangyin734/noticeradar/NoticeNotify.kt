@@ -34,6 +34,42 @@ object NoticeNotify {
     const val CHANNEL_ID = "new-notice"
     private const val UNIQUE_WORK = "notice-radar-poll"
     private const val NOTIFY_ID = 3401
+    private const val UPDATE_CHANNEL_ID = "app-update"
+    private const val UPDATE_NOTIFY_ID = 3402
+
+    internal suspend fun checkAppUpdate(ctx: Context, store: Store) {
+        if (!canPost(ctx, UPDATE_CHANNEL_ID)) return
+        val version = withContext(Dispatchers.IO) { store.remoteVersion() } ?: return
+        if (compareVersions(version, store.appVersion()) <= 0) return
+        if (store.dismissedUpdateVersion == version) return
+
+        val prefs = ctx.getSharedPreferences("app-update-notifications", Context.MODE_PRIVATE)
+        if (prefs.getString("last-version", null) == version) return
+        if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.O) {
+            val manager = ctx.getSystemService(NotificationManager::class.java) ?: return
+            manager.createNotificationChannel(
+                NotificationChannel(UPDATE_CHANNEL_ID, "应用更新", NotificationManager.IMPORTANCE_DEFAULT),
+            )
+            if (manager.getNotificationChannel(UPDATE_CHANNEL_ID)?.importance == NotificationManager.IMPORTANCE_NONE) return
+        }
+
+        val intent = Intent(ctx, MainActivity::class.java).apply {
+            flags = Intent.FLAG_ACTIVITY_NEW_TASK or Intent.FLAG_ACTIVITY_CLEAR_TOP
+        }
+        val pending = PendingIntent.getActivity(
+            ctx, UPDATE_NOTIFY_ID, intent, PendingIntent.FLAG_UPDATE_CURRENT or PendingIntent.FLAG_IMMUTABLE,
+        )
+        val notification = NotificationCompat.Builder(ctx, UPDATE_CHANNEL_ID)
+            .setSmallIcon(R.drawable.ic_notice)
+            .setContentTitle("校园通知雷达 $version 可更新")
+            .setContentText("打开应用查看并下载新版")
+            .setContentIntent(pending)
+            .setAutoCancel(true)
+            .build()
+        if (runCatching { NotificationManagerCompat.from(ctx).notify(UPDATE_NOTIFY_ID, notification) }.isSuccess) {
+            prefs.edit().putString("last-version", version).apply()
+        }
+    }
 
     /** SharedPreferences 里最多留多少个已通知 id，防止无限增长 */
     // 与服务端归档上限 3000 对齐；低于归档容量会把仍在列表里的旧 ID 挤掉，导致重复提醒。
@@ -51,14 +87,14 @@ object NoticeNotify {
     }
 
     /** Android 13+ 没授权就发不出去，调用方要先请求权限 */
-    fun canPost(ctx: Context): Boolean =
+    fun canPost(ctx: Context, channelId: String = CHANNEL_ID): Boolean =
         (Build.VERSION.SDK_INT < Build.VERSION_CODES.TIRAMISU ||
             ContextCompat.checkSelfPermission(ctx, Manifest.permission.POST_NOTIFICATIONS) ==
                 PackageManager.PERMISSION_GRANTED) &&
             NotificationManagerCompat.from(ctx).areNotificationsEnabled() &&
             (Build.VERSION.SDK_INT < Build.VERSION_CODES.O ||
                 ctx.getSystemService(NotificationManager::class.java)
-                    ?.getNotificationChannel(CHANNEL_ID)?.importance != NotificationManager.IMPORTANCE_NONE)
+                    ?.getNotificationChannel(channelId)?.importance != NotificationManager.IMPORTANCE_NONE)
 
     fun schedule(ctx: Context, enabled: Boolean) {
         val wm = WorkManager.getInstance(ctx)
@@ -110,6 +146,7 @@ class NoticeWorker(ctx: Context, params: WorkerParameters) : CoroutineWorker(ctx
     override suspend fun doWork(): Result {
         val store = Store(applicationContext)
         if (!store.notifyEnabled) return Result.success()
+        NoticeNotify.checkAppUpdate(applicationContext, store)
 
         // 拉数据这一步是阻塞 IO（HttpURLConnection），挪到 IO 线程
         val schoolId = store.schoolId
