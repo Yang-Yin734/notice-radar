@@ -123,23 +123,19 @@ jobs:
 
       - name: 补抓主链路失败的源
         # 上一步只在「所有源都失败」时才返回非零，部分失败是沉默的 ——
-        # 而 runs.json 恰好逐源记着最近一轮是 ok 还是 fail。这里把主链路失败的源挑出来再抓一遍，
-        # 第二遍命中不同网络时机的概率不小，成本只有几秒。
+        # 按最近检查结果挑出失败的纯 HTTP 源。CLI 只要一个源成功就会返回 0，
+        # 每轮补抓后要重新检查剩余失败的源。
         if: steps.outlet.outputs.skip != 'yes'
         run: |
-          ids=$(node -e "
-            const fs = require('fs');
-            try {
-              const r = JSON.parse(fs.readFileSync('data/runs.json', 'utf8'));
-              const out = [];
-              for (const [id, arr] of Object.entries(r.sources || {})) {
-                if (!id.startsWith('uestc:')) continue;
-                if (!Array.isArray(arr) || arr.length === 0) continue;
-                if (arr[arr.length - 1] === 'fail') out.push(id.split(':')[1]);
-              }
-              process.stdout.write(out.join(','));
-            } catch (e) { process.stdout.write(''); }
-          ")
+          failed_ids() {
+            node -e '
+              const fs = require("node:fs");
+              const { checks = {} } = JSON.parse(fs.readFileSync("data/runs.json", "utf8"));
+              const failed = process.argv[1].split(",").filter(id => checks["uestc:" + id]?.outcome !== "ok");
+              process.stdout.write(failed.join(","));
+            ' "$1"
+          }
+          ids=$(failed_ids 'jwc-important,jwc-student,news-notice,news-academic,gr-notice')
           if [ -z "$ids" ]; then
             echo "▸ 主链路没有失败的源，无需补抓"
             exit 0
@@ -149,7 +145,9 @@ jobs:
           # 说明"第一次失败"多半是这一跳的瞬时抖动，而不是站点不可达。
           # 3 个源 × 30s 超时 × 2 轮最坏 3 分钟，正常只多花十几秒。
           for round in 1 2; do
-            if node src/cli.ts run --only="$ids" --delay=1500 --timeout=30000 --concurrency=2; then
+            node src/cli.ts run --only="$ids" --delay=1500 --timeout=30000 --concurrency=2 || true
+            ids=$(failed_ids "$ids")
+            if [ -z "$ids" ]; then
               echo "▸ 第 ${round} 轮补抓全部成功"
               break
             fi
