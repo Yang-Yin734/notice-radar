@@ -103,6 +103,8 @@ interface Flags {
    * 位置的问题，不是超时的问题。
    */
   timeoutMs: number;
+  /** 单个列表请求的额外重试次数。工作流分轮重试时可设为 0。 */
+  fetchRetries?: number;
   /** 并发抓取的源数量；0/1 = 串行（默认，对学校站点最客气）。 */
   concurrency: number;
   /**
@@ -152,6 +154,11 @@ function parseFlags(argv: string[]): Flags {
     if (idx >= 0 && argv[idx + 1] && !argv[idx + 1].startsWith('--')) return argv[idx + 1];
     return null;
   };
+  const retries = get('fetch-retries');
+  const fetchRetries = retries === null ? undefined : Number(retries);
+  if (fetchRetries !== undefined && (retries === '' || !Number.isSafeInteger(fetchRetries) || fetchRetries < 0)) {
+    throw new Error('--fetch-retries 必须是非负整数');
+  }
   return {
     config: get('config') ?? DEFAULT_CONFIG,
     state: get('state') ?? DEFAULT_STATE,
@@ -160,6 +167,7 @@ function parseFlags(argv: string[]): Flags {
     json: get('json'),
     delayMs: Number(get('delay') ?? 1200),
     timeoutMs: Number(get('timeout') ?? 0),
+    fetchRetries,
     concurrency: Number(get('concurrency') ?? 0),
     noDetail: argv.includes('--no-detail'),
     max: Number(get('max') ?? 20),
@@ -288,7 +296,10 @@ async function collectOne(cfg: RadarConfig, source: SourceConfig, flags: Flags):
         pageStatus = 200;
         pageBytes = res.html.length;
       } else {
-        const res = await fetchHtml(pageUrl, flags.timeoutMs > 0 ? { timeoutMs: flags.timeoutMs } : {});
+        const res = await fetchHtml(pageUrl, {
+          timeoutMs: flags.timeoutMs > 0 ? flags.timeoutMs : undefined,
+          retries: flags.fetchRetries,
+        });
         html = res.html;
         pageStatus = res.status;
         pageBytes = res.bytes;
