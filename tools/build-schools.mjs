@@ -192,6 +192,19 @@ function sourcesFromConfig(schoolId) {
   });
 }
 
+/**
+ * 配置里写的学校中文名。
+ * 用途：`school: bjfu` 这种短 id 如果没登记进 curated.json，就既不是 entries 的 id、
+ * 也不是学校标识码，以前会退化成「名字叫 bjfu」的条目，在选校列表里显示成一串字母，
+ * 而且会让 index.json 比官方名单多一所（tests/schools-directory.test.ts 会拦）。
+ * 拿配置里的中文名回官方名单查一次就能落回正确的那一所。
+ */
+function schoolNameFromConfig(schoolId) {
+  const file = path.join(repo, 'config', 'schools', schoolId + '.yaml');
+  if (!fs.existsSync(file)) return '';
+  return String(parseYaml(fs.readFileSync(file, 'utf8')).name ?? '').trim();
+}
+
 function build() {
   if (!fs.existsSync(dataFile)) throw new Error(`找不到 ${dataFile}，先跑 node src/cli.ts dashboard`);
   const data = JSON.parse(fs.readFileSync(dataFile, 'utf8'));
@@ -210,8 +223,15 @@ function build() {
   const activeEntries = [];
   const written = [];
   for (const [sid, items] of bySchool) {
-    // 抓取配置里的 school 可能就是短 id，也可能是学校标识码
-    const meta = byId.get(sid) ?? entries.find((e) => e.code === sid) ?? { id: sid, code: sid, name: sid, province: '', city: '', level: '' };
+    // 抓取配置里的 school 可能是短 id，也可能是学校标识码，还可能两者都不是
+    // （`bjfu` 就没登记进 curated.json）。前两种直接命中；第三种用配置里的中文校名
+    // 回官方名单查一次 —— 否则会多出一条 name 等于 id 的伪条目。
+    const configName = schoolNameFromConfig(sid);
+    const meta =
+      byId.get(sid) ??
+      entries.find((e) => e.code === sid) ??
+      (configName ? entries.find((e) => e.name === configName) : undefined) ??
+      { id: sid, code: sid, name: sid, province: '', city: '', level: '' };
     const id = meta.id;
 
     const units = [];
