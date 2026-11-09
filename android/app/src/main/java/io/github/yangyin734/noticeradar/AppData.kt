@@ -10,6 +10,9 @@ import java.text.SimpleDateFormat
 import java.util.Date
 import java.util.Locale
 import java.util.TimeZone
+import java.util.concurrent.ExecutorCompletionService
+import java.util.concurrent.Executors
+import java.util.concurrent.TimeUnit
 
 private fun utcNowIso(): String = SimpleDateFormat("yyyy-MM-dd'T'HH:mm:ss.SSS'Z'", Locale.US).apply {
     timeZone = TimeZone.getTimeZone("UTC")
@@ -317,6 +320,35 @@ object Json {
 
 /** 网络抓取（只用 HttpURLConnection，不引第三方库）。 */
 object Net {
+    private val mirrors = Executors.newFixedThreadPool(12)
+
+    /** 并行请求镜像，按完成顺序交给调用方，超时或已有结果时结束等待。 */
+    fun <T> fromMirrors(
+        urls: List<String>,
+        budgetMs: Long,
+        fetch: (String) -> T?,
+        accept: (T) -> Boolean,
+    ) {
+        val results = ExecutorCompletionService<T?>(mirrors)
+        val deadline = System.nanoTime() + TimeUnit.MILLISECONDS.toNanos(budgetMs)
+        val requests = urls.map { url -> results.submit(java.util.concurrent.Callable { fetch(url) }) }
+        try {
+            repeat(urls.size) {
+                val left = deadline - System.nanoTime()
+                if (left <= 0) return
+                val completed = results.poll(left, TimeUnit.NANOSECONDS) ?: return
+                val result = try {
+                    completed.get()
+                } catch (_: java.util.concurrent.ExecutionException) {
+                    null
+                }
+                if (result != null && accept(result)) return
+            }
+        } finally {
+            requests.forEach { it.cancel(true) }
+        }
+    }
+
     fun get(url: String, timeoutMs: Int = 12000): String? = try {
         val conn = (URL(url).openConnection() as HttpURLConnection).apply {
             requestMethod = "GET"
@@ -384,17 +416,17 @@ class Store(private val ctx: Context) {
     fun refresh(): Pair<Snapshot, String>? {
         val knownAt = cached()?.generatedAt ?: bundled()?.generatedAt
         var best: Triple<String, Snapshot, String>? = null
-        for (url in DATA_URLS) {
-            val raw = Net.get(bust(url)) ?: continue
-            val snap = Json.parseSnapshot(raw) ?: continue
+        Net.fromMirrors(DATA_URLS, 8000, fetch = { url ->
+            val raw = Net.get(bust(url), 6000) ?: return@fromMirrors null
+            val snap = Json.parseSnapshot(raw) ?: return@fromMirrors null
             val label = labelOf(url)
-            if (best == null || snap.generatedAt > best.second.generatedAt) best = Triple(raw, snap, label)
-            // 不比本机旧：这就是要的（绝大多数情况第一次就命中，不会真去试四个镜像）
-            if (knownAt == null || snap.generatedAt >= knownAt) {
-                cache(raw, label)
-                return snap to label
-            }
-        }
+            Triple(raw, snap, label)
+        }, accept = { candidate ->
+            val at = candidate.second.generatedAt
+            if ((knownAt == null || at >= knownAt) &&
+                (best == null || at > best!!.second.generatedAt)) best = candidate
+            best != null
+        })
         best?.let { (raw, snap, label) ->
             cache(raw, label)
             return snap to label
@@ -436,12 +468,11 @@ class Store(private val ctx: Context) {
 
     /** 学校目录：先按 DATA_URLS 的镜像顺序试，全失败就退回**内置目录**（离线也要能选校） */
     fun fetchSchoolIndex(): List<SchoolInfo> {
-        for (url in schoolUrls("index.json")) {
-            val raw = Net.get(bust(url)) ?: continue
-            val list = parseSchoolIndex(raw)
-            if (list.isNotEmpty()) return list
-        }
-        return bundledSchoolIndex()
+        var result: List<SchoolInfo>? = null
+        Net.fromMirrors(schoolUrls("index.json"), 8000, fetch = { url ->
+            Net.get(bust(url), 6000)?.let(::parseSchoolIndex)?.takeIf { it.isNotEmpty() }
+        }, accept = { result = it; true })
+        return result ?: bundledSchoolIndex()
     }
 
     /** 打包在 APK 里的学校目录（没有就返回空表，界面据此提示"取不到"） */
@@ -487,11 +518,19 @@ class Store(private val ctx: Context) {
      */
     fun refreshSchool(file: String): Pair<Snapshot, String>? {
         if (file.isEmpty()) return null
-        for (url in schoolUrls(file)) {
-            val raw = Net.get(bust(url)) ?: continue
-            val snap = Json.parseSnapshot(raw) ?: continue
-            val label = labelOf(url)
-            cacheSchool(file, raw, label)
+        val knownAt = cachedSchool(file)?.generatedAt ?: bundledSchool(file)?.generatedAt
+        var result: Triple<String, Snapshot, String>? = null
+        Net.fromMirrors(schoolUrls(file), 8000, fetch = { url ->
+            val raw = Net.get(bust(url), 6000) ?: return@fromMirrors null
+            val snap = Json.parseSnapshot(raw) ?: return@fromMirrors null
+            Triple(raw, snap, labelOf(url))
+        }, accept = {
+            val fresh = knownAt == null || it.second.generatedAt >= knownAt
+            if (fresh) result = it
+            fresh
+        })
+        result?.let { (raw, snap, label) ->
+            if (schoolFile == file) cacheSchool(file, raw, label)
             return snap to label
         }
         cachedSchool(file)?.let { return it to "本机缓存" }
@@ -512,16 +551,13 @@ class Store(private val ctx: Context) {
      */
     fun remoteVersion(): String? {
         var best: String? = null
-        for (url in VERSION_URLS) {
-            val raw = Net.get(bust(url)) ?: continue
-            val v = try {
-                JSONObject(raw).optString("version")
-            } catch (e: Exception) {
-                ""
-            }
-            if (v.isEmpty()) continue
-            if (best == null || compareVersions(v, best) > 0) best = v
-        }
+        Net.fromMirrors(VERSION_URLS, 5000, fetch = { url ->
+            val raw = Net.get(bust(url), 3500) ?: return@fromMirrors null
+            runCatching { JSONObject(raw).optString("version") }.getOrNull()?.takeIf { it.isNotEmpty() }
+        }, accept = { version ->
+            if (best == null || compareVersions(version, best!!) > 0) best = version
+            false
+        })
         return best
     }
 

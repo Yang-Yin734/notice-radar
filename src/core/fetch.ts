@@ -132,6 +132,13 @@ export async function fetchHtml(url: string, options: FetchOptions = {}): Promis
         redirect: 'follow',
       });
 
+      if (!res.ok) {
+        // 访问被拒绝或限流时留给下一轮，不重复请求同一页面。
+        await res.body?.cancel().catch(() => {});
+        if (res.status < 500) throw new FatalFetchError(`HTTP ${res.status}`);
+        throw new Error(`HTTP ${res.status}`);
+      }
+
       // 有些站点会老实报 content-length：先看这个，能省掉整条下载
       const declared = Number(res.headers.get('content-length') ?? '');
       if (Number.isFinite(declared) && declared > maxBytes) {
@@ -140,14 +147,6 @@ export async function fetchHtml(url: string, options: FetchOptions = {}): Promis
 
       const buf = await readCapped(res, maxBytes);
       const charset = sniffCharset(buf);
-
-      // 5xx 值得重试；4xx 是明确的拒绝，重试只会更糟
-      if (res.status >= 500 && attempt < retries) {
-        lastError = new Error(`HTTP ${res.status}`);
-        await sleep(retryDelayMs * (attempt + 1));
-        continue;
-      }
-      if (!res.ok) throw new Error(`HTTP ${res.status}`);
 
       return { html: decodeBody(buf, charset), status: res.status, bytes: buf.length, tookMs: Date.now() - t0, charset };
     } catch (e) {
