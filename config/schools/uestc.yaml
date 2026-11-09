@@ -74,8 +74,18 @@ alerts:
 sources:
   - id: jwc-important
     name: 教务处·重要公告
-    url: https://www.jwc.uestc.edu.cn/hard/?page=1
-    adapter: uestc/jwc
+    # 2026-11 教务处改版：旧入口 /hard/?page=1 已 404（连续 20 次失败），
+    # 新版是标准列表页 <ul class="list"><li><a href="info/1128/xxxxx.htm">
+    #   <h3 class="l1 txt1">标题</h3><span>2026-11-09</span></a></li>
+    # 结构规整，通用 html-list 适配器就够，不再需要专用适配器。
+    url: https://www.jwc.uestc.edu.cn/tzgg.htm
+    adapter: html-list
+    baseUrl: https://www.jwc.uestc.edu.cn
+    selectors:
+      item: ul.list li
+      title: h3
+      link: a@href
+      date: span
     note: 全校政策类，选课/考试/学籍都从这里出
     include:
       - 选课
@@ -135,8 +145,16 @@ sources:
 
   - id: jwc-student
     name: 教务处·学生事务公告
-    url: https://www.jwc.uestc.edu.cn/list/256/?page=1
-    adapter: uestc/jwc
+    # 同一次改版：旧入口 /list/256/?page=1 已 404，新入口是子栏目 /tzgg/xsswgg.htm。
+    # 列表结构与主栏目完全一致，只是链接多一层 ../（resolveUrl 会正确拼回根）。
+    url: https://www.jwc.uestc.edu.cn/tzgg/xsswgg.htm
+    adapter: html-list
+    baseUrl: https://www.jwc.uestc.edu.cn
+    selectors:
+      item: ul.list li
+      title: h3
+      link: a@href
+      date: span
     note: 退课/补选/重新学习/竞赛报名 主要落在这个栏目
     include:
       - 选课
