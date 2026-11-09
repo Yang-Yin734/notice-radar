@@ -117,11 +117,8 @@ jobs:
           echo "outcome=fail" >> "$GITHUB_OUTPUT"
           exit 0
 
-      - name: 故障判定（连续 3 次全失败才报红）
-        if: steps.outlet.outputs.skip != 'yes'
-        run: node tools/health.ts --outcome=${{ steps.fetch.outputs.outcome }}
-
       - name: 补抓主链路失败的源
+        id: retry
         # 上一步只在「所有源都失败」时才返回非零，部分失败是沉默的 ——
         # 按最近检查结果挑出失败的纯 HTTP 源。CLI 只要一个源成功就会返回 0，
         # 每轮补抓后要重新检查剩余失败的源。
@@ -140,6 +137,7 @@ jobs:
             echo "▸ 主链路没有失败的源，无需补抓"
             exit 0
           fi
+          initial_ids=$ids
           echo "▸ 补抓失败的源：$ids"
           # 补两轮：08:55 那轮实测 3 个失败源补抓一轮救回 2 个（news-notice / news-academic），
           # 说明"第一次失败"多半是这一跳的瞬时抖动，而不是站点不可达。
@@ -158,6 +156,21 @@ jobs:
               echo "::warning::补抓两轮后仍有失败（$ids），下一轮再试"
             fi
           done
+          if [ "$ids" != "$initial_ids" ]; then
+            echo "recovered=yes" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: 故障判定（连续 3 次全失败才报红）
+        if: always() && steps.outlet.outputs.skip != 'yes'
+        env:
+          FETCH_OUTCOME: ${{ steps.fetch.outputs.outcome }}
+          RETRY_RECOVERED: ${{ steps.retry.outputs.recovered }}
+        run: |
+          outcome=fail
+          if [ "$FETCH_OUTCOME" = ok ] || [ "$RETRY_RECOVERED" = yes ]; then
+            outcome=ok
+          fi
+          node tools/health.ts --outcome="$outcome"
 
       - name: 抓取其它学校（只采集不通知）
         # 全国名单里陆续接入的学校：各自的预设里都标了 collectOnly ——
@@ -167,7 +180,8 @@ jobs:
         # 为什么用 always()：主抓取失败**不代表**别的学校抓不到 —— 电子科技大学在教育网，
         # 另外几所在商用网，实测出现过"uestc 5 个源全挂、西南财经大学照常 10 条"的情况。
         # 这几所都是 collectOnly：抓不到只记 warning，不影响主链路、不影响 CI 结论。
-        if: always() && steps.outlet.outputs.skip != 'yes'
+        # 主链路故障排查期间暂停其他学校。恢复时将仓库变量 POLL_OTHER_SCHOOLS 设为 true。
+        if: always() && steps.outlet.outputs.skip != 'yes' && vars.POLL_OTHER_SCHOOLS == 'true'
         run: |
           shopt -s nullglob
           # 其它学校按运行号分成 4 组轮巡。单轮全跑 18 校曾超过 10 分钟，
