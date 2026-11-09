@@ -123,15 +123,14 @@ export async function fetchHtml(url: string, options: FetchOptions = {}): Promis
 
   for (let attempt = 0; attempt <= retries; attempt++) {
     const t0 = Date.now();
+    const controller = new AbortController();
+    const timer = setTimeout(() => controller.abort(), timeoutMs);
     try {
-      const controller = new AbortController();
-      const timer = setTimeout(() => controller.abort(), timeoutMs);
       const res = await fetch(url, {
         headers: { 'user-agent': userAgent, accept: 'text/html,application/xhtml+xml,*/*' },
         signal: controller.signal,
         redirect: 'follow',
       });
-      clearTimeout(timer);
 
       // 有些站点会老实报 content-length：先看这个，能省掉整条下载
       const declared = Number(res.headers.get('content-length') ?? '');
@@ -156,6 +155,8 @@ export async function fetchHtml(url: string, options: FetchOptions = {}): Promis
       // 响应体过大是确定性结果，重试只会再浪费一次流量
       if (e instanceof FatalFetchError) throw e;
       if (attempt < retries) await sleep(retryDelayMs * (attempt + 1));
+    } finally {
+      clearTimeout(timer);
     }
   }
   throw lastError;

@@ -319,7 +319,9 @@ async function collectOne(cfg: RadarConfig, source: SourceConfig, flags: Flags):
         );
       }
     } catch (e) {
-      const message = (e as Error).message;
+      const error = e as Error & { cause?: { code?: string } };
+      const code = error.cause?.code;
+      const message = code && /^[A-Z0-9_]+$/.test(code) ? `${error.message} (${code})` : error.message;
       if (index === 0) return { ...base, error: message, tookMs: Date.now() - t0 };
       // 第一页成功、后面某页失败：保留已有结果，但明确说出来（不静默降级）
       console.log(`    · ${source.id}: 第 ${index + 1}/${urls.length} 页失败（${message}），保留前 ${index} 页的 ${items.length} 条`);
