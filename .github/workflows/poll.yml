@@ -172,59 +172,34 @@ jobs:
           fi
           node tools/health.ts --outcome="$outcome"
 
-      - name: 抓取其它学校（只采集不通知）
-        # 全国名单里陆续接入的学校：各自的预设里都标了 collectOnly ——
-        # 条目照常进归档、仪表盘与按校数据文件（docs/data/schools/<id>.json），
-        # 但不推送、不进日报。
-        #
-        # 为什么用 always()：主抓取失败**不代表**别的学校抓不到 —— 电子科技大学在教育网，
-        # 另外几所在商用网，实测出现过"uestc 5 个源全挂、西南财经大学照常 10 条"的情况。
-        # 这几所都是 collectOnly：抓不到只记 warning，不影响主链路、不影响 CI 结论。
-        # 主链路故障排查期间暂停其他学校。恢复时将仓库变量 POLL_OTHER_SCHOOLS 设为 true。
-        if: always() && steps.outlet.outputs.skip != 'yes' && vars.POLL_OTHER_SCHOOLS == 'true'
+      - name: 轮询其他已接入学校
+        # 按校归档和发布，Android 端按用户选择的学校和学院判断是否提醒。
+        # 每轮最多 5 个预设，保留生成数据和发布的时间。
+        if: always() && steps.outlet.outputs.skip != 'yes' && vars.POLL_OTHER_SCHOOLS != 'false'
         run: |
           shopt -s nullglob
-          # 其它学校按运行号分成 4 组轮巡。单轮全跑 18 校曾超过 10 分钟，
-          # 新一轮调度把当前轮取消，核心源结果和抓取报告都来不及发布。
-          # 每组最多约 5 校；轮巡不影响主学校的抓取频率。
-          bucket=$((GITHUB_RUN_NUMBER % 4))
-          index=0
-          selected=0
+          configs=()
           for cfg in config/schools/*.yaml; do
             case "$cfg" in
-              *uestc.yaml|*uestc-math.yaml) continue ;;   # 主链路已经抓过
+              config/schools/uestc.yaml|config/schools/uestc-math.yaml) continue ;;
             esac
-            if [ $((index % 4)) -ne "$bucket" ]; then
-              index=$((index + 1))
-              continue
-            fi
-            index=$((index + 1))
+            configs+=("$cfg")
+          done
+          count=${#configs[@]}
+          if [ "$count" -eq 0 ]; then exit 0; fi
+          size=5
+          groups=$(((count + size - 1) / size))
+          group=$((GITHUB_RUN_NUMBER % groups))
+          start=$((group * size))
+          selected=0
+          for cfg in "${configs[@]:start:size}"; do
             selected=$((selected + 1))
             echo "▸ 其它学校：$cfg"
-            # collectOnly 的源：12s 超时，最多试 2 次。
-            #
-            # 这里踩过一个坑，值得记下来：上一版根据"厦门大学、西安电子连试 3 次都失败"
-            # 判定"同一出口对同一站点的可达性是稳定属性、重试买不到成功率"，于是改成单次不重试。
-            # 结果 08:55 那轮 xidian 一次就 200 —— 出口是抽样的，可达性是概率不是属性。
-            # 同一轮内也一样：主链路 jwc-important / news-notice / news-academic 三个源第一次全失败，
-            # 「补抓」再试一次，news-notice 与 news-academic 都回来了（3 个救回 2 个）。
-            # 所以重试确实有效，只是要限次数，别把整轮拖到 10 分钟 job 上限被下一轮顶掉。
-            # 每轮最多约 5 校，12s × 2 次 + 5s 退避，最坏约 2.5 分钟。
-            ok=no
-            for attempt in 1 2; do
-              if node src/cli.ts run --config="$cfg" --delay=0 --timeout=12000 --concurrency=2; then
-                ok=yes
-                break
-              fi
-              if [ "$attempt" -lt 2 ]; then
-                sleep 5
-              fi
-            done
-            if [ "$ok" = no ]; then
-              echo "::warning::$cfg 抓取失败（collectOnly，不影响主链路；下次轮到本组时再试）"
+            if ! timeout 28s node src/cli.ts run --config="$cfg" --no-notify --delay=1000 --timeout=12000 --concurrency=3 --fetch-retries=0; then
+              echo "::warning::$cfg 本轮未完成，保留上次归档，下一轮再试"
             fi
           done
-          echo "▸ 本轮巡检其它学校 $selected / $index 校（第 $bucket 组，共 4 组）"
+          echo "▸ 本轮巡检其它学校 $selected / $count 校（第 $((group + 1)) 组，共 $groups 组）"
 
       - name: 失败时打印体检表（便于定位）
         if: failure()
