@@ -1624,7 +1624,6 @@ private fun SettingsScreen(
     onToast: (String) -> Unit,
 ) {
     val scope = rememberCoroutineScope()
-    val context = LocalContext.current
 
     var remoteVersion by remember { mutableStateOf<String?>(null) }
     var versionHint by remember { mutableStateOf("还没检查过") }
@@ -1767,12 +1766,6 @@ private fun SettingsScreen(
                     color = AppColors.muted,
                     lineHeight = 18.sp,
                 )
-                Spacer(Modifier.height(Space.s))
-                TextLink("打开项目主页") {
-                    runCatching {
-                        context.startActivity(Intent(Intent.ACTION_VIEW, Uri.parse("https://github.com/$REPO_SLUG")))
-                    }
-                }
             }
         }
     }
