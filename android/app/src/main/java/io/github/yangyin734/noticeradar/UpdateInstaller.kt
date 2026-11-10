@@ -7,8 +7,9 @@ import android.os.Build
 import android.provider.Settings
 import androidx.core.content.FileProvider
 import java.io.File
-import java.net.HttpURLConnection
+import java.io.IOException
 import java.net.URL
+import org.json.JSONObject
 
 /**
  * 应用内更新：把 APK 下载到应用私有目录，再调起系统安装器。
@@ -21,71 +22,30 @@ import java.net.URL
  */
 object UpdateInstaller {
 
-    private const val CONNECT_TIMEOUT = 15_000
-    private const val READ_TIMEOUT = 60_000
-
     /** 下载目录：应用私有 cache，不需要任何存储权限 */
     private fun updateDir(context: Context): File = File(context.cacheDir, "updates").apply { mkdirs() }
 
-    /**
-     * 下载 APK。onProgress 收到 0..100，总量未知时收到 -1。
-     * 返回下载好的文件；失败直接抛异常（调用方展示 message）。
-     */
+    /** 只接受公开发布清单中与所选版本一致的安装包。 */
     fun download(context: Context, url: String, version: String, onProgress: (Int) -> Unit): File {
+        val officialApk = "$SITE_BASE/notice-radar.apk"
+        require(url == officialApk) { "安装包地址与官方发布地址不一致" }
+        val raw = Net.get(bust("$SITE_BASE/version.json", slotMinutes = 1), 8_000)
+            ?: throw IOException("无法读取官方更新清单，请重试")
+        val manifest = JSONObject(raw)
+        val sha = manifest.optString("apkSha256")
+        if (manifest.optString("app") != "notice-radar" || manifest.optString("version") != version ||
+            manifest.optString("apkUrl") != officialApk || !ApkDownload.isDigest(sha)
+        ) throw IOException("官方更新清单与所选版本不一致，请重新检查更新")
+
         val target = File(updateDir(context), apkFileName(version))
-        if (target.exists() && target.length() > 500_000) {
-            onProgress(100) // 已经下过同一个版本，直接用
-            return target
+        val apk = ApkDownload.fetch(URL("$officialApk?sha256=$sha"), target, sha, onProgress)
+        val header = ByteArray(2)
+        apk.inputStream().use { it.read(header) }
+        if (!looksLikeApk(header, apk.length())) {
+            apk.delete()
+            throw IOException("下载内容不是有效的安装包")
         }
-
-        val conn = (URL(url).openConnection() as HttpURLConnection).apply {
-            connectTimeout = CONNECT_TIMEOUT
-            readTimeout = READ_TIMEOUT
-            instanceFollowRedirects = true
-            setRequestProperty("User-Agent", "notice-radar-app")
-        }
-        try {
-            val code = conn.responseCode
-            if (code !in 200..299) throw IllegalStateException("下载失败：HTTP $code")
-            // 不能用 contentLengthLong（API 24+，本项目 minSdk 23）：从响应头自己解析
-            val total = conn.getHeaderField("Content-Length")?.trim()?.toLongOrNull() ?: -1L
-            val tmp = File(updateDir(context), "${target.name}.part")
-
-            conn.inputStream.use { input ->
-                tmp.outputStream().use { output ->
-                    val buffer = ByteArray(64 * 1024)
-                    var read = 0L
-                    while (true) {
-                        val n = input.read(buffer)
-                        if (n <= 0) break
-                        output.write(buffer, 0, n)
-                        read += n
-                        onProgress(progressPercent(total, read))
-                    }
-                }
-            }
-
-            // 兜底检查：别把限流页/错误页当安装包交给系统（长度要先取，别在删除之后再读）
-            val size = tmp.length()
-            val header = ByteArray(2)
-            tmp.inputStream().use { it.read(header) }
-            if (!looksLikeApk(header, size)) {
-                tmp.delete()
-                throw IllegalStateException(
-                    "下载到的不是安装包（${humanSize(size)}，可能是网络被拦或限流），请稍后重试或用浏览器打开",
-                )
-            }
-
-            if (target.exists()) target.delete()
-            if (!tmp.renameTo(target)) {
-                tmp.copyTo(target, overwrite = true)
-                tmp.delete()
-            }
-            onProgress(100)
-            return target
-        } finally {
-            conn.disconnect()
-        }
+        return apk
     }
 
     /** Android 8+ 需要用户允许"安装未知应用"；返回 true 表示已经允许。 */
