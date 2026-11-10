@@ -32,6 +32,7 @@ import java.util.concurrent.TimeUnit
  */
 object NoticeNotify {
     const val CHANNEL_ID = "new-notice"
+    const val ACTION_OPEN_UPDATE = "io.github.yangyin734.noticeradar.OPEN_UPDATE"
     private const val UNIQUE_WORK = "notice-radar-poll"
     private const val NOTIFY_ID = 3401
     private const val UPDATE_CHANNEL_ID = "app-update"
@@ -54,6 +55,7 @@ object NoticeNotify {
         }
 
         val intent = Intent(ctx, MainActivity::class.java).apply {
+            action = ACTION_OPEN_UPDATE
             flags = Intent.FLAG_ACTIVITY_NEW_TASK or Intent.FLAG_ACTIVITY_CLEAR_TOP
         }
         val pending = PendingIntent.getActivity(
