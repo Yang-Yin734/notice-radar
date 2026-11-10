@@ -99,7 +99,7 @@ import java.util.Locale
 // ---------------------------------------------------------------- 根界面
 
 @Composable
-fun NoticeRadarApp(store: Store) {
+fun NoticeRadarApp(store: Store, updateRequests: Int = 0) {
     val scope = rememberCoroutineScope()
     val context = LocalContext.current
 
@@ -130,6 +130,17 @@ fun NoticeRadarApp(store: Store) {
     LaunchedEffect(Unit) { if (store.notifyEnabled) NoticeNotify.schedule(context, true) }
     // 新版本提示：打开应用就检查一次（以前只在"设置 → 应用更新"里查，用户根本看不到）
     var updateVersion by remember { mutableStateOf<String?>(null) }
+    LaunchedEffect(updateRequests) {
+        if (updateRequests > 0) {
+            tab = 0
+            val remote = withContext(Dispatchers.IO) { store.remoteVersion() }
+            if (remote != null && compareVersions(remote, store.appVersion()) > 0) {
+                updateVersion = remote
+            } else {
+                toast = if (remote == null) "连不上版本服务器，稍后再试" else "当前已是最新版本"
+            }
+        }
+    }
     // 选校：学校 id / 已勾选学院 / 学校目录。全部只在本机记忆（schoolId 为空 = 没主动选过）
     var schoolId by remember { mutableStateOf(store.schoolId) }
     var units by remember { mutableStateOf(store.schoolUnits()) }
