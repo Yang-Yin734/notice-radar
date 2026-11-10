@@ -111,6 +111,15 @@ const val REPO_SLUG = "Yang-Yin734/notice-radar"
 /** 一所学校下的学院/栏目（对应 index.json 里 units[]；count 是当前条数，可能是 0） */
 data class SchoolUnit(val name: String, val count: Int)
 
+private const val PILOT_BASE = "https://campus-radar-pilot-1528389506.cos.ap-guangzhou.myqcloud.com"
+private val pilotSources = mapOf(
+    "zzu.json" to mapOf(
+        "csai-notices" to "计算机与人工智能学院",
+        "eie-notices" to "电气与信息工程学院",
+    ),
+    "uestc.json" to mapOf("sem-mba-notices" to "经济与管理学院"),
+)
+
 /** 学校目录条目（对应 docs/data/schools/index.json 的 schools[]） */
 data class SchoolInfo(
     val id: String,
@@ -472,7 +481,14 @@ class Store(private val ctx: Context) {
         Net.fromMirrors(schoolUrls("index.json"), 8000, fetch = { url ->
             Net.get(bust(url), 6000)?.let(::parseSchoolIndex)?.takeIf { it.isNotEmpty() }
         }, accept = { result = it; true })
-        return result ?: bundledSchoolIndex()
+        return (result ?: bundledSchoolIndex()).map { school ->
+            val sources = pilotSources[school.file] ?: return@map school
+            val existingNames = school.units.map { it.name }.toSet()
+            val counts = cachedPilot(school.file.orEmpty())?.items.orEmpty().groupingBy(::unitOf).eachCount()
+            val extra = sources.values.filterNot { it in existingNames }
+                .map { SchoolUnit(it, counts[it] ?: 0) }
+            school.copy(units = school.units + extra)
+        }
     }
 
     /** 打包在 APK 里的学校目录（没有就返回空表，界面据此提示"取不到"） */
@@ -492,12 +508,31 @@ class Store(private val ctx: Context) {
     }
 
     /** 上次成功拉到的某校数据（只在文件对得上时才用，避免串校） */
-    fun cachedSchool(file: String): Snapshot? =
+    fun cachedSchool(file: String): Snapshot? {
+        val base = cachedSchoolBase(file)
+        val pilot = cachedPilot(file) ?: return base
+        return mergePilot(base ?: bundledSchool(file), pilot)
+    }
+
+    private fun cachedSchoolBase(file: String): Snapshot? =
         if (file.isNotEmpty() && prefs.getString("schoolFile", "") == file) {
             prefs.getString("schoolDataJson", null)?.let(Json::parseSnapshot)
         } else {
             null
         }
+
+    private fun cachedPilot(file: String): Snapshot? =
+        if (file in pilotSources) prefs.getString("pilotData:$file", null)?.let(Json::parseSnapshot) else null
+
+    private fun mergePilot(base: Snapshot?, pilot: Snapshot?): Snapshot? {
+        if (pilot == null) return base
+        val items = (base?.items.orEmpty() + pilot.items).distinctBy { it.id }
+            .sortedByDescending { it.date }
+        val bySource = items.groupBy { it.sourceId }.map { (id, entries) ->
+            SourceStat(id, entries.first().sourceName, entries.size)
+        }
+        return Snapshot(maxOf(base?.generatedAt.orEmpty(), pilot.generatedAt), items.size, items, bySource)
+    }
 
     private fun cacheSchool(file: String, raw: String, source: String) {
         prefs.edit()
@@ -518,7 +553,9 @@ class Store(private val ctx: Context) {
      */
     fun refreshSchool(file: String): Pair<Snapshot, String>? {
         if (file.isEmpty()) return null
-        val knownAt = cachedSchool(file)?.generatedAt ?: bundledSchool(file)?.generatedAt
+        val cachedBase = cachedSchoolBase(file)
+        val bundled = bundledSchool(file)
+        val knownAt = cachedBase?.generatedAt ?: bundled?.generatedAt
         var result: Triple<String, Snapshot, String>? = null
         Net.fromMirrors(schoolUrls(file), 8000, fetch = { url ->
             val raw = Net.get(bust(url), 6000) ?: return@fromMirrors null
@@ -529,13 +566,36 @@ class Store(private val ctx: Context) {
             if (fresh) result = it
             fresh
         })
-        result?.let { (raw, snap, label) ->
+        val onlineBase = result
+        onlineBase?.let { (raw, _, label) ->
             if (schoolFile == file) cacheSchool(file, raw, label)
-            return snap to label
         }
-        cachedSchool(file)?.let { return it to "本机缓存" }
-        bundledSchool(file)?.let { return it to "内置数据" }
-        return null
+
+        val cachedPilot = cachedPilot(file)
+        val sources = pilotSources[file]
+        var onlinePilot: Snapshot? = null
+        if (sources != null) {
+            val raw = Net.get(bust("$PILOT_BASE/$file"), 2500)
+            val snapshot = raw?.let(Json::parseSnapshot)
+            if (raw != null && snapshot != null && snapshot.generatedAt.isNotBlank() &&
+                snapshot.generatedAt >= cachedPilot?.generatedAt.orEmpty() &&
+                snapshot.items.all { it.id.isNotBlank() && sources[it.sourceId] == unitOf(it) }
+            ) {
+                prefs.edit().putString("pilotData:$file", raw).apply()
+                onlinePilot = snapshot
+            }
+        }
+
+        val snapshot = mergePilot(onlineBase?.second ?: cachedBase ?: bundled, onlinePilot ?: cachedPilot)
+            ?: return null
+        val label = when {
+            onlinePilot != null && onlineBase != null -> "${onlineBase.third} + 广州试点"
+            onlinePilot != null -> "广州试点"
+            onlineBase != null -> onlineBase.third
+            cachedBase != null || cachedPilot != null -> "本机缓存"
+            else -> "内置数据"
+        }
+        return snapshot to label
     }
 
     /** 把 dashboard-data.json 的地址换成 data/schools/<file>（与网页端同一套推导，四个镜像都能用） */
