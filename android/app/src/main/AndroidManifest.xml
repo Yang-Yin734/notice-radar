@@ -32,7 +32,7 @@
         <!-- 把下载到应用私有目录的 APK 以 content:// 形式交给系统安装器（Android 7+ 必须这样传文件） -->
         <provider
             android:name="androidx.core.content.FileProvider"
-            android:authorities="io.github.yangyin734.noticeradar.fileprovider"
+            android:authorities="${applicationId}.fileprovider"
             android:exported="false"
             android:grantUriPermissions="true">
             <meta-data

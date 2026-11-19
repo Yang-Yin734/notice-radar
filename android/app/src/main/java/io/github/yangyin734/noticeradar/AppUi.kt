@@ -124,12 +124,15 @@ fun NoticeRadarApp(store: Store, updateRequests: Int = 0) {
             notifyOn = false
             store.notifyEnabled = false
             NoticeNotify.schedule(context, false)
+        } else if (store.notifyEnabled) {
+            NoticeNotify.checkNow(context)
         }
     }
     // 应用升级会换掉 WorkManager 里的旧任务：开关是开的就补排一次
     LaunchedEffect(Unit) { if (store.notifyEnabled) NoticeNotify.schedule(context, true) }
     // 新版本提示：打开应用就检查一次（以前只在"设置 → 应用更新"里查，用户根本看不到）
     var updateVersion by remember { mutableStateOf<String?>(null) }
+
     LaunchedEffect(updateRequests) {
         if (updateRequests > 0) {
             tab = 0
@@ -199,13 +202,17 @@ fun NoticeRadarApp(store: Store, updateRequests: Int = 0) {
 
     /** 读学校目录（进"设置 → 学校/学院"时才真的去请求；失败就给内置目录） */
     fun loadSchoolIndex() {
-        if (schoolIndex != null || indexLoading) return
+        if (indexLoading) return
         indexLoading = true
         scope.launch {
+            if (schoolIndex == null) {
+                val bundled = withContext(Dispatchers.IO) { store.bundledSchoolIndex() }
+                if (bundled.isNotEmpty()) schoolIndex = bundled
+            }
             val list = withContext(Dispatchers.IO) { store.fetchSchoolIndex() }
             indexLoading = false
-            schoolIndex = list
-            if (list.isEmpty()) toast = "学校目录取不到，稍后再试"
+            if (list.isNotEmpty()) schoolIndex = list
+            else if (schoolIndex == null) toast = "学校目录取不到，稍后再试"
         }
     }
 
@@ -391,7 +398,17 @@ fun NoticeRadarApp(store: Store, updateRequests: Int = 0) {
                                 store.notifyEnabled = next
                                 NoticeNotify.schedule(context, next)
                                 if (next && !NoticeNotify.canPost(context)) {
-                                    notifyPerm.launch(Manifest.permission.POST_NOTIFICATIONS)
+                                    if (android.os.Build.VERSION.SDK_INT >= 33 &&
+                                        context.checkSelfPermission(Manifest.permission.POST_NOTIFICATIONS) != android.content.pm.PackageManager.PERMISSION_GRANTED
+                                    ) {
+                                        notifyPerm.launch(Manifest.permission.POST_NOTIFICATIONS)
+                                    } else {
+                                        val intent = android.content.Intent(android.provider.Settings.ACTION_APP_NOTIFICATION_SETTINGS)
+                                            .putExtra(android.provider.Settings.EXTRA_APP_PACKAGE, context.packageName)
+                                        runCatching { context.startActivity(intent) }
+                                    }
+                                } else if (next) {
+                                    NoticeNotify.checkNow(context)
                                 }
                             },
                             onClearRead = { read = mutableSetOf(); store.saveRead(emptySet()) },
@@ -910,6 +927,10 @@ private fun NoticeRow(notice: Notice, isRead: Boolean, isFav: Boolean, onOpen: (
                     Spacer(Modifier.height(7.dp))
                     TagLabel(tag)
                 }
+                if (notice.deadline != null && notice.deadlineEvidence != null) {
+                    Spacer(Modifier.height(4.dp))
+                    Text("日期依据：${notice.deadlineEvidence} · 点开核对原文", style = Type.micro, color = AppColors.muted)
+                }
             }
             // 收藏用矢量星，不用 ★/☆ 字符：字符星在不同 ROM 里字重和基线都不一样
             IconButton(
@@ -1068,6 +1089,32 @@ private fun StatsScreen(snapshot: Snapshot?) {
         item {
             SectionTitle("按来源", "${snapshot?.bySource?.size ?: 0} 个")
             BarList(snapshot?.bySource?.map { it.sourceName to it.count } ?: emptyList())
+        }
+        if (snapshot != null) {
+            item { SectionTitle("栏目抓取状态", "最近一次检查") }
+            val checks = snapshot.sourceChecks.values.sortedBy { it.name }
+            if (checks.isEmpty()) {
+                item { Text("这份快照暂无栏目检查记录", style = Type.micro, color = AppColors.muted) }
+            }
+            checks.forEach { check ->
+                item {
+                    Column {
+                        Text(check.name, style = Type.label, color = AppColors.ink)
+                        val late = check.consecutiveFailures >= 2
+                        Text(
+                            "${check.label}${if (late) " · 连续异常，数据可能滞后" else ""}",
+                            style = Type.micro,
+                            color = if (late) AppColors.accent else AppColors.muted,
+                        )
+                        val checked = check.checkedAt?.replace("T", " ")?.take(16) ?: "暂无"
+                        val succeeded = check.lastSuccessAt?.replace("T", " ")?.take(16) ?: "暂无"
+                        Text("检查 $checked · 上次成功 $succeeded（UTC）", style = Type.micro, color = AppColors.muted)
+                        if (check.attempts > 0) {
+                            Text("成功 ${check.successes} / ${check.attempts} 次（含重试）", style = Type.micro, color = AppColors.muted)
+                        }
+                    }
+                }
+            }
         }
         item {
             SectionTitle("按标签", "${tags.size} 类")
@@ -1385,7 +1432,11 @@ private fun SchoolOptionRow(school: SchoolInfo, selected: Boolean, onClick: () -
                     Spacer(Modifier.width(8.dp))
                 }
                 Text(
-                    if (school.active) "已接入" + (if (school.total > 0) " · ${school.total} 条" else "") else "待接入",
+                    when {
+                        school.active -> "已接入" + (if (school.total > 0) " · ${school.total} 条" else "")
+                        school.trial -> "试运行"
+                        else -> "待接入"
+                    },
                     style = Type.micro,
                     color = if (school.active) AppColors.ink2 else AppColors.muted,
                 )
@@ -1553,8 +1604,9 @@ private fun SchoolPickerCard(
                                 } else {
                                     // 待接入的必须说清楚为什么不能选，否则用户以为应用坏了
                                     pending = null
-                                    requestFor = s
-                                    note = "「${s.name}」还没有接入：需要有该校栏目的选择器配置才能抓取。"
+                                    requestFor = s.takeUnless { it.trial }
+                                    note = if (s.trial) "「${s.name}」正在验证采集，目前还不能订阅。"
+                                    else "「${s.name}」还没有接入：需要有该校栏目的选择器配置才能抓取。"
                                 }
                             },
                         )
@@ -1616,6 +1668,18 @@ private fun SchoolPickerCard(
 }
 
 @Composable
+private fun ReminderCheckText(label: String, check: ReminderCheck?) {
+    if (check == null) {
+        Text("$label：暂无记录", style = Type.micro, color = AppColors.muted)
+        return
+    }
+    val time = SimpleDateFormat("MM-dd HH:mm:ss", Locale.US).apply {
+        timeZone = java.util.TimeZone.getTimeZone("Asia/Shanghai")
+    }.format(Date(check.at))
+    Text("$label · $time（北京时间）\n${check.result}", style = Type.micro, color = AppColors.muted)
+}
+
+@Composable
 private fun SettingsScreen(
     store: Store,
     snapshot: Snapshot?,
@@ -1662,6 +1726,20 @@ private fun SettingsScreen(
         // 后台提醒（WorkManager 定时拉取 + 系统通知）
         item {
             SettingsSection("后台提醒") {
+                val context = LocalContext.current
+                var diagnostics by remember(store) { mutableStateOf(store.reminderDiagnostics()) }
+                var testStatus by remember { mutableStateOf("") }
+                val testPermission = rememberLauncherForActivityResult(ActivityResultContracts.RequestPermission()) { granted ->
+                    testStatus = if (granted && NoticeNotify.postTest(context)) {
+                        "已向系统提交测试通知，请查看通知中心。"
+                    } else {
+                        "测试通知未提交，请检查系统通知权限和「新通知」频道。"
+                    }
+                }
+                androidx.compose.runtime.DisposableEffect(store) {
+                    val unsubscribe = store.observeReminderDiagnostics { diagnostics = it }
+                    onDispose { unsubscribe() }
+                }
                 Text(
                     if (notifyOn) "已开启：系统大约每半小时检查一次，有新通知就弹一条提示。"
                     else "关闭中：只有你自己打开应用时，才知道有新通知。",
@@ -1669,6 +1747,22 @@ private fun SettingsScreen(
                     color = AppColors.ink2,
                     lineHeight = 20.sp,
                 )
+                if (notifyOn && schoolId.isNotEmpty() && units.isEmpty()) {
+                    Text("还没有订阅栏目。请展开「学校 / 学院」，至少勾选一项。", style = Type.label, color = AppColors.accent)
+                }
+                if (notifyOn) {
+                    val subscription = when {
+                        schoolId.isEmpty() -> "默认通知范围"
+                        units.isEmpty() -> "未选择"
+                        else -> units.sorted().joinToString("、")
+                    }
+                    Text("订阅栏目：$subscription", style = Type.micro, color = AppColors.muted)
+                    ReminderCheckText("定时检查", diagnostics.scheduled)
+                    ReminderCheckText("即时检查", diagnostics.manual)
+                    if (diagnostics.status.startsWith("已排队") ||
+                        (diagnostics.scheduled == null && diagnostics.manual == null && diagnostics.status.isNotBlank())
+                    ) Text(diagnostics.status, style = Type.micro, color = AppColors.muted)
+                }
                 Spacer(Modifier.height(Space.s))
                 Text(
                     "系统的省电策略会把它往后挪，时间不精确；想立刻看到就回上一节点「立即刷新」。",
@@ -1680,6 +1774,25 @@ private fun SettingsScreen(
                 ActionButton(if (notifyOn) "关闭提醒" else "开启提醒", enabled = true, primary = !notifyOn) {
                     onToggleNotify()
                 }
+                if (notifyOn) {
+                    Spacer(Modifier.height(Space.s))
+                    ActionButton("立即检查提醒", enabled = schoolId.isEmpty() || units.isNotEmpty()) {
+                        store.saveReminderStatus("已排队，联网后检查真实公告")
+                        NoticeNotify.checkNow(context)
+                    }
+                }
+                Spacer(Modifier.height(Space.s))
+                ActionButton("发送测试通知") {
+                    if (android.os.Build.VERSION.SDK_INT >= 33 &&
+                        context.checkSelfPermission(Manifest.permission.POST_NOTIFICATIONS) != android.content.pm.PackageManager.PERMISSION_GRANTED
+                    ) {
+                        testPermission.launch(Manifest.permission.POST_NOTIFICATIONS)
+                    } else {
+                        testStatus = if (NoticeNotify.postTest(context)) "已向系统提交测试通知，请查看通知中心。"
+                        else "测试通知未提交，请检查系统通知权限和「新通知」频道。"
+                    }
+                }
+                if (testStatus.isNotBlank()) Text(testStatus, style = Type.micro, color = AppColors.muted)
             }
         }
 

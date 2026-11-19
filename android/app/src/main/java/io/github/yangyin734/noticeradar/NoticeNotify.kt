@@ -15,10 +15,15 @@ import androidx.work.Constraints
 import androidx.work.CoroutineWorker
 import androidx.work.ExistingPeriodicWorkPolicy
 import androidx.work.NetworkType
+import androidx.work.ExistingWorkPolicy
+import androidx.work.OneTimeWorkRequestBuilder
 import androidx.work.PeriodicWorkRequestBuilder
 import androidx.work.WorkManager
 import androidx.work.WorkerParameters
+import androidx.work.workDataOf
 import kotlinx.coroutines.Dispatchers
+import kotlinx.coroutines.sync.Mutex
+import kotlinx.coroutines.sync.withLock
 import kotlinx.coroutines.withContext
 import java.util.concurrent.TimeUnit
 
@@ -34,7 +39,10 @@ object NoticeNotify {
     const val CHANNEL_ID = "new-notice"
     const val ACTION_OPEN_UPDATE = "io.github.yangyin734.noticeradar.OPEN_UPDATE"
     private const val UNIQUE_WORK = "notice-radar-poll"
+    private const val CHECK_NOW_WORK = "notice-radar-check-now"
+    internal const val MANUAL_CHECK = "manual-check"
     private const val NOTIFY_ID = 3401
+    private const val TEST_NOTIFY_ID = 3403
     private const val UPDATE_CHANNEL_ID = "app-update"
     private const val UPDATE_NOTIFY_ID = 3402
 
@@ -102,6 +110,7 @@ object NoticeNotify {
         val wm = WorkManager.getInstance(ctx)
         if (!enabled) {
             wm.cancelUniqueWork(UNIQUE_WORK)
+            wm.cancelUniqueWork(CHECK_NOW_WORK)
             return
         }
         ensureChannel(ctx)
@@ -112,54 +121,96 @@ object NoticeNotify {
         wm.enqueueUniquePeriodicWork(UNIQUE_WORK, ExistingPeriodicWorkPolicy.UPDATE, request)
     }
 
+    fun checkNow(ctx: Context) {
+        val request = OneTimeWorkRequestBuilder<NoticeWorker>()
+            .setInputData(workDataOf(MANUAL_CHECK to true))
+            .setConstraints(Constraints.Builder().setRequiredNetworkType(NetworkType.CONNECTED).build())
+            .build()
+        WorkManager.getInstance(ctx).enqueueUniqueWork(CHECK_NOW_WORK, ExistingWorkPolicy.KEEP, request)
+    }
+
     /**
      * 发一条汇总通知。挑最靠前的三条列出来，其余只在标题里计数——正文里塞不下也不该塞。
      */
     internal fun post(ctx: Context, picks: List<Notice>, total: Int): Boolean {
         if (picks.isEmpty()) return false
+        val title = if (total == 1) "有 1 条新通知" else "有 $total 条新通知"
+        val lines = picks.take(3).map { "· ${it.sourceName}：${it.title}" }
+        val clip = if (total > picks.take(3).size) "\n（另有 ${total - picks.take(3).size} 条，打开查看）" else ""
+        return sendNotice(ctx, NOTIFY_ID, title, picks.first().title, lines.joinToString("\n") + clip)
+    }
+
+    fun postTest(ctx: Context): Boolean = sendNotice(
+        ctx, TEST_NOTIFY_ID, "校园通知雷达 · 测试通知",
+        "这是一条测试消息，用于检查手机是否能显示提醒。",
+    )
+
+    private fun sendNotice(ctx: Context, id: Int, title: String, body: String, detail: String? = null): Boolean {
         ensureChannel(ctx)
         if (!canPost(ctx)) return false
-
         val intent = Intent(ctx, MainActivity::class.java).apply {
             flags = Intent.FLAG_ACTIVITY_NEW_TASK or Intent.FLAG_ACTIVITY_CLEAR_TOP
         }
         val flags = PendingIntent.FLAG_UPDATE_CURRENT or
             (if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.M) PendingIntent.FLAG_IMMUTABLE else 0)
-        val pending = PendingIntent.getActivity(ctx, NOTIFY_ID, intent, flags)
-
-        val title = if (total == 1) "有 1 条新通知" else "有 $total 条新通知"
-        val lines = picks.take(3).map { "· ${it.sourceName}：${it.title}" }
-        val clip = if (total > picks.take(3).size) "\n（另有 ${total - picks.take(3).size} 条，打开查看）" else ""
+        val pending = PendingIntent.getActivity(ctx, id, intent, flags)
 
         val built = NotificationCompat.Builder(ctx, CHANNEL_ID)
             .setSmallIcon(R.drawable.ic_notice)
             .setContentTitle(title)
-            .setContentText(picks.first().title)
-            .setStyle(NotificationCompat.BigTextStyle().bigText(lines.joinToString("\n") + clip))
+            .setContentText(body)
+            .setStyle(NotificationCompat.BigTextStyle().bigText(detail ?: body))
             .setPriority(NotificationCompat.PRIORITY_DEFAULT)
             .setAutoCancel(true)
             .setContentIntent(pending)
             .build()
-        return runCatching { NotificationManagerCompat.from(ctx).notify(NOTIFY_ID, built) }.isSuccess
+        return runCatching { NotificationManagerCompat.from(ctx).notify(id, built) }.isSuccess
     }
 }
 
 class NoticeWorker(ctx: Context, params: WorkerParameters) : CoroutineWorker(ctx, params) {
+    companion object {
+        private val deliveryLock = Mutex()
+    }
+
     override suspend fun doWork(): Result {
         val store = Store(applicationContext)
         if (!store.notifyEnabled) return Result.success()
-        NoticeNotify.checkAppUpdate(applicationContext, store)
+        // 公告提醒优先完成，版本镜像慢时不会拖住系统通知。
+        val result = deliveryLock.withLock { checkNotices(store) }
+        if (store.notifyEnabled) NoticeNotify.checkAppUpdate(applicationContext, store)
+        return result
+    }
 
+    private suspend fun checkNotices(store: Store): Result {
+        fun report(message: String) {
+            store.completeReminderCheck(message, inputData.getBoolean(NoticeNotify.MANUAL_CHECK, false))
+        }
         // 拉数据这一步是阻塞 IO（HttpURLConnection），挪到 IO 线程
         val schoolId = store.schoolId
         val schoolFile = store.schoolFile
         val units = store.schoolUnits()
-        if (schoolId.isNotEmpty() && schoolFile.isEmpty()) return Result.retry()
+        val startSince = store.notifySince
+        if (!store.notifyEnabled) return Result.success()
+        if (!NoticeNotify.canPost(applicationContext)) {
+            report("系统禁用了通知权限或「新通知」频道")
+            return Result.success()
+        }
+        if (schoolId.isNotEmpty() && (schoolFile.isEmpty() || units.isEmpty())) {
+            report("没有可检查的栏目，请在「学校 / 学院」至少勾选一项")
+            return Result.success()
+        }
         val fetched = withContext(Dispatchers.IO) {
-            if (schoolId.isNotEmpty()) store.refreshSchool(schoolFile) else store.refresh()
-        } ?: return Result.retry()
-        // 后台提醒只依据在线数据建立基线与发现新增；离线缓存用于浏览，不能当成新一轮抓取。
-        if (fetched.second == "本机缓存" || fetched.second == "内置数据") return Result.retry()
+            if (schoolId.isNotEmpty()) store.refreshSchool(schoolFile, onlineOnly = true)
+            else store.refresh(preferLatest = true)
+        }
+        if (!store.notifyEnabled || schoolId != store.schoolId || schoolFile != store.schoolFile ||
+            units != store.schoolUnits() || startSince != store.notifySince
+        ) return Result.success()
+        if (fetched == null) {
+            report("在线快照不可用，等待网络恢复后重试")
+            return Result.retry()
+        }
         val snapshot = fetched.first
 
         val visible = if (schoolId.isEmpty()) snapshot.items else snapshot.items.filter { unitOf(it) in units }
@@ -172,6 +223,7 @@ class NoticeWorker(ctx: Context, params: WorkerParameters) : CoroutineWorker(ctx
                 store.notifySince = since
                 store.saveNotified(visible.sortedBy { it.firstSeenAt }.map { it.id }.takeLast(NoticeNotify.MAX_IDS).toSet())
                 store.notifyScope = scope
+                report("已建立提醒基线，等待此后采集到的新公告")
                 return Result.success()
             }
             // 新开启或换校：保留开启之后、首次后台运行之前发现的新条目。
@@ -187,6 +239,7 @@ class NoticeWorker(ctx: Context, params: WorkerParameters) : CoroutineWorker(ctx
         val picks = fresh.sortedByDescending { it.date }.take(3)
         if (picks.isNotEmpty() && !NoticeNotify.post(applicationContext, picks, fresh.size)) {
             // 权限、频道或系统服务阻止发送时，不把通知记成已送达；下轮仍可再试。
+            report("系统未接受通知，请检查通知权限与频道")
             return Result.success()
         }
 
@@ -195,6 +248,14 @@ class NoticeWorker(ctx: Context, params: WorkerParameters) : CoroutineWorker(ctx
             .takeLast(NoticeNotify.MAX_IDS)
             .toSet()
         store.saveNotified(merged)
+        val seen = visible.maxOfOrNull { it.firstSeenAt }?.takeIf { it.isNotBlank() }
+            ?.replace("T", " ")?.take(16)
+        val outcome = when {
+            fresh.isNotEmpty() -> "已向系统提交 ${fresh.size} 条新公告"
+            visible.isEmpty() -> "线上快照暂无已选栏目公告"
+            else -> "没有需要提醒的新公告"
+        }
+        report(outcome + "（${fetched.second}" + (seen?.let { " · 最新入库 $it UTC" } ?: "") + "）")
         return Result.success()
     }
 }

@@ -40,9 +40,38 @@ data class Notice(
     val unit: String? = null,
     /** 截止日（YYYY-MM-DD），出现在正文里的办事型通知才有；老数据没有这个字段。 */
     val deadline: String? = null,
+    val deadlineEvidence: String? = null,
 )
 
 data class SourceStat(val sourceId: String, val sourceName: String, val count: Int)
+
+data class ReminderCheck(val at: Long, val result: String)
+
+data class ReminderDiagnostics(
+    val status: String,
+    val scheduled: ReminderCheck?,
+    val manual: ReminderCheck?,
+)
+
+data class SourceCheck(
+    val name: String,
+    val outcome: String,
+    val checkedAt: String?,
+    val lastSuccessAt: String?,
+    val attempts: Int,
+    val successes: Int,
+    val consecutiveFailures: Int,
+) {
+    val label: String get() = when (outcome) {
+        "ok" -> "解析成功"
+        "network" -> "连接失败"
+        "timeout" -> "请求超时"
+        "restricted" -> "访问受限"
+        "http" -> "HTTP 请求失败"
+        "empty" -> "未解析出通知"
+        else -> "抓取或解析异常"
+    }
+}
 
 /** 一份数据快照（内置或从镜像拉到的）。 */
 data class Snapshot(
@@ -50,6 +79,7 @@ data class Snapshot(
     val total: Int,
     val items: List<Notice>,
     val bySource: List<SourceStat>,
+    val sourceChecks: Map<String, SourceCheck> = emptyMap(),
 )
 
 /**
@@ -139,6 +169,7 @@ data class SchoolInfo(
 ) {
     /** 只有 active 才真的能抓到通知；pending 只是目录条目，不能假装能用 */
     val active: Boolean get() = status == "active" && !file.isNullOrEmpty()
+    val trial: Boolean get() = status == "trial"
 
     /** 展示用位置：「四川省 · 成都市」（直辖市与成人高校可能没有城市） */
     val where: String get() = listOf(province, city).filter { it.isNotEmpty() }.joinToString(" · ")
@@ -203,13 +234,13 @@ fun parseSchoolIndex(json: String): List<SchoolInfo> {
 fun searchSchools(list: List<SchoolInfo>, query: String, limit: Int = 40): List<SchoolInfo> {
     val q = query.trim().lowercase()
     val hit = list.filter { s ->
-        if (q.isEmpty()) return@filter s.active || s.featured
+        if (q.isEmpty()) return@filter s.active || s.trial || s.featured
         listOf(s.name, s.province, s.city, s.pinyin, s.abbr, s.code).any { it.lowercase().contains(q) }
     }
     return hit
         .sortedWith(
             compareBy(
-                { if (it.active) 0 else 1 },
+                { if (it.active) 0 else if (it.trial) 1 else 2 },
                 { if (it.featured) 0 else 1 },
                 { when (it.level) { "本科" -> 0; "专科" -> 1; else -> 2 } },
                 { it.name },
@@ -309,6 +340,7 @@ object Json {
                     firstSeenAt = n.optString("firstSeenAt"),
                     unit = n.optText("unit"),
                     deadline = n.optText("deadline"),
+                    deadlineEvidence = n.optText("deadlineEvidence"),
                 )
             }
             if (items.isEmpty()) {
@@ -319,7 +351,16 @@ object Json {
                     val s = srcArr.optJSONObject(i) ?: return@mapNotNull null
                     SourceStat(s.optString("sourceId"), s.optString("sourceName"), s.optInt("count"))
                 }
-                Snapshot(root.optString("generatedAt"), root.optInt("total", items.size), items, bySource)
+                val rawChecks = root.optJSONObject("sourceChecks")
+                val checks = rawChecks?.keys()?.asSequence()?.mapNotNull { id ->
+                    val c = rawChecks.optJSONObject(id) ?: return@mapNotNull null
+                    id to SourceCheck(
+                        c.optText("name") ?: id, c.optString("outcome"), c.optText("checkedAt"),
+                        c.optText("lastSuccessAt"), c.optInt("attempts"), c.optInt("successes"),
+                        c.optInt("consecutiveFailures"),
+                    )
+                }?.toMap().orEmpty()
+                Snapshot(root.optString("generatedAt"), root.optInt("total", items.size), items, bySource, checks)
             }
         } catch (e: Exception) {
             null
@@ -374,12 +415,15 @@ object Net {
             // 这里显式声明按响应头走，不做本地强缓存。
             useCaches = false
         }
-        val raw = conn.inputStream
-        val gzipped = conn.contentEncoding?.contains("gzip", ignoreCase = true) == true
-        val stream = if (gzipped) java.util.zip.GZIPInputStream(raw) else raw
-        val text = stream.bufferedReader().use(BufferedReader::readText)
-        conn.disconnect()
-        text
+        try {
+            conn.inputStream.use { raw ->
+                val gzipped = conn.contentEncoding?.contains("gzip", ignoreCase = true) == true
+                val stream = if (gzipped) java.util.zip.GZIPInputStream(raw) else raw
+                stream.bufferedReader().use(BufferedReader::readText)
+            }
+        } finally {
+            conn.disconnect()
+        }
     } catch (e: Exception) {
         null
     }
@@ -422,7 +466,7 @@ class Store(private val ctx: Context) {
      * 所以这里加一道新鲜度判断：拿到的 `generatedAt` 若比本机已有的还旧，就继续试下一个镜像，
      * 都试完仍不如本机就退回本机已有的那份 —— 宁可用缓存，也不要用更旧的数据覆盖。
      */
-    fun refresh(): Pair<Snapshot, String>? {
+    fun refresh(preferLatest: Boolean = false): Pair<Snapshot, String>? {
         val knownAt = cached()?.generatedAt ?: bundled()?.generatedAt
         var best: Triple<String, Snapshot, String>? = null
         Net.fromMirrors(DATA_URLS, 8000, fetch = { url ->
@@ -434,7 +478,7 @@ class Store(private val ctx: Context) {
             val at = candidate.second.generatedAt
             if ((knownAt == null || at >= knownAt) &&
                 (best == null || at > best!!.second.generatedAt)) best = candidate
-            best != null
+            best != null && !preferLatest
         })
         best?.let { (raw, snap, label) ->
             cache(raw, label)
@@ -477,11 +521,21 @@ class Store(private val ctx: Context) {
 
     /** 学校目录：先按 DATA_URLS 的镜像顺序试，全失败就退回**内置目录**（离线也要能选校） */
     fun fetchSchoolIndex(): List<SchoolInfo> {
-        var result: List<SchoolInfo>? = null
+        var result: Pair<List<SchoolInfo>, Boolean>? = null
         Net.fromMirrors(schoolUrls("index.json"), 8000, fetch = { url ->
-            Net.get(bust(url), 6000)?.let(::parseSchoolIndex)?.takeIf { it.isNotEmpty() }
+            val raw = Net.get(bust(url), 6000) ?: return@fromMirrors null
+            val entries = parseSchoolIndex(raw).takeIf { it.isNotEmpty() } ?: return@fromMirrors null
+            val hasTrial = JSONObject(raw).optJSONObject("counts")?.has("trial") == true
+            entries to hasTrial
         }, accept = { result = it; true })
-        return (result ?: bundledSchoolIndex()).map { school ->
+        val online = result
+        val bundled = if (online == null || !online.second) bundledSchoolIndex() else emptyList()
+        val localTrials = bundled.filter { it.trial }.associateBy { it.id }
+        return (online?.first ?: bundled).map { entry ->
+            // 旧目录没有试运行字段。新目录发布后，以线上状态为准。
+            val school = if (online?.second == false && entry.status == "pending") {
+                localTrials[entry.id] ?: entry
+            } else entry
             val sources = pilotSources[school.file] ?: return@map school
             val existingNames = school.units.map { it.name }.toSet()
             val counts = cachedPilot(school.file.orEmpty())?.items.orEmpty().groupingBy(::unitOf).eachCount()
@@ -531,7 +585,11 @@ class Store(private val ctx: Context) {
         val bySource = items.groupBy { it.sourceId }.map { (id, entries) ->
             SourceStat(id, entries.first().sourceName, entries.size)
         }
-        return Snapshot(maxOf(base?.generatedAt.orEmpty(), pilot.generatedAt), items.size, items, bySource)
+        val checks = base?.sourceChecks.orEmpty().toMutableMap()
+        pilot.sourceChecks.forEach { (id, check) ->
+            if (check.checkedAt.orEmpty() >= checks[id]?.checkedAt.orEmpty()) checks[id] = check
+        }
+        return Snapshot(maxOf(base?.generatedAt.orEmpty(), pilot.generatedAt), items.size, items, bySource, checks)
     }
 
     private fun cacheSchool(file: String, raw: String, source: String) {
@@ -551,7 +609,7 @@ class Store(private val ctx: Context) {
      * 拉某校的数据文件：网络（按镜像顺序）→ 本机缓存 → APK 内置。
      * 三级兜底是刻意的：用户选了学校之后，**哪怕离线也不该突然变回默认学校的数据**。
      */
-    fun refreshSchool(file: String): Pair<Snapshot, String>? {
+    fun refreshSchool(file: String, onlineOnly: Boolean = false): Pair<Snapshot, String>? {
         if (file.isEmpty()) return null
         val cachedBase = cachedSchoolBase(file)
         val bundled = bundledSchool(file)
@@ -563,8 +621,8 @@ class Store(private val ctx: Context) {
             Triple(raw, snap, labelOf(url))
         }, accept = {
             val fresh = knownAt == null || it.second.generatedAt >= knownAt
-            if (fresh) result = it
-            fresh
+            if (fresh && (result == null || it.second.generatedAt > result!!.second.generatedAt)) result = it
+            fresh && !onlineOnly
         })
         val onlineBase = result
         onlineBase?.let { (raw, _, label) ->
@@ -586,16 +644,50 @@ class Store(private val ctx: Context) {
             }
         }
 
-        val snapshot = mergePilot(onlineBase?.second ?: cachedBase ?: bundled, onlinePilot ?: cachedPilot)
-            ?: return null
-        val label = when {
-            onlinePilot != null && onlineBase != null -> "${onlineBase.third} + 广州试点"
-            onlinePilot != null -> "广州试点"
-            onlineBase != null -> onlineBase.third
-            cachedBase != null || cachedPilot != null -> "本机缓存"
+        val snapshot = if (onlineOnly) mergePilot(onlineBase?.second, onlinePilot)
+        else mergePilot(onlineBase?.second ?: cachedBase ?: bundled, onlinePilot ?: cachedPilot)
+        return snapshot?.let { it to schoolRefreshLabel(onlineBase?.third, onlinePilot != null, cachedBase != null || cachedPilot != null) }
+    }
+
+    private fun schoolRefreshLabel(base: String?, hasPilot: Boolean, hasCache: Boolean): String =
+        when {
+            hasPilot && base != null -> "$base + 广州试点"
+            hasPilot -> "广州试点"
+            base != null -> base
+            hasCache -> "本机缓存"
             else -> "内置数据"
         }
-        return snapshot to label
+
+    fun reminderDiagnostics(): ReminderDiagnostics = ReminderDiagnostics(
+        prefs.getString("reminderStatus", "").orEmpty(),
+        readReminderCheck("scheduled"),
+        readReminderCheck("manual"),
+    )
+
+    private fun readReminderCheck(kind: String): ReminderCheck? {
+        val at = prefs.getLong("reminder:$kind:at", 0L)
+        if (at == 0L) return null
+        return ReminderCheck(at, prefs.getString("reminder:$kind:result", "").orEmpty())
+    }
+
+    fun saveReminderStatus(message: String) {
+        prefs.edit().putString("reminderStatus", message).apply()
+    }
+
+    fun completeReminderCheck(message: String, manual: Boolean) {
+        val kind = if (manual) "manual" else "scheduled"
+        prefs.edit().putString("reminderStatus", message)
+            .putLong("reminder:$kind:at", System.currentTimeMillis())
+            .putString("reminder:$kind:result", message)
+            .apply()
+    }
+
+    fun observeReminderDiagnostics(onChange: (ReminderDiagnostics) -> Unit): () -> Unit {
+        val listener = android.content.SharedPreferences.OnSharedPreferenceChangeListener { _, key ->
+            if (key == "reminderStatus" || key?.startsWith("reminder:") == true) onChange(reminderDiagnostics())
+        }
+        prefs.registerOnSharedPreferenceChangeListener(listener)
+        return { prefs.unregisterOnSharedPreferenceChangeListener(listener) }
     }
 
     /** 把 dashboard-data.json 的地址换成 data/schools/<file>（与网页端同一套推导，四个镜像都能用） */
