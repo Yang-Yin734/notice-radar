@@ -62,12 +62,13 @@ test('体验：搜索输入合并成一次重建（90ms），别每个字都重�
   assert.match(html, /setTimeout\(function \(\) \{ state\.query = value; renderList\(\); \}, 90\)/, '输入防抖');
 });
 
-test('体验：首次使用有一行提示，点过就记住', () => {
+test('体验：通知页提供常驻选校、搜索和独立排序入口', () => {
   const html = render();
-  assert.match(html, /id="tips"/, '提示条存在');
-  assert.match(html, /id="tips-close"/, '可关闭');
-  assert.match(html, /notice-radar:tips/, '关闭状态持久化');
-  assert.match(html, /第一次用/, '文案别写成内部黑话');
+  const tools = html.slice(html.indexOf('<div class="feed-tools">'), html.indexOf('<div class="chips"'));
+  assert.match(tools, /id="feed-school"[^>]*data-pick-school/);
+  assert.match(tools, /id="q"[^>]*aria-label="搜索通知"/);
+  assert.match(tools, /id="order"[^>]*aria-pressed="false"/);
+  assert.doesNotMatch(html, /id="tips"|notice-radar:tips/);
 });
 
 test('体验：屏幕外卡片跳过布局（content-visibility），后台更新挪到空闲时', () => {

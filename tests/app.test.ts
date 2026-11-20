@@ -117,29 +117,24 @@ test('应用：版本信息只做说明（网页版不提示更新）', () => {
   assert.ok(!html.includes("kind === 'apk'"), '不会再出现"下载 APK"当作更新');
 });
 
-test('应用：iOS 引导"添加到主屏幕"而不是下载 APK', () => {
+test('应用：iOS 安装步骤在设置中按需展开', () => {
   const history = emptyHistory();
   appendHistory(history, [notice({ id: 'a' })]);
   const html = renderDashboard(history);
 
-  assert.match(html, /iPhone\|iPad\|iPod/, '能识别 iOS');
-  assert.match(html, /装成 iPhone 应用/, 'iOS 上换文案');
-  assert.match(html, /用 <b>Safari<\/b> 打开本页/, '设置里写清 iOS 步骤');
-  assert.match(html, /iOS 不允许像 Android 那样直接装安装包/, '如实说明 iOS 的限制');
+  assert.match(html, /<summary>iPhone \/ iPad 添加到主屏幕<\/summary>/, '设置里可展开 iOS 安装步骤');
+  assert.match(html, /在 Safari 打开本页，点「分享」，再选「添加到主屏幕」/, '说明系统操作');
 });
 
-test('应用：APK 下载入口在显眼位置（顶部横幅 + 关于里的大按钮）', () => {
+test('应用：APK 保留设置内的独立下载入口', () => {
   const history = emptyHistory();
   appendHistory(history, [notice({ id: 'a' })]);
   const html = renderDashboard(history, { apkUrl: 'https://example.com/notice-radar.apk' });
   const boot = bootstrapOf(html);
 
   assert.equal(boot.apkUrl, 'https://example.com/notice-radar.apk', '下载地址进 bootstrap（fork 可改）');
-  assert.match(html, /id="install-banner"/, '列表顶部有安装横幅');
-  assert.match(html, /id="apk-download-top" href="https:\/\/example\.com\/notice-radar\.apk"/, '横幅里的下载按钮');
-  assert.match(html, /id="apk-download-about"/, '"关于"里的大按钮');
-  assert.match(html, /Android\/i\.test\(ua\)/, '只在 Android 上弹出 APK 横幅');
-  assert.match(html, /notice-radar:install-dismissed/, '关掉后不再打扰（记在本机）');
+  assert.match(html, /href="https:\/\/example\.com\/notice-radar\.apk" id="apk-download-about"/, '设置内有 Android 下载链接');
+  assert.doesNotMatch(html, /id="install-banner"|id="apk-download-top"/, '阅读页没有重复安装入口');
 });
 
 test('应用：数据源是「内置优先 + 多镜像」，github.io 不排第一', () => {
@@ -168,7 +163,7 @@ test('应用：网页版不弹更新提示，且链接永远是最新（自动�
   assert.match(html, /function activateQuietly/, '新外壳静默接管');
   assert.match(html, /document\.visibilityState === 'hidden'/, '只在页面不可见时静默刷新，绝不打断阅读');
   assert.match(html, /SKIP_WAITING/, '让新 Service Worker 立即接管');
-  assert.match(html, /自动跟随最新版本/, '设置里说明网页版会自动跟随最新');
+  assert.match(html, /刷新页面即可更新/, '检测到更新时在设置中给出简短操作');
 });
 
 test('应用：底部导航始终固定在视口底部（不能掉到页面最下端）', () => {

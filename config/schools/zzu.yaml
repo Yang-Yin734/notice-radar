@@ -137,6 +137,20 @@ sources:
       - 校友
       - 捐赠
 
+  - id: sthj-notices
+    name: 生态与环境学院·通知公告
+    url: https://www7.zzu.edu.cn/sthj/tzgg.htm
+    adapter: html-list
+    category: 综合
+    collectOnly: true
+    note: 学院公开通知。标题与发布日期分别取 h3 和 span，详情链接位于通知公告栏目。
+    selectors:
+      item: '.newlist1 ul.list > li:has(a[href^="info/1052/"])'
+      title: a h3
+      link: a@href
+      date: a span
+    exclude: [名单, 公示, 招标, 采购, 中标, 成交, 招聘]
+
   - id: jwc-xwkd
     name: 教务部·新闻快递
     url: https://www5.zzu.edu.cn/jwc/index/xwkd.htm

@@ -78,6 +78,7 @@ export function renderDashboard(history: History, options: DashboardOptions = {}
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>${escapeHtml(title)}</title>
 <meta name="description" content="高校官网通知的自动归档与检索：notice-radar 定时抓取，手机上可添加到主屏幕当应用用。">
+<meta name="notice-radar-version" content="当前页面 v${escapeHtml(version)}">
 <meta name="theme-color" id="theme-color" content="#FBFAF7">
 <meta name="color-scheme" content="light dark">
 <meta name="apple-mobile-web-app-capable" content="yes">
@@ -125,6 +126,7 @@ export function renderDashboard(history: History, options: DashboardOptions = {}
     --tag-practice:#5E5680; --tag-academic:#2F6F6B; --tag-other:#6E6A63; }
 
   * { box-sizing:border-box; -webkit-tap-highlight-color:transparent; }
+  [hidden] { display:none !important; }
   html, body { max-width:100%; overflow-x:hidden; }
   body { margin:0; background:var(--bg); color:var(--ink);
     /* 系统 UI 字体优先：Windows/macOS/Android 各用平台自带字体，
@@ -137,35 +139,29 @@ export function renderDashboard(history: History, options: DashboardOptions = {}
     padding:calc(10px + env(safe-area-inset-top)) 14px 10px;
     background:var(--card); border-bottom:1px solid var(--line); }
   .brand { font-weight:700; font-size:17px; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; min-width:0; }
-  .pill { font-size:11px; color:var(--muted); background:var(--bar); padding:3px 9px; border-radius:999px;
-    white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
   .grow { flex:1 1 auto; min-width:0; }
   .iconbtn { border:1px solid var(--line); background:var(--card); color:var(--ink); white-space:nowrap;
     border-radius:10px; padding:7px 11px; font-size:13px; cursor:pointer;
     display:inline-flex; align-items:center; justify-content:center; gap:5px; }
   .iconbtn:active { transform:scale(.97); }
-  /* 窄屏顶栏放不下时收起统计药丸（未读数在标签栏也有），保证品牌与按钮不折行 */
-  @media (max-width:440px) { .pill { display:none; } }
 
   main { max-width:760px; margin:0 auto; padding:12px 12px 20px; }
   .view[hidden] { display:none; }
 
-  /* 安装横幅：只在 Android 上出现，可关掉（选择记在本机） */
-  .installbanner { display:flex; align-items:center; gap:10px; margin-bottom:10px; padding:11px 13px;
-    border-radius:10px; background:var(--card); border:1px solid var(--line); color:var(--ink); }
-  .installbanner[hidden] { display:none; }
-  .installbanner .ib-text { flex:1; min-width:0; display:flex; flex-direction:column; gap:2px; }
-  .installbanner .ib-text b { font-size:14px; }
-  .installbanner .ib-text span { font-size:11px; color:var(--muted); }
-  .ib-close { border:none; background:transparent; color:var(--muted); font-size:14px; cursor:pointer; padding:6px; }
   .btn { display:inline-block; text-decoration:none; border:none; cursor:pointer; font-size:13px;
     padding:9px 16px; border-radius:10px; white-space:nowrap; }
   .btn.primary { background:var(--accent); color:#fff; font-weight:600; }
   .btn.big { display:block; text-align:center; font-size:15px; padding:14px; margin:12px 0 8px; }
 
-  .controls { display:flex; gap:8px; margin-bottom:10px; min-width:0; }
+  .feed-tools { display:grid; grid-template-columns:minmax(0,1fr) auto; gap:10px; margin:4px 0 12px; }
+  .school-trigger { grid-column:1/-1; justify-self:start; max-width:100%; min-height:44px;
+    display:flex; align-items:center; gap:8px; padding:0; border:0; color:var(--ink);
+    background:none; font-size:clamp(19px,4vw,26px); font-weight:650; text-align:left; cursor:pointer; }
+  .school-trigger svg { flex:none; width:16px; height:16px; fill:none; stroke:var(--accent); stroke-width:1.6; }
+  #order { min-height:44px; }
+  #order[aria-pressed="true"] { color:var(--accent); border-color:var(--accent); background:var(--sunken); font-weight:600; }
   /* min-width:0 是关键：flex 子项默认 min-width:auto，输入框的固有宽度会把整页撑出屏幕 */
-  #q { flex:1; min-width:0; padding:11px 13px; border:1px solid var(--line); border-radius:12px; font-size:15px;
+  #q { min-width:0; padding:11px 13px; border:1px solid var(--line); border-radius:12px; font-size:15px;
     background:var(--card); color:var(--ink); }
   #q:focus { outline:2px solid var(--accent); outline-offset:-1px; border-color:var(--accent); }
   .chips { display:flex; gap:16px; overflow-x:auto; padding:2px 1px 0;
@@ -176,22 +172,20 @@ export function renderDashboard(history: History, options: DashboardOptions = {}
     border-radius:0; padding:7px 1px 9px; font-size:13px; cursor:pointer; white-space:nowrap;
     border-bottom:2px solid transparent; margin-bottom:-1px; }
   .chip.active { color:var(--ink); border-bottom-color:var(--accent); font-weight:600; }
-  .chip b { font-weight:400; opacity:.6; margin-left:4px; font-variant-numeric:tabular-nums; }
 
-  section.group h2 { font-size:13px; margin:16px 2px 8px; color:var(--muted); font-weight:600;
-    display:flex; align-items:center; gap:8px; }
-  section.group h2 .n { font-size:11px; background:var(--bar); padding:1px 8px; border-radius:999px; }
-  .list { display:grid; gap:8px; }
+  section.group h2 { font-size:14px; margin:20px 0 0; padding:0 0 8px; color:var(--ink); font-weight:650; }
+  .list { background:var(--card); border-block:1px solid var(--line); }
 
-  /* 卡片：去掉 box-shadow 改 1px 描边 —— 阴影叠在浅底上会糊出一圈"浮起感"，书页不该浮起来 */
-  .item { background:var(--card); border:1px solid var(--line); border-radius:10px; padding:12px 13px;
-    position:relative; min-width:0; display:flex; flex-direction:column; gap:6px; }
+  /* 同一天的公告共用一组边界，条目用细线分隔。 */
+  .item { padding:12px 13px; position:relative; min-width:0; display:grid;
+    grid-template-columns:minmax(0,1fr) 44px; column-gap:8px; row-gap:4px; }
+  .item + .item { border-top:1px solid var(--line); }
   .item.unread::before { content:""; position:absolute; left:-1px; top:10px; bottom:10px; width:2px;
     border-radius:0 2px 2px 0; background:var(--accent); }
   .item.read { opacity:.7; }
-  .meta { display:flex; align-items:center; gap:8px; font-size:11px; color:var(--muted); padding-right:34px; min-width:0; }
+  .meta { grid-column:1; display:flex; align-items:center; gap:8px; font-size:12px; color:var(--muted); min-width:0; }
   .meta .from { overflow:hidden; text-overflow:ellipsis; white-space:nowrap; min-width:0; }
-  .title { color:var(--ink); text-decoration:none; font-size:15px; line-height:1.5; padding-right:34px;
+  .title { grid-column:1; color:var(--ink); text-decoration:none; font-size:15px; line-height:1.5;
     overflow-wrap:anywhere; }
   /* 标签：白字压彩色块太吵，改成同色描边 + 同色文字，一行里有五个也不打架 */
   .tag { display:inline-block; font-size:11px; line-height:1.5; padding:0 5px; margin-right:6px;
@@ -201,8 +195,9 @@ export function renderDashboard(history: History, options: DashboardOptions = {}
     font-variant-numeric:tabular-nums; }
   .due.urgent { color:var(--accent); font-weight:600; }
   .due.over { opacity:.6; }
-  .star { position:absolute; right:4px; bottom:4px; border:none; background:transparent; color:var(--muted);
-    cursor:pointer; opacity:.55; padding:6px; display:flex; }
+  .item > details { grid-column:1/-1; }
+  .star { grid-column:2; grid-row:1 / span 2; min-height:44px; align-self:center; border:none; background:transparent;
+    color:var(--muted); cursor:pointer; display:grid; place-items:center; }
   .star svg { width:17px; height:17px; fill:none; stroke:currentColor; stroke-width:1.7; stroke-linejoin:round; }
   .star.on { opacity:1; color:var(--accent); }
   .star.on svg { fill:currentColor; }
@@ -220,8 +215,6 @@ export function renderDashboard(history: History, options: DashboardOptions = {}
   .src-bar i { display:block; height:100%; background:var(--ink2); }
   .src b { flex:0 0 30px; text-align:right; font-variant-numeric:tabular-nums; }
   .about p { font-size:13px; line-height:1.85; color:var(--muted); margin:0 0 10px; }
-  .about a { color:var(--accent); }
-  .kbd { background:var(--bar); border-radius:6px; padding:1px 7px; font-size:13px; color:var(--ink); }
   .empty { text-align:center; color:var(--muted); font-size:13px; padding:34px 10px; }
 
   /* 设置页 */
@@ -231,6 +224,20 @@ export function renderDashboard(history: History, options: DashboardOptions = {}
   .row-main { flex:1; min-width:0; display:flex; flex-direction:column; gap:3px; }
   .row-main b { font-size:15px; }
   .row-main span { font-size:11px; color:var(--muted); }
+  #school-picker { margin-top:14px; }
+  #school-search { width:100%; padding:10px 12px; border:1px solid var(--line); border-radius:10px;
+    color:var(--ink); background:var(--bg); font:inherit; }
+  #school-list { max-height:min(48vh,420px); overflow:auto; margin:8px 0; }
+  .school-option { width:100%; display:grid; grid-template-columns:minmax(0,1fr) auto; align-items:center;
+    gap:12px; padding:10px 8px; text-align:left; border:0; border-bottom:1px solid var(--line);
+    background:transparent; color:var(--ink); cursor:pointer; }
+  .school-option[aria-pressed="true"] { background:var(--sunken); color:var(--accent); }
+  .school-location { display:block; margin-top:2px; color:var(--muted); font-size:12px; }
+  #unit-box { border-top:1px solid var(--line); padding-top:12px; }
+  .unit-actions { margin:8px 0; }
+  .empty .btn { margin-top:10px; }
+  .install-steps { margin-top:12px; }
+  .install-steps summary { cursor:pointer; }
   .hint { font-size:13px; color:var(--muted); line-height:1.75; margin:8px 0 0; }
   .hint a { color:var(--accent); }
   .btn.ghost { background:transparent; border:1px solid var(--line); color:var(--ink); }
@@ -298,21 +305,12 @@ export function renderDashboard(history: History, options: DashboardOptions = {}
   }
   .item:active, .chip:active { transform: scale(.994); }
   .iconbtn:active, .tabbar button:active, .btn:active { transform: scale(.94); }
-  .tips { display:flex; flex-wrap:wrap; align-items:center; gap:4px 8px; margin:0 0 10px;
-    font-size:13px; line-height:1.7; color:var(--muted); }
-  .tips b { color:var(--ink); font-weight:600; }
-  .tips code { background:var(--bar); border-radius:6px; padding:1px 6px; font-size:12px; color:var(--ink); }
-  .tips .sep { opacity:.5; }
-  .tips button { margin-left:auto; background:none; border:0; color:var(--muted); font-size:12px;
-    padding:4px 6px; cursor:pointer; border-radius:6px; }
-  .tips button:hover { background:var(--bar); color:var(--ink); }
 </style>
 </head>
 <body>
 
 <header class="topbar">
   <span class="brand">${escapeHtml(title)}</span>
-  <span class="pill" id="pill">…</span>
   <span class="grow"></span>
   <button class="iconbtn" id="theme" title="切换深浅色">◐</button>
   <button class="iconbtn" id="refresh" title="拉取最新数据">刷新</button>
@@ -320,22 +318,14 @@ export function renderDashboard(history: History, options: DashboardOptions = {}
 
 <main>
   <section class="view" id="view-list">
-    <div class="installbanner" id="install-banner" hidden>
-      <div class="ib-text"><b id="install-title">装成手机应用更方便</b><span id="install-desc">下载安装包后不用每次找浏览器</span></div>
-      <a class="btn primary" id="apk-download-top" href="${escapeHtml(apkUrl)}">下载 APK</a>
-      <button class="ib-close" id="apk-dismiss" aria-label="不再提示">✕</button>
+    <div class="feed-tools">
+      <button class="school-trigger" id="feed-school" type="button" data-pick-school>
+        <span id="feed-school-name">全部学校</span><svg viewBox="0 0 16 16" aria-hidden="true"><path d="m4 6 4 4 4-4"/></svg>
+      </button>
+      <input id="q" type="search" placeholder="搜索通知" aria-label="搜索通知" enterkeyhint="search">
+      <button class="iconbtn" id="order" type="button" aria-pressed="false">按截止</button>
     </div>
-    <div class="controls"><input id="q" type="search" placeholder="搜索标题，例如：退课 / 四六级 / 推免" enterkeyhint="search"></div>
-    <div class="chips" id="chips"></div>
-    <div class="tips" id="tips" hidden>
-      <b>第一次用？</b>
-      <span>搜关键词，比如 <code>退课</code>、<code>四六级</code></span>
-      <span class="sep">·</span>
-      <span>点上面按钮按来源筛</span>
-      <span class="sep">·</span>
-      <span>点星标收藏，设置里只看已接入的学校</span>
-      <button id="tips-close" type="button">知道了</button>
-    </div>
+    <div class="chips" id="chips" role="group" aria-label="通知来源"></div>
     <details id="source-health" class="card" hidden></details>
     <div id="list"></div>
   </section>
@@ -358,7 +348,7 @@ export function renderDashboard(history: History, options: DashboardOptions = {}
       <div id="tags"></div>
     </div>
     <div class="card">
-      <h3>星期分布（学校习惯哪天发通知）</h3>
+      <h3>星期分布</h3>
       <div class="trend" id="weekdays"></div>
     </div>
   </section>
@@ -367,51 +357,45 @@ export function renderDashboard(history: History, options: DashboardOptions = {}
     <div class="card" id="school-card">
       <h3>学校 / 学院</h3>
       <div class="row">
-        <div class="row-main">
-          <b id="school-state">未选择（正在显示默认学校）</b>
-          <span id="school-hint">点右侧按钮搜索并切换学校，再勾选你关心的学院</span>
-        </div>
-        <button class="iconbtn" id="school-pick">选择</button>
+        <div class="row-main"><b id="school-state">全部学校</b></div>
+        <button class="iconbtn" id="school-pick" aria-controls="school-picker" aria-expanded="false">选择学校</button>
       </div>
       <div id="school-picker" hidden>
-        <input id="school-search" placeholder="搜索学校：校名 / 省份 / 城市（如 成都、电子科技）" autocomplete="off">
-        <div id="school-count" class="hint" style="margin:6px 0 2px"></div>
+        <input id="school-search" type="search" placeholder="校名 / 省份 / 城市" aria-label="搜索学校" autocomplete="off">
+        <div id="school-count" class="hint" aria-live="polite" hidden></div>
+        <div id="school-list"></div>
         <div id="unit-box" hidden>
           <div class="row">
-            <div class="row-main"><b id="unit-title">学院 / 栏目</b><span>默认全不选，勾选你关心的（可多选）</span></div>
+            <div class="row-main"><b id="unit-title">选择栏目</b></div>
             <button class="iconbtn" id="unit-all">全选</button>
             <button class="iconbtn" id="unit-none">全不选</button>
           </div>
           <div id="unit-list"></div>
         </div>
-        <div id="school-list"></div>
-        <p id="school-note" class="hint"></p>
+        <button class="btn primary unit-actions" id="school-confirm" type="button" hidden>确认切换</button>
+        <p id="school-note" class="hint" aria-live="polite" hidden></p>
       </div>
     </div>
     <div class="card">
       <h3>版本</h3>
       <div class="row">
-        <div class="row-main"><b id="ver-state">当前页面 v${escapeHtml(version)}</b><span id="ver-hint">网页版始终跟随 GitHub 上的最新构建</span></div>
+        <div class="row-main"><b id="ver-state">v${escapeHtml(version)}</b><span id="ver-hint" role="status"></span></div>
         <button class="btn" id="check-update">查看线上版本</button>
       </div>
-      <p class="hint">网页版**不需要手动更新**：页面与数据都直接从线上取最新（Service Worker 对外壳走网络优先，
-        新版本自动接管）。这里只是给你看当前版本。</p>
       <p class="hint" id="data-info">数据来源：内置数据</p>
     </div>
 
     <div class="card">
       <h3>安装到手机</h3>
-      <a class="btn primary big" href="${escapeHtml(apkUrl)}" id="apk-download-about">⬇ 下载 Android 安装包（APK）</a>
-      <p class="hint"><b>Android：</b>下载后按提示安装（首次需允许「安装未知来源应用」）。安装包里已包含界面与当前数据，
-        <b>打开不需要联网、也不会跳浏览器</b>；联网时会自动尝试镜像刷新最新通知。</p>
-      <p class="hint"><b>iPhone / iPad：</b>用 <b>Safari</b> 打开本页 → 点底部 <span class="kbd">分享</span> →
-        <span class="kbd">添加到主屏幕</span>。iOS 不允许像 Android 那样直接装安装包（必须有 Apple 开发者账号签名），
-        「添加到主屏幕」就是苹果官方给网页应用的安装方式：同样有独立图标、全屏显示、可离线。</p>
+      <a class="btn primary big" href="${escapeHtml(apkUrl)}" id="apk-download-about">下载 Android 安装包</a>
+      <details class="install-steps">
+        <summary>iPhone / iPad 添加到主屏幕</summary>
+        <p class="hint">在 Safari 打开本页，点「分享」，再选「添加到主屏幕」。</p>
+      </details>
     </div>
 
     <div class="card">
       <h3>本机数据</h3>
-      <p class="hint">收藏与已读只存在这台设备（localStorage），不会上传。</p>
       <div class="row">
         <button class="btn ghost" id="clear-read">清除已读标记</button>
         <button class="btn ghost" id="clear-fav">清除收藏</button>
@@ -420,14 +404,14 @@ export function renderDashboard(history: History, options: DashboardOptions = {}
 
     <div class="card about">
       <h3>关于</h3>
-      <p>它把学校官网的通知自动抓下来、按关键词过滤、归档成可检索的列表 —— <b>只抓公开页面，不登录、不存储个人信息</b>。</p>
-      <p>数据由 <a href="${escapeHtml(repoUrl)}">notice-radar</a> 定时抓取并提交到仓库。站点结构变更可能导致漏抓，<b>请以学校官网原文为准</b>。</p>
+      <p>数据来自高校官网公开页面。通知可能有延迟或遗漏，请以官网原文为准。</p>
+      <p>收藏和已读记录仅保存在本机。</p>
       <p id="meta-line"></p>
     </div>
   </section>
 </main>
 
-<nav class="tabbar" id="tabbar">
+<nav class="tabbar" id="tabbar" aria-label="主导航">
   <button data-view="list" data-filter="all" class="active"><span class="tab-icon-wrap"><svg class="tab-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.2a5.4 5.4 0 0 0-5.4 5.4v3.1l-1.5 2.7h13.8l-1.5-2.7V8.6A5.4 5.4 0 0 0 12 3.2z"/><path d="M9.9 17.6a2.2 2.2 0 0 0 4.2 0"/></svg><span class="badge" id="badge-unread" hidden></span></span>通知</button>
   <button data-view="list" data-filter="fav"><span class="tab-icon-wrap"><svg class="tab-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.8l2.55 5.17 5.7.83-4.12 4.02.97 5.68L12 16.82l-5.1 2.68.97-5.68L3.75 9.8l5.7-.83z"/></svg><span class="badge" id="badge-fav" hidden></span></span>收藏</button>
   <button data-view="stats"><svg class="tab-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20h16"/><path d="M7.6 19.4V11.2"/><path d="M12 19.4V5"/><path d="M16.4 19.4v-5.6"/></svg>统计</button>
@@ -457,14 +441,8 @@ export function renderDashboard(history: History, options: DashboardOptions = {}
 
   function lsRead(key) { try { return JSON.parse(localStorage.getItem(key) || '[]'); } catch (e) { return []; } }
   function lsWrite(key, arr) { try { localStorage.setItem(key, JSON.stringify(arr)); } catch (e) {} }
-  // 是否"以应用形式"运行（装到主屏幕 / 套壳 APK）——决定更新方式是刷新外壳还是下载新 APK
-  function isStandalone() {
-    return (window.matchMedia && window.matchMedia('(display-mode: standalone)').matches) ||
-      navigator.standalone === true || location.search.indexOf('app=1') >= 0;
-  }
   function esc(s) { return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) {
     return { '&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;' }[c]; }); }
-  function host(url) { try { return new URL(url).host; } catch (e) { return ''; } }
 
   // 当地时间一律按北京时间的自然日算，和 src/core/deadline.ts 保持一致：
   // 学生在食堂想着"今天截止"，不该因为 UTC 差 8 小时变成"昨天"。
@@ -561,17 +539,14 @@ export function renderDashboard(history: History, options: DashboardOptions = {}
   }
   function renderChips() {
     renderSourceHealth();
-    var counts = {};
-    state.items.forEach(function (it) { counts[it.sourceId] = (counts[it.sourceId] || 0) + 1; });
-    var rows = [['all', '全部', state.items.length]];
-    BOOT.bySource.forEach(function (s) { rows.push([s.sourceId, s.sourceName, counts[s.sourceId] || 0]); });
+    var rows = [['all', '全部']];
+    BOOT.bySource.forEach(function (s) { rows.push([s.sourceId, s.sourceName]); });
     document.getElementById('chips').innerHTML = rows.map(function (r) {
-      return '<button class="chip' + (state.source === r[0] ? ' active' : '') + '" data-source="' + esc(r[0]) + '">' +
-        esc(r[1]) + ' <b>' + r[2] + '</b></button>';
-    }).join('') +
-      // 末尾多一个"按截止"：不改变来源筛选，只切换列表的排序口径
-      '<button class="chip' + (state.order === 'due' ? ' active' : '') + '" data-order="due">' +
-        (state.order === 'due' ? '✓ 按截止' : '按截止') + '</button>';
+      var active = state.source === r[0];
+      return '<button class="chip' + (active ? ' active' : '') + '" aria-pressed="' + active +
+        '" data-source="' + esc(r[0]) + '">' + esc(r[1]) + '</button>';
+    }).join('');
+    document.getElementById('order').setAttribute('aria-pressed', state.order === 'due');
   }
 
   function renderList() {
@@ -580,9 +555,9 @@ export function renderDashboard(history: History, options: DashboardOptions = {}
     if (!items.length) {
       var needUnits = state.school && state.units.length === 0;
       box.innerHTML = '<div class="empty">' + (needUnits
-        ? '请选择你关心的学院：设置 → 学校 / 学院 → 勾选后这里就会显示该学院的通知。'
-        : (state.filter === 'fav'
-          ? '还没有收藏。点通知卡片右下角的星标。' : '没有匹配的通知。')) + '</div>';
+        ? '尚未选择栏目<br><button type="button" class="btn ghost" data-pick-school>选择栏目</button>'
+        : state.order === 'due' ? '暂无临近截止的通知'
+        : state.filter === 'fav' && !state.query ? '暂无收藏' : '没有匹配的通知') + '</div>';
       return;
     }
     var groups = new Map();
@@ -603,11 +578,11 @@ export function renderDashboard(history: History, options: DashboardOptions = {}
     }
     var html = '';
     groups.forEach(function (list, day) {
-      html += '<section class="group"><h2>' + esc(day) + '<span class="n">' + list.length + ' 条</span></h2><div class="list">';
+      html += '<section class="group"><h2>' + esc(day) + '</h2><div class="list">';
       list.forEach(function (it) {
         var isRead = state.read.has(it.id), isFav = state.fav.has(it.id);
         html += '<article class="item ' + (isRead ? 'read' : 'unread') + '">' +
-          '<div class="meta"><span class="from">' + esc(it.sourceName) + '</span><span>' + esc(host(it.url)) + '</span>' + dueBadge(it) + '</div>' +
+          '<div class="meta"><span class="from">' + esc(it.sourceName) + '</span>' + dueBadge(it) + '</div>' +
           '<a class="title" href="' + esc(it.url) + '" target="_blank" rel="noreferrer" data-open="' + esc(it.id) + '">' +
             (it.tag ? '<span class="tag" style="--c:' + tagColor(it.tag) + '">' + esc(it.tag) + '</span>' : '') + esc(it.title) + '</a>' +
           (it.url === 'https://www5.zzu.edu.cn/jwc/info/1125/5413.htm' ?
@@ -616,7 +591,7 @@ export function renderDashboard(history: History, options: DashboardOptions = {}
             '<p>时间：2026 年 10 月 20–31 日。每人限报一个微专业。</p>' +
             '<p>入口：校园网主页 → 本科教育教学服务平台 → 微专业申请。请自行登录官网办理。</p>' +
             '<a href="https://www5.zzu.edu.cn/jwc/info/1125/5413.htm" target="_blank" rel="noreferrer">核对教务部原文：第二、三节</a></details>' : '') +
-          '<button class="star' + (isFav ? ' on' : '') + '" data-fav="' + esc(it.id) + '" aria-label="收藏">' + ICON.star + '</button>' +
+          '<button class="star' + (isFav ? ' on' : '') + '" data-fav="' + esc(it.id) + '" aria-label="收藏" aria-pressed="' + isFav + '">' + ICON.star + '</button>' +
         '</article>';
       });
       html += '</div></section>';
@@ -700,7 +675,6 @@ export function renderDashboard(history: History, options: DashboardOptions = {}
 
   function renderChrome() {
     var unread = state.items.filter(function (it) { return !state.read.has(it.id); }).length;
-    document.getElementById('pill').textContent = '共 ' + state.items.length + ' 条 · 未读 ' + unread;
     var bu = document.getElementById('badge-unread');
     bu.hidden = unread === 0; bu.textContent = unread > 99 ? '99+' : String(unread);
     var bf = document.getElementById('badge-fav');
@@ -721,7 +695,9 @@ export function renderDashboard(history: History, options: DashboardOptions = {}
     document.getElementById('view-stats').hidden = view !== 'stats';
     document.getElementById('view-settings').hidden = view !== 'settings';
     Array.prototype.forEach.call(document.querySelectorAll('#tabbar button'), function (b) {
-      b.classList.toggle('active', b.dataset.view === view && (view !== 'list' || b.dataset.filter === state.filter));
+      var current = b.dataset.view === view && (view !== 'list' || b.dataset.filter === state.filter);
+      b.classList.toggle('active', current);
+      if (current) b.setAttribute('aria-current', 'page'); else b.removeAttribute('aria-current');
     });
     if (view === 'stats') renderStats();
     // 这里原来还调一个 loadPushState 函数，它在 v0.11.0 删掉第三方推送时一起删了 ——
@@ -741,15 +717,16 @@ export function renderDashboard(history: History, options: DashboardOptions = {}
   });
   document.getElementById('chips').addEventListener('click', function (e) {
     var chip = e.target.closest('.chip'); if (!chip) return;
-    if (chip.dataset.order) {
-      state.order = state.order === 'due' ? 'date' : 'due';
-      try { localStorage.setItem(KEY_ORDER, state.order); } catch (err) {}
-      renderChips(); renderList(); showView('list');
-      return;
-    }
     state.source = chip.dataset.source;
-    if (state.filter === 'fav') state.filter = 'all';
-    renderChips(); renderList(); showView('list');
+    renderChips(); renderList();
+    var selected = document.querySelector('#chips .active');
+    if (selected) selected.focus({ preventScroll: true });
+  });
+  document.getElementById('order').addEventListener('click', function (e) {
+    state.order = state.order === 'due' ? 'date' : 'due';
+    try { localStorage.setItem(KEY_ORDER, state.order); } catch (err) {}
+    e.currentTarget.setAttribute('aria-pressed', state.order === 'due');
+    renderList();
   });
   // 点收藏 / 点标题：只改这一张卡片的 DOM，不重建整张列表。
   // 原来每次点 ☆ 都 renderList()（200 张卡片全重画），手机上就会有半秒的"按了没反应"。
@@ -863,11 +840,10 @@ export function renderDashboard(history: History, options: DashboardOptions = {}
   }
   function renderSchoolState() {
     var s = schoolById(state.school);
-    var el = document.getElementById('school-state');
-    if (!el) return;
-    el.textContent = s
-      ? '当前：' + s.name + (state.units.length ? '（已选 ' + state.units.length + ' 个学院）' : '（还没勾选学院）')
-      : '未选择（正在显示默认学校）';
+    var name = s ? s.name : '全部学校';
+    document.getElementById('school-state').textContent = name;
+    document.getElementById('feed-school-name').textContent = name;
+    document.getElementById('feed-school').setAttribute('aria-label', name + '，选择学校');
   }
   function chipStyle(on) {
     return 'margin:4px 6px 0 0;padding:6px 10px;border-radius:999px;font-size:12px;cursor:pointer;' +
@@ -880,12 +856,11 @@ export function renderDashboard(history: History, options: DashboardOptions = {}
     if (!box) return;
     if (!school || !school.units || !school.units.length) { box.hidden = true; return; }
     box.hidden = false;
-    document.getElementById('unit-title').textContent = school.name + ' · 学院 / 栏目';
     var list = document.getElementById('unit-list');
     list.innerHTML = school.units.map(function (u) {
       var on = state.units.indexOf(u.name) >= 0;
-      return '<button data-unit="' + esc(u.name) + '" style="' + chipStyle(on) + '">' +
-        esc(u.name) + ' <span style="opacity:.7">' + u.count + '</span></button>';
+      return '<button data-unit="' + esc(u.name) + '" aria-pressed="' + on + '" style="' + chipStyle(on) + '">' +
+        esc(u.name) + '</button>';
     }).join('');
     Array.prototype.forEach.call(list.querySelectorAll('[data-unit]'), function (b) {
       b.addEventListener('click', function () {
@@ -926,38 +901,23 @@ export function renderDashboard(history: History, options: DashboardOptions = {}
       ? all.filter(function (s) { return schoolMatches(s, qq); })
       : all.filter(function (s) { return s.status === 'active' || s.featured; });
     var hit = pool.slice().sort(schoolSort);
-    var activeCount = 0;
-    for (var i = 0; i < all.length; i++) if (all[i].status === 'active') activeCount++;
     if (countEl) {
-      countEl.textContent = qq
-        ? '匹配 ' + hit.length + ' 所' + (hit.length > 40 ? '（只显示前 40 所，继续输入可缩小范围）' : '')
-        : '全国共 ' + all.length + ' 所高校（已接入 ' + activeCount + ' 所）· 直接搜校名 / 省份 / 城市';
+      countEl.hidden = hit.length <= 40;
+      countEl.textContent = countEl.hidden ? '' : '显示前 40 所，共 ' + hit.length + ' 所';
     }
     hit = hit.slice(0, 40);
 
     if (!hit.length) {
-      list.innerHTML = '<p class="hint">没找到匹配的学校。可试试校名、省份或城市（例如 成都、电子科技）。</p>';
+      list.innerHTML = '<p class="hint">没有匹配的学校</p>';
       return;
     }
     list.innerHTML = hit.map(function (s) {
       var active = s.status === 'active';
-      var where = [s.province, s.city].filter(Boolean).join(' · ');
-      var tags = s.tags || [];
-      // 双一流是官方标签，最有用；民办次之（两者不会同时出现）
-      var badge = tags.indexOf('双一流') >= 0
-        ? '<span style="color:var(--accent)">双一流</span> '
-        : tags.indexOf('民办') >= 0
-          ? '<span style="opacity:.7">民办</span> '
-          : '';
-      var level = s.level === '本科' ? '' : '<span style="opacity:.7">' + esc(s.level) + '</span> ';
-      return '<button data-school="' + esc(s.id) + '" style="display:block;width:100%;text-align:left;' +
-        'margin:5px 0;padding:8px 10px;border-radius:10px;border:1px solid var(--line,#8884);' +
-        'background:transparent;opacity:' + (active ? '1' : '.75') + ';cursor:pointer;color:inherit">' +
-        '<b>' + esc(s.name) + '</b> ' + badge + level + '<span style="opacity:.7">' + esc(where) + '</span> ' +
-        (active
-          ? '<span style="color:var(--tag-student)">已接入' + (s.total ? ' · ' + s.total + ' 条' : '') + '</span>'
-          : '<span style="opacity:.7">待接入</span>') +
-        '</button>';
+      var where = [s.province, s.city === s.province ? '' : s.city].filter(Boolean).join(' · ');
+      var selected = s.id === (state.pendingSchool || state.school);
+      return '<button class="school-option" data-school="' + esc(s.id) + '" aria-pressed="' + selected + '">' +
+        '<span><b>' + esc(s.name) + '</b>' + (where ? '<span class="school-location">' + esc(where) + '</span>' : '') +
+        '</span>' + (active ? '' : '<span class="school-location">' + (s.status === 'trial' ? '试运行' : '待接入') + '</span>') + '</button>';
     }).join('');
     Array.prototype.forEach.call(list.querySelectorAll('[data-school]'), function (b) {
       b.addEventListener('click', function () { chooseSchool(b.getAttribute('data-school')); });
@@ -965,7 +925,8 @@ export function renderDashboard(history: History, options: DashboardOptions = {}
   }
   function note(text) {
     var el = document.getElementById('school-note');
-    if (el) el.textContent = text || '';
+    el.textContent = text || '';
+    el.hidden = !text;
   }
   function hideConfirm() {
     var btn = document.getElementById('school-confirm');
@@ -981,12 +942,13 @@ export function renderDashboard(history: History, options: DashboardOptions = {}
     renderUnitChips(null);
     var el = document.getElementById('school-note');
     if (!el) return;
+    el.hidden = false;
+    if (s.status === 'trial') { note(s.name + '正在试运行，暂未开放订阅。'); return; }
     var url = 'https://github.com/Yang-Yin734/notice-radar-site/issues/new?template=adapter-request.yml' +
       '&title=' + encodeURIComponent('[adapter] ' + s.name) + '&school=' + encodeURIComponent(s.name);
     el.innerHTML =
-      esc('「' + s.name + '」还没有接入：需要有该校栏目的选择器配置才能抓取。') +
-      '<a href="' + url + '" target="_blank" rel="noopener" style="margin-left:6px">申请接入这所学校 ›</a>' +
-      '<br><span style="opacity:.8">接入方法见 docs/add-your-school.md —— 大多数站点一段 YAML 就行，欢迎直接提 PR。</span>';
+      esc(s.name + '待接入。') +
+      '<a href="' + url + '" target="_blank" rel="noopener">申请接入</a>';
   }
   function chooseSchool(id) {
     var s = schoolById(id);
@@ -997,9 +959,9 @@ export function renderDashboard(history: History, options: DashboardOptions = {}
     }
     state.pendingSchool = id;
     renderUnitChips(s);
-    note('已选「' + s.name + '」。勾选你关心的学院，然后点下面的「确认切换」。');
+    note('');
     var btn = document.getElementById('school-confirm');
-    if (btn) { btn.hidden = false; }
+    if (btn) btn.hidden = false;
   }
   function applySchool(id) {
     var s = schoolById(id);
@@ -1022,7 +984,7 @@ export function renderDashboard(history: History, options: DashboardOptions = {}
       state.items.forEach(function (it) {
         if (!seen[it.sourceId]) { seen[it.sourceId] = 1; BOOT.bySource.push({ sourceId: it.sourceId, sourceName: it.sourceName }); }
       });
-      renderChips(); renderList(); renderSchoolState();
+      renderAll(); renderSchoolState();
       toast('已切换到 ' + s.name + (state.units.length ? '（已选 ' + state.units.length + ' 个学院）' : ''));
       return true;
     });
@@ -1042,18 +1004,32 @@ export function renderDashboard(history: History, options: DashboardOptions = {}
     var picker = document.getElementById('school-picker');
     var search = document.getElementById('school-search');
     if (!pick || !picker || !search) return;
-    var confirmBtn = document.createElement('button');
-    confirmBtn.id = 'school-confirm';
-    confirmBtn.className = 'iconbtn';
-    confirmBtn.textContent = '确认切换';
-    confirmBtn.hidden = true;
-    picker.insertBefore(confirmBtn, document.getElementById('unit-box'));
-    function syncPickerLabel() { pick.textContent = picker.hidden ? '展开选择' : '收起'; }
-    syncPickerLabel();
-    pick.addEventListener('click', function () {
-      picker.hidden = !picker.hidden;
-      syncPickerLabel();
-      if (!picker.hidden) ensureIndex();
+    var confirmBtn = document.getElementById('school-confirm');
+    function setPickerOpen(open, focusSearch) {
+      picker.hidden = !open;
+      pick.textContent = open ? '收起' : '选择学校';
+      pick.setAttribute('aria-expanded', open);
+      if (!open) return;
+      ensureIndex().then(function () {
+        renderUnitChips(schoolById(state.pendingSchool || state.school));
+      });
+      if (focusSearch) search.focus();
+    }
+    pick.addEventListener('click', function () { setPickerOpen(picker.hidden, picker.hidden); });
+    document.getElementById('view-list').addEventListener('click', function (e) {
+      if (!e.target.closest('[data-pick-school]')) return;
+      showView('settings');
+      setPickerOpen(true, true);
+    });
+    document.getElementById('school-list').addEventListener('click', function (e) {
+      var option = e.target.closest('[data-school]');
+      if (!option) return;
+      Array.prototype.forEach.call(document.querySelectorAll('.school-option'), function (b) {
+        b.setAttribute('aria-pressed', b.dataset.school === (state.pendingSchool || state.school));
+      });
+      var target = confirmBtn.hidden ? document.getElementById('school-note') :
+        document.getElementById('unit-box').hidden ? confirmBtn : document.getElementById('unit-box');
+      if (!target.hidden) target.scrollIntoView({ block: 'nearest' });
     });
     search.addEventListener('input', function () { renderSchoolList(search.value); });
     confirmBtn.addEventListener('click', function () {
@@ -1061,7 +1037,7 @@ export function renderDashboard(history: History, options: DashboardOptions = {}
       if (!s) { note('先在上面选一所学校。'); return; }
       var unitText = state.units.length ? '（' + state.units.join('、') + '）' : '（尚未勾选学院，列表会提示你先勾选）';
       if (!confirm('切换到「' + s.name + '」？\\n\\n将立即刷新为该学校的通知' + unitText)) return;
-      applySchool(s.id).then(function (ok) { if (ok) { picker.hidden = true; syncPickerLabel(); } });
+      applySchool(s.id).then(function (ok) { if (ok) setPickerOpen(false, false); });
     });
     document.getElementById('unit-all').addEventListener('click', function () {
       // 注意：确认切换后 pendingSchool 会被清空，所以这里两个都要看
@@ -1080,7 +1056,7 @@ export function renderDashboard(history: History, options: DashboardOptions = {}
     // 回过头的用户：直接恢复上次选的学校
     if (state.school) ensureIndex().then(function () { return applySchool(state.school); });
     // 深链：URL 带 #school 时直接打开"设置 → 学校/学院"（也方便自动化验证）
-    if (location.hash === '#school') { showView('settings'); picker.hidden = false; ensureIndex(); }
+    if (location.hash === '#school') { showView('settings'); setPickerOpen(true, false); }
   })();
   // ---------- 数据刷新：内置/缓存永远可用，网络按镜像顺序尝试 ----------
   var KEY_DATA_CACHE = 'notice-radar:data-cache';
@@ -1231,31 +1207,6 @@ export function renderDashboard(history: History, options: DashboardOptions = {}
     }).catch(function () { /* 离线是加分项，失败不影响使用 */ });
   }
 
-  // Android：引导下载 APK（可选，想用原生应用才需要）；iOS：引导"添加到主屏幕"
-  (function installBanner() {
-    var KEY = 'notice-radar:install-dismissed';
-    var ua = navigator.userAgent;
-    var isAndroid = /Android/i.test(ua);
-    var isIOS = /iPhone|iPad|iPod/i.test(ua) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
-    if (!isAndroid && !isIOS) return;
-    if (isStandalone()) return; // 已经以应用形式打开（装到主屏幕）就别再劝装了
-    if (lsRead(KEY)[0] === '1') return;
-    var banner = document.getElementById('install-banner');
-    if (isIOS) {
-      document.getElementById('install-title').textContent = '装成 iPhone 应用';
-      document.getElementById('install-desc').textContent = 'Safari → 分享 → 添加到主屏幕';
-      var btn = document.getElementById('apk-download-top');
-      btn.textContent = '看步骤';
-      btn.setAttribute('href', '#');
-      btn.addEventListener('click', function (ev) { ev.preventDefault(); showView('settings'); });
-    }
-    banner.hidden = false;
-    document.getElementById('apk-dismiss').addEventListener('click', function () {
-      banner.hidden = true;
-      lsWrite(KEY, ['1']);
-    });
-  })();
-
   // ---------- 版本检查（只做说明，网页版不弹更新提示） ----------
   // 为什么网页版不需要"更新提示"：页面本身是 GitHub Pages 上的最新构建，
   // sw.js 对外壳走"网络优先"，新版本会自动接管 —— 用户没有任何需要手动做的事。
@@ -1285,7 +1236,7 @@ export function renderDashboard(history: History, options: DashboardOptions = {}
     var i = 0;
     (function tryNext() {
       if (i >= urls.length) {
-        if (manual) hintEl.textContent = '连不上版本服务器（离线也能正常用）';
+        if (manual) hintEl.textContent = '无法连接版本服务器';
         return;
       }
       var url = urls[i++];
@@ -1296,11 +1247,11 @@ export function renderDashboard(history: History, options: DashboardOptions = {}
         })
         .then(function (v) {
           if (v && v.version && cmpVersion(v.version, BOOT.version)) {
-            stateEl.textContent = '线上已是 v' + v.version + '（当前页面 v' + BOOT.version + '）';
-            hintEl.textContent = '网页版会自动跟随最新版本，刷新一次即可；无需手动更新';
+            stateEl.textContent = 'v' + BOOT.version;
+            hintEl.textContent = '线上 v' + v.version + '，刷新页面即可更新';
           } else {
-            stateEl.textContent = '当前版本 v' + BOOT.version + '，已是最新';
-            hintEl.textContent = '检查时间：' + new Date().toLocaleTimeString();
+            stateEl.textContent = 'v' + BOOT.version;
+            hintEl.textContent = manual ? '已是最新 · ' + new Date().toLocaleTimeString() : '';
           }
         })
         .catch(function () {
@@ -1334,15 +1285,6 @@ export function renderDashboard(history: History, options: DashboardOptions = {}
     }
   })();
   checkVersion(false);
-
-  // 首次使用：给一行"怎么用"的提示，点过"知道了"就永不再出现（存 localStorage）
-  try {
-    if (!localStorage.getItem('notice-radar:tips')) document.getElementById('tips').hidden = false;
-  } catch (e) {}
-  document.getElementById('tips-close').addEventListener('click', function () {
-    document.getElementById('tips').hidden = true;
-    try { localStorage.setItem('notice-radar:tips', '1'); } catch (e) {}
-  });
 
   // 后台静默更新不要卡在打开后的第 800ms：那一刻用户往往正在点第一下。
   // 放到浏览器空闲时段，并且在离线/省流量模式下干脆不拉。

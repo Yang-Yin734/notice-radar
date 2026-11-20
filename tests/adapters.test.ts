@@ -5,6 +5,8 @@ import path from 'node:path';
 import { htmlListAdapter } from '../src/adapters/html-list.ts';
 import { jwcAdapter } from '../src/adapters/uestc/jwc.ts';
 import { grAdapter } from '../src/adapters/uestc/gr.ts';
+import { loadConfig } from '../src/core/config.ts';
+import { evaluate } from '../src/core/filter.ts';
 import type { SourceConfig } from '../src/core/config.ts';
 
 /**
@@ -14,6 +16,22 @@ import type { SourceConfig } from '../src/core/config.ts';
  */
 
 const fixture = (name: string) => fs.readFileSync(path.join('tests', 'fixtures', 'uestc', name), 'utf8');
+
+test('郑州大学生态与环境学院：从公告列表提取标题、日期和原文，过滤名单公示', () => {
+  const source = loadConfig('config/schools/zzu.yaml').sources.find(entry => entry.id === 'sthj-notices');
+  assert.ok(source?.collectOnly);
+  const html = `<ul><li><a href="info/1052/0000.htm">导航</a></li></ul>
+    <div class="newlist1"><ul class="list">
+      <li><a href="info/1052/2906.htm"><h3>学院学术讲座通知</h3><span>2026-11-18</span></a></li>
+      <li><a href="info/1052/2860.htm"><h3>推荐名单公示</h3><span>2026-09-12</span></a></li>
+    </ul></div>`;
+  const parsed = htmlListAdapter.parse({ school: 'zzu', source, html });
+  assert.equal(parsed.length, 2);
+  const notices = parsed.filter(item => evaluate(item.title, source.include, source.exclude).pass);
+  assert.deepEqual(notices.map(({ title, date, url }) => [title, date, url]), [
+    ['学院学术讲座通知', '2026-11-18', 'https://www7.zzu.edu.cn/sthj/info/1052/2906.htm'],
+  ]);
+});
 
 /**
  * 全国名单扩到 3167 所之后陆续接入的学校的公共断言。

@@ -10,6 +10,7 @@ import androidx.compose.animation.core.tween
 import androidx.compose.foundation.background
 import androidx.compose.foundation.border
 import androidx.compose.foundation.clickable
+import androidx.compose.foundation.selection.selectable
 import androidx.compose.foundation.horizontalScroll
 import androidx.compose.foundation.isSystemInDarkTheme
 import androidx.compose.foundation.layout.Arrangement
@@ -32,13 +33,13 @@ import androidx.compose.foundation.lazy.items
 import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.foundation.shape.RoundedCornerShape
-import androidx.compose.foundation.text.BasicTextField
 import androidx.compose.material3.AlertDialog
 import androidx.compose.material3.Button
 import androidx.compose.material3.Card
 import androidx.compose.material3.CardDefaults
 import androidx.compose.material3.Icon
 import androidx.compose.material3.IconButton
+import androidx.compose.material3.Switch
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.NavigationBar
 import androidx.compose.material3.NavigationBarItem
@@ -64,9 +65,12 @@ import androidx.compose.ui.draw.drawBehind
 import androidx.compose.ui.geometry.Offset
 import androidx.compose.ui.geometry.Size
 import androidx.compose.ui.graphics.Color
-import androidx.compose.ui.graphics.SolidColor
 import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.res.painterResource
+import androidx.compose.ui.draw.rotate
+import androidx.compose.ui.semantics.contentDescription
+import androidx.compose.ui.semantics.Role
+import androidx.compose.ui.semantics.semantics
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.text.style.TextDecoration
@@ -115,7 +119,7 @@ fun NoticeRadarApp(store: Store, updateRequests: Int = 0) {
     // 普通属性），写进去不会触发重组，于是"点了没反应、得再按一下刷新"才看到变化。
     var darkOverride by remember { mutableStateOf(store.themeOverride) }
     // 首次使用提示：本次打开里点过"知道了"就收起
-    var hintDone by remember { mutableStateOf(false) }
+    var openSchoolPicker by remember { mutableStateOf(false) }
     // 后台提醒开关。默认关，用户在设置里主动打开；关掉就撤掉 WorkManager 任务。
     var notifyOn by remember { mutableStateOf(store.notifyEnabled) }
     val notifyPerm = rememberLauncherForActivityResult(ActivityResultContracts.RequestPermission()) { granted ->
@@ -271,7 +275,11 @@ fun NoticeRadarApp(store: Store, updateRequests: Int = 0) {
                         tabs.forEachIndexed { index, (label, iconRes) ->
                             NavigationBarItem(
                                 selected = tab == index,
-                                onClick = { tab = index; sourceFilter = null },
+                                onClick = {
+                                    if (tab != index) openSchoolPicker = false
+                                    tab = index
+                                    sourceFilter = null
+                                },
                                 icon = {
                                     Icon(
                                         painter = painterResource(iconRes),
@@ -296,7 +304,6 @@ fun NoticeRadarApp(store: Store, updateRequests: Int = 0) {
                 Column(modifier = Modifier.fillMaxSize().padding(inner)) {
                     AppHeader(
                         title = "校园通知雷达",
-                        subtitle = snapshot?.let { "${it.items.size} 条 · 未读 ${it.items.count { n -> n.id !in read }}" } ?: "加载中…",
                         refreshing = refreshing,
                         dark = dark,
                         // 一次点击立刻重组：改状态 + 落盘各一次
@@ -341,17 +348,6 @@ fun NoticeRadarApp(store: Store, updateRequests: Int = 0) {
                                     },
                                 )
                             }
-                            // 第一次打开（没选过学校、也一条都没读过）先告诉用户"这是哪所学校、去哪儿换"
-                            if (tab == 0 && !hintDone && schoolId.isEmpty() && read.isEmpty()) {
-                                FirstRunHint(
-                                    onPickSchool = {
-                                        hintDone = true
-                                        tab = 3
-                                        loadSchoolIndex()
-                                    },
-                                    onDismiss = { hintDone = true },
-                                )
-                            }
                             NoticeList(
                                 snapshot = snapshot,
                                 query = query,
@@ -362,6 +358,12 @@ fun NoticeRadarApp(store: Store, updateRequests: Int = 0) {
                                 read = read,
                                 fav = fav,
                                 schoolId = schoolId,
+                                schoolName = schoolName.ifBlank { "全部学校" },
+                                onPickSchool = {
+                                    openSchoolPicker = true
+                                    tab = 3
+                                    loadSchoolIndex()
+                                },
                                 units = units,
                                 onOpen = { notice ->
                                     read = (read + notice.id).toMutableSet()
@@ -378,6 +380,7 @@ fun NoticeRadarApp(store: Store, updateRequests: Int = 0) {
                         }
                         2 -> StatsScreen(snapshot)
                         else -> SettingsScreen(
+                            openSchoolPicker = openSchoolPicker,
                             store = store,
                             snapshot = snapshot,
                             schoolId = schoolId,
@@ -468,10 +471,7 @@ private fun UpdateBanner(version: String, apkUrl: String, onDismiss: () -> Unit)
             .padding(start = Space.m, end = Space.xs, top = 10.dp, bottom = 10.dp),
     ) {
         Row(verticalAlignment = Alignment.CenterVertically) {
-            Column(Modifier.weight(1f)) {
-                Text("发现新版本 v$version", style = Type.label, color = AppColors.accent)
-                Text("应用内下载安装，收藏与已读不会丢", style = Type.micro, color = AppColors.ink2)
-            }
+            Text("可更新至 v$version", style = Type.label, color = AppColors.accent, modifier = Modifier.weight(1f))
             IconButton(onClick = onDismiss, modifier = Modifier.size(34.dp)) {
                 Icon(
                     painter = painterResource(R.drawable.ic_close),
@@ -482,44 +482,6 @@ private fun UpdateBanner(version: String, apkUrl: String, onDismiss: () -> Unit)
             }
         }
         InAppUpdateRow(version = version, apkUrl = apkUrl, onPrimary = false)
-    }
-}
-
-/**
- * 首次使用提示：现在显示的是哪所学校、去哪儿换成自己的学校。
- * 选过学校或者读过一条通知之后这条就不再出现（不需要额外存偏好）。
- */
-@Composable
-private fun FirstRunHint(onPickSchool: () -> Unit, onDismiss: () -> Unit) {
-    // 一条横向提示带：不用灰底方块，靠上下两条细线把它和内容分开，像公告栏上的临时通知
-    Row(
-        modifier = Modifier
-            .fillMaxWidth()
-            .padding(horizontal = Space.page)
-            .padding(top = Space.s, bottom = Space.xs)
-            .clip(Shape.card)
-            .background(AppColors.sunken)
-            .padding(start = Space.m, end = Space.xs, top = 10.dp, bottom = 10.dp),
-        verticalAlignment = Alignment.CenterVertically,
-    ) {
-        Column(Modifier.weight(1f)) {
-            Text("先选你的学校", style = Type.label, color = AppColors.ink)
-            Spacer(Modifier.height(2.dp))
-            Text(
-                "当前是电子科技大学；选完只显示你们学校的通知。",
-                style = Type.micro,
-                color = AppColors.muted,
-            )
-        }
-        TextButton(onClick = onPickSchool) { Text("去选", style = Type.label, color = AppColors.accent) }
-        IconButton(onClick = onDismiss, modifier = Modifier.size(32.dp)) {
-            Icon(
-                painter = painterResource(R.drawable.ic_close),
-                contentDescription = "关闭提示",
-                modifier = Modifier.size(14.dp),
-                tint = AppColors.muted,
-            )
-        }
     }
 }
 
@@ -586,17 +548,11 @@ private fun InAppUpdateRow(version: String, apkUrl: String, onPrimary: Boolean =
     hint?.let {
         Text(it, style = Type.micro, color = subColor)
     }
-    Text(
-        "下载慢多半是 GitHub 线路问题，可稍后重试或改用「浏览器打开」",
-        style = Type.micro,
-        color = subColor,
-    )
 }
 
 @Composable
 private fun AppHeader(
     title: String,
-    subtitle: String,
     refreshing: Boolean,
     dark: Boolean,
     onToggleTheme: () -> Unit,
@@ -608,15 +564,9 @@ private fun AppHeader(
             .padding(start = Space.page, end = Space.xs, top = 10.dp, bottom = 6.dp),
         verticalAlignment = Alignment.CenterVertically,
     ) {
-        // 标题与计数分两行：挤在一行时右侧两个按钮会把标题挤成"工具软件"的排版
         Column(modifier = Modifier.weight(1f)) {
             Text(title, style = Type.title, color = AppColors.ink)
-            Spacer(Modifier.height(2.dp))
-            Text(
-                if (refreshing) "正在刷新…" else subtitle,
-                style = Type.micro,
-                color = AppColors.muted,
-            )
+            if (refreshing) Text("正在刷新…", style = Type.micro, color = AppColors.muted)
         }
         IconButton(onClick = onToggleTheme, modifier = Modifier.size(40.dp)) {
             Icon(
@@ -640,7 +590,7 @@ private fun AppHeader(
 // ---------------------------------------------------------------- 通知列表
 
 private sealed interface Entry {
-    data class Day(val date: String, val count: Int) : Entry
+    data class Day(val date: String) : Entry
     data class Item(val notice: Notice) : Entry
 }
 
@@ -655,6 +605,8 @@ private fun NoticeList(
     read: Set<String>,
     fav: Set<String>,
     schoolId: String,
+    schoolName: String,
+    onPickSchool: () -> Unit,
     units: Set<String>,
     onOpen: (Notice) -> Unit,
     onToggleFav: (Notice) -> Unit,
@@ -702,12 +654,12 @@ private fun NoticeList(
                 .sortedBy { it.second }
                 .groupBy { dueHead(it.second) }
                 .forEach { (head, list) ->
-                    out += Entry.Day(head, list.size)
+                    out += Entry.Day(head)
                     list.forEach { out += Entry.Item(it.first) }
                 }
         } else {
             filtered.groupBy { it.date.ifEmpty { "日期未知" } }.forEach { (date, list) ->
-                out += Entry.Day(date, list.size)
+                out += Entry.Day(date)
                 list.forEach { out += Entry.Item(it) }
             }
         }
@@ -715,33 +667,36 @@ private fun NoticeList(
     }
 
     Column(modifier = Modifier.fillMaxSize()) {
-        // 搜索框去掉 Material 的圆角描边框：报纸的检索入口就是「一行字 + 一条下划线」
-        BasicTextField(
-            value = query,
-            onValueChange = onQueryChange,
-            singleLine = true,
-            textStyle = Type.body.copy(color = AppColors.ink),
-            cursorBrush = SolidColor(AppColors.accent),
+        TextButton(
+            onClick = onPickSchool,
+            modifier = Modifier.padding(horizontal = Space.page).semantics { contentDescription = "$schoolName，选择学校" },
+            contentPadding = PaddingValues(0.dp),
+        ) {
+            Text(schoolName, style = Type.title, color = AppColors.ink)
+            Spacer(Modifier.width(6.dp))
+            Icon(
+                painter = painterResource(R.drawable.ic_chevron_right),
+                contentDescription = null,
+                modifier = Modifier.size(16.dp).rotate(90f),
+                tint = AppColors.accent,
+            )
+        }
+        Row(
             modifier = Modifier.fillMaxWidth().padding(horizontal = Space.page, vertical = Space.s),
-            decorationBox = { inner ->
-                Column {
-                    Box(contentAlignment = Alignment.CenterStart) {
-                        if (query.isEmpty()) {
-                            Text(
-                                "搜索标题，例如：退课 / 四六级 / 推免",
-                                style = Type.body,
-                                color = AppColors.muted,
-                                maxLines = 1,
-                                overflow = TextOverflow.Ellipsis,
-                            )
-                        }
-                        inner()
-                    }
-                    Spacer(Modifier.height(Space.s))
-                    Box(Modifier.fillMaxWidth().height(Hairline).background(AppColors.line))
-                }
-            },
-        )
+            verticalAlignment = Alignment.CenterVertically,
+            horizontalArrangement = Arrangement.spacedBy(Space.s),
+        ) {
+            OutlinedTextField(
+                value = query,
+                onValueChange = onQueryChange,
+                singleLine = true,
+                textStyle = Type.body,
+                placeholder = { Text("搜索通知", style = Type.body) },
+                leadingIcon = { Icon(painterResource(R.drawable.ic_search), contentDescription = null) },
+                modifier = Modifier.weight(1f).semantics { contentDescription = "搜索通知" },
+            )
+            if (!favOnly) FilterChip(text = "按截止", active = dueOrder) { dueOrder = !dueOrder }
+        }
 
         if (!favOnly) {
             // 来源切换是"换一页报纸"，不是给列表打标签：下划线 tab + 通栏细线，不用药丸
@@ -751,18 +706,12 @@ private fun NoticeList(
                         .padding(start = Space.page, end = Space.page),
                     horizontalArrangement = Arrangement.spacedBy(Space.page),
                 ) {
-                    NavTab(text = "全部", count = all.size, active = sourceFilter == null) { onSourceFilter(null) }
+                    NavTab(text = "全部", active = sourceFilter == null) { onSourceFilter(null) }
                     sources.forEach { s ->
-                        NavTab(text = s.sourceName, count = s.count, active = sourceFilter == s.sourceId) {
+                        NavTab(text = s.sourceName, active = sourceFilter == s.sourceId) {
                             onSourceFilter(s.sourceId)
                         }
                     }
-                    // 排在来源之后、语义上另立一格：它不换报纸，只换排序口径
-                    NavTab(
-                        text = if (dueOrder) "✓ 按截止" else "按截止",
-                        count = filtered.count { dueDays(it.deadline) != null },
-                        active = dueOrder,
-                    ) { dueOrder = !dueOrder }
                 }
                 Box(Modifier.fillMaxWidth().height(Hairline).background(AppColors.line))
             }
@@ -770,32 +719,20 @@ private fun NoticeList(
 
         if (rows.isEmpty()) {
             Box(Modifier.fillMaxSize(), contentAlignment = Alignment.Center) {
-                // 空态 = 一句话说清状态 + 一句话说清下一步。以前把 40 字的操作指引用正文塞进来，
-                // 等于把说明书当成了界面。
+                val needsUnits = schoolId.isNotEmpty() && units.isEmpty()
                 Column(horizontalAlignment = Alignment.CenterHorizontally) {
                     Text(
                         when {
-                            schoolId.isNotEmpty() && units.isEmpty() -> "还没勾选学院"
-                            dueOrder -> "没有临近截止的办事通知"
-                            favOnly -> "收藏夹是空的"
+                            snapshot == null -> "加载中…"
+                            needsUnits -> "尚未选择栏目"
+                            dueOrder -> "暂无临近截止的通知"
+                            favOnly && query.isBlank() -> "暂无收藏"
                             else -> "没有匹配的通知"
                         },
                         style = Type.body,
                         color = AppColors.ink2,
                     )
-                    Spacer(Modifier.height(6.dp))
-                    Text(
-                        when {
-                            schoolId.isNotEmpty() && units.isEmpty() -> "在「设置 · 学校 / 学院」里勾选你关心的学院"
-                            dueOrder -> "只有标题像办事公告、正文里又写明日期的才进得来"
-                            favOnly -> "在通知卡片右上角点星标就能收藏"
-                            else -> "换个关键词，或清掉来源筛选"
-                        },
-                        style = Type.micro,
-                        color = AppColors.muted,
-                        textAlign = TextAlign.Center,
-                        modifier = Modifier.padding(horizontal = 32.dp),
-                    )
+                    if (needsUnits) TextButton(onClick = onPickSchool) { Text("选择栏目") }
                 }
             }
             return
@@ -810,7 +747,6 @@ private fun NoticeList(
             rows.forEach { row ->
                 when (row) {
                     is Entry.Day -> item(key = "day-${row.date}") {
-                        // 日期是这一页的骨架：左边日期、右边条数、下面一条通栏细线。不加底色、不加药丸。
                         Column(Modifier.padding(top = Space.group)) {
                             Row(
                                 verticalAlignment = Alignment.CenterVertically,
@@ -823,8 +759,6 @@ private fun NoticeList(
                                     fontWeight = FontWeight.SemiBold,
                                     color = AppColors.ink,
                                 )
-                                Spacer(Modifier.weight(1f))
-                                Text("${row.count} 条", style = Type.micro, color = AppColors.muted)
                             }
                             Box(Modifier.fillMaxWidth().height(Hairline).background(AppColors.line))
                         }
@@ -860,7 +794,7 @@ private fun FilterChip(text: String, active: Boolean, onClick: () -> Unit) {
                 if (active) AppColors.ink else AppColors.line,
                 Shape.control,
             )
-            .clickable { onClick() }
+            .selectable(selected = active, role = Role.Button, onClick = onClick)
             .padding(horizontal = 10.dp, vertical = 6.dp),
     )
 }
@@ -950,15 +884,15 @@ private fun NoticeRow(notice: Notice, isRead: Boolean, isFav: Boolean, onOpen: (
     }
 }
 
-/** 来源 tab：文字 + 计数 + 2dp 下划线，选中态只换字重和墨色，不铺底色。 */
+/** 来源标签用下划线标记选中状态。 */
 @Composable
-private fun NavTab(text: String, count: Int, active: Boolean, onClick: () -> Unit) {
+private fun NavTab(text: String, active: Boolean, onClick: () -> Unit) {
     val underline = if (active) AppColors.ink else Color.Transparent
     // 下划线用 drawBehind 画，不用 fillMaxWidth 的 Box：横向滚动的 Row 给子项的宽度约束是无限，
     // fillMaxWidth 遇到无限约束会退化成 0 宽，下划线会静默消失（第一版就是这么没的）。
     Column(
         modifier = Modifier
-            .clickable { onClick() }
+            .selectable(selected = active, role = Role.Tab, onClick = onClick)
             .padding(top = Space.s)
             .drawBehind {
                 if (underline.alpha > 0f) {
@@ -972,16 +906,12 @@ private fun NavTab(text: String, count: Int, active: Boolean, onClick: () -> Uni
             },
         horizontalAlignment = Alignment.CenterHorizontally,
     ) {
-        Row(verticalAlignment = Alignment.CenterVertically) {
-            Text(
-                text = text,
-                style = Type.label.copy(fontWeight = if (active) FontWeight.SemiBold else FontWeight.Normal),
-                color = if (active) AppColors.ink else AppColors.muted,
-                maxLines = 1,
-            )
-            Spacer(Modifier.width(5.dp))
-            Text("$count", style = Type.micro, color = AppColors.muted, maxLines = 1)
-        }
+        Text(
+            text = text,
+            style = Type.label.copy(fontWeight = if (active) FontWeight.SemiBold else FontWeight.Normal),
+            color = if (active) AppColors.ink else AppColors.muted,
+            maxLines = 1,
+        )
         Spacer(Modifier.height(Space.s))
     }
 }
@@ -1300,13 +1230,21 @@ private fun openUrl(context: android.content.Context, url: String) {
  * 不加卡片外框 —— 设置页是"书的目录页"，四块浮起的白卡是最典型的模板味。
  */
 @Composable
-private fun SettingsSection(title: String, content: @Composable ColumnScope.() -> Unit) {
+private fun SettingsSection(
+    title: String,
+    trailing: (@Composable () -> Unit)? = null,
+    content: @Composable ColumnScope.() -> Unit,
+) {
     Column(Modifier.fillMaxWidth()) {
-        Text(
-            title,
-            style = Type.micro.copy(fontWeight = FontWeight.Medium, letterSpacing = 0.06.em),
-            color = AppColors.muted,
-        )
+        Row(verticalAlignment = Alignment.CenterVertically) {
+            Text(
+                title,
+                style = Type.micro.copy(fontWeight = FontWeight.Medium, letterSpacing = 0.06.em),
+                color = AppColors.muted,
+                modifier = Modifier.weight(1f),
+            )
+            trailing?.invoke()
+        }
         Spacer(Modifier.height(6.dp))
         Box(Modifier.fillMaxWidth().height(Hairline).background(AppColors.line))
         Spacer(Modifier.height(Space.s))
@@ -1361,8 +1299,8 @@ private fun unitRows(units: List<SchoolUnit>, maxWidth: Int = 300): List<List<Sc
     val rows = mutableListOf<MutableList<SchoolUnit>>()
     var width = 0
     for (u in units) {
-        // 中文按 13dp/字估宽，再加左右内边距与条目数
-        val w = 30 + u.name.length * 13 + (if (u.count > 0) 26 else 0)
+        // 中文按 13dp/字估宽，再加左右内边距。
+        val w = 30 + u.name.length * 13
         if (rows.isEmpty() || (width > 0 && width + w > maxWidth)) {
             rows.add(mutableListOf())
             width = 0
@@ -1373,74 +1311,33 @@ private fun unitRows(units: List<SchoolUnit>, maxWidth: Int = 300): List<List<Sc
     return rows
 }
 
-/** 学校目录里的一行：左墨线标记选中，校名 + 层次 + 省市 + 已接入/待接入。 */
+/** 目录左列展示校名和所在地，右列标出尚不能订阅的状态。 */
 @Composable
-private fun SchoolOptionRow(school: SchoolInfo, selected: Boolean, onClick: () -> Unit) {
+private fun SchoolOptionRow(school: SchoolInfo, isSelected: Boolean, onClick: () -> Unit) {
     Row(
         modifier = Modifier
             .fillMaxWidth()
-            .background(if (selected) AppColors.sunken else Color.Transparent)
-            .clickable { onClick() }
+            .background(if (isSelected) AppColors.sunken else Color.Transparent)
+            .selectable(selected = isSelected, role = Role.Button, onClick = onClick)
             .padding(horizontal = 6.dp, vertical = 7.dp),
         verticalAlignment = Alignment.CenterVertically,
     ) {
         // 选中用朱红竖线，不用整块圆角底 —— 目录里"点了哪个"应该像划了一道记号
-        Box(Modifier.width(2.dp).height(30.dp).background(if (selected) AppColors.accent else Color.Transparent))
+        Box(Modifier.width(2.dp).height(30.dp).background(if (isSelected) AppColors.accent else Color.Transparent))
         Spacer(Modifier.width(8.dp))
         Column(Modifier.weight(1f)) {
-            Row(verticalAlignment = Alignment.CenterVertically) {
-                Text(
-                    school.name,
-                    style = Type.label.copy(fontWeight = FontWeight.SemiBold),
-                    color = if (school.active) AppColors.ink else AppColors.muted,
-                    maxLines = 1,
-                    overflow = TextOverflow.Ellipsis,
-                )
-                // 官方标签（双一流 / 民办）—— 比"层次"更值得第一眼看到
-                school.tag?.let { t ->
-                    Spacer(Modifier.width(6.dp))
-                    Text(
-                        t,
-                        style = Type.micro,
-                        color = AppColors.ink2,
-                        maxLines = 1,
-                        modifier = Modifier
-                            .clip(Shape.tag)
-                            .border(Hairline, AppColors.line, Shape.tag)
-                            .padding(horizontal = 5.dp, vertical = 1.dp),
-                    )
-                }
-                // 本科是默认预期，只有专科/成人这种"和你以为的不一样"才标出来
-                if (school.level.isNotEmpty() && school.level != "本科") {
-                    Spacer(Modifier.width(6.dp))
-                    Text(
-                        school.level,
-                        style = Type.micro,
-                        color = AppColors.muted,
-                        maxLines = 1,
-                        modifier = Modifier
-                            .clip(Shape.tag)
-                            .border(Hairline, AppColors.line, Shape.tag)
-                            .padding(horizontal = 5.dp, vertical = 1.dp),
-                    )
-                }
-            }
-            Spacer(Modifier.height(2.dp))
-            Row(verticalAlignment = Alignment.CenterVertically) {
-                if (school.where.isNotEmpty()) {
-                    Text(school.where, style = Type.micro, color = AppColors.muted, maxLines = 1)
-                    Spacer(Modifier.width(8.dp))
-                }
-                Text(
-                    when {
-                        school.active -> "已接入" + (if (school.total > 0) " · ${school.total} 条" else "")
-                        school.trial -> "试运行"
-                        else -> "待接入"
-                    },
-                    style = Type.micro,
-                    color = if (school.active) AppColors.ink2 else AppColors.muted,
-                )
-            }
+            Text(
+                school.name,
+                style = Type.label.copy(fontWeight = FontWeight.SemiBold),
+                color = AppColors.ink,
+                maxLines = 1,
+                overflow = TextOverflow.Ellipsis,
+            )
+            if (school.where.isNotEmpty()) Text(school.where, style = Type.micro, color = AppColors.muted)
+        }
+        if (!school.active) {
+            Spacer(Modifier.width(8.dp))
+            Text(if (school.trial) "试运行" else "待接入", style = Type.micro, color = AppColors.muted)
         }
     }
 }
@@ -1454,6 +1351,7 @@ private fun SchoolOptionRow(school: SchoolInfo, selected: Boolean, onClick: () -
  */
 @Composable
 private fun SchoolPickerCard(
+    initiallyOpen: Boolean,
     schoolId: String,
     schoolName: String,
     units: Set<String>,
@@ -1463,7 +1361,7 @@ private fun SchoolPickerCard(
     onUnitsChange: (Set<String>) -> Unit,
     onSwitchSchool: (SchoolInfo) -> Unit,
 ) {
-    var open by remember { mutableStateOf(false) }
+    var open by remember { mutableStateOf(initiallyOpen) }
     var query by remember { mutableStateOf("") }
     // 点目录里的学校只是"预备选定"，勾完学院再确认切换（与网页端一致）
     var pending by remember { mutableStateOf<SchoolInfo?>(null) }
@@ -1480,26 +1378,8 @@ private fun SchoolPickerCard(
         // 展开选校面板时高度会突变上百 dp，animateContentSize 让它是"掀开"而不是"跳一下"
         Column(Modifier.animateContentSize(animationSpec = tween(180))) {
             Row(verticalAlignment = Alignment.CenterVertically) {
-                Column(Modifier.weight(1f)) {
-                    Text(
-                        // 没进设置选过也已经在用了（默认学校），别显示成"未选择"让人以为没生效
-                        if (schoolName.isNotEmpty()) schoolName else "未选择学校",
-                        style = Type.body,
-                        color = AppColors.ink,
-                    )
-                    Spacer(Modifier.height(3.dp))
-                    Text(
-                        when {
-                            schoolId.isEmpty() && units.isEmpty() -> "默认学校 · 还没勾选学院"
-                            schoolId.isEmpty() -> "默认学校 · 已选 ${units.size} 个学院"
-                            units.isEmpty() -> "还没勾选学院 · 现在显示该校全部通知"
-                            else -> "已选 ${units.size} 个学院 · 切换后只显示该校数据"
-                        },
-                        style = Type.micro,
-                        color = AppColors.muted,
-                    )
-                }
-                ActionButton(if (open) "收起" else "展开选择") {
+                Text(schoolName.ifBlank { "全部学校" }, style = Type.body, color = AppColors.ink, modifier = Modifier.weight(1f))
+                ActionButton(if (open) "收起" else "选择学校") {
                     open = !open
                     if (open) onNeedIndex()
                 }
@@ -1507,21 +1387,28 @@ private fun SchoolPickerCard(
 
             if (open) {
                 Spacer(Modifier.height(Space.m))
+                OutlinedTextField(
+                    value = query,
+                    onValueChange = { query = it; pending = null; requestFor = null; note = null },
+                    singleLine = true,
+                    placeholder = { Text("校名 / 省份 / 城市", style = Type.label) },
+                    modifier = Modifier.fillMaxWidth().semantics { contentDescription = "搜索学校" },
+                )
                 val ready = pending
-                if (ready != null && ready.active) {
-                    Spacer(Modifier.height(Space.m))
-                    ActionButton("确认切换到「${ready.name}」", primary = true) { asking = true }
+                if (ready != null) {
+                    Row(verticalAlignment = Alignment.CenterVertically) {
+                        Text(ready.name, style = Type.body, color = AppColors.ink, modifier = Modifier.weight(1f))
+                        TextButton(onClick = { pending = null }) { Text("重选") }
+                    }
                 }
                 viewing?.let { s ->
                     if (s.units.isNotEmpty()) {
                         Spacer(Modifier.height(Space.m))
                         Text(
-                            "${s.name} · 学院 / 栏目",
+                            "选择栏目",
                             style = Type.label.copy(fontWeight = FontWeight.SemiBold),
                             color = AppColors.ink,
                         )
-                        Spacer(Modifier.height(2.dp))
-                        Text("默认全不选，勾选你关心的（可多选）", style = Type.micro, color = AppColors.muted)
                         Spacer(Modifier.height(8.dp))
                         unitRows(s.units).forEach { row ->
                             Row(
@@ -1531,7 +1418,7 @@ private fun SchoolPickerCard(
                             ) {
                                 row.forEach { u ->
                                     FilterChip(
-                                        text = if (u.count > 0) "${u.name} ${u.count}" else u.name,
+                                        text = u.name,
                                         active = u.name in units,
                                         onClick = {
                                             onUnitsChange(if (u.name in units) units - u.name else units + u.name)
@@ -1546,48 +1433,32 @@ private fun SchoolPickerCard(
                             Spacer(Modifier.width(Space.m))
                             TextLink("全不选") { onUnitsChange(emptySet()) }
                         }
-                    } else if (s.active) {
-                        Spacer(Modifier.height(8.dp))
-                        Text(
-                            "这所学校没有学院/栏目数据，选中后直接显示该校全部通知。",
-                            style = Type.micro,
-                            color = AppColors.muted,
-                        )
                     }
                 }
-
-                OutlinedTextField(
-                    value = query,
-                    onValueChange = { query = it },
-                    singleLine = true,
-                    placeholder = { Text("搜索学校：校名 / 省份 / 城市（如 成都、电子科技）", style = Type.label, color = AppColors.muted) },
-                    modifier = Modifier.fillMaxWidth(),
-                )
+                if (ready != null) {
+                    Spacer(Modifier.height(Space.s))
+                    ActionButton("确认切换", primary = true) { asking = true }
+                }
                 Spacer(Modifier.height(6.dp))
 
                 val list = schoolIndex
                 if (list == null) {
                     Text(
-                        if (indexLoading) "正在取学校目录…" else "学校目录取不到（镜像/网络问题），稍后再试",
+                        if (indexLoading) "正在加载学校目录…" else "无法加载学校目录",
                         style = Type.label,
                         color = AppColors.muted,
                     )
-                } else {
-                    // 命中数要报给用户（名单有 3167 所），所以先取全量再截断显示
+                } else if (ready == null) {
                     val matched = searchSchools(list, query, limit = Int.MAX_VALUE)
-                    Text(
-                        if (query.isBlank()) {
-                            "全国共 ${list.size} 所高校（已接入 ${list.count { it.active }} 所）· 直接搜校名 / 省份 / 城市"
-                        } else {
-                            "匹配 ${matched.size} 所" + if (matched.size > 40) "（只显示前 40 所，继续输入可缩小范围）" else ""
-                        },
+                    if (matched.size > 40) Text(
+                        "显示前 40 所，共 ${matched.size} 所",
                         style = Type.micro,
                         color = AppColors.muted,
                     )
                     val hit = matched.take(40)
                     if (hit.isEmpty()) {
                         Text(
-                            "没找到匹配的学校。可试试校名、省份或城市（例如 成都、电子科技）",
+                            "没有匹配的学校",
                             style = Type.label,
                             color = AppColors.muted,
                         )
@@ -1595,18 +1466,17 @@ private fun SchoolPickerCard(
                     hit.forEach { s ->
                         SchoolOptionRow(
                             school = s,
-                            selected = s.id == pending?.id,
+                            isSelected = s.id == schoolId,
                             onClick = {
                                 if (s.active) {
                                     pending = s
                                     requestFor = null
-                                    note = "已选「${s.name}」。勾选你关心的学院，然后点下面的「确认切换」。"
+                                    note = null
                                 } else {
                                     // 待接入的必须说清楚为什么不能选，否则用户以为应用坏了
                                     pending = null
                                     requestFor = s.takeUnless { it.trial }
-                                    note = if (s.trial) "「${s.name}」正在验证采集，目前还不能订阅。"
-                                    else "「${s.name}」还没有接入：需要有该校栏目的选择器配置才能抓取。"
+                                    note = if (s.trial) "${s.name}正在试运行，暂未开放订阅。" else "${s.name}待接入。"
                                 }
                             },
                         )
@@ -1621,13 +1491,7 @@ private fun SchoolPickerCard(
                 // 还没接入的学校：让需求一键变成 issue（校名已预填），别让用户干看着
                 requestFor?.let { s ->
                     Spacer(Modifier.height(4.dp))
-                    TextLink("申请接入这所学校") { openUrl(context, requestIssueUrl(s.name)) }
-                    Spacer(Modifier.height(4.dp))
-                    Text(
-                        "接入方法见仓库 docs/add-your-school.md —— 大多数站点一段 YAML 就行",
-                        style = Type.micro,
-                        color = AppColors.muted,
-                    )
+                    TextLink("申请接入") { openUrl(context, requestIssueUrl(s.name)) }
                 }
 
 
@@ -1681,6 +1545,7 @@ private fun ReminderCheckText(label: String, check: ReminderCheck?) {
 
 @Composable
 private fun SettingsScreen(
+    openSchoolPicker: Boolean,
     store: Store,
     snapshot: Snapshot?,
     schoolId: String,
@@ -1701,7 +1566,7 @@ private fun SettingsScreen(
     val scope = rememberCoroutineScope()
 
     var remoteVersion by remember { mutableStateOf<String?>(null) }
-    var versionHint by remember { mutableStateOf("还没检查过") }
+    var versionHint by remember { mutableStateOf("") }
     var busy by remember { mutableStateOf(false) }
 
     LazyColumn(
@@ -1712,6 +1577,7 @@ private fun SettingsScreen(
         // 学校 / 学院（选校功能；放在最前面，因为"看哪所学校"决定了下面一切）
         item {
             SchoolPickerCard(
+                initiallyOpen = openSchoolPicker,
                 schoolId = schoolId,
                 schoolName = schoolName,
                 units = units,
@@ -1725,7 +1591,13 @@ private fun SettingsScreen(
 
         // 后台提醒（WorkManager 定时拉取 + 系统通知）
         item {
-            SettingsSection("后台提醒") {
+            SettingsSection("后台提醒", trailing = {
+                Switch(
+                    checked = notifyOn,
+                    onCheckedChange = { onToggleNotify() },
+                    modifier = Modifier.semantics { contentDescription = "后台提醒" },
+                )
+            }) {
                 val context = LocalContext.current
                 var diagnostics by remember(store) { mutableStateOf(store.reminderDiagnostics()) }
                 var testStatus by remember { mutableStateOf("") }
@@ -1740,15 +1612,8 @@ private fun SettingsScreen(
                     val unsubscribe = store.observeReminderDiagnostics { diagnostics = it }
                     onDispose { unsubscribe() }
                 }
-                Text(
-                    if (notifyOn) "已开启：系统大约每半小时检查一次，有新通知就弹一条提示。"
-                    else "关闭中：只有你自己打开应用时，才知道有新通知。",
-                    style = Type.label,
-                    color = AppColors.ink2,
-                    lineHeight = 20.sp,
-                )
                 if (notifyOn && schoolId.isNotEmpty() && units.isEmpty()) {
-                    Text("还没有订阅栏目。请展开「学校 / 学院」，至少勾选一项。", style = Type.label, color = AppColors.accent)
+                    Text("尚未订阅栏目", style = Type.label, color = AppColors.accent)
                 }
                 if (notifyOn) {
                     val subscription = when {
@@ -1756,23 +1621,14 @@ private fun SettingsScreen(
                         units.isEmpty() -> "未选择"
                         else -> units.sorted().joinToString("、")
                     }
-                    Text("订阅栏目：$subscription", style = Type.micro, color = AppColors.muted)
+                    if (schoolId.isEmpty() || units.isNotEmpty()) {
+                        Text("订阅栏目：$subscription", style = Type.micro, color = AppColors.muted)
+                    }
                     ReminderCheckText("定时检查", diagnostics.scheduled)
                     ReminderCheckText("即时检查", diagnostics.manual)
                     if (diagnostics.status.startsWith("已排队") ||
                         (diagnostics.scheduled == null && diagnostics.manual == null && diagnostics.status.isNotBlank())
                     ) Text(diagnostics.status, style = Type.micro, color = AppColors.muted)
-                }
-                Spacer(Modifier.height(Space.s))
-                Text(
-                    "系统的省电策略会把它往后挪，时间不精确；想立刻看到就回上一节点「立即刷新」。",
-                    style = Type.micro,
-                    color = AppColors.muted,
-                    lineHeight = 18.sp,
-                )
-                Spacer(Modifier.height(Space.m))
-                ActionButton(if (notifyOn) "关闭提醒" else "开启提醒", enabled = true, primary = !notifyOn) {
-                    onToggleNotify()
                 }
                 if (notifyOn) {
                     Spacer(Modifier.height(Space.s))
@@ -1802,8 +1658,7 @@ private fun SettingsScreen(
                 Row(verticalAlignment = Alignment.CenterVertically) {
                     Column(Modifier.weight(1f)) {
                         Text("当前版本 v${store.appVersion()}", style = Type.body, color = AppColors.ink)
-                        Spacer(Modifier.height(3.dp))
-                        Text(versionHint, style = Type.micro, color = AppColors.muted)
+                        if (versionHint.isNotEmpty()) Text(versionHint, style = Type.micro, color = AppColors.muted)
                     }
                     ActionButton("检查更新", enabled = !busy) {
                         scope.launch {
@@ -1855,9 +1710,9 @@ private fun SettingsScreen(
                 }
                 Text(
                     if (schoolId.isNotEmpty()) {
-                        "来源：$schoolName 的学校数据 · ${store.schoolSource().ifEmpty { "本机缓存" }}（打开应用不联网，联网时按镜像自动刷新）"
+                        "来源：${store.schoolSource().ifEmpty { "本机缓存" }}"
                     } else {
-                        "来源：${store.dataSource}（打开应用不联网，联网时按镜像自动刷新）"
+                        "来源：${store.dataSource}"
                     },
                     style = Type.micro,
                     color = AppColors.muted,
@@ -1873,19 +1728,11 @@ private fun SettingsScreen(
             }
         }
 
-        // 关于（注意：应用内不出现"安装到手机"的引导，那是给网页版访客看的）
+        // 关于
         item {
             SettingsSection("关于") {
                 Text(
-                    "这是 Android 原生应用：界面与当前数据都打包在应用内，打开不需要联网，也不会跳浏览器。",
-                    style = Type.label,
-                    color = AppColors.ink2,
-                    lineHeight = 20.sp,
-                )
-                Spacer(Modifier.height(Space.s))
-                Text(
-                    "数据由 notice-radar 定时抓取（只抓公开页面、不登录、不存个人信息），" +
-                        "站点结构变更可能导致漏抓，请以学校官网原文为准。",
+                    "数据来自高校官网公开页面。通知可能有延迟或遗漏，请以官网原文为准。",
                     style = Type.micro,
                     color = AppColors.muted,
                     lineHeight = 18.sp,
