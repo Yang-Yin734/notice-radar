@@ -1,10 +1,7 @@
 package io.github.yangyin734.noticeradar
 
-import android.Manifest
 import android.content.Intent
 import android.net.Uri
-import androidx.activity.compose.rememberLauncherForActivityResult
-import androidx.activity.result.contract.ActivityResultContracts
 import androidx.compose.animation.animateContentSize
 import androidx.compose.animation.core.tween
 import androidx.compose.foundation.background
@@ -39,7 +36,6 @@ import androidx.compose.material3.Card
 import androidx.compose.material3.CardDefaults
 import androidx.compose.material3.Icon
 import androidx.compose.material3.IconButton
-import androidx.compose.material3.Switch
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.NavigationBar
 import androidx.compose.material3.NavigationBarItem
@@ -103,7 +99,7 @@ import java.util.Locale
 // ---------------------------------------------------------------- 根界面
 
 @Composable
-fun NoticeRadarApp(store: Store, updateRequests: Int = 0) {
+fun NoticeRadarApp(store: Store, updateRequests: Int = 0, notificationAvailable: Boolean = false) {
     val scope = rememberCoroutineScope()
     val context = LocalContext.current
 
@@ -120,20 +116,6 @@ fun NoticeRadarApp(store: Store, updateRequests: Int = 0) {
     var darkOverride by remember { mutableStateOf(store.themeOverride) }
     // 首次使用提示：本次打开里点过"知道了"就收起
     var openSchoolPicker by remember { mutableStateOf(false) }
-    // 后台提醒开关。默认关，用户在设置里主动打开；关掉就撤掉 WorkManager 任务。
-    var notifyOn by remember { mutableStateOf(store.notifyEnabled) }
-    val notifyPerm = rememberLauncherForActivityResult(ActivityResultContracts.RequestPermission()) { granted ->
-        // 用户拒绝授权：开关跟着退回关闭，免得界面显示"已开启"却一条都收不到
-        if (!granted) {
-            notifyOn = false
-            store.notifyEnabled = false
-            NoticeNotify.schedule(context, false)
-        } else if (store.notifyEnabled) {
-            NoticeNotify.checkNow(context)
-        }
-    }
-    // 应用升级会换掉 WorkManager 里的旧任务：开关是开的就补排一次
-    LaunchedEffect(Unit) { if (store.notifyEnabled) NoticeNotify.schedule(context, true) }
     // 新版本提示：打开应用就检查一次（以前只在"设置 → 应用更新"里查，用户根本看不到）
     var updateVersion by remember { mutableStateOf<String?>(null) }
 
@@ -394,26 +376,7 @@ fun NoticeRadarApp(store: Store, updateRequests: Int = 0) {
                                 store.saveSchoolUnits(next)
                             },
                             onSwitchSchool = { school -> switchSchool(school) },
-                            notifyOn = notifyOn,
-                            onToggleNotify = {
-                                val next = !notifyOn
-                                notifyOn = next
-                                store.notifyEnabled = next
-                                NoticeNotify.schedule(context, next)
-                                if (next && !NoticeNotify.canPost(context)) {
-                                    if (android.os.Build.VERSION.SDK_INT >= 33 &&
-                                        context.checkSelfPermission(Manifest.permission.POST_NOTIFICATIONS) != android.content.pm.PackageManager.PERMISSION_GRANTED
-                                    ) {
-                                        notifyPerm.launch(Manifest.permission.POST_NOTIFICATIONS)
-                                    } else {
-                                        val intent = android.content.Intent(android.provider.Settings.ACTION_APP_NOTIFICATION_SETTINGS)
-                                            .putExtra(android.provider.Settings.EXTRA_APP_PACKAGE, context.packageName)
-                                        runCatching { context.startActivity(intent) }
-                                    }
-                                } else if (next) {
-                                    NoticeNotify.checkNow(context)
-                                }
-                            },
+                            notificationAvailable = notificationAvailable,
                             onClearRead = { read = mutableSetOf(); store.saveRead(emptySet()) },
                             onClearFav = { fav = mutableSetOf(); store.saveFav(emptySet()) },
                             onRefreshData = {
@@ -1232,19 +1195,14 @@ private fun openUrl(context: android.content.Context, url: String) {
 @Composable
 private fun SettingsSection(
     title: String,
-    trailing: (@Composable () -> Unit)? = null,
     content: @Composable ColumnScope.() -> Unit,
 ) {
     Column(Modifier.fillMaxWidth()) {
-        Row(verticalAlignment = Alignment.CenterVertically) {
-            Text(
-                title,
-                style = Type.micro.copy(fontWeight = FontWeight.Medium, letterSpacing = 0.06.em),
-                color = AppColors.muted,
-                modifier = Modifier.weight(1f),
-            )
-            trailing?.invoke()
-        }
+        Text(
+            title,
+            style = Type.micro.copy(fontWeight = FontWeight.Medium, letterSpacing = 0.06.em),
+            color = AppColors.muted,
+        )
         Spacer(Modifier.height(6.dp))
         Box(Modifier.fillMaxWidth().height(Hairline).background(AppColors.line))
         Spacer(Modifier.height(Space.s))
@@ -1556,8 +1514,7 @@ private fun SettingsScreen(
     onNeedIndex: () -> Unit,
     onUnitsChange: (Set<String>) -> Unit,
     onSwitchSchool: (SchoolInfo) -> Unit,
-    notifyOn: Boolean,
-    onToggleNotify: () -> Unit,
+    notificationAvailable: Boolean,
     onClearRead: () -> Unit,
     onClearFav: () -> Unit,
     onRefreshData: () -> Unit,
@@ -1589,66 +1546,41 @@ private fun SettingsScreen(
             )
         }
 
-        // 后台提醒（WorkManager 定时拉取 + 系统通知）
         item {
-            SettingsSection("后台提醒", trailing = {
-                Switch(
-                    checked = notifyOn,
-                    onCheckedChange = { onToggleNotify() },
-                    modifier = Modifier.semantics { contentDescription = "后台提醒" },
-                )
-            }) {
+            SettingsSection("系统通知") {
                 val context = LocalContext.current
                 var diagnostics by remember(store) { mutableStateOf(store.reminderDiagnostics()) }
                 var testStatus by remember { mutableStateOf("") }
-                val testPermission = rememberLauncherForActivityResult(ActivityResultContracts.RequestPermission()) { granted ->
-                    testStatus = if (granted && NoticeNotify.postTest(context)) {
-                        "已向系统提交测试通知，请查看通知中心。"
-                    } else {
-                        "测试通知未提交，请检查系统通知权限和「新通知」频道。"
-                    }
-                }
                 androidx.compose.runtime.DisposableEffect(store) {
                     val unsubscribe = store.observeReminderDiagnostics { diagnostics = it }
                     onDispose { unsubscribe() }
                 }
-                if (notifyOn && schoolId.isNotEmpty() && units.isEmpty()) {
+                if (schoolId.isNotEmpty() && units.isEmpty()) {
                     Text("尚未订阅栏目", style = Type.label, color = AppColors.accent)
                 }
-                if (notifyOn) {
-                    val subscription = when {
-                        schoolId.isEmpty() -> "默认通知范围"
-                        units.isEmpty() -> "未选择"
-                        else -> units.sorted().joinToString("、")
-                    }
-                    if (schoolId.isEmpty() || units.isNotEmpty()) {
-                        Text("订阅栏目：$subscription", style = Type.micro, color = AppColors.muted)
-                    }
-                    ReminderCheckText("定时检查", diagnostics.scheduled)
-                    ReminderCheckText("即时检查", diagnostics.manual)
-                    if (diagnostics.status.startsWith("已排队") ||
-                        (diagnostics.scheduled == null && diagnostics.manual == null && diagnostics.status.isNotBlank())
-                    ) Text(diagnostics.status, style = Type.micro, color = AppColors.muted)
-                }
-                if (notifyOn) {
-                    Spacer(Modifier.height(Space.s))
-                    ActionButton("立即检查提醒", enabled = schoolId.isEmpty() || units.isNotEmpty()) {
-                        store.saveReminderStatus("已排队，联网后检查真实公告")
-                        NoticeNotify.checkNow(context)
-                    }
-                }
+                ReminderCheckText("定时检查", diagnostics.scheduled)
+                diagnostics.manual?.let { ReminderCheckText("权限恢复检查", it) }
                 Spacer(Modifier.height(Space.s))
-                ActionButton("发送测试通知") {
-                    if (android.os.Build.VERSION.SDK_INT >= 33 &&
-                        context.checkSelfPermission(Manifest.permission.POST_NOTIFICATIONS) != android.content.pm.PackageManager.PERMISSION_GRANTED
-                    ) {
-                        testPermission.launch(Manifest.permission.POST_NOTIFICATIONS)
-                    } else {
+                if (notificationAvailable) {
+                    ActionButton("发送测试通知") {
                         testStatus = if (NoticeNotify.postTest(context)) "已向系统提交测试通知，请查看通知中心。"
-                        else "测试通知未提交，请检查系统通知权限和「新通知」频道。"
+                        else "测试通知未提交，请检查系统通知和「新通知」频道。"
+                    }
+                    if (testStatus.isNotBlank()) Text(testStatus, style = Type.micro, color = AppColors.muted)
+                } else {
+                    Text("通知权限或频道未开启，公告仍会后台检查。", style = Type.micro, color = AppColors.muted)
+                    Spacer(Modifier.height(Space.s))
+                    ActionButton("系统通知设置") {
+                        val fallback = Intent(android.provider.Settings.ACTION_APPLICATION_DETAILS_SETTINGS)
+                            .setData(Uri.parse("package:${context.packageName}"))
+                        val settings = if (android.os.Build.VERSION.SDK_INT >= 26) {
+                            Intent(android.provider.Settings.ACTION_APP_NOTIFICATION_SETTINGS)
+                                .putExtra(android.provider.Settings.EXTRA_APP_PACKAGE, context.packageName)
+                        } else fallback
+                        runCatching { context.startActivity(settings) }
+                            .onFailure { runCatching { context.startActivity(fallback) } }
                     }
                 }
-                if (testStatus.isNotBlank()) Text(testStatus, style = Type.micro, color = AppColors.muted)
             }
         }
 

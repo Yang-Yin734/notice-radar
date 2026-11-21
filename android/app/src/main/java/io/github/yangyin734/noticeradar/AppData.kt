@@ -41,6 +41,7 @@ data class Notice(
     /** 截止日（YYYY-MM-DD），出现在正文里的办事型通知才有；老数据没有这个字段。 */
     val deadline: String? = null,
     val deadlineEvidence: String? = null,
+    val school: String = "",
 )
 
 data class SourceStat(val sourceId: String, val sourceName: String, val count: Int)
@@ -338,6 +339,7 @@ object Json {
                     sourceId = n.optString("sourceId"),
                     sourceName = n.optString("sourceName"),
                     firstSeenAt = n.optString("firstSeenAt"),
+                    school = n.optText("school").orEmpty(),
                     unit = n.optText("unit"),
                     deadline = n.optText("deadline"),
                     deadlineEvidence = n.optText("deadlineEvidence"),
@@ -493,9 +495,11 @@ class Store(private val ctx: Context) {
     var schoolId: String
         get() = prefs.getString("schoolId", "") ?: ""
         set(value) {
-            val editor = prefs.edit().putString("schoolId", value)
-            if (value != schoolId) editor.remove("notifyScope").putString("notifySince", utcNowIso())
-            editor.apply()
+            synchronized(notificationPrefsLock) {
+                val editor = prefs.edit().putString("schoolId", value)
+                if (value != schoolId) editor.putString("notifySince", utcNowIso())
+                editor.apply()
+            }
         }
 
     /**
@@ -505,18 +509,22 @@ class Store(private val ctx: Context) {
     var schoolFile: String
         get() = prefs.getString("schoolFile", "") ?: ""
         set(value) {
-            val editor = prefs.edit().putString("schoolFile", value)
-            if (value != schoolFile) editor.remove("notifyScope").putString("notifySince", utcNowIso())
-            editor.apply()
+            synchronized(notificationPrefsLock) {
+                val editor = prefs.edit().putString("schoolFile", value)
+                if (value != schoolFile) editor.putString("notifySince", utcNowIso())
+                editor.apply()
+            }
         }
 
     /** 已勾选的学院/栏目（空集合 = 全不选，这是产品要求的默认值） */
     fun schoolUnits(): Set<String> = HashSet(prefs.getStringSet("schoolUnits", emptySet()) ?: emptySet())
 
     fun saveSchoolUnits(units: Set<String>) {
-        val editor = prefs.edit().putStringSet("schoolUnits", HashSet(units))
-        if (units != schoolUnits()) editor.remove("notifyScope").putString("notifySince", utcNowIso())
-        editor.apply()
+        synchronized(notificationPrefsLock) {
+            val editor = prefs.edit().putStringSet("schoolUnits", HashSet(units))
+            if (units != schoolUnits()) editor.putString("notifySince", utcNowIso())
+            editor.apply()
+        }
     }
 
     /** 学校目录：先按 DATA_URLS 的镜像顺序试，全失败就退回**内置目录**（离线也要能选校） */
@@ -609,7 +617,7 @@ class Store(private val ctx: Context) {
      * 拉某校的数据文件：网络（按镜像顺序）→ 本机缓存 → APK 内置。
      * 三级兜底是刻意的：用户选了学校之后，**哪怕离线也不该突然变回默认学校的数据**。
      */
-    fun refreshSchool(file: String, onlineOnly: Boolean = false): Pair<Snapshot, String>? {
+    fun refreshSchool(file: String, onlineOnly: Boolean = false, requiredUnits: Set<String> = emptySet()): Pair<Snapshot, String>? {
         if (file.isEmpty()) return null
         val cachedBase = cachedSchoolBase(file)
         val bundled = bundledSchool(file)
@@ -644,6 +652,9 @@ class Store(private val ctx: Context) {
             }
         }
 
+        if (onlineOnly && onlineBase == null &&
+            (onlinePilot == null || !pilotCoversNotificationUnits(requiredUnits, sources.orEmpty().values))
+        ) return null
         val snapshot = if (onlineOnly) mergePilot(onlineBase?.second, onlinePilot)
         else mergePilot(onlineBase?.second ?: cachedBase ?: bundled, onlinePilot ?: cachedPilot)
         return snapshot?.let { it to schoolRefreshLabel(onlineBase?.third, onlinePilot != null, cachedBase != null || cachedPilot != null) }
@@ -740,28 +751,39 @@ class Store(private val ctx: Context) {
     fun saveFav(ids: Set<String>) = prefs.edit().putStringSet("fav", HashSet(ids)).apply()
 
     // ---------- 后台提醒 ----------
-    /** 后台提醒开关。默认关：装上就先安安静静，要不要闹钟由用户在设置里决定。 */
-    var notifyEnabled: Boolean
-        get() = prefs.getBoolean("notifyEnabled", false)
-        set(value) {
-            val editor = prefs.edit().putBoolean("notifyEnabled", value)
-            if (value && !notifyEnabled) editor.remove("notifyScope").putString("notifySince", utcNowIso())
-            editor.apply()
+    private companion object {
+        val notificationPrefsLock = Any()
+        const val QUEUE_KEY = "noticeQueue.v1"
+    }
+
+    internal fun notificationSubscription(): NotificationSubscription = synchronized(notificationPrefsLock) {
+        val since = notificationTime(prefs.getString("notifySince", "").orEmpty()) ?: run {
+            val initial = utcNowIso()
+            prefs.edit().putString("notifySince", initial).apply()
+            checkNotNull(notificationTime(initial))
+        }
+        NotificationSubscription(schoolId, schoolFile, schoolUnits(), since)
+    }
+
+    internal fun <T> withNotificationSubscription(subscription: NotificationSubscription, action: () -> T): T? =
+        synchronized(notificationPrefsLock) {
+            if (notificationSubscription() == subscription) action() else null
         }
 
-    /** 当前已建立提醒基线的学校及栏目；切换订阅范围后要重新建立基线。 */
-    var notifyScope: String
-        get() = prefs.getString("notifyScope", "") ?: ""
-        set(value) = prefs.edit().putString("notifyScope", value).apply()
+    internal fun readNotificationQueue(): NotificationQueue = NotificationQueue.decode(
+        prefs.getString(QUEUE_KEY, null),
+        prefs.getStringSet("notified", emptySet()).orEmpty(),
+    )
 
-    /** 开启提醒或切换订阅范围的时间；仅提醒在这之后首次发现的条目。 */
-    var notifySince: String
-        get() = prefs.getString("notifySince", "") ?: ""
-        set(value) = prefs.edit().putString("notifySince", value).apply()
+    internal fun saveNotificationQueue(queue: NotificationQueue): Boolean =
+        prefs.edit().putString(QUEUE_KEY, queue.encode()).commit()
 
-    /** 已经弹过系统通知的条目 id。与"已读"分开记：看过不等于被提醒过，反之亦然。 */
-    fun notifiedIds(): MutableSet<String> = HashSet(prefs.getStringSet("notified", emptySet()) ?: emptySet())
-    fun saveNotified(ids: Set<String>) = prefs.edit().putStringSet("notified", HashSet(ids)).apply()
+    internal fun hasRequestedNotificationPermission(): Boolean =
+        prefs.getBoolean("notificationPermissionRequested", false)
+
+    internal fun recordNotificationPermissionRequest() {
+        prefs.edit().putBoolean("notificationPermissionRequested", true).apply()
+    }
 
     // ---------- 主题 ----------
     /** null = 跟随系统 */
