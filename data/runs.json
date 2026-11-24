@@ -1,9 +1,8 @@
 {
   "version": 1,
-  "updatedAt": "2026-11-24T03:05:05.274Z",
+  "updatedAt": "2026-11-24T13:36:43.531Z",
   "sources": {
     "uestc:jwc-important": [
-      "fail",
       "ok",
       "fail",
       "ok",
@@ -18,6 +17,7 @@
       "fail",
       "fail",
       "ok",
+      "fail",
       "fail",
       "fail",
       "fail",
@@ -26,7 +26,6 @@
     ],
     "uestc:jwc-student": [
       "fail",
-      "fail",
       "ok",
       "fail",
       "fail",
@@ -43,13 +42,13 @@
       "fail",
       "fail",
       "ok",
+      "fail",
       "fail",
       "fail"
     ],
     "uestc:news-notice": [
       "fail",
       "fail",
-      "fail",
       "ok",
       "fail",
       "ok",
@@ -62,6 +61,7 @@
       "ok",
       "fail",
       "ok",
+      "fail",
       "fail",
       "fail",
       "fail",
@@ -69,7 +69,6 @@
       "fail"
     ],
     "uestc:news-academic": [
-      "ok",
       "fail",
       "ok",
       "fail",
@@ -87,11 +86,11 @@
       "fail",
       "fail",
       "ok",
+      "fail",
       "fail",
       "fail"
     ],
     "uestc:gr-notice": [
-      "fail",
       "ok",
       "fail",
       "ok",
@@ -109,6 +108,7 @@
       "fail",
       "fail",
       "ok",
+      "fail",
       "fail",
       "fail"
     ],
@@ -245,7 +245,6 @@
       "fail"
     ],
     "njau:aao-tzgg": [
-      "fail",
       "ok",
       "fail",
       "ok",
@@ -264,7 +263,8 @@
       "fail",
       "ok",
       "fail",
-      "ok"
+      "ok",
+      "fail"
     ],
     "nju:jw-ggtz": [
       "ok",
@@ -289,7 +289,6 @@
       "fail"
     ],
     "nwpu:jiaowu-tzgg": [
-      "fail",
       "ok",
       "fail",
       "ok",
@@ -308,7 +307,8 @@
       "fail",
       "ok",
       "fail",
-      "ok"
+      "ok",
+      "fail"
     ],
     "ouc:jwc-tzgg": [
       "ok",
@@ -541,7 +541,8 @@
       "ok",
       "fail",
       "ok",
-      "fail"
+      "fail",
+      "ok"
     ],
     "zzu:news": [
       "ok",
@@ -566,7 +567,6 @@
       "fail"
     ],
     "buaa:jwc-tzgg": [
-      "fail",
       "ok",
       "fail",
       "ok",
@@ -585,7 +585,8 @@
       "fail",
       "ok",
       "fail",
-      "ok"
+      "ok",
+      "fail"
     ],
     "whu:notice-list": [
       "ok",
@@ -717,7 +718,6 @@
       "ok"
     ],
     "cufe:jwc-tzgg": [
-      "fail",
       "ok",
       "fail",
       "ok",
@@ -736,7 +736,8 @@
       "fail",
       "ok",
       "fail",
-      "ok"
+      "ok",
+      "fail"
     ],
     "hfuu:jwc-tzgg": [
       "ok",
@@ -848,7 +849,6 @@
       "fail"
     ],
     "ujs:jwc-tzgg": [
-      "fail",
       "ok",
       "fail",
       "ok",
@@ -867,7 +867,8 @@
       "fail",
       "ok",
       "fail",
-      "ok"
+      "ok",
+      "fail"
     ],
     "4132010290:jwc-tzgg": [
       "ok",
@@ -976,7 +977,6 @@
       "fail"
     ],
     "4111010033:jwc-tzgg": [
-      "fail",
       "ok",
       "fail",
       "ok",
@@ -995,7 +995,8 @@
       "fail",
       "ok",
       "fail",
-      "ok"
+      "ok",
+      "fail"
     ],
     "4143010530:jwc-tzgg": [
       "ok",
@@ -1067,7 +1068,6 @@
       "ok"
     ],
     "lntu:jwc-tzgg": [
-      "fail",
       "ok",
       "fail",
       "ok",
@@ -1086,7 +1086,8 @@
       "fail",
       "ok",
       "fail",
-      "ok"
+      "ok",
+      "fail"
     ],
     "tyut:jwc-tzgg": [
       "ok"
@@ -1098,7 +1099,7 @@
   "checks": {
     "uestc:jwc-important": {
       "name": "教务处·重要公告",
-      "checkedAt": "2026-11-24T03:02:56.913Z",
+      "checkedAt": "2026-11-24T13:34:35.021Z",
       "lastSuccessAt": "2026-11-22T11:47:32.426Z",
       "outcome": "network",
       "status": null,
@@ -1106,7 +1107,7 @@
     },
     "uestc:jwc-student": {
       "name": "教务处·学生事务公告",
-      "checkedAt": "2026-11-24T03:02:56.913Z",
+      "checkedAt": "2026-11-24T13:34:35.021Z",
       "lastSuccessAt": "2026-11-23T05:45:13.319Z",
       "outcome": "network",
       "status": null,
@@ -1114,7 +1115,7 @@
     },
     "uestc:news-notice": {
       "name": "新闻网·公告",
-      "checkedAt": "2026-11-24T03:02:56.913Z",
+      "checkedAt": "2026-11-24T13:34:35.021Z",
       "lastSuccessAt": "2026-11-22T11:47:33.874Z",
       "outcome": "network",
       "status": null,
@@ -1122,7 +1123,7 @@
     },
     "uestc:news-academic": {
       "name": "新闻网·学术",
-      "checkedAt": "2026-11-24T03:02:56.913Z",
+      "checkedAt": "2026-11-24T13:34:35.021Z",
       "lastSuccessAt": "2026-11-23T05:45:10.249Z",
       "outcome": "network",
       "status": null,
@@ -1130,7 +1131,7 @@
     },
     "uestc:gr-notice": {
       "name": "研究生院·通知",
-      "checkedAt": "2026-11-24T03:02:56.913Z",
+      "checkedAt": "2026-11-24T13:34:35.021Z",
       "lastSuccessAt": "2026-11-23T05:45:10.249Z",
       "outcome": "network",
       "status": null,
@@ -1138,7 +1139,7 @@
     },
     "ecnu:bksy-tzgg": {
       "name": "本科生院·通知公告",
-      "checkedAt": "2026-11-24T03:03:28.744Z",
+      "checkedAt": "2026-11-24T13:35:08.153Z",
       "lastSuccessAt": "2026-11-22T11:48:06.060Z",
       "outcome": "network",
       "status": null,
@@ -1146,7 +1147,7 @@
     },
     "nankai:jwc-tzgg": {
       "name": "教务处·通知公告",
-      "checkedAt": "2026-11-24T03:03:54.090Z",
+      "checkedAt": "2026-11-24T13:35:38.227Z",
       "lastSuccessAt": "2026-11-23T05:46:26.051Z",
       "outcome": "network",
       "status": null,
@@ -1154,7 +1155,7 @@
     },
     "ouc:jwc-tzgg": {
       "name": "教务处·通知公告",
-      "checkedAt": "2026-11-24T03:04:11.800Z",
+      "checkedAt": "2026-11-24T13:35:53.407Z",
       "lastSuccessAt": "2026-11-23T05:46:39.705Z",
       "outcome": "network",
       "status": null,
@@ -1162,7 +1163,7 @@
     },
     "tju:oaa-tzgg": {
       "name": "本科生院·通知公告",
-      "checkedAt": "2026-11-24T03:04:28.011Z",
+      "checkedAt": "2026-11-24T13:36:08.722Z",
       "lastSuccessAt": "2026-11-23T05:47:03.413Z",
       "outcome": "network",
       "status": null,
@@ -1170,23 +1171,23 @@
     },
     "zzu:jwc-tzgg": {
       "name": "教务部·通知公告",
-      "checkedAt": "2026-11-24T03:05:05.274Z",
-      "lastSuccessAt": "2026-11-24T03:05:05.274Z",
+      "checkedAt": "2026-11-24T13:36:43.531Z",
+      "lastSuccessAt": "2026-11-24T13:36:43.531Z",
       "outcome": "ok",
       "status": 200,
       "items": 15
     },
     "zzu:jwc-xwkd": {
       "name": "教务部·新闻快递",
-      "checkedAt": "2026-11-24T03:05:05.274Z",
-      "lastSuccessAt": "2026-11-24T03:05:05.274Z",
+      "checkedAt": "2026-11-24T13:36:43.531Z",
+      "lastSuccessAt": "2026-11-24T13:36:43.531Z",
       "outcome": "ok",
       "status": 200,
       "items": 15
     },
     "zzu:gs-gg": {
       "name": "研究生院·公告",
-      "checkedAt": "2026-11-24T03:05:05.274Z",
+      "checkedAt": "2026-11-24T13:36:43.531Z",
       "lastSuccessAt": "2026-11-15T19:57:57.447Z",
       "outcome": "network",
       "status": null,
@@ -1194,7 +1195,7 @@
     },
     "zzu:gs-xw": {
       "name": "研究生院·新闻",
-      "checkedAt": "2026-11-24T03:05:05.274Z",
+      "checkedAt": "2026-11-24T13:36:43.531Z",
       "lastSuccessAt": "2026-11-15T19:57:57.447Z",
       "outcome": "network",
       "status": null,
@@ -1202,15 +1203,15 @@
     },
     "zzu:rsc-tzgg": {
       "name": "人事部·通知公告",
-      "checkedAt": "2026-11-24T03:05:05.274Z",
-      "lastSuccessAt": "2026-11-23T16:34:41.293Z",
-      "outcome": "network",
-      "status": null,
-      "items": 0
+      "checkedAt": "2026-11-24T13:36:43.531Z",
+      "lastSuccessAt": "2026-11-24T13:36:43.531Z",
+      "outcome": "ok",
+      "status": 200,
+      "items": 14
     },
     "zzu:news": {
       "name": "新闻网·综合",
-      "checkedAt": "2026-11-24T03:05:05.274Z",
+      "checkedAt": "2026-11-24T13:36:43.531Z",
       "lastSuccessAt": "2026-11-23T05:47:33.948Z",
       "outcome": "network",
       "status": null,
@@ -1218,7 +1219,7 @@
     },
     "hnu:jwc-tzgg": {
       "name": "教务处·通知公告",
-      "checkedAt": "2026-11-24T03:03:38.904Z",
+      "checkedAt": "2026-11-24T13:35:19.369Z",
       "lastSuccessAt": "2026-11-23T05:46:08.855Z",
       "outcome": "network",
       "status": null,
@@ -1226,15 +1227,15 @@
     },
     "njau:aao-tzgg": {
       "name": "教务处·通知公告",
-      "checkedAt": "2026-11-24T03:04:00.486Z",
+      "checkedAt": "2026-11-24T13:35:43.297Z",
       "lastSuccessAt": "2026-11-24T03:04:00.486Z",
-      "outcome": "ok",
-      "status": 200,
-      "items": 20
+      "outcome": "network",
+      "status": null,
+      "items": 0
     },
     "shufe:jwc-tzgg": {
       "name": "教务处·通知公告",
-      "checkedAt": "2026-11-24T03:04:23.675Z",
+      "checkedAt": "2026-11-24T13:36:02.518Z",
       "lastSuccessAt": "2026-11-22T03:24:00.514Z",
       "outcome": "network",
       "status": null,
@@ -1242,7 +1243,7 @@
     },
     "xidian:jwc-tzgg": {
       "name": "教务处·通知公告",
-      "checkedAt": "2026-11-24T03:04:39.174Z",
+      "checkedAt": "2026-11-24T13:36:24.452Z",
       "lastSuccessAt": "2026-11-23T16:34:16.592Z",
       "outcome": "network",
       "status": null,
@@ -1250,15 +1251,15 @@
     },
     "buaa:jwc-tzgg": {
       "name": "教务处·通知公告",
-      "checkedAt": "2026-11-24T03:03:19.694Z",
+      "checkedAt": "2026-11-24T13:34:57.634Z",
       "lastSuccessAt": "2026-11-24T03:03:19.694Z",
-      "outcome": "ok",
-      "status": 200,
-      "items": 10
+      "outcome": "network",
+      "status": null,
+      "items": 0
     },
     "swufe:jwc-tzgg": {
       "name": "教务处·通知公告",
-      "checkedAt": "2026-11-24T03:04:25.484Z",
+      "checkedAt": "2026-11-24T13:36:04.864Z",
       "lastSuccessAt": "2026-11-22T03:24:04.821Z",
       "outcome": "network",
       "status": null,
@@ -1266,7 +1267,7 @@
     },
     "whu:notice-list": {
       "name": "官网·通知公告",
-      "checkedAt": "2026-11-24T03:04:38.017Z",
+      "checkedAt": "2026-11-24T13:36:20.020Z",
       "lastSuccessAt": "2026-11-23T05:47:14.401Z",
       "outcome": "network",
       "status": null,
@@ -1274,7 +1275,7 @@
     },
     "ynu:jwc-tzgg": {
       "name": "教务·通知公告",
-      "checkedAt": "2026-11-24T03:04:46.667Z",
+      "checkedAt": "2026-11-24T13:36:29.635Z",
       "lastSuccessAt": "2026-11-21T18:16:57.240Z",
       "outcome": "network",
       "status": null,
@@ -1282,7 +1283,7 @@
     },
     "bjfu:jwc-tzgg": {
       "name": "教务处·通知公告",
-      "checkedAt": "2026-11-24T03:03:10.245Z",
+      "checkedAt": "2026-11-24T13:34:46.282Z",
       "lastSuccessAt": "2026-11-23T16:32:51.259Z",
       "outcome": "network",
       "status": null,
@@ -1290,7 +1291,7 @@
     },
     "csu:jwc-tzgg": {
       "name": "教务·通知公告",
-      "checkedAt": "2026-11-24T03:03:20.985Z",
+      "checkedAt": "2026-11-24T13:34:59.744Z",
       "lastSuccessAt": "2026-11-22T11:47:56.576Z",
       "outcome": "network",
       "status": null,
@@ -1298,7 +1299,7 @@
     },
     "fudan:jwc-tzgg": {
       "name": "教务·通知公告",
-      "checkedAt": "2026-11-24T03:03:31.967Z",
+      "checkedAt": "2026-11-24T13:35:10.822Z",
       "lastSuccessAt": "2026-11-22T11:48:09.193Z",
       "outcome": "network",
       "status": null,
@@ -1306,15 +1307,15 @@
     },
     "jnu:notice-list": {
       "name": "官网·学校公告",
-      "checkedAt": "2026-11-24T03:03:45.330Z",
-      "lastSuccessAt": "2026-11-24T03:03:45.330Z",
+      "checkedAt": "2026-11-24T13:35:25.162Z",
+      "lastSuccessAt": "2026-11-24T13:35:25.162Z",
       "outcome": "ok",
       "status": 200,
       "items": 13
     },
     "pku:jwc-tzgg": {
       "name": "教务·通知公告",
-      "checkedAt": "2026-11-24T03:04:15.228Z",
+      "checkedAt": "2026-11-24T13:35:54.345Z",
       "lastSuccessAt": "2026-11-22T18:43:15.006Z",
       "outcome": "network",
       "status": null,
@@ -1322,7 +1323,7 @@
     },
     "sysu:jwb-tzgg": {
       "name": "教务部·通知通告",
-      "checkedAt": "2026-11-24T03:04:26.758Z",
+      "checkedAt": "2026-11-24T13:36:07.203Z",
       "lastSuccessAt": "2026-11-22T11:48:55.047Z",
       "outcome": "network",
       "status": null,
@@ -1330,23 +1331,23 @@
     },
     "bjut:jwc-jxtz": {
       "name": "教务处·教学通知",
-      "checkedAt": "2026-11-24T03:03:13.448Z",
-      "lastSuccessAt": "2026-11-24T03:03:13.448Z",
+      "checkedAt": "2026-11-24T13:34:50.015Z",
+      "lastSuccessAt": "2026-11-24T13:34:50.015Z",
       "outcome": "ok",
       "status": 200,
       "items": 7
     },
     "cufe:jwc-tzgg": {
       "name": "教务处·通知公告",
-      "checkedAt": "2026-11-24T03:03:25.428Z",
+      "checkedAt": "2026-11-24T13:35:04.496Z",
       "lastSuccessAt": "2026-11-24T03:03:25.428Z",
-      "outcome": "ok",
-      "status": 200,
-      "items": 15
+      "outcome": "network",
+      "status": null,
+      "items": 0
     },
     "hfuu:jwc-tzgg": {
       "name": "教务·通知公告",
-      "checkedAt": "2026-11-24T03:03:34.513Z",
+      "checkedAt": "2026-11-24T13:35:13.512Z",
       "lastSuccessAt": "2026-11-22T11:48:12.966Z",
       "outcome": "network",
       "status": null,
@@ -1354,7 +1355,7 @@
     },
     "4121010140:jwc-tzgg": {
       "name": "教务·通知公告",
-      "checkedAt": "2026-11-24T03:03:05.781Z",
+      "checkedAt": "2026-11-24T13:34:41.998Z",
       "lastSuccessAt": "2026-11-23T16:32:46.338Z",
       "outcome": "network",
       "status": null,
@@ -1362,7 +1363,7 @@
     },
     "fzu:jwc-tzgg": {
       "name": "教务·通知公告",
-      "checkedAt": "2026-11-24T03:03:33.238Z",
+      "checkedAt": "2026-11-24T13:35:12.136Z",
       "lastSuccessAt": "2026-11-23T05:46:00.123Z",
       "outcome": "network",
       "status": null,
@@ -1370,7 +1371,7 @@
     },
     "hust:ugs-tzgg": {
       "name": "本科生院·通知公告",
-      "checkedAt": "2026-11-24T03:03:40.755Z",
+      "checkedAt": "2026-11-24T13:35:21.292Z",
       "lastSuccessAt": "2026-11-23T05:46:10.792Z",
       "outcome": "network",
       "status": null,
@@ -1378,7 +1379,7 @@
     },
     "nuc:jwc-tzgg": {
       "name": "教务·通知公告",
-      "checkedAt": "2026-11-24T03:04:05.738Z",
+      "checkedAt": "2026-11-24T13:35:49.346Z",
       "lastSuccessAt": "2026-11-22T11:48:36.294Z",
       "outcome": "network",
       "status": null,
@@ -1386,7 +1387,7 @@
     },
     "sdut:jwc-tzgg": {
       "name": "教务·通知公告",
-      "checkedAt": "2026-11-24T03:04:16.504Z",
+      "checkedAt": "2026-11-24T13:35:56.203Z",
       "lastSuccessAt": "2026-11-23T05:46:43.262Z",
       "outcome": "network",
       "status": null,
@@ -1394,23 +1395,23 @@
     },
     "ujs:jwc-tzgg": {
       "name": "教务·通知公告",
-      "checkedAt": "2026-11-24T03:04:33.601Z",
+      "checkedAt": "2026-11-24T13:36:15.488Z",
       "lastSuccessAt": "2026-11-24T03:04:33.601Z",
-      "outcome": "ok",
-      "status": 200,
-      "items": 32
+      "outcome": "network",
+      "status": null,
+      "items": 0
     },
     "xjtu:jwc-jxtz": {
       "name": "教务处·教学通知",
-      "checkedAt": "2026-11-24T03:04:41.666Z",
-      "lastSuccessAt": "2026-11-24T03:04:41.666Z",
+      "checkedAt": "2026-11-24T13:36:26.533Z",
+      "lastSuccessAt": "2026-11-24T13:36:26.533Z",
       "outcome": "ok",
       "status": 200,
       "items": 9
     },
     "4132010290:jwc-tzgg": {
       "name": "教务·通知公告",
-      "checkedAt": "2026-11-24T03:03:07.835Z",
+      "checkedAt": "2026-11-24T13:34:43.384Z",
       "lastSuccessAt": "2026-11-22T11:47:43.221Z",
       "outcome": "network",
       "status": null,
@@ -1418,15 +1419,15 @@
     },
     "bnu:jwb-tzgg": {
       "name": "教务部·通知公告",
-      "checkedAt": "2026-11-24T03:03:17.583Z",
-      "lastSuccessAt": "2026-11-24T03:03:17.583Z",
+      "checkedAt": "2026-11-24T13:34:53.752Z",
+      "lastSuccessAt": "2026-11-24T13:34:53.752Z",
       "outcome": "ok",
       "status": 200,
       "items": 20
     },
     "dlut:jwc-tzgg": {
       "name": "教务·通知公告",
-      "checkedAt": "2026-11-24T03:03:26.765Z",
+      "checkedAt": "2026-11-24T13:35:06.401Z",
       "lastSuccessAt": "2026-11-23T05:45:46.691Z",
       "outcome": "network",
       "status": null,
@@ -1434,7 +1435,7 @@
     },
     "jiangnan:jwc-tzgg": {
       "name": "教务处·通知公告",
-      "checkedAt": "2026-11-24T03:03:42.013Z",
+      "checkedAt": "2026-11-24T13:35:22.920Z",
       "lastSuccessAt": "2026-11-21T18:16:15.025Z",
       "outcome": "network",
       "status": null,
@@ -1442,7 +1443,7 @@
     },
     "neau:jwc-tzgg": {
       "name": "教务·通知公告",
-      "checkedAt": "2026-11-24T03:03:55.387Z",
+      "checkedAt": "2026-11-24T13:35:39.491Z",
       "lastSuccessAt": "2026-11-22T03:23:35.619Z",
       "outcome": "network",
       "status": null,
@@ -1450,15 +1451,15 @@
     },
     "nwpu:jiaowu-tzgg": {
       "name": "教务部·通知公告",
-      "checkedAt": "2026-11-24T03:04:10.515Z",
+      "checkedAt": "2026-11-24T13:35:52.039Z",
       "lastSuccessAt": "2026-11-24T03:04:10.515Z",
-      "outcome": "ok",
-      "status": 200,
-      "items": 15
+      "outcome": "network",
+      "status": null,
+      "items": 0
     },
     "seu:notice-list": {
       "name": "教务处·教务信息",
-      "checkedAt": "2026-11-24T03:04:18.539Z",
+      "checkedAt": "2026-11-24T13:35:58.565Z",
       "lastSuccessAt": "2026-11-23T05:46:45.621Z",
       "outcome": "network",
       "status": null,
@@ -1466,7 +1467,7 @@
     },
     "ustb:jwc-tztg": {
       "name": "教务处·通知通告",
-      "checkedAt": "2026-11-24T03:04:36.775Z",
+      "checkedAt": "2026-11-24T13:36:17.783Z",
       "lastSuccessAt": "2026-11-23T16:34:12.690Z",
       "outcome": "network",
       "status": null,
@@ -1474,7 +1475,7 @@
     },
     "xmu:jwc-tzgg": {
       "name": "教务处·通知公告",
-      "checkedAt": "2026-11-24T03:04:42.969Z",
+      "checkedAt": "2026-11-24T13:36:27.948Z",
       "lastSuccessAt": "2026-11-21T18:16:55.433Z",
       "outcome": "network",
       "status": null,
@@ -1482,15 +1483,15 @@
     },
     "4111010033:jwc-tzgg": {
       "name": "教务处·通知公告",
-      "checkedAt": "2026-11-24T03:03:01.155Z",
+      "checkedAt": "2026-11-24T13:34:37.454Z",
       "lastSuccessAt": "2026-11-24T03:03:01.155Z",
-      "outcome": "ok",
-      "status": 200,
-      "items": 14
+      "outcome": "network",
+      "status": null,
+      "items": 0
     },
     "4143010530:jwc-tzgg": {
       "name": "教务·通知公告",
-      "checkedAt": "2026-11-24T03:03:08.991Z",
+      "checkedAt": "2026-11-24T13:34:44.680Z",
       "lastSuccessAt": "2026-11-22T11:47:45.293Z",
       "outcome": "network",
       "status": null,
@@ -1498,7 +1499,7 @@
     },
     "hlju:jwc-tzgg": {
       "name": "教务·通知公告",
-      "checkedAt": "2026-11-24T03:03:37.783Z",
+      "checkedAt": "2026-11-24T13:35:16.203Z",
       "lastSuccessAt": "2026-11-23T05:46:07.080Z",
       "outcome": "network",
       "status": null,
@@ -1506,7 +1507,7 @@
     },
     "shu:jwc-tzgg": {
       "name": "教务·通知公告",
-      "checkedAt": "2026-11-24T03:04:20.237Z",
+      "checkedAt": "2026-11-24T13:36:00.608Z",
       "lastSuccessAt": "2026-11-22T11:48:49.117Z",
       "outcome": "network",
       "status": null,
@@ -1514,23 +1515,23 @@
     },
     "4111010052:jwc-tzgg": {
       "name": "教务·通知公告",
-      "checkedAt": "2026-11-24T03:03:03.896Z",
-      "lastSuccessAt": "2026-11-24T03:03:03.896Z",
+      "checkedAt": "2026-11-24T13:34:40.262Z",
+      "lastSuccessAt": "2026-11-24T13:34:40.262Z",
       "outcome": "ok",
       "status": 200,
       "items": 15
     },
     "lntu:jwc-tzgg": {
       "name": "教务·通知公告",
-      "checkedAt": "2026-11-24T03:03:51.810Z",
+      "checkedAt": "2026-11-24T13:35:35.900Z",
       "lastSuccessAt": "2026-11-24T03:03:51.810Z",
-      "outcome": "ok",
-      "status": 200,
-      "items": 10
+      "outcome": "network",
+      "status": null,
+      "items": 0
     },
     "nju:jw-ggtz": {
       "name": "本科生院·公告通知",
-      "checkedAt": "2026-11-24T03:04:02.344Z",
+      "checkedAt": "2026-11-24T13:35:45.283Z",
       "lastSuccessAt": "2026-11-22T11:48:33.822Z",
       "outcome": "network",
       "status": null,
@@ -1538,8 +1539,8 @@
     },
     "tyut:jwc-tzgg": {
       "name": "教务·通知公告",
-      "checkedAt": "2026-11-24T03:04:31.847Z",
-      "lastSuccessAt": "2026-11-24T03:04:31.847Z",
+      "checkedAt": "2026-11-24T13:36:11.839Z",
+      "lastSuccessAt": "2026-11-24T13:36:11.839Z",
       "outcome": "ok",
       "status": 200,
       "items": 5
@@ -1562,8 +1563,8 @@
     },
     "zzu:sthj-notices": {
       "name": "生态与环境学院·通知公告",
-      "checkedAt": "2026-11-24T03:05:05.274Z",
-      "lastSuccessAt": "2026-11-24T03:05:05.274Z",
+      "checkedAt": "2026-11-24T13:36:43.531Z",
+      "lastSuccessAt": "2026-11-24T13:36:43.531Z",
       "outcome": "ok",
       "status": 200,
       "items": 10
