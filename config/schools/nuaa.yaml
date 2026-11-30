@@ -1,0 +1,60 @@
+# 南京航空航天大学（nuaa）—— 南京的 211，教务处通知公告。
+#
+# 状态：**只采集不通知**（collectOnly: true）。
+#
+# 站点结构（首页静态块）：
+#   <div class="notice-list">
+#     <div class="date"><span class="ri">11-30</span><span class="yue">2026</span></div>
+#     <div class="title-gg"><div class="title-gg-inner">
+#       <a href="/2026/1130/c8222a419160/page.htm">标题</a>
+#     </div></div>
+#   </div>
+# 关键点：
+#   · 日期取 .date，文本是 "11-30 2026"（月-日 + 年，parseDateLoose 的短格式分支能归一）。
+#   · 标题两侧有 <i class="before-new"> 新图标，取 a 文本即可，不会混进图标。
+school: nuaa
+name: 南京航空航天大学
+
+sources:
+  - id: aao-tzgg
+    name: 教务处·通知公告
+    url: https://aao.nuaa.edu.cn/
+    adapter: html-list
+    baseUrl: https://aao.nuaa.edu.cn
+    collectOnly: true
+    note: 首页静态通知块；日期取 .date（月-日 + 年）
+    selectors:
+      item: div.notice-list
+      title: .title-gg-inner a
+      link: .title-gg-inner a@href
+      date: .date
+    include:
+      - 选课
+      - 退课
+      - 补选
+      - 重修
+      - 缓考
+      - 补考
+      - 考试
+      - 四六级
+      - 成绩
+      - 学籍
+      - 毕业
+      - 学位
+      - 推免
+      - 保研
+      - 奖学金
+      - 助学金
+      - 报名
+      - 公示
+      - 名单
+      - 转专业
+      - 教学成果
+    exclude:
+      - 招聘
+      - 招标
+      - 采购
+      - 中标
+      - 成交
+      - 校友
+      - 捐赠

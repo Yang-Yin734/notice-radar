@@ -531,6 +531,124 @@ test('通用 html-list：四川大学（标题取 div.text p；超长标题会�
   );
 });
 
+test('通用 html-list：同济大学（标题取 p.li-tt-title；日期是"日 年.月"两块拼的）', () => {
+  const items = checkListFixture(
+    'tongji',
+    'jwc-tzgg.html',
+    {
+      id: 'jwc-tzgg',
+      baseUrl: 'https://jwc.tongji.edu.cn',
+      selectors: { item: 'div.wcts-a0018 li', title: 'p.li-tt-title', link: 'a@href', date: '.li-data' },
+    },
+    { min: 6, urlOk: /^https:\/\/jwc\.tongji\.edu\.cn\// },
+  );
+  assert.ok(
+    items.every((n) => n.title.length < 80 && !n.title.includes('为树立')),
+    `标题不该混进摘要（标题要取 p.li-tt-title，不是 a）：${items[0]?.title.slice(0, 60)}`,
+  );
+});
+
+test('通用 html-list：山东大学（标题取 .txt h5；超长标题会被站点截断）', () => {
+  checkListFixture(
+    'sdu',
+    'bkjx-tzgg.html',
+    {
+      id: 'bkjx-tzgg',
+      baseUrl: 'https://www.bkjx.sdu.edu.cn',
+      selectors: { item: 'div.nynotice ul li', title: '.txt h5', link: 'a@href', date: '.time' },
+    },
+    // 链接有站内 content.jsp 也有站外绝对地址（www.epe.sdu.edu.cn），都算对；
+    // 站点自己截断 2/15 条超长标题，照原样收。
+    { min: 10, urlOk: /^https?:\/\/([a-z]+\.)*sdu\.edu\.cn\//, maxTruncated: 0.14 },
+  );
+});
+
+test('通用 html-list：西南大学（条目是 div.article-list-item，不是 li）', () => {
+  checkListFixture(
+    'swu',
+    'ugs-tzgg.html',
+    {
+      id: 'ugs-tzgg',
+      baseUrl: 'https://ugs.swu.edu.cn',
+      selectors: {
+        item: 'div.article-list-item',
+        title: 'a.article-list-title',
+        link: 'a.article-list-title@href',
+        date: 'div.article-list-date',
+      },
+    },
+    { min: 8, urlOk: /^https:\/\/ugs\.swu\.edu\.cn\// },
+  );
+});
+
+test('通用 html-list：中国科学技术大学（教学类通知子栏目；条目是 tr.light）', () => {
+  checkListFixture(
+    'ustc',
+    'tzgg-jxl.html',
+    {
+      id: 'tzgg-jxl',
+      baseUrl: 'https://www.ustc.edu.cn/tzgg',
+      selectors: { item: 'tr.light', title: 'a@title', link: 'a@href', date: 'td:last-child' },
+    },
+    // tzgg.htm 本身是 5 个子栏目的索引，这里只接教学类通知；
+    // 标题取 a@title：可见文本对长标题会截断（9/30 条），title 属性里是完整标题。
+    // 有一条转到 young.ustc.edu.cn（团委青年网），是正常的外链通知。
+    { min: 20, urlOk: /^https?:\/\/([a-z]+\.)*ustc\.edu\.cn\// },
+  );
+});
+
+test('通用 html-list：合肥工业大学（条目本身就是 a；link 用 @href 取本元素属性）', () => {
+  const items = checkListFixture(
+    'hfut',
+    'jwc-tzgg.html',
+    {
+      id: 'jwc-tzgg',
+      baseUrl: 'https://jwc.hfut.edu.cn',
+      selectors: { item: 'a.l1-mes--item', title: '.l1-mes--title', link: '@href', date: '.l1-mes--date' },
+    },
+    // 源是首页轮播（列表页 tzgg/jyxml.htm 是 JS 填充的）；27 条无重复。
+    // 这个测试同时证明 pick 支持 "@href"：如果取不到本元素 href，链接会回退到
+    // source.url（example.edu.cn），urlOk 就会红。
+    { min: 20, urlOk: /^https:\/\/jwc\.hfut\.edu\.cn\// },
+  );
+  assert.ok(items.every((n) => n.url.startsWith('https://jwc.hfut.edu.cn/')), '链接必须解析到站内详情页');
+});
+
+test('通用 html-list：南京航空航天大学（首页静态通知块；日期是"月-日 年"）', () => {
+  checkListFixture(
+    'nuaa',
+    'aao-tzgg.html',
+    {
+      id: 'aao-tzgg',
+      baseUrl: 'https://aao.nuaa.edu.cn',
+      selectors: {
+        item: 'div.notice-list',
+        title: '.title-gg-inner a',
+        link: '.title-gg-inner a@href',
+        date: '.date',
+      },
+    },
+    { min: 10, urlOk: /^https:\/\/aao\.nuaa\.edu\.cn\// },
+  );
+});
+
+test('通用 html-list：东北大学（列表页是 tzgg_9405/list.htm；标题取 a span）', () => {
+  const items = checkListFixture(
+    'neu',
+    'aao-tzgg.html',
+    {
+      id: 'aao-tzgg',
+      baseUrl: 'https://aao.neu.edu.cn',
+      selectors: { item: 'ul.jx_ul li', title: 'a span', link: 'a@href', date: 'span.da_span2' },
+    },
+    { min: 8, urlOk: /^https:\/\/aao\.neu\.edu\.cn\// },
+  );
+  assert.ok(
+    items.every((n) => !n.title.includes('[') && !/\d{4}-\d{2}-\d{2}/.test(n.title)),
+    `标题不该混进日期（标题要取 a span，不是 a）：${items[0]?.title}`,
+  );
+});
+
 test('研究生院适配器：只认详情页链接，避免把导航项当成通知', () => {
   const html = fixture('gr-notice.html');
   const items = grAdapter.parse({ source: source({ id: 'gr-notice', adapter: 'uestc/gr' }), school: 'uestc', html });

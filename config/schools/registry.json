@@ -728,6 +728,111 @@
       "status": "verified",
       "lastVerified": "2026-11-30",
       "notes": "教务处通知公告。标题必须取 div.text p（取 a 文本会把日期和「查看详情 >」并进标题）；日期取 .date。站点自己对超长标题截断（实测 12 条里 4 条），列表页无完整标题可取，先照原样收。collectOnly=true"
+    },
+    {
+      "id": "tongji",
+      "name": "同济大学",
+      "city": "上海",
+      "presets": [
+        "config/schools/tongji.yaml"
+      ],
+      "sources": 1,
+      "maintainers": [
+        "Yang-Yin734"
+      ],
+      "status": "verified",
+      "lastVerified": "2026-11-30",
+      "notes": "教务处通知公告。标题必须取 p.li-tt-title（取 a 文本会把日期和摘要并进标题）；日期取 .li-data（\"30 2026.10\" 日在前，parseDateLoose 有对应分支）。collectOnly=true"
+    },
+    {
+      "id": "sdu",
+      "name": "山东大学",
+      "city": "济南",
+      "presets": [
+        "config/schools/sdu.yaml"
+      ],
+      "sources": 1,
+      "maintainers": [
+        "Yang-Yin734"
+      ],
+      "status": "verified",
+      "lastVerified": "2026-11-30",
+      "notes": "本科生院通知公告。标题取 .txt h5（a 的 title 属性为空）；日期取 .time。站点自己截断 2/15 条超长标题，照原样收；链接有站内 content.jsp 也有站外绝对地址。collectOnly=true"
+    },
+    {
+      "id": "swu",
+      "name": "西南大学",
+      "city": "重庆",
+      "presets": [
+        "config/schools/swu.yaml"
+      ],
+      "sources": 1,
+      "maintainers": [
+        "Yang-Yin734"
+      ],
+      "status": "verified",
+      "lastVerified": "2026-11-30",
+      "notes": "本科生院通知公告。条目是 div.article-list-item，不是 li；日期带方括号 [2026-11-24]。collectOnly=true"
+    },
+    {
+      "id": "ustc",
+      "name": "中国科学技术大学",
+      "city": "合肥",
+      "presets": [
+        "config/schools/ustc.yaml"
+      ],
+      "sources": 1,
+      "maintainers": [
+        "Yang-Yin734"
+      ],
+      "status": "verified",
+      "lastVerified": "2026-11-30",
+      "notes": "教学类通知子栏目（tzgg.htm 本身是 5 个子栏目的索引）。条目是 tr.light，标题取 a@title（可见文本对长标题会截断，title 属性是完整标题），日期取 td:last-child。collectOnly=true"
+    },
+    {
+      "id": "hfut",
+      "name": "合肥工业大学",
+      "city": "合肥",
+      "presets": [
+        "config/schools/hfut.yaml"
+      ],
+      "sources": 1,
+      "maintainers": [
+        "Yang-Yin734"
+      ],
+      "status": "verified",
+      "lastVerified": "2026-11-30",
+      "notes": "教务处通知公告，源是首页轮播（列表页 tzgg/jyxml.htm 是 JS 填充的）。条目本身就是 a，link 用 @href（适配器新增语法）。collectOnly=true"
+    },
+    {
+      "id": "nuaa",
+      "name": "南京航空航天大学",
+      "city": "南京",
+      "presets": [
+        "config/schools/nuaa.yaml"
+      ],
+      "sources": 1,
+      "maintainers": [
+        "Yang-Yin734"
+      ],
+      "status": "verified",
+      "lastVerified": "2026-11-30",
+      "notes": "教务处通知公告，首页静态通知块。日期取 .date（\"11-30 2026\" 月-日 + 年）。collectOnly=true"
+    },
+    {
+      "id": "neu",
+      "name": "东北大学",
+      "city": "沈阳",
+      "presets": [
+        "config/schools/neu.yaml"
+      ],
+      "sources": 1,
+      "maintainers": [
+        "Yang-Yin734"
+      ],
+      "status": "verified",
+      "lastVerified": "2026-11-30",
+      "notes": "教务处通知公告，列表页是 tzgg_9405/list.htm。标题取 a span（取 a 文本会混进日期）；日期取 span.da_span2。collectOnly=true"
     }
   ]
 }

@@ -1,0 +1,63 @@
+# 山东大学（sdu）—— 济南的 985，本科生院通知公告。
+#
+# 状态：**只采集不通知**（collectOnly: true）。
+#
+# 站点结构（博达 CMS）：
+#   <div class="nynotice"><ul><li id="line_u14_0">
+#     <a href="../content.jsp?urltype=news.NewsContentUrl&wbtreeid=1013&wbnewsid=38256" title="">
+#       <div class="time"><span>11.25</span><i>2026</i></div>
+#       <div class="txt"><h5>标题</h5></div>
+#     </a></li>
+# 关键点：
+#   · 标题取 .txt h5；<a> 的 title 属性是空的，指望不上。
+#   · 日期取 .time（"11.25 2026"，月.日 + 年，parseDateLoose 的短格式分支能归一）。
+#   · 链接有站内 content.jsp 也有站外绝对地址（如 www.epe.sdu.edu.cn），
+#     resolveUrl 会原样保留绝对地址。
+#   · 站点自己对超长标题截断（实测 15 条里 2 条以 ... 结尾），列表页无完整标题可取，
+#     先照原样收。
+school: sdu
+name: 山东大学
+
+sources:
+  - id: bkjx-tzgg
+    name: 本科生院·通知公告
+    url: https://www.bkjx.sdu.edu.cn/index/tzgg.htm
+    adapter: html-list
+    baseUrl: https://www.bkjx.sdu.edu.cn
+    collectOnly: true
+    note: 选课/考试/四六级/推免/转专业/报名类通知；标题取 .txt h5，日期取 .time
+    selectors:
+      item: div.nynotice ul li
+      title: .txt h5
+      link: a@href
+      date: .time
+    include:
+      - 选课
+      - 退课
+      - 补选
+      - 重修
+      - 缓考
+      - 补考
+      - 考试
+      - 四六级
+      - 成绩
+      - 学籍
+      - 毕业
+      - 学位
+      - 推免
+      - 保研
+      - 奖学金
+      - 助学金
+      - 报名
+      - 公示
+      - 名单
+      - 转专业
+      - 教学成果
+    exclude:
+      - 招聘
+      - 招标
+      - 采购
+      - 中标
+      - 成交
+      - 校友
+      - 捐赠
