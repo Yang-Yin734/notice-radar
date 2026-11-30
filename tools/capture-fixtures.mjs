@@ -14,6 +14,7 @@ const targets = {
     ['jwc-important.html', 'https://www.jwc.uestc.edu.cn/hard/?page=1'],
     ['jwc-student.html', 'https://www.jwc.uestc.edu.cn/list/256/?page=1'],
     ['news-notice.html', 'https://news.uestc.edu.cn/?n=UestcNews.Front.CategoryV2.Page&CatId=68'],
+    ['news-academic.html', 'https://news.uestc.edu.cn/?n=UestcNews.Front.CategoryV2.Page&CatId=66'],
     ['gr-notice.html', 'https://gr.uestc.edu.cn/tongzhi/'],
   ],
   // 全国名单扩到 3167 所之后陆续接入的学校：都是 collectOnly（只采集不通知）
@@ -35,6 +36,7 @@ const targets = {
   hnu: [['jwc-tzgg.html', 'https://jwc.hnu.edu.cn/tzggzhlist.jsp?urltype=tree.TreeTempUrl&wbtreeid=1020']],
   njau: [['aao-tzgg.html', 'https://aao.njau.edu.cn/tzgg.htm']],
   shufe: [['jwc-tzgg.html', 'https://jwc.sufe.edu.cn/5128/list.htm']],
+  scu: [['jwc-tzgg.html', 'https://jwc.scu.edu.cn/tzgg.htm']],
 };
 
 if (!targets[school]) {

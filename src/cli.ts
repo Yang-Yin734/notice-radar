@@ -7,6 +7,7 @@ import type { RadarConfig, SourceConfig } from './core/config.ts';
 import { fetchHtml } from './core/fetch.ts';
 import { renderHtml } from './core/browser.ts';
 import { getAdapter, listAdapters } from './adapters/index.ts';
+import { nextPageUrl } from './adapters/html-list.ts';
 import { evaluate } from './core/filter.ts';
 import { extractDeadline } from './core/deadline.ts';
 import { withDeadlines } from './core/detail.ts';
@@ -267,65 +268,95 @@ async function collectOne(cfg: RadarConfig, source: SourceConfig, flags: Flags):
   }
 
   const t0 = Date.now();
-  const urls = pageUrls(source.url, source.pages);
   const items: Notice[] = [];
   const seen = new Set<string>();
   let status: number | null = null;
   let bytes = 0;
 
-  for (const [index, pageUrl] of urls.entries()) {
-    // 翻页之间也要保持间隔，不连续猛击学校站点（issue #7）
-    if (index > 0 && flags.delayMs > 0) await sleep(flags.delayMs);
-    try {
+  // 抓一页：取回 HTML、解析、跨页去重、记账。抛错由外层按「第几页」处理。
+  // 返回本页 HTML（跟链模式要拿它找「下页」链接）。
+  const fetchPage = async (pageUrl: string, pageNo: number, total: number): Promise<string> => {
+    let html: string;
+    if (source.requiresBrowser) {
+      const headless = source.browserHeadless;
+      if (!headless && pageNo === 1) {
+        console.log(`    · ${source.id}: 该站点会拒绝无头浏览器，将以可见浏览器窗口抓取（窗口会自动关闭）`);
+      }
+      const res = await renderHtml(pageUrl, {
+        executablePath: process.env.NOTICE_RADAR_BROWSER,
+        expect: source.browserExpect ?? '通知',
+        headless,
+        onLog: (msg) => console.log(`    · ${source.id}: ${msg}`),
+      });
+      html = res.html;
+      status = 200;
+      bytes += res.html.length;
+    } else {
+      const res = await fetchHtml(pageUrl, {
+        timeoutMs: flags.timeoutMs > 0 ? flags.timeoutMs : undefined,
+        retries: flags.fetchRetries,
+      });
+      html = res.html;
+      status = res.status;
+      bytes += res.bytes;
+    }
+    const parsed = adapter.parse({ source, school: cfg.school, html });
+    for (const item of parsed) {
+      if (seen.has(item.id)) continue; // 跨页去重：同一条挂两页只算一次
+      seen.add(item.id);
+      items.push(item);
+    }
+    if (total > 1) {
+      console.log(
+        `    · ${source.id}: 第 ${pageNo}/${total} 页解析 ${parsed.length} 条（去重后累计 ${items.length} 条）`,
+      );
+    }
+    return html;
+  };
+
+  const failMessage = (e: unknown): string => {
+    const error = e as Error & { cause?: { code?: string } };
+    const code = error.cause?.code;
+    return code && /^[A-Z0-9_]+$/.test(code) ? `${error.message} (${code})` : error.message;
+  };
+
+  // 跟链模式：配了 selectors.nextPage 且 pages > 1 时，按页内「下页」链接一页页跟下去
+  // （博达 CMS 的 tzgg/294.htm 这类倒序静态分页，?page=N 会被站点直接忽略）。
+  // 没配 nextPage 时沿用原来的 pageUrls（?page= / {page} 占位符）。
+  if (source.pages > 1 && source.selectors?.nextPage) {
+    let pageUrl = source.url;
+    for (let pageNo = 1; pageNo <= source.pages; pageNo++) {
+      // 翻页之间也要保持间隔，不连续猛击学校站点（issue #7）
+      if (pageNo > 1 && flags.delayMs > 0) await sleep(flags.delayMs);
       let html: string;
-      let pageStatus: number | null;
-      let pageBytes: number;
-
-      if (source.requiresBrowser) {
-        const headless = source.browserHeadless;
-        if (!headless && index === 0) {
-          console.log(`    · ${source.id}: 该站点会拒绝无头浏览器，将以可见浏览器窗口抓取（窗口会自动关闭）`);
-        }
-        const res = await renderHtml(pageUrl, {
-          executablePath: process.env.NOTICE_RADAR_BROWSER,
-          expect: source.browserExpect ?? '通知',
-          headless,
-          onLog: (msg) => console.log(`    · ${source.id}: ${msg}`),
-        });
-        html = res.html;
-        pageStatus = 200;
-        pageBytes = res.html.length;
-      } else {
-        const res = await fetchHtml(pageUrl, {
-          timeoutMs: flags.timeoutMs > 0 ? flags.timeoutMs : undefined,
-          retries: flags.fetchRetries,
-        });
-        html = res.html;
-        pageStatus = res.status;
-        pageBytes = res.bytes;
+      try {
+        html = await fetchPage(pageUrl, pageNo, source.pages);
+      } catch (e) {
+        const message = failMessage(e);
+        if (pageNo === 1) return { ...base, error: message, tookMs: Date.now() - t0 };
+        // 第一页成功、后面某页失败：保留已有结果，但明确说出来（不静默降级）
+        console.log(`    · ${source.id}: 第 ${pageNo}/${source.pages} 页失败（${message}），保留前 ${pageNo - 1} 页的 ${items.length} 条`);
+        break;
       }
-
-      status = pageStatus;
-      bytes += pageBytes;
-      const parsed = adapter.parse({ source, school: cfg.school, html });
-      for (const item of parsed) {
-        if (seen.has(item.id)) continue; // 跨页去重：同一条挂两页只算一次
-        seen.add(item.id);
-        items.push(item);
+      if (pageNo >= source.pages) break;
+      const next = nextPageUrl(html, source);
+      if (!next || next === pageUrl) break; // 没有下页了（或下页就是本页），到此为止
+      pageUrl = next;
+    }
+  } else {
+    const urls = pageUrls(source.url, source.pages);
+    for (const [index, pageUrl] of urls.entries()) {
+      // 翻页之间也要保持间隔，不连续猛击学校站点（issue #7）
+      if (index > 0 && flags.delayMs > 0) await sleep(flags.delayMs);
+      try {
+        await fetchPage(pageUrl, index + 1, urls.length);
+      } catch (e) {
+        const message = failMessage(e);
+        if (index === 0) return { ...base, error: message, tookMs: Date.now() - t0 };
+        // 第一页成功、后面某页失败：保留已有结果，但明确说出来（不静默降级）
+        console.log(`    · ${source.id}: 第 ${index + 1}/${urls.length} 页失败（${message}），保留前 ${index} 页的 ${items.length} 条`);
+        break;
       }
-      if (urls.length > 1) {
-        console.log(
-          `    · ${source.id}: 第 ${index + 1}/${urls.length} 页解析 ${parsed.length} 条（去重后累计 ${items.length} 条）`,
-        );
-      }
-    } catch (e) {
-      const error = e as Error & { cause?: { code?: string } };
-      const code = error.cause?.code;
-      const message = code && /^[A-Z0-9_]+$/.test(code) ? `${error.message} (${code})` : error.message;
-      if (index === 0) return { ...base, error: message, tookMs: Date.now() - t0 };
-      // 第一页成功、后面某页失败：保留已有结果，但明确说出来（不静默降级）
-      console.log(`    · ${source.id}: 第 ${index + 1}/${urls.length} 页失败（${message}），保留前 ${index} 页的 ${items.length} 条`);
-      break;
     }
   }
 

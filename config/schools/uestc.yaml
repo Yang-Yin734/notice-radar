@@ -81,11 +81,16 @@ sources:
     url: https://www.jwc.uestc.edu.cn/tzgg.htm
     adapter: html-list
     baseUrl: https://www.jwc.uestc.edu.cn
+    # 抓两页：该站共 295 页（4425 条），只看第 1 页会漏掉 15 条之外的新通知。
+    # 注意是倒序静态分页（下页是 tzgg/294.htm），?page=N 会被站点直接忽略，
+    # 所以用 selectors.nextPage 跟链，不用 pageUrls 的拼参方式。
+    pages: 2
     selectors:
       item: ul.list li
       title: h3
       link: a@href
       date: span
+      nextPage: span.p_next a@href
     note: 全校政策类，选课/考试/学籍都从这里出
     include:
       - 选课
