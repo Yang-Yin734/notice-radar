@@ -10,6 +10,8 @@ test('parseDateLoose：吃得下国内高校常见的各种日期写法', () => 
   assert.equal(parseDateLoose('2026-9-2'), '2026-09-02');
   assert.equal(parseDateLoose('2026.09.02'), '2026-09-02');
   assert.equal(parseDateLoose('2026年9月2日'), '2026-09-02');
+  assert.equal(parseDateLoose('30 2026.10'), '2026-10-30', '日在前、年月在后（同济 .li-data 写法）');
+  assert.equal(parseDateLoose('11/30 2026', new Date('2026-01-01')), '2026-11-30');
   assert.equal(parseDateLoose('发布时间：2026-09-02 10:30'), '2026-09-02');
   assert.equal(parseDateLoose('09-02', new Date('2026-01-01')), '2026-09-02');
   assert.equal(parseDateLoose(''), null);

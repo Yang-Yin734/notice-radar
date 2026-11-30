@@ -14,6 +14,7 @@ const targets = {
     ['jwc-important.html', 'https://www.jwc.uestc.edu.cn/hard/?page=1'],
     ['jwc-student.html', 'https://www.jwc.uestc.edu.cn/list/256/?page=1'],
     ['news-notice.html', 'https://news.uestc.edu.cn/?n=UestcNews.Front.CategoryV2.Page&CatId=68'],
+    ['news-academic.html', 'https://news.uestc.edu.cn/?n=UestcNews.Front.CategoryV2.Page&CatId=66'],
     ['gr-notice.html', 'https://gr.uestc.edu.cn/tongzhi/'],
   ],
   // 全国名单扩到 3167 所之后陆续接入的学校：都是 collectOnly（只采集不通知）
@@ -35,6 +36,15 @@ const targets = {
   hnu: [['jwc-tzgg.html', 'https://jwc.hnu.edu.cn/tzggzhlist.jsp?urltype=tree.TreeTempUrl&wbtreeid=1020']],
   njau: [['aao-tzgg.html', 'https://aao.njau.edu.cn/tzgg.htm']],
   shufe: [['jwc-tzgg.html', 'https://jwc.sufe.edu.cn/5128/list.htm']],
+  scu: [['jwc-tzgg.html', 'https://jwc.scu.edu.cn/tzgg.htm']],
+  // 2026-11-30 手动查页接上的 7 所（auto-probe 试不出来，原因见各校 yaml 头注释）
+  tongji: [['jwc-tzgg.html', 'https://jwc.tongji.edu.cn/30359/list.htm']],
+  sdu: [['bkjx-tzgg.html', 'https://www.bkjx.sdu.edu.cn/index/tzgg.htm']],
+  swu: [['ugs-tzgg.html', 'https://ugs.swu.edu.cn/sylm/tzgg.htm']],
+  ustc: [['tzgg-jxl.html', 'https://www.ustc.edu.cn/tzgg/jxltz.htm']],
+  hfut: [['jwc-tzgg.html', 'https://jwc.hfut.edu.cn/']],
+  nuaa: [['aao-tzgg.html', 'https://aao.nuaa.edu.cn/']],
+  neu: [['aao-tzgg.html', 'https://aao.neu.edu.cn/tzgg_9405/list.htm']],
 };
 
 if (!targets[school]) {

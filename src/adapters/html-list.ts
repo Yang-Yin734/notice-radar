@@ -1,18 +1,20 @@
 import { load } from 'cheerio';
 import type { CheerioAPI } from 'cheerio';
 import type { Adapter, AdapterContext } from './index.ts';
+import type { SourceConfig } from '../core/config.ts';
 import { makeId, normalizeTitle, parseDateLoose, resolveUrl } from '../core/normalize.ts';
 import type { Notice } from '../types.ts';
 
 /**
  * 通用列表页适配器：90% 的学校用这个就够了，选择器写在 YAML 里。
- * 选择器语法：`a` 取文本，`a@title` / `a@href` 取属性。
+ * 选择器语法：`a` 取文本，`a@title` / `a@href` 取属性；`@href`（@ 在开头）
+ * 取本元素自己的属性——合工大首页那种"条目本身就是 <a>"的列表要用。
  */
 export function pick($: CheerioAPI, el: unknown, spec: string | undefined): string {
   if (!spec) return '';
   const at = spec.lastIndexOf('@');
-  const selector = at > 0 ? spec.slice(0, at) : spec;
-  const attr = at > 0 ? spec.slice(at + 1) : '';
+  const selector = at > 0 ? spec.slice(0, at) : at === 0 ? '' : spec;
+  const attr = at >= 0 ? spec.slice(at + 1) : '';
   const node = selector ? $(el as never).find(selector).first() : $(el as never);
   if (node.length === 0) return '';
   const value = attr ? (node.attr(attr) ?? '') : node.text();
@@ -60,3 +62,17 @@ export const htmlListAdapter: Adapter = {
     return out;
   },
 };
+
+/**
+ * 从列表页 HTML 里抽「下一页」链接（翻页跟链用，issue #7）。
+ * 没配 selectors.nextPage、或页内没有下页链接时返回 null（调用方停在当前页）。
+ */
+export function nextPageUrl(html: string, source: SourceConfig): string | null {
+  const spec = source.selectors?.nextPage;
+  if (!spec) return null;
+  const $ = load(html);
+  const href = pick($, $.root(), spec);
+  if (!href) return null;
+  const base = source.baseUrl ?? source.url;
+  return resolveUrl(href, base, source.url);
+}

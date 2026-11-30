@@ -1,0 +1,61 @@
+# 合肥工业大学（hfut）—— 合肥的 211，教务处通知公告。
+#
+# 状态：**只采集不通知**（collectOnly: true）。
+#
+# 站点结构：首页通知公告是轮播（#noticeSwiper），条目本身就是 <a>：
+#   <a href="info/1249/6200.htm" class="l1-mes--item">
+#     <div class="l1-mes--title">标题</div>
+#     <div class="l1-mes--date">2026-11-26</div>
+#   </a>
+# 关键点：
+#   · 源就是首页 https://jwc.hfut.edu.cn/——MORE+ 指向的 tzgg/jyxml.htm 列表页
+#     是 JS 填充的，静态 HTML 里没有条目；首页轮播反而是静态的。
+#   · 条目本身就是链接，所以 link 写 **@href**（@ 在开头 = 取本元素自己的属性，
+#     适配器今天刚为它加了这个语法）。
+#   · 轮播里混有 info2025.jsp 的 2025 年归档链接，都是有效详情页，照常收。
+school: hfut
+name: 合肥工业大学
+
+sources:
+  - id: jwc-tzgg
+    name: 教务处·通知公告
+    url: https://jwc.hfut.edu.cn/
+    adapter: html-list
+    baseUrl: https://jwc.hfut.edu.cn
+    collectOnly: true
+    note: 首页轮播里的通知公告；条目本身就是 a，link 用 @href
+    selectors:
+      item: a.l1-mes--item
+      title: .l1-mes--title
+      link: '@href'
+      date: .l1-mes--date
+    include:
+      - 选课
+      - 退课
+      - 补选
+      - 重修
+      - 缓考
+      - 补考
+      - 考试
+      - 四六级
+      - 成绩
+      - 学籍
+      - 毕业
+      - 学位
+      - 推免
+      - 保研
+      - 奖学金
+      - 助学金
+      - 报名
+      - 公示
+      - 名单
+      - 转专业
+      - 教学成果
+    exclude:
+      - 招聘
+      - 招标
+      - 采购
+      - 中标
+      - 成交
+      - 校友
+      - 捐赠
