@@ -82,6 +82,13 @@ export function parseDateLoose(input: string | null | undefined, now = new Date(
     return valid(y, m, d) ? `${y}-${pad(m)}-${pad(d)}` : null;
   }
 
+  // 日在前、年月在后：同济教务处 .li-data 是 "30 2026.10" 这种两块拼的写法。
+  const dayFirst = /(\d{1,2})\s+(\d{4})\s*[-/.年]\s*(\d{1,2})/.exec(text);
+  if (dayFirst) {
+    const [d, y, m] = [Number(dayFirst[1]), Number(dayFirst[2]), Number(dayFirst[3])];
+    return valid(y, m, d) ? `${y}-${pad(m)}-${pad(d)}` : null;
+  }
+
   const short = /(?:^|[^\d])(\d{1,2})\s*[-/.月]\s*(\d{1,2})(?:[^\d]|$)/.exec(text);
   if (short) {
     const [m, d] = [Number(short[1]), Number(short[2])];

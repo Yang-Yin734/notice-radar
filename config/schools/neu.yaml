@@ -1,0 +1,60 @@
+# 东北大学（neu）—— 沈阳的 985，教务处通知公告。
+#
+# 状态：**只采集不通知**（collectOnly: true）。
+#
+# 站点结构（博达 CMS）：
+#   <div frag="窗口24" portletmode="simpleList">
+#     <ul class="color_a jx_ul m_t_e fl"><li>
+#       <a href="/2026/1109/c9405a482540/page.htm"><span>标题</span></a>
+#       <span class="da_span2"> [2026-11-09] </span>
+#     </li></ul>
+# 关键点：
+#   · 列表页是 tzgg_9405/list.htm——当初 auto-probe 试的是不存在的 tzgg.htm，才报失败。
+#   · 日期带方括号 "[2026-11-09]"，parseDateLoose 直接在里面抠出完整日期。
+#   · 标题在 a > span 里，取 a 文本会连日期一起并进来，所以 title 写 a span。
+school: neu
+name: 东北大学
+
+sources:
+  - id: aao-tzgg
+    name: 教务处·通知公告
+    url: https://aao.neu.edu.cn/tzgg_9405/list.htm
+    adapter: html-list
+    baseUrl: https://aao.neu.edu.cn
+    collectOnly: true
+    note: 列表页是 tzgg_9405/list.htm；标题取 a span，日期取 span.da_span2
+    selectors:
+      item: ul.jx_ul li
+      title: a span
+      link: a@href
+      date: span.da_span2
+    include:
+      - 选课
+      - 退课
+      - 补选
+      - 重修
+      - 缓考
+      - 补考
+      - 考试
+      - 四六级
+      - 成绩
+      - 学籍
+      - 毕业
+      - 学位
+      - 推免
+      - 保研
+      - 奖学金
+      - 助学金
+      - 报名
+      - 公示
+      - 名单
+      - 转专业
+      - 教学成果
+    exclude:
+      - 招聘
+      - 招标
+      - 采购
+      - 中标
+      - 成交
+      - 校友
+      - 捐赠

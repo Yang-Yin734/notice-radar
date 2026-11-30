@@ -1,0 +1,65 @@
+# 同济大学（tongji）—— 上海的 985，教务处通知公告。
+#
+# 状态：**只采集不通知**（collectOnly: true）。
+#
+# 站点结构（博达 CMS）：
+#   <div class="wcts-a0018"><ul><li>
+#     <a href="/63/13/c30359a418579/page.htm">
+#       <div class="li-data fl"><p>30</p><span>2026.10</span></div>
+#       <div class="li-tt fl">
+#         <p class="li-tt-title">标题</p>
+#         <p class="intro">标题 + 摘要……</p>
+#       </div>
+#     </a></li>
+# 关键点：
+#   · 标题必须取 **p.li-tt-title**：取 a 文本会把日期、摘要都并进标题；
+#     当初 auto-probe 就是取错了文本，标题被判定为"污染"才没接上。
+#   · 日期取 .li-data，文本是 "30 2026.10"（日、年月两块拼的）——
+#     parseDateLoose 专门为它加了"日在前"分支。
+#   · item 要限定在 div.wcts-a0018 内，页面上另有 60 多个导航 <li>。
+school: tongji
+name: 同济大学
+
+sources:
+  - id: jwc-tzgg
+    name: 教务处·通知公告
+    url: https://jwc.tongji.edu.cn/30359/list.htm
+    adapter: html-list
+    baseUrl: https://jwc.tongji.edu.cn
+    collectOnly: true
+    note: 选课/考试/四六级/推免/奖学金/报名类通知；标题取 p.li-tt-title，日期取 .li-data
+    selectors:
+      item: div.wcts-a0018 li
+      title: p.li-tt-title
+      link: a@href
+      date: .li-data
+    include:
+      - 选课
+      - 退课
+      - 补选
+      - 重修
+      - 缓考
+      - 补考
+      - 考试
+      - 四六级
+      - 成绩
+      - 学籍
+      - 毕业
+      - 学位
+      - 推免
+      - 保研
+      - 奖学金
+      - 助学金
+      - 报名
+      - 公示
+      - 名单
+      - 转专业
+      - 教学成果
+    exclude:
+      - 招聘
+      - 招标
+      - 采购
+      - 中标
+      - 成交
+      - 校友
+      - 捐赠

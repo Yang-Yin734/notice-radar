@@ -1,0 +1,60 @@
+# 西南大学（swu）—— 重庆的 211，本科生院通知公告。
+#
+# 状态：**只采集不通知**（collectOnly: true）。
+#
+# 站点结构（博达 CMS）：
+#   <div class="article-list">
+#     <div class="article-list-item" id="line_u6_0">
+#       <a href="../info/1012/4673.htm" class="article-list-title">标题</a>
+#       <div class="article-list-date">[2026-11-24]</div>
+#     </div>
+# 关键点：
+#   · 条目不是 <li>，是 div.article-list-item——当初 auto-probe 只认 <li>，
+#     所以报"没找到可用选择器"。
+#   · 日期带方括号 "[2026-11-24]"，parseDateLoose 直接在里面抠出完整日期。
+school: swu
+name: 西南大学
+
+sources:
+  - id: ugs-tzgg
+    name: 本科生院·通知公告
+    url: https://ugs.swu.edu.cn/sylm/tzgg.htm
+    adapter: html-list
+    baseUrl: https://ugs.swu.edu.cn
+    collectOnly: true
+    note: 选课/考试/推免/奖学金/报名类通知；条目是 div.article-list-item，不是 li
+    selectors:
+      item: div.article-list-item
+      title: a.article-list-title
+      link: a.article-list-title@href
+      date: div.article-list-date
+    include:
+      - 选课
+      - 退课
+      - 补选
+      - 重修
+      - 缓考
+      - 补考
+      - 考试
+      - 四六级
+      - 成绩
+      - 学籍
+      - 毕业
+      - 学位
+      - 推免
+      - 保研
+      - 奖学金
+      - 助学金
+      - 报名
+      - 公示
+      - 名单
+      - 转专业
+      - 教学成果
+    exclude:
+      - 招聘
+      - 招标
+      - 采购
+      - 中标
+      - 成交
+      - 校友
+      - 捐赠

@@ -37,6 +37,14 @@ const targets = {
   njau: [['aao-tzgg.html', 'https://aao.njau.edu.cn/tzgg.htm']],
   shufe: [['jwc-tzgg.html', 'https://jwc.sufe.edu.cn/5128/list.htm']],
   scu: [['jwc-tzgg.html', 'https://jwc.scu.edu.cn/tzgg.htm']],
+  // 2026-11-30 手动查页接上的 7 所（auto-probe 试不出来，原因见各校 yaml 头注释）
+  tongji: [['jwc-tzgg.html', 'https://jwc.tongji.edu.cn/30359/list.htm']],
+  sdu: [['bkjx-tzgg.html', 'https://www.bkjx.sdu.edu.cn/index/tzgg.htm']],
+  swu: [['ugs-tzgg.html', 'https://ugs.swu.edu.cn/sylm/tzgg.htm']],
+  ustc: [['tzgg-jxl.html', 'https://www.ustc.edu.cn/tzgg/jxltz.htm']],
+  hfut: [['jwc-tzgg.html', 'https://jwc.hfut.edu.cn/']],
+  nuaa: [['aao-tzgg.html', 'https://aao.nuaa.edu.cn/']],
+  neu: [['aao-tzgg.html', 'https://aao.neu.edu.cn/tzgg_9405/list.htm']],
 };
 
 if (!targets[school]) {

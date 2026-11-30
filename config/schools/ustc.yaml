@@ -1,0 +1,63 @@
+# 中国科学技术大学（ustc）—— 合肥的 985，教学类通知。
+#
+# 状态：**只采集不通知**（collectOnly: true）。
+#
+# 站点结构（博达 CMS，表格布局）：
+#   <table frag="窗口1" portletmode="simpleList"><div id="wp_news_w1"><tbody>
+#     <tr class="light" valign="top">
+#       <td><img dot></td>
+#       <td width="80%"><a href="../tzggcontent.jsp?..." title="完整标题">标题</a></td>
+#       <td align="right" width="20%">2026-11-27</td>
+#     </tr>
+# 关键点：
+#   · 首页 tzgg.htm 本身是 5 个子栏目的索引（教学类/科研类/管理类/服务类/一周会议表），
+#     当初 auto-probe 试的是不存在的 /category/notice，才报 JS 渲染。
+#     这里直接接教学类通知子栏目 tzgg/jxltz.htm（最贴近教务通知）。
+#   · 条目是 tr.light；日期取 td:last-child。
+#   · 标题取 **a@title**：可见文本对长标题会截断（9/30 条），但 title 属性里是完整标题。
+school: ustc
+name: 中国科学技术大学
+
+sources:
+  - id: tzgg-jxl
+    name: 教学类通知
+    url: https://www.ustc.edu.cn/tzgg/jxltz.htm
+    adapter: html-list
+    baseUrl: https://www.ustc.edu.cn/tzgg
+    collectOnly: true
+    note: 教学类通知子栏目；条目是 tr.light，日期取 td:last-child
+    selectors:
+      item: tr.light
+      title: a@title
+      link: a@href
+      date: td:last-child
+    include:
+      - 选课
+      - 退课
+      - 补选
+      - 重修
+      - 缓考
+      - 补考
+      - 考试
+      - 四六级
+      - 成绩
+      - 学籍
+      - 毕业
+      - 学位
+      - 推免
+      - 保研
+      - 奖学金
+      - 助学金
+      - 报名
+      - 公示
+      - 名单
+      - 转专业
+      - 教学成果
+    exclude:
+      - 招聘
+      - 招标
+      - 采购
+      - 中标
+      - 成交
+      - 校友
+      - 捐赠
