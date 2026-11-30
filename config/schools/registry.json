@@ -713,6 +713,21 @@
       "status": "verified",
       "lastVerified": "2026-11-08",
       "notes": "公开教务通知，仅采集"
+    },
+    {
+      "id": "scu",
+      "name": "四川大学",
+      "city": "成都",
+      "presets": [
+        "config/schools/scu.yaml"
+      ],
+      "sources": 1,
+      "maintainers": [
+        "Yang-Yin734"
+      ],
+      "status": "verified",
+      "lastVerified": "2026-11-30",
+      "notes": "教务处通知公告。标题必须取 div.text p（取 a 文本会把日期和「查看详情 >」并进标题）；日期取 .date。站点自己对超长标题截断（实测 12 条里 4 条），列表页无完整标题可取，先照原样收。collectOnly=true"
     }
   ]
 }

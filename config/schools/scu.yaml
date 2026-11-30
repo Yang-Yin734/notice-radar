@@ -1,0 +1,62 @@
+# 四川大学（scu）—— 成都的另一所 985，教务处通知公告。
+#
+# 状态：**只采集不通知**（collectOnly: true）。
+#
+# 站点结构：
+#   <div class="tz-list"><ul><li>
+#     <a href="info/1069/10954.htm">
+#       <div class="date"><p>11/30 </p><span>2026</span></div>
+#       <div class="text"><p>标题</p></div>
+#       <div class="more">查看详情 ></div>
+#     </a></li>
+# 关键点：
+#   · 标题必须取 **div.text p**：取 a 文本会把日期（11/30 2026）和「查看详情 >」并进标题。
+#   · 日期取 .date（"11/30 2026" 这种月/日与年分开写的，parseDateLoose 能归一成 ISO）。
+#   · 站点自己对超长标题截断（实测 12 条里 4 条以 ... 结尾，多是选派/访学类长标题），
+#     列表页里没有完整标题可取，先照原样收；collectOnly 期间不做关键词分级，尾巴丢了也不影响归档。
+school: scu
+name: 四川大学
+
+sources:
+  - id: jwc-tzgg
+    name: 教务处·通知公告
+    url: https://jwc.scu.edu.cn/tzgg.htm
+    adapter: html-list
+    baseUrl: https://jwc.scu.edu.cn
+    collectOnly: true
+    note: 选课/考试/四六级/推免/奖学金/报名类通知；标题取 div.text p，日期取 .date
+    selectors:
+      item: .tz-list li
+      title: div.text p
+      link: a@href
+      date: .date
+    include:
+      - 选课
+      - 退课
+      - 补选
+      - 重修
+      - 缓考
+      - 补考
+      - 考试
+      - 四六级
+      - 成绩
+      - 学籍
+      - 毕业
+      - 学位
+      - 推免
+      - 保研
+      - 奖学金
+      - 助学金
+      - 报名
+      - 公示
+      - 名单
+      - 转专业
+      - 教学成果
+    exclude:
+      - 招聘
+      - 招标
+      - 采购
+      - 中标
+      - 成交
+      - 校友
+      - 捐赠

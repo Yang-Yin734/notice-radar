@@ -1,6 +1,7 @@
 import { load } from 'cheerio';
 import type { CheerioAPI } from 'cheerio';
 import type { Adapter, AdapterContext } from './index.ts';
+import type { SourceConfig } from '../core/config.ts';
 import { makeId, normalizeTitle, parseDateLoose, resolveUrl } from '../core/normalize.ts';
 import type { Notice } from '../types.ts';
 
@@ -60,3 +61,17 @@ export const htmlListAdapter: Adapter = {
     return out;
   },
 };
+
+/**
+ * 从列表页 HTML 里抽「下一页」链接（翻页跟链用，issue #7）。
+ * 没配 selectors.nextPage、或页内没有下页链接时返回 null（调用方停在当前页）。
+ */
+export function nextPageUrl(html: string, source: SourceConfig): string | null {
+  const spec = source.selectors?.nextPage;
+  if (!spec) return null;
+  const $ = load(html);
+  const href = pick($, $.root(), spec);
+  if (!href) return null;
+  const base = source.baseUrl ?? source.url;
+  return resolveUrl(href, base, source.url);
+}

@@ -29,6 +29,13 @@ const selectorsSchema = z.object({
   dateFromLink: z.string().optional(),
   /** 分类标签 */
   tag: z.string().optional(),
+  /**
+   * 下一页链接的选择器（例如 `span.p_next a@href`），配了它且 pages > 1 时，
+   * 按页内「下页」链接跟链抓取（博达 CMS 的 tzgg/294.htm 这类倒序静态分页），
+   * 而不是拼 ?page=N —— 很多站点直接忽略 page 参数，等于白抓一遍第 1 页。
+   * 没配时沿用 pageUrls 的 ?page= / {page} 方式。
+   */
+  nextPage: z.string().optional(),
 });
 
 const sourceSchema = z.object({

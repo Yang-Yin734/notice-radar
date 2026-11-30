@@ -139,6 +139,41 @@ test('通用 html-list 适配器：新闻网的配置能解析出条目', () => 
   );
 });
 
+test('通用 html-list 适配器：新闻网学术栏目（CatId=66）能解析出条目', () => {
+  const html = fixture('news-academic.html');
+  const items = htmlListAdapter.parse({
+    school: 'uestc',
+    html,
+    source: source({
+      id: 'news-academic',
+      name: '新闻网·学术',
+      baseUrl: 'https://news.uestc.edu.cn',
+      selectors: {
+        item: 'div.notice_item',
+        title: 'a.title',
+        link: 'a.title@href',
+        date: 'span.date',
+        tag: 'span.category',
+      },
+    }),
+  });
+
+  assert.ok(items.length >= 3, `条目太少：${items.length}`);
+  assert.ok(
+    items.every((n) => n.url.startsWith('https://news.uestc.edu.cn/')),
+    '相对链接必须被 baseUrl 补全',
+  );
+  assert.ok(items.some((n) => n.date !== null), '至少有一条解析出日期');
+  assert.ok(
+    items.some((n) => n.tag === '学术'),
+    `学术栏目至少有一条学术分类，实际拿到：${items.map((n) => n.tag).join('/')}`,
+  );
+  assert.ok(
+    items.some((n) => /讲座|论坛|报告|研讨会/.test(n.title)),
+    '学术栏目应含讲座/论坛类标题',
+  );
+});
+
 test('通用 html-list 适配器：选择器语法 `a@attr` 与纯文本都支持', () => {
   const html = `<ul><li><a href="/a.htm" title="属性标题">正文标题</a><span class="d">2026-09-02</span></li></ul>`;
   const items = htmlListAdapter.parse({
@@ -474,6 +509,25 @@ test('通用 html-list：上海财经大学（博达 CMS 的 Article_PublishDate
       selectors: { item: 'li.list_item', title: '.Article_Title a@title', link: 'a@href', date: '.Article_PublishDate' },
     },
     { min: 8, urlOk: /^https:\/\/jwc\.sufe\.edu\.cn\// },
+  );
+});
+
+test('通用 html-list：四川大学（标题取 div.text p；超长标题会被站点截断）', () => {
+  const items = checkListFixture(
+    'scu',
+    'jwc-tzgg.html',
+    {
+      id: 'jwc-tzgg',
+      baseUrl: 'https://jwc.scu.edu.cn/tzgg.htm',
+      selectors: { item: '.tz-list li', title: 'div.text p', link: 'a@href', date: '.date' },
+    },
+    // 站点自己对超长标题截断（实测 12 条里 4 条以 ... 结尾，多是选派/访学类长标题）；
+    // 列表页里没有完整标题可取，collectOnly 期间先照原样收，等有详情页标题回填再收紧。
+    { min: 8, urlOk: /^https:\/\/jwc\.scu\.edu\.cn\//, maxTruncated: 0.34 },
+  );
+  assert.ok(
+    items.every((n) => !n.title.includes('查看详情') && !/^\d{1,2}\/\d{1,2}/.test(n.title)),
+    `标题不该混进日期或「查看详情」（标题要取 div.text p，不是 a）：${items[0]?.title}`,
   );
 });
 
