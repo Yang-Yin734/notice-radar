@@ -3,18 +3,23 @@
  "name": "电子科技大学",
  "province": "四川省",
  "city": "成都市",
- "generatedAt": "2026-12-01T04:08:46.907Z",
- "total": 113,
+ "generatedAt": "2026-12-01T22:34:12.468Z",
+ "total": 115,
  "bySource": [
   {
-   "sourceId": "jwc-important",
-   "sourceName": "教务处·重要公告",
-   "count": 15
+   "sourceId": "math-jwgg",
+   "sourceName": "数学科学学院·教务公告",
+   "count": 19
   },
   {
    "sourceId": "math-xsgz",
    "sourceName": "数学科学学院·学生工作",
-   "count": 19
+   "count": 20
+  },
+  {
+   "sourceId": "jwc-important",
+   "sourceName": "教务处·重要公告",
+   "count": 15
   },
   {
    "sourceId": "news-notice",
@@ -25,11 +30,6 @@
    "sourceId": "news-academic",
    "sourceName": "新闻网·学术",
    "count": 8
-  },
-  {
-   "sourceId": "math-jwgg",
-   "sourceName": "数学科学学院·教务公告",
-   "count": 18
   },
   {
    "sourceId": "jwc-student",
@@ -51,10 +51,10 @@
    "id": "数学科学学院",
    "name": "数学科学学院",
    "sources": [
-    "数学科学学院·学生工作",
-    "数学科学学院·教务公告"
+    "数学科学学院·教务公告",
+    "数学科学学院·学生工作"
    ],
-   "count": 37
+   "count": 39
   },
   {
    "id": "新闻网",
@@ -131,7 +131,7 @@
  "sourceChecks": {
   "jwc-important": {
    "name": "教务处·重要公告",
-   "checkedAt": "2026-12-01T04:06:37.130Z",
+   "checkedAt": "2026-12-01T22:32:21.815Z",
    "lastSuccessAt": "2026-11-30T13:27:16.738Z",
    "outcome": "network",
    "status": null,
@@ -139,7 +139,7 @@
   },
   "jwc-student": {
    "name": "教务处·学生事务公告",
-   "checkedAt": "2026-12-01T04:06:37.130Z",
+   "checkedAt": "2026-12-01T22:32:21.815Z",
    "lastSuccessAt": "2026-11-30T13:27:16.738Z",
    "outcome": "network",
    "status": null,
@@ -147,7 +147,7 @@
   },
   "news-notice": {
    "name": "新闻网·公告",
-   "checkedAt": "2026-12-01T04:06:37.130Z",
+   "checkedAt": "2026-12-01T22:32:21.815Z",
    "lastSuccessAt": "2026-11-30T13:27:16.738Z",
    "outcome": "network",
    "status": null,
@@ -155,7 +155,7 @@
   },
   "news-academic": {
    "name": "新闻网·学术",
-   "checkedAt": "2026-12-01T04:06:37.130Z",
+   "checkedAt": "2026-12-01T22:32:21.815Z",
    "lastSuccessAt": "2026-11-30T13:27:16.738Z",
    "outcome": "network",
    "status": null,
@@ -163,7 +163,7 @@
   },
   "gr-notice": {
    "name": "研究生院·通知",
-   "checkedAt": "2026-12-01T04:06:37.130Z",
+   "checkedAt": "2026-12-01T22:32:21.815Z",
    "lastSuccessAt": "2026-11-30T13:27:16.738Z",
    "outcome": "network",
    "status": null,
@@ -171,22 +171,52 @@
   },
   "math-jwgg": {
    "name": "数学科学学院·教务公告",
-   "checkedAt": "2026-11-30T06:10:48.020Z",
-   "lastSuccessAt": "2026-11-30T06:10:48.020Z",
+   "checkedAt": "2026-12-01T14:16:40.755Z",
+   "lastSuccessAt": "2026-12-01T14:16:40.755Z",
    "outcome": "ok",
    "status": 200,
    "items": 15
   },
   "math-xsgz": {
    "name": "数学科学学院·学生工作",
-   "checkedAt": "2026-11-30T06:10:48.020Z",
-   "lastSuccessAt": "2026-11-30T06:10:48.020Z",
+   "checkedAt": "2026-12-01T14:16:40.755Z",
+   "lastSuccessAt": "2026-12-01T14:16:40.755Z",
    "outcome": "ok",
    "status": 200,
    "items": 15
   }
  },
  "items": [
+  {
+   "id": "21b951e2033389e6",
+   "sourceId": "math-jwgg",
+   "sourceName": "数学科学学院·教务公告",
+   "school": "uestc",
+   "title": "关于举办2026-2027-1学期“微积分I疑难分析讲座（二）”的通知",
+   "url": "https://www.math.uestc.edu.cn/info/1043/10422.htm",
+   "date": "2026-12-01",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-01T14:16:40.788Z",
+   "unit": "数学科学学院"
+  },
+  {
+   "id": "ddb1f95da8931220",
+   "sourceId": "math-xsgz",
+   "sourceName": "数学科学学院·学生工作",
+   "school": "uestc",
+   "title": "2026年数学科学学院“优秀班级”拟推荐名单公示",
+   "url": "https://www.math.uestc.edu.cn/info/1044/10420.htm",
+   "date": "2026-11-30",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-01T14:16:40.788Z",
+   "unit": "数学科学学院"
+  },
   {
    "id": "58ec35a0225f1bee",
    "sourceId": "jwc-important",
