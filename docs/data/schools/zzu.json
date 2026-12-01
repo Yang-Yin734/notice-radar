@@ -3,9 +3,14 @@
  "name": "郑州大学",
  "province": "河南省",
  "city": "郑州市",
- "generatedAt": "2026-11-30T13:29:21.204Z",
- "total": 152,
+ "generatedAt": "2026-12-01T04:08:46.907Z",
+ "total": 153,
  "bySource": [
+  {
+   "sourceId": "rsc-tzgg",
+   "sourceName": "人事部·通知公告",
+   "count": 18
+  },
   {
    "sourceId": "gs-xw",
    "sourceName": "研究生院·新闻",
@@ -25,11 +30,6 @@
    "sourceId": "gs-gg",
    "sourceName": "研究生院·公告",
    "count": 26
-  },
-  {
-   "sourceId": "rsc-tzgg",
-   "sourceName": "人事部·通知公告",
-   "count": 17
   },
   {
    "sourceId": "sthj-notices",
@@ -75,7 +75,7 @@
    "sources": [
     "人事部·通知公告"
    ],
-   "count": 17
+   "count": 18
   },
   {
    "id": "生态与环境学院",
@@ -133,62 +133,77 @@
  "sourceChecks": {
   "jwc-tzgg": {
    "name": "教务部·通知公告",
-   "checkedAt": "2026-11-30T13:29:20.919Z",
-   "lastSuccessAt": "2026-11-30T13:29:20.919Z",
+   "checkedAt": "2026-12-01T04:08:46.538Z",
+   "lastSuccessAt": "2026-12-01T04:08:46.538Z",
    "outcome": "ok",
    "status": 200,
    "items": 15
   },
   "jwc-xwkd": {
    "name": "教务部·新闻快递",
-   "checkedAt": "2026-11-30T13:29:20.919Z",
-   "lastSuccessAt": "2026-11-30T13:29:20.919Z",
+   "checkedAt": "2026-12-01T04:08:46.538Z",
+   "lastSuccessAt": "2026-12-01T04:08:46.538Z",
    "outcome": "ok",
    "status": 200,
    "items": 15
   },
   "gs-gg": {
    "name": "研究生院·公告",
-   "checkedAt": "2026-11-30T13:29:20.919Z",
+   "checkedAt": "2026-12-01T04:08:46.538Z",
    "lastSuccessAt": "2026-11-30T13:29:20.919Z",
-   "outcome": "ok",
-   "status": 200,
-   "items": 28
+   "outcome": "network",
+   "status": null,
+   "items": 0
   },
   "gs-xw": {
    "name": "研究生院·新闻",
-   "checkedAt": "2026-11-30T13:29:20.919Z",
+   "checkedAt": "2026-12-01T04:08:46.538Z",
    "lastSuccessAt": "2026-11-30T13:29:20.919Z",
-   "outcome": "ok",
-   "status": 200,
-   "items": 28
+   "outcome": "network",
+   "status": null,
+   "items": 0
   },
   "rsc-tzgg": {
    "name": "人事部·通知公告",
-   "checkedAt": "2026-11-30T13:29:20.919Z",
-   "lastSuccessAt": "2026-11-30T13:29:20.919Z",
+   "checkedAt": "2026-12-01T04:08:46.538Z",
+   "lastSuccessAt": "2026-12-01T04:08:46.538Z",
    "outcome": "ok",
    "status": 200,
    "items": 14
   },
   "news": {
    "name": "新闻网·综合",
-   "checkedAt": "2026-11-30T13:29:20.919Z",
+   "checkedAt": "2026-12-01T04:08:46.538Z",
    "lastSuccessAt": "2026-11-30T13:29:20.919Z",
-   "outcome": "ok",
-   "status": 200,
-   "items": 10
+   "outcome": "network",
+   "status": null,
+   "items": 0
   },
   "sthj-notices": {
    "name": "生态与环境学院·通知公告",
-   "checkedAt": "2026-11-30T13:29:20.919Z",
-   "lastSuccessAt": "2026-11-30T13:29:20.919Z",
+   "checkedAt": "2026-12-01T04:08:46.538Z",
+   "lastSuccessAt": "2026-12-01T04:08:46.538Z",
    "outcome": "ok",
    "status": 200,
    "items": 10
   }
  },
  "items": [
+  {
+   "id": "d1e79ac3492707a4",
+   "sourceId": "rsc-tzgg",
+   "sourceName": "人事部·通知公告",
+   "school": "zzu",
+   "title": "关于2026年下半年聘用合同签订工作的通知",
+   "url": "https://www5.zzu.edu.cn/rsc/info/1050/6538.htm",
+   "date": "2026-12-01",
+   "tag": null,
+   "category": "人事",
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-01T04:08:46.542Z",
+   "unit": "人事部"
+  },
   {
    "id": "97d1a8176e41231b",
    "sourceId": "gs-xw",
