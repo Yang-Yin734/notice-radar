@@ -51,7 +51,7 @@ export function renderDashboard(history: History, options: DashboardOptions = {}
     dataUrls = [
       // 国内访问 github.io 经常不通，所以 CDN 镜像排在前面；全失败就用内置/缓存数据
       'https://cdn.jsdelivr.net/gh/Yang-Yin734/notice-radar@main/docs/dashboard-data.json',
-      'https://cdn.statically.io/gh/Yang-Yin734/notice-radar/main/docs/dashboard-data.json',
+      'https://cdn.statically.io/gh/Yang-Yin734/notice-radar@main/docs/dashboard-data.json',
       'https://raw.githack.com/Yang-Yin734/notice-radar/main/docs/dashboard-data.json',
       'https://yang-yin734.github.io/notice-radar-site/dashboard-data.json',
     ],
@@ -382,7 +382,7 @@ export function renderDashboard(history: History, options: DashboardOptions = {}
         <div class="row-main"><b id="ver-state">v${escapeHtml(version)}</b><span id="ver-hint" role="status"></span></div>
         <button class="btn" id="check-update">查看线上版本</button>
       </div>
-      <p class="hint" id="data-info">数据来源：内置数据</p>
+      <p class="hint" id="data-info"></p>
     </div>
 
     <div class="card">
@@ -1101,8 +1101,7 @@ export function renderDashboard(history: History, options: DashboardOptions = {}
     var el = document.getElementById('data-info');
     if (!el) return;
     var when = String(BOOT.generatedAt || '').replace('T', ' ').slice(0, 16);
-    el.textContent = '数据时间 ' + when + ' UTC · 来源：' + (BOOT.dataSource || '内置数据') +
-      (dataIsStale() ? ' · 超过 6 小时未更新，请检查网络或稍后再试' : '');
+    el.textContent = '更新于 ' + when + (dataIsStale() ? ' · 数据较久未更新，请稍后刷新' : '');
   }
   function refreshFromNetwork(manual) {
     var urls = [BOOT.dataPath].concat(BOOT.dataUrls || []);
@@ -1112,7 +1111,7 @@ export function renderDashboard(history: History, options: DashboardOptions = {}
       if (i >= urls.length) {
         BOOT.dataSource = BOOT.dataSource || '内置数据';
         renderDataInfo();
-        if (manual) toast('所有数据源都连不上，继续用本机数据（' + state.items.length + ' 条）');
+        if (manual) toast('暂时连不上网络，继续显示本地数据');
         return;
       }
       var url = urls[i++];
@@ -1126,11 +1125,11 @@ export function renderDashboard(history: History, options: DashboardOptions = {}
           if (isNewer(data.generatedAt, BOOT.generatedAt)) {
             applyData(data, labelOf(url));
             cacheData(data, labelOf(url));
-            if (manual) toast('已更新 ' + state.items.length + ' 条（来自 ' + labelOf(url) + '）');
+            if (manual) toast('已更新 ' + state.items.length + ' 条');
           } else {
             BOOT.dataSource = labelOf(url);
             renderDataInfo();
-            if (manual) toast('已是最新（' + state.items.length + ' 条）');
+            if (manual) toast('已是最新');
           }
         })
         .catch(function () {
@@ -1251,7 +1250,7 @@ export function renderDashboard(history: History, options: DashboardOptions = {}
             hintEl.textContent = '线上 v' + v.version + '，刷新页面即可更新';
           } else {
             stateEl.textContent = 'v' + BOOT.version;
-            hintEl.textContent = manual ? '已是最新 · ' + new Date().toLocaleTimeString() : '';
+            hintEl.textContent = '当前已是最新版本';
           }
         })
         .catch(function () {

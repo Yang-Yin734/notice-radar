@@ -104,7 +104,7 @@ data class Snapshot(
 val DATA_URLS = listOf(
     "https://yang-yin734.github.io/notice-radar-site/dashboard-data.json",
     "https://raw.githack.com/Yang-Yin734/notice-radar-site/main/dashboard-data.json",
-    "https://cdn.statically.io/gh/Yang-Yin734/notice-radar-site/main/dashboard-data.json",
+    "https://cdn.statically.io/gh/Yang-Yin734/notice-radar-site@main/dashboard-data.json",
     "https://cdn.jsdelivr.net/gh/Yang-Yin734/notice-radar-site@main/dashboard-data.json",
 )
 
@@ -714,8 +714,8 @@ class Store(private val ctx: Context) {
      */
     fun remoteVersion(): String? {
         var best: String? = null
-        Net.fromMirrors(VERSION_URLS, 5000, fetch = { url ->
-            val raw = Net.get(bust(url), 3500) ?: return@fromMirrors null
+        Net.fromMirrors(VERSION_URLS, 6500, fetch = { url ->
+            val raw = Net.get(bust(url), 4500) ?: return@fromMirrors null
             runCatching { JSONObject(raw).optString("version") }.getOrNull()?.takeIf { it.isNotEmpty() }
         }, accept = { version ->
             if (best == null || compareVersions(version, best!!) > 0) best = version

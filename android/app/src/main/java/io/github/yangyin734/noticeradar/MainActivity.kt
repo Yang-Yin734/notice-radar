@@ -7,7 +7,6 @@ import android.os.Build
 import android.os.Bundle
 import android.util.Log
 import androidx.compose.runtime.mutableIntStateOf
-import androidx.compose.runtime.mutableStateOf
 import androidx.activity.ComponentActivity
 import androidx.activity.compose.setContent
 import androidx.activity.enableEdgeToEdge
@@ -24,7 +23,6 @@ import androidx.activity.result.contract.ActivityResultContracts
  */
 class MainActivity : ComponentActivity() {
     private val updateRequests = mutableIntStateOf(0)
-    private val notificationAvailable = mutableStateOf(false)
     private var lastNotificationAccess: Boolean? = null
     private lateinit var store: Store
     private val notificationPermission = registerForActivityResult(ActivityResultContracts.RequestPermission()) { granted ->
@@ -50,7 +48,7 @@ class MainActivity : ComponentActivity() {
         store.notificationSubscription()
         NoticeNotify.ensureChannel(this)
         handleUpdateIntent(intent)
-        setContent { NoticeRadarApp(store, updateRequests.intValue, notificationAvailable.value) }
+        setContent { NoticeRadarApp(store, updateRequests.intValue) }
     }
 
     override fun onStart() {
@@ -76,7 +74,6 @@ class MainActivity : ComponentActivity() {
 
     private fun refreshNotificationAccess() {
         val available = NoticeNotify.canPost(this)
-        notificationAvailable.value = available
         if (available && lastNotificationAccess != true) {
             Log.i(NoticeNotify.LOG_TAG, "NOTIFICATION_ACCESS_AVAILABLE")
             NoticeNotify.checkNow(applicationContext)

@@ -99,7 +99,7 @@ import java.util.Locale
 // ---------------------------------------------------------------- 根界面
 
 @Composable
-fun NoticeRadarApp(store: Store, updateRequests: Int = 0, notificationAvailable: Boolean = false) {
+fun NoticeRadarApp(store: Store, updateRequests: Int = 0) {
     val scope = rememberCoroutineScope()
     val context = LocalContext.current
 
@@ -116,17 +116,21 @@ fun NoticeRadarApp(store: Store, updateRequests: Int = 0, notificationAvailable:
     var darkOverride by remember { mutableStateOf(store.themeOverride) }
     // 首次使用提示：本次打开里点过"知道了"就收起
     var openSchoolPicker by remember { mutableStateOf(false) }
-    // 新版本提示：打开应用就检查一次（以前只在"设置 → 应用更新"里查，用户根本看不到）
+    // 新版本提示：打开应用就并行检查一次，有新版即在首页提示
     var updateVersion by remember { mutableStateOf<String?>(null) }
+    var latestRemoteVersion by remember { mutableStateOf<String?>(null) }
+    var versionChecked by remember { mutableStateOf(false) }
 
     LaunchedEffect(updateRequests) {
         if (updateRequests > 0) {
             tab = 0
             val remote = withContext(Dispatchers.IO) { store.remoteVersion() }
+            versionChecked = true
+            if (remote != null) latestRemoteVersion = remote
             if (remote != null && compareVersions(remote, store.appVersion()) > 0) {
                 updateVersion = remote
             } else {
-                toast = if (remote == null) "连不上版本服务器，稍后再试" else "当前已是最新版本"
+                toast = if (remote == null) "连不上版本服务器，稍后再试" else "当前已是最新版本（v${store.appVersion()}）"
             }
         }
     }
@@ -137,7 +141,7 @@ fun NoticeRadarApp(store: Store, updateRequests: Int = 0, notificationAvailable:
     var indexLoading by remember { mutableStateOf(false) }
     val schoolName = schoolIndex?.firstOrNull { it.id == schoolId }?.name ?: schoolId
 
-    // 打开：先用内置/缓存（零网络），再静默尝试镜像。
+    // 打开：先用内置/缓存（零网络），再静默尝试镜像，同时并行检查新版本。
     // 选过学校的用户，直接恢复**那所学校**的数据 —— 不能因为重启就悄悄变回默认学校。
     LaunchedEffect(Unit) {
         val bundled = store.bundled()
@@ -150,6 +154,18 @@ fun NoticeRadarApp(store: Store, updateRequests: Int = 0, notificationAvailable:
         // 离线也先给"上次那所学校"的缓存/内置数据，避免闪回默认学校
         if (store.schoolId.isNotEmpty() && store.schoolFile.isNotEmpty()) {
             (store.cachedSchool(store.schoolFile) ?: store.bundledSchool(store.schoolFile))?.let { snapshot = it }
+        }
+        launch(Dispatchers.IO) {
+            val remote = store.remoteVersion()
+            withContext(Dispatchers.Main) {
+                versionChecked = true
+                if (remote != null) {
+                    latestRemoteVersion = remote
+                    if (compareVersions(remote, store.appVersion()) > 0) {
+                        updateVersion = remote
+                    }
+                }
+            }
         }
         withContext(Dispatchers.IO) {
             val selected = store.schoolId
@@ -168,20 +184,15 @@ fun NoticeRadarApp(store: Store, updateRequests: Int = 0, notificationAvailable:
             } else {
                 val fresh = store.refresh()
                 if (fresh != null) {
-                    val (snap, label) = fresh
+                    val (snap, _) = fresh
                     val current = snapshot?.generatedAt ?: ""
                     if (snap.generatedAt > current) {
                         withContext(Dispatchers.Main) {
                             snapshot = snap
-                            toast = "已更新 ${snap.items.size} 条（$label）"
+                            toast = "已更新 ${snap.items.size} 条"
                         }
                     }
                 }
-            }
-            // 顺带查一次新版本（同一批镜像请求，不额外打扰）
-            val remote = store.remoteVersion()
-            if (remote != null && compareVersions(remote, store.appVersion()) > 0 && remote != store.dismissedUpdateVersion) {
-                withContext(Dispatchers.Main) { updateVersion = remote }
             }
         }
     }
@@ -210,7 +221,7 @@ fun NoticeRadarApp(store: Store, updateRequests: Int = 0, notificationAvailable:
             val fresh = withContext(Dispatchers.IO) { store.refreshSchool(file) }
             refreshing = false
             if (fresh == null) {
-                toast = "「${school.name}」的数据暂时取不到（镜像/网络问题），仍显示原来的通知"
+                toast = "暂未获取到「${school.name}」数据"
                 return@launch
             }
             store.schoolId = school.id
@@ -218,7 +229,7 @@ fun NoticeRadarApp(store: Store, updateRequests: Int = 0, notificationAvailable:
             schoolId = school.id
             snapshot = fresh.first
             sourceFilter = null
-            toast = "已切换到 ${school.name}" + if (units.isEmpty()) "（还没勾选学院）" else "（已选 ${units.size} 个学院）"
+            toast = "已切换到 ${school.name}"
         }
     }
 
@@ -304,13 +315,13 @@ fun NoticeRadarApp(store: Store, updateRequests: Int = 0, notificationAvailable:
                                 }
                                 refreshing = false
                                 if (fresh == null) {
-                                    toast = "连不上数据源，继续用本机数据"
+                                    toast = "暂时连不上网络，继续显示本地数据"
                                 } else if (store.schoolId.isNotEmpty() && file.isNotEmpty()) {
                                     snapshot = fresh.first
-                                    toast = "已更新 ${fresh.first.items.size} 条（${fresh.second}）"
+                                    toast = "已更新 ${fresh.first.items.size} 条"
                                 } else if (fresh.first.generatedAt > (snapshot?.generatedAt ?: "")) {
                                     snapshot = fresh.first
-                                    toast = "已更新 ${fresh.first.items.size} 条（${fresh.second}）"
+                                    toast = "已更新 ${fresh.first.items.size} 条"
                                 } else {
                                     toast = "已是最新"
                                 }
@@ -325,7 +336,6 @@ fun NoticeRadarApp(store: Store, updateRequests: Int = 0, notificationAvailable:
                                     version = version,
                                     apkUrl = store.apkUrl(),
                                     onDismiss = {
-                                        store.dismissedUpdateVersion = version
                                         updateVersion = null
                                     },
                                 )
@@ -376,7 +386,15 @@ fun NoticeRadarApp(store: Store, updateRequests: Int = 0, notificationAvailable:
                                 store.saveSchoolUnits(next)
                             },
                             onSwitchSchool = { school -> switchSchool(school) },
-                            notificationAvailable = notificationAvailable,
+                            latestRemoteVersion = latestRemoteVersion,
+                            versionChecked = versionChecked,
+                            onVersionChecked = { remote ->
+                                versionChecked = true
+                                if (remote != null) {
+                                    latestRemoteVersion = remote
+                                    if (compareVersions(remote, store.appVersion()) > 0) updateVersion = remote
+                                }
+                            },
                             onClearRead = { read = mutableSetOf(); store.saveRead(emptySet()) },
                             onClearFav = { fav = mutableSetOf(); store.saveFav(emptySet()) },
                             onRefreshData = {
@@ -389,9 +407,9 @@ fun NoticeRadarApp(store: Store, updateRequests: Int = 0, notificationAvailable:
                                     refreshing = false
                                     if (fresh != null) {
                                         snapshot = fresh.first
-                                        toast = "已更新 ${fresh.first.items.size} 条（${fresh.second}）"
+                                        toast = "已更新 ${fresh.first.items.size} 条"
                                     } else {
-                                        toast = "连不上数据源"
+                                        toast = "暂时连不上网络"
                                     }
                                 }
                             },
@@ -434,7 +452,7 @@ private fun UpdateBanner(version: String, apkUrl: String, onDismiss: () -> Unit)
             .padding(start = Space.m, end = Space.xs, top = 10.dp, bottom = 10.dp),
     ) {
         Row(verticalAlignment = Alignment.CenterVertically) {
-            Text("可更新至 v$version", style = Type.label, color = AppColors.accent, modifier = Modifier.weight(1f))
+            Text("发现新版本 v$version，可立即更新", style = Type.label, color = AppColors.accent, modifier = Modifier.weight(1f))
             IconButton(onClick = onDismiss, modifier = Modifier.size(34.dp)) {
                 Icon(
                     painter = painterResource(R.drawable.ic_close),
@@ -824,10 +842,6 @@ private fun NoticeRow(notice: Notice, isRead: Boolean, isFav: Boolean, onOpen: (
                     Spacer(Modifier.height(7.dp))
                     TagLabel(tag)
                 }
-                if (notice.deadline != null && notice.deadlineEvidence != null) {
-                    Spacer(Modifier.height(4.dp))
-                    Text("日期依据：${notice.deadlineEvidence} · 点开核对原文", style = Type.micro, color = AppColors.muted)
-                }
             }
             // 收藏用矢量星，不用 ★/☆ 字符：字符星在不同 ROM 里字重和基线都不一样
             IconButton(
@@ -958,16 +972,9 @@ private fun StatsScreen(snapshot: Snapshot?) {
                     VDivider()
                     StatBox("${snapshot?.bySource?.size ?: 0}", "覆盖来源", Modifier.weight(1f))
                 }
-                val foot = buildString {
-                    busiest?.let { append("单日最多是 ${dayLabel(it.key)}，${it.value} 条") }
-                    snapshot?.generatedAt?.takeIf { it.isNotEmpty() }?.let {
-                        if (isNotEmpty()) append("　·　")
-                        append("数据生成于 ${it.replace("T", " ").take(16)}")
-                    }
-                }
-                if (foot.isNotEmpty()) {
+                busiest?.let {
                     Spacer(Modifier.height(Space.s))
-                    Text(foot, style = Type.micro, color = AppColors.muted)
+                    Text("单日最多是 ${dayLabel(it.key)}，${it.value} 条", style = Type.micro, color = AppColors.muted)
                 }
             }
         }
@@ -982,32 +989,6 @@ private fun StatsScreen(snapshot: Snapshot?) {
         item {
             SectionTitle("按来源", "${snapshot?.bySource?.size ?: 0} 个")
             BarList(snapshot?.bySource?.map { it.sourceName to it.count } ?: emptyList())
-        }
-        if (snapshot != null) {
-            item { SectionTitle("栏目抓取状态", "最近一次检查") }
-            val checks = snapshot.sourceChecks.values.sortedBy { it.name }
-            if (checks.isEmpty()) {
-                item { Text("这份快照暂无栏目检查记录", style = Type.micro, color = AppColors.muted) }
-            }
-            checks.forEach { check ->
-                item {
-                    Column {
-                        Text(check.name, style = Type.label, color = AppColors.ink)
-                        val late = check.consecutiveFailures >= 2
-                        Text(
-                            "${check.label}${if (late) " · 连续异常，数据可能滞后" else ""}",
-                            style = Type.micro,
-                            color = if (late) AppColors.accent else AppColors.muted,
-                        )
-                        val checked = check.checkedAt?.replace("T", " ")?.take(16) ?: "暂无"
-                        val succeeded = check.lastSuccessAt?.replace("T", " ")?.take(16) ?: "暂无"
-                        Text("检查 $checked · 上次成功 $succeeded（UTC）", style = Type.micro, color = AppColors.muted)
-                        if (check.attempts > 0) {
-                            Text("成功 ${check.successes} / ${check.attempts} 次（含重试）", style = Type.micro, color = AppColors.muted)
-                        }
-                    }
-                }
-            }
         }
         item {
             SectionTitle("按标签", "${tags.size} 类")
@@ -1464,12 +1445,8 @@ private fun SchoolPickerCard(
             onDismissRequest = { asking = false },
             title = { Text("切换到「${target.name}」？", style = Type.body, fontWeight = FontWeight.SemiBold, color = AppColors.ink) },
             text = {
-                val unitText = if (units.isEmpty()) {
-                    "（还没勾选学院，列表会提示你先勾选）"
-                } else {
-                    "（已选 ${units.size} 个学院：${units.joinToString("、")}）"
-                }
-                Text("将立即刷新为该学校的通知" + unitText, style = Type.label, color = AppColors.ink2)
+                val hint = if (units.isEmpty()) "切换后可在设置中勾选关注的学院。" else "确定切换为该学校的通知吗？"
+                Text(hint, style = Type.label, color = AppColors.ink2)
             },
             confirmButton = {
                 TextButton(onClick = {
@@ -1489,16 +1466,12 @@ private fun SchoolPickerCard(
     }
 }
 
-@Composable
-private fun ReminderCheckText(label: String, check: ReminderCheck?) {
-    if (check == null) {
-        Text("$label：暂无记录", style = Type.micro, color = AppColors.muted)
-        return
-    }
-    val time = SimpleDateFormat("MM-dd HH:mm:ss", Locale.US).apply {
+private fun formatBeijingTime(iso: String?): String {
+    val ms = iso?.let(::parseTime)?.takeIf { it > 0 } ?: return ""
+    val fmt = SimpleDateFormat("MM-dd HH:mm", Locale.US).apply {
         timeZone = java.util.TimeZone.getTimeZone("Asia/Shanghai")
-    }.format(Date(check.at))
-    Text("$label · $time（北京时间）\n${check.result}", style = Type.micro, color = AppColors.muted)
+    }
+    return fmt.format(Date(ms))
 }
 
 @Composable
@@ -1514,7 +1487,9 @@ private fun SettingsScreen(
     onNeedIndex: () -> Unit,
     onUnitsChange: (Set<String>) -> Unit,
     onSwitchSchool: (SchoolInfo) -> Unit,
-    notificationAvailable: Boolean,
+    latestRemoteVersion: String?,
+    versionChecked: Boolean,
+    onVersionChecked: (String?) -> Unit,
     onClearRead: () -> Unit,
     onClearFav: () -> Unit,
     onRefreshData: () -> Unit,
@@ -1522,9 +1497,19 @@ private fun SettingsScreen(
 ) {
     val scope = rememberCoroutineScope()
 
-    var remoteVersion by remember { mutableStateOf<String?>(null) }
-    var versionHint by remember { mutableStateOf("") }
+    var remoteVersion by remember(latestRemoteVersion) { mutableStateOf(latestRemoteVersion) }
+    var manualFailed by remember { mutableStateOf(false) }
     var busy by remember { mutableStateOf(false) }
+
+    LaunchedEffect(versionChecked) {
+        if (!versionChecked && !busy) {
+            busy = true
+            val remote = withContext(Dispatchers.IO) { store.remoteVersion() }
+            busy = false
+            if (remote != null) remoteVersion = remote
+            onVersionChecked(remote)
+        }
+    }
 
     LazyColumn(
         modifier = Modifier.fillMaxSize(),
@@ -1546,74 +1531,44 @@ private fun SettingsScreen(
             )
         }
 
-        item {
-            SettingsSection("系统通知") {
-                val context = LocalContext.current
-                var diagnostics by remember(store) { mutableStateOf(store.reminderDiagnostics()) }
-                var testStatus by remember { mutableStateOf("") }
-                androidx.compose.runtime.DisposableEffect(store) {
-                    val unsubscribe = store.observeReminderDiagnostics { diagnostics = it }
-                    onDispose { unsubscribe() }
-                }
-                if (schoolId.isNotEmpty() && units.isEmpty()) {
-                    Text("尚未订阅栏目", style = Type.label, color = AppColors.accent)
-                }
-                ReminderCheckText("定时检查", diagnostics.scheduled)
-                diagnostics.manual?.let { ReminderCheckText("权限恢复检查", it) }
-                Spacer(Modifier.height(Space.s))
-                if (notificationAvailable) {
-                    ActionButton("发送测试通知") {
-                        testStatus = if (NoticeNotify.postTest(context)) "已向系统提交测试通知，请查看通知中心。"
-                        else "测试通知未提交，请检查系统通知和「新通知」频道。"
-                    }
-                    if (testStatus.isNotBlank()) Text(testStatus, style = Type.micro, color = AppColors.muted)
-                } else {
-                    Text("通知权限或频道未开启，公告仍会后台检查。", style = Type.micro, color = AppColors.muted)
-                    Spacer(Modifier.height(Space.s))
-                    ActionButton("系统通知设置") {
-                        val fallback = Intent(android.provider.Settings.ACTION_APPLICATION_DETAILS_SETTINGS)
-                            .setData(Uri.parse("package:${context.packageName}"))
-                        val settings = if (android.os.Build.VERSION.SDK_INT >= 26) {
-                            Intent(android.provider.Settings.ACTION_APP_NOTIFICATION_SETTINGS)
-                                .putExtra(android.provider.Settings.EXTRA_APP_PACKAGE, context.packageName)
-                        } else fallback
-                        runCatching { context.startActivity(settings) }
-                            .onFailure { runCatching { context.startActivity(fallback) } }
-                    }
-                }
-            }
-        }
-
         // 应用更新
         item {
             SettingsSection("应用更新") {
+                val appVer = store.appVersion()
+                val remote = remoteVersion
+                val newVersion = remote?.takeIf { compareVersions(it, appVer) > 0 }
                 Row(verticalAlignment = Alignment.CenterVertically) {
                     Column(Modifier.weight(1f)) {
-                        Text("当前版本 v${store.appVersion()}", style = Type.body, color = AppColors.ink)
-                        if (versionHint.isNotEmpty()) Text(versionHint, style = Type.micro, color = AppColors.muted)
+                        Text("当前版本 v$appVer", style = Type.body, color = AppColors.ink)
+                        val statusText = when {
+                            busy -> "正在检查更新…"
+                            newVersion != null -> "发现新版本 v$newVersion"
+                            remote != null -> "当前已是最新版本"
+                            manualFailed -> "连不上版本服务器"
+                            else -> ""
+                        }
+                        if (statusText.isNotEmpty()) {
+                            Text(
+                                statusText,
+                                style = Type.micro,
+                                color = if (newVersion != null) AppColors.accent else AppColors.muted,
+                            )
+                        }
                     }
                     ActionButton("检查更新", enabled = !busy) {
                         scope.launch {
                             busy = true
-                            versionHint = "检查中…"
-                            val remote = withContext(Dispatchers.IO) { store.remoteVersion() }
+                            manualFailed = false
+                            val next = withContext(Dispatchers.IO) { store.remoteVersion() }
                             busy = false
-                            remoteVersion = remote
-                            versionHint = when {
-                                remote == null -> "连不上版本服务器（离线也能正常用）"
-                                // 必须按数字比较：字符串比较会把 0.10.3 当成比 0.8.0 旧（老 bug）
-                                compareVersions(remote, store.appVersion()) > 0 -> "发现新版本 v$remote"
-                                // 把远端取到的版本号一起显示：万一哪天又说"不推送"，
-                                // 这一行就能直接看出是"远端给的就是旧号"还是"比较逻辑错了"
-                                else -> "已是最新（远端 v$remote · 检查于 ${SimpleDateFormat("HH:mm:ss", Locale.US).format(Date())}）"
-                            }
+                            if (next != null) remoteVersion = next else manualFailed = true
+                            onVersionChecked(next)
                         }
                     }
                 }
-                val remote = remoteVersion
-                if (remote != null && compareVersions(remote, store.appVersion()) > 0) {
+                if (newVersion != null) {
                     Spacer(Modifier.height(Space.m))
-                    InAppUpdateRow(version = remote, apkUrl = store.apkUrl())
+                    InAppUpdateRow(version = newVersion, apkUrl = store.apkUrl())
                 }
             }
         }
@@ -1621,34 +1576,25 @@ private fun SettingsScreen(
         // 数据
         item {
             SettingsSection("通知数据") {
+                val updatedAt = formatBeijingTime(snapshot?.generatedAt)
                 Row(verticalAlignment = Alignment.Bottom) {
                     Text("${snapshot?.items?.size ?: 0}", style = Type.display, color = AppColors.ink)
                     Spacer(Modifier.width(6.dp))
                     Text(
-                        "条 · 数据时间 ${snapshot?.generatedAt?.replace("T", " ")?.take(16) ?: "-"} UTC",
+                        if (updatedAt.isNotEmpty()) "条 · 更新于 $updatedAt" else "条",
                         style = Type.micro,
                         color = AppColors.muted,
                         modifier = Modifier.padding(bottom = 6.dp),
                     )
                 }
-                Spacer(Modifier.height(4.dp))
                 if (snapshot?.generatedAt?.let { stamp ->
                         val at = parseTime(stamp)
                         at > 0 && System.currentTimeMillis() - at > 6 * 60 * 60 * 1000L
                     } == true
                 ) {
-                    Text("数据已超过 6 小时未更新，请检查网络或稍后再试", style = Type.label, color = AppColors.accent)
                     Spacer(Modifier.height(4.dp))
+                    Text("数据较久未更新，可点击立即刷新", style = Type.label, color = AppColors.accent)
                 }
-                Text(
-                    if (schoolId.isNotEmpty()) {
-                        "来源：${store.schoolSource().ifEmpty { "本机缓存" }}"
-                    } else {
-                        "来源：${store.dataSource}"
-                    },
-                    style = Type.micro,
-                    color = AppColors.muted,
-                )
                 Spacer(Modifier.height(Space.m))
                 Row(verticalAlignment = Alignment.CenterVertically) {
                     ActionButton("立即刷新", enabled = !busy, primary = true) { onRefreshData() }
@@ -1664,7 +1610,7 @@ private fun SettingsScreen(
         item {
             SettingsSection("关于") {
                 Text(
-                    "数据来自高校官网公开页面。通知可能有延迟或遗漏，请以官网原文为准。",
+                    "通知来自高校官网，请以官网原文为准。",
                     style = Type.micro,
                     color = AppColors.muted,
                     lineHeight = 18.sp,
