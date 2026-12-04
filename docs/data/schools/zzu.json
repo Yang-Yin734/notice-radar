@@ -3,8 +3,8 @@
  "name": "郑州大学",
  "province": "河南省",
  "city": "郑州市",
- "generatedAt": "2026-12-03T19:08:26.871Z",
- "total": 158,
+ "generatedAt": "2026-12-04T09:57:56.439Z",
+ "total": 159,
  "bySource": [
   {
    "sourceId": "jwc-tzgg",
@@ -15,6 +15,11 @@
    "sourceId": "jwc-xwkd",
    "sourceName": "教务部·新闻快递",
    "count": 23
+  },
+  {
+   "sourceId": "sthj-notices",
+   "sourceName": "生态与环境学院·通知公告",
+   "count": 7
   },
   {
    "sourceId": "rsc-tzgg",
@@ -35,11 +40,6 @@
    "sourceId": "gs-gg",
    "sourceName": "研究生院·公告",
    "count": 26
-  },
-  {
-   "sourceId": "sthj-notices",
-   "sourceName": "生态与环境学院·通知公告",
-   "count": 6
   }
  ],
  "units": [
@@ -83,7 +83,7 @@
    "sources": [
     "生态与环境学院·通知公告"
    ],
-   "count": 6
+   "count": 7
   }
  ],
  "sourceCatalog": [
@@ -133,23 +133,23 @@
  "sourceChecks": {
   "jwc-tzgg": {
    "name": "教务部·通知公告",
-   "checkedAt": "2026-12-03T19:08:26.418Z",
-   "lastSuccessAt": "2026-12-03T19:08:26.418Z",
+   "checkedAt": "2026-12-04T09:57:56.136Z",
+   "lastSuccessAt": "2026-12-04T09:57:56.136Z",
    "outcome": "ok",
    "status": 200,
    "items": 15
   },
   "jwc-xwkd": {
    "name": "教务部·新闻快递",
-   "checkedAt": "2026-12-03T19:08:26.418Z",
-   "lastSuccessAt": "2026-12-03T19:08:26.418Z",
+   "checkedAt": "2026-12-04T09:57:56.136Z",
+   "lastSuccessAt": "2026-12-04T09:57:56.136Z",
    "outcome": "ok",
    "status": 200,
    "items": 15
   },
   "gs-gg": {
    "name": "研究生院·公告",
-   "checkedAt": "2026-12-03T19:08:26.418Z",
+   "checkedAt": "2026-12-04T09:57:56.136Z",
    "lastSuccessAt": "2026-11-30T13:29:20.919Z",
    "outcome": "network",
    "status": null,
@@ -157,7 +157,7 @@
   },
   "gs-xw": {
    "name": "研究生院·新闻",
-   "checkedAt": "2026-12-03T19:08:26.418Z",
+   "checkedAt": "2026-12-04T09:57:56.136Z",
    "lastSuccessAt": "2026-12-01T22:34:12.007Z",
    "outcome": "network",
    "status": null,
@@ -165,15 +165,15 @@
   },
   "rsc-tzgg": {
    "name": "人事部·通知公告",
-   "checkedAt": "2026-12-03T19:08:26.418Z",
-   "lastSuccessAt": "2026-12-03T19:08:26.418Z",
+   "checkedAt": "2026-12-04T09:57:56.136Z",
+   "lastSuccessAt": "2026-12-04T09:57:56.136Z",
    "outcome": "ok",
    "status": 200,
    "items": 14
   },
   "news": {
    "name": "新闻网·综合",
-   "checkedAt": "2026-12-03T19:08:26.418Z",
+   "checkedAt": "2026-12-04T09:57:56.136Z",
    "lastSuccessAt": "2026-12-01T22:34:12.007Z",
    "outcome": "network",
    "status": null,
@@ -181,8 +181,8 @@
   },
   "sthj-notices": {
    "name": "生态与环境学院·通知公告",
-   "checkedAt": "2026-12-03T19:08:26.418Z",
-   "lastSuccessAt": "2026-12-03T19:08:26.418Z",
+   "checkedAt": "2026-12-04T09:57:56.136Z",
+   "lastSuccessAt": "2026-12-04T09:57:56.136Z",
    "outcome": "ok",
    "status": 200,
    "items": 10
@@ -248,6 +248,21 @@
    "tier": "digest",
    "firstSeenAt": "2026-12-03T19:08:26.424Z",
    "unit": "教务部"
+  },
+  {
+   "id": "0f48fff0bdc845b4",
+   "sourceId": "sthj-notices",
+   "sourceName": "生态与环境学院·通知公告",
+   "school": "zzu",
+   "title": "“豫见生态论坛”学术讲座通知（十）",
+   "url": "https://www7.zzu.edu.cn/sthj/info/1052/2932.htm",
+   "date": "2026-12-02",
+   "tag": null,
+   "category": "综合",
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-04T09:57:56.140Z",
+   "unit": "生态与环境学院"
   },
   {
    "id": "64768db749beb0b1",
