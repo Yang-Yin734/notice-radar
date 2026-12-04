@@ -3,13 +3,23 @@
  "name": "电子科技大学",
  "province": "四川省",
  "city": "成都市",
- "generatedAt": "2026-12-04T09:57:56.439Z",
- "total": 116,
+ "generatedAt": "2026-12-04T18:45:03.975Z",
+ "total": 118,
  "bySource": [
+  {
+   "sourceId": "jwc-important",
+   "sourceName": "教务处·重要公告",
+   "count": 16
+  },
   {
    "sourceId": "math-xsgz",
    "sourceName": "数学科学学院·学生工作",
    "count": 21
+  },
+  {
+   "sourceId": "news-academic",
+   "sourceName": "新闻网·学术",
+   "count": 9
   },
   {
    "sourceId": "math-jwgg",
@@ -17,19 +27,9 @@
    "count": 19
   },
   {
-   "sourceId": "jwc-important",
-   "sourceName": "教务处·重要公告",
-   "count": 15
-  },
-  {
    "sourceId": "news-notice",
    "sourceName": "新闻网·公告",
    "count": 29
-  },
-  {
-   "sourceId": "news-academic",
-   "sourceName": "新闻网·学术",
-   "count": 8
   },
   {
    "sourceId": "jwc-student",
@@ -38,6 +38,15 @@
   }
  ],
  "units": [
+  {
+   "id": "教务处",
+   "name": "教务处",
+   "sources": [
+    "教务处·重要公告",
+    "教务处·学生事务公告"
+   ],
+   "count": 40
+  },
   {
    "id": "数学科学学院",
    "name": "数学科学学院",
@@ -48,22 +57,13 @@
    "count": 40
   },
   {
-   "id": "教务处",
-   "name": "教务处",
-   "sources": [
-    "教务处·重要公告",
-    "教务处·学生事务公告"
-   ],
-   "count": 39
-  },
-  {
    "id": "新闻网",
    "name": "新闻网",
    "sources": [
-    "新闻网·公告",
-    "新闻网·学术"
+    "新闻网·学术",
+    "新闻网·公告"
    ],
-   "count": 37
+   "count": 38
   },
   {
    "id": "研究生院",
@@ -131,62 +131,79 @@
  "sourceChecks": {
   "jwc-important": {
    "name": "教务处·重要公告",
-   "checkedAt": "2026-12-04T09:56:00.641Z",
-   "lastSuccessAt": "2026-11-30T13:27:16.738Z",
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-04T18:42:32.399Z",
+   "lastSuccessAt": "2026-12-04T18:42:32.399Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 30
   },
   "jwc-student": {
    "name": "教务处·学生事务公告",
-   "checkedAt": "2026-12-04T09:56:00.641Z",
-   "lastSuccessAt": "2026-11-30T13:27:16.738Z",
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-04T18:42:32.399Z",
+   "lastSuccessAt": "2026-12-04T18:42:32.399Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 15
   },
   "news-notice": {
    "name": "新闻网·公告",
-   "checkedAt": "2026-12-04T09:56:00.641Z",
-   "lastSuccessAt": "2026-11-30T13:27:16.738Z",
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-04T18:42:40.280Z",
+   "lastSuccessAt": "2026-12-04T18:42:40.280Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 4
   },
   "news-academic": {
    "name": "新闻网·学术",
-   "checkedAt": "2026-12-04T09:56:00.641Z",
-   "lastSuccessAt": "2026-11-30T13:27:16.738Z",
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-04T18:42:32.399Z",
+   "lastSuccessAt": "2026-12-04T18:42:32.399Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 4
   },
   "gr-notice": {
    "name": "研究生院·通知",
-   "checkedAt": "2026-12-04T09:56:00.641Z",
-   "lastSuccessAt": "2026-11-30T13:27:16.738Z",
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-04T18:42:33.825Z",
+   "lastSuccessAt": "2026-12-04T18:42:33.825Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 20
   },
   "math-jwgg": {
    "name": "数学科学学院·教务公告",
-   "checkedAt": "2026-12-03T23:46:20.660Z",
-   "lastSuccessAt": "2026-12-03T23:46:20.660Z",
+   "checkedAt": "2026-12-04T12:57:01.828Z",
+   "lastSuccessAt": "2026-12-04T12:57:01.828Z",
    "outcome": "ok",
    "status": 200,
    "items": 15
   },
   "math-xsgz": {
    "name": "数学科学学院·学生工作",
-   "checkedAt": "2026-12-03T23:46:20.660Z",
-   "lastSuccessAt": "2026-12-03T23:46:20.660Z",
+   "checkedAt": "2026-12-04T12:57:01.828Z",
+   "lastSuccessAt": "2026-12-04T12:57:01.828Z",
    "outcome": "ok",
    "status": 200,
    "items": 15
   }
  },
  "items": [
+  {
+   "id": "d9c6ecc6f61b8932",
+   "sourceId": "jwc-important",
+   "sourceName": "教务处·重要公告",
+   "school": "uestc",
+   "title": "2026年电子科技大学第十七届ACM趣味程序设计竞赛获奖名单公示",
+   "url": "https://www.jwc.uestc.edu.cn/info/1127/24541.htm",
+   "date": "2026-12-02",
+   "tag": null,
+   "category": null,
+   "alsoIn": [
+    "教务处·学生事务公告"
+   ],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-04T18:42:32.405Z",
+   "unit": "教务处"
+  },
   {
    "id": "d285597623d20384",
    "sourceId": "math-xsgz",
@@ -201,6 +218,21 @@
    "tier": "urgent",
    "firstSeenAt": "2026-12-02T20:05:25.753Z",
    "unit": "数学科学学院"
+  },
+  {
+   "id": "eac876b8c6e9b8cc",
+   "sourceId": "news-academic",
+   "sourceName": "新闻网·学术",
+   "school": "uestc",
+   "title": "学者论坛：锌基凝胶电池",
+   "url": "https://news.uestc.edu.cn/info/1015/46038.htm",
+   "date": "2026-12-01",
+   "tag": "学术",
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-04T18:42:32.405Z",
+   "unit": "新闻网"
   },
   {
    "id": "21b951e2033389e6",

@@ -1,11 +1,11 @@
 {
- "generatedAt": "2026-12-04T09:57:56.439Z",
+ "generatedAt": "2026-12-04T18:45:03.975Z",
  "source": "教育部《全国高等学校名单》（config/schools/directory.tsv，见 config/schools/README.md）",
  "note": "status=active 表示真抓过、能出通知；pending 只是目录条目，选中会提示尚未接入。接入方法见 docs/add-your-school.md",
  "counts": {
   "total": 3167,
-  "active": 53,
-  "pending": 3114,
+  "active": 54,
+  "pending": 3113,
   "featured": 196,
   "doubleFirst": 144,
   "bachelor": 1365,
@@ -280,10 +280,10 @@
     {
      "id": "教务处",
      "name": "教务处",
-     "count": 32
+     "count": 34
     }
    ],
-   "total": 32
+   "total": 34
   },
   {
    "id": "4111010023",
@@ -3933,10 +3933,10 @@
     {
      "id": "教务处",
      "name": "教务处",
-     "count": 7
+     "count": 10
     }
    ],
-   "total": 7
+   "total": 10
   },
   {
    "id": "4121010146",
@@ -6343,7 +6343,16 @@
     "双一流",
     "教育部直属"
    ],
-   "status": "pending"
+   "status": "active",
+   "file": "tongji.json",
+   "units": [
+    {
+     "id": "教务处",
+     "name": "教务处",
+     "count": 7
+    }
+   ],
+   "total": 7
   },
   {
    "id": "sjtu",
@@ -6589,10 +6598,10 @@
     {
      "id": "教务",
      "name": "教务",
-     "count": 7
+     "count": 10
     }
    ],
-   "total": 7
+   "total": 10
   },
   {
    "id": "4131010283",
@@ -7004,10 +7013,10 @@
     {
      "id": "本科生院",
      "name": "本科生院",
-     "count": 17
+     "count": 20
     }
    ],
-   "total": 17
+   "total": 20
   },
   {
    "id": "suda",
@@ -7068,10 +7077,10 @@
     {
      "id": "教务处",
      "name": "教务处",
-     "count": 4
+     "count": 5
     }
    ],
-   "total": 4
+   "total": 5
   },
   {
    "id": "njust",
@@ -12848,10 +12857,10 @@
     {
      "id": "本科生院",
      "name": "本科生院",
-     "count": 8
+     "count": 9
     }
    ],
-   "total": 8
+   "total": 9
   },
   {
    "id": "ouc",
@@ -14418,7 +14427,7 @@
     {
      "id": "新闻网",
      "name": "新闻网",
-     "count": 29
+     "count": 31
     },
     {
      "id": "人事部",
@@ -14431,7 +14440,7 @@
      "count": 7
     }
    ],
-   "total": 159
+   "total": 161
   },
   {
    "id": "hpu",
@@ -16059,10 +16068,10 @@
     {
      "id": "官网",
      "name": "官网",
-     "count": 5
+     "count": 7
     }
    ],
-   "total": 5
+   "total": 7
   },
   {
    "id": "hust",
@@ -22062,19 +22071,19 @@
    "file": "uestc.json",
    "units": [
     {
+     "id": "教务处",
+     "name": "教务处",
+     "count": 40
+    },
+    {
      "id": "数学科学学院",
      "name": "数学科学学院",
      "count": 40
     },
     {
-     "id": "教务处",
-     "name": "教务处",
-     "count": 39
-    },
-    {
      "id": "新闻网",
      "name": "新闻网",
-     "count": 37
+     "count": 38
     },
     {
      "id": "研究生院",
@@ -22082,7 +22091,7 @@
      "count": 0
     }
    ],
-   "total": 116
+   "total": 118
   },
   {
    "id": "swpu",
