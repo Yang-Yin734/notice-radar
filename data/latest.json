@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T18:42:32.398Z",
+  "generatedAt": "2026-12-06T23:05:33.570Z",
   "results": [
     {
       "sourceId": "jwc-important",
@@ -9,8 +9,8 @@
       "ok": true,
       "error": null,
       "status": 200,
-      "bytes": 105158,
-      "tookMs": 4046,
+      "bytes": 105257,
+      "tookMs": 3610,
       "items": [
         {
           "id": "4046d1854ae98fad",
@@ -352,8 +352,8 @@
       "ok": true,
       "error": null,
       "status": 200,
-      "bytes": 52868,
-      "tookMs": 1666,
+      "bytes": 52892,
+      "tookMs": 1253,
       "items": [
         {
           "id": "7663fdbbfa4d46b7",
@@ -527,12 +527,57 @@
       "sourceName": "新闻网·公告",
       "url": "https://news.uestc.edu.cn/?n=UestcNews.Front.CategoryV2.Page&CatId=68",
       "adapter": "html-list",
-      "ok": false,
-      "error": "fetch failed (ETIMEDOUT)",
-      "status": null,
-      "bytes": 0,
-      "tookMs": 1727,
-      "items": []
+      "ok": true,
+      "error": null,
+      "status": 200,
+      "bytes": 98206,
+      "tookMs": 1723,
+      "items": [
+        {
+          "id": "207e2972e487997a",
+          "sourceId": "news-notice",
+          "sourceName": "新闻网·公告",
+          "school": "uestc",
+          "title": "「人文×科技」思想者讲坛第四十六期讲座预告",
+          "url": "https://news.uestc.edu.cn/info/1015/46263.htm",
+          "date": "2026-12-06",
+          "tag": "学术",
+          "category": null
+        },
+        {
+          "id": "16937934af53ac69",
+          "sourceId": "news-notice",
+          "sourceName": "新闻网·公告",
+          "school": "uestc",
+          "title": "「人文×科技」思想者讲坛第四十七期讲座预告",
+          "url": "https://news.uestc.edu.cn/info/1015/46262.htm",
+          "date": "2026-12-06",
+          "tag": "学术",
+          "category": null
+        },
+        {
+          "id": "cf8535d6600fb120",
+          "sourceId": "news-notice",
+          "sourceName": "新闻网·公告",
+          "school": "uestc",
+          "title": "2026四川省具身智能与机器人学术与产业大会的通知",
+          "url": "https://news.uestc.edu.cn/info/1015/46211.htm",
+          "date": "2026-12-06",
+          "tag": "学术",
+          "category": null
+        },
+        {
+          "id": "0241f2ce5045d32e",
+          "sourceId": "news-notice",
+          "sourceName": "新闻网·公告",
+          "school": "uestc",
+          "title": "学者论坛：锌基凝胶电池",
+          "url": "https://news.uestc.edu.cn/info/1015/46038.htm",
+          "date": "2026-12-01",
+          "tag": "学术",
+          "category": null
+        }
+      ]
     },
     {
       "sourceId": "news-academic",
@@ -542,9 +587,42 @@
       "ok": true,
       "error": null,
       "status": 200,
-      "bytes": 98175,
-      "tookMs": 2134,
+      "bytes": 98178,
+      "tookMs": 1377,
       "items": [
+        {
+          "id": "e93d1100a1f27f66",
+          "sourceId": "news-academic",
+          "sourceName": "新闻网·学术",
+          "school": "uestc",
+          "title": "「人文×科技」思想者讲坛第四十六期讲座预告",
+          "url": "https://news.uestc.edu.cn/info/1015/46263.htm",
+          "date": "2026-12-06",
+          "tag": "学术",
+          "category": null
+        },
+        {
+          "id": "87da536657b4798e",
+          "sourceId": "news-academic",
+          "sourceName": "新闻网·学术",
+          "school": "uestc",
+          "title": "「人文×科技」思想者讲坛第四十七期讲座预告",
+          "url": "https://news.uestc.edu.cn/info/1015/46262.htm",
+          "date": "2026-12-06",
+          "tag": "学术",
+          "category": null
+        },
+        {
+          "id": "51c246ffe41560b5",
+          "sourceId": "news-academic",
+          "sourceName": "新闻网·学术",
+          "school": "uestc",
+          "title": "2026四川省具身智能与机器人学术与产业大会的通知",
+          "url": "https://news.uestc.edu.cn/info/1015/46211.htm",
+          "date": "2026-12-06",
+          "tag": "学术",
+          "category": null
+        },
         {
           "id": "eac876b8c6e9b8cc",
           "sourceId": "news-academic",
@@ -555,39 +633,6 @@
           "date": "2026-12-01",
           "tag": "学术",
           "category": null
-        },
-        {
-          "id": "05eb56d4bb28a817",
-          "sourceId": "news-academic",
-          "sourceName": "新闻网·学术",
-          "school": "uestc",
-          "title": "电子科技大学学习贯彻党的二十届五中全会精神宣讲安排",
-          "url": "https://news.uestc.edu.cn/info/1017/45820.htm",
-          "date": "2026-11-25",
-          "tag": "公告",
-          "category": null
-        },
-        {
-          "id": "04dcc33cf0c3afbf",
-          "sourceId": "news-academic",
-          "sourceName": "新闻网·学术",
-          "school": "uestc",
-          "title": "教学工作坊：教学能力提升系列讲座（一）",
-          "url": "https://news.uestc.edu.cn/info/1015/45669.htm",
-          "date": "2026-11-20",
-          "tag": "学术",
-          "category": null
-        },
-        {
-          "id": "8182d8210259ea1c",
-          "sourceId": "news-academic",
-          "sourceName": "新闻网·学术",
-          "school": "uestc",
-          "title": "学者论坛：基于深度神经网络重参数化的地震走时和大地电磁成像",
-          "url": "https://news.uestc.edu.cn/info/1015/45677.htm",
-          "date": "2026-11-20",
-          "tag": "学术",
-          "category": null
         }
       ]
     },
@@ -596,12 +641,233 @@
       "sourceName": "研究生院·通知",
       "url": "https://gr.uestc.edu.cn/tongzhi/",
       "adapter": "uestc/gr",
-      "ok": false,
-      "error": "fetch failed (ETIMEDOUT)",
-      "status": null,
-      "bytes": 0,
-      "tookMs": 783,
-      "items": []
+      "ok": true,
+      "error": null,
+      "status": 200,
+      "bytes": 34654,
+      "tookMs": 1637,
+      "items": [
+        {
+          "id": "17a7e48dfd439818",
+          "sourceId": "gr-notice",
+          "sourceName": "研究生院·通知",
+          "school": "uestc",
+          "title": "关于召开2026年电子科技大学研究生教育综合改革大讨论的通知",
+          "url": "https://gr.uestc.edu.cn/tongzhi/133/14877",
+          "date": null,
+          "tag": null,
+          "category": null
+        },
+        {
+          "id": "3e5b2e445b6f2d58",
+          "sourceId": "gr-notice",
+          "sourceName": "研究生院·通知",
+          "school": "uestc",
+          "title": "关于电子科技大学2025年度研究生教育先进单位和个人评选结果的通知",
+          "url": "https://gr.uestc.edu.cn/tongzhi/133/14381",
+          "date": null,
+          "tag": null,
+          "category": null
+        },
+        {
+          "id": "bb8b9c668667b9da",
+          "sourceId": "gr-notice",
+          "sourceName": "研究生院·通知",
+          "school": "uestc",
+          "title": "关于开展电子科技大学2025年度研究生教育先进单位和个人评选的通知",
+          "url": "https://gr.uestc.edu.cn/tongzhi/133/14320",
+          "date": null,
+          "tag": null,
+          "category": null
+        },
+        {
+          "id": "9c198abc0ab5b2e2",
+          "sourceId": "gr-notice",
+          "sourceName": "研究生院·通知",
+          "school": "uestc",
+          "title": "关于电子科技大学2024年度研究生教育先进单位和个人评选结果的通知",
+          "url": "https://gr.uestc.edu.cn/tongzhi/133/13381",
+          "date": null,
+          "tag": null,
+          "category": null
+        },
+        {
+          "id": "d5de8e53958010d5",
+          "sourceId": "gr-notice",
+          "sourceName": "研究生院·通知",
+          "school": "uestc",
+          "title": "关于开展电子科技大学2024年度研究生教育先进单位和个人评选的通知",
+          "url": "https://gr.uestc.edu.cn/tongzhi/133/13315",
+          "date": null,
+          "tag": null,
+          "category": null
+        },
+        {
+          "id": "9cde5231b7f4c079",
+          "sourceId": "gr-notice",
+          "sourceName": "研究生院·通知",
+          "school": "uestc",
+          "title": "关于电子科技大学2023年研究生教育先进单位和个人评选结果的通知",
+          "url": "https://gr.uestc.edu.cn/tongzhi/133/12164",
+          "date": null,
+          "tag": null,
+          "category": null
+        },
+        {
+          "id": "cbcdfb7d2392e0a4",
+          "sourceId": "gr-notice",
+          "sourceName": "研究生院·通知",
+          "school": "uestc",
+          "title": "关于开展电子科技大学2023年研究生教育先进单位和个人评选的通知",
+          "url": "https://gr.uestc.edu.cn/tongzhi/133/12106",
+          "date": null,
+          "tag": null,
+          "category": null
+        },
+        {
+          "id": "edae5893fa787d29",
+          "sourceId": "gr-notice",
+          "sourceName": "研究生院·通知",
+          "school": "uestc",
+          "title": "关于电子科技大学2022年研究生教育先进单位和个人评选结果的通知",
+          "url": "https://gr.uestc.edu.cn/tongzhi/133/11349",
+          "date": null,
+          "tag": null,
+          "category": null
+        },
+        {
+          "id": "5831979a5305ae18",
+          "sourceId": "gr-notice",
+          "sourceName": "研究生院·通知",
+          "school": "uestc",
+          "title": "关于开展电子科技大学2022年研究生教育先进单位和个人评选的通知",
+          "url": "https://gr.uestc.edu.cn/tongzhi/133/11320",
+          "date": null,
+          "tag": null,
+          "category": null
+        },
+        {
+          "id": "3ab0853140ac66fd",
+          "sourceId": "gr-notice",
+          "sourceName": "研究生院·通知",
+          "school": "uestc",
+          "title": "关于电子科技大学2021年研究生教育先进单位和个人评选结果的通知",
+          "url": "https://gr.uestc.edu.cn/tongzhi/133/10610",
+          "date": null,
+          "tag": null,
+          "category": null
+        },
+        {
+          "id": "49e0779df4d29bf0",
+          "sourceId": "gr-notice",
+          "sourceName": "研究生院·通知",
+          "school": "uestc",
+          "title": "关于电子科技大学2021年研究生教育先进单位和个人评选的通知",
+          "url": "https://gr.uestc.edu.cn/tongzhi/133/10540",
+          "date": null,
+          "tag": null,
+          "category": null
+        },
+        {
+          "id": "eb434d2c47fe27dd",
+          "sourceId": "gr-notice",
+          "sourceName": "研究生院·通知",
+          "school": "uestc",
+          "title": "关于开展2021年电子科技大学研究生“科技创新先进个人（集体）”奖评选的通知",
+          "url": "https://gr.uestc.edu.cn/tongzhi/133/10511",
+          "date": null,
+          "tag": null,
+          "category": null
+        },
+        {
+          "id": "28e1bc944498bf10",
+          "sourceId": "gr-notice",
+          "sourceName": "研究生院·通知",
+          "school": "uestc",
+          "title": "关于开展2021年电子科技大学研究生“基层挂职先进个人”奖评选的通知",
+          "url": "https://gr.uestc.edu.cn/tongzhi/133/10510",
+          "date": null,
+          "tag": null,
+          "category": null
+        },
+        {
+          "id": "e4d9b9220f4e4665",
+          "sourceId": "gr-notice",
+          "sourceName": "研究生院·通知",
+          "school": "uestc",
+          "title": "关于开展2021年电子科技大学研究生“优秀社会实践”奖评选的通知",
+          "url": "https://gr.uestc.edu.cn/tongzhi/133/10508",
+          "date": null,
+          "tag": null,
+          "category": null
+        },
+        {
+          "id": "3d89ab642b016e44",
+          "sourceId": "gr-notice",
+          "sourceName": "研究生院·通知",
+          "school": "uestc",
+          "title": "申报职称涉及研究生院相关材料签字盖章流程",
+          "url": "https://gr.uestc.edu.cn/tongzhi/133/9857",
+          "date": null,
+          "tag": null,
+          "category": null
+        },
+        {
+          "id": "0b05a9a2f47115ea",
+          "sourceId": "gr-notice",
+          "sourceName": "研究生院·通知",
+          "school": "uestc",
+          "title": "关于电子科技大学2020年研究生教育先进单位和个人评选结果的通知",
+          "url": "https://gr.uestc.edu.cn/tongzhi/133/9590",
+          "date": null,
+          "tag": null,
+          "category": null
+        },
+        {
+          "id": "4db64697f3b3f9c1",
+          "sourceId": "gr-notice",
+          "sourceName": "研究生院·通知",
+          "school": "uestc",
+          "title": "关于电子科技大学2020年研究生教育先进单位和个人评选的通知",
+          "url": "https://gr.uestc.edu.cn/tongzhi/133/9506",
+          "date": null,
+          "tag": null,
+          "category": null
+        },
+        {
+          "id": "557a645b40afafbf",
+          "sourceId": "gr-notice",
+          "sourceName": "研究生院·通知",
+          "school": "uestc",
+          "title": "关于召开电子科技大学研究生教育会议的通知",
+          "url": "https://gr.uestc.edu.cn/tongzhi/133/9398",
+          "date": null,
+          "tag": null,
+          "category": null
+        },
+        {
+          "id": "ae3354eee2e6d9bc",
+          "sourceId": "gr-notice",
+          "sourceName": "研究生院·通知",
+          "school": "uestc",
+          "title": "关于调整2020年度GFKJ“引领”基金申报工作安排的通知",
+          "url": "https://gr.uestc.edu.cn/tongzhi/133/8738",
+          "date": null,
+          "tag": null,
+          "category": null
+        },
+        {
+          "id": "0d28746572fe3ea8",
+          "sourceId": "gr-notice",
+          "sourceName": "研究生院·通知",
+          "school": "uestc",
+          "title": "关于新冠肺炎疫情防控期间加强导师对研究生指导的通知",
+          "url": "https://gr.uestc.edu.cn/tongzhi/133/8691",
+          "date": null,
+          "tag": null,
+          "category": null
+        }
+      ]
     },
     {
       "sourceId": "math-jwgg",
@@ -632,27 +898,41 @@
   ],
   "fresh": [
     {
-      "id": "d9c6ecc6f61b8932",
-      "sourceId": "jwc-important",
-      "sourceName": "教务处·重要公告",
+      "id": "207e2972e487997a",
+      "sourceId": "news-notice",
+      "sourceName": "新闻网·公告",
       "school": "uestc",
-      "title": "2026年电子科技大学第十七届ACM趣味程序设计竞赛获奖名单公示",
-      "url": "https://www.jwc.uestc.edu.cn/info/1127/24541.htm",
-      "date": "2026-12-02",
-      "tag": null,
+      "title": "「人文×科技」思想者讲坛第四十六期讲座预告",
+      "url": "https://news.uestc.edu.cn/info/1015/46263.htm",
+      "date": "2026-12-06",
+      "tag": "学术",
       "category": null,
       "alsoIn": [
-        "教务处·学生事务公告"
+        "新闻网·学术"
       ]
     },
     {
-      "id": "eac876b8c6e9b8cc",
+      "id": "16937934af53ac69",
+      "sourceId": "news-notice",
+      "sourceName": "新闻网·公告",
+      "school": "uestc",
+      "title": "「人文×科技」思想者讲坛第四十七期讲座预告",
+      "url": "https://news.uestc.edu.cn/info/1015/46262.htm",
+      "date": "2026-12-06",
+      "tag": "学术",
+      "category": null,
+      "alsoIn": [
+        "新闻网·学术"
+      ]
+    },
+    {
+      "id": "51c246ffe41560b5",
       "sourceId": "news-academic",
       "sourceName": "新闻网·学术",
       "school": "uestc",
-      "title": "学者论坛：锌基凝胶电池",
-      "url": "https://news.uestc.edu.cn/info/1015/46038.htm",
-      "date": "2026-12-01",
+      "title": "2026四川省具身智能与机器人学术与产业大会的通知",
+      "url": "https://news.uestc.edu.cn/info/1015/46211.htm",
+      "date": "2026-12-06",
       "tag": "学术",
       "category": null,
       "alsoIn": []
