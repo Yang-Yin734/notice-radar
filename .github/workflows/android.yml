@@ -76,6 +76,8 @@ jobs:
 
       - name: 构建 APK（Gradle）
         working-directory: android
+        env:
+          COS_BASE_URL: ${{ secrets.COS_BASE_URL }}
         run: |
           chmod +x gradlew
           set +e

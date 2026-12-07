@@ -101,14 +101,22 @@ data class Snapshot(
  *
  * 真正的兜底逻辑在 [refresh]：按顺序试，拿到的 `generatedAt` 比本机还旧就继续试下一个。
  */
-val DATA_URLS = listOf(
+private val PILOT_BASE: String = BuildConfig.COS_BASE_URL
+
+private val SITE_DATA_URLS = listOf(
     "https://yang-yin734.github.io/notice-radar-site/dashboard-data.json",
     "https://raw.githack.com/Yang-Yin734/notice-radar-site/main/dashboard-data.json",
     "https://cdn.statically.io/gh/Yang-Yin734/notice-radar-site@main/dashboard-data.json",
     "https://cdn.jsdelivr.net/gh/Yang-Yin734/notice-radar-site@main/dashboard-data.json",
 )
 
-val VERSION_URLS = DATA_URLS.map { it.substringBefore("dashboard-data.json") + "version.json" }
+val DATA_URLS = if (PILOT_BASE.isNotBlank()) {
+    listOf("$PILOT_BASE/mirror/dashboard-data.json") + SITE_DATA_URLS
+} else {
+    SITE_DATA_URLS
+}
+
+val VERSION_URLS = SITE_DATA_URLS.map { it.substringBefore("dashboard-data.json") + "version.json" }
 
 /**
  * 给镜像 URL 加一个按分钟取整的穿透参数。
@@ -142,7 +150,6 @@ const val REPO_SLUG = "Yang-Yin734/notice-radar"
 /** 一所学校下的学院/栏目（对应 index.json 里 units[]；count 是当前条数，可能是 0） */
 data class SchoolUnit(val name: String, val count: Int)
 
-private const val PILOT_BASE = "https://campus-radar-pilot-1528389506.cos.ap-guangzhou.myqcloud.com"
 private val pilotSources = mapOf(
     "zzu.json" to mapOf(
         "csai-notices" to "计算机与人工智能学院",
@@ -642,7 +649,7 @@ class Store(private val ctx: Context) {
         val cachedPilot = cachedPilot(file)
         val sources = pilotSources[file]
         var onlinePilot: Snapshot? = null
-        if (sources != null) {
+        if (PILOT_BASE.isNotBlank() && sources != null) {
             val raw = Net.get(bust("$PILOT_BASE/$file"), 2500)
             val snapshot = raw?.let(Json::parseSnapshot)
             if (raw != null && snapshot != null && snapshot.generatedAt.isNotBlank() &&

@@ -11,11 +11,11 @@ from urllib.parse import urlsplit
 from urllib.request import urlopen
 
 
-BUCKET = "campus-radar-pilot-1528389506"
-REGION = "ap-guangzhou"
+BUCKET = os.environ.get("COS_BUCKET", "").strip()
+REGION = os.environ.get("COS_REGION", "ap-guangzhou").strip() or "ap-guangzhou"
 PREVIEW_BASE = "http://127.0.0.1:18765"
 PREVIEW = f"{PREVIEW_BASE}/data/schools"
-PUBLIC = f"https://{BUCKET}.cos.{REGION}.myqcloud.com"
+PUBLIC = f"https://{BUCKET}.cos.{REGION}.myqcloud.com" if BUCKET else ""
 DEFAULT_DOCS_DIR = "/var/lib/notice-radar/staging/app/docs"
 DEFAULT_HASH_STATE = "/tmp/notice-radar-cos-mirror-hashes.json"
 MAX_MIRROR_BYTES = 2 * 1024 * 1024
@@ -212,6 +212,8 @@ def main():
              for school in SOURCES}
     client = None
     if args.publish:
+        if not BUCKET:
+            raise ValueError("Missing COS_BUCKET environment variable")
         from qcloud_cos import CosConfig, CosS3Client
 
         client = CosS3Client(CosConfig(

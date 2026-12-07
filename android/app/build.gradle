@@ -15,6 +15,8 @@ android {
         // 由 tools/android-version.mjs 在构建时按 package.json 版本与 CI 运行号改写
         versionCode 1
         versionName "0.8.0"
+        def cosBaseUrl = (System.getenv("COS_BASE_URL") ?: "").trim().replaceAll('/+$', '')
+        buildConfigField "String", "COS_BASE_URL", "\"${cosBaseUrl}\""
     }
 
     buildTypes {
@@ -25,6 +27,7 @@ android {
 
     buildFeatures {
         compose true
+        buildConfig true
     }
 
     compileOptions {

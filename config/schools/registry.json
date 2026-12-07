@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-10-03",
+  "updatedAt": "2026-12-07",
   "readme": "适配器市场：登记每个学校预设由谁维护、上次验证是什么时候。加自己的学校见 docs/add-your-school.md；这份文件被 CI 校验（预设文件必须存在、每个 config/schools/*.yaml 都要有登记）。",
   "statusLegend": {
     "verified": "维护者近期亲自跑通过",
@@ -833,6 +833,141 @@
       "status": "verified",
       "lastVerified": "2026-11-30",
       "notes": "教务处通知公告，列表页是 tzgg_9405/list.htm。标题取 a span（取 a 文本会混进日期）；日期取 span.da_span2。collectOnly=true"
+    },
+    {
+      "id": "bucm",
+      "name": "北京中医药大学",
+      "city": "北京市",
+      "presets": [
+        "config/schools/bucm.yaml"
+      ],
+      "sources": 1,
+      "maintainers": [
+        "Yang-Yin734"
+      ],
+      "status": "verified",
+      "lastVerified": "2026-11-08",
+      "notes": "公开教务通知，仅采集"
+    },
+    {
+      "id": "4111010040",
+      "name": "外交学院",
+      "city": "北京市",
+      "presets": [
+        "config/schools/4111010040.yaml"
+      ],
+      "sources": 1,
+      "maintainers": [
+        "Yang-Yin734"
+      ],
+      "status": "verified",
+      "lastVerified": "2026-11-08",
+      "notes": "公开教务通知，仅采集"
+    },
+    {
+      "id": "4165010759",
+      "name": "石河子大学",
+      "city": "石河子市",
+      "presets": [
+        "config/schools/4165010759.yaml"
+      ],
+      "sources": 1,
+      "maintainers": [
+        "Yang-Yin734"
+      ],
+      "status": "verified",
+      "lastVerified": "2026-11-08",
+      "notes": "公开教务通知，仅采集"
+    },
+    {
+      "id": "njuat",
+      "name": "南京信息工程大学",
+      "city": "南京市",
+      "presets": [
+        "config/schools/njuat.yaml"
+      ],
+      "sources": 1,
+      "maintainers": [
+        "Yang-Yin734"
+      ],
+      "status": "verified",
+      "lastVerified": "2026-11-08",
+      "notes": "公开教务通知，仅采集"
+    },
+    {
+      "id": "qau",
+      "name": "青岛农业大学",
+      "city": "青岛市",
+      "presets": [
+        "config/schools/qau.yaml"
+      ],
+      "sources": 1,
+      "maintainers": [
+        "Yang-Yin734"
+      ],
+      "status": "verified",
+      "lastVerified": "2026-11-08",
+      "notes": "公开教务通知，仅采集"
+    },
+    {
+      "id": "hnu2",
+      "name": "海南大学",
+      "city": "海口市",
+      "presets": [
+        "config/schools/hnu2.yaml"
+      ],
+      "sources": 1,
+      "maintainers": [
+        "Yang-Yin734"
+      ],
+      "status": "verified",
+      "lastVerified": "2026-11-08",
+      "notes": "公开教务通知，仅采集"
+    },
+    {
+      "id": "ynau",
+      "name": "云南农业大学",
+      "city": "昆明市",
+      "presets": [
+        "config/schools/ynau.yaml"
+      ],
+      "sources": 1,
+      "maintainers": [
+        "Yang-Yin734"
+      ],
+      "status": "verified",
+      "lastVerified": "2026-11-08",
+      "notes": "公开教务通知，仅采集"
+    },
+    {
+      "id": "xaut",
+      "name": "西安理工大学",
+      "city": "西安市",
+      "presets": [
+        "config/schools/xaut.yaml"
+      ],
+      "sources": 1,
+      "maintainers": [
+        "Yang-Yin734"
+      ],
+      "status": "verified",
+      "lastVerified": "2026-11-08",
+      "notes": "公开教务通知，仅采集"
+    },
+    {
+      "id": "gsau",
+      "name": "甘肃农业大学",
+      "city": "兰州市",
+      "presets": [
+        "config/schools/gsau.yaml"
+      ],
+      "sources": 1,
+      "maintainers": [
+        "Yang-Yin734"
+      ],
+      "status": "verified",
+      "lastVerified": "2026-11-08",
+      "notes": "公开教务通知，仅采集"
     }
   ]
 }
