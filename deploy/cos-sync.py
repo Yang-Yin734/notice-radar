@@ -13,7 +13,8 @@ from urllib.request import urlopen
 
 BUCKET = "campus-radar-pilot-1528389506"
 REGION = "ap-guangzhou"
-PREVIEW = "http://127.0.0.1:18765/data/schools"
+PREVIEW_BASE = "http://127.0.0.1:18765"
+PREVIEW = f"{PREVIEW_BASE}/data/schools"
 PUBLIC = f"https://{BUCKET}.cos.{REGION}.myqcloud.com"
 DEFAULT_DOCS_DIR = "/var/lib/notice-radar/staging/app/docs"
 DEFAULT_HASH_STATE = "/tmp/notice-radar-cos-mirror-hashes.json"
@@ -35,6 +36,11 @@ EXCLUDED = ("名单", "公示", "招标", "采购", "招聘", "中标", "成交"
 def read_json(url):
     with urlopen(url, timeout=8) as response:
         return json.load(response)
+
+
+def read_bytes(url):
+    with urlopen(url, timeout=15) as response:
+        return response.read()
 
 
 def snapshot(school, raw):
@@ -83,35 +89,73 @@ def upload(client, school, feed):
     return "published"
 
 
-def collect_mirror_files(docs_dir: Path):
-    """收集要同步到 mirror/ 前缀下的静态数据文件（严格排除 version.json）。"""
-    targets = []
+def collect_mirror_from_dir(docs_dir: Path):
+    """从本地目录收集要同步到 mirror/ 的文件，返回 (key, content_type, bytes)。"""
+    entries = []
     dash = docs_dir / "dashboard-data.json"
     if dash.is_file():
-        targets.append((dash, "mirror/dashboard-data.json", "application/json; charset=utf-8"))
+        entries.append(("mirror/dashboard-data.json", "application/json; charset=utf-8", dash.read_bytes()))
     schools_dir = docs_dir / "data" / "schools"
     if schools_dir.is_dir():
         for path in sorted(schools_dir.glob("*.json")):
-            targets.append((path, f"mirror/data/schools/{path.name}", "application/json; charset=utf-8"))
+            entries.append((f"mirror/data/schools/{path.name}", "application/json; charset=utf-8", path.read_bytes()))
     root_feed = docs_dir / "feed.xml"
     if root_feed.is_file():
-        targets.append((root_feed, "mirror/feed.xml", "application/rss+xml; charset=utf-8"))
+        entries.append(("mirror/feed.xml", "application/rss+xml; charset=utf-8", root_feed.read_bytes()))
     feeds_dir = docs_dir / "feeds"
     if feeds_dir.is_dir():
         for path in sorted(feeds_dir.glob("*.xml")):
-            targets.append((path, f"mirror/feeds/{path.name}", "application/rss+xml; charset=utf-8"))
+            entries.append((f"mirror/feeds/{path.name}", "application/rss+xml; charset=utf-8", path.read_bytes()))
         feeds_idx = feeds_dir / "index.json"
         if feeds_idx.is_file():
-            targets.append((feeds_idx, "mirror/feeds/index.json", "application/json; charset=utf-8"))
+            entries.append(("mirror/feeds/index.json", "application/json; charset=utf-8", feeds_idx.read_bytes()))
+    return validate_mirror_entries(entries)
 
+
+def collect_mirror_from_http(base_url: str):
+    """通过本地 HTTP 服务收集要同步到 mirror/ 的文件（适配 systemd DynamicUser 沙盒）。"""
+    base = base_url.rstrip("/")
+    entries = []
+
+    def try_fetch(rel_path, ctype, required=False):
+        try:
+            body = read_bytes(f"{base}/{rel_path}")
+            entries.append((f"mirror/{rel_path}", ctype, body))
+            return body
+        except HTTPError as err:
+            if err.code == 404 and not required:
+                return None
+            raise
+
+    try_fetch("dashboard-data.json", "application/json; charset=utf-8", required=True)
+    idx_raw = try_fetch("data/schools/index.json", "application/json; charset=utf-8", required=True)
+    idx_obj = json.loads(idx_raw.decode("utf-8"))
+    for school in idx_obj.get("schools", []):
+        if school.get("status") == "active" and school.get("file"):
+            rel = f"data/schools/{school['file']}"
+            try_fetch(rel, "application/json; charset=utf-8", required=False)
+
+    try_fetch("feed.xml", "application/rss+xml; charset=utf-8", required=False)
+    feeds_raw = try_fetch("feeds/index.json", "application/json; charset=utf-8", required=False)
+    if feeds_raw:
+        feeds_obj = json.loads(feeds_raw.decode("utf-8"))
+        for entry in feeds_obj.get("feeds", []):
+            rel = str(entry.get("feed") or "").lstrip("/")
+            if rel.startswith("feeds/") and rel.endswith(".xml"):
+                try_fetch(rel, "application/rss+xml; charset=utf-8", required=False)
+
+    return validate_mirror_entries(entries)
+
+
+def validate_mirror_entries(entries):
     valid = []
-    for src, key, ctype in targets:
-        if src.name == "version.json" or key.endswith("/version.json"):
+    for key, ctype, body in entries:
+        if key.endswith("/version.json") or key == "version.json":
             continue
-        size = src.stat().st_size
+        size = len(body)
         if size <= 0 or size > MAX_MIRROR_BYTES:
-            raise ValueError(f"Mirror file size out of range ({size} bytes): {src}")
-        valid.append((src, key, ctype))
+            raise ValueError(f"Mirror file size out of range ({size} bytes): {key}")
+        valid.append((key, ctype, body))
     if len(valid) > MAX_MIRROR_FILES:
         raise ValueError(f"Too many mirror files ({len(valid)} > {MAX_MIRROR_FILES})")
     return valid
@@ -127,14 +171,12 @@ def load_hash_cache(cache_path: Path):
         return {}
 
 
-def sync_mirror(client, docs_dir: Path, cache_path: Path, publish: bool):
-    files = collect_mirror_files(docs_dir)
+def sync_mirror(client, entries, cache_path: Path, publish: bool):
     prev_hashes = load_hash_cache(cache_path)
     next_hashes = dict(prev_hashes)
     uploaded = 0
     skipped = 0
-    for src, key, ctype in files:
-        body = src.read_bytes()
+    for key, ctype, body in entries:
         digest = hashlib.sha256(body).hexdigest()
         if prev_hashes.get(key) == digest:
             skipped += 1
@@ -154,7 +196,7 @@ def sync_mirror(client, docs_dir: Path, cache_path: Path, publish: bool):
         cache_path.parent.mkdir(parents=True, exist_ok=True)
         cache_path.write_text(json.dumps(next_hashes, indent=2, sort_keys=True), encoding="utf-8")
     action = "published" if publish else "pending"
-    print(f"mirror: {action}={uploaded}, unchanged={skipped}, total={len(files)}")
+    print(f"mirror: {action}={uploaded}, unchanged={skipped}, total={len(entries)}")
 
 
 def main():
@@ -162,6 +204,7 @@ def main():
     parser.add_argument("--publish", action="store_true", help="Write COS objects")
     parser.add_argument("--sync-mirror", action="store_true", help="Sync docs snapshots under mirror/ prefix")
     parser.add_argument("--docs-dir", default=DEFAULT_DOCS_DIR, help="Path to generated docs directory")
+    parser.add_argument("--mirror-base", default=PREVIEW_BASE, help="HTTP base URL for mirror source when docs-dir is not accessible")
     parser.add_argument("--hash-cache", default=DEFAULT_HASH_STATE, help="Path to local SHA-256 cache file")
     args = parser.parse_args()
 
@@ -182,7 +225,9 @@ def main():
         print(f"{school}: {status}, {feed['total']} notices")
 
     if args.sync_mirror:
-        sync_mirror(client, Path(args.docs_dir), Path(args.hash_cache), args.publish)
+        docs_dir = Path(args.docs_dir)
+        entries = collect_mirror_from_dir(docs_dir) if os.access(docs_dir, os.R_OK) else collect_mirror_from_http(args.mirror_base)
+        sync_mirror(client, entries, Path(args.hash_cache), args.publish)
 
 
 if __name__ == "__main__":
