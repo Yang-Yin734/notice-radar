@@ -43,13 +43,14 @@ export function renderDashboard(history: History, options: DashboardOptions = {}
     title = '校园通知雷达',
     maxItems = 800,
     generatedAt = new Date().toISOString(),
-    repoUrl = 'https://github.com/Yang-Yin734/notice-radar-site',
+    repoUrl = 'https://github.com/Yang-Yin734/notice-radar',
     dataPath = 'dashboard-data.json',
     apkUrl = 'https://yang-yin734.github.io/notice-radar-site/notice-radar.apk',
     version = '0.0.0',
     versionFile = 'version.json',
     dataUrls = [
-      // 国内访问 github.io 经常不通，所以 CDN 镜像排在前面；全失败就用内置/缓存数据
+      // 国内优先走腾讯云 COS 高速镜像，再按新鲜度与可达性回退到站点 CDN / GitHub Pages
+      'https://campus-radar-pilot-1528389506.cos.ap-guangzhou.myqcloud.com/mirror/dashboard-data.json',
       'https://cdn.jsdelivr.net/gh/Yang-Yin734/notice-radar@main/docs/dashboard-data.json',
       'https://cdn.statically.io/gh/Yang-Yin734/notice-radar@main/docs/dashboard-data.json',
       'https://raw.githack.com/Yang-Yin734/notice-radar/main/docs/dashboard-data.json',
@@ -85,6 +86,7 @@ export function renderDashboard(history: History, options: DashboardOptions = {}
 <meta name="apple-mobile-web-app-title" content="${escapeHtml(title)}">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <link rel="manifest" href="manifest.webmanifest">
+<link rel="alternate" type="application/rss+xml" title="${escapeHtml(title)} RSS" href="feed.xml">
 <link rel="icon" href="favicon.ico" sizes="any">
 <link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
 <link rel="icon" type="image/png" sizes="192x192" href="icon-192.png">
@@ -193,8 +195,10 @@ export function renderDashboard(history: History, options: DashboardOptions = {}
   /* 截止日期角标：7 天内转强调色，过期的灰掉（只留 7 天缓冲，再久就不显示了） */
   .due { margin-left:auto; font-size:11px; color:var(--muted); white-space:nowrap;
     font-variant-numeric:tabular-nums; }
+  .due-btn { border:0; background:none; padding:0; font:inherit; cursor:pointer; text-decoration:underline; text-underline-offset:2px; }
   .due.urgent { color:var(--accent); font-weight:600; }
   .due.over { opacity:.6; }
+  .tag-watch { --c:var(--accent); font-weight:600; }
   .item > details { grid-column:1/-1; }
   .star { grid-column:2; grid-row:1 / span 2; min-height:44px; align-self:center; border:none; background:transparent;
     color:var(--muted); cursor:pointer; display:grid; place-items:center; }
@@ -241,6 +245,10 @@ export function renderDashboard(history: History, options: DashboardOptions = {}
   .hint { font-size:13px; color:var(--muted); line-height:1.75; margin:8px 0 0; }
   .hint a { color:var(--accent); }
   .btn.ghost { background:transparent; border:1px solid var(--line); color:var(--ink); }
+  .kw-fields { display:grid; gap:10px; margin-bottom:10px; }
+  .kw-fields label { display:grid; gap:4px; font-size:12px; color:var(--muted); }
+  .kw-fields input { width:100%; padding:9px 11px; border:1px solid var(--line); border-radius:10px;
+    font-size:13px; background:var(--bg); color:var(--ink); }
   .setup { margin-top:12px; }
   .setup summary { font-size:13px; color:var(--accent); cursor:pointer; }
   .setup input { flex:1; min-width:150px; padding:9px 12px; border:1px solid var(--line); border-radius:10px;
@@ -395,10 +403,27 @@ export function renderDashboard(history: History, options: DashboardOptions = {}
     </div>
 
     <div class="card">
+      <h3>关键词过滤</h3>
+      <div class="kw-fields">
+        <label>关注词（逗号分隔，高亮显示）<input id="kw-watch" type="text" placeholder="如：推免，四六级，奖学金"></label>
+        <label>静音词（逗号分隔，列表中隐藏）<input id="kw-mute" type="text" placeholder="如：招标，采购"></label>
+      </div>
+      <div class="row">
+        <button class="btn" id="kw-save" type="button">保存关键词</button>
+      </div>
+    </div>
+
+    <div class="card">
       <h3>本机数据</h3>
       <div class="row">
         <button class="btn ghost" id="clear-read">清除已读标记</button>
         <button class="btn ghost" id="clear-fav">清除收藏</button>
+      </div>
+      <div class="row" style="margin-top:10px">
+        <button class="btn ghost" id="copy-rss" type="button">复制 RSS</button>
+        <button class="btn ghost" id="export-profile" type="button">导出配置</button>
+        <button class="btn ghost" id="import-profile" type="button">导入配置</button>
+        <input id="import-file" type="file" accept=".json,application/json" hidden>
       </div>
     </div>
 
@@ -406,6 +431,7 @@ export function renderDashboard(history: History, options: DashboardOptions = {}
       <h3>关于</h3>
       <p>数据来自高校官网公开页面。通知可能有延迟或遗漏，请以官网原文为准。</p>
       <p>收藏和已读记录仅保存在本机。</p>
+      <p><a href="${escapeHtml(repoUrl)}" target="_blank" rel="noreferrer">开源仓库</a> · <a href="${escapeHtml(repoUrl)}/issues" target="_blank" rel="noreferrer">反馈问题</a></p>
       <p id="meta-line"></p>
     </div>
   </section>
@@ -428,12 +454,15 @@ export function renderDashboard(history: History, options: DashboardOptions = {}
   // 选校功能：记住"选了哪所学校、勾了哪些学院"（都只在本机）
   var KEY_SCHOOL = 'notice-radar:school', KEY_UNITS = 'notice-radar:units';
   var KEY_ORDER = 'notice-radar:order';
+  var KEY_WATCH = 'notice-radar:watch', KEY_MUTE = 'notice-radar:mute';
   var state = {
     items: BOOT.items.slice(), view: 'list', filter: 'all', source: 'all', query: '',
     read: new Set(lsRead(KEY_READ)), fav: new Set(lsRead(KEY_FAV)),
     // school=null 表示"没主动选过"→ 继续显示内置/默认学校的数据（老用户不受影响）
     school: lsRead(KEY_SCHOOL)[0] || null,
     units: lsRead(KEY_UNITS),
+    watch: lsRead(KEY_WATCH),
+    mute: lsRead(KEY_MUTE),
     // 列表顺序：date = 按发布日分组（默认）；due = 只看临近截止的，按剩余天数升序
     order: (function () { try { return localStorage.getItem(KEY_ORDER) === 'due' ? 'due' : 'date'; } catch (e) { return 'date'; } })(),
     pendingSchool: null
@@ -460,7 +489,56 @@ export function renderDashboard(history: History, options: DashboardOptions = {}
     if (d < 0) return d >= -7 ? '<span class="due over">已过期 ' + (-d) + ' 天</span>' : '';
     if (d > 60) return '';
     var text = d === 0 ? '今天截止' : d === 1 ? '明天截止' : '剩 ' + d + ' 天';
-    return '<span class="due' + (d <= 7 ? ' urgent' : '') + '">' + text + '</span>';
+    return '<button type="button" class="due due-btn' + (d <= 7 ? ' urgent' : '') + '" data-ics="' + esc(it.id) + '" title="添加到日历 (.ics)">' + text + '</button>';
+  }
+  function parseKeywords(raw) {
+    var seen = {}, out = [];
+    String(raw || '').split(/[,，;；、\n\r]+/).forEach(function (part) {
+      var s = part.trim(), low = s.toLowerCase();
+      if (s && !seen[low]) { seen[low] = 1; out.push(s); }
+    });
+    return out;
+  }
+  function hitKeywords(it, list) {
+    if (!list || !list.length) return false;
+    var hay = (it.title + ' ' + (it.tag || '') + ' ' + it.sourceName).toLowerCase();
+    return list.some(function (k) { return hay.indexOf(String(k).toLowerCase()) >= 0; });
+  }
+  function downloadIcs(it) {
+    if (!it || !it.deadline) return;
+    var ymd = String(it.deadline).slice(0, 10).split('-').join('');
+    if (ymd.length !== 8) return;
+    var dt = new Date(Date.parse(String(it.deadline).slice(0, 10) + 'T00:00:00Z') + DAY);
+    var nextYmd = dt.toISOString().slice(0, 10).split('-').join('');
+    var uid = String(it.id || Date.now()).replace(/[^A-Za-z0-9_-]/g, '') + '@notice-radar';
+    var escIcs = function (s) { return String(s || '').split('\\').join('\\\\').split(';').join('\\;').split(',').join('\\,').split('\n').join('\\n'); };
+    var ics = [
+      'BEGIN:VCALENDAR',
+      'VERSION:2.0',
+      'PRODID:-//notice-radar//DDL Calendar//ZH',
+      'BEGIN:VEVENT',
+      'UID:' + uid,
+      'DTSTART;VALUE=DATE:' + ymd,
+      'DTEND;VALUE=DATE:' + nextYmd,
+      'SUMMARY:' + escIcs('【截止】' + it.title),
+      'DESCRIPTION:' + escIcs('来源：' + it.sourceName + '\n原文：' + it.url),
+      'URL:' + it.url,
+      'BEGIN:VALARM',
+      'TRIGGER:-P1D',
+      'ACTION:DISPLAY',
+      'DESCRIPTION:校园通知明天截止',
+      'END:VALARM',
+      'END:VEVENT',
+      'END:VCALENDAR'
+    ].join('\r\n');
+    var blob = new Blob([ics], { type: 'text/calendar;charset=utf-8' });
+    var a = document.createElement('a');
+    a.href = URL.createObjectURL(blob);
+    a.download = 'notice-' + ymd + '.ics';
+    document.body.appendChild(a);
+    a.click();
+    setTimeout(function () { URL.revokeObjectURL(a.href); a.remove(); }, 500);
+    toast('已导出日历事件 (.ics)');
   }
   // 内联 SVG 替代 ★☆☀☾：字形图标在不同平台字体下胖瘦不一，矢量图在任何系统都一样
   var ICON = {
@@ -494,6 +572,7 @@ export function renderDashboard(history: History, options: DashboardOptions = {}
     var q = state.query.trim().toLowerCase();
     var out = state.items.filter(function (it) {
       if (state.filter === 'fav' && !state.fav.has(it.id)) return false;
+      if (state.filter !== 'fav' && hitKeywords(it, state.mute)) return false;
       if (state.source !== 'all' && it.sourceId !== state.source) return false;
       // 主动选过学校之后：
       //   勾了学院 → 只看勾选的；一个都没勾 → 什么都不显示（列表会提示"请选择你关心的学院"）
@@ -581,9 +660,11 @@ export function renderDashboard(history: History, options: DashboardOptions = {}
       html += '<section class="group"><h2>' + esc(day) + '</h2><div class="list">';
       list.forEach(function (it) {
         var isRead = state.read.has(it.id), isFav = state.fav.has(it.id);
+        var watched = hitKeywords(it, state.watch);
         html += '<article class="item ' + (isRead ? 'read' : 'unread') + '">' +
           '<div class="meta"><span class="from">' + esc(it.sourceName) + '</span>' + dueBadge(it) + '</div>' +
           '<a class="title" href="' + esc(it.url) + '" target="_blank" rel="noreferrer" data-open="' + esc(it.id) + '">' +
+            (watched ? '<span class="tag tag-watch">关注</span>' : '') +
             (it.tag ? '<span class="tag" style="--c:' + tagColor(it.tag) + '">' + esc(it.tag) + '</span>' : '') + esc(it.title) + '</a>' +
           (it.url === 'https://www5.zzu.edu.cn/jwc/info/1125/5413.htm' ?
             '<details class="card"><summary>办事卡 · 已人工核对 · 2026-10-20 郑大微专业报名案例（已结束）</summary>' +
@@ -756,6 +837,13 @@ export function renderDashboard(history: History, options: DashboardOptions = {}
       state.read.add(oid);
       lsWrite(KEY_READ, Array.from(state.read));
       renderChrome();
+      return;
+    }
+    var icsBtn = e.target.closest('[data-ics]');
+    if (icsBtn) {
+      var targetId = icsBtn.dataset.ics;
+      var found = state.items.filter(function (x) { return x.id === targetId; })[0];
+      if (found) downloadIcs(found);
     }
   });
   document.getElementById('tabbar').addEventListener('click', function (e) {
@@ -944,7 +1032,7 @@ export function renderDashboard(history: History, options: DashboardOptions = {}
     if (!el) return;
     el.hidden = false;
     if (s.status === 'trial') { note(s.name + '正在试运行，暂未开放订阅。'); return; }
-    var url = 'https://github.com/Yang-Yin734/notice-radar-site/issues/new?template=adapter-request.yml' +
+    var url = 'https://github.com/Yang-Yin734/notice-radar/issues/new?template=adapter-request.yml' +
       '&title=' + encodeURIComponent('[adapter] ' + s.name) + '&school=' + encodeURIComponent(s.name);
     el.innerHTML =
       esc(s.name + '待接入。') +
@@ -1061,6 +1149,7 @@ export function renderDashboard(history: History, options: DashboardOptions = {}
   // ---------- 数据刷新：内置/缓存永远可用，网络按镜像顺序尝试 ----------
   var KEY_DATA_CACHE = 'notice-radar:data-cache';
   function labelOf(url) {
+    if (url.indexOf('myqcloud.com') >= 0) return '国内镜像';
     if (url.indexOf('jsdelivr') >= 0) return 'jsDelivr 镜像';
     if (url.indexOf('statically') >= 0) return 'Statically 镜像';
     if (url.indexOf('githack') >= 0) return 'githack 镜像';
@@ -1226,7 +1315,9 @@ export function renderDashboard(history: History, options: DashboardOptions = {}
     // APK 内的 version.json 就是随包那份（永远等于自己），所以必须按镜像顺序去网上找：
     // 本地/同源 → CDN 镜像 → GitHub Pages
     var urls = [BOOT.versionFile].concat(
-      (BOOT.dataUrls || []).map(function (u) {
+      (BOOT.dataUrls || []).filter(function (u) {
+        return u.indexOf('myqcloud.com') < 0;
+      }).map(function (u) {
         // 用 indexOf 而不是正则：这段 JS 是模板字符串的一部分，正则里的反斜杠会被吃掉
         var cut = u.indexOf('dashboard-data.json');
         return cut >= 0 ? u.slice(0, cut) + 'version.json' : u;
@@ -1261,6 +1352,105 @@ export function renderDashboard(history: History, options: DashboardOptions = {}
   document.getElementById('check-update').addEventListener('click', function () { checkVersion(true); });
 
   // ---------- 本机数据 ----------
+  var kwWatchEl = document.getElementById('kw-watch');
+  var kwMuteEl = document.getElementById('kw-mute');
+  if (kwWatchEl) kwWatchEl.value = state.watch.join('，');
+  if (kwMuteEl) kwMuteEl.value = state.mute.join('，');
+  var kwSaveBtn = document.getElementById('kw-save');
+  if (kwSaveBtn) {
+    kwSaveBtn.addEventListener('click', function () {
+      state.watch = parseKeywords(kwWatchEl ? kwWatchEl.value : '');
+      state.mute = parseKeywords(kwMuteEl ? kwMuteEl.value : '');
+      lsWrite(KEY_WATCH, state.watch);
+      lsWrite(KEY_MUTE, state.mute);
+      if (kwWatchEl) kwWatchEl.value = state.watch.join('，');
+      if (kwMuteEl) kwMuteEl.value = state.mute.join('，');
+      renderList();
+      toast('关键词规则已保存');
+    });
+  }
+  var copyRssBtn = document.getElementById('copy-rss');
+  if (copyRssBtn) {
+    copyRssBtn.addEventListener('click', function () {
+      var rssUrl = 'https://yang-yin734.github.io/notice-radar-site/' + (state.school ? 'feeds/' + encodeURIComponent(state.school) + '.xml' : 'feed.xml');
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(rssUrl).then(function () {
+          toast('已复制 RSS 订阅链接');
+        }).catch(function () {
+          prompt('复制 RSS 订阅链接：', rssUrl);
+        });
+      } else {
+        prompt('复制 RSS 订阅链接：', rssUrl);
+      }
+    });
+  }
+  var exportBtn = document.getElementById('export-profile');
+  if (exportBtn) {
+    exportBtn.addEventListener('click', function () {
+      var mode = lsRead(KEY_THEME)[0];
+      var payload = JSON.stringify({
+        app: 'notice-radar',
+        version: 1,
+        schoolId: state.school || '',
+        schoolFile: state.school ? state.school + '.json' : '',
+        units: state.units,
+        watchKeywords: state.watch,
+        muteKeywords: state.mute,
+        fav: Array.from(state.fav),
+        theme: mode === 'dark' || mode === 'light' ? mode : 'system'
+      }, null, 2);
+      var blob = new Blob([payload], { type: 'application/json;charset=utf-8' });
+      var a = document.createElement('a');
+      a.href = URL.createObjectURL(blob);
+      a.download = 'notice-radar-profile.json';
+      document.body.appendChild(a);
+      a.click();
+      setTimeout(function () { URL.revokeObjectURL(a.href); a.remove(); }, 500);
+      toast('已导出配置文件');
+    });
+  }
+  var importBtn = document.getElementById('import-profile');
+  var importFile = document.getElementById('import-file');
+  if (importBtn && importFile) {
+    importBtn.addEventListener('click', function () { importFile.click(); });
+    importFile.addEventListener('change', function () {
+      var file = importFile.files && importFile.files[0];
+      if (!file) return;
+      var reader = new FileReader();
+      reader.onload = function () {
+        try {
+          var obj = JSON.parse(String(reader.result || ''));
+          if (!obj || obj.app !== 'notice-radar') throw new Error('无效配置文件');
+          state.school = obj.schoolId || null;
+          state.units = Array.isArray(obj.units) ? obj.units.filter(Boolean) : [];
+          state.watch = Array.isArray(obj.watchKeywords) ? obj.watchKeywords.filter(Boolean) : [];
+          state.mute = Array.isArray(obj.muteKeywords) ? obj.muteKeywords.filter(Boolean) : [];
+          state.fav = new Set(Array.isArray(obj.fav) ? obj.fav.filter(Boolean) : []);
+          lsWrite(KEY_SCHOOL, state.school ? [state.school] : []);
+          lsWrite(KEY_UNITS, state.units);
+          lsWrite(KEY_WATCH, state.watch);
+          lsWrite(KEY_MUTE, state.mute);
+          lsWrite(KEY_FAV, Array.from(state.fav));
+          if (kwWatchEl) kwWatchEl.value = state.watch.join('，');
+          if (kwMuteEl) kwMuteEl.value = state.mute.join('，');
+          if (obj.theme === 'dark' || obj.theme === 'light') {
+            lsWrite(KEY_THEME, [obj.theme]);
+            paintTheme(obj.theme, obj.theme === 'dark');
+          } else {
+            lsWrite(KEY_THEME, []);
+            paintTheme(null, systemDark());
+          }
+          if (state.school) ensureIndex().then(function () { return applySchool(state.school); });
+          else { renderAll(); renderSchoolState(); }
+          toast('已导入配置');
+        } catch (err) {
+          toast('配置文件格式无效');
+        }
+        importFile.value = '';
+      };
+      reader.readAsText(file, 'utf-8');
+    });
+  }
   document.getElementById('clear-read').addEventListener('click', function () {
     state.read = new Set();
     lsWrite(KEY_READ, []);

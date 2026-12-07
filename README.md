@@ -13,7 +13,7 @@
 [![version](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fyang-yin734.github.io%2Fnotice-radar-site%2Fversion.json&query=%24.version&label=version&color=B23A2E)](CHANGELOG.md)
 [![网页版](https://img.shields.io/badge/%E7%BD%91%E9%A1%B5%E7%89%88-%E6%89%93%E5%BC%80-B23A2E.svg)](https://yang-yin734.github.io/notice-radar-site/)
 
-> 源码仓库自 2026-11-03 起为私有（构建日志不再对外）。网页版、通知数据与 APK 都在公开的产物仓库
+> 源码仓库现已**公开开源**。网页版、通知数据与 Android APK 同时自动发布到公开分发仓库
 > [notice-radar-site](https://github.com/Yang-Yin734/notice-radar-site)，下面所有下载与在线阅读入口都指向它。
 
 ### 📲 [**下载 Android 安装包（APK）**](https://yang-yin734.github.io/notice-radar-site/notice-radar.apk)
@@ -54,7 +54,11 @@
 
 | 能力 | 怎么用 |
 |---|---|
-| **多校抓取** | `config/schools/<学校>.yaml` 一份预设一个学校；全国目录里 **19 所已接入**（见 [docs/schools.md](docs/schools.md)）、3167 所可查 |
+| **多校抓取** | `config/schools/<学校>.yaml` 一份预设一个学校；全国目录里 **55 所已接入**（持续增长，见 [docs/schools.md](docs/schools.md)）、3167 所可查 |
+| **国内 COS 高速镜像** | 广州轻量云抓取后自动同步静态数据到国内腾讯云 COS，网页版与 App 国内优先直连秒开 |
+| **DDL 日历与临期提醒** | 办事型通知支持一键加入手机系统日历 / 导出 `.ics`，App 后台在截止前 3 天 / 1 天 / 当天本地提醒 |
+| **个人关键词过滤** | 支持配置本地关注词高亮提醒与静音词屏蔽，零账号配置支持 JSON 导入导出 |
+| **静态 RSS 与桌面小组件** | 为每所已接入学校生成独立 `feeds/<id>.xml`（RSS 2.0）；Android 原生支持近期截止通知桌面小组件 |
 | **通用适配器 + 选择器覆盖** | 大部分站点只写 `item`/`title`/`date` 三个选择器；博达、瑞数站、日期在链接里（`dateFromLink`）都有现成写法 |
 | **浏览器渲染兜底** | 部署机器人挑战的学院站用 `requiresBrowser: true`，云端 `xvfb` + 真窗口每天跑一次 |
 | **三层降噪** | 源级关键词白/黑名单 → 事件级去重 → 用户画像过滤；同一件事的多次转发只留一条 |
@@ -99,14 +103,13 @@
 
 需要 Node ≥ 22.18（利用 Node 原生的 TypeScript 支持，仓库里跑无需编译步骤）。
 
-**只想试试看**（不碰源码）：直接装 APK 或用网页版 —— 见页面顶部两个入口，那是公开的。
+**只想试试看**（不碰源码）：直接装 APK 或用网页版 —— 见页面顶部两个入口。
 
-仓库自 2026-11-03 起为私有：下面的 `git clone` 与 `npm i -g github:` 需要你自己的 GitHub 凭据
-（`gh auth login` 或 PAT）才有权限。没被授权的话，能拿到的只有产物仓库
-[notice-radar-site](https://github.com/Yang-Yin734/notice-radar-site) 里的网页、数据与 APK。
+仓库已开源公开：可直接 `git clone` 本地运行或按指南接入新学校，网页、数据与 APK 也同步发布在
+[notice-radar-site](https://github.com/Yang-Yin734/notice-radar-site)。
 
 ```bash
-# 从仓库跑（CLI 目前只从这里拿 —— 还没发布到 npm registry）
+# 从仓库跑
 git clone https://github.com/Yang-Yin734/notice-radar.git
 cd notice-radar && npm install && npm link
 
@@ -128,10 +131,10 @@ notice-radar stats      # 归档频次统计（来源/标签/周/星期分布）
 > - `npm i -g github:Yang-Yin734/notice-radar`（从 git 直装）在 **Windows 上不可靠**——npm 的
 >   git 依赖准备阶段会因 `EPERM` 清理失败导致构建缺 typescript，已实测；Linux/macOS 上没有这个问题。
 
-**要改配置、加自己学校**（推荐 clone，需要仓库权限）：
+**要改配置、加自己学校**（推荐 clone）：
 
 ```bash
-git clone https://github.com/Yang-Yin734/notice-radar.git   # 私有仓库，需凭据
+git clone https://github.com/Yang-Yin734/notice-radar.git
 cd notice-radar
 npm install
 
@@ -283,7 +286,7 @@ radr rate --min=0.8                # 低于 80% 就以退出码 1 结束（给 C
 | 电子科技大学 | 数学科学学院·学生工作 | `html-list` + 浏览器 | ✅ 云端每天 08:00 一轮 |
 
 想加自己学校？看 **[docs/add-your-school.md](docs/add-your-school.md)** —— 大多数站点只要写一段 YAML。
-**全部 19 所已接入学校的栏目数、通知数、最新一条日期**见 [docs/schools.md](docs/schools.md)（每轮抓取自动重建，不会过期）。
+**全部 55 所已接入学校的栏目数、通知数、最新一条日期**见 [docs/schools.md](docs/schools.md)（每轮抓取自动重建，不会过期）。
 
 > **新接入的学校默认「只抓不推」**：预设里写一行 `collectOnly: true`，条目就只进归档、仪表盘与按校数据
 > （网页版/应用的选校里能看到这所学校及其通知），但不推送、不进日报、抓失败也不告警；
@@ -437,7 +440,7 @@ s deploy                                    # 阿里云函数计算（需 @serve
 注册计划任务（每天 09:00）：
 
 ```powershell
-$repo = 'D:\Y\Documents\ds\notice-radar'
+$repo = 'D:\path\to\notice-radar'
 $action = New-ScheduledTaskAction -Execute 'powershell.exe' `
   -Argument ('-NoProfile -ExecutionPolicy Bypass -File "{0}"' -f (Join-Path $repo 'tools\run-daily.ps1')) `
   -WorkingDirectory $repo
@@ -459,7 +462,7 @@ Register-ScheduledTask -TaskName 'notice-radar-daily' -Action $action -Trigger $
 
 ```powershell
 Get-ScheduledTaskInfo -TaskName 'notice-radar-daily' | Select NextRunTime, LastTaskResult
-Get-Content 'D:\Y\Documents\ds\notice-radar\logs\daily.log' -Tail 30 -Encoding UTF8
+Get-Content 'D:\path\to\notice-radar\logs\daily.log' -Tail 30 -Encoding UTF8
 Unregister-ScheduledTask -TaskName 'notice-radar-daily' -Confirm:$false   # 不想要了就删
 ```
 

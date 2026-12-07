@@ -7,8 +7,7 @@ Config-driven · serverless (GitHub Actions) · no login · add your school in 5
 [![license](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 [![web](https://img.shields.io/badge/web-open-B23A2E.svg)](https://yang-yin734.github.io/notice-radar-site/)
 
-> The source repository has been private since 2026-11-03. Build logs and source are not public;
-> the web app, data and APK live in the public artifact repo [notice-radar-site](https://github.com/Yang-Yin734/notice-radar-site).
+> This repository is **public**. The web app, per-school snapshots, and Android APK are also mirrored to the public distribution repo [notice-radar-site](https://github.com/Yang-Yin734/notice-radar-site).
 
 ## Why
 

@@ -1,0 +1,114 @@
+name: school-probe
+
+# 收到 [adapter request] 新 Issue 或手动触发时，自动探测公开高校站点并返回 YAML 接入草案。
+# 安全边界：仅允许 http(s)://*.edu.cn 公开高校域名，禁止内网地址与非教育域名防 SSRF。
+on:
+  issues:
+    types: [opened]
+  workflow_dispatch:
+    inputs:
+      url:
+        description: '高校通知栏或官网首页 URL（必须是公开的 *.edu.cn 地址）'
+        required: true
+      school:
+        description: '学校名称或英文简写 id'
+        required: false
+        default: 'school'
+
+permissions:
+  contents: read
+  issues: write
+
+jobs:
+  probe:
+    if: github.event_name == 'workflow_dispatch' || contains(github.event.issue.labels.*.name, 'adapter request')
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+          cache: npm
+
+      - run: npm ci --ignore-scripts
+
+      - name: 提取并严格校验高校站点 URL
+        id: parse
+        env:
+          EVENT_NAME: ${{ github.event_name }}
+          ISSUE_BODY: ${{ github.event.issue.body }}
+          INPUT_URL: ${{ github.event.inputs.url }}
+          INPUT_SCHOOL: ${{ github.event.inputs.school }}
+        run: |
+          node -e '
+            const fs = require("node:fs");
+            const out = process.env.GITHUB_OUTPUT;
+            let rawUrl = (process.env.INPUT_URL || "").trim();
+            let school = (process.env.INPUT_SCHOOL || "").trim() || "school";
+            if (!rawUrl && process.env.EVENT_NAME === "issues") {
+              const body = process.env.ISSUE_BODY || "";
+              const m = body.match(/https?:\/\/[^\s<>"`)]+/i);
+              if (m) rawUrl = m[0];
+              const sm = body.match(/###\s*学校\s*\n+([^\n#]+)/);
+              if (sm) school = sm[1].trim().slice(0, 32);
+            }
+            let safeUrl = "";
+            let reason = "";
+            try {
+              const u = new URL(rawUrl);
+              const host = u.hostname.toLowerCase();
+              if (!["http:", "https:"].includes(u.protocol)) throw new Error("仅支持 http/https");
+              if (!/^[a-z0-9.-]+\.edu\.cn$/i.test(host) || host.startsWith(".")) {
+                throw new Error("为防 SSRF，自动探测仅支持 *.edu.cn 公网高校域名");
+              }
+              if (u.username || u.password) throw new Error("禁止携带凭据");
+              safeUrl = u.toString();
+            } catch (e) {
+              reason = e.message || "未检测到合法的 *.edu.cn 链接";
+            }
+            const safeId = school.replace(/[^a-zA-Z0-9_-]/g, "").toLowerCase() || "school";
+            fs.appendFileSync(out, `url=${safeUrl}\n`);
+            fs.appendFileSync(out, `school=${safeId}\n`);
+            fs.appendFileSync(out, `reason=${reason.replace(/\r?\n/g, " ")}\n`);
+          '
+
+      - name: 运行自动选择器探测
+        id: run_probe
+        if: steps.parse.outputs.url != ''
+        run: |
+          set +e
+          timeout 45s node tools/probe-school.mjs "${{ steps.parse.outputs.url }}" "${{ steps.parse.outputs.school }}" --max=4 > probe.out 2>&1
+          rc=$?
+          echo "rc=$rc" >> "$GITHUB_OUTPUT"
+          cat probe.out
+
+      - name: 评论到 Issue 或写入运行摘要
+        if: always()
+        env:
+          GH_TOKEN: ${{ github.token }}
+          EVENT_NAME: ${{ github.event_name }}
+          ISSUE_NUMBER: ${{ github.event.issue.number }}
+          PROBE_URL: ${{ steps.parse.outputs.url }}
+          REASON: ${{ steps.parse.outputs.reason }}
+        run: |
+          node -e '
+            const fs = require("node:fs");
+            const { PROBE_URL, REASON, EVENT_NAME, ISSUE_NUMBER } = process.env;
+            let comment = "## 自动站点探测报告\n\n";
+            if (!PROBE_URL) {
+              comment += `跳过自动探测：${REASON || "未识别到 *.edu.cn 链接"}。请在 Issue 正文附上公开的高校官网列表链接后重试。\n`;
+            } else {
+              const raw = fs.existsSync("probe.out") ? fs.readFileSync("probe.out", "utf8").slice(0, 6000) : "无输出";
+              comment += `探测目标：${PROBE_URL}\n\n\`\`\`text\n${raw.trim()}\n\`\`\`\n\n`;
+              comment += "> 本报告由 GitHub Actions 自动生成，仅作接入 YAML 草案参考；如学校站点境外超时，可在国内环境运行 `node tools/probe-school.mjs` 复核。\n";
+            }
+            fs.writeFileSync("comment.md", comment, "utf8");
+            if (process.env.GITHUB_STEP_SUMMARY) {
+              fs.appendFileSync(process.env.GITHUB_STEP_SUMMARY, comment + "\n");
+            }
+          '
+          if [ "$EVENT_NAME" = "issues" ] && [ -n "$ISSUE_NUMBER" ]; then
+            gh issue comment "$ISSUE_NUMBER" --repo "${{ github.repository }}" --body-file comment.md || true
+          fi

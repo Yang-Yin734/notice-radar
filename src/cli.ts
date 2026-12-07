@@ -14,6 +14,9 @@ import { withDeadlines } from './core/detail.ts';
 import { loadState, markSeen, saveState, splitNew, dedupeAcrossSources } from './core/dedupe.ts';
 import { appendHistory, countBySource, loadHistory, loadScopedHistory, renderStats, saveHistory, summarize } from './core/history.ts';
 import { dropLegacyKeys, loadRuns, ratesForSchool, recordRun, saveRuns, scopedKey, summarizeRuns } from './core/runs.ts';
+import { renderRssFeed } from './core/feed.ts';
+import { auditSources, renderAuditMarkdown } from './core/source-audit.ts';
+import type { ConfiguredSourceInput } from './core/source-audit.ts';
 import { renderDashboard } from './dashboard.ts';
 import { rateOfRows, renderDoctor, renderJson, renderMarkdown, renderRateReport, summarizeRate } from './core/report.ts';
 import type { SchoolRate } from './core/report.ts';
@@ -1020,6 +1023,21 @@ function cmdDashboard(flags: Flags): number {
   console.log(`▸ 仪表盘已生成：${outFile}（归档 ${history.items.length} 条）`);
   console.log(`▸ 原始数据：${dataFile}`);
 
+  const feedFile = path.join(path.dirname(outFile), 'feed.xml');
+  const feedXml = renderRssFeed(
+    {
+      title: '校园通知雷达 · 全站归档',
+      link: 'https://yang-yin734.github.io/notice-radar-site/',
+      feedUrl: 'https://yang-yin734.github.io/notice-radar-site/feed.xml',
+      description: '高校官网公开通知自动归档订阅源（RSS 2.0）',
+      generatedAt,
+    },
+    history.items,
+    100,
+  );
+  fs.writeFileSync(feedFile, feedXml, 'utf8');
+  console.log(`▸ 全站 RSS：${feedFile}`);
+
   // 版本清单：应用靠它判断"线上是不是有比我更新的版本"，从而在应用内提示升级
   const versionFile = path.join(path.dirname(outFile), 'version.json');
   fs.writeFileSync(
@@ -1180,6 +1198,7 @@ function usage(): void {
                                                        每日日报：把一天的新通知合成一条消息（默认只预览）
                                                        --all = 推送**全部归档**（验证推送链路用，不截断）
   radr schools   [--json=文件]                         列出已知学校预设与维护者（适配器市场）
+  radr audit     [--json]                              巡检全部学校数据源健康度（healthy / flaky / broken / stale）
   radr health    [--config=路径] [--json=文件] [--notify]  抓取健康检查：哪些源长期没动静（只读归档，不联网）
   radr tiers     [--days=14] [--json=文件]             查看关键词分档：哪些会立刻推、哪些进日报
   radr fetch    <url> [--out=文件] [--expect=关键字]    用真浏览器渲染页面并导出 DOM（摸 WAF 站点的结构用）
@@ -1192,6 +1211,35 @@ function usage(): void {
 默认配置：${DEFAULT_CONFIG}
 默认状态：${DEFAULT_STATE}（只记"见过哪些通知"，不含正文与个人信息）
 推送凭据：从环境变量或项目根目录的 .env 读（如 SMTP_URL、NOTICE_RADAR_WEBHOOK），永不落盘。`);
+}
+
+function cmdAudit(flags: Flags): number {
+  const dir = path.join(PKG_ROOT, 'config', 'schools');
+  const configs = loadSchoolConfigs(fs.existsSync('config/schools') ? path.join('config', 'schools') : dir);
+  const configured: ConfiguredSourceInput[] = [];
+  for (const cfg of configs) {
+    for (const s of cfg.sources) {
+      if (!s.enabled) continue;
+      configured.push({
+        schoolId: cfg.school,
+        schoolName: cfg.name,
+        sourceId: s.id,
+        sourceName: s.name,
+        url: s.url,
+        requiresBrowser: s.requiresBrowser,
+      });
+    }
+  }
+  const runs = loadRuns(path.join(path.dirname(flags.state), 'runs.json'));
+  const report = auditSources(configured, runs);
+  if (flags.json) {
+    fs.mkdirSync(path.dirname(flags.json), { recursive: true });
+    fs.writeFileSync(flags.json, `${JSON.stringify(report, null, 2)}\n`, 'utf8');
+    console.log(`▸ 巡检报告已写入：${flags.json}`);
+  } else {
+    console.log(renderAuditMarkdown(report));
+  }
+  return 0;
 }
 
 const [, , command = 'run', ...rest] = process.argv;
@@ -1208,6 +1256,7 @@ try {
   else if (command === 'stats') code = cmdStats(flags);
   else if (command === 'digest') code = await cmdDigest(flags);
   else if (command === 'schools') code = cmdSchools(flags);
+  else if (command === 'audit') code = cmdAudit(flags);
   else if (command === 'health') code = await cmdHealth(flags);
   else if (command === 'tiers') code = cmdTiers(flags);
   else if (command === 'fetch') code = await cmdFetch(flags, rest.find((a) => /^https?:\/\//.test(a)) ?? '');

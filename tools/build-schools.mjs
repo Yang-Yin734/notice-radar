@@ -24,10 +24,12 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { parse as parseYaml } from 'yaml';
+import { renderRssFeed } from '../src/core/feed.ts';
 
 const repo = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const dataFile = path.join(repo, 'docs', 'dashboard-data.json');
 const outDir = path.join(repo, 'docs', 'data', 'schools');
+const feedsDir = path.join(repo, 'docs', 'feeds');
 const directoryFile = path.join(repo, 'config', 'schools', 'directory.tsv');
 const curatedFile = path.join(repo, 'config', 'schools', 'curated.json');
 const tagsFile = path.join(repo, 'config', 'schools', 'tags.json');
@@ -211,6 +213,7 @@ function build() {
   const runsFile = path.join(repo, 'data', 'runs.json');
   const checks = fs.existsSync(runsFile) ? JSON.parse(fs.readFileSync(runsFile, 'utf8')).checks ?? {} : {};
   fs.mkdirSync(outDir, { recursive: true });
+  fs.mkdirSync(feedsDir, { recursive: true });
 
   // ---- 已接入的学校：按 school 分组，再按学院/栏目分组 ----
   const bySchool = new Map();
@@ -283,6 +286,19 @@ function build() {
     );
     written.push({ id, name: schoolName, file, total: items.length, units: units.length });
 
+    const rssXml = renderRssFeed(
+      {
+        title: `${schoolName} · 校园通知雷达`,
+        link: 'https://yang-yin734.github.io/notice-radar-site/',
+        feedUrl: `https://yang-yin734.github.io/notice-radar-site/feeds/${id}.xml`,
+        description: `${schoolName}公开通知自动归档订阅源（RSS 2.0）`,
+        generatedAt: data.generatedAt,
+      },
+      items,
+      80,
+    );
+    fs.writeFileSync(path.join(feedsDir, `${id}.xml`), rssXml, 'utf8');
+
     // 最新一条的日期：给人看的清单里要有"这所学校还在动"的证据
     const latest = items.reduce((m, it) => (it.date && it.date > m ? it.date : m), '');
 
@@ -352,6 +368,17 @@ function build() {
   // ---- 给人看的接入清单（README / 网页都能引它，省得手写表格总会过期） ----
   const mdFile = path.join(repo, 'docs', 'schools.md');
   const sorted = [...activeEntries].sort((a, b) => b.total - a.total || a.name.localeCompare(b.name, 'zh'));
+  const feedsIndex = sorted.map((s) => ({
+    id: s.id,
+    name: s.name,
+    total: s.total,
+    feed: `feeds/${s.id}.xml`,
+  }));
+  fs.writeFileSync(
+    path.join(feedsDir, 'index.json'),
+    `${JSON.stringify({ total: feedsIndex.length, feeds: feedsIndex }, null, 2)}\n`,
+    'utf8',
+  );
   const rows = sorted.map((s) => {
     // 城市名常自带"市"（西安市），跟在省后面变成"陕西省 · 西安市"读着别扭，去掉重复后缀
     const city = s.city && !s.city.includes('·') ? s.city.replace(/市$/, '') : s.city;

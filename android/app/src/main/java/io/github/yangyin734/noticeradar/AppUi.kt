@@ -1,5 +1,7 @@
 package io.github.yangyin734.noticeradar
 
+import android.content.ClipData
+import android.content.ClipboardManager
 import android.content.Intent
 import android.net.Uri
 import androidx.compose.animation.animateContentSize
@@ -137,9 +139,13 @@ fun NoticeRadarApp(store: Store, updateRequests: Int = 0) {
     // 选校：学校 id / 已勾选学院 / 学校目录。全部只在本机记忆（schoolId 为空 = 没主动选过）
     var schoolId by remember { mutableStateOf(store.schoolId) }
     var units by remember { mutableStateOf(store.schoolUnits()) }
+    var watchKeywords by remember { mutableStateOf(store.watchKeywords) }
+    var muteKeywords by remember { mutableStateOf(store.muteKeywords) }
     var schoolIndex by remember { mutableStateOf<List<SchoolInfo>?>(null) }
     var indexLoading by remember { mutableStateOf(false) }
     val schoolName = schoolIndex?.firstOrNull { it.id == schoolId }?.name ?: schoolId
+
+    fun refreshWidgets() = DeadlineWidgetProvider.refreshAll(context)
 
     // 打开：先用内置/缓存（零网络），再静默尝试镜像，同时并行检查新版本。
     // 选过学校的用户，直接恢复**那所学校**的数据 —— 不能因为重启就悄悄变回默认学校。
@@ -178,7 +184,10 @@ fun NoticeRadarApp(store: Store, updateRequests: Int = 0) {
                     store.schoolFile = file
                     val fresh = store.refreshSchool(file)
                     if (fresh != null) {
-                        withContext(Dispatchers.Main) { snapshot = fresh.first }
+                        withContext(Dispatchers.Main) {
+                            snapshot = fresh.first
+                            refreshWidgets()
+                        }
                     }
                 }
             } else {
@@ -189,6 +198,7 @@ fun NoticeRadarApp(store: Store, updateRequests: Int = 0) {
                     if (snap.generatedAt > current) {
                         withContext(Dispatchers.Main) {
                             snapshot = snap
+                            refreshWidgets()
                             toast = "已更新 ${snap.items.size} 条"
                         }
                     }
@@ -229,6 +239,7 @@ fun NoticeRadarApp(store: Store, updateRequests: Int = 0) {
             schoolId = school.id
             snapshot = fresh.first
             sourceFilter = null
+            refreshWidgets()
             toast = "已切换到 ${school.name}"
         }
     }
@@ -318,9 +329,11 @@ fun NoticeRadarApp(store: Store, updateRequests: Int = 0) {
                                     toast = "暂时连不上网络，继续显示本地数据"
                                 } else if (store.schoolId.isNotEmpty() && file.isNotEmpty()) {
                                     snapshot = fresh.first
+                                    refreshWidgets()
                                     toast = "已更新 ${fresh.first.items.size} 条"
                                 } else if (fresh.first.generatedAt > (snapshot?.generatedAt ?: "")) {
                                     snapshot = fresh.first
+                                    refreshWidgets()
                                     toast = "已更新 ${fresh.first.items.size} 条"
                                 } else {
                                     toast = "已是最新"
@@ -357,11 +370,19 @@ fun NoticeRadarApp(store: Store, updateRequests: Int = 0) {
                                     loadSchoolIndex()
                                 },
                                 units = units,
+                                watchKeywords = watchKeywords,
+                                muteKeywords = muteKeywords,
                                 onOpen = { notice ->
                                     read = (read + notice.id).toMutableSet()
                                     store.saveRead(read)
                                     runCatching {
                                         context.startActivity(Intent(Intent.ACTION_VIEW, Uri.parse(notice.url)))
+                                    }
+                                },
+                                onAddCalendar = { notice ->
+                                    val intent = buildCalendarIntent(notice)
+                                    if (intent == null || runCatching { context.startActivity(intent) }.isFailure) {
+                                        toast = "未找到可用的日历应用"
                                     }
                                 },
                                 onToggleFav = { notice ->
@@ -378,14 +399,49 @@ fun NoticeRadarApp(store: Store, updateRequests: Int = 0) {
                             schoolId = schoolId,
                             schoolName = schoolName,
                             units = units,
+                            watchKeywords = watchKeywords,
+                            muteKeywords = muteKeywords,
                             schoolIndex = schoolIndex,
                             indexLoading = indexLoading,
                             onNeedIndex = { loadSchoolIndex() },
                             onUnitsChange = { next ->
                                 units = next
                                 store.saveSchoolUnits(next)
+                                refreshWidgets()
                             },
                             onSwitchSchool = { school -> switchSchool(school) },
+                            onSaveKeywords = { watch, mute ->
+                                watchKeywords = watch
+                                muteKeywords = mute
+                                store.watchKeywords = watch
+                                store.muteKeywords = mute
+                                refreshWidgets()
+                                toast = "关键词规则已保存"
+                            },
+                            onApplyProfile = { profile ->
+                                store.applyProfile(profile)
+                                schoolId = profile.schoolId
+                                units = profile.units
+                                watchKeywords = profile.watchKeywords
+                                muteKeywords = profile.muteKeywords
+                                fav = profile.fav.toMutableSet()
+                                darkOverride = profile.themeOverride
+                                sourceFilter = null
+                                scope.launch {
+                                    if (profile.schoolId.isNotEmpty() && profile.schoolFile.isNotEmpty()) {
+                                        (store.cachedSchool(profile.schoolFile) ?: store.bundledSchool(profile.schoolFile))
+                                            ?.let { snapshot = it }
+                                        withContext(Dispatchers.IO) { store.refreshSchool(profile.schoolFile) }
+                                            ?.let { snapshot = it.first }
+                                    } else {
+                                        (store.cached() ?: store.bundled())?.let { snapshot = it }
+                                        withContext(Dispatchers.IO) { store.refresh() }
+                                            ?.let { snapshot = it.first }
+                                    }
+                                    refreshWidgets()
+                                }
+                                toast = "已导入配置"
+                            },
                             latestRemoteVersion = latestRemoteVersion,
                             versionChecked = versionChecked,
                             onVersionChecked = { remote ->
@@ -407,6 +463,7 @@ fun NoticeRadarApp(store: Store, updateRequests: Int = 0) {
                                     refreshing = false
                                     if (fresh != null) {
                                         snapshot = fresh.first
+                                        refreshWidgets()
                                         toast = "已更新 ${fresh.first.items.size} 条"
                                     } else {
                                         toast = "暂时连不上网络"
@@ -589,7 +646,10 @@ private fun NoticeList(
     schoolName: String,
     onPickSchool: () -> Unit,
     units: Set<String>,
+    watchKeywords: List<String>,
+    muteKeywords: List<String>,
     onOpen: (Notice) -> Unit,
+    onAddCalendar: (Notice) -> Unit,
     onToggleFav: (Notice) -> Unit,
 ) {
     val all = snapshot?.items ?: emptyList()
@@ -621,8 +681,8 @@ private fun NoticeList(
     }
 
     // 过滤规则全在 filterNotices（纯函数，有 JVM 单测钉住"选了学校却没勾学院 = 什么都不显示"）
-    val filtered = remember(all, query, sourceFilter, favOnly, fav, schoolId, units) {
-        filterNotices(all, query, sourceFilter, favOnly, fav, schoolId, units)
+    val filtered = remember(all, query, sourceFilter, favOnly, fav, schoolId, units, muteKeywords) {
+        filterNotices(all, query, sourceFilter, favOnly, fav, schoolId, units, if (favOnly) emptyList() else muteKeywords)
     }
 
     val rows = remember(filtered, dueOrder) {
@@ -749,7 +809,9 @@ private fun NoticeList(
                             notice = row.notice,
                             isRead = row.notice.id in read,
                             isFav = row.notice.id in fav,
+                            isWatched = matchesAnyKeyword(row.notice, watchKeywords),
                             onOpen = { onOpen(row.notice) },
+                            onAddCalendar = { onAddCalendar(row.notice) },
                             onToggleFav = { onToggleFav(row.notice) },
                         )
                     }
@@ -788,7 +850,15 @@ private fun FilterChip(text: String, active: Boolean, onClick: () -> Unit) {
  * 同一条通知的视觉重量从"一个容器"降到"一行字"。
  */
 @Composable
-private fun NoticeRow(notice: Notice, isRead: Boolean, isFav: Boolean, onOpen: () -> Unit, onToggleFav: () -> Unit) {
+private fun NoticeRow(
+    notice: Notice,
+    isRead: Boolean,
+    isFav: Boolean,
+    isWatched: Boolean,
+    onOpen: () -> Unit,
+    onAddCalendar: () -> Unit,
+    onToggleFav: () -> Unit,
+) {
     Column(Modifier.fillMaxWidth()) {
         Row(modifier = Modifier.fillMaxWidth().height(IntrinsicSize.Min)) {
             // 轴区：竖线通高，相邻条目首尾相接 → 整列连起来是一条连续的时间轴
@@ -820,12 +890,23 @@ private fun NoticeRow(notice: Notice, isRead: Boolean, isFav: Boolean, onOpen: (
                     )
                     dueLabel(notice.deadline)?.let { (text, urgent) ->
                         Spacer(Modifier.width(Space.s))
+                        val canCalendar = text != "已过期"
                         Text(
                             text,
                             style = Type.micro,
                             color = if (urgent) AppColors.accent else AppColors.muted,
                             fontWeight = if (urgent) FontWeight.Medium else FontWeight.Normal,
+                            textDecoration = if (canCalendar) TextDecoration.Underline else TextDecoration.None,
                             maxLines = 1,
+                            modifier = if (canCalendar) {
+                                Modifier
+                                    .clip(Shape.tag)
+                                    .clickable { onAddCalendar() }
+                                    .semantics { contentDescription = "$text，加入系统日历" }
+                                    .padding(horizontal = 2.dp)
+                            } else {
+                                Modifier
+                            },
                         )
                     }
                 }
@@ -838,9 +919,12 @@ private fun NoticeRow(notice: Notice, isRead: Boolean, isFav: Boolean, onOpen: (
                     maxLines = 3,
                     overflow = TextOverflow.Ellipsis,
                 )
-                notice.tag?.let { tag ->
+                if (notice.tag != null || isWatched) {
                     Spacer(Modifier.height(7.dp))
-                    TagLabel(tag)
+                    Row(horizontalArrangement = Arrangement.spacedBy(6.dp), verticalAlignment = Alignment.CenterVertically) {
+                        if (isWatched) WatchTag()
+                        notice.tag?.let { tag -> TagLabel(tag) }
+                    }
                 }
             }
             // 收藏用矢量星，不用 ★/☆ 字符：字符星在不同 ROM 里字重和基线都不一样
@@ -899,6 +983,19 @@ private fun dayLabel(date: String): String = try {
     if (day == null) date else java.text.SimpleDateFormat("M 月 d 日 · EEE", java.util.Locale.CHINA).format(day)
 } catch (e: Exception) {
     date
+}
+
+@Composable
+private fun WatchTag() {
+    Text(
+        text = "关注",
+        style = Type.micro.copy(fontWeight = FontWeight.Medium),
+        color = AppColors.accent,
+        maxLines = 1,
+        modifier = Modifier
+            .border(Hairline, AppColors.accent.copy(alpha = 0.6f), Shape.tag)
+            .padding(horizontal = 6.dp, vertical = 2.dp),
+    )
 }
 
 /** 标签只描边不铺底色。改版前是 6 个高饱和色块铺满，一屏 8 张卡就有 8 块彩色。 */
@@ -1482,11 +1579,15 @@ private fun SettingsScreen(
     schoolId: String,
     schoolName: String,
     units: Set<String>,
+    watchKeywords: List<String>,
+    muteKeywords: List<String>,
     schoolIndex: List<SchoolInfo>?,
     indexLoading: Boolean,
     onNeedIndex: () -> Unit,
     onUnitsChange: (Set<String>) -> Unit,
     onSwitchSchool: (SchoolInfo) -> Unit,
+    onSaveKeywords: (List<String>, List<String>) -> Unit,
+    onApplyProfile: (UserProfile) -> Unit,
     latestRemoteVersion: String?,
     versionChecked: Boolean,
     onVersionChecked: (String?) -> Unit,
@@ -1496,10 +1597,25 @@ private fun SettingsScreen(
     onToast: (String) -> Unit,
 ) {
     val scope = rememberCoroutineScope()
+    val context = LocalContext.current
 
     var remoteVersion by remember(latestRemoteVersion) { mutableStateOf(latestRemoteVersion) }
     var manualFailed by remember { mutableStateOf(false) }
     var busy by remember { mutableStateOf(false) }
+    var editingKeywords by remember { mutableStateOf(false) }
+    var watchDraft by remember(watchKeywords) { mutableStateOf(formatKeywords(watchKeywords)) }
+    var muteDraft by remember(muteKeywords) { mutableStateOf(formatKeywords(muteKeywords)) }
+    var importingProfile by remember { mutableStateOf(false) }
+    var profileDraft by remember { mutableStateOf("") }
+    var profileError by remember { mutableStateOf<String?>(null) }
+
+    val canNotify = NoticeNotify.canPost(context)
+    val batteryOk = NoticeNotify.isBatteryOptimizationIgnored(context)
+
+    fun copyText(label: String, text: String) {
+        val mgr = context.getSystemService(ClipboardManager::class.java)
+        mgr?.setPrimaryClip(ClipData.newPlainText(label, text))
+    }
 
     LaunchedEffect(versionChecked) {
         if (!versionChecked && !busy) {
@@ -1529,6 +1645,42 @@ private fun SettingsScreen(
                 onUnitsChange = onUnitsChange,
                 onSwitchSchool = onSwitchSchool,
             )
+        }
+
+        // 按需提醒引导：通知权限和后台电池白名单都已就绪时完全隐藏
+        if (!canNotify || !batteryOk) {
+            item {
+                SettingsSection("后台提醒") {
+                    Row(verticalAlignment = Alignment.CenterVertically) {
+                        if (!canNotify) {
+                            TextLink("开启通知权限") { NoticeNotify.openNotificationSettings(context) }
+                            if (!batteryOk) Spacer(Modifier.width(Space.m))
+                        }
+                        if (!batteryOk) {
+                            TextLink("允许后台运行") { NoticeNotify.openBatteryOptimizationSettings(context) }
+                        }
+                    }
+                }
+            }
+        }
+
+        // 关键词过滤
+        item {
+            SettingsSection("关键词过滤") {
+                val summary = if (watchKeywords.isEmpty() && muteKeywords.isEmpty()) {
+                    "未设置关注词或静音词"
+                } else {
+                    "关注 ${watchKeywords.size} 个 · 静音 ${muteKeywords.size} 个"
+                }
+                Row(verticalAlignment = Alignment.CenterVertically) {
+                    Text(summary, style = Type.body, color = AppColors.ink, modifier = Modifier.weight(1f))
+                    ActionButton("设置") {
+                        watchDraft = formatKeywords(watchKeywords)
+                        muteDraft = formatKeywords(muteKeywords)
+                        editingKeywords = true
+                    }
+                }
+            }
         }
 
         // 应用更新
@@ -1603,6 +1755,24 @@ private fun SettingsScreen(
                     Spacer(Modifier.width(Space.m))
                     TextLink("清除收藏") { onClearFav() }
                 }
+                Spacer(Modifier.height(6.dp))
+                Row(verticalAlignment = Alignment.CenterVertically) {
+                    TextLink("复制 RSS") {
+                        copyText("RSS 订阅链接", store.rssFeedUrl(schoolId))
+                        onToast("已复制 RSS 订阅链接")
+                    }
+                    Spacer(Modifier.width(Space.m))
+                    TextLink("导出配置") {
+                        copyText("校园通知雷达配置", store.exportProfile())
+                        onToast("配置已复制到剪贴板")
+                    }
+                    Spacer(Modifier.width(Space.m))
+                    TextLink("导入配置") {
+                        profileDraft = ""
+                        profileError = null
+                        importingProfile = true
+                    }
+                }
             }
         }
 
@@ -1615,7 +1785,85 @@ private fun SettingsScreen(
                     color = AppColors.muted,
                     lineHeight = 18.sp,
                 )
+                Spacer(Modifier.height(6.dp))
+                Row(verticalAlignment = Alignment.CenterVertically) {
+                    TextLink("开源仓库") { openUrl(context, "https://github.com/$REPO_SLUG") }
+                    Spacer(Modifier.width(Space.m))
+                    TextLink("反馈问题") { openUrl(context, "https://github.com/$REPO_SLUG/issues") }
+                }
             }
         }
+    }
+
+    if (editingKeywords) {
+        AlertDialog(
+            onDismissRequest = { editingKeywords = false },
+            title = { Text("关键词过滤", style = Type.body, fontWeight = FontWeight.SemiBold, color = AppColors.ink) },
+            text = {
+                Column(verticalArrangement = Arrangement.spacedBy(Space.s)) {
+                    OutlinedTextField(
+                        value = watchDraft,
+                        onValueChange = { watchDraft = it },
+                        label = { Text("关注词（逗号分隔，高亮并优先提醒）", style = Type.micro) },
+                        singleLine = false,
+                        maxLines = 3,
+                    )
+                    OutlinedTextField(
+                        value = muteDraft,
+                        onValueChange = { muteDraft = it },
+                        label = { Text("静音词（逗号分隔，从列表与提醒隐藏）", style = Type.micro) },
+                        singleLine = false,
+                        maxLines = 3,
+                    )
+                }
+            },
+            confirmButton = {
+                TextButton(onClick = {
+                    editingKeywords = false
+                    onSaveKeywords(parseKeywords(watchDraft), parseKeywords(muteDraft))
+                }) { Text("保存") }
+            },
+            dismissButton = {
+                TextButton(onClick = { editingKeywords = false }) { Text("取消") }
+            },
+        )
+    }
+
+    if (importingProfile) {
+        AlertDialog(
+            onDismissRequest = { importingProfile = false },
+            title = { Text("导入配置", style = Type.body, fontWeight = FontWeight.SemiBold, color = AppColors.ink) },
+            text = {
+                Column(verticalArrangement = Arrangement.spacedBy(Space.s)) {
+                    OutlinedTextField(
+                        value = profileDraft,
+                        onValueChange = { profileDraft = it; profileError = null },
+                        label = { Text("粘贴导出的配置 JSON", style = Type.micro) },
+                        singleLine = false,
+                        maxLines = 6,
+                    )
+                    profileError?.let { err ->
+                        Text(err, style = Type.micro, color = AppColors.accent)
+                    }
+                }
+            },
+            confirmButton = {
+                TextButton(onClick = {
+                    val res = importProfileJson(profileDraft)
+                    res.fold(
+                        onSuccess = { p ->
+                            importingProfile = false
+                            onApplyProfile(p)
+                        },
+                        onFailure = { e ->
+                            profileError = e.message ?: "配置格式无效"
+                        },
+                    )
+                }) { Text("导入") }
+            },
+            dismissButton = {
+                TextButton(onClick = { importingProfile = false }) { Text("取消") }
+            },
+        )
     }
 }

@@ -10,6 +10,8 @@ import android.content.pm.PackageManager
 import android.net.Uri
 import android.os.Build
 import android.os.Bundle
+import android.os.PowerManager
+import android.provider.Settings
 import android.util.Log
 import androidx.core.app.NotificationCompat
 import androidx.core.app.NotificationManagerCompat
@@ -59,6 +61,38 @@ object NoticeNotify {
     private const val TEST_NOTIFY_ID = 3403
     private const val UPDATE_CHANNEL_ID = "app-update"
     private const val UPDATE_NOTIFY_ID = 3402
+    private const val DEADLINE_CHANNEL_ID = "deadline-reminder"
+    private const val DEADLINE_NOTIFY_ID = 3404
+
+    fun isBatteryOptimizationIgnored(ctx: Context): Boolean {
+        if (Build.VERSION.SDK_INT < Build.VERSION_CODES.M) return true
+        val pm = ctx.getSystemService(PowerManager::class.java) ?: return true
+        return pm.isIgnoringBatteryOptimizations(ctx.packageName)
+    }
+
+    fun openBatteryOptimizationSettings(ctx: Context) {
+        val target = if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.M) {
+            Intent(Settings.ACTION_IGNORE_BATTERY_OPTIMIZATION_SETTINGS)
+        } else {
+            Intent(Settings.ACTION_APPLICATION_DETAILS_SETTINGS, Uri.parse("package:${ctx.packageName}"))
+        }
+        val fallback = Intent(Settings.ACTION_APPLICATION_DETAILS_SETTINGS, Uri.parse("package:${ctx.packageName}"))
+        val ok = runCatching {
+            ctx.startActivity(target.addFlags(Intent.FLAG_ACTIVITY_NEW_TASK))
+        }.isSuccess
+        if (!ok) {
+            runCatching { ctx.startActivity(fallback.addFlags(Intent.FLAG_ACTIVITY_NEW_TASK)) }
+        }
+    }
+
+    fun openNotificationSettings(ctx: Context) {
+        val target = if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.O) {
+            Intent(Settings.ACTION_APP_NOTIFICATION_SETTINGS).putExtra(Settings.EXTRA_APP_PACKAGE, ctx.packageName)
+        } else {
+            Intent(Settings.ACTION_APPLICATION_DETAILS_SETTINGS, Uri.parse("package:${ctx.packageName}"))
+        }
+        runCatching { ctx.startActivity(target.addFlags(Intent.FLAG_ACTIVITY_NEW_TASK)) }
+    }
 
     internal suspend fun checkAppUpdate(ctx: Context, store: Store) {
         if (!canPost(ctx, UPDATE_CHANNEL_ID)) return
@@ -145,18 +179,83 @@ object NoticeNotify {
     /**
      * 发一条汇总通知。挑最靠前的三条列出来，其余只在标题里计数——正文里塞不下也不该塞。
      */
-    internal fun post(ctx: Context, batch: List<QueuedAnnouncement>, schools: Map<String, String>): Boolean {
+    internal fun post(
+        ctx: Context,
+        batch: List<QueuedAnnouncement>,
+        schools: Map<String, String>,
+        watchKeywords: Collection<String> = emptyList(),
+    ): Boolean {
         val first = batch.firstOrNull() ?: return false
-        val entries = batch.map { "${schools[it.school] ?: it.school} · ${it.title}" }
-        val key = digestNoticeKey(batch.map { it.id }.sorted().joinToString("\u0000"))
+        val ordered = if (watchKeywords.isEmpty()) batch else batch.sortedByDescending { ann ->
+            watchKeywords.any { kw ->
+                val needle = kw.trim().lowercase()
+                needle.isNotEmpty() && ann.title.lowercase().contains(needle)
+            }
+        }
+        val entries = ordered.map { ann ->
+            val mark = if (watchKeywords.any { kw ->
+                val needle = kw.trim().lowercase()
+                needle.isNotEmpty() && ann.title.lowercase().contains(needle)
+            }) "★ " else ""
+            "$mark${schools[ann.school] ?: ann.school} · ${ann.title}"
+        }
+        val key = digestNoticeKey(ordered.map { it.id }.sorted().joinToString("\u0000"))
         val manager = ctx.getSystemService(NotificationManager::class.java)
         if (manager?.activeNotifications?.any {
             it.id == NOTIFY_ID && it.notification.extras.getString(EXTRA_BATCH) == key
         } == true) return true
+        val top = ordered.first()
         return sendNotice(
             ctx, NOTIFY_ID, "校园通知雷达 · 新公告", entries.first(),
-            entries.joinToString("\n"), notificationOriginalUrl(first.url), key,
+            entries.joinToString("\n"), notificationOriginalUrl(top.url) ?: notificationOriginalUrl(first.url), key,
         )
+    }
+
+    internal fun checkDeadlines(ctx: Context, store: Store, scopedItems: List<Notice>) {
+        if (!canPost(ctx, DEADLINE_CHANNEL_ID) || scopedItems.isEmpty()) return
+        val muted = store.muteKeywords
+        val visible = scopedItems.filter { muted.isEmpty() || !matchesAnyKeyword(it, muted) }
+        val candidates = dueReminderCandidates(visible, beijingTodayYmd(), store.remindedDeadlines())
+        if (candidates.isEmpty()) return
+
+        if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.O) {
+            val mgr = ctx.getSystemService(NotificationManager::class.java) ?: return
+            if (mgr.getNotificationChannel(DEADLINE_CHANNEL_ID) == null) {
+                mgr.createNotificationChannel(
+                    NotificationChannel(DEADLINE_CHANNEL_ID, "截止日提醒", NotificationManager.IMPORTANCE_DEFAULT),
+                )
+            }
+            if (mgr.getNotificationChannel(DEADLINE_CHANNEL_ID)?.importance == NotificationManager.IMPORTANCE_NONE) return
+        }
+
+        val shown = candidates.take(3)
+        val lines = shown.map { c ->
+            val label = when (c.daysLeft) {
+                0 -> "今天截止"
+                1 -> "明天截止"
+                else -> "剩 ${c.daysLeft} 天"
+            }
+            "【$label】${c.notice.title}"
+        }
+        val firstUrl = notificationOriginalUrl(shown.first().notice.url)
+        val intent = firstUrl?.let { Intent(Intent.ACTION_VIEW, Uri.parse(it)) } ?: Intent(ctx, MainActivity::class.java).apply {
+            flags = Intent.FLAG_ACTIVITY_NEW_TASK or Intent.FLAG_ACTIVITY_CLEAR_TOP
+        }
+        val pending = PendingIntent.getActivity(
+            ctx, DEADLINE_NOTIFY_ID, intent, PendingIntent.FLAG_UPDATE_CURRENT or PendingIntent.FLAG_IMMUTABLE,
+        )
+        val built = NotificationCompat.Builder(ctx, DEADLINE_CHANNEL_ID)
+            .setSmallIcon(R.drawable.ic_notice)
+            .setContentTitle("校园通知雷达 · 截止日提醒")
+            .setContentText(lines.first())
+            .setStyle(NotificationCompat.BigTextStyle().bigText(lines.joinToString("\n")))
+            .setPriority(NotificationCompat.PRIORITY_DEFAULT)
+            .setAutoCancel(true)
+            .setContentIntent(pending)
+            .build()
+        if (runCatching { NotificationManagerCompat.from(ctx).notify(DEADLINE_NOTIFY_ID, built) }.isSuccess) {
+            store.markDeadlinesReminded(candidates.map { it.key })
+        }
     }
 
     fun postTest(ctx: Context): Boolean = sendNotice(
@@ -245,9 +344,13 @@ class NoticeWorker(ctx: Context, params: WorkerParameters) : CoroutineWorker(ctx
             subscription.school.isEmpty() ||
                 ((it.school.isEmpty() || it.school == subscription.school) && unitOf(it) in subscription.units)
         }
-        val candidates = scopedItems.mapNotNull { item ->
-            QueuedAnnouncement.from(item)?.let { it.copy(school = it.school.ifEmpty { subscription.school }) }
-        }
+        val mute = store.muteKeywords
+        val watch = store.watchKeywords
+        val candidates = scopedItems
+            .filter { mute.isEmpty() || !matchesAnyKeyword(it, mute) }
+            .mapNotNull { item ->
+                QueuedAnnouncement.from(item)?.let { it.copy(school = it.school.ifEmpty { subscription.school }) }
+            }
         val schools = if (NoticeNotify.canPost(applicationContext)) {
             store.bundledSchoolIndex().associate { it.id to it.name }
         } else emptyMap()
@@ -269,7 +372,7 @@ class NoticeWorker(ctx: Context, params: WorkerParameters) : CoroutineWorker(ctx
             when {
                 batch.isEmpty() -> "没有需要提醒的新公告"
                 !NoticeNotify.canPost(applicationContext) -> "系统通知不可用，待发 ${queue.pending.size} 条"
-                NoticeNotify.post(applicationContext, batch, schools) -> {
+                NoticeNotify.post(applicationContext, batch, schools, watch) -> {
                     check(store.saveNotificationQueue(queue.submitted(batch)))
                     event("NOTIFICATION_POST_SUCCESS", "ids=${batch.traceIds()}")
                     "已向系统提交 ${batch.size} 条公告"
@@ -280,6 +383,8 @@ class NoticeWorker(ctx: Context, params: WorkerParameters) : CoroutineWorker(ctx
                 }
             }
         } ?: return Result.success()
+        NoticeNotify.checkDeadlines(applicationContext, store, scopedItems)
+        DeadlineWidgetProvider.refreshAll(applicationContext)
         if (fetched == null) return retryOrWait(store, "在线快照不可用。$result")
         report(store, "$result（${fetched.second}）")
         return Result.success()

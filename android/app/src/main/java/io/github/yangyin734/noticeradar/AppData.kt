@@ -101,14 +101,19 @@ data class Snapshot(
  *
  * 真正的兜底逻辑在 [refresh]：按顺序试，拿到的 `generatedAt` 比本机还旧就继续试下一个。
  */
-val DATA_URLS = listOf(
+private val SITE_DATA_URLS = listOf(
     "https://yang-yin734.github.io/notice-radar-site/dashboard-data.json",
     "https://raw.githack.com/Yang-Yin734/notice-radar-site/main/dashboard-data.json",
     "https://cdn.statically.io/gh/Yang-Yin734/notice-radar-site@main/dashboard-data.json",
     "https://cdn.jsdelivr.net/gh/Yang-Yin734/notice-radar-site@main/dashboard-data.json",
 )
 
-val VERSION_URLS = DATA_URLS.map { it.substringBefore("dashboard-data.json") + "version.json" }
+val DATA_URLS = listOf(
+    "$PILOT_BASE/mirror/dashboard-data.json",
+) + SITE_DATA_URLS
+
+/** 版本清单仅从 notice-radar-site 镜像检查（不走 COS 镜像，避免清单与 APK 错位） */
+val VERSION_URLS = SITE_DATA_URLS.map { it.substringBefore("dashboard-data.json") + "version.json" }
 
 /**
  * 给镜像 URL 加一个按分钟取整的穿透参数。
@@ -134,7 +139,7 @@ const val SITE_SLUG = "notice-radar-site"
 /** 站点的公开根地址 */
 const val SITE_BASE = "https://yang-yin734.github.io/$SITE_SLUG"
 
-/** 源码仓库（2026-11-03 起为私有，只用于拼需要登录才能打开的链接） */
+/** 公开源码仓库 */
 const val REPO_SLUG = "Yang-Yin734/notice-radar"
 
 // ---------------------------------------------------------------- 学校目录（选校功能）
@@ -257,9 +262,7 @@ fun searchSchools(list: List<SchoolInfo>, query: String, limit: Int = 40): List<
 fun requestIssueUrl(schoolName: String): String {
     val title = java.net.URLEncoder.encode("[adapter] $schoolName", "UTF-8")
     val school = java.net.URLEncoder.encode(schoolName, "UTF-8")
-    // 源码仓库已转私有，匿名用户打不开它的 issues —— 改到公开的站点仓库，
-    // 谁都能提（工单仍由我这边看），链接不会因为仓库私有而变成死链。
-    return "https://github.com/Yang-Yin734/$SITE_SLUG/issues/new?title=$title&body=$school"
+    return "https://github.com/$REPO_SLUG/issues/new?template=adapter-request.yml&title=$title&school=$school&body=$school"
 }
 
 /** 解析某校的数据文件，返回 (条目数, 学院名列表) —— 切换后用来确认真拿到了数据 */
@@ -297,6 +300,7 @@ fun unitOf(n: Notice): String {
  *     这是产品要求，不能擅自"贴心地"显示全部；
  *   - 勾了学院 → 只看勾选的那些学院/栏目。
  */
+@JvmOverloads
 fun filterNotices(
     items: List<Notice>,
     query: String,
@@ -305,10 +309,12 @@ fun filterNotices(
     fav: Set<String>,
     schoolId: String,
     units: Set<String>,
+    muteKeywords: Collection<String> = emptyList(),
 ): List<Notice> {
     val q = query.trim().lowercase()
     return items.filter { n ->
         (!favOnly || n.id in fav) &&
+            (favOnly || muteKeywords.isEmpty() || !matchesAnyKeyword(n, muteKeywords)) &&
             (sourceFilter == null || n.sourceId == sourceFilter) &&
             (schoolId.isEmpty() || (units.isNotEmpty() && unitOf(n) in units)) &&
             (q.isEmpty() || (n.title + " " + (n.tag ?: "") + " " + n.sourceName).lowercase().contains(q))
@@ -316,6 +322,7 @@ fun filterNotices(
 }
 
 fun labelOf(url: String): String = when {
+    url.contains("myqcloud.com") -> "国内镜像"
     url.contains("jsdelivr") -> "jsDelivr 镜像"
     url.contains("statically") -> "Statically 镜像"
     url.contains("githack") -> "githack 镜像"
@@ -749,6 +756,52 @@ class Store(private val ctx: Context) {
     fun favIds(): MutableSet<String> = HashSet(prefs.getStringSet("fav", emptySet()) ?: emptySet())
     fun saveRead(ids: Set<String>) = prefs.edit().putStringSet("read", HashSet(ids)).apply()
     fun saveFav(ids: Set<String>) = prefs.edit().putStringSet("fav", HashSet(ids)).apply()
+
+    // ---------- 个人关键词过滤（仅存本机） ----------
+    var watchKeywords: List<String>
+        get() = parseKeywords(prefs.getString("watchKeywords", "").orEmpty())
+        set(value) = prefs.edit().putString("watchKeywords", formatKeywords(value)).apply()
+
+    var muteKeywords: List<String>
+        get() = parseKeywords(prefs.getString("muteKeywords", "").orEmpty())
+        set(value) = prefs.edit().putString("muteKeywords", formatKeywords(value)).apply()
+
+    fun remindedDeadlines(): Set<String> =
+        HashSet(prefs.getStringSet("remindedDeadlines", emptySet()) ?: emptySet())
+
+    fun markDeadlinesReminded(keys: Collection<String>) {
+        if (keys.isEmpty()) return
+        val merged = (remindedDeadlines().toList() + keys).distinct().takeLast(500).toSet()
+        prefs.edit().putStringSet("remindedDeadlines", merged).apply()
+    }
+
+    fun rssFeedUrl(school: String = schoolId): String =
+        if (school.isNotBlank()) "$SITE_BASE/feeds/$school.xml" else "$SITE_BASE/feed.xml"
+
+    fun exportProfile(currentFav: Set<String> = favIds()): String = exportProfileJson(
+        schoolId = schoolId,
+        schoolFile = schoolFile,
+        units = schoolUnits(),
+        watchKeywords = watchKeywords,
+        muteKeywords = muteKeywords,
+        fav = currentFav,
+        themeOverride = themeOverride,
+    )
+
+    fun applyProfile(profile: UserProfile) {
+        synchronized(notificationPrefsLock) {
+            prefs.edit()
+                .putString("schoolId", profile.schoolId)
+                .putString("schoolFile", profile.schoolFile)
+                .putStringSet("schoolUnits", HashSet(profile.units))
+                .putString("notifySince", utcNowIso())
+                .apply()
+        }
+        watchKeywords = profile.watchKeywords
+        muteKeywords = profile.muteKeywords
+        saveFav(profile.fav)
+        themeOverride = profile.themeOverride
+    }
 
     // ---------- 后台提醒 ----------
     private companion object {

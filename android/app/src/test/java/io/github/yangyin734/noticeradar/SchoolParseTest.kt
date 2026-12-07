@@ -114,7 +114,7 @@ class SchoolParseTest {
     @Test
     fun `申请接入的链接带校名预填`() {
         val url = requestIssueUrl("电子科技大学")
-        assertTrue(url.startsWith("https://github.com/Yang-Yin734/notice-radar-site/issues/new?"))
+        assertTrue(url.startsWith("https://github.com/Yang-Yin734/notice-radar/issues/new?"))
         assertTrue("校名要预填进正文", url.contains("body=%E7%94%B5%E5%AD%90%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%A6"))
         assertTrue("标题也要预填", url.contains("title=%5Badapter%5D+"))
     }
