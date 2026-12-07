@@ -101,19 +101,14 @@ data class Snapshot(
  *
  * 真正的兜底逻辑在 [refresh]：按顺序试，拿到的 `generatedAt` 比本机还旧就继续试下一个。
  */
-private val SITE_DATA_URLS = listOf(
+val DATA_URLS = listOf(
     "https://yang-yin734.github.io/notice-radar-site/dashboard-data.json",
     "https://raw.githack.com/Yang-Yin734/notice-radar-site/main/dashboard-data.json",
     "https://cdn.statically.io/gh/Yang-Yin734/notice-radar-site@main/dashboard-data.json",
     "https://cdn.jsdelivr.net/gh/Yang-Yin734/notice-radar-site@main/dashboard-data.json",
 )
 
-val DATA_URLS = listOf(
-    "$PILOT_BASE/mirror/dashboard-data.json",
-) + SITE_DATA_URLS
-
-/** 版本清单仅从 notice-radar-site 镜像检查（不走 COS 镜像，避免清单与 APK 错位） */
-val VERSION_URLS = SITE_DATA_URLS.map { it.substringBefore("dashboard-data.json") + "version.json" }
+val VERSION_URLS = DATA_URLS.map { it.substringBefore("dashboard-data.json") + "version.json" }
 
 /**
  * 给镜像 URL 加一个按分钟取整的穿透参数。

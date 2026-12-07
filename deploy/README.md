@@ -215,7 +215,7 @@ bash deploy/oss-sync.sh --apk ./notice-radar.apk
 
 ### 7.2 腾讯云 COS 国内数据镜像同步（`deploy/cos-sync.py`）
 
-若已在国内云服务器配置定期抓取全量学校，可使用 `deploy/cos-sync.py --publish --sync-mirror` 将 `docs/dashboard-data.json`、`docs/data/schools/*.json` 以及静态 RSS (`docs/feed.xml`、`docs/feeds/*.xml`) 增量同步至 COS 的 `mirror/` 前缀，供国内网页版与 Android 客户端优先直连加载：
+若已在国内云服务器配置定期抓取全量学校，并已在腾讯云 CAM 策略中为子账号放行 `mirror/*` 写权限，可使用 `deploy/cos-sync.py --publish --sync-mirror` 将 `dashboard-data.json`、`data/schools/*.json` 以及静态 RSS (`feed.xml`、`feeds/*.xml`) 增量同步至 COS 的 `mirror/` 前缀，随后再把 `mirror/dashboard-data.json` 加入客户端 `DATA_URLS` 首位（当前默认仍仅同步已授权的学院试点 `zzu.json` / `uestc.json`）：
 
 - 脚本按本地 SHA-256 缓存跳过未变化对象，单文件限制 2 MB 以内、单轮上限 200 个对象；
 - 严格不同步 `version.json`（版本号清单仍以 GitHub Actions `android-apk` 同步为准）；

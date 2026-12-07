@@ -49,8 +49,7 @@ export function renderDashboard(history: History, options: DashboardOptions = {}
     version = '0.0.0',
     versionFile = 'version.json',
     dataUrls = [
-      // 国内优先走腾讯云 COS 高速镜像，再按新鲜度与可达性回退到站点 CDN / GitHub Pages
-      'https://campus-radar-pilot-1528389506.cos.ap-guangzhou.myqcloud.com/mirror/dashboard-data.json',
+      // 国内访问 github.io 经常不通，所以 CDN 镜像排在前面；全失败就用内置/缓存数据
       'https://cdn.jsdelivr.net/gh/Yang-Yin734/notice-radar@main/docs/dashboard-data.json',
       'https://cdn.statically.io/gh/Yang-Yin734/notice-radar@main/docs/dashboard-data.json',
       'https://raw.githack.com/Yang-Yin734/notice-radar/main/docs/dashboard-data.json',
