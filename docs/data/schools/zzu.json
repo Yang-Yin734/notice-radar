@@ -7,6 +7,11 @@
  "total": 164,
  "bySource": [
   {
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务部·通知公告",
+   "count": 24
+  },
+  {
    "sourceId": "jwc-xwkd",
    "sourceName": "教务部·新闻快递",
    "count": 24
@@ -15,11 +20,6 @@
    "sourceId": "news",
    "sourceName": "新闻网·综合",
    "count": 33
-  },
-  {
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务部·通知公告",
-   "count": 23
   },
   {
    "sourceId": "sthj-notices",
@@ -56,10 +56,10 @@
    "id": "教务部",
    "name": "教务部",
    "sources": [
-    "教务部·新闻快递",
-    "教务部·通知公告"
+    "教务部·通知公告",
+    "教务部·新闻快递"
    ],
-   "count": 47
+   "count": 48
   },
   {
    "id": "新闻网",
@@ -133,23 +133,23 @@
  "sourceChecks": {
   "jwc-tzgg": {
    "name": "教务部·通知公告",
-   "checkedAt": "2026-12-07T04:15:48.696Z",
-   "lastSuccessAt": "2026-12-07T04:15:48.696Z",
+   "checkedAt": "2026-12-07T04:56:25.895Z",
+   "lastSuccessAt": "2026-12-07T04:56:25.895Z",
    "outcome": "ok",
    "status": 200,
    "items": 15
   },
   "jwc-xwkd": {
    "name": "教务部·新闻快递",
-   "checkedAt": "2026-12-07T04:15:48.696Z",
-   "lastSuccessAt": "2026-12-07T04:15:48.696Z",
+   "checkedAt": "2026-12-07T04:56:25.895Z",
+   "lastSuccessAt": "2026-12-07T04:56:25.895Z",
    "outcome": "ok",
    "status": 200,
    "items": 15
   },
   "gs-gg": {
    "name": "研究生院·公告",
-   "checkedAt": "2026-12-07T04:15:48.696Z",
+   "checkedAt": "2026-12-07T04:56:25.895Z",
    "lastSuccessAt": "2026-12-06T23:07:35.978Z",
    "outcome": "network",
    "status": null,
@@ -157,7 +157,7 @@
   },
   "gs-xw": {
    "name": "研究生院·新闻",
-   "checkedAt": "2026-12-07T04:15:48.696Z",
+   "checkedAt": "2026-12-07T04:56:25.895Z",
    "lastSuccessAt": "2026-12-06T23:07:35.978Z",
    "outcome": "network",
    "status": null,
@@ -165,15 +165,15 @@
   },
   "rsc-tzgg": {
    "name": "人事部·通知公告",
-   "checkedAt": "2026-12-07T04:15:48.696Z",
-   "lastSuccessAt": "2026-12-07T04:15:48.696Z",
+   "checkedAt": "2026-12-07T04:56:25.895Z",
+   "lastSuccessAt": "2026-12-07T04:56:25.895Z",
    "outcome": "ok",
    "status": 200,
    "items": 14
   },
   "news": {
    "name": "新闻网·综合",
-   "checkedAt": "2026-12-07T04:15:48.696Z",
+   "checkedAt": "2026-12-07T04:56:25.895Z",
    "lastSuccessAt": "2026-12-06T23:07:35.978Z",
    "outcome": "network",
    "status": null,
@@ -181,14 +181,29 @@
   },
   "sthj-notices": {
    "name": "生态与环境学院·通知公告",
-   "checkedAt": "2026-12-07T04:15:48.696Z",
-   "lastSuccessAt": "2026-12-07T04:15:48.696Z",
+   "checkedAt": "2026-12-07T04:56:25.895Z",
+   "lastSuccessAt": "2026-12-07T04:56:25.895Z",
    "outcome": "ok",
    "status": 200,
    "items": 10
   }
  },
  "items": [
+  {
+   "id": "dd06cd69bd020795",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务部·通知公告",
+   "school": "zzu",
+   "title": "关于2026年12月12日全国大学英语四、六级考试的通知",
+   "url": "https://www5.zzu.edu.cn/jwc/info/1125/5491.htm",
+   "date": "2026-12-07",
+   "tag": null,
+   "category": "教务",
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-07T04:56:25.900Z",
+   "unit": "教务部"
+  },
   {
    "id": "f83561d59a6ac4a2",
    "sourceId": "jwc-xwkd",
