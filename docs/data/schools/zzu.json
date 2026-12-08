@@ -3,9 +3,19 @@
  "name": "郑州大学",
  "province": "河南省",
  "city": "郑州市",
- "generatedAt": "2026-12-08T04:40:33.355Z",
- "total": 165,
+ "generatedAt": "2026-12-08T15:57:15.481Z",
+ "total": 169,
  "bySource": [
+  {
+   "sourceId": "gs-xw",
+   "sourceName": "研究生院·新闻",
+   "count": 35
+  },
+  {
+   "sourceId": "news",
+   "sourceName": "新闻网·综合",
+   "count": 35
+  },
   {
    "sourceId": "jwc-tzgg",
    "sourceName": "教务部·通知公告",
@@ -17,11 +27,6 @@
    "count": 24
   },
   {
-   "sourceId": "news",
-   "sourceName": "新闻网·综合",
-   "count": 33
-  },
-  {
    "sourceId": "sthj-notices",
    "sourceName": "生态与环境学院·通知公告",
    "count": 7
@@ -30,11 +35,6 @@
    "sourceId": "rsc-tzgg",
    "sourceName": "人事部·通知公告",
    "count": 18
-  },
-  {
-   "sourceId": "gs-xw",
-   "sourceName": "研究生院·新闻",
-   "count": 33
   },
   {
    "sourceId": "gs-gg",
@@ -50,7 +50,7 @@
     "研究生院·新闻",
     "研究生院·公告"
    ],
-   "count": 59
+   "count": 61
   },
   {
    "id": "教务部",
@@ -67,7 +67,7 @@
    "sources": [
     "新闻网·综合"
    ],
-   "count": 33
+   "count": 35
   },
   {
    "id": "人事部",
@@ -133,62 +133,122 @@
  "sourceChecks": {
   "jwc-tzgg": {
    "name": "教务部·通知公告",
-   "checkedAt": "2026-12-08T04:40:29.053Z",
-   "lastSuccessAt": "2026-12-08T04:40:29.053Z",
+   "checkedAt": "2026-12-08T15:57:15.209Z",
+   "lastSuccessAt": "2026-12-08T15:57:15.209Z",
    "outcome": "ok",
    "status": 200,
    "items": 15
   },
   "jwc-xwkd": {
    "name": "教务部·新闻快递",
-   "checkedAt": "2026-12-08T04:40:29.053Z",
-   "lastSuccessAt": "2026-12-08T04:40:29.053Z",
+   "checkedAt": "2026-12-08T15:57:15.209Z",
+   "lastSuccessAt": "2026-12-08T15:57:15.209Z",
    "outcome": "ok",
    "status": 200,
    "items": 15
   },
   "gs-gg": {
    "name": "研究生院·公告",
-   "checkedAt": "2026-12-08T04:40:29.053Z",
-   "lastSuccessAt": "2026-12-07T05:00:57.145Z",
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-08T15:57:15.209Z",
+   "lastSuccessAt": "2026-12-08T15:57:15.209Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 28
   },
   "gs-xw": {
    "name": "研究生院·新闻",
-   "checkedAt": "2026-12-08T04:40:29.053Z",
-   "lastSuccessAt": "2026-12-07T05:00:57.145Z",
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-08T15:57:15.209Z",
+   "lastSuccessAt": "2026-12-08T15:57:15.209Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 28
   },
   "rsc-tzgg": {
    "name": "人事部·通知公告",
-   "checkedAt": "2026-12-08T04:40:29.053Z",
-   "lastSuccessAt": "2026-12-08T04:40:29.053Z",
+   "checkedAt": "2026-12-08T15:57:15.209Z",
+   "lastSuccessAt": "2026-12-08T15:57:15.209Z",
    "outcome": "ok",
    "status": 200,
    "items": 14
   },
   "news": {
    "name": "新闻网·综合",
-   "checkedAt": "2026-12-08T04:40:29.053Z",
-   "lastSuccessAt": "2026-12-07T05:00:57.145Z",
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-08T15:57:15.209Z",
+   "lastSuccessAt": "2026-12-08T15:57:15.209Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 10
   },
   "sthj-notices": {
    "name": "生态与环境学院·通知公告",
-   "checkedAt": "2026-12-08T04:40:29.053Z",
-   "lastSuccessAt": "2026-12-08T04:40:29.053Z",
+   "checkedAt": "2026-12-08T15:57:15.209Z",
+   "lastSuccessAt": "2026-12-08T15:57:15.209Z",
    "outcome": "ok",
    "status": 200,
    "items": 10
   }
  },
  "items": [
+  {
+   "id": "80b0bea5ac6673c8",
+   "sourceId": "gs-xw",
+   "sourceName": "研究生院·新闻",
+   "school": "zzu",
+   "title": "郑州大学举办2026年“我和我的导师”乒乓球比赛",
+   "url": "https://gs.zzu.edu.cn/info/1072/13963.htm",
+   "date": "2026-12-08",
+   "tag": null,
+   "category": "研究生",
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-08T15:57:15.215Z",
+   "unit": "研究生院"
+  },
+  {
+   "id": "50eb5db4fba10383",
+   "sourceId": "gs-xw",
+   "sourceName": "研究生院·新闻",
+   "school": "zzu",
+   "title": "华南师范大学研究生院来校调研交流",
+   "url": "https://gs.zzu.edu.cn/info/1072/13962.htm",
+   "date": "2026-12-08",
+   "tag": null,
+   "category": "研究生",
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-08T15:57:15.215Z",
+   "unit": "研究生院"
+  },
+  {
+   "id": "740eea2243269b17",
+   "sourceId": "news",
+   "sourceName": "新闻网·综合",
+   "school": "zzu",
+   "title": "教育家精神在郑大：讲出叫好又叫座的思政课——记第八届全国高校青年教师教学竞赛思政专项一等奖获得者刘璐璐",
+   "url": "https://www.zzu.edu.cn/info/1217/89596.htm",
+   "date": "2026-12-08",
+   "tag": null,
+   "category": "综合",
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-08T15:57:15.215Z",
+   "unit": "新闻网"
+  },
+  {
+   "id": "3a57a26f50edc574",
+   "sourceId": "news",
+   "sourceName": "新闻网·综合",
+   "school": "zzu",
+   "title": "郑州大学河南医学院举办第一届医学交叉融合与健康发展博士后高峰论坛",
+   "url": "https://www.zzu.edu.cn/info/1217/89589.htm",
+   "date": "2026-12-07",
+   "tag": null,
+   "category": "综合",
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-08T15:57:15.215Z",
+   "unit": "新闻网"
+  },
   {
    "id": "dd06cd69bd020795",
    "sourceId": "jwc-tzgg",
