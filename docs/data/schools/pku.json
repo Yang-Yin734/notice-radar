@@ -3,13 +3,13 @@
  "name": "北京大学",
  "province": "北京市",
  "city": "",
- "generatedAt": "2026-12-10T06:20:15.075Z",
- "total": 9,
+ "generatedAt": "2026-12-10T20:14:27.342Z",
+ "total": 10,
  "bySource": [
   {
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
-   "count": 9
+   "count": 10
   }
  ],
  "units": [
@@ -19,7 +19,7 @@
    "sources": [
     "教务·通知公告"
    ],
-   "count": 9
+   "count": 10
   }
  ],
  "sourceCatalog": [
@@ -33,14 +33,29 @@
  "sourceChecks": {
   "jwc-tzgg": {
    "name": "教务·通知公告",
-   "checkedAt": "2026-12-10T06:19:05.181Z",
-   "lastSuccessAt": "2026-12-08T04:39:24.944Z",
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-10T20:13:28.625Z",
+   "lastSuccessAt": "2026-12-10T20:13:28.625Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 15
   }
  },
  "items": [
+  {
+   "id": "175c980e329f1110",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "pku",
+   "title": "关于2026-2027学年第一学期期末考试工作安排的通知",
+   "url": "https://dean.pku.edu.cn/web/notice_details.php?id=777",
+   "date": "2026-12-09",
+   "tag": null,
+   "category": "教务",
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-10T20:13:28.634Z",
+   "unit": "教务"
+  },
   {
    "id": "80aa2177facaa8a1",
    "sourceId": "jwc-tzgg",

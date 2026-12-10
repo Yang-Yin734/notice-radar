@@ -3,13 +3,13 @@
  "name": "武汉大学",
  "province": "湖北省",
  "city": "武汉市",
- "generatedAt": "2026-12-10T06:20:15.075Z",
- "total": 7,
+ "generatedAt": "2026-12-10T20:14:27.342Z",
+ "total": 8,
  "bySource": [
   {
    "sourceId": "notice-list",
    "sourceName": "官网·通知公告",
-   "count": 7
+   "count": 8
   }
  ],
  "units": [
@@ -19,7 +19,7 @@
    "sources": [
     "官网·通知公告"
    ],
-   "count": 7
+   "count": 8
   }
  ],
  "sourceCatalog": [
@@ -33,14 +33,29 @@
  "sourceChecks": {
   "notice-list": {
    "name": "官网·通知公告",
-   "checkedAt": "2026-12-10T06:19:42.638Z",
-   "lastSuccessAt": "2026-12-07T05:00:43.023Z",
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-10T20:14:04.999Z",
+   "lastSuccessAt": "2026-12-10T20:14:04.999Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 10
   }
  },
  "items": [
+  {
+   "id": "83937513f156ef91",
+   "sourceId": "notice-list",
+   "sourceName": "官网·通知公告",
+   "school": "whu",
+   "title": "珞珈讲坛第555讲预告",
+   "url": "https://www.whu.edu.cn/info/5231/280194.htm",
+   "date": "2026-12-10",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-10T20:14:05.004Z",
+   "unit": "官网"
+  },
   {
    "id": "b15bf35802cc070a",
    "sourceId": "notice-list",
