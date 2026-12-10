@@ -8,6 +8,15 @@ import path from 'node:path';
  * 如果每次都让 CI 变红，用户会被 GitHub 的失败邮件淹没；但如果一律放过，
  * 真故障（站点改版、解析全废）就没人知道了。
  *
+ * 阈值为什么是 10（2026-12-10 从 3 上调）：
+ *   单轮"全部源都抓不到"的概率实测约 70%（境外 runner 抓国内站点成功率只有三成多）。
+ *   若各轮独立，连续失败 3 次的概率是 0.7³ ≈ 34% —— 三次里就有一次，根本算不上
+ *   "真故障"的信号，旧阈值 3 会频繁误报（2026-12-10 的 poll #1858 就是这样红的）。
+ *   连续失败 10 次的概率是 0.7¹⁰ ≈ 2.8%，才够得上"值得看一眼"的异常。
+ *   注意失败在时间上是成簇的（网络一断就是几小时），真实误报率会高于独立模型，
+ *   所以 10 仍是偏保守的取值；单源的告警另有自适应阈值（core/health.ts 的
+ *   streakThreshold，成功率低于 70% 的源自动放宽），不受这里影响。
+ *
  * 规则：
  *   - 成功一次 → 计数清零
  *   - 连续失败 < 阈值 → 只记 warning，CI 仍是绿的
@@ -15,7 +24,7 @@ import path from 'node:path';
  */
 
 export const DEFAULT_HEALTH_FILE = path.join('data', 'health.json');
-export const DEFAULT_THRESHOLD = 3;
+export const DEFAULT_THRESHOLD = 10;
 
 export interface HealthState {
   /** 连续"所有源都抓不到"的次数 */
@@ -102,7 +111,7 @@ export function updateHealth(
 }
 
 // ---------- CLI ----------
-// 用法：node tools/health.ts --outcome=ok|fail [--file=路径] [--threshold=3]
+// 用法：node tools/health.ts --outcome=ok|fail [--file=路径] [--threshold=10]
 
 function isMain(): boolean {
   const entry = process.argv[1] ?? '';

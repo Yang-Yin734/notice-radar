@@ -81,10 +81,12 @@ sources:
     url: https://www.jwc.uestc.edu.cn/tzgg.htm
     adapter: html-list
     baseUrl: https://www.jwc.uestc.edu.cn
-    # 抓两页：该站共 295 页（4425 条），只看第 1 页会漏掉 15 条之外的新通知。
+    # 抓三页：该站共 295 页（4425 条），只看第 1 页会漏掉 15 条之外的新通知。
+    # 断档越久越需要多页：境外 runner 成功率只有三成多，两次成功抓取之间常隔一两天，
+    # 3 页（45 条）才能兜住一次较长的断档；再深的断档由 CLI 的"补抓加深"（catchUpPages）接手。
     # 注意是倒序静态分页（下页是 tzgg/294.htm），?page=N 会被站点直接忽略，
     # 所以用 selectors.nextPage 跟链，不用 pageUrls 的拼参方式。
-    pages: 2
+    pages: 3
     selectors:
       item: ul.list li
       title: h3
@@ -155,11 +157,16 @@ sources:
     url: https://www.jwc.uestc.edu.cn/tzgg/xsswgg.htm
     adapter: html-list
     baseUrl: https://www.jwc.uestc.edu.cn
+    # 抓两页：与主栏目同一套博达 CMS 模板（列表 ul.list li、分页 span.p_next），
+    # 只看第 1 页（15 条）会在断档稍长时漏通知；跟链用的 nextPage 选择器与 jwc-important 相同。
+    # 若该子栏目实际没有下页链接，跟链会在第 1 页后自动停止，等同于只抓 1 页，不会出错。
+    pages: 2
     selectors:
       item: ul.list li
       title: h3
       link: a@href
       date: span
+      nextPage: span.p_next a@href
     note: 退课/补选/重新学习/竞赛报名 主要落在这个栏目
     include:
       - 选课

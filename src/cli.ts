@@ -14,6 +14,7 @@ import { withDeadlines } from './core/detail.ts';
 import { loadState, markSeen, saveState, splitNew, dedupeAcrossSources } from './core/dedupe.ts';
 import { appendHistory, countBySource, loadHistory, loadScopedHistory, renderStats, saveHistory, summarize } from './core/history.ts';
 import { dropLegacyKeys, loadRuns, ratesForSchool, recordRun, saveRuns, scopedKey, summarizeRuns } from './core/runs.ts';
+import { catchUpPlan } from './core/catchup.ts';
 import { renderRssFeed } from './core/feed.ts';
 import { auditSources, renderAuditMarkdown } from './core/source-audit.ts';
 import type { ConfiguredSourceInput } from './core/source-audit.ts';
@@ -729,8 +730,32 @@ async function cmdRun(flags: Flags): Promise<number> {
   const cfg = loadCfg(flags);
   const state = loadState(flags.state);
 
+  // 补抓加深：按各源"上次成功距今多久"，决定本轮多抓几页（core/catchup.ts）。
+  // runs.json 的 checks 里记着每源的 lastSuccessAt；只对翻页机制已知可用的源加深，
+  // 避免对 ?page= 被忽略的站白发请求。先读一次 runs.json，后面记账直接复用这份。
+  const runsFile = path.join(path.dirname(flags.state), 'runs.json');
+  const prevRuns = loadRuns(runsFile);
+  const lastSuccessById = new Map<string, string | null>();
+  for (const [key, check] of Object.entries(prevRuns.checks ?? {})) {
+    if (key.startsWith(`${cfg.school}:`)) {
+      lastSuccessById.set(key.slice(cfg.school.length + 1), check.lastSuccessAt);
+    }
+  }
+  const plan = catchUpPlan(cfg.sources, lastSuccessById, new Date(startedAt));
+  let runCfg = cfg;
+  if (plan.size > 0) {
+    runCfg = {
+      ...cfg,
+      sources: cfg.sources.map((s) => (plan.has(s.id) ? { ...s, pages: plan.get(s.id)! } : s)),
+    };
+    for (const [id, pages] of plan) {
+      const src = cfg.sources.find((s) => s.id === id);
+      console.log(`▸ 补抓加深：${src?.name ?? id} 上次成功距今较久，本轮抓 ${pages} 页（平时 ${src?.pages ?? 1} 页）`);
+    }
+  }
+
   console.log(`▸ ${cfg.name}（${cfg.school}）：${cfg.sources.filter((s) => s.enabled).length} 个源`);
-  const results = await collect(cfg, flags);
+  const results = await collect(runCfg, flags);
   const matched = filterItems(results, cfg);
   // 先跨源去重（教务处同一条通知常挂两个栏目），再算新增；但状态里把命中的都记上，
   // 免得下次换个栏目又把同一条当新通知报一遍。
@@ -829,9 +854,10 @@ async function cmdRun(flags: Flags): Promise<number> {
   // 但**必须**区分"网络天气"和"真故障"：runner 抓国内站点本来就约每 3 次有 1 次整体不通。
   // 实测踩过坑：单次失败就告警 → 4 个源在同一秒一起告警，而下一轮全部恢复正常（纯误报）。
   // 所以：只有**连续**失败到阈值才告警，阈值见 alerts.failureStreak。
-  const runsFile = path.join(path.dirname(flags.state), 'runs.json');
   // 记账键必须带学校前缀：不同学校的预设常复用同一个 sourceId（`jwc-tzgg` 出现在 9 所学校里）
-  const migrated = dropLegacyKeys(loadRuns(runsFile));
+  // 复用本轮开工前读的那份 runs.json（上面补抓加深已经读过），不要重新读 ——
+  // recordRun 要往"开工前的状态"里追加本轮结果，读两份会丢数据。
+  const migrated = dropLegacyKeys(prevRuns);
   const runsRecord = recordRun(results, migrated.state, { prefix: `${cfg.school}:` });
   if (migrated.dropped > 0) {
     console.log(`▸ 清理了 ${migrated.dropped} 条旧版抓取记录（键里没有学校，跨校混在一起，数字不可信）`);
