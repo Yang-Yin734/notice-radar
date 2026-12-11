@@ -11,10 +11,10 @@ name: poll
 #   ⚠️ 公共仓库的 Actions 分钟数不计费，所以这对公开仓库是零成本；
 #      若你把本仓库改成私有，288 次/天会很快吃掉私有仓库的免费额度，请把间隔调回 20 或 30 分钟。
 #
-# ⚠ 两地部署开关 —— 只在「境内常驻节点已经接管通知」之后才动，步骤见 deploy/README.md 第 6 步：
-#   1) 下面这行 cron 放宽成 '*/30 * * * *'（推送不再走这里，数据晚半小时无所谓）
-#   2) 下面「抓取并推送」那步的 run 加上 --no-notify
-#   两处都要改：只改一处会出现「同一条通知推两次」或「一次都不推」。
+# 两地分工（2026-12-11 切流）：广州节点负责电子科大抓取、通知与公开数据发布；
+# Actions 保留其余学校巡检和整站同步，但电子科大主抓取/补抓一律 --no-notify，
+# 避免节点与 Actions 各记一份 seen 状态时重复推送。cron 保持 10 分钟是为了其余学校，
+# 电子科大公开文件靠同步步的 union 合并保留，不会被这里的旧归档覆盖。
 on:
   schedule:
     - cron: '*/10 * * * *'
@@ -26,6 +26,7 @@ on:
       - 'config/**'
       - 'src/dashboard.ts'
       - 'tools/build-schools.mjs'
+      - 'tools/merge-school-site.mjs'
       - '.github/workflows/poll.yml'
   workflow_dispatch:
 
@@ -99,7 +100,7 @@ jobs:
           # --concurrency=4：4 个 worker 并行领号，整轮耗时从"30 源 × 平均耗时"压到约 1/4；
           #   源之间仍保留 1500ms 间隔（首轮按 worker 序号错开），对学校站点保持客气。
           for attempt in 1 2 3; do
-            if node src/cli.ts run --json=data/latest.json --delay=1500 --timeout=25000 --concurrency=4 --fetch-retries=0; then
+            if node src/cli.ts run --json=data/latest.json --delay=1500 --timeout=25000 --concurrency=4 --fetch-retries=0 --no-notify; then
               echo "outcome=ok" >> "$GITHUB_OUTPUT"
               exit 0
             fi
@@ -139,7 +140,7 @@ jobs:
           # 说明"第一次失败"多半是这一跳的瞬时抖动，而不是站点不可达。
           # 由工作流统一重试，每个列表请求只尝试一次，避免两层重试耗尽 job 的时间。
           for round in 1 2; do
-            node src/cli.ts run --only="$ids" --delay=1500 --timeout=30000 --concurrency=2 --fetch-retries=0 || true
+            node src/cli.ts run --only="$ids" --delay=1500 --timeout=30000 --concurrency=2 --fetch-retries=0 --no-notify || true
             ids=$(failed_ids "$ids")
             if [ -z "$ids" ]; then
               echo "▸ 第 ${round} 轮补抓全部成功"
@@ -214,32 +215,51 @@ jobs:
             exit 0
           fi
           remote="https://x-access-token:${SITE_PUSH_TOKEN}@github.com/Yang-Yin734/notice-radar-site.git"
-          tmp=$(mktemp -d)/site
-          git clone --depth 1 "$remote" "$tmp"
-          # 站点上的 version.json 由 android-apk 写（APK 真的传上去之后才写），
-          # 这里必须原样保住 —— 否则会出现「清单说 0.16.1、下到的包还是 0.16.0」：
-          # dashboard 一 push、本步就把新版本号推上站点，而 APK 还要再等六分钟才构建完。
-          if [ -f "$tmp/version.json" ]; then cp "$tmp/version.json" /tmp/version.keep; fi
-          # 清掉上一轮产物；README/.nojekyll/APK 不是 docs 的产物，留着
-          find "$tmp" -mindepth 1 -maxdepth 1 \
-            ! -name .git ! -name README.md ! -name .nojekyll ! -name notice-radar.apk \
-            -exec rm -rf {} +
-          cp -r docs/. "$tmp"/
-          rm -f "$tmp"/version.json
-          if [ -f /tmp/version.keep ]; then mv /tmp/version.keep "$tmp/version.json"; fi
-          # CHANGELOG 一起放过去：App 的「查看更新说明」和 Release 正文都指向它，
-          # 源码仓库私有后那些 github.com 链接对匿名用户就是死链。
-          cp CHANGELOG.md "$tmp"/CHANGELOG.md
-          cd "$tmp"
-          git add -A
-          if git diff --cached --quiet; then
-            echo "产物无变化，跳过推送"
-            exit 0
-          fi
-          git -c user.name='notice-radar-bot' -c user.email='notice-radar-bot@users.noreply.github.com' \
-            commit -q -m "chore(site): 同步产物 $(date -u +%Y-%m-%dT%H:%M:%SZ)"
-          git push -q origin main
-          echo "✓ 已同步到 notice-radar-site（网页/数据对外可读）"
+          # 广州节点也会往公开站发布电子科大数据。整站同步若直接覆写，
+          # 节点刚发布的新通知会被这里的旧归档盖掉；所以同步时把公开站现有
+          # uestc.json 与本轮生成物做 union 合并（只增不减），并重渲染 RSS。
+          # 推送被拒（节点刚推过）时重新 clone、重新合并再推，绝不 force。
+          for attempt in 1 2 3; do
+            tmp=$(mktemp -d)/site
+            git clone --depth 1 "$remote" "$tmp"
+            # 站点上的 version.json 由 android-apk 写（APK 真的传上去之后才写），
+            # 这里必须原样保住 —— 否则会出现「清单说 0.16.1、下到的包还是 0.16.0」：
+            # dashboard 一 push、本步就把新版本号推上站点，而 APK 还要再等六分钟才构建完。
+            if [ -f "$tmp/version.json" ]; then cp "$tmp/version.json" /tmp/version.keep; fi
+            if [ -f "$tmp/data/schools/uestc.json" ]; then cp "$tmp/data/schools/uestc.json" /tmp/uestc.keep.json; fi
+            # 清掉上一轮产物；README/.nojekyll/APK 不是 docs 的产物，留着
+            find "$tmp" -mindepth 1 -maxdepth 1 \
+              ! -name .git ! -name README.md ! -name .nojekyll ! -name notice-radar.apk \
+              -exec rm -rf {} +
+            cp -r docs/. "$tmp"/
+            rm -f "$tmp"/version.json
+            if [ -f /tmp/version.keep ]; then mv /tmp/version.keep "$tmp/version.json"; fi
+            if [ -f /tmp/uestc.keep.json ]; then
+              node tools/merge-school-site.mjs \
+                --base=/tmp/uestc.keep.json \
+                --incoming="$tmp/data/schools/uestc.json" \
+                --out-json="$tmp/data/schools/uestc.json" \
+                --out-feed="$tmp/feeds/uestc.xml"
+            fi
+            # CHANGELOG 一起放过去：App 的「查看更新说明」和 Release 正文都指向它，
+            # 源码仓库私有后那些 github.com 链接对匿名用户就是死链。
+            cp CHANGELOG.md "$tmp"/CHANGELOG.md
+            git -C "$tmp" add -A
+            if git -C "$tmp" diff --cached --quiet; then
+              echo "产物无变化，跳过推送"
+              exit 0
+            fi
+            git -C "$tmp" -c user.name='notice-radar-bot' -c user.email='notice-radar-bot@users.noreply.github.com' \
+              commit -q -m "chore(site): 同步产物 $(date -u +%Y-%m-%dT%H:%M:%SZ)"
+            if git -C "$tmp" push -q origin main; then
+              echo "✓ 已同步到 notice-radar-site（网页/数据对外可读）"
+              exit 0
+            fi
+            echo "::warning::第 ${attempt} 次同步推送被拒（多半是节点刚发布），重新合并再试"
+            sleep $((attempt * 10))
+          done
+          echo "::error::同步公开站失败：3 次推送均被拒"
+          exit 1
 
       - name: 配置状态推送密钥
         # main 受规则集保护（必须走 PR），但定时抓取要把 data/ 与 docs/ 写回 main。

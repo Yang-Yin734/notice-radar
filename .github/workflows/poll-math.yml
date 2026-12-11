@@ -98,7 +98,7 @@ jobs:
           SMTP_URL: ${{ secrets.SMTP_URL }}
           MAIL_TO: ${{ secrets.MAIL_TO }}
           MAIL_FROM: ${{ secrets.MAIL_FROM }}
-        run: xvfb-run -a node src/cli.ts run --config=config/schools/uestc-math.yaml --allow-browser --json=data/latest-math.json
+        run: xvfb-run -a node src/cli.ts run --config=config/schools/uestc-math.yaml --allow-browser --json=data/latest-math.json --no-notify
 
       - name: 失败时打印体检表（便于定位）
         if: failure()
