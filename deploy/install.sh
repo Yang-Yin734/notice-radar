@@ -196,7 +196,8 @@ fi
 say "8/8 systemd 定时任务"
 UNITS=/etc/systemd/system
 for tpl in notice-radar-poll.service notice-radar-poll.timer \
-           notice-radar-math.service notice-radar-math.timer; do
+           notice-radar-math.service notice-radar-math.timer \
+           notice-radar-publish.service notice-radar-publish.timer; do
   sed -e "s|@APP_DIR@|$APP_DIR|g" \
       -e "s|@DATA_DIR@|$DATA_DIR|g" \
       -e "s|@APP_USER@|$APP_USER|g" \
@@ -207,6 +208,12 @@ done
 systemctl daemon-reload
 systemctl enable --now notice-radar-poll.timer >/dev/null 2>&1
 ok "notice-radar-poll.timer（每 $POLL_MINUTES 分钟）"
+systemctl enable --now notice-radar-publish.timer >/dev/null 2>&1
+if [ -f "$DATA_DIR/.ssh/notice-radar-site-deploy" ]; then
+  ok "notice-radar-publish.timer（每 5 分钟发布电子科大数据到公开站）"
+else
+  warn "notice-radar-publish.timer 已启用，但还没有公开站发布密钥：生成 $DATA_DIR/.ssh/notice-radar-site-deploy 并把公钥加到 notice-radar-site 的部署密钥（勾选写权限）后才会真正发布；在此之前每轮只会跳过，不影响抓取"
+fi
 if [ "$SKIP_MATH" = "1" ]; then
   systemctl disable --now notice-radar-math.timer >/dev/null 2>&1 || true
   warn "按 --skip-math 未启用学院任务"
@@ -233,6 +240,7 @@ cat <<EOF
   看状态      systemctl list-timers 'notice-radar*' --all
   手动跑一次  systemctl start notice-radar-poll.service
   抓学院源    systemctl start notice-radar-math.service
+  发布到公开站 systemctl start notice-radar-publish.service
   看日志      tail -f $DATA_DIR/run.log
   看本轮成败  systemctl status notice-radar-poll.service --no-pager
   体检        sudo -u $APP_USER bash $APP_DIR/deploy/verify.sh

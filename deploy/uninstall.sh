@@ -16,11 +16,12 @@ done
 
 [ "$(id -u)" -eq 0 ] || { echo "需要 root：sudo bash deploy/uninstall.sh" >&2; exit 1; }
 
-for t in notice-radar-poll.timer notice-radar-math.timer; do
+for t in notice-radar-poll.timer notice-radar-math.timer notice-radar-publish.timer; do
   systemctl disable --now "$t" >/dev/null 2>&1 && echo "已停用：$t"
 done
 for u in notice-radar-poll.service notice-radar-poll.timer \
-         notice-radar-math.service notice-radar-math.timer; do
+         notice-radar-math.service notice-radar-math.timer \
+         notice-radar-publish.service notice-radar-publish.timer; do
   rm -f "/etc/systemd/system/$u" && echo "已删除：/etc/systemd/system/$u"
 done
 systemctl daemon-reload

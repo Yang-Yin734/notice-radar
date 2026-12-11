@@ -1,0 +1,14 @@
+# 模板：由 deploy/install.sh 直接写入
+# /etc/systemd/system/notice-radar-publish.timer
+[Unit]
+Description=notice-radar 定时发布电子科大数据（每 5 分钟）
+
+[Timer]
+# 与抓取同频但错开相位；脚本内有 flock 与语义哈希，没变化不会推送。
+OnCalendar=*-*-* *:03/5:00
+AccuracySec=30s
+Persistent=true
+Unit=notice-radar-publish.service
+
+[Install]
+WantedBy=timers.target

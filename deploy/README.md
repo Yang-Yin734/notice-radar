@@ -194,6 +194,35 @@ sudo -u radar bash /opt/notice-radar/deploy/verify.sh --rounds 2
 2. 再改 workflow（改完 Actions 会因 `paths` 触发一轮，看那轮有没有误发通知）
 3. 观察一天：通知条数与以前是否一致（**不应变多**，变多说明两步没改全）
 
+### 6.5 节点发布电子科大数据到公开站
+
+广州节点抓到的数据默认只在节点本地，公开站的 `data/schools/uestc.json` 仍由 Actions 生成，
+Actions 抓不到国内站点时就会滞后。发布链路补上这一步：
+
+1. 在节点上为运行用户生成一把**只对 `notice-radar-site` 可写**的部署密钥
+   （不要复用读私有源码仓的密钥，也不要把 Actions 的 `SITE_PUSH_TOKEN` 复制到节点）：
+
+   ```bash
+   sudo -u radar ssh-keygen -t ed25519 -N '' \
+     -C notice-radar-guangzhou-site-publish \
+     -f /var/lib/notice-radar/.ssh/notice-radar-site-deploy
+   cat /var/lib/notice-radar/.ssh/notice-radar-site-deploy.pub
+   ```
+
+   把公钥加到 GitHub `notice-radar-site` 仓库 Settings → Deploy keys，勾选 **Allow write access**。
+2. `notice-radar-publish.timer` 每 5 分钟跑 `deploy/publish-site.sh`：把节点
+   `history.json`/`runs.json` 与公开站现有归档做 union 合并（只增不减、跨栏目双胞胎去重），
+   只提交 `data/schools/uestc.json` 与 `feeds/uestc.xml` 两个文件。
+   条目变化立刻发；只有检查时间变新时最多每 10 分钟发一次心跳。
+3. Actions 整站同步时用同一个 `tools/merge-school-site.mjs` 把公开站现有
+   `uestc.json` 与本轮生成物再合并一次，所以节点发布不会被 Actions 的旧归档覆盖；
+   dashboard/目录索引里的电子科大计数可能暂时落后于按校文件，属已知不一致。
+4. 通知归属：节点是电子科大唯一通知方，Actions 的电子科大主抓取、补抓与学院抓取
+   都带 `--no-notify`。推送通道仍需在节点 `.env` 与配置里真正配好；发布数据不等于推送通知。
+
+回滚：停掉 `notice-radar-publish.timer` 即可，公开站保留最后一次合并结果；
+不要先撤 Actions 同步步的合并保留，否则下一次同步会把节点独有条目盖掉。
+
 ---
 
 ## 7. APK 的国内下载地址（可选，成本几块钱）
