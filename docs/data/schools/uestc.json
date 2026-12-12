@@ -3,23 +3,23 @@
  "name": "电子科技大学",
  "province": "四川省",
  "city": "成都市",
- "generatedAt": "2026-12-12T03:39:39.134Z",
- "total": 125,
+ "generatedAt": "2026-12-12T18:57:09.455Z",
+ "total": 128,
  "bySource": [
+  {
+   "sourceId": "news-notice",
+   "sourceName": "新闻网·公告",
+   "count": 32
+  },
   {
    "sourceId": "jwc-important",
    "sourceName": "教务处·重要公告",
-   "count": 19
+   "count": 21
   },
   {
    "sourceId": "math-jwgg",
    "sourceName": "数学科学学院·教务公告",
    "count": 20
-  },
-  {
-   "sourceId": "news-notice",
-   "sourceName": "新闻网·公告",
-   "count": 31
   },
   {
    "sourceId": "news-academic",
@@ -45,16 +45,7 @@
     "教务处·重要公告",
     "教务处·学生事务公告"
    ],
-   "count": 43
-  },
-  {
-   "id": "数学科学学院",
-   "name": "数学科学学院",
-   "sources": [
-    "数学科学学院·教务公告",
-    "数学科学学院·学生工作"
-   ],
-   "count": 41
+   "count": 45
   },
   {
    "id": "新闻网",
@@ -62,6 +53,15 @@
    "sources": [
     "新闻网·公告",
     "新闻网·学术"
+   ],
+   "count": 42
+  },
+  {
+   "id": "数学科学学院",
+   "name": "数学科学学院",
+   "sources": [
+    "数学科学学院·教务公告",
+    "数学科学学院·学生工作"
    ],
    "count": 41
   },
@@ -131,62 +131,111 @@
  "sourceChecks": {
   "jwc-important": {
    "name": "教务处·重要公告",
-   "checkedAt": "2026-12-12T03:37:20.840Z",
-   "lastSuccessAt": "2026-12-10T06:17:19.677Z",
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-12T18:54:12.583Z",
+   "lastSuccessAt": "2026-12-12T18:54:12.583Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 30
   },
   "jwc-student": {
    "name": "教务处·学生事务公告",
-   "checkedAt": "2026-12-12T03:37:20.840Z",
-   "lastSuccessAt": "2026-12-10T06:17:22.812Z",
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-12T18:54:12.583Z",
+   "lastSuccessAt": "2026-12-12T18:54:12.583Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 15
   },
   "news-notice": {
    "name": "新闻网·公告",
-   "checkedAt": "2026-12-12T03:37:20.840Z",
-   "lastSuccessAt": "2026-12-10T06:17:19.677Z",
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-12T18:54:12.583Z",
+   "lastSuccessAt": "2026-12-12T18:54:12.583Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 4
   },
   "news-academic": {
    "name": "新闻网·学术",
-   "checkedAt": "2026-12-12T03:37:20.840Z",
-   "lastSuccessAt": "2026-12-10T06:17:19.677Z",
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-12T18:54:13.957Z",
+   "lastSuccessAt": "2026-12-12T18:54:13.957Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 4
   },
   "gr-notice": {
    "name": "研究生院·通知",
-   "checkedAt": "2026-12-12T03:37:20.840Z",
-   "lastSuccessAt": "2026-12-10T06:17:19.677Z",
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-12T18:54:12.583Z",
+   "lastSuccessAt": "2026-12-12T18:54:12.583Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 20
   },
   "math-jwgg": {
    "name": "数学科学学院·教务公告",
-   "checkedAt": "2026-12-11T13:41:27.910Z",
-   "lastSuccessAt": "2026-12-11T13:41:27.910Z",
+   "checkedAt": "2026-12-12T13:41:17.107Z",
+   "lastSuccessAt": "2026-12-12T13:41:17.107Z",
    "outcome": "ok",
    "status": 200,
    "items": 15
   },
   "math-xsgz": {
    "name": "数学科学学院·学生工作",
-   "checkedAt": "2026-12-11T13:41:27.910Z",
-   "lastSuccessAt": "2026-12-11T13:41:27.910Z",
+   "checkedAt": "2026-12-12T13:41:17.107Z",
+   "lastSuccessAt": "2026-12-12T13:41:17.107Z",
    "outcome": "ok",
    "status": 200,
    "items": 15
   }
  },
  "items": [
+  {
+   "id": "ef3187d682a5b697",
+   "sourceId": "news-notice",
+   "sourceName": "新闻网·公告",
+   "school": "uestc",
+   "title": "成电讲坛 | 著名作家马伯庸：四个历史故事和我们的未来",
+   "url": "https://news.uestc.edu.cn/info/1016/46455.htm",
+   "date": "2026-12-11",
+   "tag": "文化",
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-12T18:54:12.589Z",
+   "unit": "新闻网"
+  },
+  {
+   "id": "913a59316b88d4a1",
+   "sourceId": "jwc-important",
+   "sourceName": "教务处·重要公告",
+   "school": "uestc",
+   "title": "2026-2027-1学期“数字系统实验I”考试（含重修）通知",
+   "url": "https://www.jwc.uestc.edu.cn/info/1126/24612.htm",
+   "date": "2026-12-10",
+   "tag": null,
+   "category": null,
+   "alsoIn": [
+    "教务处·学生事务公告"
+   ],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-12T18:54:12.589Z",
+   "unit": "教务处"
+  },
+  {
+   "id": "125053fcdc25b12d",
+   "sourceId": "jwc-important",
+   "sourceName": "教务处·重要公告",
+   "school": "uestc",
+   "title": "关于开展华为AI讲座报名的通知",
+   "url": "https://www.jwc.uestc.edu.cn/info/1127/24608.htm",
+   "date": "2026-12-09",
+   "tag": null,
+   "category": null,
+   "alsoIn": [
+    "教务处·学生事务公告"
+   ],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-12T18:54:12.589Z",
+   "unit": "教务处"
+  },
   {
    "id": "19b4ccd2a65db54e",
    "sourceId": "jwc-important",
