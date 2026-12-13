@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# 常驻节点 · 把电子科大数据发布到公开站（只写 uestc.json + feeds/uestc.xml）。
+# 常驻节点 · 把电子科大数据发布到公开站（uestc.json + feeds/uestc.xml + dashboard-data.json 电子科大部分）。
 #
 # 为什么单独一个 timer，而不是挂在 poll 后面：
 #   抓取成功与发布成功是两件事。发布失败不能把抓取判红，抓取失败也不该挡住
@@ -9,7 +9,7 @@
 #   - 只用一把仅对 notice-radar-site 可写的部署密钥（与读私有源码仓的密钥分离）；
 #   - site checkout 放在 DATA_DIR（仓库外），不会污染 /opt/notice-radar 的 git pull；
 #   - 合并走 tools/merge-school-site.mjs：公开归档只增不减，校验不过不推；
-#   - 只提交两个文件，其他学校与 version.json/APK 一律不碰；
+#   - 只提交三个文件：dashboard 只替换电子科大条目、其余学校原样保留（Actions schedule 被限流，全站汇总靠节点保鲜）；version.json/APK 不碰；
 #   - 条目变化立刻发；只有 sourceChecks 变新时最多每 10 分钟发一次心跳，
 #     避免 checkedAt 每 5 分钟变一次就产生一个提交。
 #
@@ -127,6 +127,11 @@ trap 'rm -rf "$tmp_dir"' EXIT
 for attempt in 1 2 3; do
   sync_site
   summary=$(merge_once "$tmp_dir/uestc.json" "$tmp_dir/uestc.xml")
+  dash_summary=$(node "$APP_DIR/tools/rebuild-dashboard.mjs" \
+    --dashboard="$SITE_DIR/dashboard-data.json" \
+    --school="$tmp_dir/uestc.json" \
+    --out="$tmp_dir/dashboard-data.json")
+  dash_changed=$(summary_field "$dash_summary" changed)
   total=$(summary_field "$summary" total)
   added=$(summary_field "$summary" addedIds)
   changed_items=$(summary_field "$summary" changedItems)
@@ -140,12 +145,12 @@ for attempt in 1 2 3; do
     exit 0
   fi
 
-  if [ "$semantic_hash" = "$last_hash" ] && [ "$FORCE" != "1" ]; then
+  if [ "$semantic_hash" = "$last_hash" ] && [ "$dash_changed" != "true" ] && [ "$FORCE" != "1" ]; then
     echo "▸ 公开数据无变化（$total 条），跳过发布"
     exit 0
   fi
 
-  if [ "$changed_items" != "true" ] && [ "$FORCE" != "1" ] && [ -n "$last_published" ]; then
+  if [ "$changed_items" != "true" ] && [ "$dash_changed" != "true" ] && [ "$FORCE" != "1" ] && [ -n "$last_published" ]; then
     age=$(node -e 'const t=Date.parse(process.argv[1]); process.stdout.write(Number.isFinite(t)?String(Math.floor((Date.now()-t)/1000)):"999999")' "$last_published")
     if [ "$age" -lt 600 ]; then
       echo "▸ 只有检查时间变新，距上次发布 ${age}s（<600s），本轮不发心跳"
@@ -155,7 +160,8 @@ for attempt in 1 2 3; do
 
   install -m 0644 "$tmp_dir/uestc.json" "$SITE_DIR/data/schools/uestc.json"
   install -m 0644 "$tmp_dir/uestc.xml" "$SITE_DIR/feeds/uestc.xml"
-  git -C "$SITE_DIR" add -- data/schools/uestc.json feeds/uestc.xml
+  install -m 0644 "$tmp_dir/dashboard-data.json" "$SITE_DIR/dashboard-data.json"
+  git -C "$SITE_DIR" add -- data/schools/uestc.json feeds/uestc.xml dashboard-data.json
   if git -C "$SITE_DIR" diff --cached --quiet; then
     write_state "$summary"
     echo "▸ 产物与公开站一致（$total 条），跳过推送"
