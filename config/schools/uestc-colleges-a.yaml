@@ -1,0 +1,72 @@
+# 电子科技大学学院级通知源（A 组：信通/电子/自动化/计算机/机电/光电/集成电路）
+#
+# 2026-12-13 实测：7 个学院站里只有信息与通信工程学院（www.sice.uestc.edu.cn）
+# 能用普通 HTTP 直接抓；其余 6 个（ese/auto/scse/smee/sose 返回 202、icse 返回 412，
+# 响应体约 2.4KB）都是瑞数类 JS 挑战 WAF，本项目不绕过，故未接入。
+# 若以后要接那 6 个，只能走数学科学学院那条路：requiresBrowser + 可见窗口低频渲染。
+#
+# 电子科大是本校，学院源不写 collectOnly，正常进推送/日报。
+# 关键词只做子串匹配（大小写不敏感），exclude 优先级高于 include。
+
+school: uestc
+name: 电子科技大学
+
+sources:
+  - id: sice-tzgg
+    name: 信息与通信工程学院·通知公告
+    # 学院站通知按科室分栏目（学生科/教务科/研究生科…），这里取学生科栏目，
+    # 奖学金/评优/助教/名单公示类学生通知主要落在这里。
+    # 列表结构：<div class="party-list"><ul><li><a href="../../info/1141/xxxxx.htm">
+    #   <div class="p-date"><span>2026</span> <b>12-09</b></div><p>标题</p></a></li>
+    url: https://www.sice.uestc.edu.cn/index/tzgg/xsk.htm
+    adapter: html-list
+    # 链接是 ../../info/... 形式，必须按页面地址解析，不能只给域名
+    baseUrl: https://www.sice.uestc.edu.cn/index/tzgg/xsk.htm
+    selectors:
+      item: div.party-list li
+      title: a p
+      link: a@href
+      date: div.p-date
+    include:
+      - 选课
+      - 退课
+      - 补选
+      - 重修
+      - 考试
+      - 缓考
+      - 补考
+      - 成绩
+      - 学籍
+      - 推免
+      - 保研
+      - 奖学金
+      - 助学金
+      - 助学
+      - 评优
+      - 评奖
+      - 困难认定
+      - 勤工
+      - 贷款
+      - 名单
+      - 公示
+      - 报名
+      - 竞赛
+      - 讲座
+      - 就业
+      - 实习
+      - 宣讲
+      - 综测
+      - 德育
+      - 毕业
+      - 答辩
+      - 转专业
+      - 分流
+    exclude:
+      - 招标
+      - 采购
+      - 中标
+      - 成交
+      - 校友
+      - 捐赠
+      - 人才招聘
+      - 教职工
