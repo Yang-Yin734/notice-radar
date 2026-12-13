@@ -3,7 +3,7 @@
  "name": "青岛农业大学",
  "province": "山东省",
  "city": "青岛市",
- "generatedAt": "2026-12-13T07:38:53.392Z",
+ "generatedAt": "2026-12-13T07:53:39.705Z",
  "total": 36,
  "bySource": [
   {
@@ -20,24 +20,30 @@
     "教务·通知公告"
    ],
    "count": 36
+  },
+  {
+   "id": "教务处",
+   "name": "教务处",
+   "sources": [],
+   "count": 0
   }
  ],
  "sourceCatalog": [
   {
    "id": "jwc-tzgg",
-   "name": "教务·通知公告",
-   "url": "https://jw.qau.edu.cn/",
-   "unit": "教务"
+   "name": "教务处·学生通知",
+   "url": "https://jw.qau.edu.cn/channel/xstz",
+   "unit": "教务处"
   }
  ],
  "sourceChecks": {
   "jwc-tzgg": {
-   "name": "教务·通知公告",
-   "checkedAt": "2026-12-13T07:37:15.467Z",
+   "name": "教务处·学生通知",
+   "checkedAt": "2026-12-13T07:51:34.660Z",
    "lastSuccessAt": "2026-12-13T07:37:15.467Z",
-   "outcome": "ok",
-   "status": 200,
-   "items": 76
+   "outcome": "error",
+   "status": null,
+   "items": 0
   }
  },
  "items": [
