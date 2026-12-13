@@ -1,0 +1,415 @@
+# 电子科技大学学院级通知源（D 组：电子/自动化/计算机/机电/光电/集成电路/生命）
+#
+# 2026-12-13 广州节点真 Chrome 渲染验证：学院站全是瑞数 WAF，curl 直抓 202，
+# 只能 requiresBrowser + 可见窗口低频渲染（同数学学院路线），云端跳过。
+# 电子科大是本校，不写 collectOnly，正常进推送/日报。
+
+school: uestc
+name: 电子科技大学
+
+sources:
+  - id: ese-tzgg
+    name: 电子科学与工程学院·通知公告
+    url: https://www.ese.uestc.edu.cn/tzgg/zxtz.htm
+    adapter: html-list
+    requiresBrowser: true
+    browserHeadless: false
+    browserExpect: 电子
+    baseUrl: https://www.ese.uestc.edu.cn/tzgg/zxtz.htm
+    note: 最新通知栏目，站群模板 .wz-list
+    selectors:
+      item: .wz-list li
+      title: a h3
+      link: a@href
+      date: a p
+    include:
+      - 选课
+      - 退课
+      - 补选
+      - 重修
+      - 考试
+      - 缓考
+      - 补考
+      - 成绩
+      - 学籍
+      - 推免
+      - 保研
+      - 奖学金
+      - 助学金
+      - 助学
+      - 评优
+      - 评奖
+      - 困难认定
+      - 勤工
+      - 贷款
+      - 名单
+      - 公示
+      - 报名
+      - 竞赛
+      - 讲座
+      - 就业
+      - 实习
+      - 宣讲
+      - 综测
+      - 德育
+      - 毕业
+      - 答辩
+      - 转专业
+      - 分流
+    exclude:
+      - 招标
+      - 采购
+      - 中标
+      - 成交
+      - 校友
+      - 捐赠
+      - 人才招聘
+      - 教职工
+
+  - id: auto-tzgg
+    name: 自动化工程学院·通知公告
+    url: https://www.auto.uestc.edu.cn/xwgg/tzgs.htm
+    adapter: html-list
+    requiresBrowser: true
+    browserHeadless: false
+    browserExpect: 自动化
+    baseUrl: https://www.auto.uestc.edu.cn/xwgg/tzgs.htm
+    note: 通知公示栏目，日期 年+月-日 分开
+    selectors:
+      item: .tzgg li
+      title: a@title
+      link: a@href
+      date: div.date
+    include:
+      - 选课
+      - 退课
+      - 补选
+      - 重修
+      - 考试
+      - 缓考
+      - 补考
+      - 成绩
+      - 学籍
+      - 推免
+      - 保研
+      - 奖学金
+      - 助学金
+      - 助学
+      - 评优
+      - 评奖
+      - 困难认定
+      - 勤工
+      - 贷款
+      - 名单
+      - 公示
+      - 报名
+      - 竞赛
+      - 讲座
+      - 就业
+      - 实习
+      - 宣讲
+      - 综测
+      - 德育
+      - 毕业
+      - 答辩
+      - 转专业
+      - 分流
+    exclude:
+      - 招标
+      - 采购
+      - 中标
+      - 成交
+      - 校友
+      - 捐赠
+      - 人才招聘
+      - 教职工
+
+  - id: scse-tzgg
+    name: 计算机科学与工程学院·通知公告
+    url: https://www.scse.uestc.edu.cn/tzgg/bgs.htm
+    adapter: html-list
+    requiresBrowser: true
+    browserHeadless: false
+    browserExpect: 计算机
+    baseUrl: https://www.scse.uestc.edu.cn/tzgg/bgs.htm
+    note: 通知公告·办公室栏目
+    selectors:
+      item: .text-list li
+      title: a@title
+      link: a@href
+      date: span.date
+    include:
+      - 选课
+      - 退课
+      - 补选
+      - 重修
+      - 考试
+      - 缓考
+      - 补考
+      - 成绩
+      - 学籍
+      - 推免
+      - 保研
+      - 奖学金
+      - 助学金
+      - 助学
+      - 评优
+      - 评奖
+      - 困难认定
+      - 勤工
+      - 贷款
+      - 名单
+      - 公示
+      - 报名
+      - 竞赛
+      - 讲座
+      - 就业
+      - 实习
+      - 宣讲
+      - 综测
+      - 德育
+      - 毕业
+      - 答辩
+      - 转专业
+      - 分流
+    exclude:
+      - 招标
+      - 采购
+      - 中标
+      - 成交
+      - 校友
+      - 捐赠
+      - 人才招聘
+      - 教职工
+
+  - id: smee-tzgg
+    name: 机械与电气工程学院·通知公告
+    url: https://www.smee.uestc.edu.cn/index/tzgg1.htm
+    adapter: html-list
+    requiresBrowser: true
+    browserHeadless: false
+    browserExpect: 机械
+    baseUrl: https://www.smee.uestc.edu.cn/index/tzgg1.htm
+    note: 条目本身是 a，标题在第二个 span
+    selectors:
+      item: ul.news-list a
+      title: span:nth-child(2)
+      link: "@href"
+      date: span.news-time
+    include:
+      - 选课
+      - 退课
+      - 补选
+      - 重修
+      - 考试
+      - 缓考
+      - 补考
+      - 成绩
+      - 学籍
+      - 推免
+      - 保研
+      - 奖学金
+      - 助学金
+      - 助学
+      - 评优
+      - 评奖
+      - 困难认定
+      - 勤工
+      - 贷款
+      - 名单
+      - 公示
+      - 报名
+      - 竞赛
+      - 讲座
+      - 就业
+      - 实习
+      - 宣讲
+      - 综测
+      - 德育
+      - 毕业
+      - 答辩
+      - 转专业
+      - 分流
+    exclude:
+      - 招标
+      - 采购
+      - 中标
+      - 成交
+      - 校友
+      - 捐赠
+      - 人才招聘
+      - 教职工
+
+  - id: sose-tzgg
+    name: 光电科学与工程学院·通知公告
+    url: https://sose.uestc.edu.cn/index/tzgg.htm
+    adapter: html-list
+    requiresBrowser: true
+    browserHeadless: false
+    browserExpect: 光电
+    baseUrl: https://sose.uestc.edu.cn/index/tzgg.htm
+    note: 日期块 日/年.月 分开
+    selectors:
+      item: .ej_list li
+      title: a@title
+      link: a@href
+      date: .sj
+    include:
+      - 选课
+      - 退课
+      - 补选
+      - 重修
+      - 考试
+      - 缓考
+      - 补考
+      - 成绩
+      - 学籍
+      - 推免
+      - 保研
+      - 奖学金
+      - 助学金
+      - 助学
+      - 评优
+      - 评奖
+      - 困难认定
+      - 勤工
+      - 贷款
+      - 名单
+      - 公示
+      - 报名
+      - 竞赛
+      - 讲座
+      - 就业
+      - 实习
+      - 宣讲
+      - 综测
+      - 德育
+      - 毕业
+      - 答辩
+      - 转专业
+      - 分流
+    exclude:
+      - 招标
+      - 采购
+      - 中标
+      - 成交
+      - 校友
+      - 捐赠
+      - 人才招聘
+      - 教职工
+
+  - id: icse-tzgg
+    name: 集成电路科学与工程学院·通知公告
+    url: https://icse.uestc.edu.cn/tzgg/xstz.htm
+    adapter: html-list
+    requiresBrowser: true
+    browserHeadless: false
+    browserExpect: 集成电路
+    baseUrl: https://icse.uestc.edu.cn/tzgg/xstz.htm
+    note: 学生通知栏目（避开教职工通知）
+    selectors:
+      item: .lists li
+      title: a@title
+      link: a@href
+      date: a span
+    include:
+      - 选课
+      - 退课
+      - 补选
+      - 重修
+      - 考试
+      - 缓考
+      - 补考
+      - 成绩
+      - 学籍
+      - 推免
+      - 保研
+      - 奖学金
+      - 助学金
+      - 助学
+      - 评优
+      - 评奖
+      - 困难认定
+      - 勤工
+      - 贷款
+      - 名单
+      - 公示
+      - 报名
+      - 竞赛
+      - 讲座
+      - 就业
+      - 实习
+      - 宣讲
+      - 综测
+      - 德育
+      - 毕业
+      - 答辩
+      - 转专业
+      - 分流
+    exclude:
+      - 招标
+      - 采购
+      - 中标
+      - 成交
+      - 校友
+      - 捐赠
+      - 人才招聘
+      - 教职工
+
+  - id: life-tzgg
+    name: 生命科学与技术学院·通知公告
+    url: https://www.life.uestc.edu.cn/gs/j___w___k.htm
+    adapter: html-list
+    requiresBrowser: true
+    browserHeadless: false
+    browserExpect: 生命
+    baseUrl: https://www.life.uestc.edu.cn/gs/j___w___k.htm
+    note: 通知栏目 tz.htm 已停更至 2023，改用仍更新的公示栏目
+    selectors:
+      item: ul.jg-list li
+      title: a@title
+      link: a@href
+      date: div
+    include:
+      - 选课
+      - 退课
+      - 补选
+      - 重修
+      - 考试
+      - 缓考
+      - 补考
+      - 成绩
+      - 学籍
+      - 推免
+      - 保研
+      - 奖学金
+      - 助学金
+      - 助学
+      - 评优
+      - 评奖
+      - 困难认定
+      - 勤工
+      - 贷款
+      - 名单
+      - 公示
+      - 报名
+      - 竞赛
+      - 讲座
+      - 就业
+      - 实习
+      - 宣讲
+      - 综测
+      - 德育
+      - 毕业
+      - 答辩
+      - 转专业
+      - 分流
+    exclude:
+      - 招标
+      - 采购
+      - 中标
+      - 成交
+      - 校友
+      - 捐赠
+      - 人才招聘
+      - 教职工

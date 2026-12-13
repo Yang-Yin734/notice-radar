@@ -1,0 +1,360 @@
+# 电子科技大学学院级通知源（E 组：物理/材料/资环/经管/公管/外院/马院）
+#
+# 2026-12-13 广州节点真 Chrome 渲染验证：学院站均为瑞数 WAF，普通抓取 202，
+# 故全部 requiresBrowser + 可见窗口低频渲染（同数学科学学院路线，云端跳过）。
+# 公共管理学院官网 www.rw.uestc.edu.cn 域名已 NXDOMAIN（节点实测），未接入；
+# MPA 教育中心是项目站，不冒充学院源。
+# 电子科大是本校，学院源不写 collectOnly，正常进推送/日报。
+
+school: uestc
+name: 电子科技大学
+
+sources:
+  - id: sp-tzgg
+    name: 物理学院·通知公告
+    # 通知公告按科室分栏目，取本科教务栏目；列表 li 内（wow 动画类时序不稳，用 :has 定位） .time 日期块 + .txt a 标题
+    url: https://www.sp.uestc.edu.cn/index/tzgg/bkjw.htm
+    adapter: html-list
+    requiresBrowser: true
+    browserHeadless: false
+    browserExpect: 物理
+    baseUrl: https://www.sp.uestc.edu.cn/index/tzgg/bkjw.htm
+    selectors:
+      item: li:has(div.txt)
+      title: .txt a@title
+      link: .txt a@href
+      date: .time
+    include:
+      - 选课
+      - 退课
+      - 补选
+      - 重修
+      - 考试
+      - 缓考
+      - 补考
+      - 成绩
+      - 学籍
+      - 推免
+      - 保研
+      - 奖学金
+      - 助学金
+      - 助学
+      - 评优
+      - 评奖
+      - 困难认定
+      - 勤工
+      - 贷款
+      - 名单
+      - 公示
+      - 报名
+      - 竞赛
+      - 讲座
+      - 就业
+      - 实习
+      - 宣讲
+      - 综测
+      - 德育
+      - 毕业
+      - 答辩
+      - 转专业
+      - 分流
+    exclude:
+      - 招标
+      - 采购
+      - 中标
+      - 成交
+      - 校友
+      - 捐赠
+      - 人才招聘
+      - 教职工
+      - 诚聘
+  - id: materials-tzgg
+    name: 材料与能源学院·通知公告
+    # 通知公告按板块分栏目，取学生工作栏目；列表 ul.list li 内 h3 标题 + em 日期
+    url: https://materials.uestc.edu.cn/xsgz/tzgg.htm
+    adapter: html-list
+    requiresBrowser: true
+    browserHeadless: false
+    browserExpect: 材料
+    baseUrl: https://materials.uestc.edu.cn/xsgz/tzgg.htm
+    selectors:
+      item: div.newlist1 ul.list li
+      title: h3
+      link: a@href
+      date: em
+    include:
+      - 选课
+      - 退课
+      - 补选
+      - 重修
+      - 考试
+      - 缓考
+      - 补考
+      - 成绩
+      - 学籍
+      - 推免
+      - 保研
+      - 奖学金
+      - 助学金
+      - 助学
+      - 评优
+      - 评奖
+      - 困难认定
+      - 勤工
+      - 贷款
+      - 名单
+      - 公示
+      - 报名
+      - 竞赛
+      - 讲座
+      - 就业
+      - 实习
+      - 宣讲
+      - 综测
+      - 德育
+      - 毕业
+      - 答辩
+      - 转专业
+      - 分流
+    exclude:
+      - 招标
+      - 采购
+      - 中标
+      - 成交
+      - 校友
+      - 捐赠
+      - 人才招聘
+      - 教职工
+      - 诚聘
+  - id: sre-tzgg
+    name: 资源与环境学院·通知公告
+    # 学院公告栏目；列表 div.list-cont li 内 span.tit a 标题 + span.time 日期
+    url: https://www.sre.uestc.edu.cn/tzgg/xygg.htm
+    adapter: html-list
+    requiresBrowser: true
+    browserHeadless: false
+    browserExpect: 资源
+    baseUrl: https://www.sre.uestc.edu.cn/tzgg/xygg.htm
+    selectors:
+      item: div.list-cont li
+      title: span.tit a
+      link: span.tit a@href
+      date: span.time
+    include:
+      - 选课
+      - 退课
+      - 补选
+      - 重修
+      - 考试
+      - 缓考
+      - 补考
+      - 成绩
+      - 学籍
+      - 推免
+      - 保研
+      - 奖学金
+      - 助学金
+      - 助学
+      - 评优
+      - 评奖
+      - 困难认定
+      - 勤工
+      - 贷款
+      - 名单
+      - 公示
+      - 报名
+      - 竞赛
+      - 讲座
+      - 就业
+      - 实习
+      - 宣讲
+      - 综测
+      - 德育
+      - 毕业
+      - 答辩
+      - 转专业
+      - 分流
+    exclude:
+      - 招标
+      - 采购
+      - 中标
+      - 成交
+      - 校友
+      - 捐赠
+      - 人才招聘
+      - 教职工
+      - 诚聘
+  - id: mgmt-tzgg
+    name: 经济与管理学院·通知公告
+    # 通知公告分综合/学生/教职工，取学生通知栏目；列表 div.notice-list li 内 a span 日期
+    url: https://www.mgmt.uestc.edu.cn/index/tzgg/xstz.htm
+    adapter: html-list
+    requiresBrowser: true
+    browserHeadless: false
+    browserExpect: 经济
+    baseUrl: https://www.mgmt.uestc.edu.cn/index/tzgg/xstz.htm
+    selectors:
+      item: div.notice-list li
+      title: a@title
+      link: a@href
+      date: a span
+    include:
+      - 选课
+      - 退课
+      - 补选
+      - 重修
+      - 考试
+      - 缓考
+      - 补考
+      - 成绩
+      - 学籍
+      - 推免
+      - 保研
+      - 奖学金
+      - 助学金
+      - 助学
+      - 评优
+      - 评奖
+      - 困难认定
+      - 勤工
+      - 贷款
+      - 名单
+      - 公示
+      - 报名
+      - 竞赛
+      - 讲座
+      - 就业
+      - 实习
+      - 宣讲
+      - 综测
+      - 德育
+      - 毕业
+      - 答辩
+      - 转专业
+      - 分流
+    exclude:
+      - 招标
+      - 采购
+      - 中标
+      - 成交
+      - 校友
+      - 捐赠
+      - 人才招聘
+      - 教职工
+      - 诚聘
+  - id: fl-tzgg
+    name: 外国语学院·通知公告
+    # 学院公告栏目（信息公告父栏目已停更至 2024 年）；列表 ul.txt-ul li 内 div.txt-ul-date 日期块
+    url: https://www.fl.uestc.edu.cn/xwzx/xxgg/xygg.htm
+    adapter: html-list
+    requiresBrowser: true
+    browserHeadless: false
+    browserExpect: 外国语
+    baseUrl: https://www.fl.uestc.edu.cn/xwzx/xxgg/xygg.htm
+    selectors:
+      item: ul.txt-ul li
+      title: a@title
+      link: a@href
+      date: div.txt-ul-date
+    include:
+      - 选课
+      - 退课
+      - 补选
+      - 重修
+      - 考试
+      - 缓考
+      - 补考
+      - 成绩
+      - 学籍
+      - 推免
+      - 保研
+      - 奖学金
+      - 助学金
+      - 助学
+      - 评优
+      - 评奖
+      - 困难认定
+      - 勤工
+      - 贷款
+      - 名单
+      - 公示
+      - 报名
+      - 竞赛
+      - 讲座
+      - 就业
+      - 实习
+      - 宣讲
+      - 综测
+      - 德育
+      - 毕业
+      - 答辩
+      - 转专业
+      - 分流
+    exclude:
+      - 招标
+      - 采购
+      - 中标
+      - 成交
+      - 校友
+      - 捐赠
+      - 人才招聘
+      - 教职工
+      - 诚聘
+  - id: marxism-tzgg
+    name: 马克思主义学院·通知公告
+    # 通知公告栏目；列表 div.main-text-list li 内 div.date 日期 + a 标题
+    url: https://marxism.uestc.edu.cn/index/tzgg.htm
+    adapter: html-list
+    requiresBrowser: true
+    browserHeadless: false
+    browserExpect: 马克思主义
+    baseUrl: https://marxism.uestc.edu.cn/index/tzgg.htm
+    selectors:
+      item: div.main-text-list li
+      title: a@title
+      link: a@href
+      date: div.date
+    include:
+      - 选课
+      - 退课
+      - 补选
+      - 重修
+      - 考试
+      - 缓考
+      - 补考
+      - 成绩
+      - 学籍
+      - 推免
+      - 保研
+      - 奖学金
+      - 助学金
+      - 助学
+      - 评优
+      - 评奖
+      - 困难认定
+      - 勤工
+      - 贷款
+      - 名单
+      - 公示
+      - 报名
+      - 竞赛
+      - 讲座
+      - 就业
+      - 实习
+      - 宣讲
+      - 综测
+      - 德育
+      - 毕业
+      - 答辩
+      - 转专业
+      - 分流
+    exclude:
+      - 招标
+      - 采购
+      - 中标
+      - 成交
+      - 校友
+      - 捐赠
+      - 人才招聘
+      - 教职工
+      - 诚聘

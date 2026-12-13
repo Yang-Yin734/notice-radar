@@ -1,0 +1,113 @@
+# 电子科技大学学院通知源（F 组）：格拉斯哥 / 英才实验 / 航空航天 / 医学院 /
+# 基础与前沿研究院 / 信息与软件工程学院。
+#
+# 学院官网均部署瑞数 JS 挑战 WAF，curl 直抓回 202/412 挑战页；
+# 2026-12-13 在广州节点用真 Chrome（xvfb 可见窗口）渲染验证栏目与选择器。
+# 因此全部 requiresBrowser: true + browserHeadless: false，低频渲染抓取，
+# 云端无头环境自动跳过（本项目不做指纹伪装）。
+
+school: uestc
+name: 电子科技大学
+
+sources:
+  - id: gla-tzgg
+    name: 格拉斯哥学院·通知公告
+    url: https://www.gla.uestc.edu.cn/xssw/xysh/xsgg.htm
+    adapter: html-list
+    requiresBrowser: true
+    browserHeadless: false
+    browserExpect: 格拉斯哥
+    baseUrl: https://www.gla.uestc.edu.cn/xssw/xysh/xsgg.htm
+    note: 学生公告栏目（名单公示/志愿者招募类）；列表为 dl/dt/dd 结构
+    selectors:
+      item: div.main-text-list dl
+      title: dt a@title
+      link: dt a@href
+      date: div.date
+    include: [选课, 退课, 补选, 重修, 考试, 缓考, 补考, 成绩, 学籍, 推免, 保研, 奖学金, 助学金, 评优, 四六级, 竞赛, 报名, 名单, 公示, 毕业, 学位, 志愿者, 实习, 就业]
+    exclude: [招标, 采购, 中标, 成交, 校友, 捐赠, 座谈, 来访]
+
+  - id: yingcai-tzgg
+    name: 英才实验学院·通知公告
+    url: https://www.yingcai.uestc.edu.cn/index/tzgg.htm
+    adapter: html-list
+    requiresBrowser: true
+    browserHeadless: false
+    browserExpect: 英才
+    baseUrl: https://www.yingcai.uestc.edu.cn/index/tzgg.htm
+    note: 教学管理/教学安排通知为主（考试安排、科研训练等）
+    selectors:
+      item: div.newslist li
+      title: a@title
+      link: a@href
+      date: div.date
+    include: [选课, 退课, 补选, 重修, 考试, 缓考, 补考, 成绩, 学籍, 推免, 保研, 奖学金, 助学金, 评优, 四六级, 竞赛, 报名, 名单, 公示, 毕业, 学位, 科研训练, 教学]
+    exclude: [招标, 采购, 中标, 成交, 校友, 捐赠, 座谈, 来访]
+
+  - id: iaa-tzgg
+    name: 航空航天学院·通知公告
+    url: https://www.iaa.uestc.edu.cn/tzgg1.htm
+    adapter: html-list
+    requiresBrowser: true
+    browserHeadless: false
+    browserExpect: 航空航天
+    baseUrl: https://www.iaa.uestc.edu.cn/tzgg1.htm
+    note: 通知公告聚合页（各子栏目混合）；列表项本身是 a.card_item
+    selectors:
+      item: a.card_item
+      title: div.left_item
+      link: '@href'
+      date: div.right_item
+    include: [选课, 退课, 补选, 重修, 考试, 缓考, 补考, 成绩, 学籍, 推免, 保研, 奖学金, 助学金, 评优, 四六级, 竞赛, 报名, 名单, 公示, 毕业, 学位, 助教, 实习, 就业]
+    exclude: [招标, 采购, 中标, 成交, 校友, 捐赠, 座谈, 来访, 人才招聘]
+
+  - id: med-tzgg
+    name: 医学院·通知公告
+    url: https://www.med.uestc.edu.cn/index/tzgg.htm
+    adapter: html-list
+    requiresBrowser: true
+    browserHeadless: false
+    browserExpect: 医学院
+    baseUrl: https://www.med.uestc.edu.cn/index/tzgg.htm
+    note: 通知公告聚合页；日期为月-日与年份分开的 tx-date 块
+    selectors:
+      item: div.txt-list li
+      title: h3
+      link: a@href
+      date: div.tx-date
+    include: [选课, 退课, 补选, 重修, 考试, 缓考, 补考, 成绩, 学籍, 推免, 保研, 奖学金, 助学金, 评优, 四六级, 竞赛, 报名, 名单, 公示, 毕业, 学位, 实习, 就业, 招生]
+    exclude: [招标, 采购, 中标, 成交, 校友, 捐赠, 座谈, 来访]
+
+  - id: iffs-tzgg
+    name: 基础与前沿研究院·通知公告
+    url: https://www.iffs.uestc.edu.cn/xwtz/tzgg/rcpy.htm
+    adapter: html-list
+    requiresBrowser: true
+    browserHeadless: false
+    browserExpect: 基础与前沿
+    baseUrl: https://www.iffs.uestc.edu.cn/xwtz/tzgg/rcpy.htm
+    note: 通知公告下人才培养子栏目（学位/答辩/活动加分类）；日期在 time 标签
+    selectors:
+      item: ul.list li
+      title: a@title
+      link: a@href
+      date: time
+    include: [选课, 考试, 成绩, 学籍, 推免, 保研, 奖学金, 助学金, 竞赛, 报名, 名单, 公示, 毕业, 学位, 答辩, 招生, 活动加分]
+    exclude: [招标, 采购, 中标, 成交, 校友, 捐赠, 座谈, 来访]
+
+  - id: sise-tzgg
+    name: 信息与软件工程学院·通知公告
+    url: https://sise.uestc.edu.cn/xwtz/tzgg.htm
+    adapter: html-list
+    requiresBrowser: true
+    browserHeadless: false
+    browserExpect: 信息与软件
+    baseUrl: https://sise.uestc.edu.cn/xwtz/tzgg.htm
+    note: 新闻通知下通知公告栏目；列表项为 div.list-content 内的 a
+    selectors:
+      item: div.list-content a
+      title: h2
+      link: '@href'
+      date: span
+    include: [选课, 退课, 补选, 重修, 考试, 缓考, 补考, 成绩, 学籍, 推免, 保研, 奖学金, 助学金, 评优, 四六级, 竞赛, 报名, 名单, 公示, 毕业, 学位, 实习, 就业]
+    exclude: [招标, 采购, 中标, 成交, 校友, 捐赠, 座谈, 来访, 试运行]
