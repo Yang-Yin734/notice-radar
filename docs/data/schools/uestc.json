@@ -3,8 +3,8 @@
  "name": "电子科技大学",
  "province": "四川省",
  "city": "成都市",
- "generatedAt": "2026-12-13T07:53:39.705Z",
- "total": 128,
+ "generatedAt": "2026-12-13T07:59:06.592Z",
+ "total": 133,
  "bySource": [
   {
    "sourceId": "news-notice",
@@ -30,6 +30,11 @@
    "sourceId": "math-xsgz",
    "sourceName": "数学科学学院·学生工作",
    "count": 21
+  },
+  {
+   "sourceId": "sice-tzgg",
+   "sourceName": "信息与通信工程学院·通知公告",
+   "count": 5
   },
   {
    "sourceId": "jwc-student",
@@ -64,6 +69,14 @@
     "数学科学学院·学生工作"
    ],
    "count": 41
+  },
+  {
+   "id": "信息与通信工程学院",
+   "name": "信息与通信工程学院",
+   "sources": [
+    "信息与通信工程学院·通知公告"
+   ],
+   "count": 5
   },
   {
    "id": "研究生院",
@@ -131,43 +144,43 @@
  "sourceChecks": {
   "jwc-important": {
    "name": "教务处·重要公告",
-   "checkedAt": "2026-12-13T07:47:39.479Z",
-   "lastSuccessAt": "2026-12-13T07:34:46.980Z",
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-13T07:54:08.279Z",
+   "lastSuccessAt": "2026-12-13T07:54:08.279Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 30
   },
   "jwc-student": {
    "name": "教务处·学生事务公告",
-   "checkedAt": "2026-12-13T07:47:39.479Z",
-   "lastSuccessAt": "2026-12-13T07:34:46.980Z",
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-13T07:54:08.279Z",
+   "lastSuccessAt": "2026-12-13T07:54:08.279Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 15
   },
   "news-notice": {
    "name": "新闻网·公告",
-   "checkedAt": "2026-12-13T07:47:39.479Z",
-   "lastSuccessAt": "2026-12-13T07:34:46.980Z",
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-13T07:54:08.279Z",
+   "lastSuccessAt": "2026-12-13T07:54:08.279Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 4
   },
   "news-academic": {
    "name": "新闻网·学术",
-   "checkedAt": "2026-12-13T07:47:39.479Z",
-   "lastSuccessAt": "2026-12-13T07:34:46.980Z",
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-13T07:54:08.279Z",
+   "lastSuccessAt": "2026-12-13T07:54:08.279Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 4
   },
   "gr-notice": {
    "name": "研究生院·通知",
-   "checkedAt": "2026-12-13T07:47:39.479Z",
-   "lastSuccessAt": "2026-12-13T07:34:46.980Z",
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-13T07:54:08.279Z",
+   "lastSuccessAt": "2026-12-13T07:54:08.279Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 20
   },
   "math-jwgg": {
    "name": "数学科学学院·教务公告",
@@ -184,6 +197,14 @@
    "outcome": "ok",
    "status": 200,
    "items": 15
+  },
+  "sice-tzgg": {
+   "name": "信息与通信工程学院·通知公告",
+   "checkedAt": "2026-12-13T07:58:06.936Z",
+   "lastSuccessAt": "2026-12-13T07:58:06.936Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 10
   }
  },
  "items": [
@@ -425,6 +446,21 @@
    "unit": "数学科学学院"
   },
   {
+   "id": "036cc3cd6cb5d8c3",
+   "sourceId": "sice-tzgg",
+   "sourceName": "信息与通信工程学院·通知公告",
+   "school": "uestc",
+   "title": "2026年信通学院“优秀班级”拟推荐名单公示",
+   "url": "https://www.sice.uestc.edu.cn/info/1141/16885.htm",
+   "date": "2026-11-27",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-13T07:58:06.944Z",
+   "unit": "信息与通信工程学院"
+  },
+  {
    "id": "58ec35a0225f1bee",
    "sourceId": "jwc-important",
    "sourceName": "教务处·重要公告",
@@ -453,6 +489,21 @@
    "tier": "digest",
    "firstSeenAt": "2026-11-25T06:59:38.752Z",
    "unit": "数学科学学院"
+  },
+  {
+   "id": "cf5e0622a34dbd97",
+   "sourceId": "sice-tzgg",
+   "sourceName": "信息与通信工程学院·通知公告",
+   "school": "uestc",
+   "title": "关于学院2027年研究生学业奖学金和国家奖学金评定实施细则修订收集意见的通知",
+   "url": "https://www.sice.uestc.edu.cn/info/1141/16873.htm",
+   "date": "2026-11-24",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-13T07:58:06.944Z",
+   "unit": "信息与通信工程学院"
   },
   {
    "id": "40798ac8b19a113d",
@@ -649,6 +700,21 @@
    "unit": "新闻网"
   },
   {
+   "id": "f853bc53d00b9de9",
+   "sourceId": "sice-tzgg",
+   "sourceName": "信息与通信工程学院·通知公告",
+   "school": "uestc",
+   "title": "关于开展2026年信息与通信工程学院研究生专项奖学金评定的通知",
+   "url": "https://www.sice.uestc.edu.cn/info/1141/16828.htm",
+   "date": "2026-11-11",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-13T07:58:06.944Z",
+   "unit": "信息与通信工程学院"
+  },
+  {
    "id": "9e3a02ab3649304f",
    "sourceId": "jwc-important",
    "sourceName": "教务处·重要公告",
@@ -803,6 +869,36 @@
    "tier": "urgent",
    "firstSeenAt": "2026-11-02T04:26:17.999Z",
    "unit": "数学科学学院"
+  },
+  {
+   "id": "6bafdfec01a78f34",
+   "sourceId": "sice-tzgg",
+   "sourceName": "信息与通信工程学院·通知公告",
+   "school": "uestc",
+   "title": "关于开展2026年小米特等奖学金评选工作的通知",
+   "url": "https://www.sice.uestc.edu.cn/info/1141/16774.htm",
+   "date": "2026-11-01",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-13T07:58:06.944Z",
+   "unit": "信息与通信工程学院"
+  },
+  {
+   "id": "5cd8028892282afa",
+   "sourceId": "sice-tzgg",
+   "sourceName": "信息与通信工程学院·通知公告",
+   "school": "uestc",
+   "title": "信息与通信工程学院2027届省级优秀毕业生（研究生）和校级优秀毕业生（研究生）评选通知",
+   "url": "https://www.sice.uestc.edu.cn/info/1141/16773.htm",
+   "date": "2026-10-31",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-13T07:58:06.944Z",
+   "unit": "信息与通信工程学院"
   },
   {
    "id": "3a2bef5b92863703",
