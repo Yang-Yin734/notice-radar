@@ -1,0 +1,91 @@
+# 北京大学学院级通知源（信息科学技术/数学科学/物理/生命科学/中国语言文学系/经济）
+#
+# 2026-12-14 直抓验证：以下 6 个学院站均可用普通 HTTP 直接抓取，doctor 全部正常。
+# 化学/光华/法学院空响应跳过，未接入。
+# 环境学院 https://cese.pku.edu.cn/tzgg/index.htm 可用待扩容，本次未接入。
+#
+# 学院源只采集不推送（collectOnly），include/exclude 沿用 config/schools/pku.yaml 词表。
+# 关键词只做子串匹配（大小写不敏感），exclude 优先级高于 include。
+
+school: pku
+name: 北京大学
+
+sources:
+  - id: eecs-tzgg
+    name: 信息科学技术学院·通知公告
+    url: https://eecs.pku.edu.cn/jyjx/tzgg.htm
+    adapter: html-list
+    collectOnly: true
+    selectors:
+      item: ul.list-text li
+      title: div.tit
+      link: a@href
+      date: div.date
+    include: [毕业, 学籍, 教学, 排课, 选课, 退课, 考试, 报名, 推免, 成绩, 学位, 辅修, 转专业]
+    exclude: [招聘, 招标, 采购, 处分, 退学, 名单]
+
+  - id: math-zygg
+    name: 数学科学学院·重要公告
+    url: https://math.pku.edu.cn/zygg/index.htm
+    adapter: html-list
+    collectOnly: true
+    selectors:
+      item: ul.subNewsList li
+      title: a h3
+      link: a@href
+      date: a span
+    include: [毕业, 学籍, 教学, 排课, 选课, 退课, 考试, 报名, 推免, 成绩, 学位, 辅修, 转专业]
+    exclude: [招聘, 招标, 采购, 处分, 退学, 名单]
+
+  - id: phy-tzgg
+    name: 物理学院·通知公告
+    url: https://www.phy.pku.edu.cn/xwgg/tzgg.htm
+    adapter: html-list
+    collectOnly: true
+    selectors:
+      item: ul.news-list li
+      title: a
+      link: a@href
+      date: span
+    include: [毕业, 学籍, 教学, 排课, 选课, 退课, 考试, 报名, 推免, 成绩, 学位, 辅修, 转专业]
+    exclude: [招聘, 招标, 采购, 处分, 退学, 名单]
+
+  - id: bio-tzgg
+    name: 生命科学学院·通知公告
+    url: https://www.bio.pku.edu.cn/homes/Index/news/21/21.html
+    adapter: html-list
+    collectOnly: true
+    selectors:
+      item: div.normal_list li
+      title: a p
+      link: a@href
+      date: span.date
+    include: [毕业, 学籍, 教学, 排课, 选课, 退课, 考试, 报名, 推免, 成绩, 学位, 辅修, 转专业]
+    exclude: [招聘, 招标, 采购, 处分, 退学, 名单]
+
+  - id: chinese-bxgg
+    name: 中国语言文学系·本系公告
+    url: https://chinese.pku.edu.cn/xwgg/bxgg/index.htm
+    adapter: html-list
+    collectOnly: true
+    selectors:
+      item: ul.list6 li
+      title: a
+      link: a@href
+      date: span.date
+    include: [毕业, 学籍, 教学, 排课, 选课, 退课, 考试, 报名, 推免, 成绩, 学位, 辅修, 转专业]
+    exclude: [招聘, 招标, 采购, 处分, 退学, 名单]
+
+  - id: econ-tzgg
+    name: 经济学院·通知公告
+    url: https://econ.pku.edu.cn/jxxm_20211101101134110383/jxtzgg/index.htm
+    adapter: html-list
+    collectOnly: true
+    note: 日期为英文格式（如 November 02, 2026），现有日期解析器解析不了，条目日期为空
+    selectors:
+      item: ul.sub-list01 li
+      title: a h3
+      link: a@href
+      date: span.news-time
+    include: [毕业, 学籍, 教学, 排课, 选课, 退课, 考试, 报名, 推免, 成绩, 学位, 辅修, 转专业]
+    exclude: [招聘, 招标, 采购, 处分, 退学, 名单]

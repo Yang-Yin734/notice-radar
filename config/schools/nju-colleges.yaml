@@ -1,0 +1,265 @@
+# 南京大学学院级通知源（计算机/电子科学/法学/商学/新闻传播/医学）
+#
+# 2026-12-14 直抓验证：以下 6 个学院源普通 HTTP 直接抓取均正常（doctor 全 ✓），
+# 选择器已按实际 HTML 核对。未接的学院：数学、物理为 JS 渲染；文学院、生科为空壳；
+# 化学停更。以上均未接入，勿在无新实测时凭猜测补源。
+#
+# 状态：**只采集不通知**（每源 collectOnly: true），与校级源 nju.yaml 一致；
+# include/exclude 词表沿用 nju.yaml。关键词只做子串匹配，exclude 优先级高于 include。
+
+school: nju
+name: 南京大学
+
+sources:
+  - id: cs-yngg
+    name: 计算机学院·院内公告
+    url: https://cs.nju.edu.cn/1702/list.htm
+    adapter: html-list
+    baseUrl: https://cs.nju.edu.cn/1702/list.htm
+    collectOnly: true
+    note: WebPlus 列表：ul.news_list li，标题取 .news_title a@title，日期取 span.news_meta
+    selectors:
+      item: .news_list li
+      title: .news_title a@title
+      link: a@href
+      date: .news_meta
+    include:
+      - 选课
+      - 退课
+      - 补选
+      - 重修
+      - 缓考
+      - 补考
+      - 考试
+      - 四六级
+      - 成绩
+      - 学籍
+      - 毕业
+      - 学位
+      - 推免
+      - 保研
+      - 奖学金
+      - 助学金
+      - 报名
+      - 公示
+      - 名单
+      - 转专业
+      - 图像采集
+    exclude:
+      - 招聘
+      - 招标
+      - 采购
+      - 中标
+      - 成交
+      - 校友
+      - 捐赠
+  - id: ese-tzygg
+    name: 电子科学与工程学院·通知与公告
+    url: https://ese.nju.edu.cn/22538/list.htm
+    adapter: html-list
+    baseUrl: https://ese.nju.edu.cn/22538/list.htm
+    collectOnly: true
+    note: WebPlus 列表：ul.news_list li，标题取 .news_title a@title，日期取 span.news_meta
+    selectors:
+      item: .news_list li
+      title: .news_title a@title
+      link: a@href
+      date: .news_meta
+    include:
+      - 选课
+      - 退课
+      - 补选
+      - 重修
+      - 缓考
+      - 补考
+      - 考试
+      - 四六级
+      - 成绩
+      - 学籍
+      - 毕业
+      - 学位
+      - 推免
+      - 保研
+      - 奖学金
+      - 助学金
+      - 报名
+      - 公示
+      - 名单
+      - 转专业
+      - 图像采集
+    exclude:
+      - 招聘
+      - 招标
+      - 采购
+      - 中标
+      - 成交
+      - 校友
+      - 捐赠
+  - id: law-tzgg
+    name: 法学院·通知公告
+    url: https://law.nju.edu.cn/index/tzgg.htm
+    adapter: html-list
+    baseUrl: https://law.nju.edu.cn/index/tzgg.htm
+    collectOnly: true
+    note: 列表 section.n_list01 li > a（title 属性为标题，<i> 为日期，<p> 为标题文本）；链接 ../info/... 须按页面地址解析
+    selectors:
+      item: .n_list01 li
+      title: a@title
+      link: a@href
+      date: i
+    include:
+      - 选课
+      - 退课
+      - 补选
+      - 重修
+      - 缓考
+      - 补考
+      - 考试
+      - 四六级
+      - 成绩
+      - 学籍
+      - 毕业
+      - 学位
+      - 推免
+      - 保研
+      - 奖学金
+      - 助学金
+      - 报名
+      - 公示
+      - 名单
+      - 转专业
+      - 图像采集
+    exclude:
+      - 招聘
+      - 招标
+      - 采购
+      - 中标
+      - 成交
+      - 校友
+      - 捐赠
+  - id: nubs-tzgg
+    name: 商学院·通知公告
+    url: https://nubs.nju.edu.cn/8896/list.htm
+    adapter: html-list
+    baseUrl: https://nubs.nju.edu.cn/8896/list.htm
+    collectOnly: true
+    note: WebPlus 列表：ul.wp_article_list li，标题取 .Article_Title a@title，日期取 .Article_PublishDate
+    selectors:
+      item: .wp_article_list li
+      title: .Article_Title a@title
+      link: a@href
+      date: .Article_PublishDate
+    include:
+      - 选课
+      - 退课
+      - 补选
+      - 重修
+      - 缓考
+      - 补考
+      - 考试
+      - 四六级
+      - 成绩
+      - 学籍
+      - 毕业
+      - 学位
+      - 推免
+      - 保研
+      - 奖学金
+      - 助学金
+      - 报名
+      - 公示
+      - 名单
+      - 转专业
+      - 图像采集
+    exclude:
+      - 招聘
+      - 招标
+      - 采购
+      - 中标
+      - 成交
+      - 校友
+      - 捐赠
+  - id: jc-tzgg
+    name: 新闻传播学院·通知公告
+    url: https://jc.nju.edu.cn/xwgg/tzgg.htm
+    adapter: html-list
+    baseUrl: https://jc.nju.edu.cn/xwgg/tzgg.htm
+    collectOnly: true
+    note: 列表 div.p2_right li > a（title 属性为标题），日期取 .sj .p1；链接 ../info/... 须按页面地址解析
+    selectors:
+      item: .p2_right li
+      title: a@title
+      link: a@href
+      date: .sj .p1
+    include:
+      - 选课
+      - 退课
+      - 补选
+      - 重修
+      - 缓考
+      - 补考
+      - 考试
+      - 四六级
+      - 成绩
+      - 学籍
+      - 毕业
+      - 学位
+      - 推免
+      - 保研
+      - 奖学金
+      - 助学金
+      - 报名
+      - 公示
+      - 名单
+      - 转专业
+      - 图像采集
+    exclude:
+      - 招聘
+      - 招标
+      - 采购
+      - 中标
+      - 成交
+      - 校友
+      - 捐赠
+  - id: med-tzgg
+    name: 医学院·通知公告
+    url: https://med.nju.edu.cn/52490/list.htm
+    adapter: html-list
+    baseUrl: https://med.nju.edu.cn/52490/list.htm
+    collectOnly: true
+    note: WebPlus 列表，页脚另有教学/研究机构链接同为 .wp_article_list，须用 .col_news_list 限定主列表；标题取 .Article_Title a@title，日期取 .Article_PublishDate
+    selectors:
+      item: .col_news_list .wp_article_list li
+      title: .Article_Title a@title
+      link: a@href
+      date: .Article_PublishDate
+    include:
+      - 选课
+      - 退课
+      - 补选
+      - 重修
+      - 缓考
+      - 补考
+      - 考试
+      - 四六级
+      - 成绩
+      - 学籍
+      - 毕业
+      - 学位
+      - 推免
+      - 保研
+      - 奖学金
+      - 助学金
+      - 报名
+      - 公示
+      - 名单
+      - 转专业
+      - 图像采集
+    exclude:
+      - 招聘
+      - 招标
+      - 采购
+      - 中标
+      - 成交
+      - 校友
+      - 捐赠

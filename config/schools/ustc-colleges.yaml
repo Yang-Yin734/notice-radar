@@ -1,0 +1,269 @@
+# 中国科学技术大学学院级通知源（计算机/数学/物理/化学与材料/信息/管理）
+#
+# 2026-12-14 直抓验证：以下 6 个学院通知公告栏均可普通 HTTP 直抓，doctor 全 ✓。
+# 未接：工程科学学院日期藏在注释里、地空学院每页只有 5 条、
+# 生物医学工程学院无纯通知栏，故本轮未接这 3 个。
+#
+# 状态：**只采集不通知**（每源 collectOnly: true），include/exclude 沿用 ustc.yaml 词表。
+
+school: ustc
+name: 中国科学技术大学
+
+sources:
+  - id: cs-tzgg
+    name: 计算机科学与技术学院·通知公告
+    url: https://cs.ustc.edu.cn/3054/list.htm
+    adapter: html-list
+    baseUrl: https://cs.ustc.edu.cn/3054/list.htm
+    collectOnly: true
+    note: 条目 li.news，可见标题会截断，标题取 a@title，日期 .news_meta
+    selectors:
+      item: li.news
+      title: a@title
+      link: a@href
+      date: .news_meta
+    include:
+      - 选课
+      - 退课
+      - 补选
+      - 重修
+      - 缓考
+      - 补考
+      - 考试
+      - 四六级
+      - 成绩
+      - 学籍
+      - 毕业
+      - 学位
+      - 推免
+      - 保研
+      - 奖学金
+      - 助学金
+      - 报名
+      - 公示
+      - 名单
+      - 转专业
+      - 教学成果
+    exclude:
+      - 招聘
+      - 招标
+      - 采购
+      - 中标
+      - 成交
+      - 校友
+      - 捐赠
+
+  - id: math-tzgg
+    name: 数学科学学院·通知公告
+    url: https://math.ustc.edu.cn/tzgg/list.htm
+    adapter: html-list
+    baseUrl: https://math.ustc.edu.cn/tzgg/list.htm
+    collectOnly: true
+    note: 条目 li.list_item，标题取 a@title，日期 .Article_PublishDate
+    selectors:
+      item: li.list_item
+      title: a@title
+      link: a@href
+      date: .Article_PublishDate
+    include:
+      - 选课
+      - 退课
+      - 补选
+      - 重修
+      - 缓考
+      - 补考
+      - 考试
+      - 四六级
+      - 成绩
+      - 学籍
+      - 毕业
+      - 学位
+      - 推免
+      - 保研
+      - 奖学金
+      - 助学金
+      - 报名
+      - 公示
+      - 名单
+      - 转专业
+      - 教学成果
+    exclude:
+      - 招聘
+      - 招标
+      - 采购
+      - 中标
+      - 成交
+      - 校友
+      - 捐赠
+
+  - id: physics-tzgg
+    name: 物理学院·通知公告
+    url: https://physics.ustc.edu.cn/3584/list.htm
+    adapter: html-list
+    baseUrl: https://physics.ustc.edu.cn/3584/list.htm
+    collectOnly: true
+    note: 列表是 blockquote.hero-unify 卡片，标题/链接取 h4 内 a（避开 small 摘要链接），日期 h4 span
+    selectors:
+      item: blockquote.hero-unify
+      title: h4 a@title
+      link: h4 a@href
+      date: h4 span
+    include:
+      - 选课
+      - 退课
+      - 补选
+      - 重修
+      - 缓考
+      - 补考
+      - 考试
+      - 四六级
+      - 成绩
+      - 学籍
+      - 毕业
+      - 学位
+      - 推免
+      - 保研
+      - 奖学金
+      - 助学金
+      - 报名
+      - 公示
+      - 名单
+      - 转专业
+      - 教学成果
+    exclude:
+      - 招聘
+      - 招标
+      - 采购
+      - 中标
+      - 成交
+      - 校友
+      - 捐赠
+
+  - id: scms-tzgg
+    name: 化学与材料科学学院·通知公告
+    url: https://scms.ustc.edu.cn/2402/list.htm
+    adapter: html-list
+    baseUrl: https://scms.ustc.edu.cn/2402/list.htm
+    collectOnly: true
+    note: 条目 li.news，标题 .news_title（a 无 title 属性），日期 .news_meta
+    selectors:
+      item: li.news
+      title: .news_title
+      link: a@href
+      date: .news_meta
+    include:
+      - 选课
+      - 退课
+      - 补选
+      - 重修
+      - 缓考
+      - 补考
+      - 考试
+      - 四六级
+      - 成绩
+      - 学籍
+      - 毕业
+      - 学位
+      - 推免
+      - 保研
+      - 奖学金
+      - 助学金
+      - 报名
+      - 公示
+      - 名单
+      - 转专业
+      - 教学成果
+    exclude:
+      - 招聘
+      - 招标
+      - 采购
+      - 中标
+      - 成交
+      - 校友
+      - 捐赠
+
+  - id: sist-tzgg
+    name: 信息科学技术学院·通知公告
+    url: https://sist.ustc.edu.cn/5142/list.htm
+    adapter: html-list
+    baseUrl: https://sist.ustc.edu.cn/5142/list.htm
+    collectOnly: true
+    note: 条目 div.card，标题/链接取 .card-title 内 a；time 的 datetime 属性是假值，日期取其文本
+    selectors:
+      item: div.card
+      title: .card-title a@title
+      link: .card-title a@href
+      date: .text-muted time
+    include:
+      - 选课
+      - 退课
+      - 补选
+      - 重修
+      - 缓考
+      - 补考
+      - 考试
+      - 四六级
+      - 成绩
+      - 学籍
+      - 毕业
+      - 学位
+      - 推免
+      - 保研
+      - 奖学金
+      - 助学金
+      - 报名
+      - 公示
+      - 名单
+      - 转专业
+      - 教学成果
+    exclude:
+      - 招聘
+      - 招标
+      - 采购
+      - 中标
+      - 成交
+      - 校友
+      - 捐赠
+
+  - id: som-tzgg
+    name: 管理学院·通知公告
+    url: https://som.ustc.edu.cn/notice/list.htm
+    adapter: html-list
+    baseUrl: https://som.ustc.edu.cn/notice/list.htm
+    collectOnly: true
+    note: 条目 .news_list li，标题 .text .txtov，日期 .date（日与年月分开两行）
+    selectors:
+      item: .news_list li
+      title: .text .txtov
+      link: a@href
+      date: .date
+    include:
+      - 选课
+      - 退课
+      - 补选
+      - 重修
+      - 缓考
+      - 补考
+      - 考试
+      - 四六级
+      - 成绩
+      - 学籍
+      - 毕业
+      - 学位
+      - 推免
+      - 保研
+      - 奖学金
+      - 助学金
+      - 报名
+      - 公示
+      - 名单
+      - 转专业
+      - 教学成果
+    exclude:
+      - 招聘
+      - 招标
+      - 采购
+      - 中标
+      - 成交
+      - 校友
+      - 捐赠

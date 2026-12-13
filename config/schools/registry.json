@@ -153,15 +153,16 @@
       "name": "南京大学",
       "city": "南京",
       "presets": [
-        "config/schools/nju.yaml"
+        "config/schools/nju.yaml",
+        "config/schools/nju-colleges.yaml"
       ],
       "sources": 1,
       "maintainers": [
         "Yang-Yin734"
       ],
       "status": "verified",
-      "lastVerified": "2026-10-04",
-      "notes": "本科生院公告通知。**容器必须用 `.news_list li`**（宽松的 `.list li` 会把侧栏快捷入口当通知，还会误判成「没有日期」——日期在 span.news_meta）。collectOnly=true"
+      "lastVerified": "2026-12-14",
+      "notes": "本科生院公告通知。**容器必须用 `.news_list li`**（宽松的 `.list li` 会把侧栏快捷入口当通知，还会误判成「没有日期」——日期在 span.news_meta）。collectOnly=true；学院级通知源 6 个（collectOnly，直抓，2026-12-14 doctor 验证）"
     },
     {
       "id": "ouc",
@@ -408,15 +409,16 @@
       "name": "北京大学",
       "city": "北京",
       "presets": [
-        "config/schools/pku.yaml"
+        "config/schools/pku.yaml",
+        "config/schools/pku-colleges.yaml"
       ],
       "sources": 1,
       "maintainers": [
         "Yang-Yin734"
       ],
       "status": "verified",
-      "lastVerified": "2026-11-08",
-      "notes": "公开教务通知，仅采集"
+      "lastVerified": "2026-12-14",
+      "notes": "公开教务通知，仅采集；学院级通知源 6 个（collectOnly，直抓，2026-12-14 doctor 验证）"
     },
     {
       "id": "csu",
@@ -453,30 +455,32 @@
       "name": "武汉大学",
       "city": "武汉",
       "presets": [
-        "config/schools/whu.yaml"
+        "config/schools/whu.yaml",
+        "config/schools/whu-colleges.yaml"
       ],
       "sources": 1,
       "maintainers": [
         "Yang-Yin734"
       ],
       "status": "verified",
-      "lastVerified": "2026-11-08",
-      "notes": "公开通知，仅采集"
+      "lastVerified": "2026-12-14",
+      "notes": "公开通知，仅采集；学院级通知源 6 个（collectOnly，直抓，2026-12-14 doctor 验证）"
     },
     {
       "id": "fudan",
       "name": "复旦大学",
       "city": "上海",
       "presets": [
-        "config/schools/fudan.yaml"
+        "config/schools/fudan.yaml",
+        "config/schools/fudan-colleges.yaml"
       ],
       "sources": 1,
       "maintainers": [
         "Yang-Yin734"
       ],
       "status": "verified",
-      "lastVerified": "2026-11-08",
-      "notes": "公开教务通知，仅采集"
+      "lastVerified": "2026-12-14",
+      "notes": "公开教务通知，仅采集；学院级通知源 6 个（collectOnly，直抓，2026-12-14 doctor 验证）"
     },
     {
       "id": "neau",
@@ -783,15 +787,16 @@
       "name": "中国科学技术大学",
       "city": "合肥",
       "presets": [
-        "config/schools/ustc.yaml"
+        "config/schools/ustc.yaml",
+        "config/schools/ustc-colleges.yaml"
       ],
       "sources": 1,
       "maintainers": [
         "Yang-Yin734"
       ],
       "status": "verified",
-      "lastVerified": "2026-11-30",
-      "notes": "教学类通知子栏目（tzgg.htm 本身是 5 个子栏目的索引）。条目是 tr.light，标题取 a@title（可见文本对长标题会截断，title 属性是完整标题），日期取 td:last-child。collectOnly=true"
+      "lastVerified": "2026-12-14",
+      "notes": "教学类通知子栏目（tzgg.htm 本身是 5 个子栏目的索引）。条目是 tr.light，标题取 a@title（可见文本对长标题会截断，title 属性是完整标题），日期取 td:last-child。collectOnly=true；学院级通知源 6 个（collectOnly，直抓，2026-12-14 doctor 验证）"
     },
     {
       "id": "hfut",
@@ -1383,15 +1388,16 @@
       "name": "上海交通大学",
       "city": "",
       "presets": [
-        "config/schools/sjtu.yaml"
+        "config/schools/sjtu.yaml",
+        "config/schools/sjtu-colleges.yaml"
       ],
       "sources": 1,
       "maintainers": [
         "Yang-Yin734"
       ],
       "status": "verified",
-      "lastVerified": "2026-12-13",
-      "notes": "2026-12-13 批量接入：教务处通知公告列表页，doctor 实测可抓；collectOnly=true（只采集不通知），确认抓稳后再摘掉"
+      "lastVerified": "2026-12-14",
+      "notes": "2026-12-13 批量接入：教务处通知公告列表页，doctor 实测可抓；collectOnly=true（只采集不通知），确认抓稳后再摘掉；学院级通知源 6 个（collectOnly，直抓，2026-12-14 doctor 验证）"
     },
     {
       "id": "snnu",

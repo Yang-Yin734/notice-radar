@@ -1,0 +1,266 @@
+# 上海交通大学学院级通知源（电气/机械与动力/数学科学/物理与天文/化学化工/生命科学技术）
+#
+# 2026-12-14 直抓验证：以下 6 个学院源普通 HTTP 直接抓取均正常（doctor 全 ✓），
+# 选择器已按实际 HTML 核对。凯原法学院 https://law.sjtu.edu.cn/xw-tzgg/ 可用待补；
+# 未接的学院：安泰为党建公示、船建陈旧、材料停更、计算机无通知列表，均未接入，
+# 勿在无新实测时凭猜测补源。
+#
+# 状态：**只采集不通知**（每源 collectOnly: true），与校级源 sjtu.yaml 一致；
+# include/exclude 词表沿用 sjtu.yaml。关键词只做子串匹配，exclude 优先级高于 include。
+
+school: sjtu
+name: 上海交通大学
+
+sources:
+  - id: see-bks-tzgg
+    name: 电气工程学院·本科生通知公告
+    url: https://see.sjtu.edu.cn/bks_tzgg.html
+    adapter: html-list
+    baseUrl: https://see.sjtu.edu.cn/bks_tzgg.html
+    collectOnly: true
+    note: 列表 div.nu6 li，标题取 .txt，日期取 .time（日与年月两块拼成「02 2026-09」可解析）
+    selectors:
+      item: div.nu6 li
+      title: .txt
+      link: a@href
+      date: .time
+    include:
+      - 选课
+      - 退课
+      - 补选
+      - 重修
+      - 缓考
+      - 补考
+      - 考试
+      - 四六级
+      - 成绩
+      - 学籍
+      - 毕业
+      - 学位
+      - 推免
+      - 保研
+      - 奖学金
+      - 助学金
+      - 报名
+      - 公示
+      - 名单
+      - 转专业
+      - 实践教学
+    exclude:
+      - 招聘
+      - 招标
+      - 采购
+      - 中标
+      - 成交
+      - 校友
+      - 捐赠
+  - id: me-tzgg
+    name: 机械与动力工程学院·通知公告
+    url: https://me.sjtu.edu.cn/tzgg.html
+    adapter: html-list
+    baseUrl: https://me.sjtu.edu.cn/tzgg.html
+    collectOnly: true
+    note: 列表 div.u7 li，标题取 .tit，日期取 .time（日与年月两块拼成「08 2026-10」可解析）
+    selectors:
+      item: div.u7 li
+      title: .tit
+      link: a@href
+      date: .time
+    include:
+      - 选课
+      - 退课
+      - 补选
+      - 重修
+      - 缓考
+      - 补考
+      - 考试
+      - 四六级
+      - 成绩
+      - 学籍
+      - 毕业
+      - 学位
+      - 推免
+      - 保研
+      - 奖学金
+      - 助学金
+      - 报名
+      - 公示
+      - 名单
+      - 转专业
+      - 实践教学
+    exclude:
+      - 招聘
+      - 招标
+      - 采购
+      - 中标
+      - 成交
+      - 校友
+      - 捐赠
+  - id: math-gonggao
+    name: 数学科学学院·公告信息
+    url: https://math.sjtu.edu.cn/Default/gonggao
+    adapter: html-list
+    baseUrl: https://math.sjtu.edu.cn/Default/gonggao
+    collectOnly: true
+    note: 列表 div.notice-list li，标题取 a（span.date 在 a 内，标题带日期后缀），日期取 span.date；链接为相对路径，须按页面地址解析
+    selectors:
+      item: div.notice-list li
+      title: a
+      link: a@href
+      date: span.date
+    include:
+      - 选课
+      - 退课
+      - 补选
+      - 重修
+      - 缓考
+      - 补考
+      - 考试
+      - 四六级
+      - 成绩
+      - 学籍
+      - 毕业
+      - 学位
+      - 推免
+      - 保研
+      - 奖学金
+      - 助学金
+      - 报名
+      - 公示
+      - 名单
+      - 转专业
+      - 实践教学
+    exclude:
+      - 招聘
+      - 招标
+      - 采购
+      - 中标
+      - 成交
+      - 校友
+      - 捐赠
+  - id: physics-notice
+    name: 物理与天文学院·通知公告
+    url: https://www.physics.sjtu.edu.cn/index_notice.html
+    adapter: html-list
+    baseUrl: https://www.physics.sjtu.edu.cn/index_notice.html
+    collectOnly: true
+    note: 列表 ul.news_list3 li，标题取 h4.bt，日期取 span.sTime（日与年月无分隔、拼成「252026.11」解析不出，日期为空；同校级 sjtu.yaml 取日期块的写法，保留选择器）
+    selectors:
+      item: ul.news_list3 li
+      title: h4.bt
+      link: a@href
+      date: span.sTime
+    include:
+      - 选课
+      - 退课
+      - 补选
+      - 重修
+      - 缓考
+      - 补考
+      - 考试
+      - 四六级
+      - 成绩
+      - 学籍
+      - 毕业
+      - 学位
+      - 推免
+      - 保研
+      - 奖学金
+      - 助学金
+      - 报名
+      - 公示
+      - 名单
+      - 转专业
+      - 实践教学
+    exclude:
+      - 招聘
+      - 招标
+      - 采购
+      - 中标
+      - 成交
+      - 校友
+      - 捐赠
+  - id: scce-notice
+    name: 化学化工学院·通知公告
+    url: https://scce.sjtu.edu.cn/index_notice.html
+    adapter: html-list
+    baseUrl: https://scce.sjtu.edu.cn/index_notice.html
+    collectOnly: true
+    note: 列表 ul.n2 li，标题取 h4.bt，日期取 .sj p（年月）
+    selectors:
+      item: ul.n2 li
+      title: h4.bt
+      link: a@href
+      date: .sj p
+    include:
+      - 选课
+      - 退课
+      - 补选
+      - 重修
+      - 缓考
+      - 补考
+      - 考试
+      - 四六级
+      - 成绩
+      - 学籍
+      - 毕业
+      - 学位
+      - 推免
+      - 保研
+      - 奖学金
+      - 助学金
+      - 报名
+      - 公示
+      - 名单
+      - 转专业
+      - 实践教学
+    exclude:
+      - 招聘
+      - 招标
+      - 采购
+      - 中标
+      - 成交
+      - 校友
+      - 捐赠
+  - id: life-tz
+    name: 生命科学技术学院·通知公告
+    url: https://life.sjtu.edu.cn/Data/List/tz
+    adapter: html-list
+    baseUrl: https://life.sjtu.edu.cn/Data/List/tz
+    collectOnly: true
+    note: 列表 ul.data-list2 li，标题取 a，日期取 span；链接多为相对路径（个别指向 mp.weixin.qq.com），须按页面地址解析
+    selectors:
+      item: ul.data-list2 li
+      title: a
+      link: a@href
+      date: span
+    include:
+      - 选课
+      - 退课
+      - 补选
+      - 重修
+      - 缓考
+      - 补考
+      - 考试
+      - 四六级
+      - 成绩
+      - 学籍
+      - 毕业
+      - 学位
+      - 推免
+      - 保研
+      - 奖学金
+      - 助学金
+      - 报名
+      - 公示
+      - 名单
+      - 转专业
+      - 实践教学
+    exclude:
+      - 招聘
+      - 招标
+      - 采购
+      - 中标
+      - 成交
+      - 校友
+      - 捐赠
