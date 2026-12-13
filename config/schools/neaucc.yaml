@@ -1,0 +1,50 @@
+# 东北师范大学（neaucc）—— 全国名单批量接入。
+#
+# 状态：**只采集不通知**（collectOnly: true）。
+#
+# 站点结构：教务处首页通知列表（无独立列表页），.article-list 内 .article-title 标题、.article-time 日期；首页有全部/学生/教师多 tab，条目会重复出现，靠链接去重。
+school: neaucc
+name: 东北师范大学
+
+sources:
+  - id: jwc-tzgg
+    name: 教务处·通知公告
+    url: https://jwc.nenu.edu.cn/index.htm
+    adapter: html-list
+    baseUrl: https://jwc.nenu.edu.cn/index.htm
+    collectOnly: true
+    selectors:
+      item: .article-list
+      title: .article-title
+      link: a@href
+      date: .article-time
+    include:
+      - 选课
+      - 退课
+      - 补选
+      - 重修
+      - 缓考
+      - 补考
+      - 考试
+      - 四六级
+      - 成绩
+      - 学籍
+      - 毕业
+      - 学位
+      - 推免
+      - 保研
+      - 奖学金
+      - 助学金
+      - 报名
+      - 公示
+      - 名单
+      - 转专业
+      - 实践教学
+    exclude:
+      - 招聘
+      - 招标
+      - 采购
+      - 中标
+      - 成交
+      - 校友
+      - 捐赠

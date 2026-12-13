@@ -1,0 +1,50 @@
+# 北京理工大学（bit）—— 全国名单批量接入。
+#
+# 状态：**只采集不通知**（collectOnly: true）。
+#
+# 站点结构：教务部「通知公告」列表，li 内 a.gp-flex 包日期 div.date 与标题 span.gp-ellipsis。
+school: bit
+name: 北京理工大学
+
+sources:
+  - id: jwc-tzgg
+    name: 教务处·通知公告
+    url: https://jwb.bit.edu.cn/tzgg/index.htm
+    adapter: html-list
+    baseUrl: https://jwb.bit.edu.cn/tzgg/index.htm
+    collectOnly: true
+    selectors:
+      item: .notice li
+      title: .gp-ellipsis
+      link: a@href
+      date: .date
+    include:
+      - 选课
+      - 退课
+      - 补选
+      - 重修
+      - 缓考
+      - 补考
+      - 考试
+      - 四六级
+      - 成绩
+      - 学籍
+      - 毕业
+      - 学位
+      - 推免
+      - 保研
+      - 奖学金
+      - 助学金
+      - 报名
+      - 公示
+      - 名单
+      - 转专业
+      - 实践教学
+    exclude:
+      - 招聘
+      - 招标
+      - 采购
+      - 中标
+      - 成交
+      - 校友
+      - 捐赠

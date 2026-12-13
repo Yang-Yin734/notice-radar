@@ -1,0 +1,19 @@
+# 杭州电子科技大学（hdu）教务处通知源，只采集不通知（collectOnly: true）。
+# 站点结构：WebPlus 列表，条目 div.jzlb，标题 .btt3 a，日期 .fbsj4。
+school: hdu
+name: 杭州电子科技大学
+
+sources:
+  - id: jwc-tzgg
+    name: 教务处·通知公告
+    url: https://jwc.hdu.edu.cn/13022/list.htm
+    adapter: html-list
+    baseUrl: https://jwc.hdu.edu.cn/13022/list.htm
+    collectOnly: true
+    selectors:
+      item: '.jzlb'
+      title: '.btt3 a'
+      link: '.btt3 a@href'
+      date: '.fbsj4'
+    include: [选课, 退课, 补选, 重修, 缓考, 补考, 考试, 四六级, 成绩, 学籍, 毕业, 学位, 推免, 保研, 奖学金, 助学金, 报名, 公示, 名单, 转专业, 实践教学]
+    exclude: [招聘, 招标, 采购, 中标, 成交, 校友, 捐赠]

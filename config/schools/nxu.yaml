@@ -1,0 +1,47 @@
+# 宁夏大学（nxu）—— 只采集不通知（collectOnly: true）。
+# jwc 子域 403，本科生院 bksy 可达；日期 .date 为日与年月分开写。
+school: nxu
+name: 宁夏大学
+
+sources:
+  - id: jwc-tzgg
+    name: 本科生院·通知公告
+    url: https://bksy.nxu.edu.cn/index/tzgg.htm
+    adapter: html-list
+    baseUrl: https://bksy.nxu.edu.cn/index/tzgg.htm
+    collectOnly: true
+    selectors:
+      item: .cons-list li
+      title: 'a@title'
+      link: 'a@href'
+      date: .date
+    include:
+      - 选课
+      - 退课
+      - 补选
+      - 重修
+      - 缓考
+      - 补考
+      - 考试
+      - 四六级
+      - 成绩
+      - 学籍
+      - 毕业
+      - 学位
+      - 推免
+      - 保研
+      - 奖学金
+      - 助学金
+      - 报名
+      - 公示
+      - 名单
+      - 转专业
+      - 实践教学
+    exclude:
+      - 招聘
+      - 招标
+      - 采购
+      - 中标
+      - 成交
+      - 校友
+      - 捐赠

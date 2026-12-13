@@ -1,0 +1,47 @@
+# 内蒙古大学（nmgdx）—— 只采集不通知（collectOnly: true）。
+# 教务处在 uaa 子域；日期 .date 为月-日与年份分开写。
+school: nmgdx
+name: 内蒙古大学
+
+sources:
+  - id: jwc-tzgg
+    name: 教务处·通知公告
+    url: https://uaa.imu.edu.cn/tzgg_gs1.htm
+    adapter: html-list
+    baseUrl: https://uaa.imu.edu.cn/tzgg_gs1.htm
+    collectOnly: true
+    selectors:
+      item: .TextList li
+      title: 'a@title'
+      link: 'a@href'
+      date: .date
+    include:
+      - 选课
+      - 退课
+      - 补选
+      - 重修
+      - 缓考
+      - 补考
+      - 考试
+      - 四六级
+      - 成绩
+      - 学籍
+      - 毕业
+      - 学位
+      - 推免
+      - 保研
+      - 奖学金
+      - 助学金
+      - 报名
+      - 公示
+      - 名单
+      - 转专业
+      - 实践教学
+    exclude:
+      - 招聘
+      - 招标
+      - 采购
+      - 中标
+      - 成交
+      - 校友
+      - 捐赠

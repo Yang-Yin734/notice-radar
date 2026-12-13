@@ -1,0 +1,19 @@
+# 河海大学（hhu）教务处通知源，只采集不通知（collectOnly: true）。
+# 站点结构：老式表格列表，条目 table tr，标题 a@title，日期靠右 td。
+school: hhu
+name: 河海大学
+
+sources:
+  - id: jwc-tzgg
+    name: 教务处·新闻动态
+    url: https://jwc.hhu.edu.cn/3114/list.htm
+    adapter: html-list
+    baseUrl: https://jwc.hhu.edu.cn/3114/list.htm
+    collectOnly: true
+    selectors:
+      item: 'table tr'
+      title: 'a@title'
+      link: 'a@href'
+      date: 'td[align=right]'
+    include: [选课, 退课, 补选, 重修, 缓考, 补考, 考试, 四六级, 成绩, 学籍, 毕业, 学位, 推免, 保研, 奖学金, 助学金, 报名, 公示, 名单, 转专业, 实践教学]
+    exclude: [招聘, 招标, 采购, 中标, 成交, 校友, 捐赠]

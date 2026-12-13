@@ -1,0 +1,50 @@
+# 华东理工大学（ecust）—— 全国名单批量接入。
+#
+# 状态：**只采集不通知**（collectOnly: true）。
+#
+# 站点结构：教务处通知列表（3938 栏目，3982「通知公告」栏目已停更至 2021 年故不用），嵌套表格，内层 table 为一条，a 的 title 属性是完整标题，日期在同行 div。
+school: ecust
+name: 华东理工大学
+
+sources:
+  - id: jwc-tzgg
+    name: 教务处·通知公告
+    url: https://jwc.ecust.edu.cn/3938/list.htm
+    adapter: html-list
+    baseUrl: https://jwc.ecust.edu.cn/3938/list.htm
+    collectOnly: true
+    selectors:
+      item: '#newslist table table'
+      title: a@title
+      link: a@href
+      date: div
+    include:
+      - 选课
+      - 退课
+      - 补选
+      - 重修
+      - 缓考
+      - 补考
+      - 考试
+      - 四六级
+      - 成绩
+      - 学籍
+      - 毕业
+      - 学位
+      - 推免
+      - 保研
+      - 奖学金
+      - 助学金
+      - 报名
+      - 公示
+      - 名单
+      - 转专业
+      - 实践教学
+    exclude:
+      - 招聘
+      - 招标
+      - 采购
+      - 中标
+      - 成交
+      - 校友
+      - 捐赠

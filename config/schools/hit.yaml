@@ -1,0 +1,50 @@
+# 哈尔滨工业大学（hit）—— 全国名单批量接入。
+#
+# 状态：**只采集不通知**（collectOnly: true）。
+#
+# 站点结构：本科生院「通知公告」列表，ul.news_list li.news，.news_title 标题、.news_meta 日期。
+school: hit
+name: 哈尔滨工业大学
+
+sources:
+  - id: jwc-tzgg
+    name: 教务处·通知公告
+    url: https://hituc.hit.edu.cn/17860/list.htm
+    adapter: html-list
+    baseUrl: https://hituc.hit.edu.cn/17860/list.htm
+    collectOnly: true
+    selectors:
+      item: ul.news_list li
+      title: .news_title
+      link: a@href
+      date: .news_meta
+    include:
+      - 选课
+      - 退课
+      - 补选
+      - 重修
+      - 缓考
+      - 补考
+      - 考试
+      - 四六级
+      - 成绩
+      - 学籍
+      - 毕业
+      - 学位
+      - 推免
+      - 保研
+      - 奖学金
+      - 助学金
+      - 报名
+      - 公示
+      - 名单
+      - 转专业
+      - 实践教学
+    exclude:
+      - 招聘
+      - 招标
+      - 采购
+      - 中标
+      - 成交
+      - 校友
+      - 捐赠

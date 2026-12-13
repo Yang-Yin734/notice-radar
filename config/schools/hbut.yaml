@@ -1,0 +1,46 @@
+# 湖北工业大学（hbut）—— 只采集不通知（collectOnly: true）。
+school: hbut
+name: 湖北工业大学
+
+sources:
+  - id: jwc-tzgg
+    name: 教务处·通知公告
+    url: https://jwc.hbut.edu.cn/jxxx/tzgg.htm
+    adapter: html-list
+    baseUrl: https://jwc.hbut.edu.cn/jxxx/tzgg.htm
+    collectOnly: true
+    selectors:
+      item: .btlist li
+      title: a
+      link: a@href
+      date: .time
+    include:
+      - 选课
+      - 退课
+      - 补选
+      - 重修
+      - 缓考
+      - 补考
+      - 考试
+      - 四六级
+      - 成绩
+      - 学籍
+      - 毕业
+      - 学位
+      - 推免
+      - 保研
+      - 奖学金
+      - 助学金
+      - 报名
+      - 公示
+      - 名单
+      - 转专业
+      - 实践教学
+    exclude:
+      - 招聘
+      - 招标
+      - 采购
+      - 中标
+      - 成交
+      - 校友
+      - 捐赠
