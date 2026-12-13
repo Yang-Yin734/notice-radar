@@ -2007,6 +2007,66 @@
       "status": "verified",
       "lastVerified": "2026-12-13",
       "notes": "2026-12-13 批量接入第二轮：教务处通知列表页，doctor 实测可抓；collectOnly=true（只采集不通知）"
+    },
+    {
+      "id": "4111010040",
+      "name": "外交学院",
+      "city": "北京",
+      "presets": [
+        "config/schools/4111010040.yaml"
+      ],
+      "sources": 1,
+      "maintainers": [
+        "Yang-Yin734"
+      ],
+      "status": "community",
+      "lastVerified": "2026-12-13",
+      "notes": "补登记：预设已在仓库但漏登记 registry，导致 CI registry 测试失败；collectOnly=true"
+    },
+    {
+      "id": "4165010759",
+      "name": "石河子大学",
+      "city": "石河子",
+      "presets": [
+        "config/schools/4165010759.yaml"
+      ],
+      "sources": 1,
+      "maintainers": [
+        "Yang-Yin734"
+      ],
+      "status": "community",
+      "lastVerified": "2026-12-13",
+      "notes": "补登记：预设已在仓库但漏登记 registry，导致 CI registry 测试失败；collectOnly=true"
+    },
+    {
+      "id": "bucm",
+      "name": "北京中医药大学",
+      "city": "北京",
+      "presets": [
+        "config/schools/bucm.yaml"
+      ],
+      "sources": 1,
+      "maintainers": [
+        "Yang-Yin734"
+      ],
+      "status": "community",
+      "lastVerified": "2026-12-13",
+      "notes": "补登记：预设已在仓库但漏登记 registry，导致 CI registry 测试失败；collectOnly=true"
+    },
+    {
+      "id": "njuat",
+      "name": "南京信息工程大学",
+      "city": "南京",
+      "presets": [
+        "config/schools/njuat.yaml"
+      ],
+      "sources": 1,
+      "maintainers": [
+        "Yang-Yin734"
+      ],
+      "status": "community",
+      "lastVerified": "2026-12-13",
+      "notes": "补登记：预设已在仓库但漏登记 registry，导致 CI registry 测试失败；collectOnly=true"
     }
   ]
 }
