@@ -1,0 +1,19 @@
+# 内蒙古工业大学（imut）—— 只采集不通知（collectOnly: true）。
+# 教务处在 jwch 子域（仅 http 可达）；教务公告 ul.h15 li，a 标题、span 日期。
+school: imut
+name: 内蒙古工业大学
+
+sources:
+  - id: jwc-tzgg
+    name: 教务处·教务公告
+    url: http://jwch.imut.edu.cn/jwgg.htm
+    adapter: html-list
+    baseUrl: http://jwch.imut.edu.cn/jwgg.htm
+    collectOnly: true
+    selectors:
+      item: 'ul.h15 li'
+      title: a
+      link: a@href
+      date: span
+    include: [选课, 退课, 补选, 重修, 缓考, 补考, 考试, 四六级, 成绩, 学籍, 毕业, 学位, 推免, 保研, 奖学金, 助学金, 报名, 公示, 名单, 转专业, 实践教学]
+    exclude: [招聘, 招标, 采购, 中标, 成交, 校友, 捐赠]

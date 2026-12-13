@@ -1,0 +1,19 @@
+# 广西师范大学（gxnu）—— 只采集不通知（collectOnly: true）。
+# 教务处在 dean 子域（仅 http 可达）；学生公告 div.news-item-list，日期在 .news-date 的 data-date 属性。
+school: gxnu
+name: 广西师范大学
+
+sources:
+  - id: jwc-tzgg
+    name: 教务处·学生公告
+    url: http://www.dean.gxnu.edu.cn/xsgg/list.htm
+    adapter: html-list
+    baseUrl: http://www.dean.gxnu.edu.cn/xsgg/list.htm
+    collectOnly: true
+    selectors:
+      item: '.news-item-list'
+      title: h4.news-title a@title
+      link: h4.news-title a@href
+      date: .news-date@data-date
+    include: [选课, 退课, 补选, 重修, 缓考, 补考, 考试, 四六级, 成绩, 学籍, 毕业, 学位, 推免, 保研, 奖学金, 助学金, 报名, 公示, 名单, 转专业, 实践教学]
+    exclude: [招聘, 招标, 采购, 中标, 成交, 校友, 捐赠]

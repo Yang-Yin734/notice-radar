@@ -1,0 +1,49 @@
+# 杭州师范大学（hznu）—— 2026-12-13 批量接入。
+#
+# 状态：**只采集不通知**（collectOnly: true）。
+# 站点结构：综合通知栏目条目少，改用仍在更新的公示公告 /gsgg/；.sp-list li + .sp-list-time 日期。
+school: hznu
+name: 杭州师范大学
+
+sources:
+  - id: jwc-tzgg
+    name: 教务处·公示公告
+    url: https://jwc.hznu.edu.cn/gsgg/
+    adapter: html-list
+    baseUrl: https://jwc.hznu.edu.cn/gsgg/
+    collectOnly: true
+    selectors:
+      item: .sp-list li
+      title: a
+      link: a@href
+      date: .sp-list-time
+    include:
+      - 选课
+      - 退课
+      - 补选
+      - 重修
+      - 缓考
+      - 补考
+      - 考试
+      - 四六级
+      - 成绩
+      - 学籍
+      - 毕业
+      - 学位
+      - 推免
+      - 保研
+      - 奖学金
+      - 助学金
+      - 报名
+      - 公示
+      - 名单
+      - 转专业
+      - 实践教学
+    exclude:
+      - 招聘
+      - 招标
+      - 采购
+      - 中标
+      - 成交
+      - 校友
+      - 捐赠

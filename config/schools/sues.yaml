@@ -1,0 +1,49 @@
+# 上海工程技术大学（sues）—— 2026-12-13 批量接入。
+#
+# 状态：**只采集不通知**（collectOnly: true）。
+# 站点结构：WebPlus 站群，学生通知栏目 /24063/list.htm；li.news + .news_title a + .news_meta 日期。
+school: sues
+name: 上海工程技术大学
+
+sources:
+  - id: jwc-tzgg
+    name: 教务处·通知公告（学生）
+    url: https://jwc.sues.edu.cn/24063/list.htm
+    adapter: html-list
+    baseUrl: https://jwc.sues.edu.cn/24063/list.htm
+    collectOnly: true
+    selectors:
+      item: li.news
+      title: .news_title a@title
+      link: .news_title a@href
+      date: .news_meta
+    include:
+      - 选课
+      - 退课
+      - 补选
+      - 重修
+      - 缓考
+      - 补考
+      - 考试
+      - 四六级
+      - 成绩
+      - 学籍
+      - 毕业
+      - 学位
+      - 推免
+      - 保研
+      - 奖学金
+      - 助学金
+      - 报名
+      - 公示
+      - 名单
+      - 转专业
+      - 实践教学
+    exclude:
+      - 招聘
+      - 招标
+      - 采购
+      - 中标
+      - 成交
+      - 校友
+      - 捐赠

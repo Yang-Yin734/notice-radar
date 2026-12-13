@@ -1,0 +1,21 @@
+# 大连民族大学（dlnu）—— 2026-12-13 批量接入。
+#
+# 状态：**只采集不通知**（collectOnly: true）。
+# 教务处在 jw 子域，栏目叫「重要通知」；li 内 span 是 [日期]，标题取 a@title
+school: dlnu
+name: 大连民族大学
+
+sources:
+  - id: jwc-tzgg
+    name: 教务处·重要通知
+    url: https://jw.dlnu.edu.cn/zytz.htm
+    adapter: html-list
+    baseUrl: https://jw.dlnu.edu.cn/zytz.htm
+    collectOnly: true
+    selectors:
+      item: '.pgarticleList li'
+      title: 'a@title'
+      link: 'a@href'
+      date: 'span'
+    include: [选课, 退课, 补选, 重修, 缓考, 补考, 考试, 四六级, 成绩, 学籍, 毕业, 学位, 推免, 保研, 奖学金, 助学金, 报名, 公示, 名单, 转专业, 实践教学]
+    exclude: [招聘, 招标, 采购, 中标, 成交, 校友, 捐赠]

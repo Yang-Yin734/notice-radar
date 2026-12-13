@@ -1,0 +1,19 @@
+# 华南师范大学（scnu）—— 只采集不通知（collectOnly: true）。
+# 本科生院无独立通知公告栏目，用教学动态列表（卡片式，日期在 .meta 首个 li）。
+school: scnu
+name: 华南师范大学
+
+sources:
+  - id: jwc-tzgg
+    name: 本科生院·教学动态
+    url: https://jw.scnu.edu.cn/events/
+    adapter: html-list
+    baseUrl: https://jw.scnu.edu.cn/events/
+    collectOnly: true
+    selectors:
+      item: '.event-items .item'
+      title: .info h4 a@title
+      link: .info h4 a@href
+      date: .meta li
+    include: [选课, 退课, 补选, 重修, 缓考, 补考, 考试, 四六级, 成绩, 学籍, 毕业, 学位, 推免, 保研, 奖学金, 助学金, 报名, 公示, 名单, 转专业, 实践教学]
+    exclude: [招聘, 招标, 采购, 中标, 成交, 校友, 捐赠]

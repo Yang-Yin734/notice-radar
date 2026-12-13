@@ -1,0 +1,19 @@
+# 东莞理工学院（dgut）—— 只采集不通知（collectOnly: true）。
+# 教务部在 jwb 子域；li[id^=line_] 内 .tit 标题、.date .year 年月（日另在 .day）。
+school: dgut
+name: 东莞理工学院
+
+sources:
+  - id: jwc-tzgg
+    name: 教务部·教务通知
+    url: https://jwb.dgut.edu.cn/tzgg/jwtz.htm
+    adapter: html-list
+    baseUrl: https://jwb.dgut.edu.cn/tzgg/jwtz.htm
+    collectOnly: true
+    selectors:
+      item: 'li[id^="line_"]'
+      title: .tit
+      link: a@href
+      date: .date .year
+    include: [选课, 退课, 补选, 重修, 缓考, 补考, 考试, 四六级, 成绩, 学籍, 毕业, 学位, 推免, 保研, 奖学金, 助学金, 报名, 公示, 名单, 转专业, 实践教学]
+    exclude: [招聘, 招标, 采购, 中标, 成交, 校友, 捐赠]

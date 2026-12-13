@@ -1,0 +1,21 @@
+# 贵州师范大学（gznc）—— 2026-12-13 批量接入。
+#
+# 状态：**只采集不通知**（collectOnly: true）。
+# 学生栏；li 内第一个 a 是栏目标签，标题链接用 href*=../info/ 定位，日期 span.time
+school: gznc
+name: 贵州师范大学
+
+sources:
+  - id: jwc-tzgg
+    name: 教务处·通知公告-学生栏
+    url: https://jwc.gznu.edu.cn/index/tzgg_xsl.htm
+    adapter: html-list
+    baseUrl: https://jwc.gznu.edu.cn/index/tzgg_xsl.htm
+    collectOnly: true
+    selectors:
+      item: 'li[id^="line_"]'
+      title: 'a[href*="../info/"]@title'
+      link: 'a[href*="../info/"]@href'
+      date: 'span.time'
+    include: [选课, 退课, 补选, 重修, 缓考, 补考, 考试, 四六级, 成绩, 学籍, 毕业, 学位, 推免, 保研, 奖学金, 助学金, 报名, 公示, 名单, 转专业, 实践教学]
+    exclude: [招聘, 招标, 采购, 中标, 成交, 校友, 捐赠]
