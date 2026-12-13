@@ -3,13 +3,38 @@
  "name": "西安交通大学",
  "province": "陕西省",
  "city": "西安市",
- "generatedAt": "2026-12-13T16:31:06.096Z",
- "total": 31,
+ "generatedAt": "2026-12-13T17:02:52.353Z",
+ "total": 51,
  "bySource": [
   {
    "sourceId": "jwc-jxtz",
    "sourceName": "教务处·教学通知",
    "count": 31
+  },
+  {
+   "sourceId": "epe-tzgg",
+   "sourceName": "能源与动力工程学院·通知公告",
+   "count": 1
+  },
+  {
+   "sourceId": "phy-tzgg",
+   "sourceName": "物理学院·通知公告",
+   "count": 7
+  },
+  {
+   "sourceId": "som-tzgg",
+   "sourceName": "管理学院·通知公告",
+   "count": 5
+  },
+  {
+   "sourceId": "ee-jzxx",
+   "sourceName": "电气工程学院·通知公告",
+   "count": 3
+  },
+  {
+   "sourceId": "mec-bks-tzgg",
+   "sourceName": "机械工程学院·本科生通知公告",
+   "count": 4
   }
  ],
  "units": [
@@ -20,6 +45,46 @@
     "教务处·教学通知"
    ],
    "count": 31
+  },
+  {
+   "id": "物理学院",
+   "name": "物理学院",
+   "sources": [
+    "物理学院·通知公告"
+   ],
+   "count": 7
+  },
+  {
+   "id": "管理学院",
+   "name": "管理学院",
+   "sources": [
+    "管理学院·通知公告"
+   ],
+   "count": 5
+  },
+  {
+   "id": "机械工程学院",
+   "name": "机械工程学院",
+   "sources": [
+    "机械工程学院·本科生通知公告"
+   ],
+   "count": 4
+  },
+  {
+   "id": "电气工程学院",
+   "name": "电气工程学院",
+   "sources": [
+    "电气工程学院·通知公告"
+   ],
+   "count": 3
+  },
+  {
+   "id": "能源与动力工程学院",
+   "name": "能源与动力工程学院",
+   "sources": [
+    "能源与动力工程学院·通知公告"
+   ],
+   "count": 1
   }
  ],
  "sourceCatalog": [
@@ -33,11 +98,59 @@
  "sourceChecks": {
   "jwc-jxtz": {
    "name": "教务处·教学通知",
-   "checkedAt": "2026-12-13T16:30:31.396Z",
-   "lastSuccessAt": "2026-12-13T16:30:31.396Z",
+   "checkedAt": "2026-12-13T17:02:18.409Z",
+   "lastSuccessAt": "2026-12-13T17:02:18.409Z",
    "outcome": "ok",
    "status": 200,
    "items": 9
+  },
+  "mec-bks-tzgg": {
+   "name": "机械工程学院·本科生通知公告",
+   "checkedAt": "2026-12-13T17:02:16.883Z",
+   "lastSuccessAt": "2026-12-13T17:02:16.883Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 10
+  },
+  "math-tzgg": {
+   "name": "数学与统计学院·通知公告",
+   "checkedAt": "2026-12-13T17:02:16.883Z",
+   "lastSuccessAt": "2026-12-13T17:02:16.883Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 18
+  },
+  "phy-tzgg": {
+   "name": "物理学院·通知公告",
+   "checkedAt": "2026-12-13T17:02:16.883Z",
+   "lastSuccessAt": "2026-12-13T17:02:16.883Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 15
+  },
+  "ee-jzxx": {
+   "name": "电气工程学院·通知公告",
+   "checkedAt": "2026-12-13T17:02:16.883Z",
+   "lastSuccessAt": "2026-12-13T17:02:16.883Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 10
+  },
+  "epe-tzgg": {
+   "name": "能源与动力工程学院·通知公告",
+   "checkedAt": "2026-12-13T17:02:16.883Z",
+   "lastSuccessAt": "2026-12-13T17:02:16.883Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 10
+  },
+  "som-tzgg": {
+   "name": "管理学院·通知公告",
+   "checkedAt": "2026-12-13T17:02:16.883Z",
+   "lastSuccessAt": "2026-12-13T17:02:16.883Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 15
   }
  },
  "items": [
@@ -489,6 +602,310 @@
    "firstSeenAt": "2026-10-04T06:04:28.338Z",
    "deadline": "2026-11-22",
    "unit": "教务处"
+  },
+  {
+   "id": "d391f7146414f7b8",
+   "sourceId": "epe-tzgg",
+   "sourceName": "能源与动力工程学院·通知公告",
+   "school": "xjtu",
+   "title": "能动学院2026年强基转段拟录取公示名单",
+   "url": "https://epe.xjtu.edu.cn/info/1483/5803.htm",
+   "date": "2026-07-27",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-13T17:02:16.890Z",
+   "unit": "能源与动力工程学院"
+  },
+  {
+   "id": "0edb2b2ac72f971b",
+   "sourceId": "phy-tzgg",
+   "sourceName": "物理学院·通知公告",
+   "school": "xjtu",
+   "title": "2026年物理学（国家拔尖计划）补充选拔拟录取名单",
+   "url": "https://phy.xjtu.edu.cn/info/1157/10595.htm",
+   "date": "2026-07-16",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-13T17:02:16.890Z",
+   "unit": "物理学院"
+  },
+  {
+   "id": "20a2b610bdfa9c24",
+   "sourceId": "phy-tzgg",
+   "sourceName": "物理学院·通知公告",
+   "school": "xjtu",
+   "title": "2026年物理学（国家拔尖计划）补充选拔初审合格名单",
+   "url": "https://phy.xjtu.edu.cn/info/1157/10585.htm",
+   "date": "2026-07-13",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-13T17:02:16.890Z",
+   "unit": "物理学院"
+  },
+  {
+   "id": "d831957973c2d101",
+   "sourceId": "phy-tzgg",
+   "sourceName": "物理学院·通知公告",
+   "school": "xjtu",
+   "title": "2026年物理学院本科生转专业工作实施方案",
+   "url": "https://phy.xjtu.edu.cn/info/1157/10550.htm",
+   "date": "2026-06-15",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-13T17:02:16.890Z",
+   "unit": "物理学院"
+  },
+  {
+   "id": "e88d572b5bb26839",
+   "sourceId": "som-tzgg",
+   "sourceName": "管理学院·通知公告",
+   "school": "xjtu",
+   "title": "关于召开2026年工程管理硕士申请学位实践成果评审专家研讨会（第二期）的通知",
+   "url": "https://mp.weixin.qq.com/s/oczGv2Je_GehEVFlc7juYw",
+   "date": "2026-06-15",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2026-07-04",
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-13T17:02:16.890Z",
+   "unit": "管理学院"
+  },
+  {
+   "id": "68d19f4daa40e33d",
+   "sourceId": "som-tzgg",
+   "sourceName": "管理学院·通知公告",
+   "school": "xjtu",
+   "title": "西安交通大学管理学院2026年非全日制会计博士招生拟录取名单公示",
+   "url": "https://som.xjtu.edu.cn/info/1068/14457.htm",
+   "date": "2026-06-12",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-13T17:02:16.890Z",
+   "unit": "管理学院"
+  },
+  {
+   "id": "36cc7bc1839374fc",
+   "sourceId": "som-tzgg",
+   "sourceName": "管理学院·通知公告",
+   "school": "xjtu",
+   "title": "西安交通大学管理学院2026年非全日制会计博士材料评议通过名单公示",
+   "url": "https://som.xjtu.edu.cn/info/1068/14427.htm",
+   "date": "2026-06-07",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-13T17:02:16.890Z",
+   "unit": "管理学院"
+  },
+  {
+   "id": "f79278a1527e762c",
+   "sourceId": "som-tzgg",
+   "sourceName": "管理学院·通知公告",
+   "school": "xjtu",
+   "title": "管理学院关于提交2026年同等学力硕士报名材料的通知",
+   "url": "https://som.xjtu.edu.cn/info/1068/14409.htm",
+   "date": "2026-06-03",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2026-06-03",
+   "tier": "digest",
+   "firstSeenAt": "2026-12-13T17:02:16.890Z",
+   "unit": "管理学院"
+  },
+  {
+   "id": "7f7eae3046e1eff1",
+   "sourceId": "ee-jzxx",
+   "sourceName": "电气工程学院·通知公告",
+   "school": "xjtu",
+   "title": "电气工程学院储能科学与工程（储能系统）方向2026年本科生转专业工作方案",
+   "url": "https://ee.xjtu.edu.cn/info/1124/15532.htm",
+   "date": "2026-06-02",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-13T17:02:16.890Z",
+   "unit": "电气工程学院"
+  },
+  {
+   "id": "d756b0aa5d8e95de",
+   "sourceId": "ee-jzxx",
+   "sourceName": "电气工程学院·通知公告",
+   "school": "xjtu",
+   "title": "电气工程学院2026年本科生转专业工作方案",
+   "url": "https://ee.xjtu.edu.cn/info/1124/15529.htm",
+   "date": "2026-06-02",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-13T17:02:16.890Z",
+   "unit": "电气工程学院"
+  },
+  {
+   "id": "27f931a978127949",
+   "sourceId": "som-tzgg",
+   "sourceName": "管理学院·通知公告",
+   "school": "xjtu",
+   "title": "管理学院2026年硕士研究生招生拟录取名单公示通知",
+   "url": "https://som.xjtu.edu.cn/info/1068/13695.htm",
+   "date": "2026-04-02",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-13T17:02:16.890Z",
+   "unit": "管理学院"
+  },
+  {
+   "id": "5aa1356c8f3a2bfd",
+   "sourceId": "phy-tzgg",
+   "sourceName": "物理学院·通知公告",
+   "school": "xjtu",
+   "title": "2023级物理学（强基计划）补充选拔拟录取名单",
+   "url": "https://phy.xjtu.edu.cn/info/1157/10230.htm",
+   "date": "2026-03-13",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-13T17:02:16.890Z",
+   "unit": "物理学院"
+  },
+  {
+   "id": "e06664ad84377bb4",
+   "sourceId": "phy-tzgg",
+   "sourceName": "物理学院·通知公告",
+   "school": "xjtu",
+   "title": "关于第41届全国部分地区大学生物理竞赛西安交通大学报名的通知",
+   "url": "https://phy.xjtu.edu.cn/info/1157/10022.htm",
+   "date": "2025-10-20",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2025-11-05",
+   "tier": "digest",
+   "firstSeenAt": "2026-12-13T17:02:16.890Z",
+   "unit": "物理学院"
+  },
+  {
+   "id": "bc684110f8a78893",
+   "sourceId": "ee-jzxx",
+   "sourceName": "电气工程学院·通知公告",
+   "school": "xjtu",
+   "title": "2025-2026学年第一学期电气学院本科生选课指导计划",
+   "url": "https://ee.xjtu.edu.cn/info/1124/14228.htm",
+   "date": "2025-07-18",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-13T17:02:16.890Z",
+   "unit": "电气工程学院"
+  },
+  {
+   "id": "c586a522f2f88779",
+   "sourceId": "phy-tzgg",
+   "sourceName": "物理学院·通知公告",
+   "school": "xjtu",
+   "title": "2025年物理试验班补充选拔拟录取名单",
+   "url": "https://phy.xjtu.edu.cn/info/1157/9951.htm",
+   "date": "2025-07-16",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-13T17:02:16.890Z",
+   "unit": "物理学院"
+  },
+  {
+   "id": "1adb0f12798a5f67",
+   "sourceId": "phy-tzgg",
+   "sourceName": "物理学院·通知公告",
+   "school": "xjtu",
+   "title": "2025年物理学（国家拔尖计划）补充选拔初审合格名单",
+   "url": "https://phy.xjtu.edu.cn/info/1157/9935.htm",
+   "date": "2025-07-09",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-13T17:02:16.890Z",
+   "unit": "物理学院"
+  },
+  {
+   "id": "a4f47df56680400a",
+   "sourceId": "mec-bks-tzgg",
+   "sourceName": "机械工程学院·本科生通知公告",
+   "school": "xjtu",
+   "title": "关于智能质量菁英班奖学金评定结果公示的通知",
+   "url": "https://mec.xjtu.edu.cn/info/1056/12560.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-13T17:02:16.890Z",
+   "unit": "机械工程学院"
+  },
+  {
+   "id": "fc976bac12830c71",
+   "sourceId": "mec-bks-tzgg",
+   "sourceName": "机械工程学院·本科生通知公告",
+   "school": "xjtu",
+   "title": "关于组织第十二届国际大学生智能农业装备创新大赛报名的通知",
+   "url": "https://mec.xjtu.edu.cn/info/1056/12446.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2025-10-30",
+   "tier": "digest",
+   "firstSeenAt": "2026-12-13T17:02:16.890Z",
+   "unit": "机械工程学院"
+  },
+  {
+   "id": "0889b0116b5b702c",
+   "sourceId": "mec-bks-tzgg",
+   "sourceName": "机械工程学院·本科生通知公告",
+   "school": "xjtu",
+   "title": "机械工程学院2026年接收本科生转专业考核安排",
+   "url": "https://mec.xjtu.edu.cn/info/1056/12256.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-13T17:02:16.890Z",
+   "unit": "机械工程学院"
+  },
+  {
+   "id": "f95f88efe7ed1413",
+   "sourceId": "mec-bks-tzgg",
+   "sourceName": "机械工程学院·本科生通知公告",
+   "school": "xjtu",
+   "title": "2026年机械工程学院本科生转专业实施方案",
+   "url": "https://mec.xjtu.edu.cn/info/1056/12193.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-13T17:02:16.890Z",
+   "unit": "机械工程学院"
   }
  ]
 }
