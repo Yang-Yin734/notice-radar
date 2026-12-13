@@ -1,0 +1,17 @@
+# 天津师范大学（4112010065）—— 只采集不通知（collectOnly: true）。
+# 2026-12-14 直抓验证（doctor 10条✓正常）；博达VSB教务通知栏，winstyle表格 tr + timestyle日期。
+school: "4112010065"
+name: 天津师范大学
+sources:
+  - id: jwc-tzgg
+    name: 教务·通知公告
+    url: https://jwc.tjnu.edu.cn/jwtz.htm
+    adapter: html-list
+    collectOnly: true
+    selectors:
+      item: 'table[class^="winstyle"] tr'
+      title: 'a@title'
+      link: a@href
+      date: 'span[class^="timestyle"]'
+    include: [选课, 退课, 考试, 成绩, 学籍, 毕业, 学位, 推免, 报名, 奖学金, 转专业]
+    exclude: [招聘, 招标, 采购, 中标]

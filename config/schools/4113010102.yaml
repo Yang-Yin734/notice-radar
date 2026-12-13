@@ -1,0 +1,17 @@
+# 石家庄学院（4113010102）—— 只采集不通知（collectOnly: true）。
+# 2026-12-14 直抓验证（doctor 26条✓正常）；ul.ul1 li，日期在span内。
+school: "4113010102"
+name: 石家庄学院
+sources:
+  - id: jwc-tzgg
+    name: 教务·通知公告
+    url: https://www.sjzc.edu.cn/jwc/columns/2ec23758-57dc-4452-85ac-9bc45631a082/index.html
+    adapter: html-list
+    collectOnly: true
+    selectors:
+      item: 'ul.ul1 li'
+      title: 'a@title'
+      link: a@href
+      date: 'span'
+    include: [选课, 退课, 考试, 成绩, 学籍, 毕业, 学位, 推免, 报名, 奖学金, 转专业]
+    exclude: [招聘, 招标, 采购, 中标]

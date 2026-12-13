@@ -1,0 +1,17 @@
+# 天津商业大学（4112010069）—— 只采集不通知（collectOnly: true）。
+# 2026-12-14 直抓验证（doctor 8条✓正常）；博达VSB，li[id^=line_] + span.time（首条为2020年置顶）。
+school: "4112010069"
+name: 天津商业大学
+sources:
+  - id: jwc-tzgg
+    name: 教务·通知公告
+    url: https://jwc.tjcu.edu.cn/index/tzgg.htm
+    adapter: html-list
+    collectOnly: true
+    selectors:
+      item: 'li[id^="line_"]'
+      title: 'a@title'
+      link: a@href
+      date: 'span.time'
+    include: [选课, 退课, 考试, 成绩, 学籍, 毕业, 学位, 推免, 报名, 奖学金, 转专业]
+    exclude: [招聘, 招标, 采购, 中标]

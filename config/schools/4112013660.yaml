@@ -1,0 +1,17 @@
+# 天津商业大学宝德学院（4112013660）—— 只采集不通知（collectOnly: true）。
+# 2026-12-14 直抓验证（doctor 20条✓正常）；ul[class^=adaplist] li + span.datatime。
+school: "4112013660"
+name: 天津商业大学宝德学院
+sources:
+  - id: jwc-tzgg
+    name: 教务·通知公告
+    url: https://www.boustead.edu.cn/jiaowu/27593/
+    adapter: html-list
+    collectOnly: true
+    selectors:
+      item: 'ul[class^="adaplist"] li'
+      title: 'a@title'
+      link: a@href
+      date: 'span.datatime'
+    include: [选课, 退课, 考试, 成绩, 学籍, 毕业, 学位, 推免, 报名, 奖学金, 转专业]
+    exclude: [招聘, 招标, 采购, 中标]

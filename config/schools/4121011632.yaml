@@ -1,0 +1,18 @@
+# 沈阳工程学院（4121011632）—— 2026-12-14 校级扩容分片D 接入，doctor 实测验证。
+# 状态：只采集不通知（collectOnly: true）。
+# 站点结构：博达 VSB（table.winstyle），教务处公告通知，探站 10 条带日期，最新 2026-11-24。
+school: "4121011632"
+name: 沈阳工程学院
+sources:
+  - id: jwc-tzgg
+    name: 教务·通知公告
+    url: https://jwc.sie.edu.cn/index/ggtz.htm
+    adapter: html-list
+    collectOnly: true
+    selectors:
+      item: 'table.winstyle61190 tr:has(span.timestyle61190)'
+      title: 'a'
+      link: a@href
+      date: 'span.timestyle61190'
+    include: [选课, 退课, 考试, 成绩, 学籍, 毕业, 学位, 推免, 报名, 奖学金, 转专业]
+    exclude: [招聘, 招标, 采购, 中标]

@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-13",
+  "updatedAt": "2026-12-14",
   "readme": "适配器市场：登记每个学校预设由谁维护、上次验证是什么时候。加自己的学校见 docs/add-your-school.md；这份文件被 CI 校验（预设文件必须存在、每个 config/schools/*.yaml 都要有登记）。",
   "statusLegend": {
     "verified": "维护者近期亲自跑通过",
@@ -48,15 +48,16 @@
       "name": "西安电子科技大学",
       "city": "西安",
       "presets": [
-        "config/schools/xidian.yaml"
+        "config/schools/xidian.yaml",
+        "config/schools/xidian-colleges.yaml"
       ],
       "sources": 1,
       "maintainers": [
         "Yang-Yin734"
       ],
       "status": "verified",
-      "lastVerified": "2026-10-03",
-      "notes": "教务处通知公告。**必须用 `.list li` 而不是裸 `ul li`** —— 后者会把左侧导航（教务管理系统等 11 条无日期菜单）当通知；标题取 a@title。collectOnly=true"
+      "lastVerified": "2026-12-14",
+      "notes": "教务处通知公告。**必须用 `.list li` 而不是裸 `ul li`** —— 后者会把左侧导航（教务管理系统等 11 条无日期菜单）当通知；标题取 a@title。collectOnly=true；学院级通知源 6 个（collectOnly，直抓，2026-12-14 doctor 验证）"
     },
     {
       "id": "hust",
@@ -109,15 +110,16 @@
       "name": "江南大学",
       "city": "无锡",
       "presets": [
-        "config/schools/jiangnan.yaml"
+        "config/schools/jiangnan.yaml",
+        "config/schools/jiangnan-colleges.yaml"
       ],
       "sources": 1,
       "maintainers": [
         "Yang-Yin734"
       ],
       "status": "verified",
-      "lastVerified": "2026-10-03",
-      "notes": "教务处通知公告。标题取 a@title（完整标题），日期取 span。collectOnly=true"
+      "lastVerified": "2026-12-14",
+      "notes": "教务处通知公告。标题取 a@title（完整标题），日期取 span。collectOnly=true；学院级通知源 6 个（collectOnly，直抓，2026-12-14 doctor 验证）"
     },
     {
       "id": "xjtu",
@@ -216,15 +218,16 @@
       "name": "郑州大学",
       "city": "郑州",
       "presets": [
-        "config/schools/zzu.yaml"
+        "config/schools/zzu.yaml",
+        "config/schools/zzu-colleges.yaml"
       ],
       "sources": 7,
       "maintainers": [
         "Yang-Yin734"
       ],
       "status": "verified",
-      "lastVerified": "2026-10-21",
-      "notes": "教务部（通知公告 / 新闻快递）、研究生院（公告 / 新闻）、人事部通知公告、新闻网综合、生态与环境学院公告，共 7 个只采集来源。2026-11-20 使用国内宽带验证生态与环境学院可抓取并解析。"
+      "lastVerified": "2026-12-14",
+      "notes": "教务部（通知公告 / 新闻快递）、研究生院（公告 / 新闻）、人事部通知公告、新闻网综合、生态与环境学院公告，共 7 个只采集来源。2026-11-20 使用国内宽带验证生态与环境学院可抓取并解析；学院级通知源 6 个（collectOnly，直抓，2026-12-14 doctor 验证）"
     },
     {
       "id": "ecnu",
@@ -261,15 +264,16 @@
       "name": "湖南大学",
       "city": "长沙",
       "presets": [
-        "config/schools/hnu.yaml"
+        "config/schools/hnu.yaml",
+        "config/schools/hnu-colleges.yaml"
       ],
       "sources": 1,
       "maintainers": [
         "Yang-Yin734"
       ],
       "status": "verified",
-      "lastVerified": "2026-10-04",
-      "notes": "教务处通知公告。容器必须用 **.list1_part li**（裸 ul li 在这页会命中 75 个导航/页脚项），标题取 a@title（取 a 文本会把日期并进标题）、日期取 .list1_d。collectOnly=true"
+      "lastVerified": "2026-12-14",
+      "notes": "教务处通知公告。容器必须用 **.list1_part li**（裸 ul li 在这页会命中 75 个导航/页脚项），标题取 a@title（取 a 文本会把日期并进标题）、日期取 .list1_d。collectOnly=true；学院级通知源 6 个（collectOnly，直抓，2026-12-14 doctor 验证）"
     },
     {
       "id": "njau",
@@ -565,15 +569,16 @@
       "name": "中国传媒大学",
       "city": "北京市",
       "presets": [
-        "config/schools/4111010033.yaml"
+        "config/schools/4111010033.yaml",
+        "config/schools/4111010033-colleges.yaml"
       ],
       "sources": 1,
       "maintainers": [
         "Yang-Yin734"
       ],
       "status": "verified",
-      "lastVerified": "2026-11-08",
-      "notes": "公开教务通知，仅采集"
+      "lastVerified": "2026-12-14",
+      "notes": "公开教务通知，仅采集；学院级通知源 6 个（collectOnly，直抓，2026-12-14 doctor 验证）"
     },
     {
       "id": "4111010052",
@@ -685,15 +690,16 @@
       "name": "中国矿业大学",
       "city": "徐州市",
       "presets": [
-        "config/schools/4132010290.yaml"
+        "config/schools/4132010290.yaml",
+        "config/schools/4132010290-colleges.yaml"
       ],
       "sources": 1,
       "maintainers": [
         "Yang-Yin734"
       ],
       "status": "verified",
-      "lastVerified": "2026-11-08",
-      "notes": "公开教务通知，仅采集"
+      "lastVerified": "2026-12-14",
+      "notes": "公开教务通知，仅采集；学院级通知源 6 个（collectOnly，直抓，2026-12-14 doctor 验证）"
     },
     {
       "id": "4143010530",
@@ -2079,6 +2085,666 @@
       "status": "community",
       "lastVerified": "2026-12-13",
       "notes": "补登记：预设已在仓库但漏登记 registry，导致 CI registry 测试失败；collectOnly=true"
+    },
+    {
+      "id": "4112010062",
+      "name": "天津医科大学",
+      "city": "天津市",
+      "presets": [
+        "config/schools/4112010062.yaml"
+      ],
+      "sources": 1,
+      "maintainers": [
+        "Yang-Yin734"
+      ],
+      "status": "verified",
+      "lastVerified": "2026-12-14",
+      "notes": "2026-12-14 批量接入：教务处通知列表页，doctor 实测可抓；collectOnly=true（只采集不通知）"
+    },
+    {
+      "id": "4112010063",
+      "name": "天津中医药大学",
+      "city": "天津市",
+      "presets": [
+        "config/schools/4112010063.yaml"
+      ],
+      "sources": 1,
+      "maintainers": [
+        "Yang-Yin734"
+      ],
+      "status": "verified",
+      "lastVerified": "2026-12-14",
+      "notes": "2026-12-14 批量接入：教务处通知列表页，doctor 实测可抓；collectOnly=true（只采集不通知）"
+    },
+    {
+      "id": "4112010065",
+      "name": "天津师范大学",
+      "city": "天津市",
+      "presets": [
+        "config/schools/4112010065.yaml"
+      ],
+      "sources": 1,
+      "maintainers": [
+        "Yang-Yin734"
+      ],
+      "status": "verified",
+      "lastVerified": "2026-12-14",
+      "notes": "2026-12-14 批量接入：教务处通知列表页，doctor 实测可抓；collectOnly=true（只采集不通知）"
+    },
+    {
+      "id": "4112010069",
+      "name": "天津商业大学",
+      "city": "天津市",
+      "presets": [
+        "config/schools/4112010069.yaml"
+      ],
+      "sources": 1,
+      "maintainers": [
+        "Yang-Yin734"
+      ],
+      "status": "verified",
+      "lastVerified": "2026-12-14",
+      "notes": "2026-12-14 批量接入：教务处通知列表页，doctor 实测可抓；collectOnly=true（只采集不通知）"
+    },
+    {
+      "id": "4112010070",
+      "name": "天津财经大学",
+      "city": "天津市",
+      "presets": [
+        "config/schools/4112010070.yaml"
+      ],
+      "sources": 1,
+      "maintainers": [
+        "Yang-Yin734"
+      ],
+      "status": "verified",
+      "lastVerified": "2026-12-14",
+      "notes": "2026-12-14 批量接入：教务处通知列表页，doctor 实测可抓；collectOnly=true（只采集不通知）"
+    },
+    {
+      "id": "4112013660",
+      "name": "天津商业大学宝德学院",
+      "city": "天津市",
+      "presets": [
+        "config/schools/4112013660.yaml"
+      ],
+      "sources": 1,
+      "maintainers": [
+        "Yang-Yin734"
+      ],
+      "status": "verified",
+      "lastVerified": "2026-12-14",
+      "notes": "2026-12-14 批量接入：教务处通知列表页，doctor 实测可抓；collectOnly=true（只采集不通知）"
+    },
+    {
+      "id": "4112013898",
+      "name": "北京科技大学天津学院",
+      "city": "天津市",
+      "presets": [
+        "config/schools/4112013898.yaml"
+      ],
+      "sources": 2,
+      "maintainers": [
+        "Yang-Yin734"
+      ],
+      "status": "verified",
+      "lastVerified": "2026-12-14",
+      "notes": "2026-12-14 批量接入：教务处通知列表页，doctor 实测可抓；collectOnly=true（只采集不通知）"
+    },
+    {
+      "id": "4112014038",
+      "name": "天津仁爱学院",
+      "city": "天津市",
+      "presets": [
+        "config/schools/4112014038.yaml"
+      ],
+      "sources": 1,
+      "maintainers": [
+        "Yang-Yin734"
+      ],
+      "status": "verified",
+      "lastVerified": "2026-12-14",
+      "notes": "2026-12-14 批量接入：教务处通知列表页，doctor 实测可抓；collectOnly=true（只采集不通知）"
+    },
+    {
+      "id": "4113010075",
+      "name": "河北大学",
+      "city": "保定市",
+      "presets": [
+        "config/schools/4113010075.yaml"
+      ],
+      "sources": 1,
+      "maintainers": [
+        "Yang-Yin734"
+      ],
+      "status": "verified",
+      "lastVerified": "2026-12-14",
+      "notes": "2026-12-14 批量接入：教务处通知列表页，doctor 实测可抓；collectOnly=true（只采集不通知）"
+    },
+    {
+      "id": "4113010076",
+      "name": "河北工程大学",
+      "city": "邯郸市",
+      "presets": [
+        "config/schools/4113010076.yaml"
+      ],
+      "sources": 1,
+      "maintainers": [
+        "Yang-Yin734"
+      ],
+      "status": "verified",
+      "lastVerified": "2026-12-14",
+      "notes": "2026-12-14 批量接入：教务处通知列表页，doctor 实测可抓；collectOnly=true（只采集不通知）"
+    },
+    {
+      "id": "4113010077",
+      "name": "河北地质大学",
+      "city": "石家庄市",
+      "presets": [
+        "config/schools/4113010077.yaml"
+      ],
+      "sources": 1,
+      "maintainers": [
+        "Yang-Yin734"
+      ],
+      "status": "verified",
+      "lastVerified": "2026-12-14",
+      "notes": "2026-12-14 批量接入：教务处通知列表页，doctor 实测可抓；collectOnly=true（只采集不通知）"
+    },
+    {
+      "id": "4113010084",
+      "name": "河北建筑工程学院",
+      "city": "张家口市",
+      "presets": [
+        "config/schools/4113010084.yaml"
+      ],
+      "sources": 1,
+      "maintainers": [
+        "Yang-Yin734"
+      ],
+      "status": "verified",
+      "lastVerified": "2026-12-14",
+      "notes": "2026-12-14 批量接入：教务处通知列表页，doctor 实测可抓；collectOnly=true（只采集不通知）"
+    },
+    {
+      "id": "4113010085",
+      "name": "河北水利电力学院",
+      "city": "沧州市",
+      "presets": [
+        "config/schools/4113010085.yaml"
+      ],
+      "sources": 1,
+      "maintainers": [
+        "Yang-Yin734"
+      ],
+      "status": "verified",
+      "lastVerified": "2026-12-14",
+      "notes": "2026-12-14 批量接入：教务处通知列表页，doctor 实测可抓；collectOnly=true（只采集不通知）"
+    },
+    {
+      "id": "4113010092",
+      "name": "河北北方学院",
+      "city": "张家口市",
+      "presets": [
+        "config/schools/4113010092.yaml"
+      ],
+      "sources": 1,
+      "maintainers": [
+        "Yang-Yin734"
+      ],
+      "status": "verified",
+      "lastVerified": "2026-12-14",
+      "notes": "2026-12-14 批量接入：教务处通知列表页，doctor 实测可抓；collectOnly=true（只采集不通知）"
+    },
+    {
+      "id": "4113010094",
+      "name": "河北师范大学",
+      "city": "石家庄市",
+      "presets": [
+        "config/schools/4113010094.yaml"
+      ],
+      "sources": 1,
+      "maintainers": [
+        "Yang-Yin734"
+      ],
+      "status": "verified",
+      "lastVerified": "2026-12-14",
+      "notes": "2026-12-14 批量接入：教务处通知列表页，doctor 实测可抓；collectOnly=true（只采集不通知）"
+    },
+    {
+      "id": "4113010102",
+      "name": "石家庄学院",
+      "city": "石家庄市",
+      "presets": [
+        "config/schools/4113010102.yaml"
+      ],
+      "sources": 1,
+      "maintainers": [
+        "Yang-Yin734"
+      ],
+      "status": "verified",
+      "lastVerified": "2026-12-14",
+      "notes": "2026-12-14 批量接入：教务处通知列表页，doctor 实测可抓；collectOnly=true（只采集不通知）"
+    },
+    {
+      "id": "4113010104",
+      "name": "邢台学院",
+      "city": "邢台市",
+      "presets": [
+        "config/schools/4113010104.yaml"
+      ],
+      "sources": 1,
+      "maintainers": [
+        "Yang-Yin734"
+      ],
+      "status": "verified",
+      "lastVerified": "2026-12-14",
+      "notes": "2026-12-14 批量接入：教务处通知列表页，doctor 实测可抓；collectOnly=true（只采集不通知）"
+    },
+    {
+      "id": "4113010107",
+      "name": "石家庄铁道大学",
+      "city": "石家庄市",
+      "presets": [
+        "config/schools/4113010107.yaml"
+      ],
+      "sources": 1,
+      "maintainers": [
+        "Yang-Yin734"
+      ],
+      "status": "verified",
+      "lastVerified": "2026-12-14",
+      "notes": "2026-12-14 批量接入：教务处通知列表页，doctor 实测可抓；collectOnly=true（只采集不通知）"
+    },
+    {
+      "id": "4113010216",
+      "name": "燕山大学",
+      "city": "秦皇岛市",
+      "presets": [
+        "config/schools/4113010216.yaml"
+      ],
+      "sources": 1,
+      "maintainers": [
+        "Yang-Yin734"
+      ],
+      "status": "verified",
+      "lastVerified": "2026-12-14",
+      "notes": "2026-12-14 批量接入：教务处通知列表页，doctor 实测可抓；collectOnly=true（只采集不通知）"
+    },
+    {
+      "id": "4113011033",
+      "name": "唐山学院",
+      "city": "唐山市",
+      "presets": [
+        "config/schools/4113011033.yaml"
+      ],
+      "sources": 1,
+      "maintainers": [
+        "Yang-Yin734"
+      ],
+      "status": "verified",
+      "lastVerified": "2026-12-14",
+      "notes": "2026-12-14 批量接入：教务处通知列表页，doctor 实测可抓；collectOnly=true（只采集不通知）"
+    },
+    {
+      "id": "4113011420",
+      "name": "河北金融学院",
+      "city": "保定市",
+      "presets": [
+        "config/schools/4113011420.yaml"
+      ],
+      "sources": 1,
+      "maintainers": [
+        "Yang-Yin734"
+      ],
+      "status": "verified",
+      "lastVerified": "2026-12-14",
+      "notes": "2026-12-14 批量接入：教务处通知列表页，doctor 实测可抓；collectOnly=true（只采集不通知）"
+    },
+    {
+      "id": "4113011629",
+      "name": "北华航天工业学院",
+      "city": "廊坊市",
+      "presets": [
+        "config/schools/4113011629.yaml"
+      ],
+      "sources": 1,
+      "maintainers": [
+        "Yang-Yin734"
+      ],
+      "status": "verified",
+      "lastVerified": "2026-12-14",
+      "notes": "2026-12-14 批量接入：教务处通知列表页，doctor 实测可抓；collectOnly=true（只采集不通知）"
+    },
+    {
+      "id": "4115010129",
+      "name": "内蒙古农业大学",
+      "city": "呼和浩特市",
+      "presets": [
+        "config/schools/4115010129.yaml"
+      ],
+      "sources": 1,
+      "maintainers": [
+        "Yang-Yin734"
+      ],
+      "status": "verified",
+      "lastVerified": "2026-12-14",
+      "notes": "2026-12-14 批量接入：教务处通知列表页，doctor 实测可抓；collectOnly=true（只采集不通知）"
+    },
+    {
+      "id": "4115010135",
+      "name": "内蒙古师范大学",
+      "city": "呼和浩特市",
+      "presets": [
+        "config/schools/4115010135.yaml"
+      ],
+      "sources": 1,
+      "maintainers": [
+        "Yang-Yin734"
+      ],
+      "status": "verified",
+      "lastVerified": "2026-12-14",
+      "notes": "2026-12-14 批量接入：教务处通知列表页，doctor 实测可抓；collectOnly=true（只采集不通知）"
+    },
+    {
+      "id": "4115010139",
+      "name": "内蒙古财经大学",
+      "city": "呼和浩特市",
+      "presets": [
+        "config/schools/4115010139.yaml"
+      ],
+      "sources": 1,
+      "maintainers": [
+        "Yang-Yin734"
+      ],
+      "status": "verified",
+      "lastVerified": "2026-12-14",
+      "notes": "2026-12-14 批量接入：教务处通知列表页，doctor 实测可抓；collectOnly=true（只采集不通知）"
+    },
+    {
+      "id": "4115011427",
+      "name": "集宁师范学院",
+      "city": "乌兰察布市",
+      "presets": [
+        "config/schools/4115011427.yaml"
+      ],
+      "sources": 1,
+      "maintainers": [
+        "Yang-Yin734"
+      ],
+      "status": "verified",
+      "lastVerified": "2026-12-14",
+      "notes": "2026-12-14 批量接入：教务处通知列表页，doctor 实测可抓；collectOnly=true（只采集不通知）"
+    },
+    {
+      "id": "4115011631",
+      "name": "河套学院",
+      "city": "巴彦淖尔市",
+      "presets": [
+        "config/schools/4115011631.yaml"
+      ],
+      "sources": 1,
+      "maintainers": [
+        "Yang-Yin734"
+      ],
+      "status": "verified",
+      "lastVerified": "2026-12-14",
+      "notes": "2026-12-14 批量接入：教务处通知列表页，doctor 实测可抓；collectOnly=true（只采集不通知）"
+    },
+    {
+      "id": "4115011709",
+      "name": "呼和浩特民族学院",
+      "city": "呼和浩特市",
+      "presets": [
+        "config/schools/4115011709.yaml"
+      ],
+      "sources": 1,
+      "maintainers": [
+        "Yang-Yin734"
+      ],
+      "status": "verified",
+      "lastVerified": "2026-12-14",
+      "notes": "2026-12-14 批量接入：教务处通知列表页，doctor 实测可抓；collectOnly=true（只采集不通知）"
+    },
+    {
+      "id": "4121010143",
+      "name": "沈阳航空航天大学",
+      "city": "沈阳市",
+      "presets": [
+        "config/schools/4121010143.yaml"
+      ],
+      "sources": 1,
+      "maintainers": [
+        "Yang-Yin734"
+      ],
+      "status": "verified",
+      "lastVerified": "2026-12-14",
+      "notes": "2026-12-14 批量接入：教务处通知列表页，doctor 实测可抓；collectOnly=true（只采集不通知）"
+    },
+    {
+      "id": "4121010146",
+      "name": "辽宁科技大学",
+      "city": "鞍山市",
+      "presets": [
+        "config/schools/4121010146.yaml"
+      ],
+      "sources": 1,
+      "maintainers": [
+        "Yang-Yin734"
+      ],
+      "status": "verified",
+      "lastVerified": "2026-12-14",
+      "notes": "2026-12-14 批量接入：教务处通知列表页，doctor 实测可抓；collectOnly=true（只采集不通知）"
+    },
+    {
+      "id": "4121010149",
+      "name": "沈阳化工大学",
+      "city": "沈阳市",
+      "presets": [
+        "config/schools/4121010149.yaml"
+      ],
+      "sources": 2,
+      "maintainers": [
+        "Yang-Yin734"
+      ],
+      "status": "verified",
+      "lastVerified": "2026-12-14",
+      "notes": "2026-12-14 批量接入：教务处通知列表页，doctor 实测可抓；collectOnly=true（只采集不通知）"
+    },
+    {
+      "id": "4121010158",
+      "name": "大连海洋大学",
+      "city": "大连市",
+      "presets": [
+        "config/schools/4121010158.yaml"
+      ],
+      "sources": 1,
+      "maintainers": [
+        "Yang-Yin734"
+      ],
+      "status": "verified",
+      "lastVerified": "2026-12-14",
+      "notes": "2026-12-14 批量接入：教务处通知列表页，doctor 实测可抓；collectOnly=true（只采集不通知）"
+    },
+    {
+      "id": "4121010159",
+      "name": "中国医科大学",
+      "city": "沈阳市",
+      "presets": [
+        "config/schools/4121010159.yaml"
+      ],
+      "sources": 1,
+      "maintainers": [
+        "Yang-Yin734"
+      ],
+      "status": "verified",
+      "lastVerified": "2026-12-14",
+      "notes": "2026-12-14 批量接入：教务处通知列表页，doctor 实测可抓；collectOnly=true（只采集不通知）"
+    },
+    {
+      "id": "4121010160",
+      "name": "锦州医科大学",
+      "city": "锦州市",
+      "presets": [
+        "config/schools/4121010160.yaml"
+      ],
+      "sources": 1,
+      "maintainers": [
+        "Yang-Yin734"
+      ],
+      "status": "verified",
+      "lastVerified": "2026-12-14",
+      "notes": "2026-12-14 批量接入：教务处通知列表页，doctor 实测可抓；collectOnly=true（只采集不通知）"
+    },
+    {
+      "id": "4121010161",
+      "name": "大连医科大学",
+      "city": "大连市",
+      "presets": [
+        "config/schools/4121010161.yaml"
+      ],
+      "sources": 1,
+      "maintainers": [
+        "Yang-Yin734"
+      ],
+      "status": "verified",
+      "lastVerified": "2026-12-14",
+      "notes": "2026-12-14 批量接入：教务处通知列表页，doctor 实测可抓；collectOnly=true（只采集不通知）"
+    },
+    {
+      "id": "4121010163",
+      "name": "沈阳药科大学",
+      "city": "沈阳市",
+      "presets": [
+        "config/schools/4121010163.yaml"
+      ],
+      "sources": 1,
+      "maintainers": [
+        "Yang-Yin734"
+      ],
+      "status": "verified",
+      "lastVerified": "2026-12-14",
+      "notes": "2026-12-14 批量接入：教务处通知列表页，doctor 实测可抓；collectOnly=true（只采集不通知）"
+    },
+    {
+      "id": "4121010164",
+      "name": "沈阳医学院",
+      "city": "沈阳市",
+      "presets": [
+        "config/schools/4121010164.yaml"
+      ],
+      "sources": 1,
+      "maintainers": [
+        "Yang-Yin734"
+      ],
+      "status": "verified",
+      "lastVerified": "2026-12-14",
+      "notes": "2026-12-14 批量接入：教务处通知列表页，doctor 实测可抓；collectOnly=true（只采集不通知）"
+    },
+    {
+      "id": "4121010165",
+      "name": "辽宁师范大学",
+      "city": "大连市",
+      "presets": [
+        "config/schools/4121010165.yaml"
+      ],
+      "sources": 1,
+      "maintainers": [
+        "Yang-Yin734"
+      ],
+      "status": "verified",
+      "lastVerified": "2026-12-14",
+      "notes": "2026-12-14 批量接入：教务处通知列表页，doctor 实测可抓；collectOnly=true（只采集不通知）"
+    },
+    {
+      "id": "4121010169",
+      "name": "鞍山师范学院",
+      "city": "鞍山市",
+      "presets": [
+        "config/schools/4121010169.yaml"
+      ],
+      "sources": 1,
+      "maintainers": [
+        "Yang-Yin734"
+      ],
+      "status": "verified",
+      "lastVerified": "2026-12-14",
+      "notes": "2026-12-14 批量接入：教务处通知列表页，doctor 实测可抓；collectOnly=true（只采集不通知）"
+    },
+    {
+      "id": "4121010173",
+      "name": "东北财经大学",
+      "city": "大连市",
+      "presets": [
+        "config/schools/4121010173.yaml"
+      ],
+      "sources": 1,
+      "maintainers": [
+        "Yang-Yin734"
+      ],
+      "status": "verified",
+      "lastVerified": "2026-12-14",
+      "notes": "2026-12-14 批量接入：教务处通知列表页，doctor 实测可抓；collectOnly=true（只采集不通知）"
+    },
+    {
+      "id": "4121010841",
+      "name": "辽宁对外经贸学院",
+      "city": "大连市",
+      "presets": [
+        "config/schools/4121010841.yaml"
+      ],
+      "sources": 1,
+      "maintainers": [
+        "Yang-Yin734"
+      ],
+      "status": "verified",
+      "lastVerified": "2026-12-14",
+      "notes": "2026-12-14 批量接入：教务处通知列表页，doctor 实测可抓；collectOnly=true（只采集不通知）"
+    },
+    {
+      "id": "4121011035",
+      "name": "沈阳大学",
+      "city": "沈阳市",
+      "presets": [
+        "config/schools/4121011035.yaml"
+      ],
+      "sources": 1,
+      "maintainers": [
+        "Yang-Yin734"
+      ],
+      "status": "verified",
+      "lastVerified": "2026-12-14",
+      "notes": "2026-12-14 批量接入：教务处通知列表页，doctor 实测可抓；collectOnly=true（只采集不通知）"
+    },
+    {
+      "id": "4121011258",
+      "name": "大连大学",
+      "city": "大连市",
+      "presets": [
+        "config/schools/4121011258.yaml"
+      ],
+      "sources": 1,
+      "maintainers": [
+        "Yang-Yin734"
+      ],
+      "status": "verified",
+      "lastVerified": "2026-12-14",
+      "notes": "2026-12-14 批量接入：教务处通知列表页，doctor 实测可抓；collectOnly=true（只采集不通知）"
+    },
+    {
+      "id": "4121011632",
+      "name": "沈阳工程学院",
+      "city": "沈阳市",
+      "presets": [
+        "config/schools/4121011632.yaml"
+      ],
+      "sources": 1,
+      "maintainers": [
+        "Yang-Yin734"
+      ],
+      "status": "verified",
+      "lastVerified": "2026-12-14",
+      "notes": "2026-12-14 批量接入：教务处通知列表页，doctor 实测可抓；collectOnly=true（只采集不通知）"
     }
   ]
 }

@@ -1,0 +1,18 @@
+# 沈阳药科大学（4121010163）—— 2026-12-14 校级扩容分片D 接入，doctor 实测验证。
+# 状态：只采集不通知（collectOnly: true）。
+# 站点结构：教务处通知公告，探站 20 条，最新 2026-12-07。
+school: "4121010163"
+name: 沈阳药科大学
+sources:
+  - id: jwc-tzgg
+    name: 教务·通知公告
+    url: https://jwc.syphu.edu.cn/tzgg.htm
+    adapter: html-list
+    collectOnly: true
+    selectors:
+      item: 'div.content-fylb li'
+      title: 'a'
+      link: a@href
+      date: 'div[style*="right"]'
+    include: [选课, 退课, 考试, 成绩, 学籍, 毕业, 学位, 推免, 报名, 奖学金, 转专业]
+    exclude: [招聘, 招标, 采购, 中标]

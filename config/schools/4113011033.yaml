@@ -1,0 +1,17 @@
+# 唐山学院（4113011033）—— 只采集不通知（collectOnly: true）。
+# 2026-12-14 直抓验证（doctor 15条✓正常）；通知公告栏无条目class，div:has(>div>a[title])，日期从链接路径取。
+school: "4113011033"
+name: 唐山学院
+sources:
+  - id: jwc-tzgg
+    name: 教务·通知公告
+    url: https://jwc.tsc.edu.cn/col/1324260039640/index.html
+    adapter: html-list
+    collectOnly: true
+    selectors:
+      item: 'div:has(> div > a[title])'
+      title: 'a@title'
+      link: a@href
+      dateFromLink: '/(\d{4})/(\d{2})/(\d{2})/'
+    include: [选课, 退课, 考试, 成绩, 学籍, 毕业, 学位, 推免, 报名, 奖学金, 转专业]
+    exclude: [招聘, 招标, 采购, 中标]

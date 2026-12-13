@@ -1,0 +1,17 @@
+# 大连医科大学（4121010161）—— 2026-12-14 校级扩容分片D 接入，doctor 实测验证。
+# 状态：只采集不通知（collectOnly: true）。
+# 站点结构：博达 VSB，教务处通知公告，最新 2026-12-03；条目为 BR+链接+文本日期无包裹元素，日期无法用选择器取，条目本身即链接；一页含全部历史共 246 条、无分页。
+school: "4121010161"
+name: 大连医科大学
+sources:
+  - id: jwc-tzgg
+    name: 教务·通知公告
+    url: https://jwc.dmu.edu.cn/tzgg.htm
+    adapter: html-list
+    collectOnly: true
+    selectors:
+      item: 'a[href^="info/1064/"]'
+      title: '@title'
+      link: '@href'
+    include: [选课, 退课, 考试, 成绩, 学籍, 毕业, 学位, 推免, 报名, 奖学金, 转专业]
+    exclude: [招聘, 招标, 采购, 中标]

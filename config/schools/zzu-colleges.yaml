@@ -1,0 +1,90 @@
+# 郑州大学学院级通知源
+#
+# 2026-12-14 直抓验证：以下 6 个源 doctor 全部正常：计科10、数学16、化学8、物理14、法学10、生命15条。
+# 学院站在 www5/www7.zzu.edu.cn 子目录，均为博达/VSB CMS：计科/物理/法学
+# li[id^=line_]+span 日期；数学 li 内 a@title+span；化学 li.lnf4、日期
+# .list-news-time（月-日 年）；生命 .notice-item。
+# 未接入：机械/电气通知页路径未确认（tzgg.htm 404，首页为 index/tzgg.htm 未深挖）。
+# 学院源只采集不推送（collectOnly），关键词沿用 zzu.yaml 教务词表。
+
+school: zzu
+name: 郑州大学
+
+sources:
+  - id: csai-tzgg
+    name: 计算机与人工智能学院·通知公告
+    url: https://www7.zzu.edu.cn/csai/tzgg.htm
+    adapter: html-list
+    collectOnly: true
+    selectors:
+      item: 'li[id^="line_"]'
+      title: 'a'
+      link: 'a@href'
+      date: 'span'
+    include: [选课, 退课, 补选, 重修, 缓考, 补考, 考试, 四六级, 成绩, 学籍, 毕业, 学位, 推免, 保研, 奖学金, 助学金, 报名, 公示, 名单, 转专业, 竞赛, 国创, 大创, 微专业, 培养方案]
+    exclude: [招聘, 招标, 采购, 中标, 成交, 校友, 捐赠]
+
+  - id: math-tzgg
+    name: 数学与统计学院·通知公告
+    url: https://www5.zzu.edu.cn/math/index/tzgg.htm
+    adapter: html-list
+    collectOnly: true
+    selectors:
+      item: 'li:has(a[title][target="_blank"])'
+      title: 'a@title'
+      link: 'a@href'
+      date: 'span'
+    include: [选课, 退课, 补选, 重修, 缓考, 补考, 考试, 四六级, 成绩, 学籍, 毕业, 学位, 推免, 保研, 奖学金, 助学金, 报名, 公示, 名单, 转专业, 竞赛, 国创, 大创, 微专业, 培养方案]
+    exclude: [招聘, 招标, 采购, 中标, 成交, 校友, 捐赠]
+
+  - id: hxx-tzgg
+    name: 化学学院·通知公告
+    url: https://www7.zzu.edu.cn/hxx/index/tzgg.htm
+    adapter: html-list
+    collectOnly: true
+    selectors:
+      item: 'li.lnf4'
+      title: 'a@title'
+      link: 'a@href'
+      date: '.list-news-time'
+    include: [选课, 退课, 补选, 重修, 缓考, 补考, 考试, 四六级, 成绩, 学籍, 毕业, 学位, 推免, 保研, 奖学金, 助学金, 报名, 公示, 名单, 转专业, 竞赛, 国创, 大创, 微专业, 培养方案]
+    exclude: [招聘, 招标, 采购, 中标, 成交, 校友, 捐赠]
+
+  - id: wuli-tzgg
+    name: 物理学院·通知公告
+    url: https://www5.zzu.edu.cn/wuli/tzgg.htm
+    adapter: html-list
+    collectOnly: true
+    selectors:
+      item: 'li[id^="line_"]'
+      title: 'a'
+      link: 'a@href'
+      date: 'span'
+    include: [选课, 退课, 补选, 重修, 缓考, 补考, 考试, 四六级, 成绩, 学籍, 毕业, 学位, 推免, 保研, 奖学金, 助学金, 报名, 公示, 名单, 转专业, 竞赛, 国创, 大创, 微专业, 培养方案]
+    exclude: [招聘, 招标, 采购, 中标, 成交, 校友, 捐赠]
+
+  - id: newlaw-tzgg
+    name: 法学院·通知公告
+    url: https://www5.zzu.edu.cn/newlaw/tzgg.htm
+    adapter: html-list
+    collectOnly: true
+    selectors:
+      item: 'li[id^="line_"]'
+      title: 'a'
+      link: 'a@href'
+      date: 'span'
+    include: [选课, 退课, 补选, 重修, 缓考, 补考, 考试, 四六级, 成绩, 学籍, 毕业, 学位, 推免, 保研, 奖学金, 助学金, 报名, 公示, 名单, 转专业, 竞赛, 国创, 大创, 微专业, 培养方案]
+    exclude: [招聘, 招标, 采购, 中标, 成交, 校友, 捐赠]
+
+  - id: lifesci-tzgg
+    name: 生命科学学院·通知公告
+    url: https://www5.zzu.edu.cn/lifesci/xwtz/tzgg.htm
+    adapter: html-list
+    collectOnly: true
+    selectors:
+      item: '.notice-item'
+      title: 'a.notice-title'
+      link: 'a.notice-title@href'
+      date: '.notice-date'
+    include: [选课, 退课, 补选, 重修, 缓考, 补考, 考试, 四六级, 成绩, 学籍, 毕业, 学位, 推免, 保研, 奖学金, 助学金, 报名, 公示, 名单, 转专业, 竞赛, 国创, 大创, 微专业, 培养方案]
+    exclude: [招聘, 招标, 采购, 中标, 成交, 校友, 捐赠]

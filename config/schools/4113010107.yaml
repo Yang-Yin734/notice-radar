@@ -1,0 +1,17 @@
+# 石家庄铁道大学（4113010107）—— 只采集不通知（collectOnly: true）。
+# 2026-12-14 直抓验证（doctor 9条✓正常）；Joomla教务首页教学动态模块 div.blog-item，日期为月-日；栏目页tr内嵌div被解析器重构不可用故用首页模块。
+school: "4113010107"
+name: 石家庄铁道大学
+sources:
+  - id: jwc-tzgg
+    name: 教务·教学动态
+    url: https://jwc.stdu.edu.cn/
+    adapter: html-list
+    collectOnly: true
+    selectors:
+      item: 'div.blog-item'
+      title: '.item-title a'
+      link: .item-title a@href
+      date: '.mod-articles-category-date'
+    include: [选课, 退课, 考试, 成绩, 学籍, 毕业, 学位, 推免, 报名, 奖学金, 转专业]
+    exclude: [招聘, 招标, 采购, 中标]

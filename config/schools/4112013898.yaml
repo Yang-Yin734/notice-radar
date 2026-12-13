@@ -1,0 +1,27 @@
+# 北京科技大学天津学院（4112013898）—— 只采集不通知（collectOnly: true）。
+# 2026-12-14 直抓验证（doctor 教学运行9+考试考务7条✓正常）；博达VSB，通知公告分教学运行/考试考务两栏，列表无日期元素故无date。
+school: "4112013898"
+name: 北京科技大学天津学院
+sources:
+  - id: jwc-tzgg
+    name: 教务·教学运行
+    url: https://tj.ustb.edu.cn/jwc/tzgg1/jxyx.htm
+    adapter: html-list
+    collectOnly: true
+    selectors:
+      item: 'ul.list li[id^="line_"]'
+      title: 'a@title'
+      link: a@href
+    include: [选课, 退课, 考试, 成绩, 学籍, 毕业, 学位, 推免, 报名, 奖学金, 转专业]
+    exclude: [招聘, 招标, 采购, 中标]
+  - id: jwc-kskw
+    name: 教务·考试考务
+    url: https://tj.ustb.edu.cn/jwc/tzgg1/kskw.htm
+    adapter: html-list
+    collectOnly: true
+    selectors:
+      item: 'ul.list li[id^="line_"]'
+      title: 'a@title'
+      link: a@href
+    include: [选课, 退课, 考试, 成绩, 学籍, 毕业, 学位, 推免, 报名, 奖学金, 转专业]
+    exclude: [招聘, 招标, 采购, 中标]

@@ -1,0 +1,94 @@
+# 中国矿业大学学院级通知源
+#
+# 2026-12-14 直抓验证：以下 6 个源 doctor 全部正常（条目数见汇报）。
+# 博达/VSB 与苏迪 WebPlus 混排：经管 ul.ul-mzw-news-b1 li（.tit/.date）；
+# 电气 .list_time > a、日期 time（"09 2026-12" 日在前）；安全 .inner_s1 li+time；
+# 力土 ul.list5 li、日期 p.date；资源 .n_list li、日期 time（"01 2026-07"）；
+# 数学苏迪 ul.news_list li.news、.news_title/.news_meta。
+#
+# 未接入：矿业通知公告日期只有月/日无年份、无法解析；信控学工通知停在 2020 年；
+# 化工通知公告最新 2025-05，停更逾一年；机电学工通知页无条目；
+# 计算机无公开通知公告栏目；数学教务通知更新稀疏（改接通知公告）。
+# 学院源只采集不推送（collectOnly），关键词沿用 4132010290.yaml 词表。
+
+school: "4132010290"
+name: 中国矿业大学
+
+sources:
+  - id: sm-tzgg
+    name: 经济管理学院·通知公告
+    url: https://sm.cumt.edu.cn/xsgz/tzgg.htm
+    adapter: html-list
+    collectOnly: true
+    selectors:
+      item: 'ul.ul-mzw-news-b1 li'
+      title: '.tit'
+      link: 'a@href'
+      date: '.date'
+    include: [毕业, 学籍, 教学, 排课, 选课, 退课, 考试, 报名, 推免, 成绩, 学位, 辅修, 竞赛]
+    exclude: [招聘, 招标, 采购, 处分, 退学, 名单, 人员信息, 身份证, 公示]
+
+  - id: see-bkjx-tzgg
+    name: 电气工程学院·教学管理通知公告
+    url: https://see.cumt.edu.cn/bkjxbgs/tzgg.htm
+    adapter: html-list
+    collectOnly: true
+    selectors:
+      item: '.list_time > a'
+      title: '@title'
+      link: '@href'
+      date: 'time'
+    include: [毕业, 学籍, 教学, 排课, 选课, 退课, 考试, 报名, 推免, 成绩, 学位, 辅修, 竞赛]
+    exclude: [招聘, 招标, 采购, 处分, 退学, 名单, 人员信息, 身份证, 公示]
+
+  - id: safe-xgdt
+    name: 安全工程学院·学工动态
+    url: https://safe.cumt.edu.cn/xsgz/xgdt.htm
+    adapter: html-list
+    collectOnly: true
+    selectors:
+      item: '.inner_s1 li'
+      title: 'a'
+      link: 'a@href'
+      date: 'time'
+    include: [毕业, 学籍, 教学, 排课, 选课, 退课, 考试, 报名, 推免, 成绩, 学位, 辅修, 竞赛]
+    exclude: [招聘, 招标, 采购, 处分, 退学, 名单, 人员信息, 身份证, 公示]
+
+  - id: cace-bks-tzgg
+    name: 力学与土木工程学院·本科生通知公告
+    url: https://cace.cumt.edu.cn/bksjy1/tzgg.htm
+    adapter: html-list
+    collectOnly: true
+    selectors:
+      item: 'ul.list5 li'
+      title: 'a.title'
+      link: 'a@href'
+      date: 'p.date'
+    include: [毕业, 学籍, 教学, 排课, 选课, 退课, 考试, 报名, 推免, 成绩, 学位, 辅修, 竞赛]
+    exclude: [招聘, 招标, 采购, 处分, 退学, 名单, 人员信息, 身份证, 公示]
+
+  - id: sres-bks-tzgg
+    name: 资源与地球科学学院·本科生通知公告
+    url: https://sres.cumt.edu.cn/bksjy/tzgg.htm
+    adapter: html-list
+    collectOnly: true
+    selectors:
+      item: '.n_list li'
+      title: 'a@title'
+      link: 'a@href'
+      date: 'time'
+    include: [毕业, 学籍, 教学, 排课, 选课, 退课, 考试, 报名, 推免, 成绩, 学位, 辅修, 竞赛]
+    exclude: [招聘, 招标, 采购, 处分, 退学, 名单, 人员信息, 身份证, 公示]
+
+  - id: math-tzgg
+    name: 数学学院·通知公告
+    url: https://math.cumt.edu.cn/5655/list.htm
+    adapter: html-list
+    collectOnly: true
+    selectors:
+      item: '.col_news_list ul.news_list li'
+      title: '.news_title a'
+      link: 'a@href'
+      date: '.news_meta'
+    include: [毕业, 学籍, 教学, 排课, 选课, 退课, 考试, 报名, 推免, 成绩, 学位, 辅修, 竞赛]
+    exclude: [招聘, 招标, 采购, 处分, 退学, 名单, 人员信息, 身份证, 公示]

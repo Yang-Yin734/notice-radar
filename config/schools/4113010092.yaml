@@ -1,0 +1,17 @@
+# 河北北方学院（4113010092）—— 只采集不通知（collectOnly: true）。
+# 2026-12-14 直抓验证（doctor 20条✓正常）；重要通知栏，.pageRight ul li，日期在b内。
+school: "4113010092"
+name: 河北北方学院
+sources:
+  - id: jwc-tzgg
+    name: 教务·通知公告
+    url: https://jwc.hebeinu.edu.cn/web/class/2012368452772003843-1.html
+    adapter: html-list
+    collectOnly: true
+    selectors:
+      item: '.pageRight ul li'
+      title: 'a'
+      link: a@href
+      date: 'b'
+    include: [选课, 退课, 考试, 成绩, 学籍, 毕业, 学位, 推免, 报名, 奖学金, 转专业]
+    exclude: [招聘, 招标, 采购, 中标]

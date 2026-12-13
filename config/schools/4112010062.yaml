@@ -1,0 +1,17 @@
+# 天津医科大学（4112010062）—— 只采集不通知（collectOnly: true）。
+# 2026-12-14 直抓验证（doctor 14条✓正常）；苏迪WebPlus，ul.news_list li.news + .news_meta。
+school: "4112010062"
+name: 天津医科大学
+sources:
+  - id: jwc-tzgg
+    name: 教务·通知公告
+    url: https://www.tmu.edu.cn/jwc/2866/list.htm
+    adapter: html-list
+    collectOnly: true
+    selectors:
+      item: 'ul.news_list li.news'
+      title: '.news_title a@title'
+      link: .news_title a@href
+      date: '.news_meta'
+    include: [选课, 退课, 考试, 成绩, 学籍, 毕业, 学位, 推免, 报名, 奖学金, 转专业]
+    exclude: [招聘, 招标, 采购, 中标]

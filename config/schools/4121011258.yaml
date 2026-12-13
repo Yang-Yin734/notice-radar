@@ -1,0 +1,18 @@
+# 大连大学（4121011258）—— 2026-12-14 校级扩容分片D 接入，doctor 实测验证。
+# 状态：只采集不通知（collectOnly: true）。
+# 站点结构：博达 VSB，教务处教务通知栏目，最新 2026-12-08；日期为日+年月分块。
+school: "4121011258"
+name: 大连大学
+sources:
+  - id: jwc-tzgg
+    name: 教务·通知公告
+    url: https://jwc.dlu.edu.cn/jwtz.htm
+    adapter: html-list
+    collectOnly: true
+    selectors:
+      item: 'ul.text-list2 li'
+      title: 'h3'
+      link: a@href
+      date: 'div.date2'
+    include: [选课, 退课, 考试, 成绩, 学籍, 毕业, 学位, 推免, 报名, 奖学金, 转专业]
+    exclude: [招聘, 招标, 采购, 中标]

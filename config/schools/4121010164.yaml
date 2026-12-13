@@ -1,0 +1,17 @@
+# 沈阳医学院（4121010164）—— 2026-12-14 校级扩容分片D 接入，doctor 实测验证。
+# 状态：只采集不通知（collectOnly: true）。
+# 站点结构：博达 VSB，教务处通知公告，探站 10 条，最新 2026-12-08；日期为链接后文本节点，无日期元素。
+school: "4121010164"
+name: 沈阳医学院
+sources:
+  - id: jwc-tzgg
+    name: 教务·通知公告
+    url: https://jwc.symc.edu.cn/tzgg.htm
+    adapter: html-list
+    collectOnly: true
+    selectors:
+      item: 'div.kygh8t li'
+      title: 'a@title'
+      link: a@href
+    include: [选课, 退课, 考试, 成绩, 学籍, 毕业, 学位, 推免, 报名, 奖学金, 转专业]
+    exclude: [招聘, 招标, 采购, 中标]

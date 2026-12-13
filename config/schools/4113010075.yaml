@@ -1,0 +1,17 @@
+# 河北大学（4113010075）—— 只采集不通知（collectOnly: true）。
+# 2026-12-14 直抓验证（doctor 15条✓正常）；博达VSB，li[id^=line_]，日期为li内文本节点故date取整行文本解析。
+school: "4113010075"
+name: 河北大学
+sources:
+  - id: jwc-tzgg
+    name: 教务·通知公告
+    url: https://jwc.hbu.edu.cn/index/tzgg.htm
+    adapter: html-list
+    collectOnly: true
+    selectors:
+      item: 'li[id^="line_"]'
+      title: 'a'
+      link: a@href
+      date: '@'
+    include: [选课, 退课, 考试, 成绩, 学籍, 毕业, 学位, 推免, 报名, 奖学金, 转专业]
+    exclude: [招聘, 招标, 采购, 中标]

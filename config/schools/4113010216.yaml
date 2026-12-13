@@ -1,0 +1,17 @@
+# 燕山大学（4113010216）—— 只采集不通知（collectOnly: true）。
+# 2026-12-14 直抓验证（doctor 15条✓正常）；博达VSB，li[id^=lineu] + .alignRight span日期。
+school: "4113010216"
+name: 燕山大学
+sources:
+  - id: jwc-tzgg
+    name: 教务·通知公告
+    url: https://jwc.ysu.edu.cn/tzgg1.htm
+    adapter: html-list
+    collectOnly: true
+    selectors:
+      item: 'li[id^="lineu"]'
+      title: 'a@title'
+      link: a@href
+      date: '.alignRight span'
+    include: [选课, 退课, 考试, 成绩, 学籍, 毕业, 学位, 推免, 报名, 奖学金, 转专业]
+    exclude: [招聘, 招标, 采购, 中标]

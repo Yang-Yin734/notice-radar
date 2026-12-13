@@ -1,0 +1,17 @@
+# 河北师范大学（4113010094）—— 只采集不通知（collectOnly: true）。
+# 2026-12-14 直抓验证（doctor 15条✓正常）；ul.list_li li + span日期。
+school: "4113010094"
+name: 河北师范大学
+sources:
+  - id: jwc-tzgg
+    name: 教务·通知公告
+    url: https://jwc.hebtu.edu.cn/a/newtzgg/index.html
+    adapter: html-list
+    collectOnly: true
+    selectors:
+      item: 'ul.list_li li'
+      title: 'a'
+      link: a@href
+      date: 'span'
+    include: [选课, 退课, 考试, 成绩, 学籍, 毕业, 学位, 推免, 报名, 奖学金, 转专业]
+    exclude: [招聘, 招标, 采购, 中标]

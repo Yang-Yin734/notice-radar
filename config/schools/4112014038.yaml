@@ -1,0 +1,17 @@
+# 天津仁爱学院（4112014038）—— 只采集不通知（collectOnly: true）。
+# 2026-12-14 直抓验证（doctor 14条✓正常）；博达VSB，.list li，日期为li内文本节点故date取整行文本解析。
+school: "4112014038"
+name: 天津仁爱学院
+sources:
+  - id: jwc-tzgg
+    name: 教务·通知公告
+    url: https://www.tjrac.edu.cn/jwc/tzgg.htm
+    adapter: html-list
+    collectOnly: true
+    selectors:
+      item: '.list li'
+      title: 'a@title'
+      link: a@href
+      date: '@'
+    include: [选课, 退课, 考试, 成绩, 学籍, 毕业, 学位, 推免, 报名, 奖学金, 转专业]
+    exclude: [招聘, 招标, 采购, 中标]

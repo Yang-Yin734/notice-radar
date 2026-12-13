@@ -1,0 +1,17 @@
+# 北华航天工业学院（4113011629）—— 只采集不通知（collectOnly: true）。
+# 2026-12-14 直抓验证（doctor 10条✓正常）；博达VSB，li>a[title]>.text-ldata日期块。
+school: "4113011629"
+name: 北华航天工业学院
+sources:
+  - id: jwc-tzgg
+    name: 教务·通知公告
+    url: https://jwc.nciae.edu.cn/tzgg.htm
+    adapter: html-list
+    collectOnly: true
+    selectors:
+      item: 'li:has(> a[title] > .text-ldata)'
+      title: 'a@title'
+      link: a@href
+      date: '.text-ldata'
+    include: [选课, 退课, 考试, 成绩, 学籍, 毕业, 学位, 推免, 报名, 奖学金, 转专业]
+    exclude: [招聘, 招标, 采购, 中标]

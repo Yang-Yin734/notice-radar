@@ -1,0 +1,90 @@
+# 西安电子科技大学学院级通知源
+#
+# 2026-12-14 直抓验证：以下 6 个源 doctor 全部正常：计科15、通信10、电子15、数学10、物理10、网安8条。
+# 均为博达/VSB CMS，结构各异：计科 li+span.rq 日期；数学 li .date1（日在前）；
+# 网安嵌套 a、标题取 a[title]、日期 i；电子 li .time（日在前）；物理 li .time；
+# 通信 .col-12 卡片、日期 .time_div span。
+# 未接入：机电本科教学页停更（2019）；人工智能/空间科学与技术等子域连接失败。
+# 学院源只采集不推送（collectOnly），关键词沿用 xidian.yaml 词表。
+
+school: xidian
+name: 西安电子科技大学
+
+sources:
+  - id: cs-jxtz
+    name: 计算机科学与技术学院·教学通知
+    url: https://cs.xidian.edu.cn/bkjy/jxtz.htm
+    adapter: html-list
+    collectOnly: true
+    selectors:
+      item: 'li:has(span.rq)'
+      title: 'a'
+      link: 'a@href'
+      date: 'span.rq'
+    include: [选课, 退课, 补选, 重修, 缓考, 补考, 考试, 四六级, 成绩, 学籍, 毕业, 学位, 推免, 保研, 奖学金, 助学金, 报名, 公示, 名单, 转专业]
+    exclude: [招聘, 招标, 采购, 中标, 成交, 校友, 捐赠]
+
+  - id: ste-bkjy
+    name: 通信工程学院·本科教育通知
+    url: https://ste.xidian.edu.cn/tzgg/bkjy.htm
+    adapter: html-list
+    collectOnly: true
+    selectors:
+      item: '.col-12:has(.newdiv)'
+      title: 'a@title'
+      link: 'a@href'
+      date: '.time_div span'
+    include: [选课, 退课, 补选, 重修, 缓考, 补考, 考试, 四六级, 成绩, 学籍, 毕业, 学位, 推免, 保研, 奖学金, 助学金, 报名, 公示, 名单, 转专业]
+    exclude: [招聘, 招标, 采购, 中标, 成交, 校友, 捐赠]
+
+  - id: see-tzgg
+    name: 电子工程学院·通知公告
+    url: https://see.xidian.edu.cn/tzgg.htm
+    adapter: html-list
+    collectOnly: true
+    selectors:
+      item: 'li:has(.time .day)'
+      title: 'a@title'
+      link: 'a@href'
+      date: '.time'
+    include: [选课, 退课, 补选, 重修, 缓考, 补考, 考试, 四六级, 成绩, 学籍, 毕业, 学位, 推免, 保研, 奖学金, 助学金, 报名, 公示, 名单, 转专业]
+    exclude: [招聘, 招标, 采购, 中标, 成交, 校友, 捐赠]
+
+  - id: math-tzgg
+    name: 数学与统计学院·通知公告
+    url: https://math.xidian.edu.cn/xwgg/tzgg.htm
+    adapter: html-list
+    collectOnly: true
+    selectors:
+      item: 'li:has(.date1)'
+      title: 'a@title'
+      link: 'a@href'
+      date: '.date1'
+    include: [选课, 退课, 补选, 重修, 缓考, 补考, 考试, 四六级, 成绩, 学籍, 毕业, 学位, 推免, 保研, 奖学金, 助学金, 报名, 公示, 名单, 转专业]
+    exclude: [招聘, 招标, 采购, 中标, 成交, 校友, 捐赠]
+
+  - id: phy-tzgg
+    name: 物理学院·通知公告
+    url: https://phy.xidian.edu.cn/tzgg.htm
+    adapter: html-list
+    collectOnly: true
+    selectors:
+      item: 'li:has(.time h3)'
+      title: 'a@title'
+      link: 'a@href'
+      date: '.time'
+    include: [选课, 退课, 补选, 重修, 缓考, 补考, 考试, 四六级, 成绩, 学籍, 毕业, 学位, 推免, 保研, 奖学金, 助学金, 报名, 公示, 名单, 转专业]
+    exclude: [招聘, 招标, 采购, 中标, 成交, 校友, 捐赠]
+
+  - id: ce-jxtz
+    name: 网络与信息安全学院·教学通知
+    url: https://ce.xidian.edu.cn/sy/bkjy/jxtz.htm
+    adapter: html-list
+    collectOnly: true
+    selectors:
+      item: '.list2 li'
+      title: 'a[title]@title'
+      link: 'a[title]@href'
+      date: 'i'
+    include: [选课, 退课, 补选, 重修, 缓考, 补考, 考试, 四六级, 成绩, 学籍, 毕业, 学位, 推免, 保研, 奖学金, 助学金, 报名, 公示, 名单, 转专业]
+    exclude: [招聘, 招标, 采购, 中标, 成交, 校友, 捐赠]

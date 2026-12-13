@@ -1,0 +1,17 @@
+# 辽宁师范大学（4121010165）—— 2026-12-14 校级扩容分片D 接入，doctor 实测验证。
+# 状态：只采集不通知（collectOnly: true）。
+# 站点结构：博达 VSB，教务处通知·通报·教学工作【学生】栏目，探站 20 条，最新 2026-12-11；日期为文本节点，无日期元素。
+school: "4121010165"
+name: 辽宁师范大学
+sources:
+  - id: jwc-tzgg
+    name: 教务·通知公告
+    url: https://jwc.lnnu.edu.cn/xxzx1/tz_tb_jxgz_xs_.htm
+    adapter: html-list
+    collectOnly: true
+    selectors:
+      item: 'li[id^="line_u2_"]'
+      title: 'a@title'
+      link: a@href
+    include: [选课, 退课, 考试, 成绩, 学籍, 毕业, 学位, 推免, 报名, 奖学金, 转专业]
+    exclude: [招聘, 招标, 采购, 中标]

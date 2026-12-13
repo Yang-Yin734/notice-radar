@@ -1,0 +1,30 @@
+# 沈阳化工大学（4121010149）—— 2026-12-14 校级扩容分片D 接入，doctor 实测验证。
+# 状态：只采集不通知（collectOnly: true）。
+# 站点结构：博达 VSB，教务处无统一通知公告栏目，按业务分栏，接教学运行管理+考试管理两源，各探站 15 条。
+school: "4121010149"
+name: 沈阳化工大学
+sources:
+  - id: jwc-tzgg
+    name: 教务·教学运行管理
+    url: https://jiaowu.syuct.edu.cn/index/jxyxgl1.htm
+    adapter: html-list
+    collectOnly: true
+    selectors:
+      item: 'li[id^="line_u11_"]'
+      title: 'a'
+      link: a@href
+      date: 'span'
+    include: [选课, 退课, 考试, 成绩, 学籍, 毕业, 学位, 推免, 报名, 奖学金, 转专业]
+    exclude: [招聘, 招标, 采购, 中标]
+  - id: jwc-ksgl
+    name: 教务·考试管理
+    url: https://jiaowu.syuct.edu.cn/index/ksgl1.htm
+    adapter: html-list
+    collectOnly: true
+    selectors:
+      item: 'li[id^="line_u11_"]'
+      title: 'a'
+      link: a@href
+      date: 'span'
+    include: [选课, 退课, 考试, 成绩, 学籍, 毕业, 学位, 推免, 报名, 奖学金, 转专业]
+    exclude: [招聘, 招标, 采购, 中标]

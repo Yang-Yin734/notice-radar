@@ -1,0 +1,95 @@
+# 江南大学学院级通知源
+#
+# 2026-12-14 直抓验证：以下 6 个源 doctor 全部正常：食品 15、生物 15、人工智能 10、人文 10、环境 15、商学院 12 条。
+# 均为博达/VSB CMS（info/xxxx/yyyy.htm 链接）：食品 div[id^="line_"]+ .newsdate；
+# 生物 ul.news_list li、日期 a 内 span；人工智能 section.TextList li、日期 .data
+# （"10-30 2026" 月-日在前）；人文 section.TextList li、日期 .item-r p；
+# 环境 ul.lbt li、日期 span.time；商学院 .list-con li、日期 p.date（"2026-12 11"）。
+#
+# 未接入：化学与材料学工通知公告停在 2022 年、本科生培养页为空壳；
+# 机械本科生页为专业介绍（2024-12）；数学教学工作仅 2026-06 一条其余 2022 年及以前；
+# 理学院本科教学工作除 2025-12 一条外均为 2023 年及以前，更新稀疏；
+# 法学本科生培养停在 2020 年；外国语通知发布页无条目；纺织学生工作最新 2025-12，
+# 更新稀疏。学院源只采集不推送（collectOnly），关键词沿用 jiangnan.yaml 词表。
+
+school: jiangnan
+name: 江南大学
+
+sources:
+  - id: foodsci-tzgg
+    name: 食品学院·通知公告
+    url: https://foodsci.jiangnan.edu.cn/xstd/tzgg.htm
+    adapter: html-list
+    collectOnly: true
+    selectors:
+      item: 'div[id^="line_"]'
+      title: 'a@title'
+      link: 'a@href'
+      date: '.newsdate'
+    include: [选课, 退课, 补选, 重修, 缓考, 补考, 考试, 四六级, 成绩, 学籍, 毕业, 学位, 推免, 保研, 奖学金, 助学金, 报名, 公示, 名单, 转专业, 辅修, 通识]
+    exclude: [招聘, 招标, 采购, 中标, 成交, 校友, 捐赠]
+
+  - id: biotech-tzgg
+    name: 生物工程学院·通知公告
+    url: https://biotech.jiangnan.edu.cn/tzgg1.htm
+    adapter: html-list
+    collectOnly: true
+    selectors:
+      item: 'ul.news_list li'
+      title: 'a@title'
+      link: 'a@href'
+      date: 'a span'
+    include: [选课, 退课, 补选, 重修, 缓考, 补考, 考试, 四六级, 成绩, 学籍, 毕业, 学位, 推免, 保研, 奖学金, 助学金, 报名, 公示, 名单, 转专业, 辅修, 通识]
+    exclude: [招聘, 招标, 采购, 中标, 成交, 校友, 捐赠]
+
+  - id: ai-tzgg
+    name: 人工智能与计算机学院·通知公告
+    url: https://ai.jiangnan.edu.cn/tzgg.htm
+    adapter: html-list
+    collectOnly: true
+    selectors:
+      item: 'section.TextList li'
+      title: 'a@title'
+      link: 'a@href'
+      date: '.data'
+    include: [选课, 退课, 补选, 重修, 缓考, 补考, 考试, 四六级, 成绩, 学籍, 毕业, 学位, 推免, 保研, 奖学金, 助学金, 报名, 公示, 名单, 转专业, 辅修, 通识]
+    exclude: [招聘, 招标, 采购, 中标, 成交, 校友, 捐赠]
+
+  - id: renwen-tzgg
+    name: 人文学院·通知公告
+    url: https://renwen.jiangnan.edu.cn/index/tzgg1.htm
+    adapter: html-list
+    collectOnly: true
+    selectors:
+      item: 'section.TextList li'
+      title: 'a@title'
+      link: 'a@href'
+      date: '.item-r p'
+    include: [选课, 退课, 补选, 重修, 缓考, 补考, 考试, 四六级, 成绩, 学籍, 毕业, 学位, 推免, 保研, 奖学金, 助学金, 报名, 公示, 名单, 转专业, 辅修, 通识]
+    exclude: [招聘, 招标, 采购, 中标, 成交, 校友, 捐赠]
+
+  - id: see-tzgg
+    name: 环境与生态学院·通知公告
+    url: https://see.jiangnan.edu.cn/xsgz1/tzgg1.htm
+    adapter: html-list
+    collectOnly: true
+    selectors:
+      item: 'ul.lbt li'
+      title: 'a'
+      link: 'a@href'
+      date: 'span.time'
+    include: [选课, 退课, 补选, 重修, 缓考, 补考, 考试, 四六级, 成绩, 学籍, 毕业, 学位, 推免, 保研, 奖学金, 助学金, 报名, 公示, 名单, 转专业, 辅修, 通识]
+    exclude: [招聘, 招标, 采购, 中标, 成交, 校友, 捐赠]
+
+  - id: busi-xsgz
+    name: 商学院·学生工作
+    url: https://busi.jiangnan.edu.cn/index/xydt2/xsgz.htm
+    adapter: html-list
+    collectOnly: true
+    selectors:
+      item: '.list-con li'
+      title: 'a@title'
+      link: 'a@href'
+      date: 'p.date'
+    include: [选课, 退课, 补选, 重修, 缓考, 补考, 考试, 四六级, 成绩, 学籍, 毕业, 学位, 推免, 保研, 奖学金, 助学金, 报名, 公示, 名单, 转专业, 辅修, 通识]
+    exclude: [招聘, 招标, 采购, 中标, 成交, 校友, 捐赠]
