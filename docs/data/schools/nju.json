@@ -3,13 +3,33 @@
  "name": "南京大学",
  "province": "江苏省",
  "city": "南京市",
- "generatedAt": "2026-12-13T16:08:25.698Z",
- "total": 23,
+ "generatedAt": "2026-12-13T16:31:06.096Z",
+ "total": 41,
  "bySource": [
+  {
+   "sourceId": "law-tzgg",
+   "sourceName": "法学院·通知公告",
+   "count": 2
+  },
   {
    "sourceId": "jw-ggtz",
    "sourceName": "本科生院·公告通知",
    "count": 23
+  },
+  {
+   "sourceId": "cs-yngg",
+   "sourceName": "计算机学院·院内公告",
+   "count": 5
+  },
+  {
+   "sourceId": "nubs-tzgg",
+   "sourceName": "商学院·通知公告",
+   "count": 4
+  },
+  {
+   "sourceId": "med-tzgg",
+   "sourceName": "医学院·通知公告",
+   "count": 7
   }
  ],
  "units": [
@@ -20,6 +40,38 @@
     "本科生院·公告通知"
    ],
    "count": 23
+  },
+  {
+   "id": "医学院",
+   "name": "医学院",
+   "sources": [
+    "医学院·通知公告"
+   ],
+   "count": 7
+  },
+  {
+   "id": "计算机学院",
+   "name": "计算机学院",
+   "sources": [
+    "计算机学院·院内公告"
+   ],
+   "count": 5
+  },
+  {
+   "id": "商学院",
+   "name": "商学院",
+   "sources": [
+    "商学院·通知公告"
+   ],
+   "count": 4
+  },
+  {
+   "id": "法学院",
+   "name": "法学院",
+   "sources": [
+    "法学院·通知公告"
+   ],
+   "count": 2
   }
  ],
  "sourceCatalog": [
@@ -33,14 +85,77 @@
  "sourceChecks": {
   "jw-ggtz": {
    "name": "本科生院·公告通知",
-   "checkedAt": "2026-12-13T16:05:55.430Z",
-   "lastSuccessAt": "2026-12-13T07:56:41.366Z",
+   "checkedAt": "2026-12-13T16:28:02.719Z",
+   "lastSuccessAt": "2026-12-13T16:28:02.719Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 14
+  },
+  "cs-yngg": {
+   "name": "计算机学院·院内公告",
+   "checkedAt": "2026-12-13T16:28:00.169Z",
+   "lastSuccessAt": "2026-12-13T16:28:00.169Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 14
+  },
+  "ese-tzygg": {
+   "name": "电子科学与工程学院·通知与公告",
+   "checkedAt": "2026-12-13T16:28:00.169Z",
+   "lastSuccessAt": "2026-12-13T16:28:00.169Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 4
+  },
+  "law-tzgg": {
+   "name": "法学院·通知公告",
+   "checkedAt": "2026-12-13T16:28:00.169Z",
+   "lastSuccessAt": "2026-12-13T16:28:00.169Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 7
+  },
+  "nubs-tzgg": {
+   "name": "商学院·通知公告",
+   "checkedAt": "2026-12-13T16:28:00.169Z",
+   "lastSuccessAt": "2026-12-13T16:28:00.169Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 14
+  },
+  "jc-tzgg": {
+   "name": "新闻传播学院·通知公告",
+   "checkedAt": "2026-12-13T16:28:00.169Z",
+   "lastSuccessAt": null,
    "outcome": "network",
    "status": null,
    "items": 0
+  },
+  "med-tzgg": {
+   "name": "医学院·通知公告",
+   "checkedAt": "2026-12-13T16:28:00.169Z",
+   "lastSuccessAt": "2026-12-13T16:28:00.169Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 14
   }
  },
  "items": [
+  {
+   "id": "42246ae95c7afc0e",
+   "sourceId": "law-tzgg",
+   "sourceName": "法学院·通知公告",
+   "school": "nju",
+   "title": "第二十七届江平民商法奖学金（南京大学）评选流程和结果公告",
+   "url": "https://law.nju.edu.cn/info/1088/28961.htm",
+   "date": "2026-12-10",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-13T16:28:00.178Z",
+   "unit": "法学院"
+  },
   {
    "id": "be6d2cc5d94d6cdb",
    "sourceId": "jw-ggtz",
@@ -148,6 +263,81 @@
    "unit": "本科生院"
   },
   {
+   "id": "2b6734bc7e42a21c",
+   "sourceId": "cs-yngg",
+   "sourceName": "计算机学院·院内公告",
+   "school": "nju",
+   "title": "南京大学计算机学院学术学位博士研究生“申请-考核制”招生选拔实施细则（2027）",
+   "url": "https://cs.nju.edu.cn/f7/e1/c1702a849889/page.htm",
+   "date": "2026-11-25",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-13T16:28:00.178Z",
+   "unit": "计算机学院"
+  },
+  {
+   "id": "a639892c92679bcd",
+   "sourceId": "cs-yngg",
+   "sourceName": "计算机学院·院内公告",
+   "school": "nju",
+   "title": "南京大学计算机学院专业学位博士研究生“申请-考核制”招生选拔实施细则（2027）",
+   "url": "https://cs.nju.edu.cn/f7/e3/c1702a849891/page.htm",
+   "date": "2026-11-25",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-13T16:28:00.178Z",
+   "unit": "计算机学院"
+  },
+  {
+   "id": "c8453789cef5c9b5",
+   "sourceId": "nubs-tzgg",
+   "sourceName": "商学院·通知公告",
+   "school": "nju",
+   "title": "南京大学商学院2027年会计博士专业学位（DPAcc）研究生“申请-考核制”招生选拔实施细则",
+   "url": "https://nubs.nju.edu.cn/f7/ad/c8896a849837/page.htm",
+   "date": "2026-11-25",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-13T16:28:00.178Z",
+   "unit": "商学院"
+  },
+  {
+   "id": "1fc5d71fd8d36737",
+   "sourceId": "nubs-tzgg",
+   "sourceName": "商学院·通知公告",
+   "school": "nju",
+   "title": "南京大学商学院2027年学术学位博士研究生“申请-考核制”招生选拔实施细则",
+   "url": "https://nubs.nju.edu.cn/f7/ac/c8896a849836/page.htm",
+   "date": "2026-11-25",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-13T16:28:00.178Z",
+   "unit": "商学院"
+  },
+  {
+   "id": "fafa8ea23e2d7e0b",
+   "sourceId": "law-tzgg",
+   "sourceName": "法学院·通知公告",
+   "school": "nju",
+   "title": "第二十七届江平民商法奖学金（南京大学）评选初试结果公示",
+   "url": "https://law.nju.edu.cn/info/1088/28751.htm",
+   "date": "2026-11-24",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-13T16:28:00.178Z",
+   "unit": "法学院"
+  },
+  {
    "id": "ad0757e16908ea21",
    "sourceId": "jw-ggtz",
    "sourceName": "本科生院·公告通知",
@@ -219,6 +409,37 @@
    "alsoIn": [],
    "firstSeenAt": "2026-10-27T09:04:27.997Z",
    "unit": "本科生院"
+  },
+  {
+   "id": "b4a928327d2b16d8",
+   "sourceId": "med-tzgg",
+   "sourceName": "医学院·通知公告",
+   "school": "nju",
+   "title": "【学工】南京大学医学院2026年雅培医学营养奖学金申报通知",
+   "url": "https://med.nju.edu.cn/ec/81/c52490a846977/page.htm",
+   "date": "2026-10-26",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2026-11-02",
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-13T16:28:00.178Z",
+   "unit": "医学院"
+  },
+  {
+   "id": "4473a71253a60ba1",
+   "sourceId": "med-tzgg",
+   "sourceName": "医学院·通知公告",
+   "school": "nju",
+   "title": "【硕士】2026年英才奖学金推荐名单公示",
+   "url": "https://med.nju.edu.cn/e9/8b/c52490a846219/page.htm",
+   "date": "2026-10-16",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-13T16:28:00.178Z",
+   "unit": "医学院"
   },
   {
    "id": "373f249c7b506d5c",
@@ -341,6 +562,21 @@
    "unit": "本科生院"
   },
   {
+   "id": "e460376893c50268",
+   "sourceId": "nubs-tzgg",
+   "sourceName": "商学院·通知公告",
+   "school": "nju",
+   "title": "南京大学商学院2027年接收推荐免试研究生复试名单",
+   "url": "https://nubs.nju.edu.cn/df/db/c8896a843739/page.htm",
+   "date": "2026-09-14",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-13T16:28:00.178Z",
+   "unit": "商学院"
+  },
+  {
    "id": "82bc1d4526139b74",
    "sourceId": "jw-ggtz",
    "sourceName": "本科生院·公告通知",
@@ -366,6 +602,142 @@
    "firstSeenAt": "2026-10-04T06:15:53.536Z",
    "deadline": "2026-09-30",
    "unit": "本科生院"
+  },
+  {
+   "id": "762d9b739839eca7",
+   "sourceId": "med-tzgg",
+   "sourceName": "医学院·通知公告",
+   "school": "nju",
+   "title": "【公示】2026年医学院创新创业培育项目立项项目名单公示",
+   "url": "https://med.nju.edu.cn/d1/4d/c52490a840013/page.htm",
+   "date": "2026-08-26",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-13T16:28:00.178Z",
+   "unit": "医学院"
+  },
+  {
+   "id": "9926fe9139c0f715",
+   "sourceId": "nubs-tzgg",
+   "sourceName": "商学院·通知公告",
+   "school": "nju",
+   "title": "南京大学商学院2027年接收推荐免试研究生预报名通知",
+   "url": "https://nubs.nju.edu.cn/d5/e3/c8896a841187/page.htm",
+   "date": "2026-08-12",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-13T16:28:00.178Z",
+   "unit": "商学院"
+  },
+  {
+   "id": "515e4dfbcc35a80c",
+   "sourceId": "med-tzgg",
+   "sourceName": "医学院·通知公告",
+   "school": "nju",
+   "title": "【公示】2026届南京大学优秀毕业生推荐名单公示（硕士部分）",
+   "url": "https://med.nju.edu.cn/9e/4b/c52490a826955/page.htm",
+   "date": "2026-03-18",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-13T16:28:00.178Z",
+   "unit": "医学院"
+  },
+  {
+   "id": "7898c8c7047482bb",
+   "sourceId": "cs-yngg",
+   "sourceName": "计算机学院·院内公告",
+   "school": "nju",
+   "title": "南京大学计算机学院专业学位博士研究生“申请-考核制”招生选拔实施细则（2026）",
+   "url": "https://cs.nju.edu.cn/38/b2/c1702a800946/page.htm",
+   "date": "2025-12-08",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-13T16:28:00.178Z",
+   "unit": "计算机学院"
+  },
+  {
+   "id": "351dfff388ca3c18",
+   "sourceId": "cs-yngg",
+   "sourceName": "计算机学院·院内公告",
+   "school": "nju",
+   "title": "南京大学计算机学院学术学位博士研究生“申请-考核制”招生选拔实施细则（2026）",
+   "url": "https://cs.nju.edu.cn/38/b0/c1702a800944/page.htm",
+   "date": "2025-12-08",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-13T16:28:00.178Z",
+   "unit": "计算机学院"
+  },
+  {
+   "id": "eea024820029d316",
+   "sourceId": "med-tzgg",
+   "sourceName": "医学院·通知公告",
+   "school": "nju",
+   "title": "【学工】南京大学医学院2025年雅培医学营养奖学金申报通知",
+   "url": "https://med.nju.edu.cn/15/86/c52490a791942/page.htm",
+   "date": "2025-09-30",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2025-10-08",
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-13T16:28:00.178Z",
+   "unit": "医学院"
+  },
+  {
+   "id": "2348e8e9f321be3f",
+   "sourceId": "med-tzgg",
+   "sourceName": "医学院·通知公告",
+   "school": "nju",
+   "title": "【学工】南京大学医学院2025年度研究生奖学金评选工作通知",
+   "url": "https://med.nju.edu.cn/15/85/c52490a791941/page.htm",
+   "date": "2025-09-30",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-13T16:28:00.178Z",
+   "unit": "医学院"
+  },
+  {
+   "id": "bb7bdac7906696c9",
+   "sourceId": "cs-yngg",
+   "sourceName": "计算机学院·院内公告",
+   "school": "nju",
+   "title": "我院王利民教授获2025蚂蚁Intech科技奖，李姝萌博士生获蚂蚁Intech奖学金",
+   "url": "https://cs.nju.edu.cn/0d/95/c1702a789909/page.htm",
+   "date": "2025-09-18",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-13T16:28:00.178Z",
+   "unit": "计算机学院"
+  },
+  {
+   "id": "f77da88997d7c22e",
+   "sourceId": "med-tzgg",
+   "sourceName": "医学院·通知公告",
+   "school": "nju",
+   "title": "【学工】2025年医学院“我的毕业声”主题活动通知",
+   "url": "https://med.nju.edu.cn/a3/0b/c52490a762635/page.htm",
+   "date": "2025-05-30",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-13T16:28:00.178Z",
+   "unit": "医学院"
   }
  ]
 }
