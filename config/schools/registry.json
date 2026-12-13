@@ -63,15 +63,16 @@
       "name": "华中科技大学",
       "city": "武汉",
       "presets": [
-        "config/schools/hust.yaml"
+        "config/schools/hust.yaml",
+        "config/schools/hust-colleges.yaml"
       ],
       "sources": 1,
       "maintainers": [
         "Yang-Yin734"
       ],
       "status": "verified",
-      "lastVerified": "2026-10-03",
-      "notes": "本科生院通知公告。标题必须取 **h2**（<a> 里还塞了隐藏的正文摘要 div.zhai，取 a 文本会得到 100+ 字的标题）；日期在 span.fr。站点自己对超长标题会截断（实测 20 条里 1 条）。collectOnly=true"
+      "lastVerified": "2026-12-14",
+      "notes": "本科生院通知公告。标题必须取 **h2**（<a> 里还塞了隐藏的正文摘要 div.zhai，取 a 文本会得到 100+ 字的标题）；日期在 span.fr。站点自己对超长标题会截断（实测 20 条里 1 条）。collectOnly=true；学院级通知源 6 个（collectOnly，直抓，2026-12-14 doctor 验证）"
     },
     {
       "id": "sysu",
@@ -123,15 +124,16 @@
       "name": "西安交通大学",
       "city": "西安",
       "presets": [
-        "config/schools/xjtu.yaml"
+        "config/schools/xjtu.yaml",
+        "config/schools/xjtu-colleges.yaml"
       ],
       "sources": 1,
       "maintainers": [
         "Yang-Yin734"
       ],
       "status": "verified",
-      "lastVerified": "2026-10-03",
-      "notes": "教务处教学通知（jxxx/jxtz2.htm）。标题自带 [培养方案]/[考试安排] 分类前缀，保留原样；日期取 span。collectOnly=true"
+      "lastVerified": "2026-12-14",
+      "notes": "教务处教学通知（jxxx/jxtz2.htm）。标题自带 [培养方案]/[考试安排] 分类前缀，保留原样；日期取 span。collectOnly=true；学院级通知源 6 个（collectOnly，直抓，2026-12-14 doctor 验证）"
     },
     {
       "id": "nwpu",
@@ -440,15 +442,16 @@
       "name": "东南大学",
       "city": "南京",
       "presets": [
-        "config/schools/seu.yaml"
+        "config/schools/seu.yaml",
+        "config/schools/seu-colleges.yaml"
       ],
       "sources": 1,
       "maintainers": [
         "Yang-Yin734"
       ],
       "status": "verified",
-      "lastVerified": "2026-11-08",
-      "notes": "公开通知，仅采集"
+      "lastVerified": "2026-12-14",
+      "notes": "公开通知，仅采集；学院级通知源 6 个（collectOnly，直抓，2026-12-14 doctor 验证）"
     },
     {
       "id": "whu",
@@ -727,15 +730,16 @@
       "name": "四川大学",
       "city": "成都",
       "presets": [
-        "config/schools/scu.yaml"
+        "config/schools/scu.yaml",
+        "config/schools/scu-colleges.yaml"
       ],
       "sources": 1,
       "maintainers": [
         "Yang-Yin734"
       ],
       "status": "verified",
-      "lastVerified": "2026-11-30",
-      "notes": "教务处通知公告。标题必须取 div.text p（取 a 文本会把日期和「查看详情 >」并进标题）；日期取 .date。站点自己对超长标题截断（实测 12 条里 4 条），列表页无完整标题可取，先照原样收。collectOnly=true"
+      "lastVerified": "2026-12-14",
+      "notes": "教务处通知公告。标题必须取 div.text p（取 a 文本会把日期和「查看详情 >」并进标题）；日期取 .date。站点自己对超长标题截断（实测 12 条里 4 条），列表页无完整标题可取，先照原样收。collectOnly=true；学院级通知源 6 个（collectOnly，直抓，2026-12-14 doctor 验证）"
     },
     {
       "id": "tongji",
@@ -1103,15 +1107,16 @@
       "name": "哈尔滨工业大学",
       "city": "哈尔滨",
       "presets": [
-        "config/schools/hit.yaml"
+        "config/schools/hit.yaml",
+        "config/schools/hit-colleges.yaml"
       ],
       "sources": 1,
       "maintainers": [
         "Yang-Yin734"
       ],
       "status": "verified",
-      "lastVerified": "2026-12-13",
-      "notes": "2026-12-13 批量接入：教务处通知公告列表页，doctor 实测可抓；collectOnly=true（只采集不通知），确认抓稳后再摘掉"
+      "lastVerified": "2026-12-14",
+      "notes": "2026-12-13 批量接入：教务处通知公告列表页，doctor 实测可抓；collectOnly=true（只采集不通知），确认抓稳后再摘掉；学院级通知源 6 个（collectOnly，直抓，2026-12-14 doctor 验证）"
     },
     {
       "id": "hnu2",
@@ -1163,15 +1168,16 @@
       "name": "吉林大学",
       "city": "长春",
       "presets": [
-        "config/schools/jlu.yaml"
+        "config/schools/jlu.yaml",
+        "config/schools/jlu-colleges.yaml"
       ],
       "sources": 1,
       "maintainers": [
         "Yang-Yin734"
       ],
       "status": "verified",
-      "lastVerified": "2026-12-13",
-      "notes": "2026-12-13 批量接入：教务处通知公告列表页，doctor 实测可抓；collectOnly=true（只采集不通知），确认抓稳后再摘掉"
+      "lastVerified": "2026-12-14",
+      "notes": "2026-12-13 批量接入：教务处通知公告列表页，doctor 实测可抓；collectOnly=true（只采集不通知），确认抓稳后再摘掉；学院级通知源 6 个（collectOnly，直抓，2026-12-14 doctor 验证）"
     },
     {
       "id": "kmust",

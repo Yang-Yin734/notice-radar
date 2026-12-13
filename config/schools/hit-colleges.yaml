@@ -1,0 +1,94 @@
+# 哈尔滨工业大学学院级通知源
+#
+# 2026-12-14 直抓验证：以下 6 个源 doctor 全部正常（计算 10、电信 14、机电 10、数学 14、物理 14、化工 10 条）。
+# 多为苏迪/WebPlus CMS：列表 .news_list li.news，标题 .news_title a@title，
+# 日期 .news_meta（计算学部日期为「日 年/月」两块，靠 dayFirst 解析）。
+# 例外：机电条目 .m-list3 li（标题 .tit a、日期 .date「日 年-月」）；
+# 数学为老式表格列表 table.wp_article_list_table，标题 a@title、日期 span。
+#
+# 未接入：电气工程及自动化学院（seea.hit.edu.cn）、法学院（law.hit.edu.cn）
+# 连接失败；土木/建筑通知栏条目少或结构分散；生命、经管、材料、能源、
+# 环境、医学等学院通知栏可直抓，本轮凑满 6 源未选。
+# 学院源只采集不推送（collectOnly），关键词沿用 hit.yaml 词表。
+
+school: hit
+name: 哈尔滨工业大学
+
+sources:
+  - id: cs-tzgg
+    name: 计算学部·通知公告
+    url: https://cs.hit.edu.cn/11271/list.htm
+    adapter: html-list
+    collectOnly: true
+    selectors:
+      item: '.news_list li.news'
+      title: '.news_title a@title'
+      link: '.news_title a@href'
+      date: '.news_meta'
+    include: [选课, 退课, 补选, 重修, 缓考, 补考, 考试, 四六级, 成绩, 学籍, 毕业, 学位, 推免, 保研, 奖学金, 助学金, 报名, 公示, 名单, 转专业, 实践教学]
+    exclude: [招聘, 招标, 采购, 中标, 成交, 校友, 捐赠]
+
+  - id: seie-xygg
+    name: 电子与信息工程学院·学院公告
+    url: https://seie.hit.edu.cn/xygg/list.htm
+    adapter: html-list
+    collectOnly: true
+    selectors:
+      item: '.news_list li.news'
+      title: '.news_title a@title'
+      link: '.news_title a@href'
+      date: '.news_meta'
+    include: [选课, 退课, 补选, 重修, 缓考, 补考, 考试, 四六级, 成绩, 学籍, 毕业, 学位, 推免, 保研, 奖学金, 助学金, 报名, 公示, 名单, 转专业, 实践教学]
+    exclude: [招聘, 招标, 采购, 中标, 成交, 校友, 捐赠]
+
+  - id: sme-tzgg
+    name: 机电工程学院·通知公告
+    url: https://sme.hit.edu.cn/18013/list.htm
+    adapter: html-list
+    collectOnly: true
+    selectors:
+      item: '.m-list3 li'
+      title: '.tit a'
+      link: '.tit a@href'
+      date: '.date'
+    include: [选课, 退课, 补选, 重修, 缓考, 补考, 考试, 四六级, 成绩, 学籍, 毕业, 学位, 推免, 保研, 奖学金, 助学金, 报名, 公示, 名单, 转专业, 实践教学]
+    exclude: [招聘, 招标, 采购, 中标, 成交, 校友, 捐赠]
+
+  - id: math-tzgg
+    name: 数学学院·通知公告
+    url: https://math.hit.edu.cn/10232/list.htm
+    adapter: html-list
+    collectOnly: true
+    selectors:
+      item: 'table.wp_article_list_table > tbody > tr'
+      title: 'a@title'
+      link: 'a@href'
+      date: 'span'
+    include: [选课, 退课, 补选, 重修, 缓考, 补考, 考试, 四六级, 成绩, 学籍, 毕业, 学位, 推免, 保研, 奖学金, 助学金, 报名, 公示, 名单, 转专业, 实践教学]
+    exclude: [招聘, 招标, 采购, 中标, 成交, 校友, 捐赠]
+
+  - id: physics-tzgg
+    name: 物理学院·通知公告
+    url: https://physics.hit.edu.cn/12332/list.htm
+    adapter: html-list
+    collectOnly: true
+    selectors:
+      item: '.news_list li.news'
+      title: '.news_title a@title'
+      link: '.news_title a@href'
+      date: '.news_meta'
+    include: [选课, 退课, 补选, 重修, 缓考, 补考, 考试, 四六级, 成绩, 学籍, 毕业, 学位, 推免, 保研, 奖学金, 助学金, 报名, 公示, 名单, 转专业, 实践教学]
+    exclude: [招聘, 招标, 采购, 中标, 成交, 校友, 捐赠]
+
+  - id: chemeng-tzgg
+    name: 化工与化学学院·通知公告
+    url: https://chemeng.hit.edu.cn/tzgg/list.htm
+    adapter: html-list
+    collectOnly: true
+    selectors:
+      item: '.news_list li.news'
+      title: '.news_title a@title'
+      link: '.news_title a@href'
+      date: '.news_meta'
+    include: [选课, 退课, 补选, 重修, 缓考, 补考, 考试, 四六级, 成绩, 学籍, 毕业, 学位, 推免, 保研, 奖学金, 助学金, 报名, 公示, 名单, 转专业, 实践教学]
+    exclude: [招聘, 招标, 采购, 中标, 成交, 校友, 捐赠]

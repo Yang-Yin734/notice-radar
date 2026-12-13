@@ -1,0 +1,94 @@
+# 西安交通大学学院级通知源
+#
+# 2026-12-14 直抓验证：以下 6 个源 doctor 全部正常：机械 10、数学 18、物理 15、电气 10、能动 10、管理 15 条。
+# 均为博达/VSB CMS：电气/能动/管理条目 li[id^="line_"]（电气、能动标题 h3、日期 span；
+# 管理标题 a@title、日期 .date 为 "03 2026-12" 日在前）；机械条目 li:has(time.times)，
+# 标题 h4、日期 time.times（"11 2026.11" 日在前）；数学条目 li:has(span.time)，
+# 标题 a@title；物理条目 .list_rnr li，标题 a@title、日期 span。
+#
+# 未接入：计算机通知列表无日期字段（且 cs.xjtu.edu.cn 直连失败，仅 www 域名 http 可达）；
+# 电信学部列表链接为 javascript:; 跳转（data-href）且置顶旧条目；医学部连接失败；
+# 法学院首页无通知公告栏目（仅讲座/答辩）；化学通知更新稀疏（最新 2026-03）。
+# 学院源只采集不推送（collectOnly），关键词沿用 xjtu.yaml 词表。
+
+school: xjtu
+name: 西安交通大学
+
+sources:
+  - id: mec-bks-tzgg
+    name: 机械工程学院·本科生通知公告
+    url: https://mec.xjtu.edu.cn/index/tzgg/bks.htm
+    adapter: html-list
+    collectOnly: true
+    selectors:
+      item: 'li:has(time.times)'
+      title: 'h4'
+      link: 'a@href'
+      date: 'time.times'
+    include: [选课, 退课, 补选, 重修, 缓考, 补考, 考试, 四六级, 成绩, 学籍, 毕业, 学位, 推免, 保研, 奖学金, 助学金, 报名, 公示, 名单, 转专业]
+    exclude: [招聘, 招标, 采购, 中标, 成交, 校友, 捐赠]
+
+  - id: math-tzgg
+    name: 数学与统计学院·通知公告
+    url: https://math.xjtu.edu.cn/index/tzgg1.htm
+    adapter: html-list
+    collectOnly: true
+    selectors:
+      item: 'li:has(span.time)'
+      title: 'a@title'
+      link: 'a@href'
+      date: 'span.time'
+    include: [选课, 退课, 补选, 重修, 缓考, 补考, 考试, 四六级, 成绩, 学籍, 毕业, 学位, 推免, 保研, 奖学金, 助学金, 报名, 公示, 名单, 转专业]
+    exclude: [招聘, 招标, 采购, 中标, 成交, 校友, 捐赠]
+
+  - id: phy-tzgg
+    name: 物理学院·通知公告
+    url: https://phy.xjtu.edu.cn/glfw/tzgg.htm
+    adapter: html-list
+    collectOnly: true
+    selectors:
+      item: '.list_rnr li'
+      title: 'a@title'
+      link: 'a@href'
+      date: 'span'
+    include: [选课, 退课, 补选, 重修, 缓考, 补考, 考试, 四六级, 成绩, 学籍, 毕业, 学位, 推免, 保研, 奖学金, 助学金, 报名, 公示, 名单, 转专业]
+    exclude: [招聘, 招标, 采购, 中标, 成交, 校友, 捐赠]
+
+  - id: ee-jzxx
+    name: 电气工程学院·通知公告
+    url: https://ee.xjtu.edu.cn/jzxx.htm
+    adapter: html-list
+    collectOnly: true
+    selectors:
+      item: 'li[id^="line_"]'
+      title: 'h3'
+      link: 'a@href'
+      date: 'span'
+    include: [选课, 退课, 补选, 重修, 缓考, 补考, 考试, 四六级, 成绩, 学籍, 毕业, 学位, 推免, 保研, 奖学金, 助学金, 报名, 公示, 名单, 转专业]
+    exclude: [招聘, 招标, 采购, 中标, 成交, 校友, 捐赠]
+
+  - id: epe-tzgg
+    name: 能源与动力工程学院·通知公告
+    url: https://epe.xjtu.edu.cn/index/tzgg.htm
+    adapter: html-list
+    collectOnly: true
+    selectors:
+      item: 'li[id^="line_"]'
+      title: 'h3'
+      link: 'a@href'
+      date: 'span'
+    include: [选课, 退课, 补选, 重修, 缓考, 补考, 考试, 四六级, 成绩, 学籍, 毕业, 学位, 推免, 保研, 奖学金, 助学金, 报名, 公示, 名单, 转专业]
+    exclude: [招聘, 招标, 采购, 中标, 成交, 校友, 捐赠]
+
+  - id: som-tzgg
+    name: 管理学院·通知公告
+    url: https://som.xjtu.edu.cn/xwgg/tzgg.htm
+    adapter: html-list
+    collectOnly: true
+    selectors:
+      item: 'li[id^="line_"]'
+      title: 'a@title'
+      link: 'a@href'
+      date: '.date'
+    include: [选课, 退课, 补选, 重修, 缓考, 补考, 考试, 四六级, 成绩, 学籍, 毕业, 学位, 推免, 保研, 奖学金, 助学金, 报名, 公示, 名单, 转专业]
+    exclude: [招聘, 招标, 采购, 中标, 成交, 校友, 捐赠]
