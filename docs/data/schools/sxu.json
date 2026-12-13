@@ -1,0 +1,76 @@
+{
+ "school": "sxu",
+ "name": "山西大学",
+ "province": "山西省",
+ "city": "太原市",
+ "generatedAt": "2026-12-13T07:38:53.392Z",
+ "total": 2,
+ "bySource": [
+  {
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务处·通知公告",
+   "count": 2
+  }
+ ],
+ "units": [
+  {
+   "id": "教务处",
+   "name": "教务处",
+   "sources": [
+    "教务处·通知公告"
+   ],
+   "count": 2
+  }
+ ],
+ "sourceCatalog": [
+  {
+   "id": "jwc-tzgg",
+   "name": "教务处·通知公告",
+   "url": "https://jwc.sxu.edu.cn/tzgg/index.htm",
+   "unit": "教务处"
+  }
+ ],
+ "sourceChecks": {
+  "jwc-tzgg": {
+   "name": "教务处·通知公告",
+   "checkedAt": "2026-12-13T07:37:55.587Z",
+   "lastSuccessAt": "2026-12-13T07:37:55.587Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 20
+  }
+ },
+ "items": [
+  {
+   "id": "ccfa002c098bd8bd",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务处·通知公告",
+   "school": "sxu",
+   "title": "关于开展2022届毕业生培养目标达成与职业发展评价的通知",
+   "url": "https://jwc.sxu.edu.cn/tzgg/9cad07235bb74a9680ef3b4efc0c48cf.htm",
+   "date": "2026-11-13",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-13T07:37:55.592Z",
+   "unit": "教务处"
+  },
+  {
+   "id": "c0ab8cd77e8a07cf",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务处·通知公告",
+   "school": "sxu",
+   "title": "关于组织开展2025年暑期通识游学课程选课的通知",
+   "url": "https://jwc.sxu.edu.cn/tzgg/52fc092dc3614b37a82c291d012a79fb.htm",
+   "date": "2025-06-11",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2025-07-06",
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-13T07:37:55.592Z",
+   "unit": "教务处"
+  }
+ ]
+}

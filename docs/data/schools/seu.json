@@ -3,13 +3,13 @@
  "name": "东南大学",
  "province": "江苏省",
  "city": "南京市",
- "generatedAt": "2026-12-13T07:24:33.397Z",
- "total": 10,
+ "generatedAt": "2026-12-13T07:38:53.392Z",
+ "total": 11,
  "bySource": [
   {
    "sourceId": "notice-list",
    "sourceName": "教务处·教务信息",
-   "count": 10
+   "count": 11
   }
  ],
  "units": [
@@ -19,7 +19,7 @@
    "sources": [
     "教务处·教务信息"
    ],
-   "count": 10
+   "count": 11
   }
  ],
  "sourceCatalog": [
@@ -33,14 +33,29 @@
  "sourceChecks": {
   "notice-list": {
    "name": "教务处·教务信息",
-   "checkedAt": "2026-12-13T07:23:35.120Z",
-   "lastSuccessAt": "2026-12-07T05:00:18.831Z",
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-13T07:37:27.716Z",
+   "lastSuccessAt": "2026-12-13T07:37:27.716Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 15
   }
  },
  "items": [
+  {
+   "id": "69ae37c6f6be5183",
+   "sourceId": "notice-list",
+   "sourceName": "教务处·教务信息",
+   "school": "seu",
+   "title": "2026-2027学年秋季学期体育课理论考试通知",
+   "url": "https://jwc.seu.edu.cn/2026/1211/c21678a594168/page.htm",
+   "date": "2026-12-11",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-13T07:37:27.720Z",
+   "unit": "教务处"
+  },
   {
    "id": "ebb098ff3b994687",
    "sourceId": "notice-list",
