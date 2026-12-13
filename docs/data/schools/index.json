@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-12T18:57:09.455Z",
+ "generatedAt": "2026-12-13T07:24:33.397Z",
  "source": "教育部《全国高等学校名单》（config/schools/directory.tsv，见 config/schools/README.md）",
  "note": "status=active 表示真抓过、能出通知；pending 只是目录条目，选中会提示尚未接入。接入方法见 docs/add-your-school.md",
  "counts": {
@@ -265,17 +265,20 @@
    "status": "pending"
   },
   {
-   "id": "4111010022",
+   "id": "bjfu",
    "name": "北京林业大学",
    "province": "北京市",
    "level": "本科",
+   "code": "4111010022",
+   "pinyin": "beijinglinyedaxue",
+   "abbr": "bjlydx",
    "featured": true,
    "tags": [
     "双一流",
     "教育部直属"
    ],
    "status": "active",
-   "file": "4111010022.json",
+   "file": "bjfu.json",
    "units": [
     {
      "id": "教务处",
