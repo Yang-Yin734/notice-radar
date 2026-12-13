@@ -3,8 +3,8 @@
  "name": "西安电子科技大学",
  "province": "陕西省",
  "city": "西安市",
- "generatedAt": "2026-12-13T17:29:37.237Z",
- "total": 36,
+ "generatedAt": "2026-12-13T23:38:19.922Z",
+ "total": 53,
  "bySource": [
   {
    "sourceId": "phy-tzgg",
@@ -27,6 +27,16 @@
    "count": 4
   },
   {
+   "sourceId": "cs-jxtz",
+   "sourceName": "计算机科学与技术学院·教学通知",
+   "count": 10
+  },
+  {
+   "sourceId": "ste-bkjy",
+   "sourceName": "通信工程学院·本科教育通知",
+   "count": 7
+  },
+  {
    "sourceId": "ce-jxtz",
    "sourceName": "网络与信息安全学院·教学通知",
    "count": 5
@@ -42,12 +52,28 @@
    "count": 14
   },
   {
+   "id": "计算机科学与技术学院",
+   "name": "计算机科学与技术学院",
+   "sources": [
+    "计算机科学与技术学院·教学通知"
+   ],
+   "count": 10
+  },
+  {
    "id": "物理学院",
    "name": "物理学院",
    "sources": [
     "物理学院·通知公告"
    ],
    "count": 10
+  },
+  {
+   "id": "通信工程学院",
+   "name": "通信工程学院",
+   "sources": [
+    "通信工程学院·本科教育通知"
+   ],
+   "count": 7
   },
   {
    "id": "网络与信息安全学院",
@@ -85,56 +111,56 @@
  "sourceChecks": {
   "jwc-tzgg": {
    "name": "教务处·通知公告",
-   "checkedAt": "2026-12-13T17:28:29.957Z",
-   "lastSuccessAt": "2026-12-13T17:02:06.526Z",
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-13T23:37:15.450Z",
+   "lastSuccessAt": "2026-12-13T23:37:15.450Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 13
   },
   "cs-jxtz": {
    "name": "计算机科学与技术学院·教学通知",
-   "checkedAt": "2026-12-13T17:28:29.157Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-13T23:37:13.929Z",
+   "lastSuccessAt": "2026-12-13T23:37:13.929Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 15
   },
   "ste-bkjy": {
    "name": "通信工程学院·本科教育通知",
-   "checkedAt": "2026-12-13T17:28:29.157Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-13T23:37:13.929Z",
+   "lastSuccessAt": "2026-12-13T23:37:13.929Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 10
   },
   "see-tzgg": {
    "name": "电子工程学院·通知公告",
-   "checkedAt": "2026-12-13T17:28:29.157Z",
-   "lastSuccessAt": "2026-12-13T17:28:29.157Z",
+   "checkedAt": "2026-12-13T23:37:13.929Z",
+   "lastSuccessAt": "2026-12-13T23:37:13.929Z",
    "outcome": "ok",
    "status": 200,
    "items": 15
   },
   "math-tzgg": {
    "name": "数学与统计学院·通知公告",
-   "checkedAt": "2026-12-13T17:28:29.157Z",
-   "lastSuccessAt": "2026-12-13T17:28:29.157Z",
+   "checkedAt": "2026-12-13T23:37:13.929Z",
+   "lastSuccessAt": "2026-12-13T23:37:13.929Z",
    "outcome": "ok",
    "status": 200,
    "items": 10
   },
   "phy-tzgg": {
    "name": "物理学院·通知公告",
-   "checkedAt": "2026-12-13T17:28:29.157Z",
-   "lastSuccessAt": "2026-12-13T17:28:29.157Z",
+   "checkedAt": "2026-12-13T23:37:13.929Z",
+   "lastSuccessAt": "2026-12-13T23:37:13.929Z",
    "outcome": "ok",
    "status": 200,
    "items": 10
   },
   "ce-jxtz": {
    "name": "网络与信息安全学院·教学通知",
-   "checkedAt": "2026-12-13T17:28:29.157Z",
-   "lastSuccessAt": "2026-12-13T17:28:29.157Z",
+   "checkedAt": "2026-12-13T23:37:13.929Z",
+   "lastSuccessAt": "2026-12-13T23:37:13.929Z",
    "outcome": "ok",
    "status": 200,
    "items": 8
@@ -400,6 +426,21 @@
    "unit": "电子工程学院"
   },
   {
+   "id": "d114792d790d87c0",
+   "sourceId": "cs-jxtz",
+   "sourceName": "计算机科学与技术学院·教学通知",
+   "school": "xidian",
+   "title": "关于计算机科学与技术学院2027届（2023级）本科毕业设计整体安排的通知",
+   "url": "https://cs.xidian.edu.cn/info/1018/26244.htm",
+   "date": "2026-10-16",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-13T23:37:13.938Z",
+   "unit": "计算机科学与技术学院"
+  },
+  {
    "id": "2cde1cec9e91ce57",
    "sourceId": "jwc-tzgg",
    "sourceName": "教务处·通知公告",
@@ -438,6 +479,21 @@
    "firstSeenAt": "2026-10-10T09:20:30.875Z",
    "deadline": "2026-11-10",
    "unit": "教务处"
+  },
+  {
+   "id": "45c14a8389fd8eb4",
+   "sourceId": "ste-bkjy",
+   "sourceName": "通信工程学院·本科教育通知",
+   "school": "xidian",
+   "title": "通信工程学院关于2023级本科生毕业设计（论文）第一阶段工作安排的通知",
+   "url": "https://ste.xidian.edu.cn/info/1336/16566.htm",
+   "date": "2026-10-08",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-13T23:37:13.938Z",
+   "unit": "通信工程学院"
   },
   {
    "id": "e7ea36bbdb018f70",
@@ -564,6 +620,21 @@
    "unit": "教务处"
   },
   {
+   "id": "5137dc9c6ec35986",
+   "sourceId": "cs-jxtz",
+   "sourceName": "计算机科学与技术学院·教学通知",
+   "school": "xidian",
+   "title": "计算机科学与技术学院关于推荐2023级优秀应届本科毕业生免试攻读硕士学位研究生工作实施办法",
+   "url": "https://cs.xidian.edu.cn/info/1018/25834.htm",
+   "date": "2026-08-27",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-13T23:37:13.938Z",
+   "unit": "计算机科学与技术学院"
+  },
+  {
    "id": "73adf4432cae3762",
    "sourceId": "ce-jxtz",
    "sourceName": "网络与信息安全学院·教学通知",
@@ -594,6 +665,36 @@
    "unit": "电子工程学院"
   },
   {
+   "id": "c8a16f796c3860b5",
+   "sourceId": "cs-jxtz",
+   "sourceName": "计算机科学与技术学院·教学通知",
+   "school": "xidian",
+   "title": "计算机科学与技术学院拔尖班分流结果公示",
+   "url": "https://cs.xidian.edu.cn/info/1018/25674.htm",
+   "date": "2026-07-17",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-13T23:37:13.938Z",
+   "unit": "计算机科学与技术学院"
+  },
+  {
+   "id": "524aca0eb7e0296b",
+   "sourceId": "cs-jxtz",
+   "sourceName": "计算机科学与技术学院·教学通知",
+   "school": "xidian",
+   "title": "计算机科学与技术学院卓越班分流结果公示",
+   "url": "https://cs.xidian.edu.cn/info/1018/25684.htm",
+   "date": "2026-07-17",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-13T23:37:13.938Z",
+   "unit": "计算机科学与技术学院"
+  },
+  {
    "id": "236862984411518b",
    "sourceId": "math-tzgg",
    "sourceName": "数学与统计学院·通知公告",
@@ -608,6 +709,126 @@
    "tier": "urgent",
    "firstSeenAt": "2026-12-13T17:28:29.167Z",
    "unit": "数学与统计学院"
+  },
+  {
+   "id": "a30f741276b86d3c",
+   "sourceId": "ste-bkjy",
+   "sourceName": "通信工程学院·本科教育通知",
+   "school": "xidian",
+   "title": "通信工程学院关于2025-2026学年春季学期、2026-2027学年秋季学期本科课程教材选用情况的公示",
+   "url": "https://ste.xidian.edu.cn/info/1336/16256.htm",
+   "date": "2026-07-15",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-13T23:37:13.938Z",
+   "unit": "通信工程学院"
+  },
+  {
+   "id": "535e9c2547e37c45",
+   "sourceId": "ste-bkjy",
+   "sourceName": "通信工程学院·本科教育通知",
+   "school": "xidian",
+   "title": "通信工程学院2025级卓越班第一次分流结果公示",
+   "url": "https://ste.xidian.edu.cn/info/1336/16246.htm",
+   "date": "2026-07-15",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-13T23:37:13.938Z",
+   "unit": "通信工程学院"
+  },
+  {
+   "id": "556eb9f2fb5a0c76",
+   "sourceId": "ste-bkjy",
+   "sourceName": "通信工程学院·本科教育通知",
+   "school": "xidian",
+   "title": "通信工程学院2023级卓越班第二次分流结果公示",
+   "url": "https://ste.xidian.edu.cn/info/1336/16236.htm",
+   "date": "2026-07-15",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-13T23:37:13.938Z",
+   "unit": "通信工程学院"
+  },
+  {
+   "id": "a9377bac7cd5741c",
+   "sourceId": "ste-bkjy",
+   "sourceName": "通信工程学院·本科教育通知",
+   "school": "xidian",
+   "title": "通信工程学院2024级卓越班第一次分流结果公示",
+   "url": "https://ste.xidian.edu.cn/info/1336/16226.htm",
+   "date": "2026-07-15",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-13T23:37:13.938Z",
+   "unit": "通信工程学院"
+  },
+  {
+   "id": "4c36d12965b724dc",
+   "sourceId": "cs-jxtz",
+   "sourceName": "计算机科学与技术学院·教学通知",
+   "school": "xidian",
+   "title": "计算机科学与技术学院本科生2024级转专业面试通知",
+   "url": "https://cs.xidian.edu.cn/info/1018/25524.htm",
+   "date": "2026-07-08",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-13T23:37:13.938Z",
+   "unit": "计算机科学与技术学院"
+  },
+  {
+   "id": "ef9c5cf91c192424",
+   "sourceId": "cs-jxtz",
+   "sourceName": "计算机科学与技术学院·教学通知",
+   "school": "xidian",
+   "title": "计算机科学与技术学院本科生2024级转专业机试通知",
+   "url": "https://cs.xidian.edu.cn/info/1018/25494.htm",
+   "date": "2026-07-06",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-13T23:37:13.938Z",
+   "unit": "计算机科学与技术学院"
+  },
+  {
+   "id": "b9745cafce0f33aa",
+   "sourceId": "ste-bkjy",
+   "sourceName": "通信工程学院·本科教育通知",
+   "school": "xidian",
+   "title": "通信工程学院2024级转专业学生选拔工作安排",
+   "url": "https://ste.xidian.edu.cn/info/1336/16126.htm",
+   "date": "2026-07-06",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-13T23:37:13.938Z",
+   "unit": "通信工程学院"
+  },
+  {
+   "id": "de0da94d885f50df",
+   "sourceId": "ste-bkjy",
+   "sourceName": "通信工程学院·本科教育通知",
+   "school": "xidian",
+   "title": "通信工程学院 2024级本科生转专业实施细则",
+   "url": "https://ste.xidian.edu.cn/info/1336/16136.htm",
+   "date": "2026-07-06",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-13T23:37:13.938Z",
+   "unit": "通信工程学院"
   },
   {
    "id": "0a2ad50461fbc1bc",
@@ -640,6 +861,21 @@
    "unit": "网络与信息安全学院"
   },
   {
+   "id": "dc2c41c8d909189c",
+   "sourceId": "cs-jxtz",
+   "sourceName": "计算机科学与技术学院·教学通知",
+   "school": "xidian",
+   "title": "计算机科学与技术学院本科生2024级转专业实施细则",
+   "url": "https://cs.xidian.edu.cn/info/1018/25354.htm",
+   "date": "2026-06-30",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-13T23:37:13.938Z",
+   "unit": "计算机科学与技术学院"
+  },
+  {
    "id": "5e722c4e66c39b4d",
    "sourceId": "see-tzgg",
    "sourceName": "电子工程学院·通知公告",
@@ -668,6 +904,51 @@
    "tier": "urgent",
    "firstSeenAt": "2026-12-13T17:28:29.167Z",
    "unit": "网络与信息安全学院"
+  },
+  {
+   "id": "a3424c52daab4061",
+   "sourceId": "cs-jxtz",
+   "sourceName": "计算机科学与技术学院·教学通知",
+   "school": "xidian",
+   "title": "计算机科学与技术学院2026年第二学士学位招收录取实施细则",
+   "url": "https://cs.xidian.edu.cn/info/1018/24774.htm",
+   "date": "2026-05-18",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-13T23:37:13.938Z",
+   "unit": "计算机科学与技术学院"
+  },
+  {
+   "id": "740c998eeb643240",
+   "sourceId": "cs-jxtz",
+   "sourceName": "计算机科学与技术学院·教学通知",
+   "school": "xidian",
+   "title": "计算机科学与技术学院卓越班分流结果公示",
+   "url": "https://cs.xidian.edu.cn/info/1018/21634.htm",
+   "date": "2025-07-15",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-13T23:37:13.938Z",
+   "unit": "计算机科学与技术学院"
+  },
+  {
+   "id": "71c7e864cb54e84f",
+   "sourceId": "cs-jxtz",
+   "sourceName": "计算机科学与技术学院·教学通知",
+   "school": "xidian",
+   "title": "计算机科学与技术学院拔尖班分流结果公示",
+   "url": "https://cs.xidian.edu.cn/info/1018/21614.htm",
+   "date": "2025-07-15",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-13T23:37:13.938Z",
+   "unit": "计算机科学与技术学院"
   }
  ]
 }

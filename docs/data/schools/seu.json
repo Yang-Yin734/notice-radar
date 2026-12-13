@@ -3,13 +3,18 @@
  "name": "东南大学",
  "province": "江苏省",
  "city": "南京市",
- "generatedAt": "2026-12-13T17:29:37.237Z",
- "total": 11,
+ "generatedAt": "2026-12-13T23:38:19.922Z",
+ "total": 18,
  "bySource": [
   {
    "sourceId": "notice-list",
    "sourceName": "教务处·教务信息",
    "count": 11
+  },
+  {
+   "sourceId": "automation-zxtz",
+   "sourceName": "自动化学院·最新通知",
+   "count": 7
   }
  ],
  "units": [
@@ -20,6 +25,14 @@
     "教务处·教务信息"
    ],
    "count": 11
+  },
+  {
+   "id": "自动化学院",
+   "name": "自动化学院",
+   "sources": [
+    "自动化学院·最新通知"
+   ],
+   "count": 7
   }
  ],
  "sourceCatalog": [
@@ -33,23 +46,23 @@
  "sourceChecks": {
   "notice-list": {
    "name": "教务处·教务信息",
-   "checkedAt": "2026-12-13T17:26:59.586Z",
-   "lastSuccessAt": "2026-12-13T07:37:27.716Z",
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-13T23:35:50.904Z",
+   "lastSuccessAt": "2026-12-13T23:35:50.904Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 15
   },
   "cse-tzgg": {
    "name": "计算机科学与工程学院·通知公告",
-   "checkedAt": "2026-12-13T17:26:57.641Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-13T23:35:48.344Z",
+   "lastSuccessAt": "2026-12-13T23:35:48.344Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 14
   },
   "me-jwtz": {
    "name": "机械工程学院·教务通知",
-   "checkedAt": "2026-12-13T17:26:57.641Z",
+   "checkedAt": "2026-12-13T23:35:48.344Z",
    "lastSuccessAt": null,
    "outcome": "network",
    "status": null,
@@ -57,15 +70,15 @@
   },
   "automation-zxtz": {
    "name": "自动化学院·最新通知",
-   "checkedAt": "2026-12-13T17:26:57.641Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-13T23:35:48.344Z",
+   "lastSuccessAt": "2026-12-13T23:35:48.344Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 14
   },
   "smse-tzgg": {
    "name": "材料科学与工程学院·通知公告",
-   "checkedAt": "2026-12-13T17:26:57.641Z",
+   "checkedAt": "2026-12-13T23:35:48.344Z",
    "lastSuccessAt": null,
    "outcome": "network",
    "status": null,
@@ -73,7 +86,7 @@
   },
   "med-tzgg": {
    "name": "医学院·通知公告",
-   "checkedAt": "2026-12-13T17:26:57.641Z",
+   "checkedAt": "2026-12-13T23:35:48.344Z",
    "lastSuccessAt": null,
    "outcome": "network",
    "status": null,
@@ -81,7 +94,7 @@
   },
   "em-rctz": {
    "name": "经济管理学院·日常通知",
-   "checkedAt": "2026-12-13T17:26:57.641Z",
+   "checkedAt": "2026-12-13T23:35:48.344Z",
    "lastSuccessAt": null,
    "outcome": "network",
    "status": null,
@@ -103,6 +116,22 @@
    "tier": "urgent",
    "firstSeenAt": "2026-12-13T07:37:27.720Z",
    "unit": "教务处"
+  },
+  {
+   "id": "47300c8cda0d3cd3",
+   "sourceId": "automation-zxtz",
+   "sourceName": "自动化学院·最新通知",
+   "school": "seu",
+   "title": "关于首届东南大学教师教学创新大赛校级评审阶段材料申报工作的通知",
+   "url": "https://automation.seu.edu.cn/2026/1207/c24460a593607/page.htm",
+   "date": "2026-12-07",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2026-12-20",
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-13T23:35:48.352Z",
+   "unit": "自动化学院"
   },
   {
    "id": "ebb098ff3b994687",
@@ -133,6 +162,22 @@
    "tier": "urgent",
    "firstSeenAt": "2026-12-06T00:26:33.169Z",
    "unit": "教务处"
+  },
+  {
+   "id": "46cb82c312b7f5a2",
+   "sourceId": "automation-zxtz",
+   "sourceName": "自动化学院·最新通知",
+   "school": "seu",
+   "title": "关于开展2026年东南大学“人工智能+教学”教改研究专项课题申报工作的通知",
+   "url": "https://automation.seu.edu.cn/2026/1127/c24460a591070/page.htm",
+   "date": "2026-11-27",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2026-12-14",
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-13T23:35:48.352Z",
+   "unit": "自动化学院"
   },
   {
    "id": "4c2fef88278665e6",
@@ -210,6 +255,21 @@
    "unit": "教务处"
   },
   {
+   "id": "f7f01cadce2b4f8a",
+   "sourceId": "automation-zxtz",
+   "sourceName": "自动化学院·最新通知",
+   "school": "seu",
+   "title": "关于组织开展首届东南大学教师教学创新大赛的通知",
+   "url": "https://automation.seu.edu.cn/2026/0911/c24460a582781/page.htm",
+   "date": "2026-09-11",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-13T23:35:48.352Z",
+   "unit": "自动化学院"
+  },
+  {
    "id": "9dacb2edba91e5d4",
    "sourceId": "notice-list",
    "sourceName": "教务处·教务信息",
@@ -240,6 +300,38 @@
    "unit": "教务处"
   },
   {
+   "id": "54e05397e36e05fa",
+   "sourceId": "automation-zxtz",
+   "sourceName": "自动化学院·最新通知",
+   "school": "seu",
+   "title": "首届教学智能体大赛校内报名通知",
+   "url": "https://automation.seu.edu.cn/2026/0909/c24460a582618/page.htm",
+   "date": "2026-09-09",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2026-09-21",
+   "tier": "digest",
+   "firstSeenAt": "2026-12-13T23:35:48.352Z",
+   "unit": "自动化学院"
+  },
+  {
+   "id": "697a35c9a596e015",
+   "sourceId": "automation-zxtz",
+   "sourceName": "自动化学院·最新通知",
+   "school": "seu",
+   "title": "【教改建设-厅局级】关于开展2026年江苏省高校“人工智能通识教育教学改革研究”专项课题申报的通知",
+   "url": "https://automation.seu.edu.cn/2026/0908/c24460a582433/page.htm",
+   "date": "2026-09-08",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2026-09-28",
+   "tier": "digest",
+   "firstSeenAt": "2026-12-13T23:35:48.352Z",
+   "unit": "自动化学院"
+  },
+  {
    "id": "9fef405d528f8a33",
    "sourceId": "notice-list",
    "sourceName": "教务处·教务信息",
@@ -253,6 +345,36 @@
    "tier": "digest",
    "firstSeenAt": "2026-11-08T14:29:21.278Z",
    "unit": "教务处"
+  },
+  {
+   "id": "d0c70f67ee18e42b",
+   "sourceId": "automation-zxtz",
+   "sourceName": "自动化学院·最新通知",
+   "school": "seu",
+   "title": "2027届自动化学院推荐免试研究生综合成绩公示",
+   "url": "https://automation.seu.edu.cn/2026/0904/c24460a581637/page.htm",
+   "date": "2026-09-04",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-13T23:35:48.352Z",
+   "unit": "自动化学院"
+  },
+  {
+   "id": "44292844401cbec0",
+   "sourceId": "automation-zxtz",
+   "sourceName": "自动化学院·最新通知",
+   "school": "seu",
+   "title": "东南大学自动化学院2027年接收推荐免试研究生报名通知",
+   "url": "https://automation.seu.edu.cn/2026/0707/c24460a575743/page.htm",
+   "date": "2026-07-07",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-13T23:35:48.352Z",
+   "unit": "自动化学院"
   }
  ]
 }

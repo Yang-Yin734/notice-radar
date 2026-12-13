@@ -3,13 +3,13 @@
  "name": "西安理工大学",
  "province": "陕西省",
  "city": "西安市",
- "generatedAt": "2026-12-13T17:29:37.237Z",
- "total": 14,
+ "generatedAt": "2026-12-13T23:38:19.922Z",
+ "total": 20,
  "bySource": [
   {
    "sourceId": "jwc-tzgg",
-   "sourceName": "教务·通知公告",
-   "count": 14
+   "sourceName": "教务处·通知公告",
+   "count": 20
   }
  ],
  "units": [
@@ -24,8 +24,10 @@
   {
    "id": "教务处",
    "name": "教务处",
-   "sources": [],
-   "count": 0
+   "sources": [
+    "教务处·通知公告"
+   ],
+   "count": 6
   }
  ],
  "sourceCatalog": [
@@ -39,14 +41,30 @@
  "sourceChecks": {
   "jwc-tzgg": {
    "name": "教务处·通知公告",
-   "checkedAt": "2026-12-13T17:28:22.303Z",
-   "lastSuccessAt": "2026-12-13T07:38:15.733Z",
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-13T23:37:09.422Z",
+   "lastSuccessAt": "2026-12-13T23:37:09.422Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 16
   }
  },
  "items": [
+  {
+   "id": "88c7c889b3ade73f",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务处·通知公告",
+   "school": "xaut",
+   "title": "2026-2027-1学期第三轮选课通知",
+   "url": "https://jwc.xaut.edu.cn/info/1064/4377.htm",
+   "date": "2026-09-20",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2026-09-23",
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-13T23:37:09.430Z",
+   "unit": "教务处"
+  },
   {
    "id": "d07773336befb007",
    "sourceId": "jwc-tzgg",
@@ -79,6 +97,22 @@
    "unit": "教务"
   },
   {
+   "id": "6d68d6d109de5123",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务处·通知公告",
+   "school": "xaut",
+   "title": "2026-2027-1学期第二轮选课通知",
+   "url": "https://jwc.xaut.edu.cn/info/1064/4374.htm",
+   "date": "2026-09-04",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2026-09-08",
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-13T23:37:09.430Z",
+   "unit": "教务处"
+  },
+  {
    "id": "e05ba17ec8ce1ad4",
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
@@ -93,6 +127,37 @@
    "tier": "urgent",
    "firstSeenAt": "2026-12-08T15:56:55.310Z",
    "unit": "教务"
+  },
+  {
+   "id": "e098d7c91e1ef28a",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务处·通知公告",
+   "school": "xaut",
+   "title": "关于2026年秋季学期开学补缓考安排的通知",
+   "url": "https://jwc.xaut.edu.cn/info/1064/4370.htm",
+   "date": "2026-07-19",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-13T23:37:09.430Z",
+   "unit": "教务处"
+  },
+  {
+   "id": "53194acbf302a847",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务处·通知公告",
+   "school": "xaut",
+   "title": "关于2026-2027学年第一学期选课总体安排及第一轮选课的通知",
+   "url": "https://jwc.xaut.edu.cn/info/1064/4361.htm",
+   "date": "2026-07-02",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2026-07-10",
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-13T23:37:09.430Z",
+   "unit": "教务处"
   },
   {
    "id": "a057ef8851d8eefc",
@@ -124,6 +189,36 @@
    "tier": "digest",
    "firstSeenAt": "2026-12-08T15:56:55.310Z",
    "unit": "教务"
+  },
+  {
+   "id": "844c9cebc6596ab6",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务处·通知公告",
+   "school": "xaut",
+   "title": "关于2026年上半年全国大学外语四、六级考试期间停课与封楼的通知",
+   "url": "https://jwc.xaut.edu.cn/info/1064/4355.htm",
+   "date": "2026-06-10",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-13T23:37:09.430Z",
+   "unit": "教务处"
+  },
+  {
+   "id": "900aca1717a69670",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务处·通知公告",
+   "school": "xaut",
+   "title": "四六级监考（考务）人员预约乘车通知",
+   "url": "https://jwc.xaut.edu.cn/info/1064/4354.htm",
+   "date": "2026-06-10",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-13T23:37:09.430Z",
+   "unit": "教务处"
   },
   {
    "id": "76c4f07674adb960",

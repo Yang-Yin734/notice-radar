@@ -3,13 +3,23 @@
  "name": "武汉大学",
  "province": "湖北省",
  "city": "武汉市",
- "generatedAt": "2026-12-13T17:29:37.237Z",
- "total": 8,
+ "generatedAt": "2026-12-13T23:38:19.922Z",
+ "total": 17,
  "bySource": [
   {
    "sourceId": "notice-list",
    "sourceName": "官网·通知公告",
    "count": 8
+  },
+  {
+   "sourceId": "ems-tzgg",
+   "sourceName": "经济与管理学院·通知公告",
+   "count": 5
+  },
+  {
+   "sourceId": "maths-tzgg",
+   "sourceName": "数学与统计学院·通知公告",
+   "count": 4
   }
  ],
  "units": [
@@ -20,6 +30,22 @@
     "官网·通知公告"
    ],
    "count": 8
+  },
+  {
+   "id": "经济与管理学院",
+   "name": "经济与管理学院",
+   "sources": [
+    "经济与管理学院·通知公告"
+   ],
+   "count": 5
+  },
+  {
+   "id": "数学与统计学院",
+   "name": "数学与统计学院",
+   "sources": [
+    "数学与统计学院·通知公告"
+   ],
+   "count": 4
   }
  ],
  "sourceCatalog": [
@@ -33,59 +59,59 @@
  "sourceChecks": {
   "notice-list": {
    "name": "官网·通知公告",
-   "checkedAt": "2026-12-13T17:28:11.702Z",
-   "lastSuccessAt": "2026-12-10T20:14:04.999Z",
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-13T23:36:59.596Z",
+   "lastSuccessAt": "2026-12-13T23:36:59.596Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 10
   },
   "cs-tzgg": {
    "name": "计算机学院·通知公告",
-   "checkedAt": "2026-12-13T17:28:10.889Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-13T23:36:58.329Z",
+   "lastSuccessAt": "2026-12-13T23:36:58.329Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 15
   },
   "maths-tzgg": {
    "name": "数学与统计学院·通知公告",
-   "checkedAt": "2026-12-13T17:28:10.889Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-13T23:36:58.329Z",
+   "lastSuccessAt": "2026-12-13T23:36:58.329Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 15
   },
   "physics-tzgg": {
    "name": "物理科学与技术学院·通知公告（学生工作）",
-   "checkedAt": "2026-12-13T17:28:10.889Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-13T23:36:58.329Z",
+   "lastSuccessAt": "2026-12-13T23:36:58.329Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 15
   },
   "chem-tzgg": {
    "name": "化学与分子科学学院·通知公告",
-   "checkedAt": "2026-12-13T17:28:10.889Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-13T23:36:58.329Z",
+   "lastSuccessAt": "2026-12-13T23:36:58.329Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 7
   },
   "ems-tzgg": {
    "name": "经济与管理学院·通知公告",
-   "checkedAt": "2026-12-13T17:28:10.889Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-13T23:36:58.329Z",
+   "lastSuccessAt": "2026-12-13T23:36:58.329Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 12
   },
   "law-tzgg": {
    "name": "法学院·通知公告",
-   "checkedAt": "2026-12-13T17:28:10.889Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-13T23:36:58.329Z",
+   "lastSuccessAt": "2026-12-13T23:36:58.329Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 10
   }
  },
  "items": [
@@ -103,6 +129,21 @@
    "tier": "digest",
    "firstSeenAt": "2026-12-10T20:14:05.004Z",
    "unit": "官网"
+  },
+  {
+   "id": "934293515141ad67",
+   "sourceId": "ems-tzgg",
+   "sourceName": "经济与管理学院·通知公告",
+   "school": "whu",
+   "title": "经济与管理学院2027届本科毕业生多样化创新性成果转化本科毕业论文（设计）实施细则",
+   "url": "https://ems.whu.edu.cn/info/1588/314121.htm",
+   "date": "2026-12-05",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-13T23:36:58.337Z",
+   "unit": "经济与管理学院"
   },
   {
    "id": "b15bf35802cc070a",
@@ -135,6 +176,66 @@
    "unit": "官网"
   },
   {
+   "id": "559acd1a94b1bf1c",
+   "sourceId": "ems-tzgg",
+   "sourceName": "经济与管理学院·通知公告",
+   "school": "whu",
+   "title": "关于征集2027年武汉大学专业学位研究生教育综合改革项目的通知",
+   "url": "https://ems.whu.edu.cn/info/2025/313621.htm",
+   "date": "2026-11-27",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-13T23:36:58.337Z",
+   "unit": "经济与管理学院"
+  },
+  {
+   "id": "eba0a54771ef247c",
+   "sourceId": "ems-tzgg",
+   "sourceName": "经济与管理学院·通知公告",
+   "school": "whu",
+   "title": "【讲座预告】数据加油站第67期|EPS数据平台",
+   "url": "https://ems.whu.edu.cn/info/1588/313591.htm",
+   "date": "2026-11-27",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-13T23:36:58.337Z",
+   "unit": "经济与管理学院"
+  },
+  {
+   "id": "e0af1593bdeadf98",
+   "sourceId": "ems-tzgg",
+   "sourceName": "经济与管理学院·通知公告",
+   "school": "whu",
+   "title": "学院关于做好2027年本科生学科竞赛认定目录发布工作的通知",
+   "url": "https://ems.whu.edu.cn/info/1588/313371.htm",
+   "date": "2026-11-25",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-13T23:36:58.337Z",
+   "unit": "经济与管理学院"
+  },
+  {
+   "id": "1b6be410ae5606cd",
+   "sourceId": "ems-tzgg",
+   "sourceName": "经济与管理学院·通知公告",
+   "school": "whu",
+   "title": "【讲座预告】数据加油站第66期|通达信研究终端",
+   "url": "https://mp.weixin.qq.com/s/thJcsm7lZmSR7P4c5jBGuA",
+   "date": "2026-11-22",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-13T23:36:58.337Z",
+   "unit": "经济与管理学院"
+  },
+  {
    "id": "154ff1ab9cf97896",
    "sourceId": "notice-list",
    "sourceName": "官网·通知公告",
@@ -163,6 +264,21 @@
    "tier": "digest",
    "firstSeenAt": "2026-11-08T19:00:24.499Z",
    "unit": "官网"
+  },
+  {
+   "id": "da751b71ced8b3c1",
+   "sourceId": "maths-tzgg",
+   "sourceName": "数学与统计学院·通知公告",
+   "school": "whu",
+   "title": "2026年行业前沿讲座（第三期）|从数据到智能：能力结构与成长路径",
+   "url": "https://maths.whu.edu.cn/info/1020/171202.htm",
+   "date": "2026-11-03",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-13T23:36:58.337Z",
+   "unit": "数学与统计学院"
   },
   {
    "id": "ce25b88bcf720d52",
@@ -208,6 +324,51 @@
    "tier": "digest",
    "firstSeenAt": "2026-11-08T19:00:24.499Z",
    "unit": "官网"
+  },
+  {
+   "id": "d90918fedf29f4da",
+   "sourceId": "maths-tzgg",
+   "sourceName": "数学与统计学院·通知公告",
+   "school": "whu",
+   "title": "武汉大学数学与统计学院2027届本科毕业论文工作通知",
+   "url": "https://maths.whu.edu.cn/content.jsp?urltype=news.NewsContentUrl&wbtreeid=1020&wbnewsid=170412",
+   "date": "2026-10-15",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-13T23:36:58.337Z",
+   "unit": "数学与统计学院"
+  },
+  {
+   "id": "bfb3f083b5ed09e4",
+   "sourceId": "maths-tzgg",
+   "sourceName": "数学与统计学院·通知公告",
+   "school": "whu",
+   "title": "AI工程时代的自我修炼讲座",
+   "url": "https://maths.whu.edu.cn/info/1020/169452.htm",
+   "date": "2026-09-14",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-13T23:36:58.337Z",
+   "unit": "数学与统计学院"
+  },
+  {
+   "id": "764cc6aaae5dd380",
+   "sourceId": "maths-tzgg",
+   "sourceName": "数学与统计学院·通知公告",
+   "school": "whu",
+   "title": "武汉大学数学与统计学院2027年硕士研究生招生考试专业课参考书目",
+   "url": "https://maths.whu.edu.cn/info/1020/168942.htm",
+   "date": "2026-08-11",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-13T23:36:58.337Z",
+   "unit": "数学与统计学院"
   }
  ]
 }

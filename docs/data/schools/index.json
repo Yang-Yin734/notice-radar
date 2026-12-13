@@ -1,11 +1,11 @@
 {
- "generatedAt": "2026-12-13T17:29:37.237Z",
+ "generatedAt": "2026-12-13T23:38:19.922Z",
  "source": "教育部《全国高等学校名单》（config/schools/directory.tsv，见 config/schools/README.md）",
  "note": "status=active 表示真抓过、能出通知；pending 只是目录条目，选中会提示尚未接入。接入方法见 docs/add-your-school.md",
  "counts": {
   "total": 3167,
-  "active": 130,
-  "pending": 3037,
+  "active": 152,
+  "pending": 3015,
   "featured": 196,
   "doubleFirst": 144,
   "bachelor": 1365,
@@ -30,8 +30,18 @@
    "file": "pku.json",
    "units": [
     {
+     "id": "经济学院",
+     "name": "经济学院",
+     "count": 14
+    },
+    {
      "id": "教务",
      "name": "教务",
+     "count": 10
+    },
+    {
+     "id": "信息科学技术学院",
+     "name": "信息科学技术学院",
      "count": 10
     },
     {
@@ -50,7 +60,7 @@
      "count": 1
     }
    ],
-   "total": 17
+   "total": 41
   },
   {
    "id": "ruc",
@@ -1178,7 +1188,16 @@
    "tags": [
     "双一流"
    ],
-   "status": "pending"
+   "status": "active",
+   "file": "4112010063.json",
+   "units": [
+    {
+     "id": "教务",
+     "name": "教务",
+     "count": 3
+    }
+   ],
+   "total": 3
   },
   {
    "id": "4112010065",
@@ -1215,14 +1234,32 @@
    "name": "天津商业大学",
    "province": "天津市",
    "level": "本科",
-   "status": "pending"
+   "status": "active",
+   "file": "4112010069.json",
+   "units": [
+    {
+     "id": "教务",
+     "name": "教务",
+     "count": 5
+    }
+   ],
+   "total": 5
   },
   {
    "id": "4112010070",
    "name": "天津财经大学",
    "province": "天津市",
    "level": "本科",
-   "status": "pending"
+   "status": "active",
+   "file": "4112010070.json",
+   "units": [
+    {
+     "id": "教务",
+     "name": "教务",
+     "count": 2
+    }
+   ],
+   "total": 2
   },
   {
    "id": "4112010071",
@@ -1375,7 +1412,16 @@
    "tags": [
     "民办"
    ],
-   "status": "pending"
+   "status": "active",
+   "file": "4112014038.json",
+   "units": [
+    {
+     "id": "教务",
+     "name": "教务",
+     "count": 2
+    }
+   ],
+   "total": 2
   },
   {
    "id": "4112014087",
@@ -1832,7 +1878,16 @@
    "province": "河北省",
    "city": "秦皇岛市",
    "level": "本科",
-   "status": "pending"
+   "status": "active",
+   "file": "4113010216.json",
+   "units": [
+    {
+     "id": "教务",
+     "name": "教务",
+     "count": 10
+    }
+   ],
+   "total": 10
   },
   {
    "id": "4113010798",
@@ -3589,7 +3644,16 @@
    "pinyin": "neimenggugongyedaxue",
    "abbr": "nmggydx",
    "featured": true,
-   "status": "pending"
+   "status": "active",
+   "file": "imut.json",
+   "units": [
+    {
+     "id": "教务处",
+     "name": "教务处",
+     "count": 4
+    }
+   ],
+   "total": 4
   },
   {
    "id": "4115010129",
@@ -3597,7 +3661,16 @@
    "province": "内蒙古自治区",
    "city": "呼和浩特市",
    "level": "本科",
-   "status": "pending"
+   "status": "active",
+   "file": "4115010129.json",
+   "units": [
+    {
+     "id": "教务",
+     "name": "教务",
+     "count": 3
+    }
+   ],
+   "total": 3
   },
   {
    "id": "4115010132",
@@ -3687,7 +3760,16 @@
    "province": "内蒙古自治区",
    "city": "呼和浩特市",
    "level": "本科",
-   "status": "pending"
+   "status": "active",
+   "file": "4115011709.json",
+   "units": [
+    {
+     "id": "教务",
+     "name": "教务",
+     "count": 3
+    }
+   ],
+   "total": 3
   },
   {
    "id": "4115014199",
@@ -4194,7 +4276,16 @@
    "province": "辽宁省",
    "city": "沈阳市",
    "level": "本科",
-   "status": "pending"
+   "status": "active",
+   "file": "4121010149.json",
+   "units": [
+    {
+     "id": "教务",
+     "name": "教务",
+     "count": 6
+    }
+   ],
+   "total": 6
   },
   {
    "id": "4121010150",
@@ -4267,7 +4358,16 @@
    "province": "辽宁省",
    "city": "大连市",
    "level": "本科",
-   "status": "pending"
+   "status": "active",
+   "file": "4121010158.json",
+   "units": [
+    {
+     "id": "教务",
+     "name": "教务",
+     "count": 4
+    }
+   ],
+   "total": 4
   },
   {
    "id": "4121010159",
@@ -4283,7 +4383,16 @@
    "province": "辽宁省",
    "city": "锦州市",
    "level": "本科",
-   "status": "pending"
+   "status": "active",
+   "file": "4121010160.json",
+   "units": [
+    {
+     "id": "教务",
+     "name": "教务",
+     "count": 2
+    }
+   ],
+   "total": 2
   },
   {
    "id": "4121010161",
@@ -4316,7 +4425,16 @@
    "province": "辽宁省",
    "city": "沈阳市",
    "level": "本科",
-   "status": "pending"
+   "status": "active",
+   "file": "4121010163.json",
+   "units": [
+    {
+     "id": "教务",
+     "name": "教务",
+     "count": 15
+    }
+   ],
+   "total": 15
   },
   {
    "id": "4121010164",
@@ -4390,7 +4508,16 @@
    "province": "辽宁省",
    "city": "大连市",
    "level": "本科",
-   "status": "pending"
+   "status": "active",
+   "file": "4121010173.json",
+   "units": [
+    {
+     "id": "教务",
+     "name": "教务",
+     "count": 3
+    }
+   ],
+   "total": 3
   },
   {
    "id": "4121010175",
@@ -4502,7 +4629,16 @@
    "pinyin": "dalianminzudaxue",
    "abbr": "dlmzdx",
    "featured": true,
-   "status": "pending"
+   "status": "active",
+   "file": "dlnu.json",
+   "units": [
+    {
+     "id": "教务处",
+     "name": "教务处",
+     "count": 11
+    }
+   ],
+   "total": 11
   },
   {
    "id": "4121012595",
@@ -5196,12 +5332,32 @@
    "file": "jlu.json",
    "units": [
     {
+     "id": "法学院",
+     "name": "法学院",
+     "count": 15
+    },
+    {
+     "id": "生命科学学院",
+     "name": "生命科学学院",
+     "count": 15
+    },
+    {
+     "id": "化学学院",
+     "name": "化学学院",
+     "count": 14
+    },
+    {
+     "id": "汽车工程学院",
+     "name": "汽车工程学院",
+     "count": 12
+    },
+    {
      "id": "教务处",
      "name": "教务处",
      "count": 11
     }
    ],
-   "total": 11
+   "total": 67
   },
   {
    "id": "4122010184",
@@ -5241,7 +5397,16 @@
    "pinyin": "changchungongyedaxue",
    "abbr": "ccgydx",
    "featured": true,
-   "status": "pending"
+   "status": "active",
+   "file": "ccut.json",
+   "units": [
+    {
+     "id": "教务处",
+     "name": "教务处",
+     "count": 3
+    }
+   ],
+   "total": 3
   },
   {
    "id": "4122010191",
@@ -5269,7 +5434,16 @@
    "pinyin": "jilinnongyedaxue",
    "abbr": "jlnydx",
    "featured": true,
-   "status": "pending"
+   "status": "active",
+   "file": "jlau.json",
+   "units": [
+    {
+     "id": "教务处",
+     "name": "教务处",
+     "count": 7
+    }
+   ],
+   "total": 7
   },
   {
    "id": "4122010199",
@@ -5869,17 +6043,42 @@
    "file": "hit.json",
    "units": [
     {
+     "id": "数学学院",
+     "name": "数学学院",
+     "count": 14
+    },
+    {
      "id": "教务处",
      "name": "教务处",
      "count": 12
     },
     {
+     "id": "电子与信息工程学院",
+     "name": "电子与信息工程学院",
+     "count": 11
+    },
+    {
+     "id": "机电工程学院",
+     "name": "机电工程学院",
+     "count": 9
+    },
+    {
+     "id": "计算学部",
+     "name": "计算学部",
+     "count": 8
+    },
+    {
      "id": "物理学院",
      "name": "物理学院",
      "count": 7
+    },
+    {
+     "id": "化工与化学学院",
+     "name": "化工与化学学院",
+     "count": 2
     }
    ],
-   "total": 19
+   "total": 63
   },
   {
    "id": "4123010214",
@@ -5983,7 +6182,16 @@
     "双一流",
     "教育部直属"
    ],
-   "status": "pending"
+   "status": "active",
+   "file": "hrbeu2.json",
+   "units": [
+    {
+     "id": "本科生院",
+     "name": "本科生院",
+     "count": 10
+    }
+   ],
+   "total": 10
   },
   {
    "id": "4123010226",
@@ -6625,9 +6833,14 @@
      "id": "教务",
      "name": "教务",
      "count": 3
+    },
+    {
+     "id": "法学院",
+     "name": "法学院",
+     "count": 1
     }
    ],
-   "total": 3
+   "total": 4
   },
   {
    "id": "tongji",
@@ -6670,9 +6883,29 @@
    "file": "sjtu.json",
    "units": [
     {
+     "id": "数学科学学院",
+     "name": "数学科学学院",
+     "count": 16
+    },
+    {
+     "id": "化学化工学院",
+     "name": "化学化工学院",
+     "count": 9
+    },
+    {
+     "id": "教务处",
+     "name": "教务处",
+     "count": 7
+    },
+    {
      "id": "物理与天文学院",
      "name": "物理与天文学院",
      "count": 7
+    },
+    {
+     "id": "生命科学技术学院",
+     "name": "生命科学技术学院",
+     "count": 6
     },
     {
      "id": "电气工程学院",
@@ -6680,12 +6913,12 @@
      "count": 3
     },
     {
-     "id": "教务处",
-     "name": "教务处",
-     "count": 0
+     "id": "机械与动力工程学院",
+     "name": "机械与动力工程学院",
+     "count": 3
     }
    ],
-   "total": 10
+   "total": 51
   },
   {
    "id": "ecust",
@@ -6700,7 +6933,16 @@
     "双一流",
     "教育部直属"
    ],
-   "status": "pending"
+   "status": "active",
+   "file": "ecust.json",
+   "units": [
+    {
+     "id": "教务处",
+     "name": "教务处",
+     "count": 11
+    }
+   ],
+   "total": 11
   },
   {
    "id": "usst",
@@ -6711,7 +6953,16 @@
    "pinyin": "shanghailigongdaxue",
    "abbr": "shlgdx",
    "featured": true,
-   "status": "pending"
+   "status": "active",
+   "file": "usst.json",
+   "units": [
+    {
+     "id": "教务处",
+     "name": "教务处",
+     "count": 8
+    }
+   ],
+   "total": 8
   },
   {
    "id": "4131010254",
@@ -6955,7 +7206,16 @@
    "pinyin": "shanghaigongchengjishudaxue",
    "abbr": "shgcjsdx",
    "featured": true,
-   "status": "pending"
+   "status": "active",
+   "file": "sues.json",
+   "units": [
+    {
+     "id": "教务处",
+     "name": "教务处",
+     "count": 4
+    }
+   ],
+   "total": 4
   },
   {
    "id": "4131011047",
@@ -7424,9 +7684,14 @@
      "id": "教务处",
      "name": "教务处",
      "count": 11
+    },
+    {
+     "id": "自动化学院",
+     "name": "自动化学院",
+     "count": 7
     }
    ],
-   "total": 11
+   "total": 18
   },
   {
    "id": "nuaa",
@@ -16641,9 +16906,19 @@
      "id": "官网",
      "name": "官网",
      "count": 8
+    },
+    {
+     "id": "经济与管理学院",
+     "name": "经济与管理学院",
+     "count": 5
+    },
+    {
+     "id": "数学与统计学院",
+     "name": "数学与统计学院",
+     "count": 4
     }
    ],
-   "total": 8
+   "total": 17
   },
   {
    "id": "hust",
@@ -16738,7 +17013,16 @@
     "双一流",
     "教育部直属"
    ],
-   "status": "pending"
+   "status": "active",
+   "file": "cug.json",
+   "units": [
+    {
+     "id": "教务处",
+     "name": "教务处",
+     "count": 10
+    }
+   ],
+   "total": 10
   },
   {
    "id": "4142010495",
@@ -18009,9 +18293,24 @@
      "id": "教务处",
      "name": "教务处",
      "count": 16
+    },
+    {
+     "id": "法学院",
+     "name": "法学院",
+     "count": 12
+    },
+    {
+     "id": "数学学院",
+     "name": "数学学院",
+     "count": 12
+    },
+    {
+     "id": "建筑与规划学院",
+     "name": "建筑与规划学院",
+     "count": 4
     }
    ],
-   "total": 16
+   "total": 44
   },
   {
    "id": "csu",
@@ -22745,12 +23044,22 @@
    "file": "scu.json",
    "units": [
     {
+     "id": "生命科学学院",
+     "name": "生命科学学院",
+     "count": 11
+    },
+    {
      "id": "教务处",
      "name": "教务处",
      "count": 8
+    },
+    {
+     "id": "电子信息学院",
+     "name": "电子信息学院",
+     "count": 3
     }
    ],
-   "total": 8
+   "total": 22
   },
   {
    "id": "swjtu",
@@ -25892,10 +26201,10 @@
     {
      "id": "教务处",
      "name": "教务处",
-     "count": 0
+     "count": 6
     }
    ],
-   "total": 14
+   "total": 20
   },
   {
    "id": "xidian",
@@ -25920,9 +26229,19 @@
      "count": 14
     },
     {
+     "id": "计算机科学与技术学院",
+     "name": "计算机科学与技术学院",
+     "count": 10
+    },
+    {
      "id": "物理学院",
      "name": "物理学院",
      "count": 10
+    },
+    {
+     "id": "通信工程学院",
+     "name": "通信工程学院",
+     "count": 7
     },
     {
      "id": "网络与信息安全学院",
@@ -25940,7 +26259,7 @@
      "count": 3
     }
    ],
-   "total": 36
+   "total": 53
   },
   {
    "id": "4161010702",
@@ -27289,7 +27608,16 @@
    "tags": [
     "双一流"
    ],
-   "status": "pending"
+   "status": "active",
+   "file": "qhu.json",
+   "units": [
+    {
+     "id": "教务处",
+     "name": "教务处",
+     "count": 4
+    }
+   ],
+   "total": 4
   },
   {
    "id": "qhu2",
