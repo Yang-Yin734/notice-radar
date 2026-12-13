@@ -1,11 +1,11 @@
 {
- "generatedAt": "2026-12-13T17:02:52.353Z",
+ "generatedAt": "2026-12-13T17:29:37.237Z",
  "source": "教育部《全国高等学校名单》（config/schools/directory.tsv，见 config/schools/README.md）",
  "note": "status=active 表示真抓过、能出通知；pending 只是目录条目，选中会提示尚未接入。接入方法见 docs/add-your-school.md",
  "counts": {
   "total": 3167,
-  "active": 114,
-  "pending": 3053,
+  "active": 130,
+  "pending": 3037,
   "featured": 196,
   "doubleFirst": 144,
   "bachelor": 1365,
@@ -38,9 +38,19 @@
      "id": "生命科学学院",
      "name": "生命科学学院",
      "count": 3
+    },
+    {
+     "id": "数学科学学院",
+     "name": "数学科学学院",
+     "count": 3
+    },
+    {
+     "id": "中国语言文学系",
+     "name": "中国语言文学系",
+     "count": 1
     }
    ],
-   "total": 13
+   "total": 17
   },
   {
    "id": "ruc",
@@ -444,9 +454,24 @@
      "id": "教务处",
      "name": "教务处",
      "count": 13
+    },
+    {
+     "id": "播音主持艺术学院",
+     "name": "播音主持艺术学院",
+     "count": 1
+    },
+    {
+     "id": "戏剧影视学院",
+     "name": "戏剧影视学院",
+     "count": 1
+    },
+    {
+     "id": "新闻学院",
+     "name": "新闻学院",
+     "count": 1
     }
    ],
-   "total": 13
+   "total": 16
   },
   {
    "id": "cufe",
@@ -1160,7 +1185,16 @@
    "name": "天津师范大学",
    "province": "天津市",
    "level": "本科",
-   "status": "pending"
+   "status": "active",
+   "file": "4112010065.json",
+   "units": [
+    {
+     "id": "教务",
+     "name": "教务",
+     "count": 6
+    }
+   ],
+   "total": 6
   },
   {
    "id": "4112010066",
@@ -1263,7 +1297,16 @@
    "tags": [
     "民办"
    ],
-   "status": "pending"
+   "status": "active",
+   "file": "4112013660.json",
+   "units": [
+    {
+     "id": "教务",
+     "name": "教务",
+     "count": 13
+    }
+   ],
+   "total": 13
   },
   {
    "id": "4112013661",
@@ -1313,7 +1356,16 @@
    "tags": [
     "民办"
    ],
-   "status": "pending"
+   "status": "active",
+   "file": "4112013898.json",
+   "units": [
+    {
+     "id": "教务",
+     "name": "教务",
+     "count": 11
+    }
+   ],
+   "total": 11
   },
   {
    "id": "4112014038",
@@ -1526,7 +1578,16 @@
    "province": "河北省",
    "city": "保定市",
    "level": "本科",
-   "status": "pending"
+   "status": "active",
+   "file": "4113010075.json",
+   "units": [
+    {
+     "id": "教务",
+     "name": "教务",
+     "count": 8
+    }
+   ],
+   "total": 8
   },
   {
    "id": "4113010076",
@@ -1542,7 +1603,16 @@
    "province": "河北省",
    "city": "石家庄市",
    "level": "本科",
-   "status": "pending"
+   "status": "active",
+   "file": "4113010077.json",
+   "units": [
+    {
+     "id": "教务",
+     "name": "教务",
+     "count": 5
+    }
+   ],
+   "total": 5
   },
   {
    "id": "hebut",
@@ -1590,7 +1660,16 @@
    "province": "河北省",
    "city": "张家口市",
    "level": "本科",
-   "status": "pending"
+   "status": "active",
+   "file": "4113010084.json",
+   "units": [
+    {
+     "id": "教务",
+     "name": "教务",
+     "count": 11
+    }
+   ],
+   "total": 11
   },
   {
    "id": "4113010085",
@@ -1622,7 +1701,16 @@
    "province": "河北省",
    "city": "张家口市",
    "level": "本科",
-   "status": "pending"
+   "status": "active",
+   "file": "4113010092.json",
+   "units": [
+    {
+     "id": "教务",
+     "name": "教务",
+     "count": 8
+    }
+   ],
+   "total": 8
   },
   {
    "id": "4113010093",
@@ -1638,7 +1726,16 @@
    "province": "河北省",
    "city": "石家庄市",
    "level": "本科",
-   "status": "pending"
+   "status": "active",
+   "file": "4113010094.json",
+   "units": [
+    {
+     "id": "教务",
+     "name": "教务",
+     "count": 4
+    }
+   ],
+   "total": 4
   },
   {
    "id": "4113010096",
@@ -1686,7 +1783,16 @@
    "province": "河北省",
    "city": "石家庄市",
    "level": "本科",
-   "status": "pending"
+   "status": "active",
+   "file": "4113010102.json",
+   "units": [
+    {
+     "id": "教务",
+     "name": "教务",
+     "count": 4
+    }
+   ],
+   "total": 4
   },
   {
    "id": "4113010103",
@@ -3507,7 +3613,16 @@
    "province": "内蒙古自治区",
    "city": "呼和浩特市",
    "level": "本科",
-   "status": "pending"
+   "status": "active",
+   "file": "4115010135.json",
+   "units": [
+    {
+     "id": "教务",
+     "name": "教务",
+     "count": 1
+    }
+   ],
+   "total": 1
   },
   {
    "id": "4115010136",
@@ -3547,7 +3662,16 @@
    "province": "内蒙古自治区",
    "city": "乌兰察布市",
    "level": "本科",
-   "status": "pending"
+   "status": "active",
+   "file": "4115011427.json",
+   "units": [
+    {
+     "id": "教务",
+     "name": "教务",
+     "count": 4
+    }
+   ],
+   "total": 4
   },
   {
    "id": "4115011631",
@@ -4024,7 +4148,16 @@
    "province": "辽宁省",
    "city": "鞍山市",
    "level": "本科",
-   "status": "pending"
+   "status": "active",
+   "file": "4121010146.json",
+   "units": [
+    {
+     "id": "教务",
+     "name": "教务",
+     "count": 3
+    }
+   ],
+   "total": 3
   },
   {
    "id": "lntu",
@@ -4158,7 +4291,16 @@
    "province": "辽宁省",
    "city": "大连市",
    "level": "本科",
-   "status": "pending"
+   "status": "active",
+   "file": "4121010161.json",
+   "units": [
+    {
+     "id": "教务",
+     "name": "教务",
+     "count": 81
+    }
+   ],
+   "total": 81
   },
   {
    "id": "4121010162",
@@ -4182,7 +4324,16 @@
    "province": "辽宁省",
    "city": "沈阳市",
    "level": "本科",
-   "status": "pending"
+   "status": "active",
+   "file": "4121010164.json",
+   "units": [
+    {
+     "id": "教务",
+     "name": "教务",
+     "count": 8
+    }
+   ],
+   "total": 8
   },
   {
    "id": "4121010165",
@@ -4190,7 +4341,16 @@
    "province": "辽宁省",
    "city": "大连市",
    "level": "本科",
-   "status": "pending"
+   "status": "active",
+   "file": "4121010165.json",
+   "units": [
+    {
+     "id": "教务",
+     "name": "教务",
+     "count": 5
+    }
+   ],
+   "total": 5
   },
   {
    "id": "4121010166",
@@ -4313,7 +4473,16 @@
    "province": "辽宁省",
    "city": "沈阳市",
    "level": "本科",
-   "status": "pending"
+   "status": "active",
+   "file": "4121011632.json",
+   "units": [
+    {
+     "id": "教务",
+     "name": "教务",
+     "count": 5
+    }
+   ],
+   "total": 5
   },
   {
    "id": "4121011779",
@@ -5703,9 +5872,14 @@
      "id": "教务处",
      "name": "教务处",
      "count": 12
+    },
+    {
+     "id": "物理学院",
+     "name": "物理学院",
+     "count": 7
     }
    ],
-   "total": 12
+   "total": 19
   },
   {
    "id": "4123010214",
@@ -6501,12 +6675,17 @@
      "count": 7
     },
     {
+     "id": "电气工程学院",
+     "name": "电气工程学院",
+     "count": 3
+    },
+    {
      "id": "教务处",
      "name": "教务处",
      "count": 0
     }
    ],
-   "total": 7
+   "total": 10
   },
   {
    "id": "ecust",
@@ -7311,12 +7490,17 @@
    "file": "4132010290.json",
    "units": [
     {
+     "id": "数学学院",
+     "name": "数学学院",
+     "count": 8
+    },
+    {
      "id": "教务",
      "name": "教务",
      "count": 6
     }
    ],
-   "total": 6
+   "total": 14
   },
   {
    "id": "njtech",
@@ -16507,9 +16691,14 @@
      "id": "计算机科学与技术学院",
      "name": "计算机科学与技术学院",
      "count": 7
+    },
+    {
+     "id": "人工智能与自动化学院",
+     "name": "人工智能与自动化学院",
+     "count": 6
     }
    ],
-   "total": 76
+   "total": 82
   },
   {
    "id": "4142010488",
@@ -25729,9 +25918,29 @@
      "id": "教务处",
      "name": "教务处",
      "count": 14
+    },
+    {
+     "id": "物理学院",
+     "name": "物理学院",
+     "count": 10
+    },
+    {
+     "id": "网络与信息安全学院",
+     "name": "网络与信息安全学院",
+     "count": 5
+    },
+    {
+     "id": "电子工程学院",
+     "name": "电子工程学院",
+     "count": 4
+    },
+    {
+     "id": "数学与统计学院",
+     "name": "数学与统计学院",
+     "count": 3
     }
    ],
-   "total": 14
+   "total": 36
   },
   {
    "id": "4161010702",

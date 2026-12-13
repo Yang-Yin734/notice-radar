@@ -3,8 +3,8 @@
  "name": "北京大学",
  "province": "北京市",
  "city": "",
- "generatedAt": "2026-12-13T17:02:52.353Z",
- "total": 13,
+ "generatedAt": "2026-12-13T17:29:37.237Z",
+ "total": 17,
  "bySource": [
   {
    "sourceId": "jwc-tzgg",
@@ -12,9 +12,19 @@
    "count": 10
   },
   {
+   "sourceId": "math-zygg",
+   "sourceName": "数学科学学院·重要公告",
+   "count": 3
+  },
+  {
    "sourceId": "bio-tzgg",
    "sourceName": "生命科学学院·通知公告",
    "count": 3
+  },
+  {
+   "sourceId": "chinese-bxgg",
+   "sourceName": "中国语言文学系·本系公告",
+   "count": 1
   }
  ],
  "units": [
@@ -33,6 +43,22 @@
     "生命科学学院·通知公告"
    ],
    "count": 3
+  },
+  {
+   "id": "数学科学学院",
+   "name": "数学科学学院",
+   "sources": [
+    "数学科学学院·重要公告"
+   ],
+   "count": 3
+  },
+  {
+   "id": "中国语言文学系",
+   "name": "中国语言文学系",
+   "sources": [
+    "中国语言文学系·本系公告"
+   ],
+   "count": 1
   }
  ],
  "sourceCatalog": [
@@ -46,7 +72,7 @@
  "sourceChecks": {
   "jwc-tzgg": {
    "name": "教务·通知公告",
-   "checkedAt": "2026-12-13T17:00:09.336Z",
+   "checkedAt": "2026-12-13T17:26:27.916Z",
    "lastSuccessAt": "2026-12-13T16:28:37.356Z",
    "outcome": "network",
    "status": null,
@@ -54,7 +80,7 @@
   },
   "eecs-tzgg": {
    "name": "信息科学技术学院·通知公告",
-   "checkedAt": "2026-12-13T17:00:08.506Z",
+   "checkedAt": "2026-12-13T17:26:27.060Z",
    "lastSuccessAt": null,
    "outcome": "network",
    "status": null,
@@ -62,15 +88,15 @@
   },
   "math-zygg": {
    "name": "数学科学学院·重要公告",
-   "checkedAt": "2026-12-13T17:00:08.506Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-13T17:26:27.060Z",
+   "lastSuccessAt": "2026-12-13T17:26:27.060Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 20
   },
   "phy-tzgg": {
    "name": "物理学院·通知公告",
-   "checkedAt": "2026-12-13T17:00:08.506Z",
+   "checkedAt": "2026-12-13T17:26:27.060Z",
    "lastSuccessAt": null,
    "outcome": "network",
    "status": null,
@@ -78,23 +104,23 @@
   },
   "bio-tzgg": {
    "name": "生命科学学院·通知公告",
-   "checkedAt": "2026-12-13T17:00:08.506Z",
-   "lastSuccessAt": "2026-12-13T17:00:08.506Z",
+   "checkedAt": "2026-12-13T17:26:27.060Z",
+   "lastSuccessAt": "2026-12-13T17:26:27.060Z",
    "outcome": "ok",
    "status": 200,
    "items": 20
   },
   "chinese-bxgg": {
    "name": "中国语言文学系·本系公告",
-   "checkedAt": "2026-12-13T17:00:08.506Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-13T17:26:27.060Z",
+   "lastSuccessAt": "2026-12-13T17:26:27.060Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 10
   },
   "econ-tzgg": {
    "name": "经济学院·通知公告",
-   "checkedAt": "2026-12-13T17:00:08.506Z",
+   "checkedAt": "2026-12-13T17:26:27.060Z",
    "lastSuccessAt": null,
    "outcome": "network",
    "status": null,
@@ -240,6 +266,22 @@
    "unit": "教务"
   },
   {
+   "id": "772735806334add4",
+   "sourceId": "math-zygg",
+   "sourceName": "数学科学学院·重要公告",
+   "school": "pku",
+   "title": "北京大学数学学院关于接收2027年推荐免试研究生的报名说明",
+   "url": "https://math.pku.edu.cn/zygg/1081math172744.htm",
+   "date": "2026-09-01",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2026-09-08",
+   "tier": "digest",
+   "firstSeenAt": "2026-12-13T17:26:27.068Z",
+   "unit": "数学科学学院"
+  },
+  {
    "id": "caf546085af7a793",
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
@@ -299,6 +341,53 @@
    "tier": "digest",
    "firstSeenAt": "2026-12-13T16:28:35.156Z",
    "unit": "生命科学学院"
+  },
+  {
+   "id": "f94ca93ed006b70f",
+   "sourceId": "math-zygg",
+   "sourceName": "数学科学学院·重要公告",
+   "school": "pku",
+   "title": "2026年北京大学数学学科交流营报名通知",
+   "url": "https://math.pku.edu.cn/zygg/1081math172131.htm",
+   "date": "2026-04-16",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2026-04-16",
+   "tier": "digest",
+   "firstSeenAt": "2026-12-13T17:26:27.068Z",
+   "unit": "数学科学学院"
+  },
+  {
+   "id": "687c7a3afb3c04d8",
+   "sourceId": "math-zygg",
+   "sourceName": "数学科学学院·重要公告",
+   "school": "pku",
+   "title": "北京大学数学学院关于接收2026年推荐免试研究生的报名说明",
+   "url": "https://math.pku.edu.cn/zygg/1081math169641.htm",
+   "date": "2025-09-01",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2025-09-10",
+   "tier": "digest",
+   "firstSeenAt": "2026-12-13T17:26:27.068Z",
+   "unit": "数学科学学院"
+  },
+  {
+   "id": "ec838d483a2e3752",
+   "sourceId": "chinese-bxgg",
+   "sourceName": "中国语言文学系·本系公告",
+   "school": "pku",
+   "title": "2026年秋季学期中文系博士学位论文答辩信息",
+   "url": "https://chinese.pku.edu.cn/jyjx/yjspy/596f13f490164abe989d41d633ad586f.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-13T17:26:27.068Z",
+   "unit": "中国语言文学系"
   }
  ]
 }

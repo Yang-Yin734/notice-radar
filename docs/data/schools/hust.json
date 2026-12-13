@@ -3,8 +3,8 @@
  "name": "华中科技大学",
  "province": "湖北省",
  "city": "武汉市",
- "generatedAt": "2026-12-13T17:02:52.353Z",
- "total": 76,
+ "generatedAt": "2026-12-13T17:29:37.237Z",
+ "total": 82,
  "bySource": [
   {
    "sourceId": "life-bkjy-tzgg",
@@ -15,6 +15,11 @@
    "sourceId": "ugs-tzgg",
    "sourceName": "本科生院·通知公告",
    "count": 29
+  },
+  {
+   "sourceId": "aia-tzgg",
+   "sourceName": "人工智能与自动化学院·通知公告",
+   "count": 6
   },
   {
    "sourceId": "cs-bks-tzgg",
@@ -85,6 +90,14 @@
     "计算机科学与技术学院·本科生通知公告"
    ],
    "count": 7
+  },
+  {
+   "id": "人工智能与自动化学院",
+   "name": "人工智能与自动化学院",
+   "sources": [
+    "人工智能与自动化学院·通知公告"
+   ],
+   "count": 6
   }
  ],
  "sourceCatalog": [
@@ -98,56 +111,56 @@
  "sourceChecks": {
   "ugs-tzgg": {
    "name": "本科生院·通知公告",
-   "checkedAt": "2026-12-13T16:58:42.492Z",
-   "lastSuccessAt": "2026-12-12T18:55:24.923Z",
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-13T17:25:08.642Z",
+   "lastSuccessAt": "2026-12-13T17:25:08.642Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 20
   },
   "cs-bks-tzgg": {
    "name": "计算机科学与技术学院·本科生通知公告",
-   "checkedAt": "2026-12-13T16:58:40.774Z",
-   "lastSuccessAt": "2026-12-13T16:58:40.774Z",
+   "checkedAt": "2026-12-13T17:25:07.316Z",
+   "lastSuccessAt": "2026-12-13T17:25:07.316Z",
    "outcome": "ok",
    "status": 200,
    "items": 11
   },
   "eic-bkjy-tzgg": {
    "name": "电子信息与通信学院·本科教育通知公告",
-   "checkedAt": "2026-12-13T16:58:40.774Z",
-   "lastSuccessAt": "2026-12-13T16:58:40.774Z",
+   "checkedAt": "2026-12-13T17:25:07.316Z",
+   "lastSuccessAt": "2026-12-13T17:25:07.316Z",
    "outcome": "ok",
    "status": 200,
    "items": 10
   },
   "aia-tzgg": {
    "name": "人工智能与自动化学院·通知公告",
-   "checkedAt": "2026-12-13T16:58:40.774Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-13T17:25:07.316Z",
+   "lastSuccessAt": "2026-12-13T17:25:07.316Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 10
   },
   "chem-bks-tzgg": {
    "name": "化学与化工学院·本科生通知公告",
-   "checkedAt": "2026-12-13T16:58:40.774Z",
-   "lastSuccessAt": "2026-12-13T16:58:40.774Z",
+   "checkedAt": "2026-12-13T17:25:07.316Z",
+   "lastSuccessAt": "2026-12-13T17:25:07.316Z",
    "outcome": "ok",
    "status": 200,
    "items": 15
   },
   "life-bkjy-tzgg": {
    "name": "生命科学与技术学院·本科教育通知公告",
-   "checkedAt": "2026-12-13T16:58:40.774Z",
-   "lastSuccessAt": "2026-12-13T16:58:40.774Z",
+   "checkedAt": "2026-12-13T17:25:07.316Z",
+   "lastSuccessAt": "2026-12-13T17:25:07.316Z",
    "outcome": "ok",
    "status": 200,
    "items": 12
   },
   "maths-bks-tzgg": {
    "name": "数学与统计学院·本科生通知公告",
-   "checkedAt": "2026-12-13T16:58:40.774Z",
-   "lastSuccessAt": "2026-12-13T16:58:40.774Z",
+   "checkedAt": "2026-12-13T17:25:07.316Z",
+   "lastSuccessAt": "2026-12-13T17:25:07.316Z",
    "outcome": "ok",
    "status": 200,
    "items": 15
@@ -185,6 +198,21 @@
    "unit": "本科生院"
   },
   {
+   "id": "4df6198a900ad7d5",
+   "sourceId": "aia-tzgg",
+   "sourceName": "人工智能与自动化学院·通知公告",
+   "school": "hust",
+   "title": "关于开展2026年第二批研究生社会奖学金评选工作的通知",
+   "url": "https://aia.hust.edu.cn/info/1178/11760.htm",
+   "date": "2026-12-04",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-13T17:25:07.325Z",
+   "unit": "人工智能与自动化学院"
+  },
+  {
    "id": "88dac612ce08d9cb",
    "sourceId": "cs-bks-tzgg",
    "sourceName": "计算机科学与技术学院·本科生通知公告",
@@ -213,6 +241,36 @@
    "tier": "digest",
    "firstSeenAt": "2026-12-13T16:58:40.781Z",
    "unit": "化学与化工学院"
+  },
+  {
+   "id": "6567744f56e3a434",
+   "sourceId": "aia-tzgg",
+   "sourceName": "人工智能与自动化学院·通知公告",
+   "school": "hust",
+   "title": "《模式识别与概率机器学习》主校区课程考试安排",
+   "url": "https://aia.hust.edu.cn/info/1177/11735.htm",
+   "date": "2026-11-27",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-13T17:25:07.325Z",
+   "unit": "人工智能与自动化学院"
+  },
+  {
+   "id": "8b7c1b7b06d0282b",
+   "sourceId": "aia-tzgg",
+   "sourceName": "人工智能与自动化学院·通知公告",
+   "school": "hust",
+   "title": "《模式识别技术》（军山校区）课程考试安排",
+   "url": "https://aia.hust.edu.cn/info/1177/11734.htm",
+   "date": "2026-11-27",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-13T17:25:07.325Z",
+   "unit": "人工智能与自动化学院"
   },
   {
    "id": "baabae4c980cf6e9",
@@ -291,6 +349,21 @@
    "unit": "本科生院"
   },
   {
+   "id": "123d63749c8b008a",
+   "sourceId": "aia-tzgg",
+   "sourceName": "人工智能与自动化学院·通知公告",
+   "school": "hust",
+   "title": "关于开展2026年研究生社会奖学金评选工作的通知",
+   "url": "https://aia.hust.edu.cn/info/1178/11708.htm",
+   "date": "2026-11-19",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-13T17:25:07.325Z",
+   "unit": "人工智能与自动化学院"
+  },
+  {
    "id": "1113a940dff6ca85",
    "sourceId": "ugs-tzgg",
    "sourceName": "本科生院·通知公告",
@@ -334,6 +407,21 @@
    "tier": "digest",
    "firstSeenAt": "2026-11-05T13:08:19.830Z",
    "unit": "本科生院"
+  },
+  {
+   "id": "cf8eeaa459aea427",
+   "sourceId": "aia-tzgg",
+   "sourceName": "人工智能与自动化学院·通知公告",
+   "school": "hust",
+   "title": "关于人工智能与自动化学院2026年11月拟定陈宇扬等81名学生为发展对象的公示",
+   "url": "https://aia.hust.edu.cn/info/1175/11741.htm",
+   "date": "2026-11-03",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-13T17:25:07.325Z",
+   "unit": "人工智能与自动化学院"
   },
   {
    "id": "6319d2183ce950d4",
@@ -380,6 +468,21 @@
    "alsoIn": [],
    "firstSeenAt": "2026-10-31T05:39:27.133Z",
    "unit": "本科生院"
+  },
+  {
+   "id": "5b7108dd4802aa28",
+   "sourceId": "aia-tzgg",
+   "sourceName": "人工智能与自动化学院·通知公告",
+   "school": "hust",
+   "title": "人工智能与自动化学院关于做好2027届本科生毕业设计工作的通知",
+   "url": "https://aia.hust.edu.cn/info/1176/11651.htm",
+   "date": "2026-10-29",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-13T17:25:07.325Z",
+   "unit": "人工智能与自动化学院"
   },
   {
    "id": "a946685cac1daaa2",

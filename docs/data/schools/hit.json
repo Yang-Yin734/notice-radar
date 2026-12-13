@@ -3,9 +3,14 @@
  "name": "哈尔滨工业大学",
  "province": "黑龙江省",
  "city": "哈尔滨市",
- "generatedAt": "2026-12-13T17:02:52.353Z",
- "total": 12,
+ "generatedAt": "2026-12-13T17:29:37.237Z",
+ "total": 19,
  "bySource": [
+  {
+   "sourceId": "physics-tzgg",
+   "sourceName": "物理学院·通知公告",
+   "count": 7
+  },
   {
    "sourceId": "jwc-tzgg",
    "sourceName": "教务处·通知公告",
@@ -20,6 +25,14 @@
     "教务处·通知公告"
    ],
    "count": 12
+  },
+  {
+   "id": "物理学院",
+   "name": "物理学院",
+   "sources": [
+    "物理学院·通知公告"
+   ],
+   "count": 7
   }
  ],
  "sourceCatalog": [
@@ -33,7 +46,7 @@
  "sourceChecks": {
   "jwc-tzgg": {
    "name": "教务处·通知公告",
-   "checkedAt": "2026-12-13T16:58:13.054Z",
+   "checkedAt": "2026-12-13T17:24:14.935Z",
    "lastSuccessAt": "2026-12-13T07:36:07.521Z",
    "outcome": "network",
    "status": null,
@@ -41,7 +54,7 @@
   },
   "cs-tzgg": {
    "name": "计算学部·通知公告",
-   "checkedAt": "2026-12-13T16:58:12.222Z",
+   "checkedAt": "2026-12-13T17:24:13.761Z",
    "lastSuccessAt": null,
    "outcome": "network",
    "status": null,
@@ -49,7 +62,7 @@
   },
   "seie-xygg": {
    "name": "电子与信息工程学院·学院公告",
-   "checkedAt": "2026-12-13T16:58:12.222Z",
+   "checkedAt": "2026-12-13T17:24:13.761Z",
    "lastSuccessAt": null,
    "outcome": "network",
    "status": null,
@@ -57,7 +70,7 @@
   },
   "sme-tzgg": {
    "name": "机电工程学院·通知公告",
-   "checkedAt": "2026-12-13T16:58:12.222Z",
+   "checkedAt": "2026-12-13T17:24:13.761Z",
    "lastSuccessAt": null,
    "outcome": "network",
    "status": null,
@@ -65,7 +78,7 @@
   },
   "math-tzgg": {
    "name": "数学学院·通知公告",
-   "checkedAt": "2026-12-13T16:58:12.222Z",
+   "checkedAt": "2026-12-13T17:24:13.761Z",
    "lastSuccessAt": null,
    "outcome": "network",
    "status": null,
@@ -73,15 +86,15 @@
   },
   "physics-tzgg": {
    "name": "物理学院·通知公告",
-   "checkedAt": "2026-12-13T16:58:12.222Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-13T17:24:13.761Z",
+   "lastSuccessAt": "2026-12-13T17:24:13.761Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 14
   },
   "chemeng-tzgg": {
    "name": "化工与化学学院·通知公告",
-   "checkedAt": "2026-12-13T16:58:12.222Z",
+   "checkedAt": "2026-12-13T17:24:13.761Z",
    "lastSuccessAt": null,
    "outcome": "network",
    "status": null,
@@ -89,6 +102,21 @@
   }
  },
  "items": [
+  {
+   "id": "a6d87378fc833865",
+   "sourceId": "physics-tzgg",
+   "sourceName": "物理学院·通知公告",
+   "school": "hit",
+   "title": "物理学院2025-2026年度特殊奖学金评选结果公示",
+   "url": "https://physics.hit.edu.cn/2026/1208/c12332a408913/page.htm",
+   "date": "2026-12-08",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-13T17:24:13.770Z",
+   "unit": "物理学院"
+  },
   {
    "id": "579c177f822138fc",
    "sourceId": "jwc-tzgg",
@@ -180,6 +208,21 @@
    "unit": "教务处"
   },
   {
+   "id": "e4d683f8ab2427c3",
+   "sourceId": "physics-tzgg",
+   "sourceName": "物理学院·通知公告",
+   "school": "hit",
+   "title": "物理学院关于2026年度个人公共服务工作量公示通知",
+   "url": "https://physics.hit.edu.cn/2026/1203/c12332a408712/page.htm",
+   "date": "2026-12-03",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-13T17:24:13.770Z",
+   "unit": "物理学院"
+  },
+  {
    "id": "9160ae3bc2a188a2",
    "sourceId": "jwc-tzgg",
    "sourceName": "教务处·通知公告",
@@ -210,6 +253,21 @@
    "unit": "教务处"
   },
   {
+   "id": "d04a40759100d25c",
+   "sourceId": "physics-tzgg",
+   "sourceName": "物理学院·通知公告",
+   "school": "hit",
+   "title": "关于2026年度“小米青年学者”及“TCL青年学者”项目申报材料公示的通知",
+   "url": "https://physics.hit.edu.cn/2026/1127/c12332a408453/page.htm",
+   "date": "2026-11-27",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-13T17:24:13.770Z",
+   "unit": "物理学院"
+  },
+  {
    "id": "2e46917b304355ff",
    "sourceId": "jwc-tzgg",
    "sourceName": "教务处·通知公告",
@@ -223,6 +281,21 @@
    "tier": "urgent",
    "firstSeenAt": "2026-12-13T07:36:07.525Z",
    "unit": "教务处"
+  },
+  {
+   "id": "595aacfe86e08809",
+   "sourceId": "physics-tzgg",
+   "sourceName": "物理学院·通知公告",
+   "school": "hit",
+   "title": "物理学院“优秀学生李昌奖”拟推荐人选公示",
+   "url": "https://physics.hit.edu.cn/2024/1130/c12332a360306/page.htm",
+   "date": "2026-11-16",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-13T17:24:13.770Z",
+   "unit": "物理学院"
   },
   {
    "id": "7facc1dd0daee7d4",
@@ -268,6 +341,51 @@
    "tier": "digest",
    "firstSeenAt": "2026-12-13T07:36:07.525Z",
    "unit": "教务处"
+  },
+  {
+   "id": "6dc60681c1be11d1",
+   "sourceId": "physics-tzgg",
+   "sourceName": "物理学院·通知公告",
+   "school": "hit",
+   "title": "关于公布物理学院2027年秋季博士生招生考核成绩及拟录取名单的通知",
+   "url": "https://physics.hit.edu.cn/2026/1102/c12332a404870/page.htm",
+   "date": "2026-11-02",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-13T17:24:13.770Z",
+   "unit": "物理学院"
+  },
+  {
+   "id": "b8620bdd032c973f",
+   "sourceId": "physics-tzgg",
+   "sourceName": "物理学院·通知公告",
+   "school": "hit",
+   "title": "物理学院2025-2026年度学生工作先进集体和先进个人评选推荐名单公示",
+   "url": "https://physics.hit.edu.cn/2026/1019/c12332a402981/page.htm",
+   "date": "2026-10-19",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-13T17:24:13.770Z",
+   "unit": "物理学院"
+  },
+  {
+   "id": "149a7cdbd9ff8790",
+   "sourceId": "physics-tzgg",
+   "sourceName": "物理学院·通知公告",
+   "school": "hit",
+   "title": "2026年物理学院研究生国家奖学金获奖名单公示",
+   "url": "https://physics.hit.edu.cn/2026/1019/c12332a402975/page.htm",
+   "date": "2026-10-19",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-13T17:24:13.770Z",
+   "unit": "物理学院"
   }
  ]
 }

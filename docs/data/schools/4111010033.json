@@ -3,13 +3,28 @@
  "name": "中国传媒大学",
  "province": "北京市",
  "city": "",
- "generatedAt": "2026-12-13T17:02:52.353Z",
- "total": 13,
+ "generatedAt": "2026-12-13T17:29:37.237Z",
+ "total": 16,
  "bySource": [
   {
    "sourceId": "jwc-tzgg",
    "sourceName": "教务处·通知公告",
    "count": 13
+  },
+  {
+   "sourceId": "tft-ggxx",
+   "sourceName": "戏剧影视学院·公告信息",
+   "count": 1
+  },
+  {
+   "sourceId": "boyin-tzgg",
+   "sourceName": "播音主持艺术学院·通知公告",
+   "count": 1
+  },
+  {
+   "sourceId": "xinwen-tzgg",
+   "sourceName": "新闻学院·通知公告",
+   "count": 1
   }
  ],
  "units": [
@@ -20,6 +35,30 @@
     "教务处·通知公告"
    ],
    "count": 13
+  },
+  {
+   "id": "播音主持艺术学院",
+   "name": "播音主持艺术学院",
+   "sources": [
+    "播音主持艺术学院·通知公告"
+   ],
+   "count": 1
+  },
+  {
+   "id": "戏剧影视学院",
+   "name": "戏剧影视学院",
+   "sources": [
+    "戏剧影视学院·公告信息"
+   ],
+   "count": 1
+  },
+  {
+   "id": "新闻学院",
+   "name": "新闻学院",
+   "sources": [
+    "新闻学院·通知公告"
+   ],
+   "count": 1
   }
  ],
  "sourceCatalog": [
@@ -33,11 +72,59 @@
  "sourceChecks": {
   "jwc-tzgg": {
    "name": "教务处·通知公告",
-   "checkedAt": "2026-12-13T16:55:49.137Z",
+   "checkedAt": "2026-12-13T17:20:17.435Z",
    "lastSuccessAt": "2026-12-13T16:55:49.137Z",
+   "outcome": "network",
+   "status": null,
+   "items": 0
+  },
+  "xinwen-tzgg": {
+   "name": "新闻学院·通知公告",
+   "checkedAt": "2026-12-13T17:20:16.489Z",
+   "lastSuccessAt": "2026-12-13T17:20:16.489Z",
    "outcome": "ok",
    "status": 200,
    "items": 14
+  },
+  "tft-ggxx": {
+   "name": "戏剧影视学院·公告信息",
+   "checkedAt": "2026-12-13T17:20:16.489Z",
+   "lastSuccessAt": "2026-12-13T17:20:16.489Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 2
+  },
+  "ices-tzgg": {
+   "name": "信息与通信工程学院·通知公告",
+   "checkedAt": "2026-12-13T17:20:16.489Z",
+   "lastSuccessAt": "2026-12-13T17:20:16.489Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 14
+  },
+  "sem-tzgg": {
+   "name": "经济与管理学院·通知公告",
+   "checkedAt": "2026-12-13T17:20:16.489Z",
+   "lastSuccessAt": "2026-12-13T17:20:16.489Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 14
+  },
+  "boyin-tzgg": {
+   "name": "播音主持艺术学院·通知公告",
+   "checkedAt": "2026-12-13T17:20:16.489Z",
+   "lastSuccessAt": "2026-12-13T17:20:16.489Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 12
+  },
+  "scim-tzgg": {
+   "name": "文化产业管理学院·通知公告",
+   "checkedAt": "2026-12-13T17:20:16.489Z",
+   "lastSuccessAt": null,
+   "outcome": "network",
+   "status": null,
+   "items": 0
   }
  },
  "items": [
@@ -85,6 +172,36 @@
    "tier": "urgent",
    "firstSeenAt": "2026-11-08T18:59:50.120Z",
    "unit": "教务处"
+  },
+  {
+   "id": "e072e0c52ca7efa3",
+   "sourceId": "tft-ggxx",
+   "sourceName": "戏剧影视学院·公告信息",
+   "school": "4111010033",
+   "title": "戏剧影视学院2027年推免“一般类别项目”推荐遴选结果公示",
+   "url": "https://tft.cuc.edu.cn/2026/0911/c14988a273824/page.htm",
+   "date": "2026-09-11",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-13T17:20:16.496Z",
+   "unit": "戏剧影视学院"
+  },
+  {
+   "id": "245b17f285ccb9e0",
+   "sourceId": "boyin-tzgg",
+   "sourceName": "播音主持艺术学院·通知公告",
+   "school": "4111010033",
+   "title": "播音主持艺术学院2027年推荐优秀应届本科毕业生免试攻读研究生“一般类别项目”结果公示",
+   "url": "https://boyin.cuc.edu.cn/2026/0914/c1266a273889/page.htm",
+   "date": "2026-09-11",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-13T17:20:16.496Z",
+   "unit": "播音主持艺术学院"
   },
   {
    "id": "fc3f58ae11e09a55",
@@ -236,6 +353,21 @@
    "tier": "urgent",
    "firstSeenAt": "2026-11-08T18:59:50.120Z",
    "unit": "教务处"
+  },
+  {
+   "id": "78e11f8edf3b4ed6",
+   "sourceId": "xinwen-tzgg",
+   "sourceName": "新闻学院·通知公告",
+   "school": "4111010033",
+   "title": "中国传媒大学新闻学专业2025年辅修招生简章",
+   "url": "https://mp.weixin.qq.com/s/IQLii40H-pMzBYuudnmO_w",
+   "date": "2025-04-15",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-13T17:20:16.496Z",
+   "unit": "新闻学院"
   }
  ]
 }

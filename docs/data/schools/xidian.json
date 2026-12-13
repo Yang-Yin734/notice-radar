@@ -3,13 +3,33 @@
  "name": "西安电子科技大学",
  "province": "陕西省",
  "city": "西安市",
- "generatedAt": "2026-12-13T17:02:52.353Z",
- "total": 14,
+ "generatedAt": "2026-12-13T17:29:37.237Z",
+ "total": 36,
  "bySource": [
+  {
+   "sourceId": "phy-tzgg",
+   "sourceName": "物理学院·通知公告",
+   "count": 10
+  },
   {
    "sourceId": "jwc-tzgg",
    "sourceName": "教务处·通知公告",
    "count": 14
+  },
+  {
+   "sourceId": "math-tzgg",
+   "sourceName": "数学与统计学院·通知公告",
+   "count": 3
+  },
+  {
+   "sourceId": "see-tzgg",
+   "sourceName": "电子工程学院·通知公告",
+   "count": 4
+  },
+  {
+   "sourceId": "ce-jxtz",
+   "sourceName": "网络与信息安全学院·教学通知",
+   "count": 5
   }
  ],
  "units": [
@@ -20,6 +40,38 @@
     "教务处·通知公告"
    ],
    "count": 14
+  },
+  {
+   "id": "物理学院",
+   "name": "物理学院",
+   "sources": [
+    "物理学院·通知公告"
+   ],
+   "count": 10
+  },
+  {
+   "id": "网络与信息安全学院",
+   "name": "网络与信息安全学院",
+   "sources": [
+    "网络与信息安全学院·教学通知"
+   ],
+   "count": 5
+  },
+  {
+   "id": "电子工程学院",
+   "name": "电子工程学院",
+   "sources": [
+    "电子工程学院·通知公告"
+   ],
+   "count": 4
+  },
+  {
+   "id": "数学与统计学院",
+   "name": "数学与统计学院",
+   "sources": [
+    "数学与统计学院·通知公告"
+   ],
+   "count": 3
   }
  ],
  "sourceCatalog": [
@@ -33,14 +85,122 @@
  "sourceChecks": {
   "jwc-tzgg": {
    "name": "教务处·通知公告",
-   "checkedAt": "2026-12-13T17:02:06.526Z",
+   "checkedAt": "2026-12-13T17:28:29.957Z",
    "lastSuccessAt": "2026-12-13T17:02:06.526Z",
+   "outcome": "network",
+   "status": null,
+   "items": 0
+  },
+  "cs-jxtz": {
+   "name": "计算机科学与技术学院·教学通知",
+   "checkedAt": "2026-12-13T17:28:29.157Z",
+   "lastSuccessAt": null,
+   "outcome": "network",
+   "status": null,
+   "items": 0
+  },
+  "ste-bkjy": {
+   "name": "通信工程学院·本科教育通知",
+   "checkedAt": "2026-12-13T17:28:29.157Z",
+   "lastSuccessAt": null,
+   "outcome": "network",
+   "status": null,
+   "items": 0
+  },
+  "see-tzgg": {
+   "name": "电子工程学院·通知公告",
+   "checkedAt": "2026-12-13T17:28:29.157Z",
+   "lastSuccessAt": "2026-12-13T17:28:29.157Z",
    "outcome": "ok",
    "status": 200,
-   "items": 13
+   "items": 15
+  },
+  "math-tzgg": {
+   "name": "数学与统计学院·通知公告",
+   "checkedAt": "2026-12-13T17:28:29.157Z",
+   "lastSuccessAt": "2026-12-13T17:28:29.157Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 10
+  },
+  "phy-tzgg": {
+   "name": "物理学院·通知公告",
+   "checkedAt": "2026-12-13T17:28:29.157Z",
+   "lastSuccessAt": "2026-12-13T17:28:29.157Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 10
+  },
+  "ce-jxtz": {
+   "name": "网络与信息安全学院·教学通知",
+   "checkedAt": "2026-12-13T17:28:29.157Z",
+   "lastSuccessAt": "2026-12-13T17:28:29.157Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 8
   }
  },
  "items": [
+  {
+   "id": "ff7cc554e7346520",
+   "sourceId": "phy-tzgg",
+   "sourceName": "物理学院·通知公告",
+   "school": "xidian",
+   "title": "科研协作项目公示信息20261211-2",
+   "url": "https://phy.xidian.edu.cn/info/1012/12873.htm",
+   "date": "2026-12-11",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-13T17:28:29.167Z",
+   "unit": "物理学院"
+  },
+  {
+   "id": "a6cb6d8d03b8afef",
+   "sourceId": "phy-tzgg",
+   "sourceName": "物理学院·通知公告",
+   "school": "xidian",
+   "title": "科研协作项目公示信息20261211-1",
+   "url": "https://phy.xidian.edu.cn/info/1012/12863.htm",
+   "date": "2026-12-11",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-13T17:28:29.167Z",
+   "unit": "物理学院"
+  },
+  {
+   "id": "38bab9ffcd8a4254",
+   "sourceId": "phy-tzgg",
+   "sourceName": "物理学院·通知公告",
+   "school": "xidian",
+   "title": "科研协作项目公示信息20261208-1",
+   "url": "https://phy.xidian.edu.cn/info/1012/12853.htm",
+   "date": "2026-12-08",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-13T17:28:29.167Z",
+   "unit": "物理学院"
+  },
+  {
+   "id": "d31b67dc262f5947",
+   "sourceId": "phy-tzgg",
+   "sourceName": "物理学院·通知公告",
+   "school": "xidian",
+   "title": "科研协作项目公示信息20261207-1",
+   "url": "https://phy.xidian.edu.cn/info/1012/12833.htm",
+   "date": "2026-12-07",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-13T17:28:29.167Z",
+   "unit": "物理学院"
+  },
   {
    "id": "f0170fe7235c616d",
    "sourceId": "jwc-tzgg",
@@ -57,6 +217,112 @@
    "unit": "教务处"
   },
   {
+   "id": "552322efda609439",
+   "sourceId": "math-tzgg",
+   "sourceName": "数学与统计学院·通知公告",
+   "school": "xidian",
+   "title": "数学与统计学院2027年第一批博士研究生招生报名通知",
+   "url": "https://math.xidian.edu.cn/info/1020/24272.htm",
+   "date": "2026-12-04",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2026-12-25",
+   "tier": "digest",
+   "firstSeenAt": "2026-12-13T17:28:29.167Z",
+   "unit": "数学与统计学院"
+  },
+  {
+   "id": "c2d906ef31e039aa",
+   "sourceId": "math-tzgg",
+   "sourceName": "数学与统计学院·通知公告",
+   "school": "xidian",
+   "title": "西安电子科技大学数学与统计学院博士研究生招生考试申请考核实施方案(2026版)",
+   "url": "https://math.xidian.edu.cn/info/1020/24262.htm",
+   "date": "2026-12-04",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-13T17:28:29.167Z",
+   "unit": "数学与统计学院"
+  },
+  {
+   "id": "3c71becb96f41672",
+   "sourceId": "phy-tzgg",
+   "sourceName": "物理学院·通知公告",
+   "school": "xidian",
+   "title": "物理学院关于2026年“筑梦奖学金”拟推荐候选人公示",
+   "url": "https://phy.xidian.edu.cn/info/1012/12803.htm",
+   "date": "2026-12-04",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-13T17:28:29.167Z",
+   "unit": "物理学院"
+  },
+  {
+   "id": "ff4064925b52748e",
+   "sourceId": "phy-tzgg",
+   "sourceName": "物理学院·通知公告",
+   "school": "xidian",
+   "title": "科研协作项目公示信息20261201-1",
+   "url": "https://phy.xidian.edu.cn/info/1012/12783.htm",
+   "date": "2026-12-01",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-13T17:28:29.167Z",
+   "unit": "物理学院"
+  },
+  {
+   "id": "5bd6bbfb60a75432",
+   "sourceId": "phy-tzgg",
+   "sourceName": "物理学院·通知公告",
+   "school": "xidian",
+   "title": "科研协作项目公示信息20261130-1",
+   "url": "https://phy.xidian.edu.cn/info/1012/12763.htm",
+   "date": "2026-11-30",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-13T17:28:29.167Z",
+   "unit": "物理学院"
+  },
+  {
+   "id": "5ec6e904e3a18983",
+   "sourceId": "phy-tzgg",
+   "sourceName": "物理学院·通知公告",
+   "school": "xidian",
+   "title": "科研协作项目公示信息20261127-2",
+   "url": "https://phy.xidian.edu.cn/info/1012/12703.htm",
+   "date": "2026-11-27",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-13T17:28:29.167Z",
+   "unit": "物理学院"
+  },
+  {
+   "id": "f63a6c2573715b24",
+   "sourceId": "phy-tzgg",
+   "sourceName": "物理学院·通知公告",
+   "school": "xidian",
+   "title": "科研协作项目公示信息20261127-1",
+   "url": "https://phy.xidian.edu.cn/info/1012/12693.htm",
+   "date": "2026-11-27",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-13T17:28:29.167Z",
+   "unit": "物理学院"
+  },
+  {
    "id": "5156be985a280ea4",
    "sourceId": "jwc-tzgg",
    "sourceName": "教务处·通知公告",
@@ -70,6 +336,21 @@
    "tier": "urgent",
    "firstSeenAt": "2026-11-27T19:39:44.874Z",
    "unit": "教务处"
+  },
+  {
+   "id": "91c5145c9fc69fec",
+   "sourceId": "phy-tzgg",
+   "sourceName": "物理学院·通知公告",
+   "school": "xidian",
+   "title": "科研项目经费使用情况公示信息20261126-1",
+   "url": "https://phy.xidian.edu.cn/info/1012/12683.htm",
+   "date": "2026-11-26",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-13T17:28:29.167Z",
+   "unit": "物理学院"
   },
   {
    "id": "2375c6615a8a1ae9",
@@ -100,6 +381,23 @@
    "tier": "urgent",
    "firstSeenAt": "2026-11-16T21:15:35.870Z",
    "unit": "教务处"
+  },
+  {
+   "id": "545c9499297c8991",
+   "sourceId": "see-tzgg",
+   "sourceName": "电子工程学院·通知公告",
+   "school": "xidian",
+   "title": "关于2027届（2023级）本科毕业设计整体安排的通知",
+   "url": "https://see.xidian.edu.cn/info/1052/122871.htm",
+   "date": "2026-11-04",
+   "tag": null,
+   "category": null,
+   "alsoIn": [
+    "网络与信息安全学院·教学通知"
+   ],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-13T17:28:29.167Z",
+   "unit": "电子工程学院"
   },
   {
    "id": "2cde1cec9e91ce57",
@@ -168,6 +466,21 @@
    "unit": "教务处"
   },
   {
+   "id": "068c5015cb693efe",
+   "sourceId": "see-tzgg",
+   "sourceName": "电子工程学院·通知公告",
+   "school": "xidian",
+   "title": "关于2026年秋季学期青年教师助教报名工作的通知",
+   "url": "https://see.xidian.edu.cn/info/1052/104981.htm",
+   "date": "2026-09-16",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-13T17:28:29.167Z",
+   "unit": "电子工程学院"
+  },
+  {
    "id": "690e6d08e41e684f",
    "sourceId": "jwc-tzgg",
    "sourceName": "教务处·通知公告",
@@ -222,6 +535,21 @@
    "unit": "教务处"
   },
   {
+   "id": "52efa4431612a3fb",
+   "sourceId": "ce-jxtz",
+   "sourceName": "网络与信息安全学院·教学通知",
+   "school": "xidian",
+   "title": "网络安全与密码学部关于2026年“推免研究生”报名工作的通知",
+   "url": "https://ce.xidian.edu.cn/2021html/wznry.jsp?urltype=news.NewsContentUrl&wbtreeid=1452&wbnewsid=17513",
+   "date": "2026-09-02",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-13T17:28:29.167Z",
+   "unit": "网络与信息安全学院"
+  },
+  {
    "id": "04f36dd0e0e6cff5",
    "sourceId": "jwc-tzgg",
    "sourceName": "教务处·通知公告",
@@ -234,6 +562,112 @@
    "firstSeenAt": "2026-10-03T16:50:43.598Z",
    "deadline": "2026-09-04",
    "unit": "教务处"
+  },
+  {
+   "id": "73adf4432cae3762",
+   "sourceId": "ce-jxtz",
+   "sourceName": "网络与信息安全学院·教学通知",
+   "school": "xidian",
+   "title": "关于公布2023级本科生推免学业成绩排名的通知",
+   "url": "https://ce.xidian.edu.cn/2021html/wznry.jsp?urltype=news.NewsContentUrl&wbtreeid=1452&wbnewsid=17223",
+   "date": "2026-07-22",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-13T17:28:29.167Z",
+   "unit": "网络与信息安全学院"
+  },
+  {
+   "id": "5ae656027576575d",
+   "sourceId": "see-tzgg",
+   "sourceName": "电子工程学院·通知公告",
+   "school": "xidian",
+   "title": "关于2025-2026学年春季学期、2026-2027学年秋季学期本科课程教材选用情况的公示",
+   "url": "https://see.xidian.edu.cn/info/1052/104111.htm",
+   "date": "2026-07-20",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-13T17:28:29.167Z",
+   "unit": "电子工程学院"
+  },
+  {
+   "id": "236862984411518b",
+   "sourceId": "math-tzgg",
+   "sourceName": "数学与统计学院·通知公告",
+   "school": "xidian",
+   "title": "数学与统计学院2027年推免生预报名工作安排",
+   "url": "https://math.xidian.edu.cn/info/1020/23532.htm",
+   "date": "2026-07-17",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2026-09-15",
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-13T17:28:29.167Z",
+   "unit": "数学与统计学院"
+  },
+  {
+   "id": "0a2ad50461fbc1bc",
+   "sourceId": "ce-jxtz",
+   "sourceName": "网络与信息安全学院·教学通知",
+   "school": "xidian",
+   "title": "网络安全与密码学部2024级本科生转专业工作实施方案",
+   "url": "https://ce.xidian.edu.cn/2021html/wznry.jsp?urltype=news.NewsContentUrl&wbtreeid=1452&wbnewsid=16963",
+   "date": "2026-07-04",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-13T17:28:29.167Z",
+   "unit": "网络与信息安全学院"
+  },
+  {
+   "id": "baf4945f9de6919c",
+   "sourceId": "ce-jxtz",
+   "sourceName": "网络与信息安全学院·教学通知",
+   "school": "xidian",
+   "title": "2024级转专业学业成绩排名",
+   "url": "https://ce.xidian.edu.cn/2021html/wznry.jsp?urltype=news.NewsContentUrl&wbtreeid=1452&wbnewsid=16953",
+   "date": "2026-07-04",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-13T17:28:29.167Z",
+   "unit": "网络与信息安全学院"
+  },
+  {
+   "id": "5e722c4e66c39b4d",
+   "sourceId": "see-tzgg",
+   "sourceName": "电子工程学院·通知公告",
+   "school": "xidian",
+   "title": "电子工程学院2026年研究生指导教师资格认定评审通过名单公示",
+   "url": "https://see.xidian.edu.cn/info/1052/103891.htm",
+   "date": "2026-06-08",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-13T17:28:29.167Z",
+   "unit": "电子工程学院"
+  },
+  {
+   "id": "eb0c3168f7431c3f",
+   "sourceId": "ce-jxtz",
+   "sourceName": "网络与信息安全学院·教学通知",
+   "school": "xidian",
+   "title": "网络安全与密码学部关于2026届本科毕业设计（论文）答辩安排的通知",
+   "url": "https://ce.xidian.edu.cn/info/1452/16673.htm",
+   "date": "2026-05-19",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-13T17:28:29.167Z",
+   "unit": "网络与信息安全学院"
   }
  ]
 }
