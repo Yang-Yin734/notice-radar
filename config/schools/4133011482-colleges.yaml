@@ -1,0 +1,86 @@
+# 浙江财经大学学院级通知源
+#
+# 2026-12-14 广州节点直抓探站：以下 6 个源doctor ✓ 全部正常（马克思主义学院19条/score107、会计学院20条/score105、外国语学院18条/score101、法学院15条/score100、数据科学学院15条/score100、盈阳金融科技学院10条/score95）。
+# 学院源只采集不推送（collectOnly）。
+
+school: "4133011482"
+name: 浙江财经大学
+
+sources:
+  - id: marxism-tzgg
+    name: 马克思主义学院·通知公告
+    url: https://marx.zufe.edu.cn/index/tzgg.htm
+    adapter: html-list
+    collectOnly: true
+    selectors:
+      item: '.list li'
+      title: 'a@title'
+      link: 'a@href'
+      date: 'i'
+    include: [选课, 退课, 补选, 重修, 缓考, 补考, 考试, 四六级, 成绩, 学籍, 毕业, 学位, 推免, 保研, 奖学金, 助学金, 报名, 公示, 名单, 转专业, 竞赛, 大创, 培养方案]
+    exclude: [招聘, 招标, 采购, 中标, 成交, 校友, 捐赠]
+
+  - id: accounting-tzgg
+    name: 会计学院·通知公告
+    url: https://zjacc.zufe.edu.cn/xsgz/xstz1.htm
+    adapter: html-list
+    collectOnly: true
+    selectors:
+      item: 'ul li'
+      title: 'a@title'
+      link: 'a@href'
+      date: 'span'
+    include: [选课, 退课, 补选, 重修, 缓考, 补考, 考试, 四六级, 成绩, 学籍, 毕业, 学位, 推免, 保研, 奖学金, 助学金, 报名, 公示, 名单, 转专业, 竞赛, 大创, 培养方案]
+    exclude: [招聘, 招标, 采购, 中标, 成交, 校友, 捐赠]
+
+  - id: foreign-tzgg
+    name: 外国语学院·通知公告
+    url: https://wgy.zufe.edu.cn/index/tz/jzg.htm
+    adapter: html-list
+    collectOnly: true
+    selectors:
+      item: 'ul li'
+      title: 'a@title'
+      link: 'a@href'
+      date: 'span'
+    include: [选课, 退课, 补选, 重修, 缓考, 补考, 考试, 四六级, 成绩, 学籍, 毕业, 学位, 推免, 保研, 奖学金, 助学金, 报名, 公示, 名单, 转专业, 竞赛, 大创, 培养方案]
+    exclude: [招聘, 招标, 采购, 中标, 成交, 校友, 捐赠]
+
+  - id: law-tzgg
+    name: 法学院·通知公告
+    url: https://law.zufe.edu.cn/xwtz/jstz1.htm
+    adapter: html-list
+    collectOnly: true
+    selectors:
+      item: 'ul li'
+      title: 'a@title'
+      link: 'a@href'
+      date: 'span'
+    include: [选课, 退课, 补选, 重修, 缓考, 补考, 考试, 四六级, 成绩, 学籍, 毕业, 学位, 推免, 保研, 奖学金, 助学金, 报名, 公示, 名单, 转专业, 竞赛, 大创, 培养方案]
+    exclude: [招聘, 招标, 采购, 中标, 成交, 校友, 捐赠]
+
+  - id: data-tzgg
+    name: 数据科学学院·通知公告
+    url: https://ds.zufe.edu.cn/xydt1/xytz.htm
+    adapter: html-list
+    collectOnly: true
+    selectors:
+      item: 'ul li'
+      title: 'a@title'
+      link: 'a@href'
+      date: 'span'
+    include: [选课, 退课, 补选, 重修, 缓考, 补考, 考试, 四六级, 成绩, 学籍, 毕业, 学位, 推免, 保研, 奖学金, 助学金, 报名, 公示, 名单, 转专业, 竞赛, 大创, 培养方案]
+    exclude: [招聘, 招标, 采购, 中标, 成交, 校友, 捐赠]
+
+  - id: finance-tzgg
+    name: 盈阳金融科技学院·通知公告
+    url: https://yyxy.zufe.edu.cn/tzgglink/xwgg.htm
+    adapter: html-list
+    collectOnly: true
+    selectors:
+      item: '.list li'
+      title: 'a'
+      link: 'a@href'
+      date: 'span'
+    include: [选课, 退课, 补选, 重修, 缓考, 补考, 考试, 四六级, 成绩, 学籍, 毕业, 学位, 推免, 保研, 奖学金, 助学金, 报名, 公示, 名单, 转专业, 竞赛, 大创, 培养方案]
+    exclude: [招聘, 招标, 采购, 中标, 成交, 校友, 捐赠]

@@ -1,0 +1,72 @@
+# 广东海洋大学学院级通知源
+#
+# 2026-12-14 广州节点直抓探站：以下 5 个源doctor ✓ 全部正常（电子与信息工程学院25条/score109、文学与新闻传播学院15条/score105、经济学院27条/score92、材料科学与工程学院10条/score90、外国语学院10条/score37）。
+# 学院源只采集不推送（collectOnly）。
+
+school: "4144010566"
+name: 广东海洋大学
+
+sources:
+  - id: ee-tzgg
+    name: 电子与信息工程学院·通知公告
+    url: https://dxxy.gdou.edu.cn/tzgg.htm
+    adapter: html-list
+    collectOnly: true
+    selectors:
+      item: '.list li'
+      title: 'a@title'
+      link: 'a@href'
+      date: 'span'
+    include: [选课, 退课, 补选, 重修, 缓考, 补考, 考试, 四六级, 成绩, 学籍, 毕业, 学位, 推免, 保研, 奖学金, 助学金, 报名, 公示, 名单, 转专业, 竞赛, 大创, 培养方案]
+    exclude: [招聘, 招标, 采购, 中标, 成交, 校友, 捐赠]
+
+  - id: literature-tzgg
+    name: 文学与新闻传播学院·通知公告
+    url: https://wxy.gdou.edu.cn/index/tzgg.htm
+    adapter: html-list
+    collectOnly: true
+    selectors:
+      item: '.list li'
+      title: 'a@title'
+      link: 'a@href'
+      date: 'i'
+    include: [选课, 退课, 补选, 重修, 缓考, 补考, 考试, 四六级, 成绩, 学籍, 毕业, 学位, 推免, 保研, 奖学金, 助学金, 报名, 公示, 名单, 转专业, 竞赛, 大创, 培养方案]
+    exclude: [招聘, 招标, 采购, 中标, 成交, 校友, 捐赠]
+
+  - id: econ-tzgg
+    name: 经济学院·通知公告
+    url: https://jjxy.gdou.edu.cn/
+    adapter: html-list
+    collectOnly: true
+    selectors:
+      item: 'ul li'
+      title: 'a@title'
+      link: 'a@href'
+      date: 'span'
+    include: [选课, 退课, 补选, 重修, 缓考, 补考, 考试, 四六级, 成绩, 学籍, 毕业, 学位, 推免, 保研, 奖学金, 助学金, 报名, 公示, 名单, 转专业, 竞赛, 大创, 培养方案]
+    exclude: [招聘, 招标, 采购, 中标, 成交, 校友, 捐赠]
+
+  - id: materials-tzgg
+    name: 材料科学与工程学院·通知公告
+    url: https://www.gdou.edu.cn/clxy/index/tzgg.htm
+    adapter: html-list
+    collectOnly: true
+    selectors:
+      item: 'ul li'
+      title: 'h3'
+      link: 'a@href'
+      date: 'span'
+    include: [选课, 退课, 补选, 重修, 缓考, 补考, 考试, 四六级, 成绩, 学籍, 毕业, 学位, 推免, 保研, 奖学金, 助学金, 报名, 公示, 名单, 转专业, 竞赛, 大创, 培养方案]
+    exclude: [招聘, 招标, 采购, 中标, 成交, 校友, 捐赠]
+
+  - id: foreign-tzgg
+    name: 外国语学院·通知公告
+    url: https://wgyxy.gdou.edu.cn/
+    adapter: html-list
+    collectOnly: true
+    selectors:
+      item: 'table tr'
+      title: 'a@title'
+      link: 'a@href'
+    include: [选课, 退课, 补选, 重修, 缓考, 补考, 考试, 四六级, 成绩, 学籍, 毕业, 学位, 推免, 保研, 奖学金, 助学金, 报名, 公示, 名单, 转专业, 竞赛, 大创, 培养方案]
+    exclude: [招聘, 招标, 采购, 中标, 成交, 校友, 捐赠]

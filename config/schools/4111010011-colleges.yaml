@@ -1,0 +1,72 @@
+# 北京工商大学学院级通知源
+#
+# 2026-12-14 广州节点直抓探站：以下 5 个源doctor ✓ 全部正常（数学与统计学院20条/score102、食品与健康学院21条/score97、体育教学部20条/score96、经济学院24条/score94、法学院8条/score86）。
+# 学院源只采集不推送（collectOnly）。
+
+school: "4111010011"
+name: 北京工商大学
+
+sources:
+  - id: math-tzgg
+    name: 数学与统计学院·通知公告
+    url: https://stxy.btbu.edu.cn/tzgg/index.htm
+    adapter: html-list
+    collectOnly: true
+    selectors:
+      item: 'ul li'
+      title: 'p'
+      link: 'a@href'
+      date: 'span'
+    include: [选课, 退课, 补选, 重修, 缓考, 补考, 考试, 四六级, 成绩, 学籍, 毕业, 学位, 推免, 保研, 奖学金, 助学金, 报名, 公示, 名单, 转专业, 竞赛, 大创, 培养方案]
+    exclude: [招聘, 招标, 采购, 中标, 成交, 校友, 捐赠]
+
+  - id: food-tzgg
+    name: 食品与健康学院·通知公告
+    url: https://spxy.btbu.edu.cn/tzgg/index.htm
+    adapter: html-list
+    collectOnly: true
+    selectors:
+      item: 'ul li'
+      title: 'p'
+      link: 'a@href'
+      date: '.date'
+    include: [选课, 退课, 补选, 重修, 缓考, 补考, 考试, 四六级, 成绩, 学籍, 毕业, 学位, 推免, 保研, 奖学金, 助学金, 报名, 公示, 名单, 转专业, 竞赛, 大创, 培养方案]
+    exclude: [招聘, 招标, 采购, 中标, 成交, 校友, 捐赠]
+
+  - id: sports-tzgg
+    name: 体育教学部·通知公告
+    url: https://sports.btbu.edu.cn/tzgg/index.htm
+    adapter: html-list
+    collectOnly: true
+    selectors:
+      item: 'ul li'
+      title: 'a'
+      link: 'a@href'
+      date: '.date'
+    include: [选课, 退课, 补选, 重修, 缓考, 补考, 考试, 四六级, 成绩, 学籍, 毕业, 学位, 推免, 保研, 奖学金, 助学金, 报名, 公示, 名单, 转专业, 竞赛, 大创, 培养方案]
+    exclude: [招聘, 招标, 采购, 中标, 成交, 校友, 捐赠]
+
+  - id: econ-tzgg
+    name: 经济学院·通知公告
+    url: https://eco.btbu.edu.cn/tzgg2024/index.htm
+    adapter: html-list
+    collectOnly: true
+    selectors:
+      item: 'ul li'
+      title: 'a'
+      link: 'a@href'
+    include: [选课, 退课, 补选, 重修, 缓考, 补考, 考试, 四六级, 成绩, 学籍, 毕业, 学位, 推免, 保研, 奖学金, 助学金, 报名, 公示, 名单, 转专业, 竞赛, 大创, 培养方案]
+    exclude: [招聘, 招标, 采购, 中标, 成交, 校友, 捐赠]
+
+  - id: law-tzgg
+    name: 法学院·通知公告
+    url: https://law.btbu.edu.cn/ywgk/yngs/index.htm
+    adapter: html-list
+    collectOnly: true
+    selectors:
+      item: 'ul li'
+      title: 'a'
+      link: 'a@href'
+      date: 'span'
+    include: [选课, 退课, 补选, 重修, 缓考, 补考, 考试, 四六级, 成绩, 学籍, 毕业, 学位, 推免, 保研, 奖学金, 助学金, 报名, 公示, 名单, 转专业, 竞赛, 大创, 培养方案]
+    exclude: [招聘, 招标, 采购, 中标, 成交, 校友, 捐赠]
