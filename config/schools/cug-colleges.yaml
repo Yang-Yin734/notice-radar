@@ -1,0 +1,74 @@
+# 中国地质大学（武汉）学院级通知源
+#
+# 2026-12-14 沙箱直抓验证（自有探针等效校验，待 doctor 复核）：以下 5 个源正常：计算机与智能学院15条、数学与物理学院15条、材料与化学学院15条、经济管理学院15条、机械与电子信息学院30条。
+# 未接入：生命科学学院（连接失败/域名不存在）；法学院（连接失败/域名不存在）。
+# 学院源只采集不推送（collectOnly），关键词沿用校级配置词表。
+
+school: cug
+name: 中国地质大学（武汉）
+
+sources:
+  - id: cs-tzgg
+    name: 计算机与智能学院·通知公告
+    url: https://cs.cug.edu.cn/xsgz/tzgg.htm
+    adapter: html-list
+    collectOnly: true
+    selectors:
+      item: '.col-news-list li'
+      title: 'a'
+      link: 'a@href'
+      date: '.news-date'
+    include: [选课, 退课, 补选, 重修, 缓考, 补考, 考试, 四六级, 成绩, 学籍, 毕业, 学位, 推免, 保研, 奖学金, 助学金, 报名, 公示, 名单, 转专业, 实践教学]
+    exclude: [招聘, 招标, 采购, 中标, 成交, 校友, 捐赠]
+
+  - id: math-tzgg
+    name: 数学与物理学院·通知公告
+    url: https://slxy.cug.edu.cn/xygk1/tzgg.htm
+    adapter: html-list
+    collectOnly: true
+    selectors:
+      item: '.col-news-list li'
+      title: 'a'
+      link: 'a@href'
+      date: '.news-date'
+    include: [选课, 退课, 补选, 重修, 缓考, 补考, 考试, 四六级, 成绩, 学籍, 毕业, 学位, 推免, 保研, 奖学金, 助学金, 报名, 公示, 名单, 转专业, 实践教学]
+    exclude: [招聘, 招标, 采购, 中标, 成交, 校友, 捐赠]
+
+  - id: chem-tzgg
+    name: 材料与化学学院·通知公告
+    url: https://chxy.cug.edu.cn/tzgg.htm
+    adapter: html-list
+    collectOnly: true
+    selectors:
+      item: '.btlist li'
+      title: 'a'
+      link: 'a@href'
+      date: '.time'
+    include: [选课, 退课, 补选, 重修, 缓考, 补考, 考试, 四六级, 成绩, 学籍, 毕业, 学位, 推免, 保研, 奖学金, 助学金, 报名, 公示, 名单, 转专业, 实践教学]
+    exclude: [招聘, 招标, 采购, 中标, 成交, 校友, 捐赠]
+
+  - id: econ-tzgg
+    name: 经济管理学院·通知公告
+    url: https://jgxy.cug.edu.cn/index/tzgg.htm
+    adapter: html-list
+    collectOnly: true
+    selectors:
+      item: '.col-news-list li'
+      title: 'a'
+      link: 'a@href'
+      date: '.news-date'
+    include: [选课, 退课, 补选, 重修, 缓考, 补考, 考试, 四六级, 成绩, 学籍, 毕业, 学位, 推免, 保研, 奖学金, 助学金, 报名, 公示, 名单, 转专业, 实践教学]
+    exclude: [招聘, 招标, 采购, 中标, 成交, 校友, 捐赠]
+
+  - id: ee-tzgg
+    name: 机械与电子信息学院·通知公告
+    url: https://jidian.cug.edu.cn/
+    adapter: html-list
+    collectOnly: true
+    selectors:
+      item: '.tzgg li'
+      title: '.bt a@title'
+      link: 'a@href'
+      date: '.date'
+    include: [选课, 退课, 补选, 重修, 缓考, 补考, 考试, 四六级, 成绩, 学籍, 毕业, 学位, 推免, 保研, 奖学金, 助学金, 报名, 公示, 名单, 转专业, 实践教学]
+    exclude: [招聘, 招标, 采购, 中标, 成交, 校友, 捐赠]

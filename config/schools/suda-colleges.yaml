@@ -1,0 +1,61 @@
+# 苏州大学学院级通知源
+#
+# 2026-12-14 沙箱直抓验证（自有探针等效校验，待 doctor 复核）：以下 4 个源正常：计算机科学与技术学院15条、数学科学学院10条、物理科学与技术学院14条、材料与化学化工学部12条。
+# 未接入：生命科学学院（连接失败/域名不存在）；法学院（WAF/验证）；经济管理学院（连接失败/域名不存在）；电子/电气工程学院（连接失败/域名不存在）。
+# 学院源只采集不推送（collectOnly），关键词沿用校级配置词表。
+
+school: suda
+name: 苏州大学
+
+sources:
+  - id: cs-tzgg
+    name: 计算机科学与技术学院·学工通知
+    url: https://scst.suda.edu.cn/11275/list.htm
+    adapter: html-list
+    collectOnly: true
+    selectors:
+      item: '.info-list li'
+      title: 'h3'
+      link: 'a@href'
+      date: 'span'
+    include: [选课, 退课, 补选, 重修, 缓考, 补考, 考试, 四六级, 成绩, 学籍, 毕业, 学位, 推免, 保研, 奖学金, 助学金, 报名, 公示, 名单, 转专业, 实践教学]
+    exclude: [招聘, 招标, 采购, 中标, 成交, 校友, 捐赠]
+
+  - id: math-tzgg
+    name: 数学科学学院·通知公告
+    url: https://math.suda.edu.cn/10724/list.htm
+    adapter: html-list
+    collectOnly: true
+    selectors:
+      item: '.text-list li'
+      title: '.text-truncate a@title'
+      link: 'a@href'
+      date: 'p'
+    include: [选课, 退课, 补选, 重修, 缓考, 补考, 考试, 四六级, 成绩, 学籍, 毕业, 学位, 推免, 保研, 奖学金, 助学金, 报名, 公示, 名单, 转专业, 实践教学]
+    exclude: [招聘, 招标, 采购, 中标, 成交, 校友, 捐赠]
+
+  - id: physics-tzgg
+    name: 物理科学与技术学院·公示公告
+    url: https://physics.suda.edu.cn/32917/list.htm
+    adapter: html-list
+    collectOnly: true
+    selectors:
+      item: '.news_list li'
+      title: '.news_title a@title'
+      link: 'a@href'
+      date: '.news_meta'
+    include: [选课, 退课, 补选, 重修, 缓考, 补考, 考试, 四六级, 成绩, 学籍, 毕业, 学位, 推免, 保研, 奖学金, 助学金, 报名, 公示, 名单, 转专业, 实践教学]
+    exclude: [招聘, 招标, 采购, 中标, 成交, 校友, 捐赠]
+
+  - id: chem-tzgg
+    name: 材料与化学化工学部·通知公告
+    url: https://chemistry.suda.edu.cn/2100/list.htm
+    adapter: html-list
+    collectOnly: true
+    selectors:
+      item: '.news_list li'
+      title: 'a'
+      link: 'a@href'
+      date: '.news_meta'
+    include: [选课, 退课, 补选, 重修, 缓考, 补考, 考试, 四六级, 成绩, 学籍, 毕业, 学位, 推免, 保研, 奖学金, 助学金, 报名, 公示, 名单, 转专业, 实践教学]
+    exclude: [招聘, 招标, 采购, 中标, 成交, 校友, 捐赠]

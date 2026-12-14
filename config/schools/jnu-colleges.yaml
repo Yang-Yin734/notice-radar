@@ -1,0 +1,48 @@
+# 暨南大学学院级通知源
+#
+# 2026-12-14 沙箱直抓验证（自有探针等效校验，待 doctor 复核）：以下 3 个源正常：物理与光电工程学院10条、法学院6条、管理学院11条。
+# 未接入：计算机学院（连接失败/域名不存在）；数学学院（连接失败/域名不存在）；化学学院（WAF/验证）；生命科学学院（无可用通知列表）；电子/电气工程学院（连接失败/域名不存在）。
+# 学院源只采集不推送（collectOnly），关键词沿用校级配置词表。
+
+school: jnu
+name: 暨南大学
+
+sources:
+  - id: physics-tzgg
+    name: 物理与光电工程学院·通知公告
+    url: https://lgxy.jnu.edu.cn/
+    adapter: html-list
+    collectOnly: true
+    selectors:
+      item: 'li.list-S'
+      title: 'a'
+      link: 'a@href'
+      date: 'span'
+    include: [公告, 报名, 考试, 教学, 学籍, 毕业, 学位, 讲座, 竞赛]
+    exclude: [招聘, 招标, 采购, 处分, 退学, 名单]
+
+  - id: law-tzgg
+    name: 法学院·通知公告
+    url: https://law.jnu.edu.cn/
+    adapter: html-list
+    collectOnly: true
+    selectors:
+      item: '.index-bn2 li'
+      title: 'a'
+      link: 'a@href'
+      date: '.time'
+    include: [公告, 报名, 考试, 教学, 学籍, 毕业, 学位, 讲座, 竞赛]
+    exclude: [招聘, 招标, 采购, 处分, 退学, 名单]
+
+  - id: econ-tzgg
+    name: 管理学院·通知公告
+    url: https://ms.jnu.edu.cn/tzgg_13218/list.htm
+    adapter: html-list
+    collectOnly: true
+    selectors:
+      item: '.common-list li.common-other'
+      title: 'a'
+      link: 'a@href'
+      date: 'span'
+    include: [公告, 报名, 考试, 教学, 学籍, 毕业, 学位, 讲座, 竞赛]
+    exclude: [招聘, 招标, 采购, 处分, 退学, 名单]

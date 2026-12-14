@@ -1,0 +1,74 @@
+# 广西大学学院级通知源
+#
+# 2026-12-14 沙箱直抓验证（自有探针等效校验，待 doctor 复核）：以下 5 个源正常：数学与信息科学学院10条、物理科学与工程技术学院12条、生命科学与技术学院15条、工商管理学院10条、电气工程学院10条。
+# 未接入：化学学院（无可用通知列表）；法学院（停更）；计算机学院（首页新闻/旧列表，无通知公告列表或停更）。
+# 学院源只采集不推送（collectOnly），关键词沿用校级配置词表。
+
+school: gxu
+name: 广西大学
+
+sources:
+  - id: math-tzgg
+    name: 数学与信息科学学院·通知公告
+    url: https://mi.gxu.edu.cn/tzgg.htm
+    adapter: html-list
+    collectOnly: true
+    selectors:
+      item: '.list-wp li'
+      title: 'a'
+      link: 'a@href'
+      date: '.date'
+    include: [选课, 退课, 补选, 重修, 缓考, 补考, 考试, 四六级, 成绩, 学籍, 毕业, 学位, 推免, 保研, 奖学金, 助学金, 报名, 公示, 名单, 转专业, 实践教学]
+    exclude: [招聘, 招标, 采购, 中标, 成交, 校友, 捐赠]
+
+  - id: physics-tzgg
+    name: 物理科学与工程技术学院·通知公告
+    url: https://physics.gxu.edu.cn/
+    adapter: html-list
+    collectOnly: true
+    selectors:
+      item: '.s2-c li'
+      title: 'a'
+      link: 'a@href'
+      date: '.s2-cdate'
+    include: [选课, 退课, 补选, 重修, 缓考, 补考, 考试, 四六级, 成绩, 学籍, 毕业, 学位, 推免, 保研, 奖学金, 助学金, 报名, 公示, 名单, 转专业, 实践教学]
+    exclude: [招聘, 招标, 采购, 中标, 成交, 校友, 捐赠]
+
+  - id: life-tzgg
+    name: 生命科学与技术学院·通知公告
+    url: https://lst.gxu.edu.cn/index/tzgg.htm
+    adapter: html-list
+    collectOnly: true
+    selectors:
+      item: '.new_font li'
+      title: 'a'
+      link: 'a@href'
+      date: 'span'
+    include: [选课, 退课, 补选, 重修, 缓考, 补考, 考试, 四六级, 成绩, 学籍, 毕业, 学位, 推免, 保研, 奖学金, 助学金, 报名, 公示, 名单, 转专业, 实践教学]
+    exclude: [招聘, 招标, 采购, 中标, 成交, 校友, 捐赠]
+
+  - id: econ-tzgg
+    name: 工商管理学院·通知公告
+    url: https://bs.gxu.edu.cn/jxxm/ben/tzgg.htm
+    adapter: html-list
+    collectOnly: true
+    selectors:
+      item: '.nyRcon li'
+      title: 'a'
+      link: 'a@href'
+      date: '.time'
+    include: [选课, 退课, 补选, 重修, 缓考, 补考, 考试, 四六级, 成绩, 学籍, 毕业, 学位, 推免, 保研, 奖学金, 助学金, 报名, 公示, 名单, 转专业, 实践教学]
+    exclude: [招聘, 招标, 采购, 中标, 成交, 校友, 捐赠]
+
+  - id: ee-tzgg
+    name: 电气工程学院·通知公告
+    url: https://dqgc.gxu.edu.cn/
+    adapter: html-list
+    collectOnly: true
+    selectors:
+      item: '.mtbd_list li'
+      title: 'a'
+      link: 'a@href'
+      date: 'span'
+    include: [选课, 退课, 补选, 重修, 缓考, 补考, 考试, 四六级, 成绩, 学籍, 毕业, 学位, 推免, 保研, 奖学金, 助学金, 报名, 公示, 名单, 转专业, 实践教学]
+    exclude: [招聘, 招标, 采购, 中标, 成交, 校友, 捐赠]

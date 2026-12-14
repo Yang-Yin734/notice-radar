@@ -1,0 +1,48 @@
+# 西北大学学院级通知源
+#
+# 2026-12-14 沙箱直抓验证（自有探针等效校验，待 doctor 复核）：以下 3 个源正常：数学学院6条、物理学院15条、法学院20条。
+# 未接入：计算机学院（无可用通知列表）；化学学院（无可用通知列表）；生命科学学院（连接失败/域名不存在）；经济管理学院（连接失败/域名不存在）；电子/电气工程学院（连接失败/域名不存在）。
+# 学院源只采集不推送（collectOnly），关键词沿用校级配置词表。
+
+school: nwu
+name: 西北大学
+
+sources:
+  - id: math-tzgg
+    name: 数学学院·通知公告
+    url: https://math.nwu.edu.cn/
+    adapter: html-list
+    collectOnly: true
+    selectors:
+      item: '.main1-list dd'
+      title: 'a'
+      link: 'a@href'
+      date: 'h2'
+    include: [选课, 退课, 补选, 重修, 缓考, 补考, 考试, 四六级, 成绩, 学籍, 毕业, 学位, 推免, 保研, 奖学金, 助学金, 报名, 公示, 名单, 转专业, 实践教学]
+    exclude: [招聘, 招标, 采购, 中标, 成交, 校友, 捐赠]
+
+  - id: physics-tzgg
+    name: 物理学院·通知公告
+    url: https://physics.nwu.edu.cn/tzgg.htm
+    adapter: html-list
+    collectOnly: true
+    selectors:
+      item: '.category li'
+      title: 'a'
+      link: 'a@href'
+      date: 'span'
+    include: [选课, 退课, 补选, 重修, 缓考, 补考, 考试, 四六级, 成绩, 学籍, 毕业, 学位, 推免, 保研, 奖学金, 助学金, 报名, 公示, 名单, 转专业, 实践教学]
+    exclude: [招聘, 招标, 采购, 中标, 成交, 校友, 捐赠]
+
+  - id: law-tzgg
+    name: 法学院·通知公告
+    url: https://fxy.nwu.edu.cn/tzgg.htm
+    adapter: html-list
+    collectOnly: true
+    selectors:
+      item: '.right-content li.list-container-item'
+      title: 'a'
+      link: 'a@href'
+      date: '.news_date'
+    include: [选课, 退课, 补选, 重修, 缓考, 补考, 考试, 四六级, 成绩, 学籍, 毕业, 学位, 推免, 保研, 奖学金, 助学金, 报名, 公示, 名单, 转专业, 实践教学]
+    exclude: [招聘, 招标, 采购, 中标, 成交, 校友, 捐赠]

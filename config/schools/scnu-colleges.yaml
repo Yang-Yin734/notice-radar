@@ -1,0 +1,88 @@
+# 华南师范大学学院级通知源
+#
+# 2026-12-14 广州节点直抓验证：探站合格源见下，doctor 条目数见汇报。
+# 学院源只采集不推送（collectOnly）。
+# 未接入：计算机/物理/化学候选页试不出选择器；生命科学只探到科研通知、
+# 外国语言文化只探到项目申报、历史文化只探到单篇文章页，均未接。
+school: scnu
+name: 华南师范大学
+
+sources:
+  - id: maths-tzgg
+    name: 数学科学学院·最新通知
+    url: http://maths.scnu.edu.cn/zuixintongzhi/
+    adapter: html-list
+    collectOnly: true
+    selectors:
+      item: 'ul li'
+      title: 'a@title'
+      link: 'a@href'
+      date: 'span'
+    include: [选课, 退课, 补选, 重修, 缓考, 补考, 考试, 四六级, 成绩, 学籍, 毕业, 学位, 推免, 保研, 奖学金, 助学金, 报名, 公示, 名单, 转专业, 竞赛, 大创, 培养方案]
+    exclude: [招聘, 招标, 采购, 中标, 成交, 校友, 捐赠]
+
+  - id: em-tzgg
+    name: 经济与管理学院·通知公告
+    url: http://em.scnu.edu.cn/
+    adapter: html-list
+    collectOnly: true
+    note: 学院首页通知列表
+    selectors:
+      item: 'ul li'
+      title: 'a@title'
+      link: 'a@href'
+      date: '.time'
+    include: [选课, 退课, 补选, 重修, 缓考, 补考, 考试, 四六级, 成绩, 学籍, 毕业, 学位, 推免, 保研, 奖学金, 助学金, 报名, 公示, 名单, 转专业, 竞赛, 大创, 培养方案]
+    exclude: [招聘, 招标, 采购, 中标, 成交, 校友, 捐赠]
+
+  - id: fxy-bks-tzgg
+    name: 法学院·本科生教学通知公告
+    url: http://fxy.scnu.edu.cn/benkeshengjiaoxue/tzgg/
+    adapter: html-list
+    collectOnly: true
+    selectors:
+      item: '.right-list li'
+      title: 'a'
+      link: 'a@href'
+      date: '.time'
+    include: [选课, 退课, 补选, 重修, 缓考, 补考, 考试, 四六级, 成绩, 学籍, 毕业, 学位, 推免, 保研, 奖学金, 助学金, 报名, 公示, 名单, 转专业, 竞赛, 大创, 培养方案]
+    exclude: [招聘, 招标, 采购, 中标, 成交, 校友, 捐赠]
+
+  - id: psy-tzgg
+    name: 心理学院·通知公告
+    url: http://psy.scnu.edu.cn/xinwenzixun/tongzhigonggao/
+    adapter: html-list
+    collectOnly: true
+    selectors:
+      item: '.right-list li'
+      title: 'a'
+      link: 'a@href'
+      date: '.time'
+    include: [选课, 退课, 补选, 重修, 缓考, 补考, 考试, 四六级, 成绩, 学籍, 毕业, 学位, 推免, 保研, 奖学金, 助学金, 报名, 公示, 名单, 转专业, 竞赛, 大创, 培养方案]
+    exclude: [招聘, 招标, 采购, 中标, 成交, 校友, 捐赠]
+
+  - id: jky-tzgg
+    name: 教育科学学院·通知公告
+    url: http://jky.scnu.edu.cn/student/tongzhigonggao/
+    adapter: html-list
+    collectOnly: true
+    selectors:
+      item: '.item'
+      title: 'a@title'
+      link: 'a@href'
+      date: '.time'
+    include: [选课, 退课, 补选, 重修, 缓考, 补考, 考试, 四六级, 成绩, 学籍, 毕业, 学位, 推免, 保研, 奖学金, 助学金, 报名, 公示, 名单, 转专业, 竞赛, 大创, 培养方案]
+    exclude: [招聘, 招标, 采购, 中标, 成交, 校友, 捐赠]
+
+  - id: geo-yjs-tzgg
+    name: 地理科学学院·研究生通知公告
+    url: http://geography.scnu.edu.cn/yanjiushengtongzhigonggao/
+    adapter: html-list
+    collectOnly: true
+    selectors:
+      item: '.newslist li'
+      title: 'a'
+      link: 'a@href'
+      date: '.time'
+    include: [选课, 退课, 补选, 重修, 缓考, 补考, 考试, 四六级, 成绩, 学籍, 毕业, 学位, 推免, 保研, 奖学金, 助学金, 报名, 公示, 名单, 转专业, 竞赛, 大创, 培养方案]
+    exclude: [招聘, 招标, 采购, 中标, 成交, 校友, 捐赠]

@@ -1,0 +1,22 @@
+# 深圳大学（szu）校级通知源
+#
+# 2026-12-14 广州节点直抓验证（沙箱直抓超时、节点通）：学校主站通知公告
+# 10条、日期10条，1条标题在源站即被截断（无完整 title 属性）。
+# 教务部教务通知仅5条、最新停在2026-10且标题带日期后缀，未接。
+# 状态：只采集不通知（collectOnly）。
+school: szu
+name: 深圳大学
+
+sources:
+  - id: tzgg
+    name: 学校·通知公告
+    url: https://www.szu.edu.cn/index/tzgg.htm
+    adapter: html-list
+    collectOnly: true
+    selectors:
+      item: 'ul li'
+      title: 'h4'
+      link: 'a@href'
+      date: '.date'
+    include: [选课, 退课, 补选, 重修, 缓考, 补考, 考试, 四六级, 成绩, 学籍, 毕业, 学位, 推免, 保研, 奖学金, 助学金, 报名, 公示, 名单, 转专业, 竞赛, 大创, 培养方案]
+    exclude: [招聘, 招标, 采购, 中标, 成交, 校友, 捐赠]

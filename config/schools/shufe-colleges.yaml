@@ -1,0 +1,86 @@
+# 上海财经大学学院级通知源
+#
+# 2026-12-14 广州节点直抓验证：探站+手工选择器（苏迪WebPlus模板各院
+# 类名不一，经济学院.jzlb/.btt3/.fbsj4、会计学院.news_wz/.news_title/
+# .news_time），doctor 条目数见汇报。学院源只采集不推送（collectOnly）。
+# 未接入：财税投资通知公告停在2013年；统计与数据科学列表页JS加载；
+# 外国语/公共管理/计算机与人工智能候选页试不出选择器。
+school: shufe
+name: 上海财经大学
+
+sources:
+  - id: sof-xxgs
+    name: 金融学院·信息公示
+    url: http://sof.shufe.edu.cn/xxgs_7881/list.htm
+    adapter: html-list
+    collectOnly: true
+    selectors:
+      item: '.list li'
+      title: 'a@title'
+      link: 'a@href'
+    include: [选课, 退课, 补选, 重修, 缓考, 补考, 考试, 四六级, 成绩, 学籍, 毕业, 学位, 推免, 保研, 奖学金, 助学金, 报名, 公示, 名单, 转专业, 竞赛, 大创, 培养方案]
+    exclude: [招聘, 招标, 采购, 中标, 成交, 校友, 捐赠]
+
+  - id: sa-tzgg
+    name: 会计学院·通知公告
+    url: http://sa.shufe.edu.cn/tzgg/list.htm
+    adapter: html-list
+    collectOnly: true
+    selectors:
+      item: '.news_wz'
+      title: '.news_title a@title'
+      link: 'a@href'
+      date: '.news_time'
+    include: [选课, 退课, 补选, 重修, 缓考, 补考, 考试, 四六级, 成绩, 学籍, 毕业, 学位, 推免, 保研, 奖学金, 助学金, 报名, 公示, 名单, 转专业, 竞赛, 大创, 培养方案]
+    exclude: [招聘, 招标, 采购, 中标, 成交, 校友, 捐赠]
+
+  - id: econ-tzgg
+    name: 经济学院·通知公告
+    url: http://econ.shufe.edu.cn/6906/list.htm
+    adapter: html-list
+    collectOnly: true
+    selectors:
+      item: '.jzlb'
+      title: '.btt3'
+      link: 'a@href'
+      date: '.fbsj4'
+    include: [选课, 退课, 补选, 重修, 缓考, 补考, 考试, 四六级, 成绩, 学籍, 毕业, 学位, 推免, 保研, 奖学金, 助学金, 报名, 公示, 名单, 转专业, 竞赛, 大创, 培养方案]
+    exclude: [招聘, 招标, 采购, 中标, 成交, 校友, 捐赠]
+
+  - id: sime-tzgg
+    name: 信息管理与工程学院·通知公告
+    url: http://sime.shufe.edu.cn/10226/list.htm
+    adapter: html-list
+    collectOnly: true
+    selectors:
+      item: 'ul.news_list li'
+      title: 'a'
+      link: 'a@href'
+    include: [选课, 退课, 补选, 重修, 缓考, 补考, 考试, 四六级, 成绩, 学籍, 毕业, 学位, 推免, 保研, 奖学金, 助学金, 报名, 公示, 名单, 转专业, 竞赛, 大创, 培养方案]
+    exclude: [招聘, 招标, 采购, 中标, 成交, 校友, 捐赠]
+
+  - id: sh-tzgg
+    name: 人文学院·通知公告
+    url: http://sh.shufe.edu.cn/3493/list.htm
+    adapter: html-list
+    collectOnly: true
+    selectors:
+      item: 'ul.news_list li'
+      title: 'a'
+      link: 'a@href'
+    include: [选课, 退课, 补选, 重修, 缓考, 补考, 考试, 四六级, 成绩, 学籍, 毕业, 学位, 推免, 保研, 奖学金, 助学金, 报名, 公示, 名单, 转专业, 竞赛, 大创, 培养方案]
+    exclude: [招聘, 招标, 采购, 中标, 成交, 校友, 捐赠]
+
+  - id: de-tzgg
+    name: 数字经济学院·通知公告
+    url: https://de.sufe.edu.cn/
+    adapter: html-list
+    collectOnly: true
+    note: 学院首页通知列表
+    selectors:
+      item: 'ul.news_list li'
+      title: 'a'
+      link: 'a@href'
+      date: 'span'
+    include: [选课, 退课, 补选, 重修, 缓考, 补考, 考试, 四六级, 成绩, 学籍, 毕业, 学位, 推免, 保研, 奖学金, 助学金, 报名, 公示, 名单, 转专业, 竞赛, 大创, 培养方案]
+    exclude: [招聘, 招标, 采购, 中标, 成交, 校友, 捐赠]

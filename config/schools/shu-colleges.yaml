@@ -1,0 +1,87 @@
+# 上海大学学院级通知源
+#
+# 2026-12-14 沙箱直抓验证（自有探针等效校验，待 doctor 复核）：以下 6 个源正常：计算机工程与科学学院5条、理学院物理系6条、环境与化学工程学院10条、生命科学学院10条、法学院20条、经济学院10条。
+# 未接入：数学学院（无可用通知列表）。
+# 学院源只采集不推送（collectOnly），关键词沿用校级配置词表。
+
+school: shu
+name: 上海大学
+
+sources:
+  - id: cs-tzgg
+    name: 计算机工程与科学学院·通知公告
+    url: https://cs.shu.edu.cn/
+    adapter: html-list
+    collectOnly: true
+    selectors:
+      item: '.s1-lt li'
+      title: 'a'
+      link: 'a@href'
+      date: '.s1-sj'
+    include: [毕业, 学籍, 教学, 排课, 选课, 退课, 考试, 报名, 推免, 成绩, 学位, 辅修, 竞赛]
+    exclude: [招聘, 招标, 采购, 处分, 退学, 名单, 人员信息]
+
+  - id: physics-tzgg
+    name: 理学院物理系·通知公告
+    url: https://physics.shu.edu.cn/yjspy/tzgg.htm
+    adapter: html-list
+    collectOnly: true
+    selectors:
+      item: '#newslist li.artlist'
+      title: 'a'
+      link: 'a@href'
+      date: '.listdate'
+    include: [毕业, 学籍, 教学, 排课, 选课, 退课, 考试, 报名, 推免, 成绩, 学位, 辅修, 竞赛]
+    exclude: [招聘, 招标, 采购, 处分, 退学, 名单, 人员信息]
+
+  - id: chem-tzgg
+    name: 环境与化学工程学院·学生通知
+    url: https://ece.shu.edu.cn/xsgz/xstz.htm
+    adapter: html-list
+    collectOnly: true
+    selectors:
+      item: '.rightList li'
+      title: 'a'
+      link: 'a@href'
+      date: 'span'
+    include: [毕业, 学籍, 教学, 排课, 选课, 退课, 考试, 报名, 推免, 成绩, 学位, 辅修, 竞赛]
+    exclude: [招聘, 招标, 采购, 处分, 退学, 名单, 人员信息]
+
+  - id: life-tzgg
+    name: 生命科学学院·通知公告
+    url: https://bio.shu.edu.cn/sylm/tzgg.htm
+    adapter: html-list
+    collectOnly: true
+    selectors:
+      item: '.only-list1 li'
+      title: 'a'
+      link: 'a@href'
+      date: 'span'
+    include: [毕业, 学籍, 教学, 排课, 选课, 退课, 考试, 报名, 推免, 成绩, 学位, 辅修, 竞赛]
+    exclude: [招聘, 招标, 采购, 处分, 退学, 名单, 人员信息]
+
+  - id: law-tzgg
+    name: 法学院·公告通知
+    url: https://law.shu.edu.cn/xsgz/ggtz.htm
+    adapter: html-list
+    collectOnly: true
+    selectors:
+      item: '.only-list1 li'
+      title: 'a'
+      link: 'a@href'
+      date: 'span'
+    include: [毕业, 学籍, 教学, 排课, 选课, 退课, 考试, 报名, 推免, 成绩, 学位, 辅修, 竞赛]
+    exclude: [招聘, 招标, 采购, 处分, 退学, 名单, 人员信息]
+
+  - id: econ-tzgg
+    name: 经济学院·通知公告
+    url: https://soe.shu.edu.cn/syzhongxin/tzgg.htm
+    adapter: html-list
+    collectOnly: true
+    selectors:
+      item: '.only-list1 li'
+      title: 'a'
+      link: 'a@href'
+      date: 'span'
+    include: [毕业, 学籍, 教学, 排课, 选课, 退课, 考试, 报名, 推免, 成绩, 学位, 辅修, 竞赛]
+    exclude: [招聘, 招标, 采购, 处分, 退学, 名单, 人员信息]
