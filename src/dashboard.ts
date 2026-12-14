@@ -492,7 +492,7 @@ export function renderDashboard(history: History, options: DashboardOptions = {}
   }
   function parseKeywords(raw) {
     var seen = {}, out = [];
-    String(raw || '').split(/[,，;；、\n\r]+/).forEach(function (part) {
+    String(raw || '').split(/[,，;；、\\n\\r]+/).forEach(function (part) {
       var s = part.trim(), low = s.toLowerCase();
       if (s && !seen[low]) { seen[low] = 1; out.push(s); }
     });
@@ -510,7 +510,7 @@ export function renderDashboard(history: History, options: DashboardOptions = {}
     var dt = new Date(Date.parse(String(it.deadline).slice(0, 10) + 'T00:00:00Z') + DAY);
     var nextYmd = dt.toISOString().slice(0, 10).split('-').join('');
     var uid = String(it.id || Date.now()).replace(/[^A-Za-z0-9_-]/g, '') + '@notice-radar';
-    var escIcs = function (s) { return String(s || '').split('\\').join('\\\\').split(';').join('\\;').split(',').join('\\,').split('\n').join('\\n'); };
+    var escIcs = function (s) { return String(s || '').split('\\\\').join('\\\\').split(';').join('\\\\;').split(',').join('\\\\,').split('\\n').join('\\\\n'); };
     var ics = [
       'BEGIN:VCALENDAR',
       'VERSION:2.0',
@@ -520,7 +520,7 @@ export function renderDashboard(history: History, options: DashboardOptions = {}
       'DTSTART;VALUE=DATE:' + ymd,
       'DTEND;VALUE=DATE:' + nextYmd,
       'SUMMARY:' + escIcs('【截止】' + it.title),
-      'DESCRIPTION:' + escIcs('来源：' + it.sourceName + '\n原文：' + it.url),
+      'DESCRIPTION:' + escIcs('来源：' + it.sourceName + '\\n原文：' + it.url),
       'URL:' + it.url,
       'BEGIN:VALARM',
       'TRIGGER:-P1D',
@@ -529,7 +529,7 @@ export function renderDashboard(history: History, options: DashboardOptions = {}
       'END:VALARM',
       'END:VEVENT',
       'END:VCALENDAR'
-    ].join('\r\n');
+    ].join('\\r\\n');
     var blob = new Blob([ics], { type: 'text/calendar;charset=utf-8' });
     var a = document.createElement('a');
     a.href = URL.createObjectURL(blob);

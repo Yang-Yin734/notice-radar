@@ -85,3 +85,10 @@ test('体验：设置页不再调用已删除的函数（每次点击都抛 Refe
   assert.ok(!html.includes('loadPushState('), 'loadPushState 已在 v0.11.0 删除，别留悬空调用');
   assert.match(html, /if \(view === 'settings'\) checkVersion\(false\);/, '设置页仍然检查版本');
 });
+
+test('体验：内联脚本必须能通过语法解析（模板转义吃掉反斜杠会让整页只剩外壳）', () => {
+  const html = render();
+  const scripts = [...html.matchAll(/<script>([\s\S]*?)<\/script>/g)].map((m) => m[1]);
+  assert.ok(scripts.length >= 2, '应有主题脚本和主脚本');
+  for (const code of scripts) assert.doesNotThrow(() => new Function(code));
+});
