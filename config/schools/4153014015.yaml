@@ -1,0 +1,17 @@
+# 丽江师范学院（4153014015）—— 2026-12-14 校级扩容 r7 staging，广州节点 doctor 验证见 manifest。
+# 状态：只采集不通知（collectOnly: true）。
+# 站点结构：通知列表（refine救回），探站 5 条 score 69，最新《2026-12-08 082026-12 2027年专升本招生专业对应关系公示 》。
+school: "4153014015"
+name: 丽江师范学院
+sources:
+  - id: jwc-tzgg
+    name: 教务·通知公告
+    url: https://jwc.ljnu.edu.cn/
+    adapter: html-list
+    collectOnly: true
+    selectors:
+      item: '.nt_list ul li'
+      title: 'a'
+      link: 'a@href'
+    include: [选课, 退课, 补选, 重修, 缓考, 补考, 考试, 四六级, 成绩, 学籍, 毕业, 学位, 推免, 保研, 奖学金, 助学金, 报名, 公示, 名单, 转专业]
+    exclude: [招聘, 招标, 采购, 中标, 成交, 校友, 捐赠]

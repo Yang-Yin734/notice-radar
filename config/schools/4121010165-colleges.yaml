@@ -1,0 +1,69 @@
+# 辽宁师范大学学院级通知源（staging，未接入 registry）
+#
+# 2026-12-14 广州节点直抓探站：以下 5 个源待 doctor 复核（历史文化学院10条/score92、外国语学院10条/score89、数学学院9条/score86、国际商学院9条/score80、生命科学学院5条/score35）。
+# 学院源只采集不推送（collectOnly）。
+
+school: "4121010165"
+name: 辽宁师范大学
+
+sources:
+  - id: chem-tzgg
+    name: 历史文化学院·通知公告
+    url: https://lishi.lnnu.edu.cn/tzgg/tzgg.htm
+    adapter: html-list
+    collectOnly: true
+    selectors:
+      item: '.item'
+      title: 'a@title'
+      link: 'a@href'
+      date: '.time'
+    include: [选课, 退课, 补选, 重修, 缓考, 补考, 考试, 四六级, 成绩, 学籍, 毕业, 学位, 推免, 保研, 奖学金, 助学金, 报名, 公示, 名单, 转专业, 竞赛, 大创, 培养方案]
+    exclude: [招聘, 招标, 采购, 中标, 成交, 校友, 捐赠]
+
+  - id: foreign-tzgg
+    name: 外国语学院·通知公告
+    url: https://fl.lnnu.edu.cn/tzgg/tzgg.htm
+    adapter: html-list
+    collectOnly: true
+    selectors:
+      item: '.item'
+      title: 'a'
+      link: 'a@href'
+    include: [选课, 退课, 补选, 重修, 缓考, 补考, 考试, 四六级, 成绩, 学籍, 毕业, 学位, 推免, 保研, 奖学金, 助学金, 报名, 公示, 名单, 转专业, 竞赛, 大创, 培养方案]
+    exclude: [招聘, 招标, 采购, 中标, 成交, 校友, 捐赠]
+
+  - id: math-tzgg
+    name: 数学学院·通知公告
+    url: https://shuxue.lnnu.edu.cn/
+    adapter: html-list
+    collectOnly: true
+    selectors:
+      item: '.item'
+      title: 'h2'
+      link: 'a@href'
+    include: [选课, 退课, 补选, 重修, 缓考, 补考, 考试, 四六级, 成绩, 学籍, 毕业, 学位, 推免, 保研, 奖学金, 助学金, 报名, 公示, 名单, 转专业, 竞赛, 大创, 培养方案]
+    exclude: [招聘, 招标, 采购, 中标, 成交, 校友, 捐赠]
+
+  - id: sem-tzgg
+    name: 国际商学院·通知公告
+    url: https://lnu-msu.lnnu.edu.cn/
+    adapter: html-list
+    collectOnly: true
+    selectors:
+      item: '.item'
+      title: 'h2'
+      link: 'a@href'
+    include: [选课, 退课, 补选, 重修, 缓考, 补考, 考试, 四六级, 成绩, 学籍, 毕业, 学位, 推免, 保研, 奖学金, 助学金, 报名, 公示, 名单, 转专业, 竞赛, 大创, 培养方案]
+    exclude: [招聘, 招标, 采购, 中标, 成交, 校友, 捐赠]
+
+  - id: life-tzgg
+    name: 生命科学学院·通知公告
+    url: https://smkx.lnnu.edu.cn/
+    adapter: html-list
+    collectOnly: true
+    selectors:
+      item: 'ul li'
+      title: 'a@title'
+      link: 'a@href'
+    include: [选课, 退课, 补选, 重修, 缓考, 补考, 考试, 四六级, 成绩, 学籍, 毕业, 学位, 推免, 保研, 奖学金, 助学金, 报名, 公示, 名单, 转专业, 竞赛, 大创, 培养方案]
+    exclude: [招聘, 招标, 采购, 中标, 成交, 校友, 捐赠]

@@ -1,0 +1,17 @@
+# 河北美术学院（4113013075）—— 2026-12-14 校级扩容 r7 staging，广州节点 doctor 验证见 manifest。
+# 状态：只采集不通知（collectOnly: true）。
+# 站点结构：通知列表（probe），探站 10 条 score 92，最新《河北美术学院2026级拟转专业学生名单公示》。
+school: "4113013075"
+name: 河北美术学院
+sources:
+  - id: jwc-tzgg
+    name: 教务·通知公告
+    url: http://njwc.hbafa.edu.cn/index/tzgg.htm
+    adapter: html-list
+    collectOnly: true
+    selectors:
+      item: '.list li'
+      title: 'a'
+      link: 'a@href'
+    include: [选课, 退课, 补选, 重修, 缓考, 补考, 考试, 四六级, 成绩, 学籍, 毕业, 学位, 推免, 保研, 奖学金, 助学金, 报名, 公示, 名单, 转专业]
+    exclude: [招聘, 招标, 采购, 中标, 成交, 校友, 捐赠]
