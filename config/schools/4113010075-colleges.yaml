@@ -1,0 +1,86 @@
+# 河北大学学院级通知源（staging，未接入 registry）
+#
+# 2026-12-14 广州节点直抓探站：以下 6 个源待 doctor 复核（经济学院15条/score100、基础医学院15条/score100、哲学与社会学学院9条/score93、管理学院10条/score90、新闻传播学院/出版学院10条/score90、外国语学院5条/score79）。
+# 学院源只采集不推送（collectOnly）。
+
+school: "4113010075"
+name: 河北大学
+
+sources:
+  - id: econ-tzgg
+    name: 经济学院·通知公告
+    url: https://ec.hbu.edu.cn/index/tzgg.htm
+    adapter: html-list
+    collectOnly: true
+    selectors:
+      item: 'ul li'
+      title: 'a'
+      link: 'a@href'
+      date: 'span'
+    include: [选课, 退课, 补选, 重修, 缓考, 补考, 考试, 四六级, 成绩, 学籍, 毕业, 学位, 推免, 保研, 奖学金, 助学金, 报名, 公示, 名单, 转专业, 竞赛, 大创, 培养方案]
+    exclude: [招聘, 招标, 采购, 中标, 成交, 校友, 捐赠]
+
+  - id: med-tzgg
+    name: 基础医学院·通知公告
+    url: https://jcyxy.hbu.edu.cn/xwzx/tzgg.htm
+    adapter: html-list
+    collectOnly: true
+    selectors:
+      item: 'ul li'
+      title: 'a@title'
+      link: 'a@href'
+      date: 'span'
+    include: [选课, 退课, 补选, 重修, 缓考, 补考, 考试, 四六级, 成绩, 学籍, 毕业, 学位, 推免, 保研, 奖学金, 助学金, 报名, 公示, 名单, 转专业, 竞赛, 大创, 培养方案]
+    exclude: [招聘, 招标, 采购, 中标, 成交, 校友, 捐赠]
+
+  - id: philosophy-tzgg
+    name: 哲学与社会学学院·通知公告
+    url: https://phi.hbu.edu.cn/index/tzgg.htm
+    adapter: html-list
+    collectOnly: true
+    selectors:
+      item: '.list li'
+      title: 'a@title'
+      link: 'a@href'
+      date: 'span'
+    include: [选课, 退课, 补选, 重修, 缓考, 补考, 考试, 四六级, 成绩, 学籍, 毕业, 学位, 推免, 保研, 奖学金, 助学金, 报名, 公示, 名单, 转专业, 竞赛, 大创, 培养方案]
+    exclude: [招聘, 招标, 采购, 中标, 成交, 校友, 捐赠]
+
+  - id: sem-tzgg
+    name: 管理学院·通知公告
+    url: https://manage.hbu.edu.cn/tzgg.htm
+    adapter: html-list
+    collectOnly: true
+    selectors:
+      item: 'ul li'
+      title: 'a@title'
+      link: 'a@href'
+      date: 'span'
+    include: [选课, 退课, 补选, 重修, 缓考, 补考, 考试, 四六级, 成绩, 学籍, 毕业, 学位, 推免, 保研, 奖学金, 助学金, 报名, 公示, 名单, 转专业, 竞赛, 大创, 培养方案]
+    exclude: [招聘, 招标, 采购, 中标, 成交, 校友, 捐赠]
+
+  - id: journalism-tzgg
+    name: 新闻传播学院/出版学院·通知公告
+    url: https://jc.hbu.edu.cn/index/tzgg.htm
+    adapter: html-list
+    collectOnly: true
+    selectors:
+      item: 'ul li'
+      title: 'a@title'
+      link: 'a@href'
+      date: 'span'
+    include: [选课, 退课, 补选, 重修, 缓考, 补考, 考试, 四六级, 成绩, 学籍, 毕业, 学位, 推免, 保研, 奖学金, 助学金, 报名, 公示, 名单, 转专业, 竞赛, 大创, 培养方案]
+    exclude: [招聘, 招标, 采购, 中标, 成交, 校友, 捐赠]
+
+  - id: foreign-tzgg
+    name: 外国语学院·通知公告
+    url: https://wy.hbu.edu.cn/
+    adapter: html-list
+    collectOnly: true
+    selectors:
+      item: '.news li'
+      title: 'a@title'
+      link: 'a@href'
+      date: '.time'
+    include: [选课, 退课, 补选, 重修, 缓考, 补考, 考试, 四六级, 成绩, 学籍, 毕业, 学位, 推免, 保研, 奖学金, 助学金, 报名, 公示, 名单, 转专业, 竞赛, 大创, 培养方案]
+    exclude: [招聘, 招标, 采购, 中标, 成交, 校友, 捐赠]

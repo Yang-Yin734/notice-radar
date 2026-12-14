@@ -1,0 +1,18 @@
+# 湖南汽车工程职业大学（4143013937）—— 2026-12-14 校级扩容 r6 staging，广州节点 doctor 验证见 manifest。
+# 状态：只采集不通知（collectOnly: true）。
+# 站点结构：通知列表（probe），探站 10 条 score 95，最新《关于2026年湖南省职业院校教育教学改革研究项目拟推荐结果的公示》。
+school: "4143013937"
+name: 湖南汽车工程职业大学
+sources:
+  - id: jwc-tzgg
+    name: 教务·通知公告
+    url: http://jwc.hnae.edu.cn/tzgg.htm
+    adapter: html-list
+    collectOnly: true
+    selectors:
+      item: '.list li'
+      title: 'a'
+      link: 'a@href'
+      date: 'em'
+    include: [选课, 退课, 补选, 重修, 缓考, 补考, 考试, 四六级, 成绩, 学籍, 毕业, 学位, 推免, 保研, 奖学金, 助学金, 报名, 公示, 名单, 转专业]
+    exclude: [招聘, 招标, 采购, 中标, 成交, 校友, 捐赠]
