@@ -3,13 +3,38 @@
  "name": "西南大学",
  "province": "重庆市",
  "city": "",
- "generatedAt": "2026-12-14T00:37:21.864Z",
- "total": 11,
+ "generatedAt": "2026-12-14T03:24:34.748Z",
+ "total": 48,
  "bySource": [
+  {
+   "sourceId": "cs-tzgg",
+   "sourceName": "计算机与信息科学学院·通知公告",
+   "count": 4
+  },
+  {
+   "sourceId": "physics-tzgg",
+   "sourceName": "物理科学与技术学院·通知公告",
+   "count": 6
+  },
   {
    "sourceId": "ugs-tzgg",
    "sourceName": "本科生院·通知公告",
    "count": 11
+  },
+  {
+   "sourceId": "chem-tzgg",
+   "sourceName": "化学化工学院·通知公告",
+   "count": 11
+  },
+  {
+   "sourceId": "math-tzgg",
+   "sourceName": "数学与统计学院·通知公告",
+   "count": 9
+  },
+  {
+   "sourceId": "law-tzgg",
+   "sourceName": "法学院·通知公告",
+   "count": 7
   }
  ],
  "units": [
@@ -20,6 +45,46 @@
     "本科生院·通知公告"
    ],
    "count": 11
+  },
+  {
+   "id": "化学化工学院",
+   "name": "化学化工学院",
+   "sources": [
+    "化学化工学院·通知公告"
+   ],
+   "count": 11
+  },
+  {
+   "id": "数学与统计学院",
+   "name": "数学与统计学院",
+   "sources": [
+    "数学与统计学院·通知公告"
+   ],
+   "count": 9
+  },
+  {
+   "id": "法学院",
+   "name": "法学院",
+   "sources": [
+    "法学院·通知公告"
+   ],
+   "count": 7
+  },
+  {
+   "id": "物理科学与技术学院",
+   "name": "物理科学与技术学院",
+   "sources": [
+    "物理科学与技术学院·通知公告"
+   ],
+   "count": 6
+  },
+  {
+   "id": "计算机与信息科学学院",
+   "name": "计算机与信息科学学院",
+   "sources": [
+    "计算机与信息科学学院·通知公告"
+   ],
+   "count": 4
   }
  ],
  "sourceCatalog": [
@@ -33,14 +98,84 @@
  "sourceChecks": {
   "ugs-tzgg": {
    "name": "本科生院·通知公告",
-   "checkedAt": "2026-12-14T00:34:54.215Z",
-   "lastSuccessAt": "2026-12-14T00:34:54.215Z",
+   "checkedAt": "2026-12-14T03:21:24.088Z",
+   "lastSuccessAt": "2026-12-14T03:21:24.088Z",
    "outcome": "ok",
    "status": 200,
    "items": 10
+  },
+  "cs-tzgg": {
+   "name": "计算机与信息科学学院·通知公告",
+   "checkedAt": "2026-12-14T03:21:21.244Z",
+   "lastSuccessAt": "2026-12-14T03:21:21.244Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 4
+  },
+  "math-tzgg": {
+   "name": "数学与统计学院·通知公告",
+   "checkedAt": "2026-12-14T03:21:21.244Z",
+   "lastSuccessAt": "2026-12-14T03:21:21.244Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 10
+  },
+  "physics-tzgg": {
+   "name": "物理科学与技术学院·通知公告",
+   "checkedAt": "2026-12-14T03:21:21.244Z",
+   "lastSuccessAt": "2026-12-14T03:21:21.244Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 10
+  },
+  "chem-tzgg": {
+   "name": "化学化工学院·通知公告",
+   "checkedAt": "2026-12-14T03:21:21.244Z",
+   "lastSuccessAt": "2026-12-14T03:21:21.244Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 15
+  },
+  "law-tzgg": {
+   "name": "法学院·通知公告",
+   "checkedAt": "2026-12-14T03:21:21.244Z",
+   "lastSuccessAt": "2026-12-14T03:21:21.244Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 20
   }
  },
  "items": [
+  {
+   "id": "31a15d2d7f1834c1",
+   "sourceId": "cs-tzgg",
+   "sourceName": "计算机与信息科学学院·通知公告",
+   "school": "swu",
+   "title": "关于计算机与信息科学学院软件学院智慧课程团队拟建设名单的公示",
+   "url": "https://cis.swu.edu.cn/info/1146/6129.htm",
+   "date": "2026-12-10",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-14T03:21:21.257Z",
+   "unit": "计算机与信息科学学院"
+  },
+  {
+   "id": "24e0da775b6b3c83",
+   "sourceId": "physics-tzgg",
+   "sourceName": "物理科学与技术学院·通知公告",
+   "school": "swu",
+   "title": "【公告】物理科学与技术学院2025级博士学科综合考试、硕士学业综合考核公告",
+   "url": "https://physics.swu.edu.cn/info/1059/6273.htm",
+   "date": "2026-12-10",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-14T03:21:21.257Z",
+   "unit": "物理科学与技术学院"
+  },
   {
    "id": "0b0961298624c70c",
    "sourceId": "ugs-tzgg",
@@ -56,6 +191,66 @@
    "tier": "urgent",
    "firstSeenAt": "2026-12-10T20:13:45.070Z",
    "unit": "本科生院"
+  },
+  {
+   "id": "ad37d98afd7bf3a9",
+   "sourceId": "physics-tzgg",
+   "sourceName": "物理科学与技术学院·通知公告",
+   "school": "swu",
+   "title": "【公示】西南大学物理科学与技术学院拟推荐引进人选公示",
+   "url": "https://physics.swu.edu.cn/info/1059/6257.htm",
+   "date": "2026-12-08",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-14T03:21:21.257Z",
+   "unit": "物理科学与技术学院"
+  },
+  {
+   "id": "d691b2524516ed0b",
+   "sourceId": "cs-tzgg",
+   "sourceName": "计算机与信息科学学院·通知公告",
+   "school": "swu",
+   "title": "计算机与信息科学学院软件学院2026年度筑梦奖学金获奖名单公示",
+   "url": "https://cis.swu.edu.cn/info/1146/6132.htm",
+   "date": "2026-12-07",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-14T03:21:21.257Z",
+   "unit": "计算机与信息科学学院"
+  },
+  {
+   "id": "0c3c43c658eff631",
+   "sourceId": "cs-tzgg",
+   "sourceName": "计算机与信息科学学院·通知公告",
+   "school": "swu",
+   "title": "计算机与信息科学学院软件学院学术型博士2026年秋季学期学位论文答辩安排公告",
+   "url": "https://cis.swu.edu.cn/info/1145/6130.htm",
+   "date": "2026-12-07",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-14T03:21:21.257Z",
+   "unit": "计算机与信息科学学院"
+  },
+  {
+   "id": "0d4d1dc9fdd748d2",
+   "sourceId": "cs-tzgg",
+   "sourceName": "计算机与信息科学学院·通知公告",
+   "school": "swu",
+   "title": "因公临时出国（境）团组信息公示",
+   "url": "https://cis.swu.edu.cn/info/1146/6134.htm",
+   "date": "2026-12-07",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-14T03:21:21.257Z",
+   "unit": "计算机与信息科学学院"
   },
   {
    "id": "8e81816bfac0e025",
@@ -87,6 +282,36 @@
    "tier": "urgent",
    "firstSeenAt": "2026-12-04T09:57:14.043Z",
    "unit": "本科生院"
+  },
+  {
+   "id": "6f6cc8940fd45986",
+   "sourceId": "physics-tzgg",
+   "sourceName": "物理科学与技术学院·通知公告",
+   "school": "swu",
+   "title": "【公告】物理科学与技术学院2026年秋季学期学位论文答辩安排公告（全日制）",
+   "url": "https://physics.swu.edu.cn/info/1059/6251.htm",
+   "date": "2026-12-03",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-14T03:21:21.257Z",
+   "unit": "物理科学与技术学院"
+  },
+  {
+   "id": "567297183bf6f575",
+   "sourceId": "chem-tzgg",
+   "sourceName": "化学化工学院·通知公告",
+   "school": "swu",
+   "title": "化学化工学院2026年筑梦奖学金推荐学生名单公示",
+   "url": "https://chemistry.swu.edu.cn/info/1082/3648.htm",
+   "date": "2026-12-03",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-14T03:21:21.257Z",
+   "unit": "化学化工学院"
   },
   {
    "id": "e588ab8276f0a1de",
@@ -150,6 +375,81 @@
    "unit": "本科生院"
   },
   {
+   "id": "c6fe6abbc5b297c1",
+   "sourceId": "math-tzgg",
+   "sourceName": "数学与统计学院·通知公告",
+   "school": "swu",
+   "title": "关于2027年涂馨予老师因公临时出访团组信息公示",
+   "url": "https://math.swu.edu.cn/info/1070/4863.htm",
+   "date": "2026-11-26",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-14T03:21:21.257Z",
+   "unit": "数学与统计学院"
+  },
+  {
+   "id": "e823d4462a508f84",
+   "sourceId": "chem-tzgg",
+   "sourceName": "化学化工学院·通知公告",
+   "school": "swu",
+   "title": "化学化工学院关于第七届兴明励志奖拟推荐人选的公示",
+   "url": "https://chemistry.swu.edu.cn/info/1082/3637.htm",
+   "date": "2026-11-23",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-14T03:21:21.257Z",
+   "unit": "化学化工学院"
+  },
+  {
+   "id": "820e9cb9766e5861",
+   "sourceId": "physics-tzgg",
+   "sourceName": "物理科学与技术学院·通知公告",
+   "school": "swu",
+   "title": "【公示】物理科学与技术学院关于2024—2026年度 “张和民创新创业基金”评审推荐结果的公示",
+   "url": "https://physics.swu.edu.cn/info/1059/6241.htm",
+   "date": "2026-11-20",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-14T03:21:21.257Z",
+   "unit": "物理科学与技术学院"
+  },
+  {
+   "id": "ce0b6e2817f334f2",
+   "sourceId": "physics-tzgg",
+   "sourceName": "物理科学与技术学院·通知公告",
+   "school": "swu",
+   "title": "【公示】西南大学物理科学与技术学院拟推荐引进讲师人选公示",
+   "url": "https://physics.swu.edu.cn/info/1059/6239.htm",
+   "date": "2026-11-19",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-14T03:21:21.257Z",
+   "unit": "物理科学与技术学院"
+  },
+  {
+   "id": "fa4f82707e2b0b99",
+   "sourceId": "physics-tzgg",
+   "sourceName": "物理科学与技术学院·通知公告",
+   "school": "swu",
+   "title": "【公告】物理科学与技术学院2026年秋季学期学位论文答辩安排公告(全日制）",
+   "url": "https://physics.swu.edu.cn/info/1059/6236.htm",
+   "date": "2026-11-18",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-14T03:21:21.257Z",
+   "unit": "物理科学与技术学院"
+  },
+  {
    "id": "d1c42c1ac3bcaadd",
    "sourceId": "ugs-tzgg",
    "sourceName": "本科生院·通知公告",
@@ -163,6 +463,21 @@
    "tier": "digest",
    "firstSeenAt": "2026-11-30T03:52:03.471Z",
    "unit": "本科生院"
+  },
+  {
+   "id": "8d1e14a3bc0e3ded",
+   "sourceId": "math-tzgg",
+   "sourceName": "数学与统计学院·通知公告",
+   "school": "swu",
+   "title": "关于首届本科教学奖励评选工作的公示",
+   "url": "https://math.swu.edu.cn/info/1070/4823.htm",
+   "date": "2026-11-16",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-14T03:21:21.257Z",
+   "unit": "数学与统计学院"
   },
   {
    "id": "9165f7526018e39b",
@@ -208,6 +523,355 @@
    "tier": "urgent",
    "firstSeenAt": "2026-11-30T03:52:03.471Z",
    "unit": "本科生院"
+  },
+  {
+   "id": "c720db4301856935",
+   "sourceId": "math-tzgg",
+   "sourceName": "数学与统计学院·通知公告",
+   "school": "swu",
+   "title": "2026年全国中学生数学奥林匹克竞赛（预赛）重庆赛区获奖名单",
+   "url": "https://math.swu.edu.cn/info/1070/4810.htm",
+   "date": "2026-11-11",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-14T03:21:21.257Z",
+   "unit": "数学与统计学院"
+  },
+  {
+   "id": "b24457b27e92c9f1",
+   "sourceId": "chem-tzgg",
+   "sourceName": "化学化工学院·通知公告",
+   "school": "swu",
+   "title": "2026年秋季西南大学化学化工学院研究生入党积极分子推荐对象公示",
+   "url": "https://chemistry.swu.edu.cn/info/1082/3614.htm",
+   "date": "2026-11-10",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-14T03:21:21.257Z",
+   "unit": "化学化工学院"
+  },
+  {
+   "id": "296f76e78c2ea3f3",
+   "sourceId": "chem-tzgg",
+   "sourceName": "化学化工学院·通知公告",
+   "school": "swu",
+   "title": "2026年秋季西南大学化学化工学院本科生入党积极分子推荐对象公示",
+   "url": "https://chemistry.swu.edu.cn/info/1082/3613.htm",
+   "date": "2026-11-10",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-14T03:21:21.257Z",
+   "unit": "化学化工学院"
+  },
+  {
+   "id": "a8757f950eebee2d",
+   "sourceId": "chem-tzgg",
+   "sourceName": "化学化工学院·通知公告",
+   "school": "swu",
+   "title": "化学化工学院关于第二十四届侯光炯奖学金拟推荐人选的公示",
+   "url": "https://chemistry.swu.edu.cn/info/1082/3607.htm",
+   "date": "2026-11-04",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-14T03:21:21.257Z",
+   "unit": "化学化工学院"
+  },
+  {
+   "id": "3025b72c3f4fa6ce",
+   "sourceId": "chem-tzgg",
+   "sourceName": "化学化工学院·通知公告",
+   "school": "swu",
+   "title": "化学化工学院关于2026年各类社会资助奖（助）学金拟推荐人选的公示",
+   "url": "https://chemistry.swu.edu.cn/info/1082/3606.htm",
+   "date": "2026-11-04",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-14T03:21:21.257Z",
+   "unit": "化学化工学院"
+  },
+  {
+   "id": "8f0ec5c1bc6d509a",
+   "sourceId": "math-tzgg",
+   "sourceName": "数学与统计学院·通知公告",
+   "school": "swu",
+   "title": "关于2026年普通本科高校数字教材建设试点项目拟推荐公示",
+   "url": "https://math.swu.edu.cn/info/1070/4801.htm",
+   "date": "2026-10-26",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-14T03:21:21.257Z",
+   "unit": "数学与统计学院"
+  },
+  {
+   "id": "2e7dec88ebf040d4",
+   "sourceId": "chem-tzgg",
+   "sourceName": "化学化工学院·通知公告",
+   "school": "swu",
+   "title": "化学化工学院关于接收2027年公费（免费）师范生攻读非全日制教育硕士专业学位研究生及复试成绩的公...",
+   "url": "https://chemistry.swu.edu.cn/info/1082/3599.htm",
+   "date": "2026-10-22",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-14T03:21:21.257Z",
+   "unit": "化学化工学院"
+  },
+  {
+   "id": "a2e12e384fe6b098",
+   "sourceId": "chem-tzgg",
+   "sourceName": "化学化工学院·通知公告",
+   "school": "swu",
+   "title": "化学化工学院关于接收2027年本研衔接公费师范生推荐免（初）试攻读教育硕士研究生及复试成绩的公示",
+   "url": "https://chemistry.swu.edu.cn/info/1082/3598.htm",
+   "date": "2026-10-22",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-14T03:21:21.257Z",
+   "unit": "化学化工学院"
+  },
+  {
+   "id": "c118ba1f32412a18",
+   "sourceId": "chem-tzgg",
+   "sourceName": "化学化工学院·通知公告",
+   "school": "swu",
+   "title": "化学化工学院关于接收2027年推荐免试硕士研究生及复试成绩的公示",
+   "url": "https://chemistry.swu.edu.cn/info/1082/3597.htm",
+   "date": "2026-10-22",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-14T03:21:21.257Z",
+   "unit": "化学化工学院"
+  },
+  {
+   "id": "ee851acc8c24f9c4",
+   "sourceId": "chem-tzgg",
+   "sourceName": "化学化工学院·通知公告",
+   "school": "swu",
+   "title": "化学化工学院关于接收2027年推荐免试直博生及综合考核成绩的公示",
+   "url": "https://chemistry.swu.edu.cn/info/1082/3596.htm",
+   "date": "2026-10-22",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-14T03:21:21.257Z",
+   "unit": "化学化工学院"
+  },
+  {
+   "id": "1f25ba7cc08b1210",
+   "sourceId": "math-tzgg",
+   "sourceName": "数学与统计学院·通知公告",
+   "school": "swu",
+   "title": "关于2025-2026学年全日制研究生奖学金及先进个人评审结果的公示",
+   "url": "https://math.swu.edu.cn/info/1070/4791.htm",
+   "date": "2026-10-16",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-14T03:21:21.257Z",
+   "unit": "数学与统计学院"
+  },
+  {
+   "id": "4f624a76d4508e14",
+   "sourceId": "chem-tzgg",
+   "sourceName": "化学化工学院·通知公告",
+   "school": "swu",
+   "title": "2026年10月普通全日制本科毕（结）业、授位学生（含辅修）审核名册公示",
+   "url": "https://chemistry.swu.edu.cn/info/1082/3589.htm",
+   "date": "2026-10-13",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-14T03:21:21.257Z",
+   "unit": "化学化工学院"
+  },
+  {
+   "id": "8e6975591377fc7b",
+   "sourceId": "math-tzgg",
+   "sourceName": "数学与统计学院·通知公告",
+   "school": "swu",
+   "title": "数学与统计学院2025-2026学年本科生评优评奖公示",
+   "url": "https://math.swu.edu.cn/info/1070/4729.htm",
+   "date": "2026-09-30",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-14T03:21:21.257Z",
+   "unit": "数学与统计学院"
+  },
+  {
+   "id": "5767b157fce3cbc8",
+   "sourceId": "math-tzgg",
+   "sourceName": "数学与统计学院·通知公告",
+   "school": "swu",
+   "title": "西南大学数学与统计学院关于接收2027年优秀应届本科毕业生推荐免（初）试攻读直博生的预报名通知",
+   "url": "https://math.swu.edu.cn/info/1070/4682.htm",
+   "date": "2026-09-16",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2026-09-18",
+   "tier": "digest",
+   "firstSeenAt": "2026-12-14T03:21:21.257Z",
+   "unit": "数学与统计学院"
+  },
+  {
+   "id": "0db462391f132737",
+   "sourceId": "law-tzgg",
+   "sourceName": "法学院·通知公告",
+   "school": "swu",
+   "title": "【推免】西南大学法学院2027年接收推荐免试硕士研究生复试录取工作细则",
+   "url": "https://law.swu.edu.cn/info/1004/8053.htm",
+   "date": "2026-09-14",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-14T03:21:21.257Z",
+   "unit": "法学院"
+  },
+  {
+   "id": "3ef2ae7644499340",
+   "sourceId": "math-tzgg",
+   "sourceName": "数学与统计学院·通知公告",
+   "school": "swu",
+   "title": "西南大学数学与统计学院关于推荐2027届优秀应届本科毕业生免试攻读研究生名单公示",
+   "url": "https://math.swu.edu.cn/info/1070/4669.htm",
+   "date": "2026-09-10",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-14T03:21:21.257Z",
+   "unit": "数学与统计学院"
+  },
+  {
+   "id": "029d5ff1712c7aa3",
+   "sourceId": "math-tzgg",
+   "sourceName": "数学与统计学院·通知公告",
+   "school": "swu",
+   "title": "西南大学数学与统计学院关于接收2027年优秀应届本科毕业生推荐免（初）试攻读研究生的预报名通知",
+   "url": "https://math.swu.edu.cn/info/1070/4663.htm",
+   "date": "2026-09-07",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2026-09-13",
+   "tier": "digest",
+   "firstSeenAt": "2026-12-14T03:21:21.257Z",
+   "unit": "数学与统计学院"
+  },
+  {
+   "id": "70bda25bf82948d4",
+   "sourceId": "law-tzgg",
+   "sourceName": "法学院·通知公告",
+   "school": "swu",
+   "title": "【推免】西南大学法学院关于接收2027年优秀应届本科毕业生推荐免（初）试攻读研究生的预报名通知",
+   "url": "https://law.swu.edu.cn/info/1004/8046.htm",
+   "date": "2026-09-07",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2026-09-12",
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-14T03:21:21.257Z",
+   "unit": "法学院"
+  },
+  {
+   "id": "9babf8ba61eda5ab",
+   "sourceId": "law-tzgg",
+   "sourceName": "法学院·通知公告",
+   "school": "swu",
+   "title": "【复试】西南大学2026年法学院硕士研究生招生普通计划考生进入复试的初试成绩要求",
+   "url": "https://law.swu.edu.cn/info/1004/7903.htm",
+   "date": "2026-03-24",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-14T03:21:21.257Z",
+   "unit": "法学院"
+  },
+  {
+   "id": "67df964ef3c18a2d",
+   "sourceId": "law-tzgg",
+   "sourceName": "法学院·通知公告",
+   "school": "swu",
+   "title": "【书评获奖名单】第二届重庆市高校“廌鸣·百君杯”法律书评大赛获奖名单",
+   "url": "https://law.swu.edu.cn/info/1004/7652.htm",
+   "date": "2025-09-28",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-14T03:21:21.257Z",
+   "unit": "法学院"
+  },
+  {
+   "id": "a6fab10b744884c0",
+   "sourceId": "law-tzgg",
+   "sourceName": "法学院·通知公告",
+   "school": "swu",
+   "title": "【征文获奖名单】第三届全国法学院（系）“坤博杯·我的实习故事” 主题征文获奖名单",
+   "url": "https://law.swu.edu.cn/info/1004/7649.htm",
+   "date": "2025-09-25",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-14T03:21:21.257Z",
+   "unit": "法学院"
+  },
+  {
+   "id": "47c02275888e7ee3",
+   "sourceId": "law-tzgg",
+   "sourceName": "法学院·通知公告",
+   "school": "swu",
+   "title": "【研究生推免复试】西南大学法学院2026年接收推荐免试研究生复试录取工作细则",
+   "url": "https://law.swu.edu.cn/info/1004/7636.htm",
+   "date": "2025-09-15",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-14T03:21:21.257Z",
+   "unit": "法学院"
+  },
+  {
+   "id": "c21d78170eefd7b3",
+   "sourceId": "law-tzgg",
+   "sourceName": "法学院·通知公告",
+   "school": "swu",
+   "title": "西南大学法学院关于接收2026年优秀应届本科毕业生推荐免（初）试攻读研究生的预报名通知",
+   "url": "https://law.swu.edu.cn/info/1004/7618.htm",
+   "date": "2025-09-02",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2025-09-12",
+   "tier": "digest",
+   "firstSeenAt": "2026-12-14T03:21:21.257Z",
+   "unit": "法学院"
   }
  ]
 }

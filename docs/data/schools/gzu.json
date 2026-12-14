@@ -3,9 +3,19 @@
  "name": "贵州大学",
  "province": "贵州省",
  "city": "贵阳市",
- "generatedAt": "2026-12-14T00:37:21.864Z",
- "total": 11,
+ "generatedAt": "2026-12-14T03:24:34.748Z",
+ "total": 24,
  "bySource": [
+  {
+   "sourceId": "law-tzgg",
+   "sourceName": "法学院·通知公告",
+   "count": 6
+  },
+  {
+   "sourceId": "chemeng-tzgg",
+   "sourceName": "化学与化工学院·通知公告",
+   "count": 7
+  },
   {
    "sourceId": "jwc-tzgg",
    "sourceName": "教务处·通知公告",
@@ -20,6 +30,22 @@
     "教务处·通知公告"
    ],
    "count": 11
+  },
+  {
+   "id": "化学与化工学院",
+   "name": "化学与化工学院",
+   "sources": [
+    "化学与化工学院·通知公告"
+   ],
+   "count": 7
+  },
+  {
+   "id": "法学院",
+   "name": "法学院",
+   "sources": [
+    "法学院·通知公告"
+   ],
+   "count": 6
   }
  ],
  "sourceCatalog": [
@@ -33,7 +59,7 @@
  "sourceChecks": {
   "jwc-tzgg": {
    "name": "教务处·通知公告",
-   "checkedAt": "2026-12-14T00:30:34.444Z",
+   "checkedAt": "2026-12-14T03:16:01.344Z",
    "lastSuccessAt": "2026-12-13T23:33:21.599Z",
    "outcome": "network",
    "status": null,
@@ -41,23 +67,23 @@
   },
   "law-tzgg": {
    "name": "法学院·通知公告",
-   "checkedAt": "2026-12-14T00:30:33.261Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-14T03:16:00.049Z",
+   "lastSuccessAt": "2026-12-14T03:16:00.049Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 6
   },
   "chemeng-tzgg": {
    "name": "化学与化工学院·通知公告",
-   "checkedAt": "2026-12-14T00:30:33.261Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-14T03:16:00.049Z",
+   "lastSuccessAt": "2026-12-14T03:16:00.049Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 7
   },
   "math-tzgg": {
    "name": "数学与统计学院·通知公告",
-   "checkedAt": "2026-12-14T00:30:33.261Z",
+   "checkedAt": "2026-12-14T03:16:00.049Z",
    "lastSuccessAt": null,
    "outcome": "network",
    "status": null,
@@ -65,7 +91,7 @@
   },
   "public-admin-tzgg": {
    "name": "公共管理学院·通知公告",
-   "checkedAt": "2026-12-14T00:30:33.261Z",
+   "checkedAt": "2026-12-14T03:16:00.049Z",
    "lastSuccessAt": null,
    "outcome": "network",
    "status": null,
@@ -73,7 +99,7 @@
   },
   "life-tzgg": {
    "name": "生命科学学院·通知公告",
-   "checkedAt": "2026-12-14T00:30:33.261Z",
+   "checkedAt": "2026-12-14T03:16:00.049Z",
    "lastSuccessAt": null,
    "outcome": "network",
    "status": null,
@@ -81,7 +107,7 @@
   },
   "econ-tzgg": {
    "name": "经济学院·通知公告",
-   "checkedAt": "2026-12-14T00:30:33.261Z",
+   "checkedAt": "2026-12-14T03:16:00.049Z",
    "lastSuccessAt": null,
    "outcome": "network",
    "status": null,
@@ -89,6 +115,201 @@
   }
  },
  "items": [
+  {
+   "id": "a36b6cba7ed027a5",
+   "sourceId": "law-tzgg",
+   "sourceName": "法学院·通知公告",
+   "school": "gzu",
+   "title": "法学院2026年“郑强助学金”拟推荐人选公示",
+   "url": "https://law.gzu.edu.cn/2026/1207/c2874a283478/page.htm",
+   "date": "2026-12-07",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-14T03:16:00.061Z",
+   "unit": "法学院"
+  },
+  {
+   "id": "a938af87fd81b5df",
+   "sourceId": "law-tzgg",
+   "sourceName": "法学院·通知公告",
+   "school": "gzu",
+   "title": "法学院关于评选2026年青年创新创业工作奖拟推荐名单公示",
+   "url": "https://law.gzu.edu.cn/2026/1124/c2874a282562/page.htm",
+   "date": "2026-11-24",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-14T03:16:00.061Z",
+   "unit": "法学院"
+  },
+  {
+   "id": "ecc05d0b8c15e9bd",
+   "sourceId": "law-tzgg",
+   "sourceName": "法学院·通知公告",
+   "school": "gzu",
+   "title": "法学院2025-2026学年“北仲”奖学金拟评定名单公示（二）",
+   "url": "https://law.gzu.edu.cn/2026/1124/c2874a282531/page.htm",
+   "date": "2026-11-24",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-14T03:16:00.061Z",
+   "unit": "法学院"
+  },
+  {
+   "id": "5a6176ec2319cb34",
+   "sourceId": "law-tzgg",
+   "sourceName": "法学院·通知公告",
+   "school": "gzu",
+   "title": "法学院2025-2026学年“北仲”奖学金拟评定名单公示",
+   "url": "https://law.gzu.edu.cn/2026/1120/c2874a282464/page.htm",
+   "date": "2026-11-20",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-14T03:16:00.061Z",
+   "unit": "法学院"
+  },
+  {
+   "id": "880b21a66be0843d",
+   "sourceId": "law-tzgg",
+   "sourceName": "法学院·通知公告",
+   "school": "gzu",
+   "title": "关于贵州大学法学院“明法尚劳·笃行致远”校园劳动技能竞赛评比结果的公示",
+   "url": "https://law.gzu.edu.cn/2026/1104/c2874a281792/page.htm",
+   "date": "2026-11-04",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-14T03:16:00.061Z",
+   "unit": "法学院"
+  },
+  {
+   "id": "061638887d50f67a",
+   "sourceId": "law-tzgg",
+   "sourceName": "法学院·通知公告",
+   "school": "gzu",
+   "title": "贵州大学法学院2027年拟录取推荐免试攻读硕士学位研究生名单公示",
+   "url": "https://law.gzu.edu.cn/2026/1014/c2874a280629/page.htm",
+   "date": "2026-10-14",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-14T03:16:00.061Z",
+   "unit": "法学院"
+  },
+  {
+   "id": "4aa51f9bf0604d02",
+   "sourceId": "chemeng-tzgg",
+   "sourceName": "化学与化工学院·通知公告",
+   "school": "gzu",
+   "title": "贵州大学第三届学习之星推荐人选公示",
+   "url": "https://cc.gzu.edu.cn/2023/1225/c13771a211192/page.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-14T03:16:00.061Z",
+   "unit": "化学与化工学院"
+  },
+  {
+   "id": "fbe5c3366cf4e163",
+   "sourceId": "chemeng-tzgg",
+   "sourceName": "化学与化工学院·通知公告",
+   "school": "gzu",
+   "title": "2023年大北农助学金推荐名单公示",
+   "url": "https://cc.gzu.edu.cn/2023/1225/c13771a211208/page.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-14T03:16:00.061Z",
+   "unit": "化学与化工学院"
+  },
+  {
+   "id": "44ee2f0475058733",
+   "sourceId": "chemeng-tzgg",
+   "sourceName": "化学与化工学院·通知公告",
+   "school": "gzu",
+   "title": "2022-2023年度省级学生评优评奖推荐名单公示",
+   "url": "https://cc.gzu.edu.cn/2023/1225/c13771a211209/page.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-14T03:16:00.061Z",
+   "unit": "化学与化工学院"
+  },
+  {
+   "id": "dcdd09e6d86ff91f",
+   "sourceId": "chemeng-tzgg",
+   "sourceName": "化学与化工学院·通知公告",
+   "school": "gzu",
+   "title": "2022-2023学年国家励志奖学金的公示",
+   "url": "https://cc.gzu.edu.cn/2023/1225/c13771a211183/page.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-14T03:16:00.061Z",
+   "unit": "化学与化工学院"
+  },
+  {
+   "id": "9e48cb642c8e08a6",
+   "sourceId": "chemeng-tzgg",
+   "sourceName": "化学与化工学院·通知公告",
+   "school": "gzu",
+   "title": "2022-2023学年本科生国家奖学金推荐名单公示",
+   "url": "https://cc.gzu.edu.cn/2023/1225/c13771a211190/page.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-14T03:16:00.061Z",
+   "unit": "化学与化工学院"
+  },
+  {
+   "id": "b718ce15da6d8cc6",
+   "sourceId": "chemeng-tzgg",
+   "sourceName": "化学与化工学院·通知公告",
+   "school": "gzu",
+   "title": "2023年宝钢优秀学生奖推荐名单公示",
+   "url": "https://cc.gzu.edu.cn/2023/1225/c13771a211186/page.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-14T03:16:00.061Z",
+   "unit": "化学与化工学院"
+  },
+  {
+   "id": "223999bdbf26ba62",
+   "sourceId": "chemeng-tzgg",
+   "sourceName": "化学与化工学院·通知公告",
+   "school": "gzu",
+   "title": "化学与化工学院关于贵州大学2023—2024学年度家庭经济困难学生住宿费减（免）的公示",
+   "url": "https://cc.gzu.edu.cn/2023/0508/c13771a189162/page.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-14T03:16:00.061Z",
+   "unit": "化学与化工学院"
+  },
   {
    "id": "c83f23a0e307756c",
    "sourceId": "jwc-tzgg",

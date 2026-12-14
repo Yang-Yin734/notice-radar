@@ -1,11 +1,11 @@
 {
- "generatedAt": "2026-12-14T00:37:21.864Z",
+ "generatedAt": "2026-12-14T03:24:34.748Z",
  "source": "教育部《全国高等学校名单》（config/schools/directory.tsv，见 config/schools/README.md）",
  "note": "status=active 表示真抓过、能出通知；pending 只是目录条目，选中会提示尚未接入。接入方法见 docs/add-your-school.md",
  "counts": {
   "total": 3167,
-  "active": 203,
-  "pending": 2964,
+  "active": 210,
+  "pending": 2957,
   "featured": 196,
   "doubleFirst": 144,
   "bachelor": 1365,
@@ -169,12 +169,32 @@
    "file": "bit.json",
    "units": [
     {
+     "id": "法学院",
+     "name": "法学院",
+     "count": 17
+    },
+    {
+     "id": "物理学院",
+     "name": "物理学院",
+     "count": 12
+    },
+    {
+     "id": "数学与统计学院",
+     "name": "数学与统计学院",
+     "count": 11
+    },
+    {
      "id": "教务处",
      "name": "教务处",
      "count": 7
+    },
+    {
+     "id": "化学与化工学院",
+     "name": "化学与化工学院",
+     "count": 4
     }
    ],
-   "total": 7
+   "total": 51
   },
   {
    "id": "ustb",
@@ -398,7 +418,7 @@
     {
      "id": "心理学部",
      "name": "心理学部",
-     "count": 6
+     "count": 7
     },
     {
      "id": "文学院",
@@ -411,7 +431,7 @@
      "count": 3
     }
    ],
-   "total": 74
+   "total": 75
   },
   {
    "id": "4111010028",
@@ -2990,9 +3010,24 @@
      "id": "教务",
      "name": "教务",
      "count": 3
+    },
+    {
+     "id": "数学学院",
+     "name": "数学学院",
+     "count": 2
+    },
+    {
+     "id": "化学工程与技术学院",
+     "name": "化学工程与技术学院",
+     "count": 1
+    },
+    {
+     "id": "物理与光电工程学院",
+     "name": "物理与光电工程学院",
+     "count": 1
     }
    ],
-   "total": 3
+   "total": 7
   },
   {
    "id": "4114010113",
@@ -5559,12 +5594,17 @@
    "file": "neaucc.json",
    "units": [
     {
+     "id": "经济与管理学院",
+     "name": "经济与管理学院",
+     "count": 9
+    },
+    {
      "id": "教务处",
      "name": "教务处",
      "count": 6
     }
    ],
-   "total": 6
+   "total": 15
   },
   {
    "id": "4122010201",
@@ -6574,7 +6614,16 @@
    "province": "黑龙江省",
    "city": "哈尔滨市",
    "level": "本科",
-   "status": "pending"
+   "status": "active",
+   "file": "4123014560.json",
+   "units": [
+    {
+     "id": "教务",
+     "name": "教务",
+     "count": 4
+    }
+   ],
+   "total": 4
   },
   {
    "id": "4123012911",
@@ -7463,7 +7512,16 @@
    "tags": [
     "民办"
    ],
-   "status": "pending"
+   "status": "active",
+   "file": "4131013893.json",
+   "units": [
+    {
+     "id": "教务",
+     "name": "教务",
+     "count": 10
+    }
+   ],
+   "total": 10
   },
   {
    "id": "4131014423",
@@ -7843,6 +7901,16 @@
    "file": "nuaa.json",
    "units": [
     {
+     "id": "自动化学院",
+     "name": "自动化学院",
+     "count": 13
+    },
+    {
+     "id": "航天学院",
+     "name": "航天学院",
+     "count": 11
+    },
+    {
      "id": "教务处",
      "name": "教务处",
      "count": 10
@@ -7853,7 +7921,7 @@
      "count": 10
     }
    ],
-   "total": 20
+   "total": 44
   },
   {
    "id": "njust",
@@ -8260,7 +8328,16 @@
    "province": "江苏省",
    "city": "常州市",
    "level": "本科",
-   "status": "pending"
+   "status": "active",
+   "file": "4132011055.json",
+   "units": [
+    {
+     "id": "教务",
+     "name": "教务",
+     "count": 1
+    }
+   ],
+   "total": 1
   },
   {
    "id": "yzu",
@@ -9686,7 +9763,16 @@
    "province": "浙江省",
    "city": "金华市",
    "level": "本科",
-   "status": "pending"
+   "status": "active",
+   "file": "4133010345.json",
+   "units": [
+    {
+     "id": "教务",
+     "name": "教务",
+     "count": 3
+    }
+   ],
+   "total": 3
   },
   {
    "id": "hznu",
@@ -9776,7 +9862,16 @@
    "province": "浙江省",
    "city": "嘉兴市",
    "level": "本科",
-   "status": "pending"
+   "status": "active",
+   "file": "4133010354.json",
+   "units": [
+    {
+     "id": "教务",
+     "name": "教务",
+     "count": 7
+    }
+   ],
+   "total": 7
   },
   {
    "id": "4133010355",
@@ -17473,12 +17568,17 @@
    "file": "ccnu.json",
    "units": [
     {
+     "id": "物理科学与技术学院",
+     "name": "物理科学与技术学院",
+     "count": 13
+    },
+    {
      "id": "教务处",
      "name": "教务处",
-     "count": 6
+     "count": 7
     }
    ],
-   "total": 6
+   "total": 20
   },
   {
    "id": "4142010512",
@@ -18832,7 +18932,16 @@
    "province": "湖南省",
    "city": "邵阳市",
    "level": "本科",
-   "status": "pending"
+   "status": "active",
+   "file": "4143010547.json",
+   "units": [
+    {
+     "id": "教务",
+     "name": "教务",
+     "count": 3
+    }
+   ],
+   "total": 3
   },
   {
    "id": "4143010548",
@@ -20075,12 +20184,27 @@
    "file": "jnu.json",
    "units": [
     {
+     "id": "法学院",
+     "name": "法学院",
+     "count": 6
+    },
+    {
      "id": "官网",
      "name": "官网",
      "count": 5
+    },
+    {
+     "id": "管理学院",
+     "name": "管理学院",
+     "count": 4
+    },
+    {
+     "id": "物理与光电工程学院",
+     "name": "物理与光电工程学院",
+     "count": 4
     }
    ],
-   "total": 5
+   "total": 19
   },
   {
    "id": "4144010560",
@@ -20191,7 +20315,36 @@
    "tags": [
     "双一流"
    ],
-   "status": "pending"
+   "status": "active",
+   "file": "scnu.json",
+   "units": [
+    {
+     "id": "法学院",
+     "name": "法学院",
+     "count": 17
+    },
+    {
+     "id": "教育科学学院",
+     "name": "教育科学学院",
+     "count": 7
+    },
+    {
+     "id": "数学科学学院",
+     "name": "数学科学学院",
+     "count": 5
+    },
+    {
+     "id": "心理学院",
+     "name": "心理学院",
+     "count": 4
+    },
+    {
+     "id": "本科生院",
+     "name": "本科生院",
+     "count": 0
+    }
+   ],
+   "total": 33
   },
   {
    "id": "4144010576",
@@ -22890,9 +23043,34 @@
      "id": "本科生院",
      "name": "本科生院",
      "count": 11
+    },
+    {
+     "id": "化学化工学院",
+     "name": "化学化工学院",
+     "count": 11
+    },
+    {
+     "id": "数学与统计学院",
+     "name": "数学与统计学院",
+     "count": 9
+    },
+    {
+     "id": "法学院",
+     "name": "法学院",
+     "count": 7
+    },
+    {
+     "id": "物理科学与技术学院",
+     "name": "物理科学与技术学院",
+     "count": 6
+    },
+    {
+     "id": "计算机与信息科学学院",
+     "name": "计算机与信息科学学院",
+     "count": 4
     }
    ],
-   "total": 11
+   "total": 48
   },
   {
    "id": "4150010637",
@@ -23617,10 +23795,10 @@
     {
      "id": "教务处",
      "name": "教务处",
-     "count": 13
+     "count": 14
     }
    ],
-   "total": 13
+   "total": 14
   },
   {
    "id": "cdut",
@@ -24959,9 +25137,19 @@
      "id": "教务处",
      "name": "教务处",
      "count": 11
+    },
+    {
+     "id": "化学与化工学院",
+     "name": "化学与化工学院",
+     "count": 7
+    },
+    {
+     "id": "法学院",
+     "name": "法学院",
+     "count": 6
     }
    ],
-   "total": 11
+   "total": 24
   },
   {
    "id": "4152010660",
@@ -26605,9 +26793,19 @@
      "id": "教务处",
      "name": "教务处",
      "count": 9
+    },
+    {
+     "id": "物理学院",
+     "name": "物理学院",
+     "count": 3
+    },
+    {
+     "id": "数学学院",
+     "name": "数学学院",
+     "count": 2
     }
    ],
-   "total": 9
+   "total": 14
   },
   {
    "id": "xjtu",
@@ -26679,9 +26877,14 @@
      "id": "教务部",
      "name": "教务部",
      "count": 32
+    },
+    {
+     "id": "材料学院",
+     "name": "材料学院",
+     "count": 2
     }
    ],
-   "total": 32
+   "total": 34
   },
   {
    "id": "xaut",
@@ -27119,10 +27322,10 @@
     {
      "id": "教务",
      "name": "教务",
-     "count": 1
+     "count": 2
     }
    ],
-   "total": 1
+   "total": 2
   },
   {
    "id": "4161012715",

@@ -3,9 +3,24 @@
  "name": "太原理工大学",
  "province": "山西省",
  "city": "太原市",
- "generatedAt": "2026-12-14T00:37:21.864Z",
- "total": 3,
+ "generatedAt": "2026-12-14T03:24:34.748Z",
+ "total": 7,
  "bySource": [
+  {
+   "sourceId": "physics-tzgg",
+   "sourceName": "物理与光电工程学院·通知公告",
+   "count": 1
+  },
+  {
+   "sourceId": "chem-tzgg",
+   "sourceName": "化学工程与技术学院·通知公告",
+   "count": 1
+  },
+  {
+   "sourceId": "math-tzgg",
+   "sourceName": "数学学院·通知公告",
+   "count": 2
+  },
   {
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
@@ -20,6 +35,30 @@
     "教务·通知公告"
    ],
    "count": 3
+  },
+  {
+   "id": "数学学院",
+   "name": "数学学院",
+   "sources": [
+    "数学学院·通知公告"
+   ],
+   "count": 2
+  },
+  {
+   "id": "化学工程与技术学院",
+   "name": "化学工程与技术学院",
+   "sources": [
+    "化学工程与技术学院·通知公告"
+   ],
+   "count": 1
+  },
+  {
+   "id": "物理与光电工程学院",
+   "name": "物理与光电工程学院",
+   "sources": [
+    "物理与光电工程学院·通知公告"
+   ],
+   "count": 1
   }
  ],
  "sourceCatalog": [
@@ -33,14 +72,106 @@
  "sourceChecks": {
   "jwc-tzgg": {
    "name": "教务·通知公告",
-   "checkedAt": "2026-12-14T00:35:10.714Z",
-   "lastSuccessAt": "2026-12-14T00:35:10.714Z",
+   "checkedAt": "2026-12-14T03:22:08.099Z",
+   "lastSuccessAt": "2026-12-14T03:22:08.099Z",
    "outcome": "ok",
    "status": 200,
    "items": 5
+  },
+  "math-tzgg": {
+   "name": "数学学院·通知公告",
+   "checkedAt": "2026-12-14T03:22:05.510Z",
+   "lastSuccessAt": "2026-12-14T03:22:05.510Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 15
+  },
+  "physics-tzgg": {
+   "name": "物理与光电工程学院·通知公告",
+   "checkedAt": "2026-12-14T03:22:05.510Z",
+   "lastSuccessAt": "2026-12-14T03:22:05.510Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 5
+  },
+  "chem-tzgg": {
+   "name": "化学工程与技术学院·通知公告",
+   "checkedAt": "2026-12-14T03:22:05.510Z",
+   "lastSuccessAt": "2026-12-14T03:22:05.510Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 10
+  },
+  "econ-tzgg": {
+   "name": "经济管理学院·通知公告",
+   "checkedAt": "2026-12-14T03:22:05.510Z",
+   "lastSuccessAt": "2026-12-14T03:22:05.510Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 6
   }
  },
  "items": [
+  {
+   "id": "eca29c211c14ef93",
+   "sourceId": "physics-tzgg",
+   "sourceName": "物理与光电工程学院·通知公告",
+   "school": "tyut",
+   "title": "关于举办第八届太原理工大学物理学术竞赛的通知",
+   "url": "https://wlxy.tyut.edu.cn/info/1052/8553.htm",
+   "date": "2026-10-28",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-14T03:22:05.525Z",
+   "unit": "物理与光电工程学院"
+  },
+  {
+   "id": "365eb7ee113454a5",
+   "sourceId": "chem-tzgg",
+   "sourceName": "化学工程与技术学院·通知公告",
+   "school": "tyut",
+   "title": "环境与生态学院接收2027届优秀本科毕业生免试攻读研究生(含直博生）工作安排",
+   "url": "https://hgxy.tyut.edu.cn/info/1067/12126.htm",
+   "date": "2026-09-18",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-14T03:22:05.525Z",
+   "unit": "化学工程与技术学院"
+  },
+  {
+   "id": "8a26c49f1547745d",
+   "sourceId": "math-tzgg",
+   "sourceName": "数学学院·通知公告",
+   "school": "tyut",
+   "title": "关于组织我校学生参加第十八届全国大学生数学竞赛的通知",
+   "url": "https://math.tyut.edu.cn/info/1007/15533.htm",
+   "date": "2026-09-11",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-14T03:22:05.525Z",
+   "unit": "数学学院"
+  },
+  {
+   "id": "89a02008fb70c583",
+   "sourceId": "math-tzgg",
+   "sourceName": "数学学院·通知公告",
+   "school": "tyut",
+   "title": "关于组织参加2026年“高教社杯”全国大学生数学建模竞赛的通知",
+   "url": "https://math.tyut.edu.cn/info/1007/15233.htm",
+   "date": "2026-06-08",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-14T03:22:05.525Z",
+   "unit": "数学学院"
+  },
   {
    "id": "520b357b99a28b04",
    "sourceId": "jwc-tzgg",

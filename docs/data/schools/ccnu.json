@@ -3,23 +3,36 @@
  "name": "华中师范大学",
  "province": "湖北省",
  "city": "武汉市",
- "generatedAt": "2026-12-14T00:37:21.864Z",
- "total": 6,
+ "generatedAt": "2026-12-14T03:24:34.748Z",
+ "total": 20,
  "bySource": [
   {
    "sourceId": "jwc-tzgg",
    "sourceName": "教务处·通知公告",
-   "count": 6
+   "count": 7
+  },
+  {
+   "sourceId": "physics-tzgg",
+   "sourceName": "物理科学与技术学院·通知公告",
+   "count": 13
   }
  ],
  "units": [
+  {
+   "id": "物理科学与技术学院",
+   "name": "物理科学与技术学院",
+   "sources": [
+    "物理科学与技术学院·通知公告"
+   ],
+   "count": 13
+  },
   {
    "id": "教务处",
    "name": "教务处",
    "sources": [
     "教务处·通知公告"
    ],
-   "count": 6
+   "count": 7
   }
  ],
  "sourceCatalog": [
@@ -33,14 +46,84 @@
  "sourceChecks": {
   "jwc-tzgg": {
    "name": "教务处·通知公告",
-   "checkedAt": "2026-12-14T00:28:53.443Z",
-   "lastSuccessAt": "2026-12-14T00:28:53.443Z",
+   "checkedAt": "2026-12-14T03:14:03.166Z",
+   "lastSuccessAt": "2026-12-14T03:14:03.166Z",
    "outcome": "ok",
    "status": 200,
    "items": 15
+  },
+  "cs-tzgg": {
+   "name": "计算机学院·通知公告",
+   "checkedAt": "2026-12-14T03:14:00.196Z",
+   "lastSuccessAt": null,
+   "outcome": "network",
+   "status": null,
+   "items": 0
+  },
+  "math-tzgg": {
+   "name": "数学与统计学学院·通知公告",
+   "checkedAt": "2026-12-14T03:14:00.196Z",
+   "lastSuccessAt": null,
+   "outcome": "network",
+   "status": null,
+   "items": 0
+  },
+  "physics-tzgg": {
+   "name": "物理科学与技术学院·通知公告",
+   "checkedAt": "2026-12-14T03:14:00.196Z",
+   "lastSuccessAt": "2026-12-14T03:14:00.196Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 28
+  },
+  "chem-tzgg": {
+   "name": "化学学院·通知公告",
+   "checkedAt": "2026-12-14T03:14:00.196Z",
+   "lastSuccessAt": null,
+   "outcome": "network",
+   "status": null,
+   "items": 0
+  },
+  "law-tzgg": {
+   "name": "法学院·通知公告",
+   "checkedAt": "2026-12-14T03:14:00.196Z",
+   "lastSuccessAt": null,
+   "outcome": "network",
+   "status": null,
+   "items": 0
   }
  },
  "items": [
+  {
+   "id": "edc78eca021bf105",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务处·通知公告",
+   "school": "ccnu",
+   "title": "关于做好2026年转专业工作的通知",
+   "url": "https://jwc.ccnu.edu.cn/info/1103/29601.htm",
+   "date": "2026-12-14",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-14T03:14:03.177Z",
+   "unit": "教务处"
+  },
+  {
+   "id": "91f5144ed80e063d",
+   "sourceId": "physics-tzgg",
+   "sourceName": "物理科学与技术学院·通知公告",
+   "school": "ccnu",
+   "title": "2027年物理科学与技术学院收到“申请-考核”制博士考生报名材料名单公布",
+   "url": "https://phy.ccnu.edu.cn/info/1921/64091.htm",
+   "date": "2026-12-08",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-14T03:14:00.208Z",
+   "unit": "物理科学与技术学院"
+  },
   {
    "id": "675bfcfae726ab0b",
    "sourceId": "jwc-tzgg",
@@ -56,6 +139,21 @@
    "tier": "digest",
    "firstSeenAt": "2026-12-13T07:35:20.118Z",
    "unit": "教务处"
+  },
+  {
+   "id": "cf5187a39d9df573",
+   "sourceId": "physics-tzgg",
+   "sourceName": "物理科学与技术学院·通知公告",
+   "school": "ccnu",
+   "title": "2026博士学位论文答辩-徐浪（9557，12-4，16:00）",
+   "url": "https://phy.ccnu.edu.cn/info/1023/63631.htm",
+   "date": "2026-12-02",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-14T03:14:00.208Z",
+   "unit": "物理科学与技术学院"
   },
   {
    "id": "4d27390ae61fba67",
@@ -86,6 +184,66 @@
    "tier": "urgent",
    "firstSeenAt": "2026-12-13T07:35:20.118Z",
    "unit": "教务处"
+  },
+  {
+   "id": "ccf6f4fa9853bc33",
+   "sourceId": "physics-tzgg",
+   "sourceName": "物理科学与技术学院·通知公告",
+   "school": "ccnu",
+   "title": "2026博士学位论文答辩-侯俊杰（1031，12-6，10:00）",
+   "url": "https://phy.ccnu.edu.cn/info/1023/63621.htm",
+   "date": "2026-12-01",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-14T03:14:00.208Z",
+   "unit": "物理科学与技术学院"
+  },
+  {
+   "id": "6a4a8fcd871bfbb3",
+   "sourceId": "physics-tzgg",
+   "sourceName": "物理科学与技术学院·通知公告",
+   "school": "ccnu",
+   "title": "2026博士学位论文答辩-邓家力（9557，12-01，9:30）",
+   "url": "https://phy.ccnu.edu.cn/info/1023/63551.htm",
+   "date": "2026-11-30",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-14T03:14:00.208Z",
+   "unit": "物理科学与技术学院"
+  },
+  {
+   "id": "5c070ca1b7e43a07",
+   "sourceId": "physics-tzgg",
+   "sourceName": "物理科学与技术学院·通知公告",
+   "school": "ccnu",
+   "title": "2026 博士学位论文答辩陶俊琦 (9557 11/30 15:30)",
+   "url": "https://phy.ccnu.edu.cn/info/1023/62711.htm",
+   "date": "2026-11-26",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-14T03:14:00.208Z",
+   "unit": "物理科学与技术学院"
+  },
+  {
+   "id": "36140db4ce761cc2",
+   "sourceId": "physics-tzgg",
+   "sourceName": "物理科学与技术学院·通知公告",
+   "school": "ccnu",
+   "title": "2026 博士学位论文答辩夏敏 (9557 11/30 14:00)",
+   "url": "https://phy.ccnu.edu.cn/info/1023/62721.htm",
+   "date": "2026-11-26",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-14T03:14:00.208Z",
+   "unit": "物理科学与技术学院"
   },
   {
    "id": "752f4572d0b07a9f",
@@ -132,6 +290,111 @@
    "tier": "urgent",
    "firstSeenAt": "2026-12-13T07:35:20.118Z",
    "unit": "教务处"
+  },
+  {
+   "id": "ef1d0df5fedeb68b",
+   "sourceId": "physics-tzgg",
+   "sourceName": "物理科学与技术学院·通知公告",
+   "school": "ccnu",
+   "title": "物理科学与技术学院第四届大学生职业规划大赛院赛结果公示",
+   "url": "https://phy.ccnu.edu.cn/info/1401/63231.htm",
+   "date": "2026-11-06",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-14T03:14:00.208Z",
+   "unit": "物理科学与技术学院"
+  },
+  {
+   "id": "ddedfb831aa32109",
+   "sourceId": "physics-tzgg",
+   "sourceName": "物理科学与技术学院·通知公告",
+   "school": "ccnu",
+   "title": "物理科学与技术学院“格致”生涯教育与学习发展中心 2026年秋季学期“致理讲师团”拟聘用名单的公示",
+   "url": "https://phy.ccnu.edu.cn/info/1401/63191.htm",
+   "date": "2026-10-15",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-14T03:14:00.208Z",
+   "unit": "物理科学与技术学院"
+  },
+  {
+   "id": "3c67fc263b746007",
+   "sourceId": "physics-tzgg",
+   "sourceName": "物理科学与技术学院·通知公告",
+   "school": "ccnu",
+   "title": "物理科学与技术学院2027年接收推免生复试（第二次）名单",
+   "url": "https://phy.ccnu.edu.cn/info/1401/63171.htm",
+   "date": "2026-09-27",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-14T03:14:00.208Z",
+   "unit": "物理科学与技术学院"
+  },
+  {
+   "id": "2a92c8604360be1a",
+   "sourceId": "physics-tzgg",
+   "sourceName": "物理科学与技术学院·通知公告",
+   "school": "ccnu",
+   "title": "物理科学与技术学院2026级班主任助理拟聘名单公示",
+   "url": "https://phy.ccnu.edu.cn/info/1961/61061.htm",
+   "date": "2026-08-10",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-14T03:14:00.208Z",
+   "unit": "物理科学与技术学院"
+  },
+  {
+   "id": "cad620784d47f595",
+   "sourceId": "physics-tzgg",
+   "sourceName": "物理科学与技术学院·通知公告",
+   "school": "ccnu",
+   "title": "物理科学与技术学院2026年优秀大学生校园开放日活动受邀学生名单公示",
+   "url": "https://phy.ccnu.edu.cn/info/1961/61081.htm",
+   "date": "2026-07-18",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-14T03:14:00.208Z",
+   "unit": "物理科学与技术学院"
+  },
+  {
+   "id": "18c971f1a57a4929",
+   "sourceId": "physics-tzgg",
+   "sourceName": "物理科学与技术学院·通知公告",
+   "school": "ccnu",
+   "title": "物理科学与技术学院2025年本科生转专业拟录取通知",
+   "url": "https://phy.ccnu.edu.cn/info/1027/60511.htm",
+   "date": "2025-12-17",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-14T03:14:00.208Z",
+   "unit": "物理科学与技术学院"
+  },
+  {
+   "id": "414746cc45181a47",
+   "sourceId": "physics-tzgg",
+   "sourceName": "物理科学与技术学院·通知公告",
+   "school": "ccnu",
+   "title": "物理学院2025年本科生转专业面试通知",
+   "url": "https://phy.ccnu.edu.cn/info/1027/60521.htm",
+   "date": "2025-12-15",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-14T03:14:00.208Z",
+   "unit": "物理科学与技术学院"
   }
  ]
 }

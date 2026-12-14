@@ -3,16 +3,29 @@
  "name": "东北师范大学",
  "province": "吉林省",
  "city": "长春市",
- "generatedAt": "2026-12-14T00:37:21.864Z",
- "total": 6,
+ "generatedAt": "2026-12-14T03:24:34.748Z",
+ "total": 15,
  "bySource": [
   {
    "sourceId": "jwc-tzgg",
    "sourceName": "教务处·通知公告",
    "count": 6
+  },
+  {
+   "sourceId": "econ-tzgg",
+   "sourceName": "经济与管理学院·通知公告",
+   "count": 9
   }
  ],
  "units": [
+  {
+   "id": "经济与管理学院",
+   "name": "经济与管理学院",
+   "sources": [
+    "经济与管理学院·通知公告"
+   ],
+   "count": 9
+  },
   {
    "id": "教务处",
    "name": "教务处",
@@ -33,7 +46,7 @@
  "sourceChecks": {
   "jwc-tzgg": {
    "name": "教务处·通知公告",
-   "checkedAt": "2026-12-14T00:32:56.222Z",
+   "checkedAt": "2026-12-14T03:18:20.061Z",
    "lastSuccessAt": "2026-12-13T17:25:39.478Z",
    "outcome": "network",
    "status": null,
@@ -41,7 +54,7 @@
   },
   "literature-tzgg": {
    "name": "文学院·通知公告",
-   "checkedAt": "2026-12-14T00:32:54.317Z",
+   "checkedAt": "2026-12-14T03:18:19.108Z",
    "lastSuccessAt": null,
    "outcome": "network",
    "status": null,
@@ -49,15 +62,15 @@
   },
   "econ-tzgg": {
    "name": "经济与管理学院·通知公告",
-   "checkedAt": "2026-12-14T00:32:54.317Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-14T03:18:19.108Z",
+   "lastSuccessAt": "2026-12-14T03:18:19.108Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 36
   },
   "law-tzgg": {
    "name": "政法学院·通知公告",
-   "checkedAt": "2026-12-14T00:32:54.317Z",
+   "checkedAt": "2026-12-14T03:18:19.108Z",
    "lastSuccessAt": null,
    "outcome": "network",
    "status": null,
@@ -65,7 +78,7 @@
   },
   "chem-tzgg": {
    "name": "化学学院·通知公告",
-   "checkedAt": "2026-12-14T00:32:54.317Z",
+   "checkedAt": "2026-12-14T03:18:19.108Z",
    "lastSuccessAt": null,
    "outcome": "network",
    "status": null,
@@ -73,7 +86,7 @@
   },
   "geo-tzgg": {
    "name": "地理科学学院·通知公告",
-   "checkedAt": "2026-12-14T00:32:54.317Z",
+   "checkedAt": "2026-12-14T03:18:19.108Z",
    "lastSuccessAt": null,
    "outcome": "network",
    "status": null,
@@ -81,7 +94,7 @@
   },
   "math-tzgg": {
    "name": "数学与统计学院·通知公告",
-   "checkedAt": "2026-12-14T00:32:54.317Z",
+   "checkedAt": "2026-12-14T03:18:19.108Z",
    "lastSuccessAt": null,
    "outcome": "network",
    "status": null,
@@ -133,6 +146,141 @@
    "tier": "urgent",
    "firstSeenAt": "2026-12-13T07:36:46.826Z",
    "unit": "教务处"
+  },
+  {
+   "id": "8affaa6eeb5bb270",
+   "sourceId": "econ-tzgg",
+   "sourceName": "经济与管理学院·通知公告",
+   "school": "neaucc",
+   "title": "2026-11-02经济与管理学院2026年“东北师范大学卓越青年研究生导师”推荐名单",
+   "url": "https://bs.nenu.edu.cn/info/1045/8703.htm",
+   "date": "2026-11-02",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-14T03:18:19.120Z",
+   "unit": "经济与管理学院"
+  },
+  {
+   "id": "75c1f67c9c0aab20",
+   "sourceId": "econ-tzgg",
+   "sourceName": "经济与管理学院·通知公告",
+   "school": "neaucc",
+   "title": "2026-10-21第一期“科教融汇学术新星训练营”入营名单",
+   "url": "https://mp.weixin.qq.com/s/AYp5V1DOY2ifyoIPeXjPQA",
+   "date": "2026-10-21",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-14T03:18:19.120Z",
+   "unit": "经济与管理学院"
+  },
+  {
+   "id": "710d05d95a5d71eb",
+   "sourceId": "econ-tzgg",
+   "sourceName": "经济与管理学院·通知公告",
+   "school": "neaucc",
+   "title": "2026-10-19经济与管理学院关于2026年专业技术职务评聘推荐人选的公示",
+   "url": "https://bs.nenu.edu.cn/info/1045/8593.htm",
+   "date": "2026-10-19",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-14T03:18:19.120Z",
+   "unit": "经济与管理学院"
+  },
+  {
+   "id": "1dd2afc0cf6cfcb9",
+   "sourceId": "econ-tzgg",
+   "sourceName": "经济与管理学院·通知公告",
+   "school": "neaucc",
+   "title": "2026-10-152026年秋季学期经济与管理学院拟推荐硕博连读学生名单",
+   "url": "https://bs.nenu.edu.cn/info/1045/8573.htm",
+   "date": "2026-10-15",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-14T03:18:19.120Z",
+   "unit": "经济与管理学院"
+  },
+  {
+   "id": "6f9115930e612ef5",
+   "sourceId": "econ-tzgg",
+   "sourceName": "经济与管理学院·通知公告",
+   "school": "neaucc",
+   "title": "2026-10-14关于2026级全日制专业学位硕士研究生专业基础理论入学摸底考试的通知",
+   "url": "https://bs.nenu.edu.cn/info/1045/8553.htm",
+   "date": "2026-10-14",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-14T03:18:19.120Z",
+   "unit": "经济与管理学院"
+  },
+  {
+   "id": "ae652e7bfc1955d6",
+   "sourceId": "econ-tzgg",
+   "sourceName": "经济与管理学院·通知公告",
+   "school": "neaucc",
+   "title": "2026-10-10经济与管理学院2026-2027学年优秀教师奖和炜然奖教金推荐人选公示",
+   "url": "https://bs.nenu.edu.cn/info/1045/8513.htm",
+   "date": "2026-10-10",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-14T03:18:19.120Z",
+   "unit": "经济与管理学院"
+  },
+  {
+   "id": "deecc78bf523aa00",
+   "sourceId": "econ-tzgg",
+   "sourceName": "经济与管理学院·通知公告",
+   "school": "neaucc",
+   "title": "2026-10-10经济与管理学院关于2026年专业技术职务评聘申报人员材料的公示",
+   "url": "https://bs.nenu.edu.cn/info/1045/8503.htm",
+   "date": "2026-10-10",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-14T03:18:19.120Z",
+   "unit": "经济与管理学院"
+  },
+  {
+   "id": "015815c10fc2efff",
+   "sourceId": "econ-tzgg",
+   "sourceName": "经济与管理学院·通知公告",
+   "school": "neaucc",
+   "title": "2026-10-09经济与管理学院2025-2026学年研究生评奖评优结果公示",
+   "url": "https://bs.nenu.edu.cn/info/1045/8493.htm",
+   "date": "2026-10-09",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-14T03:18:19.120Z",
+   "unit": "经济与管理学院"
+  },
+  {
+   "id": "490ebad57acd1bad",
+   "sourceId": "econ-tzgg",
+   "sourceName": "经济与管理学院·通知公告",
+   "school": "neaucc",
+   "title": "2026-10-082026年秋季学期学生党员发展对象公示",
+   "url": "https://bs.nenu.edu.cn/info/1045/8483.htm",
+   "date": "2026-10-08",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-14T03:18:19.120Z",
+   "unit": "经济与管理学院"
   },
   {
    "id": "fa40e0b54bb87478",

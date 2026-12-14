@@ -3,16 +3,39 @@
  "name": "暨南大学",
  "province": "广东省",
  "city": "广州市",
- "generatedAt": "2026-12-14T00:37:21.864Z",
- "total": 5,
+ "generatedAt": "2026-12-14T03:24:34.748Z",
+ "total": 19,
  "bySource": [
+  {
+   "sourceId": "law-tzgg",
+   "sourceName": "法学院·通知公告",
+   "count": 6
+  },
+  {
+   "sourceId": "econ-tzgg",
+   "sourceName": "管理学院·通知公告",
+   "count": 4
+  },
   {
    "sourceId": "notice-list",
    "sourceName": "官网·学校公告",
    "count": 5
+  },
+  {
+   "sourceId": "physics-tzgg",
+   "sourceName": "物理与光电工程学院·通知公告",
+   "count": 4
   }
  ],
  "units": [
+  {
+   "id": "法学院",
+   "name": "法学院",
+   "sources": [
+    "法学院·通知公告"
+   ],
+   "count": 6
+  },
   {
    "id": "官网",
    "name": "官网",
@@ -20,6 +43,22 @@
     "官网·学校公告"
    ],
    "count": 5
+  },
+  {
+   "id": "管理学院",
+   "name": "管理学院",
+   "sources": [
+    "管理学院·通知公告"
+   ],
+   "count": 4
+  },
+  {
+   "id": "物理与光电工程学院",
+   "name": "物理与光电工程学院",
+   "sources": [
+    "物理与光电工程学院·通知公告"
+   ],
+   "count": 4
   }
  ],
  "sourceCatalog": [
@@ -33,14 +72,158 @@
  "sourceChecks": {
   "notice-list": {
    "name": "官网·学校公告",
-   "checkedAt": "2026-12-14T00:32:14.257Z",
-   "lastSuccessAt": "2026-12-14T00:32:14.257Z",
+   "checkedAt": "2026-12-14T03:17:41.488Z",
+   "lastSuccessAt": "2026-12-14T03:17:41.488Z",
    "outcome": "ok",
    "status": 200,
    "items": 13
+  },
+  "physics-tzgg": {
+   "name": "物理与光电工程学院·通知公告",
+   "checkedAt": "2026-12-14T03:17:40.351Z",
+   "lastSuccessAt": "2026-12-14T03:17:40.351Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 10
+  },
+  "law-tzgg": {
+   "name": "法学院·通知公告",
+   "checkedAt": "2026-12-14T03:17:40.351Z",
+   "lastSuccessAt": "2026-12-14T03:17:40.351Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 6
+  },
+  "econ-tzgg": {
+   "name": "管理学院·通知公告",
+   "checkedAt": "2026-12-14T03:17:40.351Z",
+   "lastSuccessAt": "2026-12-14T03:17:40.351Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 11
   }
  },
  "items": [
+  {
+   "id": "f564f80b62c99109",
+   "sourceId": "law-tzgg",
+   "sourceName": "法学院·通知公告",
+   "school": "jnu",
+   "title": "暨南大学知识产权法与竞争法前沿论坛系列讲座(二十二) | 巴西:知识产权、创新与对华商业机遇 2026/12/02",
+   "url": "https://law.jnu.edu.cn/2026/1202/c40682a868226/page.htm",
+   "date": "2026-12-02",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-14T03:17:40.364Z",
+   "unit": "法学院"
+  },
+  {
+   "id": "668b0cc57b939fed",
+   "sourceId": "law-tzgg",
+   "sourceName": "法学院·通知公告",
+   "school": "jnu",
+   "title": "暨南大学知识产权法与竞争法前沿论坛系列讲座(二十一) | 企业视角下的标准必要专利许可和诉讼策略 2026/12/02",
+   "url": "https://law.jnu.edu.cn/2026/1202/c40682a868225/page.htm",
+   "date": "2026-12-02",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-14T03:17:40.364Z",
+   "unit": "法学院"
+  },
+  {
+   "id": "6b89507b3e970cb1",
+   "sourceId": "law-tzgg",
+   "sourceName": "法学院·通知公告",
+   "school": "jnu",
+   "title": "暨南大学知识产权法与竞争法前沿论坛系列讲座(二十) | 生成·权属·流动--人工智能与数据治理三题 2026/12/02",
+   "url": "https://law.jnu.edu.cn/2026/1202/c40682a868224/page.htm",
+   "date": "2026-12-02",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-14T03:17:40.364Z",
+   "unit": "法学院"
+  },
+  {
+   "id": "1d2fe8b5cf0a75fd",
+   "sourceId": "law-tzgg",
+   "sourceName": "法学院·通知公告",
+   "school": "jnu",
+   "title": "暨南大学知识产权法与竞争法前沿论坛系列讲座(十九) | 知识产权(1P)法律与管理系列演讲 2026/12/02",
+   "url": "https://law.jnu.edu.cn/2026/1202/c40682a868223/page.htm",
+   "date": "2026-12-02",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-14T03:17:40.364Z",
+   "unit": "法学院"
+  },
+  {
+   "id": "a18ba0e5c68125d9",
+   "sourceId": "law-tzgg",
+   "sourceName": "法学院·通知公告",
+   "school": "jnu",
+   "title": "暨南大学知识产权法与竞争法前沿论坛系列讲座(十八) | 商标法与反不正当竟争法交叉视域下的前沿争议与热点问题 2026/12/02",
+   "url": "https://law.jnu.edu.cn/2026/1202/c40682a868222/page.htm",
+   "date": "2026-12-02",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-14T03:17:40.364Z",
+   "unit": "法学院"
+  },
+  {
+   "id": "2c21b6813e9e15c2",
+   "sourceId": "law-tzgg",
+   "sourceName": "法学院·通知公告",
+   "school": "jnu",
+   "title": "暨南大学知识产权法与竞争法前沿论坛系列讲座(十七) | 欧洲统一专利法院:成立三年以来的实践回顾 2026/12/02",
+   "url": "https://law.jnu.edu.cn/2026/1202/c40682a868221/page.htm",
+   "date": "2026-12-02",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-14T03:17:40.364Z",
+   "unit": "法学院"
+  },
+  {
+   "id": "6bf013872cbaa5be",
+   "sourceId": "econ-tzgg",
+   "sourceName": "管理学院·通知公告",
+   "school": "jnu",
+   "title": "关于开展2026年会计硕士专业学位优秀教学案例评选工作的通知",
+   "url": "https://ms.jnu.edu.cn/2026/1123/c13218a867310/page.htm",
+   "date": "2026-11-24",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-14T03:17:40.364Z",
+   "unit": "管理学院"
+  },
+  {
+   "id": "ccd02a68c3b70b95",
+   "sourceId": "econ-tzgg",
+   "sourceName": "管理学院·通知公告",
+   "school": "jnu",
+   "title": "管理学院关于拟推荐2027届优秀本科毕业生（港澳台侨及来华留学生）免试攻读暨南大学研究生的公示",
+   "url": "https://ms.jnu.edu.cn/2026/1103/c13218a865926/page.htm",
+   "date": "2026-11-03",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-14T03:17:40.364Z",
+   "unit": "管理学院"
+  },
   {
    "id": "f2717da2b0e51f80",
    "sourceId": "notice-list",
@@ -55,6 +238,81 @@
    "tier": "digest",
    "firstSeenAt": "2026-11-08T12:03:32.137Z",
    "unit": "官网"
+  },
+  {
+   "id": "e4faa202ea2e21dc",
+   "sourceId": "econ-tzgg",
+   "sourceName": "管理学院·通知公告",
+   "school": "jnu",
+   "title": "关于开展2026年会计硕士专业学位优秀学位论文评选工作的通知",
+   "url": "https://ms.jnu.edu.cn/2026/0928/c13218a863769/page.htm",
+   "date": "2026-09-30",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-14T03:17:40.364Z",
+   "unit": "管理学院"
+  },
+  {
+   "id": "d47a4a2bcb55de26",
+   "sourceId": "physics-tzgg",
+   "sourceName": "物理与光电工程学院·通知公告",
+   "school": "jnu",
+   "title": "物理与光电工程学院关于推荐第八届广东省学位委员会学科评议组及专业学位研究生教育指导委员会人选的公示",
+   "url": "https://lgxy.jnu.edu.cn/2026/0929/c15009a864011/page.htm",
+   "date": "2026-09-29",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-14T03:17:40.364Z",
+   "unit": "物理与光电工程学院"
+  },
+  {
+   "id": "ef9ff5bdea3c130a",
+   "sourceId": "econ-tzgg",
+   "sourceName": "管理学院·通知公告",
+   "school": "jnu",
+   "title": "关于第八届广东省学位委员会下设专家组织成员人选推荐的公示",
+   "url": "https://ms.jnu.edu.cn/2026/0929/c13218a863999/page.htm",
+   "date": "2026-09-29",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-14T03:17:40.364Z",
+   "unit": "管理学院"
+  },
+  {
+   "id": "ef608cbd216828b3",
+   "sourceId": "physics-tzgg",
+   "sourceName": "物理与光电工程学院·通知公告",
+   "school": "jnu",
+   "title": "物理与光电工程学院（理工学院）2027年招收推荐免试攻读博士学位研究生（直博生）的通知",
+   "url": "https://lgxy.jnu.edu.cn/2026/0817/c15009a861751/page.htm",
+   "date": "2026-08-18",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-14T03:17:40.364Z",
+   "unit": "物理与光电工程学院"
+  },
+  {
+   "id": "eab6396f17a380d4",
+   "sourceId": "physics-tzgg",
+   "sourceName": "物理与光电工程学院·通知公告",
+   "school": "jnu",
+   "title": "2027年香港理工大学与暨南大学联合培养博士研究生（双学位）项目招生简章",
+   "url": "https://lgxy.jnu.edu.cn/2026/0605/c15009a856661/page.htm",
+   "date": "2026-06-05",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-14T03:17:40.364Z",
+   "unit": "物理与光电工程学院"
   },
   {
    "id": "685eff53c9c82822",
@@ -115,6 +373,21 @@
    "tier": "digest",
    "firstSeenAt": "2026-11-08T12:03:32.137Z",
    "unit": "官网"
+  },
+  {
+   "id": "a728bb1fcedb4f93",
+   "sourceId": "physics-tzgg",
+   "sourceName": "物理与光电工程学院·通知公告",
+   "school": "jnu",
+   "title": "精业笃行夯实学工队伍建设，守正创新提升思政工作水平——广东高校大学生思想理论教育骨干辅导员工作室/暨南大学网络思政教育名辅导员工作室举办学术研究能力提升专题讲座",
+   "url": "https://lgxy.jnu.edu.cn/2022/0414/c15011a690381/page.htm",
+   "date": "2022-04-29",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-14T03:17:40.364Z",
+   "unit": "物理与光电工程学院"
   }
  ]
 }
