@@ -183,15 +183,24 @@ function unitOf(sourceName) {
  * 比如研究生院近期没发通知）就会从选择列表里消失 —— 用户就选不到它了。
  * 所以以配置为准：配置里有这个源，就必须能选。
  */
-function sourcesFromConfig(schoolId) {
-  const files = [schoolId, ...(schoolId === 'uestc' ? ['uestc-math'] : [])];
-  return files.flatMap(id => {
-    const file = path.join(repo, 'config', 'schools', id + '.yaml');
-    if (!fs.existsSync(file)) return [];
-    return (parseYaml(fs.readFileSync(file, 'utf8')).sources ?? [])
-      .filter(s => s.enabled !== false)
-      .map(s => ({ id: s.id, name: s.name ?? s.id, url: s.url, unit: unitOf(s.name ?? s.id) }));
-  });
+function sourcesFromConfig(schoolId, code) {
+  // 一所学校的源可能拆在多个配置里：<id>.yaml（校级）+ <id>-colleges*.yaml /
+  // <id>-math.yaml（学院），抓取配置也可能用学校标识码命名（4134010357*.yaml）。
+  // 全部纳入目录，否则学院栏目在选择列表里消失、sourceCatalog 只剩校级源。
+  const prefixes = [schoolId, ...(code && code !== schoolId ? [code] : [])];
+  const configDir = path.join(repo, 'config', 'schools');
+  const files = fs.readdirSync(configDir)
+    .filter((f) => f.endsWith('.yaml') && prefixes.some((p) => f === `${p}.yaml` || f.startsWith(`${p}-`)))
+    .sort((a, b) => {
+      const rank = (f) => (prefixes.some((p) => f === `${p}.yaml`) ? 0 : 1);
+      return rank(a) - rank(b) || a.localeCompare(b);
+    });
+  const seen = new Set();
+  return files.flatMap((f) =>
+    (parseYaml(fs.readFileSync(path.join(configDir, f), 'utf8')).sources ?? [])
+      .filter((s) => s.enabled !== false && !seen.has(s.id) && seen.add(s.id))
+      .map((s) => ({ id: s.id, name: s.name ?? s.id, url: s.url, unit: unitOf(s.name ?? s.id) })),
+  );
 }
 
 /**
@@ -223,8 +232,9 @@ function build() {
     bySchool.get(sid).push(item);
   }
 
-  const activeEntries = [];
-  const written = [];
+  // 同一所学校可能以短 id 和标识码两种写法出现在归档里（安徽大学 ahu /
+  // 4134010357）：先统一映射到目录 id 再合组，避免写出两份互相覆盖的归档。
+  const canonicalGroups = new Map();
   for (const [sid, items] of bySchool) {
     // 抓取配置里的 school 可能是短 id，也可能是学校标识码，还可能两者都不是
     // （`bjfu` 就没登记进 curated.json）。前两种直接命中；第三种用配置里的中文校名
@@ -235,10 +245,16 @@ function build() {
       entries.find((e) => e.code === sid) ??
       (configName ? entries.find((e) => e.name === configName) : undefined) ??
       { id: sid, code: sid, name: sid, province: '', city: '', level: '' };
-    const id = meta.id;
+    const group = canonicalGroups.get(meta.id) ?? { meta, items: [] };
+    group.items.push(...items);
+    canonicalGroups.set(meta.id, group);
+  }
 
+  const activeEntries = [];
+  const written = [];
+  for (const [id, { meta, items }] of canonicalGroups) {
     const units = [];
-    for (const name of new Set(sourcesFromConfig(id).map(s => s.unit))) units.push({ id: name, name, sources: [], count: 0 });
+    for (const name of new Set(sourcesFromConfig(id, meta.code).map(s => s.unit))) units.push({ id: name, name, sources: [], count: 0 });
     for (const item of items) {
       const unitName = unitOf(item.sourceName);
       let unit = units.find((u) => u.name === unitName);
@@ -276,9 +292,15 @@ function build() {
           total: items.length,
           bySource,
           units,
-          sourceCatalog: sourcesFromConfig(id),
-          sourceChecks: Object.fromEntries(Object.entries(checks).filter(([key]) => key.startsWith(id + ":")).map(([key, value]) => [key.slice(id.length + 1), value])),
-          items: items.map((it) => ({ ...it, unit: unitOf(it.sourceName) })),
+          sourceCatalog: sourcesFromConfig(id, meta.code),
+          sourceChecks: Object.fromEntries(
+            Object.entries(checks)
+              .filter(([key]) => key.startsWith(id + ':') || (meta.code && key.startsWith(meta.code + ':')))
+              .map(([key, value]) => [key.slice(key.indexOf(':') + 1), value]),
+          ),
+          // 条目的 school 统一成目录 id：单校文件与 dashboard 切片、节点发布
+          // 的 union 合并都按这个 id 对齐，标识码写法只留在抓取配置里。
+          items: items.map((it) => ({ ...it, school: id, unit: unitOf(it.sourceName) })),
         },
         null,
         1,

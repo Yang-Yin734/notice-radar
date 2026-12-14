@@ -194,10 +194,10 @@ sudo -u radar bash /opt/notice-radar/deploy/verify.sh --rounds 2
 2. 再改 workflow（改完 Actions 会因 `paths` 触发一轮，看那轮有没有误发通知）
 3. 观察一天：通知条数与以前是否一致（**不应变多**，变多说明两步没改全）
 
-### 6.5 节点发布电子科大数据到公开站
+### 6.5 节点发布学校数据到公开站
 
-广州节点抓到的数据默认只在节点本地，公开站的 `data/schools/uestc.json` 仍由 Actions 生成，
-Actions 抓不到国内站点时就会滞后。发布链路补上这一步：
+广州节点抓到的数据默认只在节点本地，公开站的按校数据仍由 Actions 生成，
+Actions 抓不到国内站点（尤其是浏览器渲染源）时就会滞后甚至缺校。发布链路补上这一步：
 
 1. 在节点上为运行用户生成一把**只对 `notice-radar-site` 可写**的部署密钥
    （不要复用读私有源码仓的密钥，也不要把 Actions 的 `SITE_PUSH_TOKEN` 复制到节点）：
@@ -210,13 +210,17 @@ Actions 抓不到国内站点时就会滞后。发布链路补上这一步：
    ```
 
    把公钥加到 GitHub `notice-radar-site` 仓库 Settings → Deploy keys，勾选 **Allow write access**。
-2. `notice-radar-publish.timer` 每 5 分钟跑 `deploy/publish-site.sh`：把节点
-   `history.json`/`runs.json` 与公开站现有归档做 union 合并（只增不减、跨栏目双胞胎去重），
-   只提交 `data/schools/uestc.json` 与 `feeds/uestc.xml` 两个文件。
+2. `notice-radar-publish.timer` 每 5 分钟跑 `deploy/publish-site.sh`：按节点
+   `history.json` 里实际抓到的学校自动发现（电子科大 + `poll-math.sh` 的浏览器源学校），
+   逐校与公开站现有归档做 union 合并（只增不减、跨栏目双胞胎去重；抓取配置写学校
+   标识码的按 `curated.json` 映射到短 id，公开站还没有的学校合成空基线首发），
+   提交各校 `data/schools/<id>.json`、`feeds/<id>.xml`，并把 `dashboard-data.json`
+   与选校目录 `data/schools/index.json` 的对应条目刷成合并结果。
    条目变化立刻发；只有检查时间变新时最多每 10 分钟发一次心跳。
-3. Actions 整站同步时用同一个 `tools/merge-school-site.mjs` 把公开站现有
-   `uestc.json` 与本轮生成物再合并一次，所以节点发布不会被 Actions 的旧归档覆盖；
-   dashboard/目录索引里的电子科大计数可能暂时落后于按校文件，属已知不一致。
+   部署密钥是仓库级写权限（GitHub 没有路径级限制），脚本只 add 上述数据文件。
+3. Actions 整站同步时用 `tools/preserve-site-schools.mjs` 把公开站现有全部单校归档
+   与本轮生成物逐校再合并一次（dashboard/index 同步刷），所以节点发布不会被
+   Actions 的旧归档覆盖、节点先发布的学校也不会被整站同步删掉。
 4. 通知归属：节点是电子科大唯一通知方，Actions 的电子科大主抓取、补抓与学院抓取
    都带 `--no-notify`。推送通道仍需在节点 `.env` 与配置里真正配好；发布数据不等于推送通知。
 

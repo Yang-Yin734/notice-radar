@@ -1,0 +1,18 @@
+# 牡丹江师范学院（4123010233）—— 2026-12-14 校级扩容接入，doctor 实测验证。
+# 状态：只采集不通知（collectOnly: true）。
+# 站点结构：教务通知列表，探站 10 条，最新《关于拟推荐第十五届“挑战杯”中国大学生创业计划竞赛东北振兴产业升级专项赛参赛作品》。
+school: "4123010233"
+name: 牡丹江师范学院
+sources:
+  - id: jwc-tzgg
+    name: 教务·通知公告
+    url: http://www.mdjnu.cn/tzgg1.htm
+    adapter: html-list
+    collectOnly: true
+    selectors:
+      item: 'ul li'
+      title: 'a@title'
+      link: 'a@href'
+      date: 'span'
+    include: [选课, 退课, 补选, 重修, 缓考, 补考, 考试, 四六级, 成绩, 学籍, 毕业, 学位, 推免, 保研, 奖学金, 助学金, 报名, 公示, 名单, 转专业]
+    exclude: [招聘, 招标, 采购, 中标, 成交, 校友, 捐赠]
