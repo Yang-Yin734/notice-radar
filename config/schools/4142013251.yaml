@@ -1,0 +1,17 @@
+# 湖北经济学院法商学院（4142013251）—— 2026-12-14 校级扩容 r9 staging，广州节点 doctor 验证见 manifest。
+# 状态：只采集不通知（collectOnly: true）。
+# 站点结构：通知列表（probe），探站 30 条 score 95，最新《关于 2026-2027学年第2学期教材选用结果的公示》。
+school: "4142013251"
+name: 湖北经济学院法商学院
+sources:
+  - id: jwc-tzgg
+    name: 教务·通知公告
+    url: http://www.hbfs.edu.cn/jwjx/
+    adapter: html-list
+    collectOnly: true
+    selectors:
+      item: 'ul.news_list li'
+      title: 'a'
+      link: 'a@href'
+    include: [选课, 退课, 补选, 重修, 缓考, 补考, 考试, 四六级, 成绩, 学籍, 毕业, 学位, 推免, 保研, 奖学金, 助学金, 报名, 公示, 名单, 转专业]
+    exclude: [招聘, 招标, 采购, 中标, 成交, 校友, 捐赠]

@@ -1,0 +1,17 @@
+# 四川工商学院（4151013672）—— 2026-12-14 校级扩容 r9 staging，广州节点 doctor 验证见 manifest。
+# 状态：只采集不通知（collectOnly: true）。
+# 站点结构：通知列表（probe），探站 6 条 score 47，最新《四川工商学院2026年大学生体质健康测试实施方案 10-21》。
+school: "4151013672"
+name: 四川工商学院
+sources:
+  - id: jwc-tzgg
+    name: 教务·通知公告
+    url: https://jw.stbu.edu.cn/
+    adapter: html-list
+    collectOnly: true
+    selectors:
+      item: '.neiBox ul li'
+      title: 'a'
+      link: 'a@href'
+    include: [选课, 退课, 补选, 重修, 缓考, 补考, 考试, 四六级, 成绩, 学籍, 毕业, 学位, 推免, 保研, 奖学金, 助学金, 报名, 公示, 名单, 转专业]
+    exclude: [招聘, 招标, 采购, 中标, 成交, 校友, 捐赠]

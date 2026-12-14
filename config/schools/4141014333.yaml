@@ -1,0 +1,17 @@
+# 郑州升达经贸管理学院（4141014333）—— 2026-12-14 校级扩容 r9 staging，广州节点 doctor 验证见 manifest。
+# 状态：只采集不通知（collectOnly: true）。
+# 站点结构：通知列表（probe），探站 15 条 score 113，最新《关于2026年校级课程思政示范课程认定结果的公示》。
+school: "4141014333"
+name: 郑州升达经贸管理学院
+sources:
+  - id: jwc-tzgg
+    name: 教务·通知公告
+    url: https://www.shengda.edu.cn/jwc/jwgg.htm
+    adapter: html-list
+    collectOnly: true
+    selectors:
+      item: '.text-list ul li'
+      title: 'a'
+      link: 'a@href'
+    include: [选课, 退课, 补选, 重修, 缓考, 补考, 考试, 四六级, 成绩, 学籍, 毕业, 学位, 推免, 保研, 奖学金, 助学金, 报名, 公示, 名单, 转专业]
+    exclude: [招聘, 招标, 采购, 中标, 成交, 校友, 捐赠]
