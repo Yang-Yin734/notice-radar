@@ -1,0 +1,84 @@
+# 华北水利水电大学学院级通知源（staging，未接入 registry）
+#
+# 2026-12-14 广州节点直抓探站：以下 6 个源待 doctor 复核（材料学院42条/score97、公共管理学院16条/score94、电气工程学院10条/score87、电子工程学院10条/score84、数学与统计学院8条/score38、能源与动力工程学院5条/score34）。
+# 学院源只采集不推送（collectOnly）。
+
+school: "4141010078"
+name: 华北水利水电大学
+
+sources:
+  - id: materials-tzgg
+    name: 材料学院·通知公告
+    url: https://www2.ncwu.edu.cn/cailiao/
+    adapter: html-list
+    collectOnly: true
+    selectors:
+      item: 'ul li'
+      title: 'a@title'
+      link: 'a@href'
+      date: 'span'
+    include: [选课, 退课, 补选, 重修, 缓考, 补考, 考试, 四六级, 成绩, 学籍, 毕业, 学位, 推免, 保研, 奖学金, 助学金, 报名, 公示, 名单, 转专业, 竞赛, 大创, 培养方案]
+    exclude: [招聘, 招标, 采购, 中标, 成交, 校友, 捐赠]
+
+  - id: sem-tzgg
+    name: 公共管理学院·通知公告
+    url: https://www2.ncwu.edu.cn/gongguan/
+    adapter: html-list
+    collectOnly: true
+    selectors:
+      item: 'ul li'
+      title: 'span.title'
+      link: 'a@href'
+      date: '.time'
+    include: [选课, 退课, 补选, 重修, 缓考, 补考, 考试, 四六级, 成绩, 学籍, 毕业, 学位, 推免, 保研, 奖学金, 助学金, 报名, 公示, 名单, 转专业, 竞赛, 大创, 培养方案]
+    exclude: [招聘, 招标, 采购, 中标, 成交, 校友, 捐赠]
+
+  - id: electrical-tzgg
+    name: 电气工程学院·通知公告
+    url: https://www2.ncwu.edu.cn/dianqi/xydt/tzgg.htm
+    adapter: html-list
+    collectOnly: true
+    selectors:
+      item: 'ul li'
+      title: 'a'
+      link: 'a@href'
+      date: 'span'
+    include: [选课, 退课, 补选, 重修, 缓考, 补考, 考试, 四六级, 成绩, 学籍, 毕业, 学位, 推免, 保研, 奖学金, 助学金, 报名, 公示, 名单, 转专业, 竞赛, 大创, 培养方案]
+    exclude: [招聘, 招标, 采购, 中标, 成交, 校友, 捐赠]
+
+  - id: ee-tzgg
+    name: 电子工程学院·通知公告
+    url: https://www2.ncwu.edu.cn/wuli/tzgg.htm
+    adapter: html-list
+    collectOnly: true
+    selectors:
+      item: 'ul li'
+      title: 'a@title'
+      link: 'a@href'
+      date: 'span'
+    include: [选课, 退课, 补选, 重修, 缓考, 补考, 考试, 四六级, 成绩, 学籍, 毕业, 学位, 推免, 保研, 奖学金, 助学金, 报名, 公示, 名单, 转专业, 竞赛, 大创, 培养方案]
+    exclude: [招聘, 招标, 采购, 中标, 成交, 校友, 捐赠]
+
+  - id: math-tzgg
+    name: 数学与统计学院·通知公告
+    url: https://www2.ncwu.edu.cn/shuxue/xwtz/tzgg.htm
+    adapter: html-list
+    collectOnly: true
+    selectors:
+      item: 'ul li'
+      title: 'a@title'
+      link: 'a@href'
+    include: [选课, 退课, 补选, 重修, 缓考, 补考, 考试, 四六级, 成绩, 学籍, 毕业, 学位, 推免, 保研, 奖学金, 助学金, 报名, 公示, 名单, 转专业, 竞赛, 大创, 培养方案]
+    exclude: [招聘, 招标, 采购, 中标, 成交, 校友, 捐赠]
+
+  - id: energy-tzgg
+    name: 能源与动力工程学院·通知公告
+    url: https://www2.ncwu.edu.cn/nydl/
+    adapter: html-list
+    collectOnly: true
+    selectors:
+      item: '.news li'
+      title: 'a'
+      link: 'a@href'
+    include: [选课, 退课, 补选, 重修, 缓考, 补考, 考试, 四六级, 成绩, 学籍, 毕业, 学位, 推免, 保研, 奖学金, 助学金, 报名, 公示, 名单, 转专业, 竞赛, 大创, 培养方案]
+    exclude: [招聘, 招标, 采购, 中标, 成交, 校友, 捐赠]

@@ -1,0 +1,17 @@
+# 南京理工大学紫金学院（4132013654）—— 2026-12-14 校级扩容 r8 staging，广州节点 doctor 验证见 manifest。
+# 状态：只采集不通知（collectOnly: true）。
+# 站点结构：通知列表（refine窄选择器），探站 8 条 score 87，最新《2026-2027学年第一学期期末考试表（高淳第16周）》。
+school: "4132013654"
+name: 南京理工大学紫金学院
+sources:
+  - id: jwc-tzgg
+    name: 教务·通知公告
+    url: http://zj.njust.edu.cn/jwc/
+    adapter: html-list
+    collectOnly: true
+    selectors:
+      item: '#wp_news_w23 li'
+      title: 'a'
+      link: 'a@href'
+    include: [选课, 退课, 补选, 重修, 缓考, 补考, 考试, 四六级, 成绩, 学籍, 毕业, 学位, 推免, 保研, 奖学金, 助学金, 报名, 公示, 名单, 转专业]
+    exclude: [招聘, 招标, 采购, 中标, 成交, 校友, 捐赠]

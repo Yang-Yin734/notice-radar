@@ -1,0 +1,17 @@
+# 南京工业大学浦江学院（4132013905）—— 2026-12-14 校级扩容 r8 staging，广州节点 doctor 验证见 manifest。
+# 状态：只采集不通知（collectOnly: true）。
+# 站点结构：通知列表（probe），探站 15 条 score 113，最新《关于我校新增学士学位授权专业审核结果的公示 关于我校新增学士学位授权专业审核结果的公示 发布时间 2026-12-11 》。
+school: "4132013905"
+name: 南京工业大学浦江学院
+sources:
+  - id: jwc-tzgg
+    name: 教务·通知公告
+    url: https://jwc.njpji.edu.cn/column/34/
+    adapter: html-list
+    collectOnly: true
+    selectors:
+      item: 'div.e_box.p_news.dialog > div'
+      title: 'a.e_title'
+      link: 'a.e_title@href'
+    include: [选课, 退课, 补选, 重修, 缓考, 补考, 考试, 四六级, 成绩, 学籍, 毕业, 学位, 推免, 保研, 奖学金, 助学金, 报名, 公示, 名单, 转专业]
+    exclude: [招聘, 招标, 采购, 中标, 成交, 校友, 捐赠]
