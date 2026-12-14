@@ -92,3 +92,10 @@ test('体验：内联脚本必须能通过语法解析（模板转义吃掉反�
   assert.ok(scripts.length >= 2, '应有主题脚本和主脚本');
   for (const code of scripts) assert.doesNotThrow(() => new Function(code));
 });
+
+test('体验：栏目 chips 只显示已勾选学院的来源（未勾学院不出现空栏目）', () => {
+  const html = render();
+  assert.match(html, /if \(state\.units\.indexOf\(unitOf\(it\)\) >= 0\) allowed\[it\.sourceId\] = 1;/, '按已勾选学院算允许的来源');
+  assert.match(html, /if \(!allowed \|\| allowed\[s\.sourceId\]\) rows\.push/, '未勾选学院的来源不进 chips');
+  assert.match(html, /renderUnitChips\(school\); renderSchoolState\(\); renderChips\(\); renderList\(\);/, '勾选变化同步刷新 chips');
+});

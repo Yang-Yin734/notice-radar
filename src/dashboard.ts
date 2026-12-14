@@ -618,7 +618,19 @@ export function renderDashboard(history: History, options: DashboardOptions = {}
   function renderChips() {
     renderSourceHealth();
     var rows = [['all', '全部']];
-    BOOT.bySource.forEach(function (s) { rows.push([s.sourceId, s.sourceName]); });
+    // 栏目 chips 只显示当前筛选下真有通知的来源：
+    // 选了学校就只留已勾选学院/栏目的源，没勾的学院栏目不出现（点了也只会是空列表）
+    var allowed = null;
+    if (state.school) {
+      allowed = {};
+      state.items.forEach(function (it) {
+        if (state.units.indexOf(unitOf(it)) >= 0) allowed[it.sourceId] = 1;
+      });
+    }
+    BOOT.bySource.forEach(function (s) {
+      if (!allowed || allowed[s.sourceId]) rows.push([s.sourceId, s.sourceName]);
+    });
+    if (state.source !== 'all' && !rows.some(function (r) { return r[0] === state.source; })) state.source = 'all';
     document.getElementById('chips').innerHTML = rows.map(function (r) {
       var active = state.source === r[0];
       return '<button class="chip' + (active ? ' active' : '') + '" aria-pressed="' + active +
@@ -955,7 +967,7 @@ export function renderDashboard(history: History, options: DashboardOptions = {}
         var i = state.units.indexOf(n);
         if (i >= 0) state.units.splice(i, 1); else state.units.push(n);
         lsWrite(KEY_UNITS, state.units);
-        renderUnitChips(school); renderSchoolState(); renderList();
+        renderUnitChips(school); renderSchoolState(); renderChips(); renderList();
       });
     });
   }
@@ -1132,13 +1144,13 @@ export function renderDashboard(history: History, options: DashboardOptions = {}
       if (!s) return;
       state.units = (s.units || []).map(function (u) { return u.name; });
       lsWrite(KEY_UNITS, state.units);
-      renderUnitChips(s); renderSchoolState(); renderList();
+      renderUnitChips(s); renderSchoolState(); renderChips(); renderList();
     });
     document.getElementById('unit-none').addEventListener('click', function () {
       var s = schoolById(state.pendingSchool || state.school);
       state.units = [];
       lsWrite(KEY_UNITS, state.units);
-      renderUnitChips(s); renderSchoolState(); renderList();
+      renderUnitChips(s); renderSchoolState(); renderChips(); renderList();
     });
     // 回过头的用户：直接恢复上次选的学校
     if (state.school) ensureIndex().then(function () { return applySchool(state.school); });
