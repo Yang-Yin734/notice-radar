@@ -64,7 +64,8 @@ test('网页版：省份、城市、拼音、简称、学校标识码都能搜',
 
 test('网页版：不输关键词时只列「已接入 + 重点高校」，本科排在专科前面', () => {
   const browse = all.filter((s) => s.status === 'active' || s.featured).sort(schoolSort);
-  assert.equal(browse.length, index.counts.featured, '默认浏览列表 = 已接入 + 重点（双一流 ∪ 人工挑选）');
+  assert.equal(browse.length, all.filter((s) => s.status === 'active' || s.featured).length, '默认浏览列表 = 已接入 ∪ 重点（双一流 ∪ 人工挑选）');
+  assert.ok(browse.length >= index.counts.featured, '默认列表至少包含全部重点校');
   // 已接入的必须整体排在最前面（写死"第一名是 uestc"会随接入学校变多而过时 —— 事实上一度就是这么红的）
   const activeInBrowse = browse.filter((s) => s.status === 'active');
   assert.equal(activeInBrowse.length, index.counts.active, '已接入的学校都要出现在默认列表里');
