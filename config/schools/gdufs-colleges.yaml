@@ -1,0 +1,83 @@
+# 广东外语外贸大学学院级通知源（staging，未接入 registry）
+#
+# 2026-12-14 广州节点直抓探站：以下 6 个源doctor ✓ 全部正常（条目数见 manifest.json）（经济贸易学院12条/score99、社会与公共管理学院10条/score90、英语教育学院10条/score84、亚非语言文化学院12条/score75、中国语言文化学院18条/score74、英语语言文化学院19条/score36）。
+# 学院源只采集不推送（collectOnly）。
+
+school: gdufs
+name: 广东外语外贸大学
+
+sources:
+  - id: econ-tzgg
+    name: 经济贸易学院·通知公告
+    url: https://jingmao.gdufs.edu.cn/gjhz/tzgg.htm
+    adapter: html-list
+    collectOnly: true
+    selectors:
+      item: '.item'
+      title: 'a@title'
+      link: 'a@href'
+    include: [选课, 退课, 补选, 重修, 缓考, 补考, 考试, 四六级, 成绩, 学籍, 毕业, 学位, 推免, 保研, 奖学金, 助学金, 报名, 公示, 名单, 转专业, 竞赛, 大创, 培养方案]
+    exclude: [招聘, 招标, 采购, 中标, 成交, 校友, 捐赠]
+
+  - id: sem-tzgg
+    name: 社会与公共管理学院·通知公告
+    url: https://zg.gdufs.edu.cn/index/tzgg1.htm
+    adapter: html-list
+    collectOnly: true
+    selectors:
+      item: 'ul li'
+      title: '.title a'
+      link: 'a@href'
+      date: '.time'
+    include: [选课, 退课, 补选, 重修, 缓考, 补考, 考试, 四六级, 成绩, 学籍, 毕业, 学位, 推免, 保研, 奖学金, 助学金, 报名, 公示, 名单, 转专业, 竞赛, 大创, 培养方案]
+    exclude: [招聘, 招标, 采购, 中标, 成交, 校友, 捐赠]
+
+  - id: education-tzgg
+    name: 英语教育学院·通知公告
+    url: https://see.gdufs.edu.cn/index/tzgg.htm
+    adapter: html-list
+    collectOnly: true
+    selectors:
+      item: 'ul li'
+      title: 'a'
+      link: 'a@href'
+      date: 'span'
+    include: [选课, 退课, 补选, 重修, 缓考, 补考, 考试, 四六级, 成绩, 学籍, 毕业, 学位, 推免, 保研, 奖学金, 助学金, 报名, 公示, 名单, 转专业, 竞赛, 大创, 培养方案]
+    exclude: [招聘, 招标, 采购, 中标, 成交, 校友, 捐赠]
+
+  - id: chem-tzgg
+    name: 亚非语言文化学院·通知公告
+    url: https://faas.gdufs.edu.cn/index/tzgg.htm
+    adapter: html-list
+    collectOnly: true
+    selectors:
+      item: 'ul li'
+      title: 'a@title'
+      link: 'a@href'
+      date: 'span'
+    include: [选课, 退课, 补选, 重修, 缓考, 补考, 考试, 四六级, 成绩, 学籍, 毕业, 学位, 推免, 保研, 奖学金, 助学金, 报名, 公示, 名单, 转专业, 竞赛, 大创, 培养方案]
+    exclude: [招聘, 招标, 采购, 中标, 成交, 校友, 捐赠]
+
+  - id: zwxy-tzgg
+    name: 中国语言文化学院·通知公告
+    url: https://zwxy.gdufs.edu.cn/index/tzgg1.htm
+    adapter: html-list
+    collectOnly: true
+    selectors:
+      item: 'ul li'
+      title: 'a@title'
+      link: 'a@href'
+    include: [选课, 退课, 补选, 重修, 缓考, 补考, 考试, 四六级, 成绩, 学籍, 毕业, 学位, 推免, 保研, 奖学金, 助学金, 报名, 公示, 名单, 转专业, 竞赛, 大创, 培养方案]
+    exclude: [招聘, 招标, 采购, 中标, 成交, 校友, 捐赠]
+
+  - id: felc-tzgg
+    name: 英语语言文化学院·通知公告
+    url: https://felc.gdufs.edu.cn/bksjy/jwtz.htm
+    adapter: html-list
+    collectOnly: true
+    selectors:
+      item: 'ul li'
+      title: 'a@title'
+      link: 'a@href'
+    include: [选课, 退课, 补选, 重修, 缓考, 补考, 考试, 四六级, 成绩, 学籍, 毕业, 学位, 推免, 保研, 奖学金, 助学金, 报名, 公示, 名单, 转专业, 竞赛, 大创, 培养方案]
+    exclude: [招聘, 招标, 采购, 中标, 成交, 校友, 捐赠]
