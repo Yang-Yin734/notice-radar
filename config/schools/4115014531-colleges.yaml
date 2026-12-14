@@ -1,0 +1,86 @@
+# 内蒙古艺术学院学院级通知源（staging，未接入 registry）
+#
+# 2026-12-14 广州节点直抓探站：以下 6 个源待 doctor 复核（设计学院15条/score101、音乐学院15条/score101、通识教育学院15条/score93、艺术与科技学院10条/score92、马克思主义学院9条/score90、戏剧影视学院5条/score79）。
+# 学院源只采集不推送（collectOnly）。
+
+school: "4115014531"
+name: 内蒙古艺术学院
+
+sources:
+  - id: art-tzgg
+    name: 设计学院·通知公告
+    url: https://sjxy.imac.edu.cn/html-sjxy/tzgg/
+    adapter: html-list
+    collectOnly: true
+    selectors:
+      item: '.item'
+      title: 'a'
+      link: 'a@href'
+      date: 'span'
+    include: [选课, 退课, 补选, 重修, 缓考, 补考, 考试, 四六级, 成绩, 学籍, 毕业, 学位, 推免, 保研, 奖学金, 助学金, 报名, 公示, 名单, 转专业, 竞赛, 大创, 培养方案]
+    exclude: [招聘, 招标, 采购, 中标, 成交, 校友, 捐赠]
+
+  - id: music-tzgg
+    name: 音乐学院·通知公告
+    url: https://yyxy.imac.edu.cn/html-yyxy/tzgg/
+    adapter: html-list
+    collectOnly: true
+    selectors:
+      item: '.item'
+      title: 'a'
+      link: 'a@href'
+      date: 'span'
+    include: [选课, 退课, 补选, 重修, 缓考, 补考, 考试, 四六级, 成绩, 学籍, 毕业, 学位, 推免, 保研, 奖学金, 助学金, 报名, 公示, 名单, 转专业, 竞赛, 大创, 培养方案]
+    exclude: [招聘, 招标, 采购, 中标, 成交, 校友, 捐赠]
+
+  - id: education-tzgg
+    name: 通识教育学院·通知公告
+    url: https://szgg.imac.edu.cn/html-szgg/tztg/
+    adapter: html-list
+    collectOnly: true
+    selectors:
+      item: '.item'
+      title: 'a'
+      link: 'a@href'
+      date: 'span'
+    include: [选课, 退课, 补选, 重修, 缓考, 补考, 考试, 四六级, 成绩, 学籍, 毕业, 学位, 推免, 保研, 奖学金, 助学金, 报名, 公示, 名单, 转专业, 竞赛, 大创, 培养方案]
+    exclude: [招聘, 招标, 采购, 中标, 成交, 校友, 捐赠]
+
+  - id: yk-tzgg
+    name: 艺术与科技学院·通知公告
+    url: https://yk.imac.edu.cn/html-it/tzgg2/
+    adapter: html-list
+    collectOnly: true
+    selectors:
+      item: '.item'
+      title: 'a'
+      link: 'a@href'
+      date: 'span'
+    include: [选课, 退课, 补选, 重修, 缓考, 补考, 考试, 四六级, 成绩, 学籍, 毕业, 学位, 推免, 保研, 奖学金, 助学金, 报名, 公示, 名单, 转专业, 竞赛, 大创, 培养方案]
+    exclude: [招聘, 招标, 采购, 中标, 成交, 校友, 捐赠]
+
+  - id: marxism-tzgg
+    name: 马克思主义学院·通知公告
+    url: https://jgzz.imac.edu.cn/html-jgzz/tzgg2/
+    adapter: html-list
+    collectOnly: true
+    selectors:
+      item: '.item'
+      title: 'a'
+      link: 'a@href'
+      date: 'span'
+    include: [选课, 退课, 补选, 重修, 缓考, 补考, 考试, 四六级, 成绩, 学籍, 毕业, 学位, 推免, 保研, 奖学金, 助学金, 报名, 公示, 名单, 转专业, 竞赛, 大创, 培养方案]
+    exclude: [招聘, 招标, 采购, 中标, 成交, 校友, 捐赠]
+
+  - id: ysxy-tzgg
+    name: 戏剧影视学院·通知公告
+    url: https://ysxy.imac.edu.cn/html-ysxy/tzgg/
+    adapter: html-list
+    collectOnly: true
+    selectors:
+      item: '.item'
+      title: 'a'
+      link: 'a@href'
+      date: 'span'
+    include: [选课, 退课, 补选, 重修, 缓考, 补考, 考试, 四六级, 成绩, 学籍, 毕业, 学位, 推免, 保研, 奖学金, 助学金, 报名, 公示, 名单, 转专业, 竞赛, 大创, 培养方案]
+    exclude: [招聘, 招标, 采购, 中标, 成交, 校友, 捐赠]
