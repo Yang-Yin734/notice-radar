@@ -3,9 +3,19 @@
  "name": "江苏大学",
  "province": "江苏省",
  "city": "镇江市",
- "generatedAt": "2026-12-14T03:55:04.691Z",
- "total": 9,
+ "generatedAt": "2026-12-14T04:25:26.634Z",
+ "total": 20,
  "bySource": [
+  {
+   "sourceId": "energy-tzgg",
+   "sourceName": "能源与动力工程学院·通知公告",
+   "count": 4
+  },
+  {
+   "sourceId": "pharm-tzgg",
+   "sourceName": "药学院·通知公告",
+   "count": 7
+  },
   {
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
@@ -20,6 +30,28 @@
     "教务·通知公告"
    ],
    "count": 9
+  },
+  {
+   "id": "药学院",
+   "name": "药学院",
+   "sources": [
+    "药学院·通知公告"
+   ],
+   "count": 7
+  },
+  {
+   "id": "能源与动力工程学院",
+   "name": "能源与动力工程学院",
+   "sources": [
+    "能源与动力工程学院·通知公告"
+   ],
+   "count": 4
+  },
+  {
+   "id": "临床医学与医学检验学院",
+   "name": "临床医学与医学检验学院",
+   "sources": [],
+   "count": 0
   }
  ],
  "sourceCatalog": [
@@ -28,19 +60,151 @@
    "name": "教务·通知公告",
    "url": "https://jwc.ujs.edu.cn/jxyx/xsxk.htm",
    "unit": "教务"
+  },
+  {
+   "id": "energy-tzgg",
+   "name": "能源与动力工程学院·通知公告",
+   "url": "https://sepe.ujs.edu.cn/index/tzgg.htm",
+   "unit": "能源与动力工程学院"
+  },
+  {
+   "id": "med-tzgg",
+   "name": "临床医学与医学检验学院·通知公告",
+   "url": "https://lcjy.ujs.edu.cn/index/tzgg.htm",
+   "unit": "临床医学与医学检验学院"
+  },
+  {
+   "id": "pharm-tzgg",
+   "name": "药学院·通知公告",
+   "url": "https://phar.ujs.edu.cn/xwgg/tzgg.htm",
+   "unit": "药学院"
   }
  ],
  "sourceChecks": {
   "jwc-tzgg": {
    "name": "教务·通知公告",
-   "checkedAt": "2026-12-14T03:52:46.244Z",
-   "lastSuccessAt": "2026-12-14T03:52:46.244Z",
+   "checkedAt": "2026-12-14T04:23:26.064Z",
+   "lastSuccessAt": "2026-12-14T04:23:26.064Z",
    "outcome": "ok",
    "status": 200,
    "items": 32
+  },
+  "energy-tzgg": {
+   "name": "能源与动力工程学院·通知公告",
+   "checkedAt": "2026-12-14T04:23:24.689Z",
+   "lastSuccessAt": "2026-12-14T04:23:24.689Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 17
+  },
+  "med-tzgg": {
+   "name": "临床医学与医学检验学院·通知公告",
+   "checkedAt": "2026-12-14T04:23:24.689Z",
+   "lastSuccessAt": null,
+   "outcome": "network",
+   "status": null,
+   "items": 0
+  },
+  "pharm-tzgg": {
+   "name": "药学院·通知公告",
+   "checkedAt": "2026-12-14T04:23:24.689Z",
+   "lastSuccessAt": "2026-12-14T04:23:24.689Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 10
   }
  },
  "items": [
+  {
+   "id": "10e11740d0b4d552",
+   "sourceId": "energy-tzgg",
+   "sourceName": "能源与动力工程学院·通知公告",
+   "school": "ujs",
+   "title": "2026年江苏省研究生节能低碳科研创新实践大赛决赛获奖名单公示",
+   "url": "https://sepe.ujs.edu.cn/info/1081/30461.htm",
+   "date": "2026-12-10",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-14T04:23:24.702Z",
+   "unit": "能源与动力工程学院"
+  },
+  {
+   "id": "0e824068536f788c",
+   "sourceId": "pharm-tzgg",
+   "sourceName": "药学院·通知公告",
+   "school": "ujs",
+   "title": "2025级硕士研究生开题名单公示",
+   "url": "https://phar.ujs.edu.cn/info/1105/40829.htm",
+   "date": "2026-12-09",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-14T04:23:24.702Z",
+   "unit": "药学院"
+  },
+  {
+   "id": "d56f166ef28e12e6",
+   "sourceId": "pharm-tzgg",
+   "sourceName": "药学院·通知公告",
+   "school": "ujs",
+   "title": "药学院2026年下半年预备党员转正公示",
+   "url": "https://phar.ujs.edu.cn/info/1105/40599.htm",
+   "date": "2026-12-04",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-14T04:23:24.702Z",
+   "unit": "药学院"
+  },
+  {
+   "id": "5303d90b888caff8",
+   "sourceId": "pharm-tzgg",
+   "sourceName": "药学院·通知公告",
+   "school": "ujs",
+   "title": "药学院2026年下半年接收预备党员公示",
+   "url": "https://phar.ujs.edu.cn/info/1105/40579.htm",
+   "date": "2026-12-04",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-14T04:23:24.702Z",
+   "unit": "药学院"
+  },
+  {
+   "id": "1befdd6675e9d223",
+   "sourceId": "pharm-tzgg",
+   "sourceName": "药学院·通知公告",
+   "school": "ujs",
+   "title": "药学院硕士研究生学位论文答辩公示信息表(2026年12月)",
+   "url": "https://phar.ujs.edu.cn/info/1105/40529.htm",
+   "date": "2026-12-03",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-14T04:23:24.702Z",
+   "unit": "药学院"
+  },
+  {
+   "id": "e6057531d3c89835",
+   "sourceId": "pharm-tzgg",
+   "sourceName": "药学院·通知公告",
+   "school": "ujs",
+   "title": "药学院大型仪器设备及部分设备开放共享收费公示",
+   "url": "https://phar.ujs.edu.cn/info/1105/40159.htm",
+   "date": "2026-11-23",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-14T04:23:24.702Z",
+   "unit": "药学院"
+  },
   {
    "id": "6dec8b262c1ea232",
    "sourceId": "jwc-tzgg",
@@ -120,6 +284,21 @@
    "unit": "教务"
   },
   {
+   "id": "4f305fce0cd76d77",
+   "sourceId": "energy-tzgg",
+   "sourceName": "能源与动力工程学院·通知公告",
+   "school": "ujs",
+   "title": "能动学院2025-2026学年第二学期期末考试监考安排（集中考）",
+   "url": "https://sepe.ujs.edu.cn/info/1081/8181.htm",
+   "date": "2026-06-22",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-14T04:23:24.702Z",
+   "unit": "能源与动力工程学院"
+  },
+  {
    "id": "4d207e3c78bf38f2",
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
@@ -133,6 +312,36 @@
    "tier": "urgent",
    "firstSeenAt": "2026-11-08T12:09:05.710Z",
    "unit": "教务"
+  },
+  {
+   "id": "a35f2d9cdf1038ce",
+   "sourceId": "pharm-tzgg",
+   "sourceName": "药学院·通知公告",
+   "school": "ujs",
+   "title": "药学院硕士研究生学位论文答辩公示信息表（2026.6.10）",
+   "url": "https://phar.ujs.edu.cn/info/1105/37889.htm",
+   "date": "2026-06-10",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-14T04:23:24.702Z",
+   "unit": "药学院"
+  },
+  {
+   "id": "2095c262322f45eb",
+   "sourceId": "pharm-tzgg",
+   "sourceName": "药学院·通知公告",
+   "school": "ujs",
+   "title": "药学院2026年校研究生优秀学位论文推荐实施细则",
+   "url": "https://phar.ujs.edu.cn/info/1105/37769.htm",
+   "date": "2026-05-18",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-14T04:23:24.702Z",
+   "unit": "药学院"
   },
   {
    "id": "348f5de2d41a1b7e",
@@ -180,6 +389,36 @@
    "tier": "urgent",
    "firstSeenAt": "2026-11-08T12:09:05.710Z",
    "unit": "教务"
+  },
+  {
+   "id": "882d79c50f0e4bde",
+   "sourceId": "energy-tzgg",
+   "sourceName": "能源与动力工程学院·通知公告",
+   "school": "ujs",
+   "title": "能动学院2025-2026学年第一学期期末考试监考安排（集中考+部分分散考）",
+   "url": "https://sepe.ujs.edu.cn/info/1081/8061.htm",
+   "date": "2025-12-17",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-14T04:23:24.702Z",
+   "unit": "能源与动力工程学院"
+  },
+  {
+   "id": "af9f945bae1c7f4a",
+   "sourceId": "energy-tzgg",
+   "sourceName": "能源与动力工程学院·通知公告",
+   "school": "ujs",
+   "title": "能动力学院2025年度教师教学创新大赛获奖名单",
+   "url": "https://sepe.ujs.edu.cn/info/1081/7971.htm",
+   "date": "2025-10-23",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-14T04:23:24.702Z",
+   "unit": "能源与动力工程学院"
   }
  ]
 }

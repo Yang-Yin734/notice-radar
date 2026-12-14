@@ -3,23 +3,36 @@
  "name": "大连理工大学",
  "province": "辽宁省",
  "city": "大连市",
- "generatedAt": "2026-12-14T03:55:04.691Z",
- "total": 4,
+ "generatedAt": "2026-12-14T04:25:26.634Z",
+ "total": 8,
  "bySource": [
+  {
+   "sourceId": "me-tzgg",
+   "sourceName": "机械工程学院·通知公告",
+   "count": 6
+  },
   {
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
-   "count": 4
+   "count": 2
   }
  ],
  "units": [
+  {
+   "id": "机械工程学院",
+   "name": "机械工程学院",
+   "sources": [
+    "机械工程学院·通知公告"
+   ],
+   "count": 6
+  },
   {
    "id": "教务",
    "name": "教务",
    "sources": [
     "教务·通知公告"
    ],
-   "count": 4
+   "count": 2
   },
   {
    "id": "电气工程学院",
@@ -30,12 +43,6 @@
   {
    "id": "化学学院",
    "name": "化学学院",
-   "sources": [],
-   "count": 0
-  },
-  {
-   "id": "机械工程学院",
-   "name": "机械工程学院",
    "sources": [],
    "count": 0
   },
@@ -105,7 +112,7 @@
  "sourceChecks": {
   "jwc-tzgg": {
    "name": "教务·通知公告",
-   "checkedAt": "2026-12-14T03:45:08.763Z",
+   "checkedAt": "2026-12-14T04:14:42.609Z",
    "lastSuccessAt": "2026-12-13T23:32:41.881Z",
    "outcome": "network",
    "status": null,
@@ -113,7 +120,7 @@
   },
   "econ-tzgg": {
    "name": "经济管理学院·通知公告",
-   "checkedAt": "2026-12-14T03:45:07.076Z",
+   "checkedAt": "2026-12-14T04:14:41.396Z",
    "lastSuccessAt": null,
    "outcome": "network",
    "status": null,
@@ -121,7 +128,7 @@
   },
   "chem-tzgg": {
    "name": "化学学院·通知公告",
-   "checkedAt": "2026-12-14T03:45:07.076Z",
+   "checkedAt": "2026-12-14T04:14:41.396Z",
    "lastSuccessAt": null,
    "outcome": "network",
    "status": null,
@@ -129,7 +136,7 @@
   },
   "cs-tzgg": {
    "name": "计算机科学与技术学院·通知公告",
-   "checkedAt": "2026-12-14T03:45:07.076Z",
+   "checkedAt": "2026-12-14T04:14:41.396Z",
    "lastSuccessAt": null,
    "outcome": "network",
    "status": null,
@@ -137,7 +144,7 @@
   },
   "physics-tzgg": {
    "name": "物理学院·通知公告",
-   "checkedAt": "2026-12-14T03:45:07.076Z",
+   "checkedAt": "2026-12-14T04:14:41.396Z",
    "lastSuccessAt": null,
    "outcome": "network",
    "status": null,
@@ -145,15 +152,15 @@
   },
   "me-tzgg": {
    "name": "机械工程学院·通知公告",
-   "checkedAt": "2026-12-14T03:45:07.076Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-14T04:14:41.396Z",
+   "lastSuccessAt": "2026-12-14T04:14:41.396Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 30
   },
   "electrical-tzgg": {
    "name": "电气工程学院·通知公告",
-   "checkedAt": "2026-12-14T03:45:07.076Z",
+   "checkedAt": "2026-12-14T04:14:41.396Z",
    "lastSuccessAt": null,
    "outcome": "network",
    "status": null,
@@ -161,6 +168,82 @@
   }
  },
  "items": [
+  {
+   "id": "4cdfdcbc615fa975",
+   "sourceId": "me-tzgg",
+   "sourceName": "机械工程学院·通知公告",
+   "school": "dlut",
+   "title": "机械工程学院张小钢、尉国滨、董颖赴美国公示",
+   "url": "https://me.dlut.edu.cn/info/1064/24547.htm",
+   "date": "2026-12-09",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-14T04:14:41.406Z",
+   "unit": "机械工程学院"
+  },
+  {
+   "id": "22948c0180213709",
+   "sourceId": "me-tzgg",
+   "sourceName": "机械工程学院·通知公告",
+   "school": "dlut",
+   "title": "机械工程学院刘佳欣、陈晓，赴新加坡公示",
+   "url": "https://me.dlut.edu.cn/info/1064/24507.htm",
+   "date": "2026-12-08",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-14T04:14:41.406Z",
+   "unit": "机械工程学院"
+  },
+  {
+   "id": "aa90cc9ca34bd5dc",
+   "sourceId": "me-tzgg",
+   "sourceName": "机械工程学院·通知公告",
+   "school": "dlut",
+   "title": "机械工程学院2027年秋季批次申请考核制博士研究生拟录取名单公示",
+   "url": "https://me.dlut.edu.cn/info/1064/24457.htm",
+   "date": "2026-12-07",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-14T04:14:41.406Z",
+   "unit": "机械工程学院"
+  },
+  {
+   "id": "8aceeff161a58bbe",
+   "sourceId": "me-tzgg",
+   "sourceName": "机械工程学院·通知公告",
+   "school": "dlut",
+   "title": "大连理工大学本科生“连理全球”留学专项报名通知（2026-2027年）",
+   "url": "https://me.dlut.edu.cn/info/1064/23487.htm",
+   "date": "2026-10-28",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2026-11-05",
+   "tier": "digest",
+   "firstSeenAt": "2026-12-14T04:14:41.406Z",
+   "unit": "机械工程学院"
+  },
+  {
+   "id": "3db7f8f6b7a6cdf2",
+   "sourceId": "me-tzgg",
+   "sourceName": "机械工程学院·通知公告",
+   "school": "dlut",
+   "title": "2026年机械工程学院姚可法奖励金评选结果公示",
+   "url": "https://me.dlut.edu.cn/info/1064/23377.htm",
+   "date": "2026-10-22",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-14T04:14:41.406Z",
+   "unit": "机械工程学院"
+  },
   {
    "id": "4afc111d2e15a00d",
    "sourceId": "jwc-tzgg",
@@ -177,6 +260,21 @@
    "unit": "教务"
   },
   {
+   "id": "eb73a4a21f8b9db3",
+   "sourceId": "me-tzgg",
+   "sourceName": "机械工程学院·通知公告",
+   "school": "dlut",
+   "title": "关于陈柯霖师德师风、学术行为表现的公示",
+   "url": "https://me.dlut.edu.cn/info/1064/23187.htm",
+   "date": "2026-10-13",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-14T04:14:41.406Z",
+   "unit": "机械工程学院"
+  },
+  {
    "id": "ead7b9490833d2ba",
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
@@ -184,36 +282,6 @@
    "title": "关于组织开展2026年度“人工智能+”虚拟仿真实验教学项目申报工作的通知",
    "url": "https://teach.dlut.edu.cn/jiaoxuewenjian/wenjian.jsp?urltype=news.NewsContentUrl&wbtreeid=1082&wbnewsid=18038",
    "date": "2026-10-10",
-   "tag": null,
-   "category": "教务",
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-11-08T14:29:06.840Z",
-   "unit": "教务"
-  },
-  {
-   "id": "8c324990aaa650a0",
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务·通知公告",
-   "school": "dlut",
-   "title": "历届大连理工大学校级优秀毕业论文（设计）摘要汇编",
-   "url": "https://teach.dlut.edu.cn/qitawenjian/ny.jsp?urltype=news.NewsContentUrl&wbtreeid=1081&wbnewsid=1259",
-   "date": "2025-06-24",
-   "tag": null,
-   "category": "教务",
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-11-08T14:29:06.840Z",
-   "unit": "教务"
-  },
-  {
-   "id": "f592eae12f24c23e",
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务·通知公告",
-   "school": "dlut",
-   "title": "大连理工大学实习教学工作实施细则",
-   "url": "https://teach.dlut.edu.cn/qitawenjian/ny.jsp?urltype=news.NewsContentUrl&wbtreeid=1081&wbnewsid=7605",
-   "date": "2019-03-19",
    "tag": null,
    "category": "教务",
    "alsoIn": [],

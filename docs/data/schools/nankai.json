@@ -3,13 +3,23 @@
  "name": "南开大学",
  "province": "天津市",
  "city": "",
- "generatedAt": "2026-12-14T03:55:04.691Z",
- "total": 20,
+ "generatedAt": "2026-12-14T04:25:26.634Z",
+ "total": 36,
  "bySource": [
   {
    "sourceId": "jwc-tzgg",
    "sourceName": "教务处·通知公告",
    "count": 20
+  },
+  {
+   "sourceId": "law-tzgg",
+   "sourceName": "法学院·通知公告",
+   "count": 12
+  },
+  {
+   "sourceId": "math-tzgg",
+   "sourceName": "数学学院·通知公告",
+   "count": 4
   }
  ],
  "units": [
@@ -24,8 +34,18 @@
   {
    "id": "法学院",
    "name": "法学院",
-   "sources": [],
-   "count": 0
+   "sources": [
+    "法学院·通知公告"
+   ],
+   "count": 12
+  },
+  {
+   "id": "数学学院",
+   "name": "数学学院",
+   "sources": [
+    "数学学院·通知公告"
+   ],
+   "count": 4
   },
   {
    "id": "化学学院",
@@ -42,12 +62,6 @@
   {
    "id": "商学院",
    "name": "商学院",
-   "sources": [],
-   "count": 0
-  },
-  {
-   "id": "数学学院",
-   "name": "数学学院",
    "sources": [],
    "count": 0
   },
@@ -105,23 +119,23 @@
  "sourceChecks": {
   "jwc-tzgg": {
    "name": "教务处·通知公告",
-   "checkedAt": "2026-12-14T03:48:37.376Z",
-   "lastSuccessAt": "2026-12-13T23:34:39.258Z",
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-14T04:18:53.676Z",
+   "lastSuccessAt": "2026-12-14T04:18:53.676Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 10
   },
   "math-tzgg": {
    "name": "数学学院·通知公告",
-   "checkedAt": "2026-12-14T03:48:35.537Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-14T04:18:51.437Z",
+   "lastSuccessAt": "2026-12-14T04:18:51.437Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 14
   },
   "physics-tzgg": {
    "name": "物理学院·通知公告",
-   "checkedAt": "2026-12-14T03:48:35.537Z",
+   "checkedAt": "2026-12-14T04:18:51.437Z",
    "lastSuccessAt": null,
    "outcome": "network",
    "status": null,
@@ -129,7 +143,7 @@
   },
   "chem-tzgg": {
    "name": "化学学院·通知公告",
-   "checkedAt": "2026-12-14T03:48:35.537Z",
+   "checkedAt": "2026-12-14T04:18:51.437Z",
    "lastSuccessAt": null,
    "outcome": "network",
    "status": null,
@@ -137,7 +151,7 @@
   },
   "sem-tzgg": {
    "name": "商学院·通知公告",
-   "checkedAt": "2026-12-14T03:48:35.537Z",
+   "checkedAt": "2026-12-14T04:18:51.437Z",
    "lastSuccessAt": null,
    "outcome": "network",
    "status": null,
@@ -145,7 +159,7 @@
   },
   "econ-tzgg": {
    "name": "经济学院·通知公告",
-   "checkedAt": "2026-12-14T03:48:35.537Z",
+   "checkedAt": "2026-12-14T04:18:51.437Z",
    "lastSuccessAt": null,
    "outcome": "network",
    "status": null,
@@ -153,11 +167,11 @@
   },
   "law-tzgg": {
    "name": "法学院·通知公告",
-   "checkedAt": "2026-12-14T03:48:35.537Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-14T04:18:51.437Z",
+   "lastSuccessAt": "2026-12-14T04:18:51.437Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 28
   }
  },
  "items": [
@@ -175,6 +189,21 @@
    "tier": "urgent",
    "firstSeenAt": "2026-12-08T15:55:43.351Z",
    "unit": "教务处"
+  },
+  {
+   "id": "a56489791f66f2f5",
+   "sourceId": "law-tzgg",
+   "sourceName": "法学院·通知公告",
+   "school": "nankai",
+   "title": "法学院2027年“申请-考核”制博士招生材料审核成绩及入围人员名单公示",
+   "url": "https://law.nankai.edu.cn/2026/1130/c33634a607880/page.htm",
+   "date": "2026-11-30",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-14T04:18:51.451Z",
+   "unit": "法学院"
   },
   {
    "id": "63d943ff66532c4c",
@@ -237,6 +266,21 @@
    "unit": "教务处"
   },
   {
+   "id": "ae5182652a7f8e59",
+   "sourceId": "math-tzgg",
+   "sourceName": "数学学院·通知公告",
+   "school": "nankai",
+   "title": "2026-2027学年第一学期短期课程结课期末考试通知（11.24）",
+   "url": "https://math.nankai.edu.cn/2026/1124/c34388a607508/page.htm",
+   "date": "2026-11-24",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-14T04:18:51.451Z",
+   "unit": "数学学院"
+  },
+  {
    "id": "f41705ef28f35047",
    "sourceId": "jwc-tzgg",
    "sourceName": "教务处·通知公告",
@@ -267,6 +311,21 @@
    "unit": "教务处"
   },
   {
+   "id": "de3116d20a4e9b99",
+   "sourceId": "math-tzgg",
+   "sourceName": "数学学院·通知公告",
+   "school": "nankai",
+   "title": "2026-2027学年第一学期短期课程结课期末考试通知（11.18）",
+   "url": "https://math.nankai.edu.cn/2026/1118/c34388a606989/page.htm",
+   "date": "2026-11-18",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-14T04:18:51.451Z",
+   "unit": "数学学院"
+  },
+  {
    "id": "83fc32ce27108145",
    "sourceId": "jwc-tzgg",
    "sourceName": "教务处·通知公告",
@@ -295,6 +354,66 @@
    "tier": "urgent",
    "firstSeenAt": "2026-11-17T03:59:06.467Z",
    "unit": "教务处"
+  },
+  {
+   "id": "42493c495315f770",
+   "sourceId": "math-tzgg",
+   "sourceName": "数学学院·通知公告",
+   "school": "nankai",
+   "title": "2026-2027学年第一学期期中考试安排通知（11.16）",
+   "url": "https://math.nankai.edu.cn/2026/1116/c34388a606872/page.htm",
+   "date": "2026-11-16",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-14T04:18:51.451Z",
+   "unit": "数学学院"
+  },
+  {
+   "id": "f0aff84e0497ba62",
+   "sourceId": "law-tzgg",
+   "sourceName": "法学院·通知公告",
+   "school": "nankai",
+   "title": "法学学位评定分委员会 2026-2027 学年第一学期学位申请受理名单",
+   "url": "https://law.nankai.edu.cn/2026/1111/c33635a606503/page.htm",
+   "date": "2026-11-11",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-14T04:18:51.451Z",
+   "unit": "法学院"
+  },
+  {
+   "id": "9cd6e5065a4d9518",
+   "sourceId": "math-tzgg",
+   "sourceName": "数学学院·通知公告",
+   "school": "nankai",
+   "title": "2026-2027学年第一学期期中考试安排通知（11.5）",
+   "url": "https://math.nankai.edu.cn/2026/1105/c34388a606051/page.htm",
+   "date": "2026-11-05",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-14T04:18:51.451Z",
+   "unit": "数学学院"
+  },
+  {
+   "id": "239fdd4d7347e026",
+   "sourceId": "law-tzgg",
+   "sourceName": "法学院·通知公告",
+   "school": "nankai",
+   "title": "法学院2027年推荐免试硕士研究生拟录取名单公示",
+   "url": "https://law.nankai.edu.cn/2026/1102/c33634a605798/page.htm",
+   "date": "2026-11-02",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-14T04:18:51.451Z",
+   "unit": "法学院"
   },
   {
    "id": "6d3978321685cdeb",
@@ -430,6 +549,81 @@
    "unit": "教务处"
   },
   {
+   "id": "948d3656b8fe2baa",
+   "sourceId": "law-tzgg",
+   "sourceName": "法学院·通知公告",
+   "school": "nankai",
+   "title": "法学院2027年推荐免试研究生名单公示",
+   "url": "https://law.nankai.edu.cn/2026/0907/c4633a601974/page.htm",
+   "date": "2026-09-07",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-14T04:18:51.451Z",
+   "unit": "法学院"
+  },
+  {
+   "id": "5b66cd7a074ce6a1",
+   "sourceId": "law-tzgg",
+   "sourceName": "法学院·通知公告",
+   "school": "nankai",
+   "title": "法学院2027年推荐免试研究生综合成绩和综合排名公示",
+   "url": "https://law.nankai.edu.cn/2026/0907/c4633a601972/page.htm",
+   "date": "2026-09-07",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-14T04:18:51.451Z",
+   "unit": "法学院"
+  },
+  {
+   "id": "aef62b8e82ae8cf3",
+   "sourceId": "law-tzgg",
+   "sourceName": "法学院·通知公告",
+   "school": "nankai",
+   "title": "法学院2027年推免生遴选特殊学术专长鉴定结果公示",
+   "url": "https://law.nankai.edu.cn/2026/0907/c4633a601969/page.htm",
+   "date": "2026-09-07",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-14T04:18:51.451Z",
+   "unit": "法学院"
+  },
+  {
+   "id": "8817f5bf99162d4f",
+   "sourceId": "law-tzgg",
+   "sourceName": "法学院·通知公告",
+   "school": "nankai",
+   "title": "2026级经管法班拟录取学生名单公示",
+   "url": "https://law.nankai.edu.cn/2026/0904/c4633a601845/page.htm",
+   "date": "2026-09-04",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-14T04:18:51.451Z",
+   "unit": "法学院"
+  },
+  {
+   "id": "2bb6d4dcc8330e04",
+   "sourceId": "law-tzgg",
+   "sourceName": "法学院·通知公告",
+   "school": "nankai",
+   "title": "2026级涉外法治试验班拟录取及递补学生名单公示",
+   "url": "https://law.nankai.edu.cn/2026/0904/c4633a601793/page.htm",
+   "date": "2026-09-04",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-14T04:18:51.451Z",
+   "unit": "法学院"
+  },
+  {
    "id": "71539938e16442d4",
    "sourceId": "jwc-tzgg",
    "sourceName": "教务处·通知公告",
@@ -442,6 +636,66 @@
    "alsoIn": [],
    "firstSeenAt": "2026-10-29T14:27:02.211Z",
    "unit": "教务处"
+  },
+  {
+   "id": "54aa5663d736866d",
+   "sourceId": "law-tzgg",
+   "sourceName": "法学院·通知公告",
+   "school": "nankai",
+   "title": "法学院2026年民商法学专业博士毕业论文答辩公告",
+   "url": "https://law.nankai.edu.cn/2026/0527/c33635a596290/page.htm",
+   "date": "2026-05-27",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-14T04:18:51.451Z",
+   "unit": "法学院"
+  },
+  {
+   "id": "240f1b80cb1921f4",
+   "sourceId": "law-tzgg",
+   "sourceName": "法学院·通知公告",
+   "school": "nankai",
+   "title": "法学院2026年刑法学专业博士毕业论文答辩公告",
+   "url": "https://law.nankai.edu.cn/2026/0522/c33635a596050/page.htm",
+   "date": "2026-05-22",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-14T04:18:51.451Z",
+   "unit": "法学院"
+  },
+  {
+   "id": "ab6778401dd47213",
+   "sourceId": "law-tzgg",
+   "sourceName": "法学院·通知公告",
+   "school": "nankai",
+   "title": "法学院2026年宪法学与行政法学专业博士毕业论文答辩公告",
+   "url": "https://law.nankai.edu.cn/2026/0522/c33635a596048/page.htm",
+   "date": "2026-05-22",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-14T04:18:51.451Z",
+   "unit": "法学院"
+  },
+  {
+   "id": "5dd1f7e53acbbbed",
+   "sourceId": "law-tzgg",
+   "sourceName": "法学院·通知公告",
+   "school": "nankai",
+   "title": "法学学位评定分委员会2025-2026学年第二学期学位申请受理名单（法律硕士）",
+   "url": "https://law.nankai.edu.cn/2026/0513/c33635a594949/page.htm",
+   "date": "2026-05-13",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-14T04:18:51.451Z",
+   "unit": "法学院"
   }
  ]
 }

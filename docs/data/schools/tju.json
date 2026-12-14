@@ -3,9 +3,14 @@
  "name": "天津大学",
  "province": "天津市",
  "city": "",
- "generatedAt": "2026-12-14T03:55:04.691Z",
- "total": 4,
+ "generatedAt": "2026-12-14T04:25:26.634Z",
+ "total": 7,
  "bySource": [
+  {
+   "sourceId": "law-tzgg",
+   "sourceName": "法学院·通知公告",
+   "count": 3
+  },
   {
    "sourceId": "oaa-tzgg",
    "sourceName": "本科生院·通知公告",
@@ -24,8 +29,10 @@
   {
    "id": "法学院",
    "name": "法学院",
-   "sources": [],
-   "count": 0
+   "sources": [
+    "法学院·通知公告"
+   ],
+   "count": 3
   },
   {
    "id": "机械工程学院",
@@ -81,31 +88,31 @@
  "sourceChecks": {
   "oaa-tzgg": {
    "name": "本科生院·通知公告",
-   "checkedAt": "2026-12-14T03:52:21.237Z",
-   "lastSuccessAt": "2026-12-13T23:36:27.065Z",
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-14T04:22:52.172Z",
+   "lastSuccessAt": "2026-12-14T04:22:52.172Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 20
   },
   "law-tzgg": {
    "name": "法学院·通知公告",
-   "checkedAt": "2026-12-14T03:52:20.378Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-14T04:22:50.642Z",
+   "lastSuccessAt": "2026-12-14T04:22:50.642Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 8
   },
   "math-tzgg": {
    "name": "数学学院·通知公告",
-   "checkedAt": "2026-12-14T03:52:20.378Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-14T04:22:50.642Z",
+   "lastSuccessAt": "2026-12-14T04:22:50.642Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 7
   },
   "cs-tzgg": {
    "name": "计算机学院·通知公告",
-   "checkedAt": "2026-12-14T03:52:20.378Z",
+   "checkedAt": "2026-12-14T04:22:50.642Z",
    "lastSuccessAt": null,
    "outcome": "network",
    "status": null,
@@ -113,7 +120,7 @@
   },
   "me-tzgg": {
    "name": "机械工程学院·通知公告",
-   "checkedAt": "2026-12-14T03:52:20.378Z",
+   "checkedAt": "2026-12-14T04:22:50.642Z",
    "lastSuccessAt": null,
    "outcome": "network",
    "status": null,
@@ -121,6 +128,21 @@
   }
  },
  "items": [
+  {
+   "id": "a72bbcaadef62e83",
+   "sourceId": "law-tzgg",
+   "sourceName": "法学院·通知公告",
+   "school": "tju",
+   "title": "天津大学法学院2027级推免生拟录取名单公示",
+   "url": "https://law.tju.edu.cn/info/1064/7030.htm",
+   "date": "2026-09-29",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-14T04:22:50.652Z",
+   "unit": "法学院"
+  },
   {
    "id": "4ce01a9eb6b3a92c",
    "sourceId": "oaa-tzgg",
@@ -134,6 +156,21 @@
    "firstSeenAt": "2026-10-03T17:07:59.243Z",
    "deadline": "2026-09-24",
    "unit": "本科生院"
+  },
+  {
+   "id": "defad59292f8363a",
+   "sourceId": "law-tzgg",
+   "sourceName": "法学院·通知公告",
+   "school": "tju",
+   "title": "天津大学法学院2027年推荐优秀应届本科毕业生免试攻读硕士学位研究生和直接攻读博士学位研究生招生录取工作办法",
+   "url": "https://law.tju.edu.cn/info/1064/6870.htm",
+   "date": "2026-09-11",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-14T04:22:50.652Z",
+   "unit": "法学院"
   },
   {
    "id": "9a408c6a297dcad5",
@@ -174,6 +211,21 @@
    "alsoIn": [],
    "firstSeenAt": "2026-10-03T17:07:59.243Z",
    "unit": "本科生院"
+  },
+  {
+   "id": "0b3697e8f0a63f11",
+   "sourceId": "law-tzgg",
+   "sourceName": "法学院·通知公告",
+   "school": "tju",
+   "title": "天津大学法学院招收2026级推荐免试攻读硕士学位研究生及直接攻读博士学位研究生办法",
+   "url": "https://law.tju.edu.cn/info/1064/4930.htm",
+   "date": "2025-09-09",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-14T04:22:50.652Z",
+   "unit": "法学院"
   }
  ]
 }

@@ -3,8 +3,8 @@
  "name": "中国矿业大学",
  "province": "江苏省",
  "city": "徐州市",
- "generatedAt": "2026-12-14T03:55:04.691Z",
- "total": 14,
+ "generatedAt": "2026-12-14T04:25:26.634Z",
+ "total": 11,
  "bySource": [
   {
    "sourceId": "jwc-tzgg",
@@ -14,18 +14,15 @@
   {
    "sourceId": "math-tzgg",
    "sourceName": "数学学院·通知公告",
-   "count": 8
+   "count": 4
+  },
+  {
+   "sourceId": "sres-bks-tzgg",
+   "sourceName": "资源与地球科学学院·本科生通知公告",
+   "count": 1
   }
  ],
  "units": [
-  {
-   "id": "数学学院",
-   "name": "数学学院",
-   "sources": [
-    "数学学院·通知公告"
-   ],
-   "count": 8
-  },
   {
    "id": "教务",
    "name": "教务",
@@ -33,6 +30,22 @@
     "教务·通知公告"
    ],
    "count": 6
+  },
+  {
+   "id": "数学学院",
+   "name": "数学学院",
+   "sources": [
+    "数学学院·通知公告"
+   ],
+   "count": 4
+  },
+  {
+   "id": "资源与地球科学学院",
+   "name": "资源与地球科学学院",
+   "sources": [
+    "资源与地球科学学院·本科生通知公告"
+   ],
+   "count": 1
   },
   {
    "id": "安全工程学院",
@@ -55,12 +68,6 @@
   {
    "id": "力学与土木工程学院",
    "name": "力学与土木工程学院",
-   "sources": [],
-   "count": 0
-  },
-  {
-   "id": "资源与地球科学学院",
-   "name": "资源与地球科学学院",
    "sources": [],
    "count": 0
   }
@@ -112,7 +119,7 @@
  "sourceChecks": {
   "jwc-tzgg": {
    "name": "教务·通知公告",
-   "checkedAt": "2026-12-14T03:31:17.328Z",
+   "checkedAt": "2026-12-14T04:00:56.776Z",
    "lastSuccessAt": "2026-12-13T07:54:27.948Z",
    "outcome": "network",
    "status": null,
@@ -120,7 +127,7 @@
   },
   "sm-tzgg": {
    "name": "经济管理学院·通知公告",
-   "checkedAt": "2026-12-14T03:31:16.199Z",
+   "checkedAt": "2026-12-14T04:00:55.969Z",
    "lastSuccessAt": null,
    "outcome": "network",
    "status": null,
@@ -128,7 +135,7 @@
   },
   "see-bkjx-tzgg": {
    "name": "电气工程学院·教学管理通知公告",
-   "checkedAt": "2026-12-14T03:31:16.199Z",
+   "checkedAt": "2026-12-14T04:00:55.969Z",
    "lastSuccessAt": null,
    "outcome": "network",
    "status": null,
@@ -136,7 +143,7 @@
   },
   "safe-xgdt": {
    "name": "安全工程学院·学工动态",
-   "checkedAt": "2026-12-14T03:31:16.199Z",
+   "checkedAt": "2026-12-14T04:00:55.969Z",
    "lastSuccessAt": null,
    "outcome": "network",
    "status": null,
@@ -144,7 +151,7 @@
   },
   "cace-bks-tzgg": {
    "name": "力学与土木工程学院·本科生通知公告",
-   "checkedAt": "2026-12-14T03:31:16.199Z",
+   "checkedAt": "2026-12-14T04:00:55.969Z",
    "lastSuccessAt": null,
    "outcome": "network",
    "status": null,
@@ -152,19 +159,19 @@
   },
   "sres-bks-tzgg": {
    "name": "资源与地球科学学院·本科生通知公告",
-   "checkedAt": "2026-12-14T03:31:16.199Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-14T04:00:55.969Z",
+   "lastSuccessAt": "2026-12-14T04:00:55.969Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 10
   },
   "math-tzgg": {
    "name": "数学学院·通知公告",
-   "checkedAt": "2026-12-14T03:31:16.199Z",
-   "lastSuccessAt": "2026-12-13T23:32:01.034Z",
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-14T04:00:55.969Z",
+   "lastSuccessAt": "2026-12-14T04:00:55.969Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 14
   }
  },
  "items": [
@@ -274,6 +281,21 @@
    "unit": "教务"
   },
   {
+   "id": "d292aff30f96ee92",
+   "sourceId": "sres-bks-tzgg",
+   "sourceName": "资源与地球科学学院·本科生通知公告",
+   "school": "4132010290",
+   "title": "关于组织开展我院2026年院级教学竞赛的通知",
+   "url": "https://sres.cumt.edu.cn/info/1046/4735.htm",
+   "date": "2026-07-01",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-14T04:00:55.979Z",
+   "unit": "资源与地球科学学院"
+  },
+  {
    "id": "ae5df0b362503822",
    "sourceId": "math-tzgg",
    "sourceName": "数学学院·通知公告",
@@ -311,66 +333,6 @@
    "title": "关于做好数学学院2025年下半年研究生学位授予工作的通知",
    "url": "https://math.cumt.edu.cn/74/d8/c9068a685272/page.htm",
    "date": "2025-09-15",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-13T17:22:12.944Z",
-   "unit": "数学学院"
-  },
-  {
-   "id": "066c5be3a389281f",
-   "sourceId": "math-tzgg",
-   "sourceName": "数学学院·通知公告",
-   "school": "4132010290",
-   "title": "关于做好数学学院2025年上半年研究生学位授予工作的通知",
-   "url": "https://math.cumt.edu.cn/58/d6/c9068a678102/page.htm",
-   "date": "2025-03-06",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-13T17:22:12.944Z",
-   "unit": "数学学院"
-  },
-  {
-   "id": "4809e8709f51d4c0",
-   "sourceId": "math-tzgg",
-   "sourceName": "数学学院·通知公告",
-   "school": "4132010290",
-   "title": "关于做好2024年下半年研究生学位授予工作的通知",
-   "url": "https://math.cumt.edu.cn/3b/11/c9068a670481/page.htm",
-   "date": "2024-09-06",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-13T17:22:12.944Z",
-   "unit": "数学学院"
-  },
-  {
-   "id": "cbfeea4f9f6d22d2",
-   "sourceId": "math-tzgg",
-   "sourceName": "数学学院·通知公告",
-   "school": "4132010290",
-   "title": "电子信息类学位评定分委会专业学位硕士生导师岗位聘任业务素质标准",
-   "url": "https://math.cumt.edu.cn/35/e3/c9068a669155/page.htm",
-   "date": "2024-07-14",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-13T17:22:12.944Z",
-   "unit": "数学学院"
-  },
-  {
-   "id": "03e68d22464410bf",
-   "sourceId": "math-tzgg",
-   "sourceName": "数学学院·通知公告",
-   "school": "4132010290",
-   "title": "电子信息类学位评定分委会专业学位硕士生导师遴选业务素质标准",
-   "url": "https://math.cumt.edu.cn/35/e2/c9068a669154/page.htm",
-   "date": "2024-07-14",
    "tag": null,
    "category": null,
    "alsoIn": [],

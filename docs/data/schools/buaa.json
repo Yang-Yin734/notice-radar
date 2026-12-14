@@ -3,13 +3,33 @@
  "name": "北京航空航天大学",
  "province": "北京市",
  "city": "",
- "generatedAt": "2026-12-14T03:55:04.691Z",
- "total": 14,
+ "generatedAt": "2026-12-14T04:25:26.634Z",
+ "total": 32,
  "bySource": [
+  {
+   "sourceId": "math-tzgg",
+   "sourceName": "数学科学学院·通知公告",
+   "count": 5
+  },
+  {
+   "sourceId": "econ-tzgg",
+   "sourceName": "经济管理学院·通知公告",
+   "count": 1
+  },
+  {
+   "sourceId": "law-tzgg",
+   "sourceName": "法学院·通知公告",
+   "count": 5
+  },
   {
    "sourceId": "jwc-tzgg",
    "sourceName": "教务处·通知公告",
    "count": 14
+  },
+  {
+   "sourceId": "cs-tzgg",
+   "sourceName": "计算机学院·通知公告",
+   "count": 7
   }
  ],
  "units": [
@@ -20,6 +40,50 @@
     "教务处·通知公告"
    ],
    "count": 14
+  },
+  {
+   "id": "计算机学院",
+   "name": "计算机学院",
+   "sources": [
+    "计算机学院·通知公告"
+   ],
+   "count": 7
+  },
+  {
+   "id": "法学院",
+   "name": "法学院",
+   "sources": [
+    "法学院·通知公告"
+   ],
+   "count": 5
+  },
+  {
+   "id": "数学科学学院",
+   "name": "数学科学学院",
+   "sources": [
+    "数学科学学院·通知公告"
+   ],
+   "count": 5
+  },
+  {
+   "id": "经济管理学院",
+   "name": "经济管理学院",
+   "sources": [
+    "经济管理学院·通知公告"
+   ],
+   "count": 1
+  },
+  {
+   "id": "电子信息工程学院",
+   "name": "电子信息工程学院",
+   "sources": [],
+   "count": 0
+  },
+  {
+   "id": "化学学院",
+   "name": "化学学院",
+   "sources": [],
+   "count": 0
   }
  ],
  "sourceCatalog": [
@@ -28,19 +92,163 @@
    "name": "教务处·通知公告",
    "url": "https://jiaowu.buaa.edu.cn/tzgg/xszq.htm",
    "unit": "教务处"
+  },
+  {
+   "id": "econ-tzgg",
+   "name": "经济管理学院·通知公告",
+   "url": "http://sem.buaa.edu.cn/xwdt/gggs.htm",
+   "unit": "经济管理学院"
+  },
+  {
+   "id": "ee-tzgg",
+   "name": "电子信息工程学院·通知公告",
+   "url": "https://ee.buaa.edu.cn/xwdt/gggs.htm",
+   "unit": "电子信息工程学院"
+  },
+  {
+   "id": "cs-tzgg",
+   "name": "计算机学院·通知公告",
+   "url": "http://scse.buaa.edu.cn/xwdt/gggs/tzgg.htm",
+   "unit": "计算机学院"
+  },
+  {
+   "id": "law-tzgg",
+   "name": "法学院·通知公告",
+   "url": "https://fxy.buaa.edu.cn/xwdt/gggs.htm",
+   "unit": "法学院"
+  },
+  {
+   "id": "chem-tzgg",
+   "name": "化学学院·通知公告",
+   "url": "http://sce.buaa.edu.cn/xwdt/gggs.htm",
+   "unit": "化学学院"
+  },
+  {
+   "id": "math-tzgg",
+   "name": "数学科学学院·通知公告",
+   "url": "http://math.buaa.edu.cn/xwdt/gggs.htm",
+   "unit": "数学科学学院"
   }
  ],
  "sourceChecks": {
   "jwc-tzgg": {
    "name": "教务处·通知公告",
-   "checkedAt": "2026-12-14T03:44:11.055Z",
-   "lastSuccessAt": "2026-12-13T23:32:18.840Z",
+   "checkedAt": "2026-12-14T04:13:30.880Z",
+   "lastSuccessAt": "2026-12-14T04:13:30.880Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 10
+  },
+  "econ-tzgg": {
+   "name": "经济管理学院·通知公告",
+   "checkedAt": "2026-12-14T04:13:28.904Z",
+   "lastSuccessAt": "2026-12-14T04:13:28.904Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 12
+  },
+  "ee-tzgg": {
+   "name": "电子信息工程学院·通知公告",
+   "checkedAt": "2026-12-14T04:13:28.904Z",
+   "lastSuccessAt": null,
    "outcome": "network",
    "status": null,
    "items": 0
+  },
+  "cs-tzgg": {
+   "name": "计算机学院·通知公告",
+   "checkedAt": "2026-12-14T04:13:28.904Z",
+   "lastSuccessAt": "2026-12-14T04:13:28.904Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 12
+  },
+  "law-tzgg": {
+   "name": "法学院·通知公告",
+   "checkedAt": "2026-12-14T04:13:28.904Z",
+   "lastSuccessAt": "2026-12-14T04:13:28.904Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 12
+  },
+  "chem-tzgg": {
+   "name": "化学学院·通知公告",
+   "checkedAt": "2026-12-14T04:13:28.904Z",
+   "lastSuccessAt": "2026-12-14T04:13:28.904Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 10
+  },
+  "math-tzgg": {
+   "name": "数学科学学院·通知公告",
+   "checkedAt": "2026-12-14T04:13:28.904Z",
+   "lastSuccessAt": "2026-12-14T04:13:28.904Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 6
   }
  },
  "items": [
+  {
+   "id": "775a2faa68a15740",
+   "sourceId": "math-tzgg",
+   "sourceName": "数学科学学院·通知公告",
+   "school": "buaa",
+   "title": "北京航空航天大学数学科学学院 2025-2026学年少数民族生励志奋进奖学金推荐结果公示",
+   "url": "http://math.buaa.edu.cn/info/1058/5309.htm",
+   "date": "2026-12-11",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-14T04:13:28.918Z",
+   "unit": "数学科学学院"
+  },
+  {
+   "id": "bfef611cbdc4894b",
+   "sourceId": "econ-tzgg",
+   "sourceName": "经济管理学院·通知公告",
+   "school": "buaa",
+   "title": "经济管理学院关于2025-2026学年少数民族生励志奋进奖学金评选结果公示",
+   "url": "http://sem.buaa.edu.cn/info/1096/23568.htm",
+   "date": "2026-12-10",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-14T04:13:28.918Z",
+   "unit": "经济管理学院"
+  },
+  {
+   "id": "b8eb060ce27109fa",
+   "sourceId": "law-tzgg",
+   "sourceName": "法学院·通知公告",
+   "school": "buaa",
+   "title": "法学院2025-2026学年少数民族生励志奋进奖学金学院公示",
+   "url": "https://fxy.buaa.edu.cn/info/1093/3911.htm",
+   "date": "2026-12-10",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-14T04:13:28.918Z",
+   "unit": "法学院"
+  },
+  {
+   "id": "55905d44b5835277",
+   "sourceId": "math-tzgg",
+   "sourceName": "数学科学学院·通知公告",
+   "school": "buaa",
+   "title": "北航数学科学学院2027年博士研究生招生资格审查结果公示（硕博连读）",
+   "url": "http://math.buaa.edu.cn/info/1014/5291.htm",
+   "date": "2026-12-09",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-14T04:13:28.918Z",
+   "unit": "数学科学学院"
+  },
   {
    "id": "565f715bd6a76768",
    "sourceId": "jwc-tzgg",
@@ -85,6 +293,51 @@
    "tier": "digest",
    "firstSeenAt": "2026-11-25T05:29:14.174Z",
    "unit": "教务处"
+  },
+  {
+   "id": "b91ee802a065cadd",
+   "sourceId": "math-tzgg",
+   "sourceName": "数学科学学院·通知公告",
+   "school": "buaa",
+   "title": "北京航空航天大学数学科学学院 2025-2026学年学习优秀奖学金推荐结果公示",
+   "url": "http://math.buaa.edu.cn/info/1058/5264.htm",
+   "date": "2026-11-18",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-14T04:13:28.918Z",
+   "unit": "数学科学学院"
+  },
+  {
+   "id": "6ae0899375dd4f57",
+   "sourceId": "math-tzgg",
+   "sourceName": "数学科学学院·通知公告",
+   "school": "buaa",
+   "title": "数学科学学院2026年研究生优秀科技创新团队推荐团队公示",
+   "url": "http://math.buaa.edu.cn/info/1014/5263.htm",
+   "date": "2026-11-18",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-14T04:13:28.918Z",
+   "unit": "数学科学学院"
+  },
+  {
+   "id": "9fd50e283222bb40",
+   "sourceId": "law-tzgg",
+   "sourceName": "法学院·通知公告",
+   "school": "buaa",
+   "title": "法学院2025-2026学年先进班集体推荐候选名单公示",
+   "url": "https://fxy.buaa.edu.cn/info/1093/3747.htm",
+   "date": "2026-11-05",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-14T04:13:28.918Z",
+   "unit": "法学院"
   },
   {
    "id": "42adf33b4982c748",
@@ -146,6 +399,21 @@
    "tier": "digest",
    "firstSeenAt": "2026-11-09T08:27:49.407Z",
    "unit": "教务处"
+  },
+  {
+   "id": "ee46f2dac25de599",
+   "sourceId": "math-tzgg",
+   "sourceName": "数学科学学院·通知公告",
+   "school": "buaa",
+   "title": "数学科学学院2026年“沈元奖章”推荐结果公示",
+   "url": "http://math.buaa.edu.cn/info/1058/5232.htm",
+   "date": "2026-10-26",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-14T04:13:28.918Z",
+   "unit": "数学科学学院"
   },
   {
    "id": "25c726ba1b0f77c4",
@@ -226,6 +494,21 @@
    "unit": "教务处"
   },
   {
+   "id": "5055ce255f2e5814",
+   "sourceId": "law-tzgg",
+   "sourceName": "法学院·通知公告",
+   "school": "buaa",
+   "title": "法学院2027年推荐优秀应届本科毕业生免试攻读研究生工作实施方案（2026年9月）",
+   "url": "https://fxy.buaa.edu.cn/info/1093/3731.htm",
+   "date": "2026-09-08",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-14T04:13:28.918Z",
+   "unit": "法学院"
+  },
+  {
    "id": "c132d0f9c2e479a9",
    "sourceId": "jwc-tzgg",
    "sourceName": "教务处·通知公告",
@@ -242,6 +525,21 @@
    "unit": "教务处"
   },
   {
+   "id": "076eae9672a4f5be",
+   "sourceId": "cs-tzgg",
+   "sourceName": "计算机学院·通知公告",
+   "school": "buaa",
+   "title": "计算机学院2027年推荐优秀应届本科毕业生免试攻读研究生工作实施方案",
+   "url": "http://scse.buaa.edu.cn/info/1093/3336.htm",
+   "date": "2026-09-01",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-14T04:13:28.918Z",
+   "unit": "计算机学院"
+  },
+  {
    "id": "15efe036a29c681c",
    "sourceId": "jwc-tzgg",
    "sourceName": "教务处·通知公告",
@@ -256,6 +554,130 @@
    "tier": "urgent",
    "firstSeenAt": "2026-11-30T13:27:42.001Z",
    "unit": "教务处"
+  },
+  {
+   "id": "cd89a34b1add3059",
+   "sourceId": "law-tzgg",
+   "sourceName": "法学院·通知公告",
+   "school": "buaa",
+   "title": "北航法学院招收2027年硕士初试考试大纲",
+   "url": "https://fxy.buaa.edu.cn/info/1093/2724.htm",
+   "date": "2026-06-10",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-14T04:13:28.918Z",
+   "unit": "法学院"
+  },
+  {
+   "id": "58d5fbe458f3aa85",
+   "sourceId": "cs-tzgg",
+   "sourceName": "计算机学院·通知公告",
+   "school": "buaa",
+   "title": "北航计算机学院招收2026年博士研究生（第三批&深圳理工大学联培专项）报名启动",
+   "url": "http://scse.buaa.edu.cn/info/1093/1462.htm",
+   "date": "2026-05-26",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2026-06-02",
+   "tier": "digest",
+   "firstSeenAt": "2026-12-14T04:13:28.918Z",
+   "unit": "计算机学院"
+  },
+  {
+   "id": "b22daece34b46f8a",
+   "sourceId": "cs-tzgg",
+   "sourceName": "计算机学院·通知公告",
+   "school": "buaa",
+   "title": "北航计算机学院招收2026年博士研究生（第二批）资格审查通过名单及综合考核相关通知",
+   "url": "http://scse.buaa.edu.cn/info/1093/1456.htm",
+   "date": "2026-05-19",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2026-05-23",
+   "tier": "digest",
+   "firstSeenAt": "2026-12-14T04:13:28.918Z",
+   "unit": "计算机学院"
+  },
+  {
+   "id": "3553df747be0bd72",
+   "sourceId": "cs-tzgg",
+   "sourceName": "计算机学院·通知公告",
+   "school": "buaa",
+   "title": "北航计算机学院招收2026年博士研究生（第二批）报名启动",
+   "url": "http://scse.buaa.edu.cn/info/1093/1450.htm",
+   "date": "2026-05-13",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2026-05-24",
+   "tier": "digest",
+   "firstSeenAt": "2026-12-14T04:13:28.918Z",
+   "unit": "计算机学院"
+  },
+  {
+   "id": "9358a5cdc9ae460e",
+   "sourceId": "cs-tzgg",
+   "sourceName": "计算机学院·通知公告",
+   "school": "buaa",
+   "title": "北航计算机学院招收2026年申请考核博士研究生C语言考试结果及综合面试分组",
+   "url": "http://scse.buaa.edu.cn/info/1093/1442.htm",
+   "date": "2026-04-10",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-14T04:13:28.918Z",
+   "unit": "计算机学院"
+  },
+  {
+   "id": "37f15228e9c5c5aa",
+   "sourceId": "cs-tzgg",
+   "sourceName": "计算机学院·通知公告",
+   "school": "buaa",
+   "title": "北航计算机学院招收2026年申请考核博士研究生资格审查通过名单及综合考核相关通知",
+   "url": "http://scse.buaa.edu.cn/info/1093/1440.htm",
+   "date": "2026-04-07",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2026-04-10",
+   "tier": "digest",
+   "firstSeenAt": "2026-12-14T04:13:28.918Z",
+   "unit": "计算机学院"
+  },
+  {
+   "id": "705ef5bb45bd1870",
+   "sourceId": "cs-tzgg",
+   "sourceName": "计算机学院·通知公告",
+   "school": "buaa",
+   "title": "北航计算机学院招收2026年硕士研究生C语言考试结果及综合面试分组",
+   "url": "http://scse.buaa.edu.cn/info/1093/1437.htm",
+   "date": "2026-03-27",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-14T04:13:28.918Z",
+   "unit": "计算机学院"
+  },
+  {
+   "id": "86bea5a478229592",
+   "sourceId": "law-tzgg",
+   "sourceName": "法学院·通知公告",
+   "school": "buaa",
+   "title": "法学院2026年推荐优秀应届本科毕业生免试攻读研究生工作实施方案",
+   "url": "https://fxy.buaa.edu.cn/info/1093/2745.htm",
+   "date": "2025-09-12",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-14T04:13:28.918Z",
+   "unit": "法学院"
   }
  ]
 }

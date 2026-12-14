@@ -3,16 +3,42 @@
  "name": "河南大学",
  "province": "河南省",
  "city": "开封市",
- "generatedAt": "2026-12-14T03:55:04.691Z",
- "total": 5,
+ "generatedAt": "2026-12-14T04:25:26.634Z",
+ "total": 18,
  "bySource": [
   {
    "sourceId": "jwc-tzgg",
    "sourceName": "教务处·通知公告",
    "count": 5
+  },
+  {
+   "sourceId": "sem-tzgg",
+   "sourceName": "哲学与公共管理学院·通知公告",
+   "count": 6
+  },
+  {
+   "sourceId": "econ-tzgg",
+   "sourceName": "经济学院·通知公告",
+   "count": 7
   }
  ],
  "units": [
+  {
+   "id": "经济学院",
+   "name": "经济学院",
+   "sources": [
+    "经济学院·通知公告"
+   ],
+   "count": 7
+  },
+  {
+   "id": "哲学与公共管理学院",
+   "name": "哲学与公共管理学院",
+   "sources": [
+    "哲学与公共管理学院·通知公告"
+   ],
+   "count": 6
+  },
   {
    "id": "教务处",
    "name": "教务处",
@@ -20,6 +46,12 @@
     "教务处·通知公告"
    ],
    "count": 5
+  },
+  {
+   "id": "物理与电子学院",
+   "name": "物理与电子学院",
+   "sources": [],
+   "count": 0
   }
  ],
  "sourceCatalog": [
@@ -28,16 +60,58 @@
    "name": "教务处·通知公告",
    "url": "https://jwc.henu.edu.cn/tzgg.htm",
    "unit": "教务处"
+  },
+  {
+   "id": "econ-tzgg",
+   "name": "经济学院·通知公告",
+   "url": "https://jjxy.henu.edu.cn/kxytz/tzgg.htm",
+   "unit": "经济学院"
+  },
+  {
+   "id": "physics-tzgg",
+   "name": "物理与电子学院·通知公告",
+   "url": "https://phye.henu.edu.cn/yjsjy/xxgg.htm",
+   "unit": "物理与电子学院"
+  },
+  {
+   "id": "sem-tzgg",
+   "name": "哲学与公共管理学院·通知公告",
+   "url": "https://zgy.henu.edu.cn/xyxw/tzgg.htm",
+   "unit": "哲学与公共管理学院"
   }
  ],
  "sourceChecks": {
   "jwc-tzgg": {
    "name": "教务处·通知公告",
-   "checkedAt": "2026-12-14T03:46:44.485Z",
-   "lastSuccessAt": "2026-12-14T03:46:44.485Z",
+   "checkedAt": "2026-12-14T04:16:07.053Z",
+   "lastSuccessAt": "2026-12-14T04:16:07.053Z",
    "outcome": "ok",
    "status": 200,
    "items": 12
+  },
+  "econ-tzgg": {
+   "name": "经济学院·通知公告",
+   "checkedAt": "2026-12-14T04:16:05.496Z",
+   "lastSuccessAt": "2026-12-14T04:16:05.496Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 15
+  },
+  "physics-tzgg": {
+   "name": "物理与电子学院·通知公告",
+   "checkedAt": "2026-12-14T04:16:05.496Z",
+   "lastSuccessAt": null,
+   "outcome": "network",
+   "status": null,
+   "items": 0
+  },
+  "sem-tzgg": {
+   "name": "哲学与公共管理学院·通知公告",
+   "checkedAt": "2026-12-14T04:16:05.496Z",
+   "lastSuccessAt": "2026-12-14T04:16:05.496Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 32
   }
  },
  "items": [
@@ -116,6 +190,202 @@
    "tier": "urgent",
    "firstSeenAt": "2026-12-13T07:35:59.769Z",
    "unit": "教务处"
+  },
+  {
+   "id": "d143c60e824b5d49",
+   "sourceId": "sem-tzgg",
+   "sourceName": "哲学与公共管理学院·通知公告",
+   "school": "henu",
+   "title": "2026年河南大学哲学与公共管理学院“启明星”工程入选名单公示",
+   "url": "https://zgy.henu.edu.cn/info/1147/54646.htm",
+   "date": "2026-11-02",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-14T04:16:05.506Z",
+   "unit": "哲学与公共管理学院"
+  },
+  {
+   "id": "56728c8e151d3a2a",
+   "sourceId": "sem-tzgg",
+   "sourceName": "哲学与公共管理学院·通知公告",
+   "school": "henu",
+   "title": "关于开展哲学与公共管理学院第七届“挑战杯”大学生课外学术科技作品竞赛的通知",
+   "url": "https://mp.weixin.qq.com/s/Uy-fA5mBAvAlv9raWYH5Aw",
+   "date": "2026-10-12",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-14T04:16:05.506Z",
+   "unit": "哲学与公共管理学院"
+  },
+  {
+   "id": "a4024a96ce9fcacf",
+   "sourceId": "sem-tzgg",
+   "sourceName": "哲学与公共管理学院·通知公告",
+   "school": "henu",
+   "title": "河南大学2027年公共管理硕士（MPA）专业学位研究生招生简章",
+   "url": "https://mp.weixin.qq.com/s/Hauryruj3KBmZua3EnR4uw",
+   "date": "2026-10-11",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-14T04:16:05.506Z",
+   "unit": "哲学与公共管理学院"
+  },
+  {
+   "id": "7c147f8ede47cc9f",
+   "sourceId": "econ-tzgg",
+   "sourceName": "经济学院·通知公告",
+   "school": "henu",
+   "title": "河南大学经济学院2027年研究生推免复试成绩公示",
+   "url": "https://jjxy.henu.edu.cn/info/1041/44321.htm",
+   "date": "2026-09-23",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-14T04:16:05.506Z",
+   "unit": "经济学院"
+  },
+  {
+   "id": "1a6d25e87402713e",
+   "sourceId": "econ-tzgg",
+   "sourceName": "经济学院·通知公告",
+   "school": "henu",
+   "title": "河南大学经济学院2027年研究生推免复试考生名单公示",
+   "url": "https://jjxy.henu.edu.cn/info/1041/44301.htm",
+   "date": "2026-09-22",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-14T04:16:05.506Z",
+   "unit": "经济学院"
+  },
+  {
+   "id": "c0b1ea62dba03987",
+   "sourceId": "econ-tzgg",
+   "sourceName": "经济学院·通知公告",
+   "school": "henu",
+   "title": "河南大学经济学院2027年接收推免硕士研究生工作实施细则",
+   "url": "https://jjxy.henu.edu.cn/info/1041/44221.htm",
+   "date": "2026-09-17",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-14T04:16:05.506Z",
+   "unit": "经济学院"
+  },
+  {
+   "id": "2e238cb837c4f305",
+   "sourceId": "econ-tzgg",
+   "sourceName": "经济学院·通知公告",
+   "school": "henu",
+   "title": "经济学院2026年国家奖助学金评议小组成员公示",
+   "url": "https://jjxy.henu.edu.cn/info/1041/44211.htm",
+   "date": "2026-09-15",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-14T04:16:05.506Z",
+   "unit": "经济学院"
+  },
+  {
+   "id": "6cc198056dcb680e",
+   "sourceId": "econ-tzgg",
+   "sourceName": "经济学院·通知公告",
+   "school": "henu",
+   "title": "经济学院2026年国家奖助学金评审工作组公示",
+   "url": "https://jjxy.henu.edu.cn/info/1041/44201.htm",
+   "date": "2026-09-15",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2026-09-18",
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-14T04:16:05.506Z",
+   "unit": "经济学院"
+  },
+  {
+   "id": "0cdb2e33f3d3164d",
+   "sourceId": "econ-tzgg",
+   "sourceName": "经济学院·通知公告",
+   "school": "henu",
+   "title": "经济学院2027届本科生推荐免试攻读硕士学位研究生工作方案",
+   "url": "https://jjxy.henu.edu.cn/info/1041/44081.htm",
+   "date": "2026-09-03",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-14T04:16:05.506Z",
+   "unit": "经济学院"
+  },
+  {
+   "id": "401cd509602022e8",
+   "sourceId": "sem-tzgg",
+   "sourceName": "哲学与公共管理学院·通知公告",
+   "school": "henu",
+   "title": "哲学与公共管理学院推荐2027届优秀应届本科毕业生免试攻读硕士研究生工作实施方案",
+   "url": "https://zgy.henu.edu.cn/info/1147/53746.htm",
+   "date": "2026-09-03",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-14T04:16:05.506Z",
+   "unit": "哲学与公共管理学院"
+  },
+  {
+   "id": "07e2a0ce10d61df2",
+   "sourceId": "sem-tzgg",
+   "sourceName": "哲学与公共管理学院·通知公告",
+   "school": "henu",
+   "title": "关于哲学与公共管理学院硕士研究生入学考试（初试） 考试科目及参考书目变更的通知（二）",
+   "url": "https://zgy.henu.edu.cn/info/1147/53206.htm",
+   "date": "2026-07-20",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-14T04:16:05.506Z",
+   "unit": "哲学与公共管理学院"
+  },
+  {
+   "id": "4f977cb5d7d0ef8d",
+   "sourceId": "sem-tzgg",
+   "sourceName": "哲学与公共管理学院·通知公告",
+   "school": "henu",
+   "title": "关于哲学与公共管理学院硕士研究生入学考试（初试） 考试科目及参考书目变更的通知(一)",
+   "url": "https://zgy.henu.edu.cn/info/1147/53056.htm",
+   "date": "2026-07-13",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-14T04:16:05.506Z",
+   "unit": "哲学与公共管理学院"
+  },
+  {
+   "id": "ab4fe26ab1419598",
+   "sourceId": "econ-tzgg",
+   "sourceName": "经济学院·通知公告",
+   "school": "henu",
+   "title": "经济学院2024级本硕一体“菁英计划”选拔结果公示",
+   "url": "https://jjxy.henu.edu.cn/info/1041/43481.htm",
+   "date": "2026-05-26",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-14T04:16:05.506Z",
+   "unit": "经济学院"
   }
  ]
 }

@@ -3,8 +3,8 @@
  "name": "中国传媒大学",
  "province": "北京市",
  "city": "",
- "generatedAt": "2026-12-14T03:55:04.691Z",
- "total": 16,
+ "generatedAt": "2026-12-14T04:25:26.634Z",
+ "total": 15,
  "bySource": [
   {
    "sourceId": "jwc-tzgg",
@@ -19,11 +19,6 @@
   {
    "sourceId": "boyin-tzgg",
    "sourceName": "播音主持艺术学院·通知公告",
-   "count": 1
-  },
-  {
-   "sourceId": "xinwen-tzgg",
-   "sourceName": "新闻学院·通知公告",
    "count": 1
   }
  ],
@@ -53,14 +48,6 @@
    "count": 1
   },
   {
-   "id": "新闻学院",
-   "name": "新闻学院",
-   "sources": [
-    "新闻学院·通知公告"
-   ],
-   "count": 1
-  },
-  {
    "id": "经济与管理学院",
    "name": "经济与管理学院",
    "sources": [],
@@ -69,6 +56,12 @@
   {
    "id": "文化产业管理学院",
    "name": "文化产业管理学院",
+   "sources": [],
+   "count": 0
+  },
+  {
+   "id": "新闻学院",
+   "name": "新闻学院",
    "sources": [],
    "count": 0
   },
@@ -126,59 +119,59 @@
  "sourceChecks": {
   "jwc-tzgg": {
    "name": "教务处·通知公告",
-   "checkedAt": "2026-12-14T03:26:25.636Z",
-   "lastSuccessAt": "2026-12-13T23:30:10.126Z",
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-14T03:55:56.238Z",
+   "lastSuccessAt": "2026-12-14T03:55:56.238Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 14
   },
   "xinwen-tzgg": {
    "name": "新闻学院·通知公告",
-   "checkedAt": "2026-12-14T03:26:24.477Z",
-   "lastSuccessAt": "2026-12-13T23:30:08.469Z",
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-14T03:55:54.724Z",
+   "lastSuccessAt": "2026-12-14T03:55:54.724Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 14
   },
   "tft-ggxx": {
    "name": "戏剧影视学院·公告信息",
-   "checkedAt": "2026-12-14T03:26:24.477Z",
-   "lastSuccessAt": "2026-12-14T03:26:24.477Z",
+   "checkedAt": "2026-12-14T03:55:54.724Z",
+   "lastSuccessAt": "2026-12-14T03:55:54.724Z",
    "outcome": "ok",
    "status": 200,
    "items": 2
   },
   "ices-tzgg": {
    "name": "信息与通信工程学院·通知公告",
-   "checkedAt": "2026-12-14T03:26:24.477Z",
-   "lastSuccessAt": "2026-12-14T03:26:24.477Z",
+   "checkedAt": "2026-12-14T03:55:54.724Z",
+   "lastSuccessAt": "2026-12-14T03:55:54.724Z",
    "outcome": "ok",
    "status": 200,
    "items": 14
   },
   "sem-tzgg": {
    "name": "经济与管理学院·通知公告",
-   "checkedAt": "2026-12-14T03:26:24.477Z",
-   "lastSuccessAt": "2026-12-13T23:30:08.469Z",
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-14T03:55:54.724Z",
+   "lastSuccessAt": "2026-12-14T03:55:54.724Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 14
   },
   "boyin-tzgg": {
    "name": "播音主持艺术学院·通知公告",
-   "checkedAt": "2026-12-14T03:26:24.477Z",
-   "lastSuccessAt": "2026-12-13T23:30:08.469Z",
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-14T03:55:54.724Z",
+   "lastSuccessAt": "2026-12-14T03:55:54.724Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 12
   },
   "scim-tzgg": {
    "name": "文化产业管理学院·通知公告",
-   "checkedAt": "2026-12-14T03:26:24.477Z",
-   "lastSuccessAt": "2026-12-13T23:30:08.469Z",
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-14T03:55:54.724Z",
+   "lastSuccessAt": "2026-12-14T03:55:54.724Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 14
   }
  },
  "items": [
@@ -407,21 +400,6 @@
    "tier": "urgent",
    "firstSeenAt": "2026-11-08T18:59:50.120Z",
    "unit": "教务处"
-  },
-  {
-   "id": "78e11f8edf3b4ed6",
-   "sourceId": "xinwen-tzgg",
-   "sourceName": "新闻学院·通知公告",
-   "school": "4111010033",
-   "title": "中国传媒大学新闻学专业2025年辅修招生简章",
-   "url": "https://mp.weixin.qq.com/s/IQLii40H-pMzBYuudnmO_w",
-   "date": "2025-04-15",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-13T17:20:16.496Z",
-   "unit": "新闻学院"
   }
  ]
 }

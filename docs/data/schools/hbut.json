@@ -3,7 +3,7 @@
  "name": "湖北工业大学",
  "province": "湖北省",
  "city": "武汉市",
- "generatedAt": "2026-12-14T03:55:04.691Z",
+ "generatedAt": "2026-12-14T04:25:26.634Z",
  "total": 12,
  "bySource": [
   {
@@ -20,6 +20,42 @@
     "教务处·通知公告"
    ],
    "count": 12
+  },
+  {
+   "id": "电气与电子工程学院",
+   "name": "电气与电子工程学院",
+   "sources": [],
+   "count": 0
+  },
+  {
+   "id": "经济与管理学院",
+   "name": "经济与管理学院",
+   "sources": [],
+   "count": 0
+  },
+  {
+   "id": "马克思主义学院",
+   "name": "马克思主义学院",
+   "sources": [],
+   "count": 0
+  },
+  {
+   "id": "生命科学与健康工程学院",
+   "name": "生命科学与健康工程学院",
+   "sources": [],
+   "count": 0
+  },
+  {
+   "id": "土木建筑与环境学院",
+   "name": "土木建筑与环境学院",
+   "sources": [],
+   "count": 0
+  },
+  {
+   "id": "艺术设计学院",
+   "name": "艺术设计学院",
+   "sources": [],
+   "count": 0
   }
  ],
  "sourceCatalog": [
@@ -28,13 +64,97 @@
    "name": "教务处·通知公告",
    "url": "https://jwc.hbut.edu.cn/jxxx/tzgg.htm",
    "unit": "教务处"
+  },
+  {
+   "id": "civil-tzgg",
+   "name": "土木建筑与环境学院·通知公告",
+   "url": "https://cae.hbut.edu.cn/",
+   "unit": "土木建筑与环境学院"
+  },
+  {
+   "id": "ee-tzgg",
+   "name": "电气与电子工程学院·通知公告",
+   "url": "https://eee.hbut.edu.cn/xsgz/xgtz1.htm",
+   "unit": "电气与电子工程学院"
+  },
+  {
+   "id": "life-tzgg",
+   "name": "生命科学与健康工程学院·通知公告",
+   "url": "https://life.hbut.edu.cn/bkspy/tzgg.htm",
+   "unit": "生命科学与健康工程学院"
+  },
+  {
+   "id": "marxism-tzgg",
+   "name": "马克思主义学院·通知公告",
+   "url": "https://marxism.hbut.edu.cn/sylm/tzgg.htm",
+   "unit": "马克思主义学院"
+  },
+  {
+   "id": "art-tzgg",
+   "name": "艺术设计学院·通知公告",
+   "url": "https://ads.hbut.edu.cn/index/tzgg.htm",
+   "unit": "艺术设计学院"
+  },
+  {
+   "id": "econ-tzgg",
+   "name": "经济与管理学院·通知公告",
+   "url": "https://ems.hbut.edu.cn/xsgz/tzgg.htm",
+   "unit": "经济与管理学院"
   }
  ],
  "sourceChecks": {
   "jwc-tzgg": {
    "name": "教务处·通知公告",
-   "checkedAt": "2026-12-14T03:46:37.111Z",
-   "lastSuccessAt": "2026-12-13T23:33:25.557Z",
+   "checkedAt": "2026-12-14T04:15:56.057Z",
+   "lastSuccessAt": "2026-12-14T04:15:56.057Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 20
+  },
+  "civil-tzgg": {
+   "name": "土木建筑与环境学院·通知公告",
+   "checkedAt": "2026-12-14T04:15:53.488Z",
+   "lastSuccessAt": null,
+   "outcome": "network",
+   "status": null,
+   "items": 0
+  },
+  "ee-tzgg": {
+   "name": "电气与电子工程学院·通知公告",
+   "checkedAt": "2026-12-14T04:15:53.488Z",
+   "lastSuccessAt": null,
+   "outcome": "network",
+   "status": null,
+   "items": 0
+  },
+  "life-tzgg": {
+   "name": "生命科学与健康工程学院·通知公告",
+   "checkedAt": "2026-12-14T04:15:53.488Z",
+   "lastSuccessAt": null,
+   "outcome": "network",
+   "status": null,
+   "items": 0
+  },
+  "marxism-tzgg": {
+   "name": "马克思主义学院·通知公告",
+   "checkedAt": "2026-12-14T04:15:53.488Z",
+   "lastSuccessAt": null,
+   "outcome": "network",
+   "status": null,
+   "items": 0
+  },
+  "art-tzgg": {
+   "name": "艺术设计学院·通知公告",
+   "checkedAt": "2026-12-14T04:15:53.488Z",
+   "lastSuccessAt": null,
+   "outcome": "network",
+   "status": null,
+   "items": 0
+  },
+  "econ-tzgg": {
+   "name": "经济与管理学院·通知公告",
+   "checkedAt": "2026-12-14T04:15:53.488Z",
+   "lastSuccessAt": null,
    "outcome": "network",
    "status": null,
    "items": 0

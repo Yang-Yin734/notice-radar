@@ -3,16 +3,29 @@
  "name": "对外经济贸易大学",
  "province": "北京市",
  "city": "",
- "generatedAt": "2026-12-14T03:55:04.691Z",
- "total": 1,
+ "generatedAt": "2026-12-14T04:25:26.634Z",
+ "total": 10,
  "bySource": [
   {
    "sourceId": "jwc-tzgg",
    "sourceName": "教务处·通知公告",
    "count": 1
+  },
+  {
+   "sourceId": "econ-tzgg",
+   "sourceName": "经济学院·通知公告",
+   "count": 9
   }
  ],
  "units": [
+  {
+   "id": "经济学院",
+   "name": "经济学院",
+   "sources": [
+    "经济学院·通知公告"
+   ],
+   "count": 9
+  },
   {
    "id": "教务处",
    "name": "教务处",
@@ -20,6 +33,24 @@
     "教务处·通知公告"
    ],
    "count": 1
+  },
+  {
+   "id": "法学院",
+   "name": "法学院",
+   "sources": [],
+   "count": 0
+  },
+  {
+   "id": "马克思主义学院",
+   "name": "马克思主义学院",
+   "sources": [],
+   "count": 0
+  },
+  {
+   "id": "政府管理学院",
+   "name": "政府管理学院",
+   "sources": [],
+   "count": 0
   }
  ],
  "sourceCatalog": [
@@ -28,16 +59,72 @@
    "name": "教务处·通知公告",
    "url": "https://jwc.uibe.edu.cn/bmdt/index.htm",
    "unit": "教务处"
+  },
+  {
+   "id": "sem-tzgg",
+   "name": "政府管理学院·通知公告",
+   "url": "http://schpa.uibe.edu.cn/dwpx/tzgg2/index.htm",
+   "unit": "政府管理学院"
+  },
+  {
+   "id": "econ-tzgg",
+   "name": "经济学院·通知公告",
+   "url": "https://soe.uibe.edu.cn/tzgg/index.htm",
+   "unit": "经济学院"
+  },
+  {
+   "id": "law-tzgg",
+   "name": "法学院·通知公告",
+   "url": "http://law.uibe.edu.cn/xwzx/tzgg/index.htm",
+   "unit": "法学院"
+  },
+  {
+   "id": "marxism-tzgg",
+   "name": "马克思主义学院·通知公告",
+   "url": "http://mkszyxy.uibe.edu.cn/tzgg/index.htm",
+   "unit": "马克思主义学院"
   }
  ],
  "sourceChecks": {
   "jwc-tzgg": {
    "name": "教务处·通知公告",
-   "checkedAt": "2026-12-14T03:52:43.869Z",
-   "lastSuccessAt": "2026-12-14T03:52:43.869Z",
+   "checkedAt": "2026-12-14T04:23:21.839Z",
+   "lastSuccessAt": "2026-12-14T04:23:21.839Z",
    "outcome": "ok",
    "status": 200,
    "items": 13
+  },
+  "sem-tzgg": {
+   "name": "政府管理学院·通知公告",
+   "checkedAt": "2026-12-14T04:23:19.217Z",
+   "lastSuccessAt": null,
+   "outcome": "network",
+   "status": null,
+   "items": 0
+  },
+  "econ-tzgg": {
+   "name": "经济学院·通知公告",
+   "checkedAt": "2026-12-14T04:23:19.217Z",
+   "lastSuccessAt": "2026-12-14T04:23:19.217Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 51
+  },
+  "law-tzgg": {
+   "name": "法学院·通知公告",
+   "checkedAt": "2026-12-14T04:23:19.217Z",
+   "lastSuccessAt": null,
+   "outcome": "network",
+   "status": null,
+   "items": 0
+  },
+  "marxism-tzgg": {
+   "name": "马克思主义学院·通知公告",
+   "checkedAt": "2026-12-14T04:23:19.217Z",
+   "lastSuccessAt": null,
+   "outcome": "network",
+   "status": null,
+   "items": 0
   }
  },
  "items": [
@@ -55,6 +142,142 @@
    "tier": "digest",
    "firstSeenAt": "2026-12-13T07:38:04.531Z",
    "unit": "教务处"
+  },
+  {
+   "id": "20ff227b20b08a02",
+   "sourceId": "econ-tzgg",
+   "sourceName": "经济学院·通知公告",
+   "school": "uibe",
+   "title": "欢迎申报 | 经济学院2027年招收推免生（含本科直博生）申请开放中 2026-09-04",
+   "url": "https://soe.uibe.edu.cn/tzgg/721ed467cf2042b787459b0d581f58b0.htm",
+   "date": "2026-09-04",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2026-09-06",
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-14T04:23:19.229Z",
+   "unit": "经济学院"
+  },
+  {
+   "id": "4589397314ce88fb",
+   "sourceId": "econ-tzgg",
+   "sourceName": "经济学院·通知公告",
+   "school": "uibe",
+   "title": "经济学院2026级新生提前培养方案 2026-07-15",
+   "url": "https://soe.uibe.edu.cn/tzgg/e8035218bd4345ec910d3fafae342b86.htm",
+   "date": "2026-07-15",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-14T04:23:19.229Z",
+   "unit": "经济学院"
+  },
+  {
+   "id": "3c7f6ee8b5e5d969",
+   "sourceId": "econ-tzgg",
+   "sourceName": "经济学院·通知公告",
+   "school": "uibe",
+   "title": "2026年上半年经济学院博士科研文献学术水平认定结果公示（二） 2026-05-18",
+   "url": "https://soe.uibe.edu.cn/tzgg/71955559848d42dea828786dcb255873.htm",
+   "date": "2026-05-18",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-14T04:23:19.229Z",
+   "unit": "经济学院"
+  },
+  {
+   "id": "82f126844862e1a3",
+   "sourceId": "econ-tzgg",
+   "sourceName": "经济学院·通知公告",
+   "school": "uibe",
+   "title": "2026年上半年经济学院博士科研文献学术水平认定结果公示（一） 2026-04-29",
+   "url": "https://soe.uibe.edu.cn/tzgg/6b0badd344bc4a0ba0e3623c4cb389bc.htm",
+   "date": "2026-04-29",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-14T04:23:19.229Z",
+   "unit": "经济学院"
+  },
+  {
+   "id": "eea09c62a0b913d5",
+   "sourceId": "econ-tzgg",
+   "sourceName": "经济学院·通知公告",
+   "school": "uibe",
+   "title": "对外经济贸易大学经济学院关于2026年全国博士研究生招生考试重要信息 2025-12-17",
+   "url": "https://soe.uibe.edu.cn/tzgg/f24a5e9cb3064a56b286ad1e4710f508.htm",
+   "date": "2025-12-17",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-14T04:23:19.229Z",
+   "unit": "经济学院"
+  },
+  {
+   "id": "cf26936f13853065",
+   "sourceId": "econ-tzgg",
+   "sourceName": "经济学院·通知公告",
+   "school": "uibe",
+   "title": "对外经济贸易大学（021）经济学院数字经济硕士（非全日制）报名倒计时！ 2025-10-27",
+   "url": "https://soe.uibe.edu.cn/tzgg/18866ca359c944c99f002416ad8f0134.htm",
+   "date": "2025-10-27",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-14T04:23:19.229Z",
+   "unit": "经济学院"
+  },
+  {
+   "id": "05fdff9325693b43",
+   "sourceId": "econ-tzgg",
+   "sourceName": "经济学院·通知公告",
+   "school": "uibe",
+   "title": "2025-2026-1学期经济学院转专业（拟转出）补充公示 2025-10-20",
+   "url": "https://soe.uibe.edu.cn/tzgg/1262c93cc61248c49b0e8e53caadd490.htm",
+   "date": "2025-10-20",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-14T04:23:19.229Z",
+   "unit": "经济学院"
+  },
+  {
+   "id": "8220259d47562205",
+   "sourceId": "econ-tzgg",
+   "sourceName": "经济学院·通知公告",
+   "school": "uibe",
+   "title": "重磅发布：对外经济贸易大学2026年数字经济硕士招生初试自命题考试科目（718经济学原理与818数字经济综合）考试大纲与题型结构 2025-10-17",
+   "url": "https://soe.uibe.edu.cn/tzgg/0147035d46ad4f3c8128caf841cd5d61.htm",
+   "date": "2025-10-17",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-14T04:23:19.229Z",
+   "unit": "经济学院"
+  },
+  {
+   "id": "dfcb07541f64adaa",
+   "sourceId": "econ-tzgg",
+   "sourceName": "经济学院·通知公告",
+   "school": "uibe",
+   "title": "对外经济贸易大学经济学院关于2026年全国硕士研究生招生考试重要信息 2025-10-17",
+   "url": "https://soe.uibe.edu.cn/tzgg/649d9ee6e60d43c4a8b5d2fd1a29b408.htm",
+   "date": "2025-10-17",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-14T04:23:19.229Z",
+   "unit": "经济学院"
   }
  ]
 }

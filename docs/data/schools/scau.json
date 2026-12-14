@@ -3,16 +3,65 @@
  "name": "华南农业大学",
  "province": "广东省",
  "city": "广州市",
- "generatedAt": "2026-12-14T03:55:04.691Z",
- "total": 9,
+ "generatedAt": "2026-12-14T04:25:26.634Z",
+ "total": 57,
  "bySource": [
+  {
+   "sourceId": "sem-tzgg",
+   "sourceName": "公共管理学院·通知公告",
+   "count": 11
+  },
+  {
+   "sourceId": "law-tzgg",
+   "sourceName": "人文与法学学院·通知公告",
+   "count": 13
+  },
   {
    "sourceId": "jwc-tzgg",
    "sourceName": "教务处·通知公告",
    "count": 9
+  },
+  {
+   "sourceId": "life-tzgg",
+   "sourceName": "生命科学学院·通知公告",
+   "count": 11
+  },
+  {
+   "sourceId": "life2-tzgg",
+   "sourceName": "广州都柏林国际生命科学与技术学院·通知公告",
+   "count": 6
+  },
+  {
+   "sourceId": "econ-tzgg",
+   "sourceName": "经济管理学院·通知公告",
+   "count": 7
   }
  ],
  "units": [
+  {
+   "id": "人文与法学学院",
+   "name": "人文与法学学院",
+   "sources": [
+    "人文与法学学院·通知公告"
+   ],
+   "count": 13
+  },
+  {
+   "id": "公共管理学院",
+   "name": "公共管理学院",
+   "sources": [
+    "公共管理学院·通知公告"
+   ],
+   "count": 11
+  },
+  {
+   "id": "生命科学学院",
+   "name": "生命科学学院",
+   "sources": [
+    "生命科学学院·通知公告"
+   ],
+   "count": 11
+  },
   {
    "id": "教务处",
    "name": "教务处",
@@ -20,6 +69,28 @@
     "教务处·通知公告"
    ],
    "count": 9
+  },
+  {
+   "id": "经济管理学院",
+   "name": "经济管理学院",
+   "sources": [
+    "经济管理学院·通知公告"
+   ],
+   "count": 7
+  },
+  {
+   "id": "广州都柏林国际生命科学与技术学院",
+   "name": "广州都柏林国际生命科学与技术学院",
+   "sources": [
+    "广州都柏林国际生命科学与技术学院·通知公告"
+   ],
+   "count": 6
+  },
+  {
+   "id": "外国语学院",
+   "name": "外国语学院",
+   "sources": [],
+   "count": 0
   }
  ],
  "sourceCatalog": [
@@ -28,19 +99,223 @@
    "name": "教务处·通知公告",
    "url": "https://jwc.scau.edu.cn/",
    "unit": "教务处"
+  },
+  {
+   "id": "econ-tzgg",
+   "name": "经济管理学院·通知公告",
+   "url": "https://cem.scau.edu.cn/yjstzgg/list.htm",
+   "unit": "经济管理学院"
+  },
+  {
+   "id": "sem-tzgg",
+   "name": "公共管理学院·通知公告",
+   "url": "https://ggglxy.scau.edu.cn/",
+   "unit": "公共管理学院"
+  },
+  {
+   "id": "law-tzgg",
+   "name": "人文与法学学院·通知公告",
+   "url": "https://rw.scau.edu.cn/bkstz/list.htm",
+   "unit": "人文与法学学院"
+  },
+  {
+   "id": "life-tzgg",
+   "name": "生命科学学院·通知公告",
+   "url": "http://life.scau.edu.cn/tzgg/list.htm",
+   "unit": "生命科学学院"
+  },
+  {
+   "id": "foreign-tzgg",
+   "name": "外国语学院·通知公告",
+   "url": "https://sfs.scau.edu.cn/3324/list.htm",
+   "unit": "外国语学院"
+  },
+  {
+   "id": "life2-tzgg",
+   "name": "广州都柏林国际生命科学与技术学院·通知公告",
+   "url": "https://gdic.scau.edu.cn/",
+   "unit": "广州都柏林国际生命科学与技术学院"
   }
  ],
  "sourceChecks": {
   "jwc-tzgg": {
    "name": "教务处·通知公告",
-   "checkedAt": "2026-12-14T03:50:27.595Z",
-   "lastSuccessAt": "2026-12-14T03:50:27.595Z",
+   "checkedAt": "2026-12-14T04:20:57.451Z",
+   "lastSuccessAt": "2026-12-14T04:20:57.451Z",
    "outcome": "ok",
    "status": 200,
    "items": 12
+  },
+  "econ-tzgg": {
+   "name": "经济管理学院·通知公告",
+   "checkedAt": "2026-12-14T04:20:55.378Z",
+   "lastSuccessAt": "2026-12-14T04:20:55.378Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 10
+  },
+  "sem-tzgg": {
+   "name": "公共管理学院·通知公告",
+   "checkedAt": "2026-12-14T04:20:55.378Z",
+   "lastSuccessAt": "2026-12-14T04:20:55.378Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 42
+  },
+  "law-tzgg": {
+   "name": "人文与法学学院·通知公告",
+   "checkedAt": "2026-12-14T04:20:55.378Z",
+   "lastSuccessAt": "2026-12-14T04:20:55.378Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 14
+  },
+  "life-tzgg": {
+   "name": "生命科学学院·通知公告",
+   "checkedAt": "2026-12-14T04:20:55.378Z",
+   "lastSuccessAt": "2026-12-14T04:20:55.378Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 14
+  },
+  "foreign-tzgg": {
+   "name": "外国语学院·通知公告",
+   "checkedAt": "2026-12-14T04:20:55.378Z",
+   "lastSuccessAt": "2026-12-14T04:20:55.378Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 10
+  },
+  "life2-tzgg": {
+   "name": "广州都柏林国际生命科学与技术学院·通知公告",
+   "checkedAt": "2026-12-14T04:20:55.378Z",
+   "lastSuccessAt": "2026-12-14T04:20:55.378Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 7
   }
  },
  "items": [
+  {
+   "id": "c0318d6f713a7d85",
+   "sourceId": "sem-tzgg",
+   "sourceName": "公共管理学院·通知公告",
+   "school": "scau",
+   "title": "关于开展2026年平安红睿学术奖学金评选工作的通知",
+   "url": "https://ggglxy.scau.edu.cn/2026/1214/c11886a453850/page.htm",
+   "date": "2026-12-14",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-14T04:20:55.392Z",
+   "unit": "公共管理学院"
+  },
+  {
+   "id": "36fc21e85b5ac555",
+   "sourceId": "sem-tzgg",
+   "sourceName": "公共管理学院·通知公告",
+   "school": "scau",
+   "title": "关于开展2026年东图奖教奖学金评选工作的通知",
+   "url": "https://ggglxy.scau.edu.cn/2026/1213/c11886a453849/page.htm",
+   "date": "2026-12-13",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-14T04:20:55.392Z",
+   "unit": "公共管理学院"
+  },
+  {
+   "id": "54f5c6199b39dfb9",
+   "sourceId": "sem-tzgg",
+   "sourceName": "公共管理学院·通知公告",
+   "school": "scau",
+   "title": "关于做好我院2026年“睿宝奖助学金” 评选工作的通知",
+   "url": "https://ggglxy.scau.edu.cn/2026/1213/c11886a453848/page.htm",
+   "date": "2026-12-13",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-14T04:20:55.392Z",
+   "unit": "公共管理学院"
+  },
+  {
+   "id": "98dc0b37efdb66e9",
+   "sourceId": "law-tzgg",
+   "sourceName": "人文与法学学院·通知公告",
+   "school": "scau",
+   "title": "公示 | 2026-2027 学年第一学期第十五周学生考勤初步公示",
+   "url": "https://rw.scau.edu.cn/2026/1213/c3687a453847/page.htm",
+   "date": "2026-12-13",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-14T04:20:55.392Z",
+   "unit": "人文与法学学院"
+  },
+  {
+   "id": "f48aab4dac216daf",
+   "sourceId": "sem-tzgg",
+   "sourceName": "公共管理学院·通知公告",
+   "school": "scau",
+   "title": "关于公共管理学二级学科调整的公示",
+   "url": "https://ggglxy.scau.edu.cn/2026/1211/c11885a453643/page.htm",
+   "date": "2026-12-11",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-14T04:20:55.392Z",
+   "unit": "公共管理学院"
+  },
+  {
+   "id": "53717bda941f070b",
+   "sourceId": "law-tzgg",
+   "sourceName": "人文与法学学院·通知公告",
+   "school": "scau",
+   "title": "公示 | 2026-2027学年第一学期12月份第一次学生社区文明宣传结果公示",
+   "url": "https://rw.scau.edu.cn/2026/1211/c3687a453663/page.htm",
+   "date": "2026-12-11",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-14T04:20:55.392Z",
+   "unit": "人文与法学学院"
+  },
+  {
+   "id": "1bf833583daf1e09",
+   "sourceId": "law-tzgg",
+   "sourceName": "人文与法学学院·通知公告",
+   "school": "scau",
+   "title": "公示| 2026-2027学年第一学期11月份学生宿舍消防安全与内务卫生专项工作结果公示",
+   "url": "https://rw.scau.edu.cn/2026/1211/c3687a453671/page.htm",
+   "date": "2026-12-11",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-14T04:20:55.392Z",
+   "unit": "人文与法学学院"
+  },
+  {
+   "id": "9af7111d75f6008d",
+   "sourceId": "sem-tzgg",
+   "sourceName": "公共管理学院·通知公告",
+   "school": "scau",
+   "title": "关于公共管理学院2026-2027学年第一学期入团发展对象名单的公示",
+   "url": "https://ggglxy.scau.edu.cn/2026/1211/c13179a453769/page.htm",
+   "date": "2026-12-10",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-14T04:20:55.392Z",
+   "unit": "公共管理学院"
+  },
   {
    "id": "aece9a1faa48263e",
    "sourceId": "jwc-tzgg",
@@ -55,6 +330,67 @@
    "tier": "urgent",
    "firstSeenAt": "2026-12-13T07:37:21.239Z",
    "unit": "教务处"
+  },
+  {
+   "id": "b1f661b31c0fb54a",
+   "sourceId": "law-tzgg",
+   "sourceName": "人文与法学学院·通知公告",
+   "school": "scau",
+   "title": "公示 | 2026-2027 学年第一学期第十四周学生考勤最终公示",
+   "url": "https://rw.scau.edu.cn/2026/1209/c3687a453442/page.htm",
+   "date": "2026-12-09",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-14T04:20:55.392Z",
+   "unit": "人文与法学学院"
+  },
+  {
+   "id": "32859719cba592ae",
+   "sourceId": "life-tzgg",
+   "sourceName": "生命科学学院·通知公告",
+   "school": "scau",
+   "title": "关于公示生命科学学院第十三届“模范引领计划”评选结果的通知",
+   "url": "http://life.scau.edu.cn/2026/1208/c19097a453319/page.htm",
+   "date": "2026-12-08",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-14T04:20:55.392Z",
+   "unit": "生命科学学院"
+  },
+  {
+   "id": "99a9ac6788baec4d",
+   "sourceId": "life-tzgg",
+   "sourceName": "生命科学学院·通知公告",
+   "school": "scau",
+   "title": "生命科学学院关于2027年春季征兵报名的通知",
+   "url": "http://life.scau.edu.cn/2026/1208/c19097a453313/page.htm",
+   "date": "2026-12-08",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2027-01-13",
+   "tier": "digest",
+   "firstSeenAt": "2026-12-14T04:20:55.392Z",
+   "unit": "生命科学学院"
+  },
+  {
+   "id": "01718fda4b3006a0",
+   "sourceId": "life2-tzgg",
+   "sourceName": "广州都柏林国际生命科学与技术学院·通知公告",
+   "school": "scau",
+   "title": "国际教育学院关于2026年度大学生创新创业训练计划项目结题验收结果的公示",
+   "url": "https://gdic.scau.edu.cn/2026/1208/c11155a453286/page.htm",
+   "date": "2026-12-08",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-14T04:20:55.392Z",
+   "unit": "广州都柏林国际生命科学与技术学院"
   },
   {
    "id": "eaaefd043680367f",
@@ -87,6 +423,81 @@
    "unit": "教务处"
   },
   {
+   "id": "da78ec2d00a6dfbd",
+   "sourceId": "sem-tzgg",
+   "sourceName": "公共管理学院·通知公告",
+   "school": "scau",
+   "title": "公共管理学院关于2026年度大学生创新创业训练计划项目结题评审结果的公示",
+   "url": "https://ggglxy.scau.edu.cn/2026/1208/c13179a453302/page.htm",
+   "date": "2026-12-07",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-14T04:20:55.392Z",
+   "unit": "公共管理学院"
+  },
+  {
+   "id": "d88aba31c6788387",
+   "sourceId": "sem-tzgg",
+   "sourceName": "公共管理学院·通知公告",
+   "school": "scau",
+   "title": "关于第十三届公共管理学院“模范引领”拟获奖名单的公示",
+   "url": "https://ggglxy.scau.edu.cn/2026/1207/c13179a453226/page.htm",
+   "date": "2026-12-07",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-14T04:20:55.392Z",
+   "unit": "公共管理学院"
+  },
+  {
+   "id": "f9f32f8af4a5434d",
+   "sourceId": "law-tzgg",
+   "sourceName": "人文与法学学院·通知公告",
+   "school": "scau",
+   "title": "公示 | 2026-2027 学年第一学期第十四周学生考勤初步公示",
+   "url": "https://rw.scau.edu.cn/2026/1207/c3687a453264/page.htm",
+   "date": "2026-12-07",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-14T04:20:55.392Z",
+   "unit": "人文与法学学院"
+  },
+  {
+   "id": "09d6ee442ef2d151",
+   "sourceId": "life-tzgg",
+   "sourceName": "生命科学学院·通知公告",
+   "school": "scau",
+   "title": "关于刘桂婷等19名同学拟确定为团的发展对象的公示",
+   "url": "http://life.scau.edu.cn/2026/1207/c19097a453265/page.htm",
+   "date": "2026-12-07",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-14T04:20:55.392Z",
+   "unit": "生命科学学院"
+  },
+  {
+   "id": "f30d4cbe48159b8d",
+   "sourceId": "life2-tzgg",
+   "sourceName": "广州都柏林国际生命科学与技术学院·通知公告",
+   "school": "scau",
+   "title": "国际教育学院2026年12月本科毕业生拟授予学士学位学生名单公示",
+   "url": "https://gdic.scau.edu.cn/2026/1207/c11155a453188/page.htm",
+   "date": "2026-12-07",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-14T04:20:55.392Z",
+   "unit": "广州都柏林国际生命科学与技术学院"
+  },
+  {
    "id": "d6db3636bd9d30b5",
    "sourceId": "jwc-tzgg",
    "sourceName": "教务处·通知公告",
@@ -117,6 +528,201 @@
    "unit": "教务处"
   },
   {
+   "id": "bd534f463d96cc0c",
+   "sourceId": "life2-tzgg",
+   "sourceName": "广州都柏林国际生命科学与技术学院·通知公告",
+   "school": "scau",
+   "title": "关于我院推荐参评华南农业大学第十三届“模范引领计划”人选名单的公示",
+   "url": "https://gdic.scau.edu.cn/2026/1205/c11155a453167/page.htm",
+   "date": "2026-12-05",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-14T04:20:55.392Z",
+   "unit": "广州都柏林国际生命科学与技术学院"
+  },
+  {
+   "id": "c1788dbd7c7d6137",
+   "sourceId": "life2-tzgg",
+   "sourceName": "广州都柏林国际生命科学与技术学院·通知公告",
+   "school": "scau",
+   "title": "关于我院2026级非广东省生源家庭经济困难大学本科新生学费资助拟推荐名单的公示",
+   "url": "https://gdic.scau.edu.cn/2026/1205/c11155a453166/page.htm",
+   "date": "2026-12-05",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-14T04:20:55.392Z",
+   "unit": "广州都柏林国际生命科学与技术学院"
+  },
+  {
+   "id": "4711897e4d7af663",
+   "sourceId": "sem-tzgg",
+   "sourceName": "公共管理学院·通知公告",
+   "school": "scau",
+   "title": "公共管理学院2026级非广东省生源家庭经济困难本科新生学费资助拟推荐名单公示",
+   "url": "https://ggglxy.scau.edu.cn/2026/1204/c13179a453118/page.htm",
+   "date": "2026-12-04",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-14T04:20:55.392Z",
+   "unit": "公共管理学院"
+  },
+  {
+   "id": "15478b1111fe826f",
+   "sourceId": "law-tzgg",
+   "sourceName": "人文与法学学院·通知公告",
+   "school": "scau",
+   "title": "通知 | 人文与法学学院关于第十三届“模范引领计划”标兵与提名的公示",
+   "url": "https://rw.scau.edu.cn/2026/1204/c3687a453109/page.htm",
+   "date": "2026-12-04",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-14T04:20:55.392Z",
+   "unit": "人文与法学学院"
+  },
+  {
+   "id": "c5528635c0bbc361",
+   "sourceId": "law-tzgg",
+   "sourceName": "人文与法学学院·通知公告",
+   "school": "scau",
+   "title": "通知 | 关于修订《华南农业大学人文与法学学院本科生综合测评及评优实施办法及智育竞赛名录》的通知",
+   "url": "https://rw.scau.edu.cn/2026/1204/c3687a453108/page.htm",
+   "date": "2026-12-04",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-14T04:20:55.392Z",
+   "unit": "人文与法学学院"
+  },
+  {
+   "id": "813a45a87a0fe23a",
+   "sourceId": "law-tzgg",
+   "sourceName": "人文与法学学院·通知公告",
+   "school": "scau",
+   "title": "公示 | 2026-2027 学年第一学期第十三周学生考勤最终公示",
+   "url": "https://rw.scau.edu.cn/2026/1202/c3687a452985/page.htm",
+   "date": "2026-12-02",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-14T04:20:55.392Z",
+   "unit": "人文与法学学院"
+  },
+  {
+   "id": "66943551065daba0",
+   "sourceId": "law-tzgg",
+   "sourceName": "人文与法学学院·通知公告",
+   "school": "scau",
+   "title": "公示 | 2026-2027 学年第一学期第十三周学生考勤初步公示",
+   "url": "https://rw.scau.edu.cn/2026/1130/c3687a452739/page.htm",
+   "date": "2026-11-30",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-14T04:20:55.392Z",
+   "unit": "人文与法学学院"
+  },
+  {
+   "id": "987e89463e815a7c",
+   "sourceId": "life-tzgg",
+   "sourceName": "生命科学学院·通知公告",
+   "school": "scau",
+   "title": "关于生命科学学院拟出站博士后信息的公示",
+   "url": "http://life.scau.edu.cn/2026/1130/c19097a452752/page.htm",
+   "date": "2026-11-30",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-14T04:20:55.392Z",
+   "unit": "生命科学学院"
+  },
+  {
+   "id": "308ea545eb22839b",
+   "sourceId": "life-tzgg",
+   "sourceName": "生命科学学院·通知公告",
+   "school": "scau",
+   "title": "关于生命科学学院拟进站博士后信息的公示",
+   "url": "http://life.scau.edu.cn/2026/1130/c19097a452711/page.htm",
+   "date": "2026-11-30",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-14T04:20:55.392Z",
+   "unit": "生命科学学院"
+  },
+  {
+   "id": "fe903606053ea528",
+   "sourceId": "life-tzgg",
+   "sourceName": "生命科学学院·通知公告",
+   "school": "scau",
+   "title": "关于生命科学学院拟续聘博士后信息的公示",
+   "url": "http://life.scau.edu.cn/2026/1130/c19097a452710/page.htm",
+   "date": "2026-11-30",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-14T04:20:55.392Z",
+   "unit": "生命科学学院"
+  },
+  {
+   "id": "b5fadee0e8a80372",
+   "sourceId": "law-tzgg",
+   "sourceName": "人文与法学学院·通知公告",
+   "school": "scau",
+   "title": "公示 | 人文与法学学院关于2026年度大学生创新创业训练计划项目结项评审结果公示",
+   "url": "https://rw.scau.edu.cn/2026/1127/c3687a452627/page.htm",
+   "date": "2026-11-27",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-14T04:20:55.392Z",
+   "unit": "人文与法学学院"
+  },
+  {
+   "id": "6ee9b16974840ab2",
+   "sourceId": "life-tzgg",
+   "sourceName": "生命科学学院·通知公告",
+   "school": "scau",
+   "title": "生命科学院关于2026年度大学生创新创业训练计划项目结题验收结果的公示",
+   "url": "http://life.scau.edu.cn/2026/1127/c19097a452603/page.htm",
+   "date": "2026-11-27",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-14T04:20:55.392Z",
+   "unit": "生命科学学院"
+  },
+  {
+   "id": "10008e00cf84f87f",
+   "sourceId": "law-tzgg",
+   "sourceName": "人文与法学学院·通知公告",
+   "school": "scau",
+   "title": "公示 | 2026-2027 学年第一学期第十二周学生考勤最终公示",
+   "url": "https://rw.scau.edu.cn/2026/1126/c3687a452502/page.htm",
+   "date": "2026-11-26",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-14T04:20:55.392Z",
+   "unit": "人文与法学学院"
+  },
+  {
    "id": "074143d94b905020",
    "sourceId": "jwc-tzgg",
    "sourceName": "教务处·通知公告",
@@ -130,6 +736,51 @@
    "tier": "digest",
    "firstSeenAt": "2026-12-13T07:37:21.239Z",
    "unit": "教务处"
+  },
+  {
+   "id": "1aefa7e93382086f",
+   "sourceId": "life-tzgg",
+   "sourceName": "生命科学学院·通知公告",
+   "school": "scau",
+   "title": "关于第四届全国大学生职业规划大赛生命科学学院院赛获奖名单的公示",
+   "url": "http://life.scau.edu.cn/2026/1124/c19097a452285/page.htm",
+   "date": "2026-11-24",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-14T04:20:55.392Z",
+   "unit": "生命科学学院"
+  },
+  {
+   "id": "a360528afe5afc99",
+   "sourceId": "law-tzgg",
+   "sourceName": "人文与法学学院·通知公告",
+   "school": "scau",
+   "title": "2026-2027 学年第一学期第十二周学生考勤初步公示",
+   "url": "https://rw.scau.edu.cn/2026/1123/c3687a452271/page.htm",
+   "date": "2026-11-23",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-14T04:20:55.392Z",
+   "unit": "人文与法学学院"
+  },
+  {
+   "id": "100a52ec746f227e",
+   "sourceId": "life-tzgg",
+   "sourceName": "生命科学学院·通知公告",
+   "school": "scau",
+   "title": "2026年生命科学学院推荐校级优秀研究生学位论文评选公示",
+   "url": "http://life.scau.edu.cn/2026/1123/c19097a452205/page.htm",
+   "date": "2026-11-23",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-14T04:20:55.392Z",
+   "unit": "生命科学学院"
   },
   {
    "id": "fae9a1ca1afe860a",
@@ -147,6 +798,51 @@
    "unit": "教务处"
   },
   {
+   "id": "27ab4fd1ec1e860a",
+   "sourceId": "law-tzgg",
+   "sourceName": "人文与法学学院·通知公告",
+   "school": "scau",
+   "title": "关于举办华南农业大学第七届法治安全知识竞赛活动的通知",
+   "url": "https://rw.scau.edu.cn/2026/1121/c3687a452097/page.htm",
+   "date": "2026-11-21",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-14T04:20:55.392Z",
+   "unit": "人文与法学学院"
+  },
+  {
+   "id": "05bac2b32048f22d",
+   "sourceId": "life-tzgg",
+   "sourceName": "生命科学学院·通知公告",
+   "school": "scau",
+   "title": "生命科学学院2026年下半年申请学位科研成果审核结果公示-第二批",
+   "url": "http://life.scau.edu.cn/2026/1120/c19097a452029/page.htm",
+   "date": "2026-11-20",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-14T04:20:55.392Z",
+   "unit": "生命科学学院"
+  },
+  {
+   "id": "90e70faaedbb5986",
+   "sourceId": "life-tzgg",
+   "sourceName": "生命科学学院·通知公告",
+   "school": "scau",
+   "title": "生命科学学院2026年下半年申请学位科研成果审核结果公示",
+   "url": "http://life.scau.edu.cn/2026/1119/c19097a451921/page.htm",
+   "date": "2026-11-19",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-14T04:20:55.392Z",
+   "unit": "生命科学学院"
+  },
+  {
    "id": "dca1838edbe0872a",
    "sourceId": "jwc-tzgg",
    "sourceName": "教务处·通知公告",
@@ -162,6 +858,21 @@
    "unit": "教务处"
   },
   {
+   "id": "55acadda9d02f8db",
+   "sourceId": "sem-tzgg",
+   "sourceName": "公共管理学院·通知公告",
+   "school": "scau",
+   "title": "【教务通知】公共管理学院2026年秋辅修学士学位及辅修专业学费收费的通知",
+   "url": "https://ggglxy.scau.edu.cn/2026/1116/c11886a451586/page.htm",
+   "date": "2026-11-16",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-14T04:20:55.392Z",
+   "unit": "公共管理学院"
+  },
+  {
    "id": "adb7b0e2cfbda7d9",
    "sourceId": "jwc-tzgg",
    "sourceName": "教务处·通知公告",
@@ -175,6 +886,171 @@
    "tier": "digest",
    "firstSeenAt": "2026-12-13T07:37:21.239Z",
    "unit": "教务处"
+  },
+  {
+   "id": "df22c4ef967b5b6a",
+   "sourceId": "life2-tzgg",
+   "sourceName": "广州都柏林国际生命科学与技术学院·通知公告",
+   "school": "scau",
+   "title": "关于我院2026年秋季学期高校学生应征入伍服兵役国家教育资助初审结果的公示",
+   "url": "https://gdic.scau.edu.cn/2026/1109/c11155a450930/page.htm",
+   "date": "2026-11-09",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-14T04:20:55.392Z",
+   "unit": "广州都柏林国际生命科学与技术学院"
+  },
+  {
+   "id": "e19f3ccdfe970ea6",
+   "sourceId": "life2-tzgg",
+   "sourceName": "广州都柏林国际生命科学与技术学院·通知公告",
+   "school": "scau",
+   "title": "关于2025-2026学年本科生综合测评（含单项奖、先进班集体）拟获奖名单的公示",
+   "url": "https://gdic.scau.edu.cn/2026/1016/c11155a449052/page.htm",
+   "date": "2026-10-16",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-14T04:20:55.392Z",
+   "unit": "广州都柏林国际生命科学与技术学院"
+  },
+  {
+   "id": "96befd933f1fbc65",
+   "sourceId": "econ-tzgg",
+   "sourceName": "经济管理学院·通知公告",
+   "school": "scau",
+   "title": "关于推荐经济管理学院2026级新生国家奖学金候选人名单的公示",
+   "url": "https://cem.scau.edu.cn/2026/0929/c8542a447616/page.htm",
+   "date": "2026-09-29",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-14T04:20:55.392Z",
+   "unit": "经济管理学院"
+  },
+  {
+   "id": "e4c9c80ac625d0a0",
+   "sourceId": "econ-tzgg",
+   "sourceName": "经济管理学院·通知公告",
+   "school": "scau",
+   "title": "关于2026年研究生（2023级、2024级、2025级）国家奖学金拟推荐名单公示",
+   "url": "https://cem.scau.edu.cn/2026/0929/c8542a447625/page.htm",
+   "date": "2026-09-29",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-14T04:20:55.392Z",
+   "unit": "经济管理学院"
+  },
+  {
+   "id": "5b2a25caa720d691",
+   "sourceId": "econ-tzgg",
+   "sourceName": "经济管理学院·通知公告",
+   "school": "scau",
+   "title": "关于经济管理学院2026年研究生（新生）学业奖学金评选结果的公示",
+   "url": "https://cem.scau.edu.cn/2026/0929/c8542a447614/page.htm",
+   "date": "2026-09-29",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-14T04:20:55.392Z",
+   "unit": "经济管理学院"
+  },
+  {
+   "id": "081790ad1d0b3ac7",
+   "sourceId": "econ-tzgg",
+   "sourceName": "经济管理学院·通知公告",
+   "school": "scau",
+   "title": "关于开展经济管理学院2026年研究生国家奖学金评选工作的通知",
+   "url": "https://cem.scau.edu.cn/2026/0922/c8542a446885/page.htm",
+   "date": "2026-09-22",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-14T04:20:55.392Z",
+   "unit": "经济管理学院"
+  },
+  {
+   "id": "97ef93066bf5bdc4",
+   "sourceId": "econ-tzgg",
+   "sourceName": "经济管理学院·通知公告",
+   "school": "scau",
+   "title": "关于经济管理学院2026-2027学年研究生国家助学金受助人选拟推荐名单的公示",
+   "url": "https://cem.scau.edu.cn/2026/0921/c8542a446707/page.htm",
+   "date": "2026-09-21",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-14T04:20:55.392Z",
+   "unit": "经济管理学院"
+  },
+  {
+   "id": "60cfb7629c353b1e",
+   "sourceId": "econ-tzgg",
+   "sourceName": "经济管理学院·通知公告",
+   "school": "scau",
+   "title": "经济管理学院关于2026—2027年度研究生学业奖学金评审组织架构小组成员名单的公示",
+   "url": "https://cem.scau.edu.cn/2026/0913/c8542a444058/page.htm",
+   "date": "2026-09-13",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-14T04:20:55.392Z",
+   "unit": "经济管理学院"
+  },
+  {
+   "id": "046b3cce90d3f3f2",
+   "sourceId": "econ-tzgg",
+   "sourceName": "经济管理学院·通知公告",
+   "school": "scau",
+   "title": "关于《经济管理学院研究生奖学金评选实施细则（2026年起实施）》的公示通知",
+   "url": "https://cem.scau.edu.cn/2026/0701/c8542a438765/page.htm",
+   "date": "2026-07-01",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-14T04:20:55.392Z",
+   "unit": "经济管理学院"
+  },
+  {
+   "id": "75d79b7ece399f1f",
+   "sourceId": "sem-tzgg",
+   "sourceName": "公共管理学院·通知公告",
+   "school": "scau",
+   "title": "公共管理学院2026年硕士生导师拟聘名单、博士生导师拟推荐名单公示（第二批）",
+   "url": "https://ggglxy.scau.edu.cn/2026/0612/c11885a437322/page.htm",
+   "date": "2026-06-12",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-14T04:20:55.392Z",
+   "unit": "公共管理学院"
+  },
+  {
+   "id": "21e4443bd7f034f4",
+   "sourceId": "sem-tzgg",
+   "sourceName": "公共管理学院·通知公告",
+   "school": "scau",
+   "title": "公共管理学院2026年硕士生导师拟聘名单、博士生导师拟推荐名单公示",
+   "url": "https://ggglxy.scau.edu.cn/2026/0515/c11885a434615/page.htm",
+   "date": "2026-05-15",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-14T04:20:55.392Z",
+   "unit": "公共管理学院"
   }
  ]
 }

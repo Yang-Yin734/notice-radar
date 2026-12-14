@@ -3,16 +3,29 @@
  "name": "中山大学",
  "province": "广东省",
  "city": "广州市",
- "generatedAt": "2026-12-14T03:55:04.691Z",
- "total": 4,
+ "generatedAt": "2026-12-14T04:25:26.634Z",
+ "total": 14,
  "bySource": [
   {
    "sourceId": "jwb-tzgg",
    "sourceName": "教务部·通知通告",
    "count": 4
+  },
+  {
+   "sourceId": "mse-tzgg",
+   "sourceName": "材料科学与工程学院·通知公告",
+   "count": 10
   }
  ],
  "units": [
+  {
+   "id": "材料科学与工程学院",
+   "name": "材料科学与工程学院",
+   "sources": [
+    "材料科学与工程学院·通知公告"
+   ],
+   "count": 10
+  },
   {
    "id": "教务部",
    "name": "教务部",
@@ -20,12 +33,6 @@
     "教务部·通知通告"
    ],
    "count": 4
-  },
-  {
-   "id": "材料科学与工程学院",
-   "name": "材料科学与工程学院",
-   "sources": [],
-   "count": 0
   },
   {
    "id": "地理科学与规划学院",
@@ -129,7 +136,7 @@
  "sourceChecks": {
   "jwb-tzgg": {
    "name": "教务部·通知通告",
-   "checkedAt": "2026-12-14T03:52:09.416Z",
+   "checkedAt": "2026-12-14T04:22:37.495Z",
    "lastSuccessAt": "2026-12-13T17:27:32.611Z",
    "outcome": "network",
    "status": null,
@@ -137,7 +144,7 @@
   },
   "math-tzgg": {
    "name": "数学学院·通知公告",
-   "checkedAt": "2026-12-14T03:52:07.529Z",
+   "checkedAt": "2026-12-14T04:22:36.739Z",
    "lastSuccessAt": null,
    "outcome": "network",
    "status": null,
@@ -145,7 +152,7 @@
   },
   "phys-bks-tzgg": {
    "name": "物理学院·本科生通知",
-   "checkedAt": "2026-12-14T03:52:07.529Z",
+   "checkedAt": "2026-12-14T04:22:36.739Z",
    "lastSuccessAt": null,
    "outcome": "network",
    "status": null,
@@ -153,15 +160,15 @@
   },
   "chem-tzgg": {
    "name": "化学学院·学院事务通知",
-   "checkedAt": "2026-12-14T03:52:07.529Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-14T04:22:36.739Z",
+   "lastSuccessAt": "2026-12-14T04:22:36.739Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 20
   },
   "seit-xs-tzgg": {
    "name": "电子与信息工程学院·学生通知",
-   "checkedAt": "2026-12-14T03:52:07.529Z",
+   "checkedAt": "2026-12-14T04:22:36.739Z",
    "lastSuccessAt": null,
    "outcome": "network",
    "status": null,
@@ -169,15 +176,15 @@
   },
   "mse-tzgg": {
    "name": "材料科学与工程学院·通知公告",
-   "checkedAt": "2026-12-14T03:52:07.529Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-14T04:22:36.739Z",
+   "lastSuccessAt": "2026-12-14T04:22:36.739Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 20
   },
   "ssa-tzgg": {
    "name": "社会学与人类学学院·通知公告",
-   "checkedAt": "2026-12-14T03:52:07.529Z",
+   "checkedAt": "2026-12-14T04:22:36.739Z",
    "lastSuccessAt": null,
    "outcome": "network",
    "status": null,
@@ -185,15 +192,15 @@
   },
   "arts-xs-tzgg": {
    "name": "艺术学院·学生工作通知",
-   "checkedAt": "2026-12-14T03:52:07.529Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-14T04:22:36.739Z",
+   "lastSuccessAt": "2026-12-14T04:22:36.739Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 19
   },
   "gp-yjs-tzgg": {
    "name": "地理科学与规划学院·研究生通知",
-   "checkedAt": "2026-12-14T03:52:07.529Z",
+   "checkedAt": "2026-12-14T04:22:36.739Z",
    "lastSuccessAt": null,
    "outcome": "network",
    "status": null,
@@ -217,6 +224,112 @@
    "unit": "教务部"
   },
   {
+   "id": "44e1c4428689374f",
+   "sourceId": "mse-tzgg",
+   "sourceName": "材料科学与工程学院·通知公告",
+   "school": "sysu",
+   "title": "2026-11-24 材料科学与工程学院关于2026年度先进实验室、优秀安全员初选名单的公示",
+   "url": "http://mse.sysu.edu.cn/article/3854",
+   "date": "2026-11-24",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2026-11-27",
+   "tier": "digest",
+   "firstSeenAt": "2026-12-14T04:22:36.750Z",
+   "unit": "材料科学与工程学院"
+  },
+  {
+   "id": "3259185e5fc6df5f",
+   "sourceId": "mse-tzgg",
+   "sourceName": "材料科学与工程学院·通知公告",
+   "school": "sysu",
+   "title": "2026-11-23 关于2026年广州市科技计划各类项目验收清单的公示",
+   "url": "http://mse.sysu.edu.cn/article/3837",
+   "date": "2026-11-23",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-14T04:22:36.750Z",
+   "unit": "材料科学与工程学院"
+  },
+  {
+   "id": "f77771f4ff4682cb",
+   "sourceId": "mse-tzgg",
+   "sourceName": "材料科学与工程学院·通知公告",
+   "school": "sysu",
+   "title": "2026-11-02 材料科学与工程学院关于博士后聘用资格审核及拟聘人选情况公示（2026年11月2日）",
+   "url": "http://mse.sysu.edu.cn/article/3817",
+   "date": "2026-11-02",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-14T04:22:36.750Z",
+   "unit": "材料科学与工程学院"
+  },
+  {
+   "id": "83e39e4cb7c6189e",
+   "sourceId": "mse-tzgg",
+   "sourceName": "材料科学与工程学院·通知公告",
+   "school": "sysu",
+   "title": "2026-10-30 竞赛通知 | 第九届全国大学生可再生能源优秀科技作品竞赛",
+   "url": "http://mse.sysu.edu.cn/article/3815",
+   "date": "2026-10-30",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-14T04:22:36.750Z",
+   "unit": "材料科学与工程学院"
+  },
+  {
+   "id": "5cc25ec9f0ba1b87",
+   "sourceId": "mse-tzgg",
+   "sourceName": "材料科学与工程学院·通知公告",
+   "school": "sysu",
+   "title": "2026-10-21 材料科学与工程学院2026年纵向项目绩效发放公示通知",
+   "url": "http://mse.sysu.edu.cn/article/3810",
+   "date": "2026-10-21",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-14T04:22:36.750Z",
+   "unit": "材料科学与工程学院"
+  },
+  {
+   "id": "f9c3053d6b9cfaff",
+   "sourceId": "mse-tzgg",
+   "sourceName": "材料科学与工程学院·通知公告",
+   "school": "sysu",
+   "title": "2026-10-15 转发：关于做好2027年预毕业研究生学历相片采集工作的通知",
+   "url": "http://mse.sysu.edu.cn/article/3805",
+   "date": "2026-10-15",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-14T04:22:36.750Z",
+   "unit": "材料科学与工程学院"
+  },
+  {
+   "id": "59adf20caf629f9f",
+   "sourceId": "mse-tzgg",
+   "sourceName": "材料科学与工程学院·通知公告",
+   "school": "sysu",
+   "title": "2026-09-29 材料科学与工程学院关于公示2025-2026学年本科生各项奖学金推荐获奖名单的通知",
+   "url": "http://mse.sysu.edu.cn/article/3800",
+   "date": "2026-09-29",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-14T04:22:36.750Z",
+   "unit": "材料科学与工程学院"
+  },
+  {
    "id": "d76a3f8ed8a5e8c7",
    "sourceId": "jwb-tzgg",
    "sourceName": "教务部·通知通告",
@@ -229,6 +342,53 @@
    "firstSeenAt": "2026-10-03T16:50:39.366Z",
    "deadline": "2026-09-30",
    "unit": "教务部"
+  },
+  {
+   "id": "1e650b9d00308658",
+   "sourceId": "mse-tzgg",
+   "sourceName": "材料科学与工程学院·通知公告",
+   "school": "sysu",
+   "title": "2026-09-17 材料科学与工程学院关于开展2025-2026学年本科生奖学金评选工作的通知",
+   "url": "http://mse.sysu.edu.cn/article/3777",
+   "date": "2026-09-17",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2026-09-25",
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-14T04:22:36.750Z",
+   "unit": "材料科学与工程学院"
+  },
+  {
+   "id": "c7325c65fac99d0d",
+   "sourceId": "mse-tzgg",
+   "sourceName": "材料科学与工程学院·通知公告",
+   "school": "sysu",
+   "title": "2026-09-14 材料科学与工程学院关于公示2025-2026学年本科生综合素质测评成绩的通知",
+   "url": "http://mse.sysu.edu.cn/article/3774",
+   "date": "2026-09-14",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-14T04:22:36.750Z",
+   "unit": "材料科学与工程学院"
+  },
+  {
+   "id": "5b357db88bd90dda",
+   "sourceId": "mse-tzgg",
+   "sourceName": "材料科学与工程学院·通知公告",
+   "school": "sysu",
+   "title": "2026-09-14 中山大学材料科学与工程学院关于招收2027年校企联培工程硕博专项研究生的报名通知",
+   "url": "http://mse.sysu.edu.cn/article/3772",
+   "date": "2026-09-14",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2026-09-17",
+   "tier": "digest",
+   "firstSeenAt": "2026-12-14T04:22:36.750Z",
+   "unit": "材料科学与工程学院"
   },
   {
    "id": "c5ca82a44a5a0e22",

@@ -3,16 +3,34 @@
  "name": "集美大学",
  "province": "福建省",
  "city": "厦门市",
- "generatedAt": "2026-12-14T03:55:04.691Z",
- "total": 5,
+ "generatedAt": "2026-12-14T04:25:26.634Z",
+ "total": 13,
  "bySource": [
   {
    "sourceId": "jwc-tzgg",
    "sourceName": "教务处·通知公告",
    "count": 5
+  },
+  {
+   "sourceId": "cs-tzgg",
+   "sourceName": "计算机工程学院·通知公告",
+   "count": 6
+  },
+  {
+   "sourceId": "sem-tzgg",
+   "sourceName": "工商管理学院·通知公告",
+   "count": 2
   }
  ],
  "units": [
+  {
+   "id": "计算机工程学院",
+   "name": "计算机工程学院",
+   "sources": [
+    "计算机工程学院·通知公告"
+   ],
+   "count": 6
+  },
   {
    "id": "教务处",
    "name": "教务处",
@@ -20,6 +38,38 @@
     "教务处·通知公告"
    ],
    "count": 5
+  },
+  {
+   "id": "工商管理学院",
+   "name": "工商管理学院",
+   "sources": [
+    "工商管理学院·通知公告"
+   ],
+   "count": 2
+  },
+  {
+   "id": "法学院",
+   "name": "法学院",
+   "sources": [],
+   "count": 0
+  },
+  {
+   "id": "海外教育学院",
+   "name": "海外教育学院",
+   "sources": [],
+   "count": 0
+  },
+  {
+   "id": "海洋信息工程学院",
+   "name": "海洋信息工程学院",
+   "sources": [],
+   "count": 0
+  },
+  {
+   "id": "外国语学院",
+   "name": "外国语学院",
+   "sources": [],
+   "count": 0
   }
  ],
  "sourceCatalog": [
@@ -28,16 +78,100 @@
    "name": "教务处·通知公告",
    "url": "https://jwc.jmu.edu.cn/tzgg.htm",
    "unit": "教务处"
+  },
+  {
+   "id": "cs-tzgg",
+   "name": "计算机工程学院·通知公告",
+   "url": "https://cec.jmu.edu.cn/yjsjy1/tzgg.htm",
+   "unit": "计算机工程学院"
+  },
+  {
+   "id": "info-tzgg",
+   "name": "海洋信息工程学院·通知公告",
+   "url": "https://ie.jmu.edu.cn/index/tzgg.htm",
+   "unit": "海洋信息工程学院"
+  },
+  {
+   "id": "foreign-tzgg",
+   "name": "外国语学院·通知公告",
+   "url": "https://sfl.jmu.edu.cn/xydt/tztg.htm",
+   "unit": "外国语学院"
+  },
+  {
+   "id": "education-tzgg",
+   "name": "海外教育学院·通知公告",
+   "url": "https://oec.jmu.edu.cn/index/tzgg.htm",
+   "unit": "海外教育学院"
+  },
+  {
+   "id": "sem-tzgg",
+   "name": "工商管理学院·通知公告",
+   "url": "https://ms.jmu.edu.cn/hzjl/tztg.htm",
+   "unit": "工商管理学院"
+  },
+  {
+   "id": "law-tzgg",
+   "name": "法学院·通知公告",
+   "url": "https://soc.jmu.edu.cn/tzgg/ywgk.htm",
+   "unit": "法学院"
   }
  ],
  "sourceChecks": {
   "jwc-tzgg": {
    "name": "教务处·通知公告",
-   "checkedAt": "2026-12-14T03:48:20.015Z",
-   "lastSuccessAt": "2026-12-13T23:34:33.058Z",
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-14T04:18:36.556Z",
+   "lastSuccessAt": "2026-12-14T04:18:36.556Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 15
+  },
+  "cs-tzgg": {
+   "name": "计算机工程学院·通知公告",
+   "checkedAt": "2026-12-14T04:18:33.109Z",
+   "lastSuccessAt": "2026-12-14T04:18:33.109Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 30
+  },
+  "info-tzgg": {
+   "name": "海洋信息工程学院·通知公告",
+   "checkedAt": "2026-12-14T04:18:33.109Z",
+   "lastSuccessAt": "2026-12-14T04:18:33.109Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 43
+  },
+  "foreign-tzgg": {
+   "name": "外国语学院·通知公告",
+   "checkedAt": "2026-12-14T04:18:33.109Z",
+   "lastSuccessAt": "2026-12-14T04:18:33.109Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 60
+  },
+  "education-tzgg": {
+   "name": "海外教育学院·通知公告",
+   "checkedAt": "2026-12-14T04:18:33.109Z",
+   "lastSuccessAt": "2026-12-14T04:18:33.109Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 41
+  },
+  "sem-tzgg": {
+   "name": "工商管理学院·通知公告",
+   "checkedAt": "2026-12-14T04:18:33.109Z",
+   "lastSuccessAt": "2026-12-14T04:18:33.109Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 41
+  },
+  "law-tzgg": {
+   "name": "法学院·通知公告",
+   "checkedAt": "2026-12-14T04:18:33.109Z",
+   "lastSuccessAt": "2026-12-14T04:18:33.109Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 18
   }
  },
  "items": [
@@ -115,6 +249,127 @@
    "tier": "urgent",
    "firstSeenAt": "2026-12-13T07:56:16.754Z",
    "unit": "教务处"
+  },
+  {
+   "id": "bdc152466bfb0bff",
+   "sourceId": "cs-tzgg",
+   "sourceName": "计算机工程学院·通知公告",
+   "school": "jmu",
+   "title": "计算机工程学院2027年接收推荐免试攻读研究生面试成绩公示",
+   "url": "https://cec.jmu.edu.cn/info/1073/19792.htm",
+   "date": "2026-09-23",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-14T04:18:33.124Z",
+   "unit": "计算机工程学院"
+  },
+  {
+   "id": "d8039d40555235c7",
+   "sourceId": "cs-tzgg",
+   "sourceName": "计算机工程学院·通知公告",
+   "school": "jmu",
+   "title": "关于2025-2026学年研究生优秀学位论文评选的公示",
+   "url": "https://cec.jmu.edu.cn/info/1073/19662.htm",
+   "date": "2026-09-07",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-14T04:18:33.124Z",
+   "unit": "计算机工程学院"
+  },
+  {
+   "id": "7834993aae092e57",
+   "sourceId": "cs-tzgg",
+   "sourceName": "计算机工程学院·通知公告",
+   "school": "jmu",
+   "title": "关于2023级学术型硕士研究生学位科研成果审核结果的公示",
+   "url": "https://cec.jmu.edu.cn/info/1073/19342.htm",
+   "date": "2026-05-25",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-14T04:18:33.124Z",
+   "unit": "计算机工程学院"
+  },
+  {
+   "id": "a4c512a0e98a4394",
+   "sourceId": "cs-tzgg",
+   "sourceName": "计算机工程学院·通知公告",
+   "school": "jmu",
+   "title": "计算机工程学院2023级硕士研究生学位论文答辩公告",
+   "url": "https://cec.jmu.edu.cn/info/1073/19082.htm",
+   "date": "2026-05-09",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-14T04:18:33.124Z",
+   "unit": "计算机工程学院"
+  },
+  {
+   "id": "7cb613a1aa456222",
+   "sourceId": "cs-tzgg",
+   "sourceName": "计算机工程学院·通知公告",
+   "school": "jmu",
+   "title": "集美大学计算机程学院2023级研究生学位论文答辩资格审查结果公示",
+   "url": "https://cec.jmu.edu.cn/info/1073/19042.htm",
+   "date": "2026-05-07",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-14T04:18:33.124Z",
+   "unit": "计算机工程学院"
+  },
+  {
+   "id": "d58aa60110da8f05",
+   "sourceId": "cs-tzgg",
+   "sourceName": "计算机工程学院·通知公告",
+   "school": "jmu",
+   "title": "计算机工程学院2026年硕士研究生指导教师资格（初审）的公示",
+   "url": "https://cec.jmu.edu.cn/info/1073/18772.htm",
+   "date": "2026-04-10",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-14T04:18:33.124Z",
+   "unit": "计算机工程学院"
+  },
+  {
+   "id": "0c83aa4a3344e949",
+   "sourceId": "sem-tzgg",
+   "sourceName": "工商管理学院·通知公告",
+   "school": "jmu",
+   "title": "2026暑期新加坡国立大学项目报名通知",
+   "url": "https://iced.jmu.edu.cn/info/1012/5464.htm",
+   "date": "2026-04-08",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-14T04:18:33.124Z",
+   "unit": "工商管理学院"
+  },
+  {
+   "id": "b6af866ea0f9cdd1",
+   "sourceId": "sem-tzgg",
+   "sourceName": "工商管理学院·通知公告",
+   "school": "jmu",
+   "title": "2026暑期剑桥大学学术科研项目报名通知",
+   "url": "https://iced.jmu.edu.cn/info/1012/5364.htm",
+   "date": "2026-03-31",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2026-04-15",
+   "tier": "digest",
+   "firstSeenAt": "2026-12-14T04:18:33.124Z",
+   "unit": "工商管理学院"
   }
  ]
 }

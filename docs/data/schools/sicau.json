@@ -3,7 +3,7 @@
  "name": "四川农业大学",
  "province": "四川省",
  "city": "雅安市",
- "generatedAt": "2026-12-14T03:55:04.691Z",
+ "generatedAt": "2026-12-14T04:25:26.634Z",
  "total": 20,
  "bySource": [
   {
@@ -20,6 +20,30 @@
     "教务处·通知公告"
    ],
    "count": 20
+  },
+  {
+   "id": "法学院",
+   "name": "法学院",
+   "sources": [],
+   "count": 0
+  },
+  {
+   "id": "公共管理学院",
+   "name": "公共管理学院",
+   "sources": [],
+   "count": 0
+  },
+  {
+   "id": "环境学院",
+   "name": "环境学院",
+   "sources": [],
+   "count": 0
+  },
+  {
+   "id": "土木工程学院",
+   "name": "土木工程学院",
+   "sources": [],
+   "count": 0
   }
  ],
  "sourceCatalog": [
@@ -28,13 +52,69 @@
    "name": "教务处·通知公告",
    "url": "https://jiaowu.sicau.edu.cn/web/web/web/gwmore.asp",
    "unit": "教务处"
+  },
+  {
+   "id": "env-tzgg",
+   "name": "环境学院·通知公告",
+   "url": "https://hjxy.sicau.edu.cn/xwzx1/tzgg.htm",
+   "unit": "环境学院"
+  },
+  {
+   "id": "law-tzgg",
+   "name": "法学院·通知公告",
+   "url": "https://fxy.sicau.edu.cn/index/tzgg.htm",
+   "unit": "法学院"
+  },
+  {
+   "id": "sem-tzgg",
+   "name": "公共管理学院·通知公告",
+   "url": "https://fpa.sicau.edu.cn/sylm/tzgg/xsl.htm",
+   "unit": "公共管理学院"
+  },
+  {
+   "id": "civil-tzgg",
+   "name": "土木工程学院·通知公告",
+   "url": "https://tmgcxy.sicau.edu.cn/index/tzgg.htm",
+   "unit": "土木工程学院"
   }
  ],
  "sourceChecks": {
   "jwc-tzgg": {
    "name": "教务处·通知公告",
-   "checkedAt": "2026-12-14T03:51:09.809Z",
+   "checkedAt": "2026-12-14T04:21:47.854Z",
    "lastSuccessAt": "2026-12-13T07:37:40.828Z",
+   "outcome": "network",
+   "status": null,
+   "items": 0
+  },
+  "env-tzgg": {
+   "name": "环境学院·通知公告",
+   "checkedAt": "2026-12-14T04:21:46.372Z",
+   "lastSuccessAt": null,
+   "outcome": "network",
+   "status": null,
+   "items": 0
+  },
+  "law-tzgg": {
+   "name": "法学院·通知公告",
+   "checkedAt": "2026-12-14T04:21:46.372Z",
+   "lastSuccessAt": null,
+   "outcome": "network",
+   "status": null,
+   "items": 0
+  },
+  "sem-tzgg": {
+   "name": "公共管理学院·通知公告",
+   "checkedAt": "2026-12-14T04:21:46.372Z",
+   "lastSuccessAt": null,
+   "outcome": "network",
+   "status": null,
+   "items": 0
+  },
+  "civil-tzgg": {
+   "name": "土木工程学院·通知公告",
+   "checkedAt": "2026-12-14T04:21:46.372Z",
+   "lastSuccessAt": null,
    "outcome": "network",
    "status": null,
    "items": 0

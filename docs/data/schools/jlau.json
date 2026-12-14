@@ -3,13 +3,18 @@
  "name": "吉林农业大学",
  "province": "吉林省",
  "city": "长春市",
- "generatedAt": "2026-12-14T03:55:04.691Z",
- "total": 7,
+ "generatedAt": "2026-12-14T04:25:26.634Z",
+ "total": 12,
  "bySource": [
   {
    "sourceId": "jwc-tzgg",
    "sourceName": "教务处·通知公告",
    "count": 7
+  },
+  {
+   "sourceId": "marxism-tzgg",
+   "sourceName": "马克思主义学院·通知公告",
+   "count": 5
   }
  ],
  "units": [
@@ -20,6 +25,38 @@
     "教务处·通知公告"
    ],
    "count": 7
+  },
+  {
+   "id": "马克思主义学院",
+   "name": "马克思主义学院",
+   "sources": [
+    "马克思主义学院·通知公告"
+   ],
+   "count": 5
+  },
+  {
+   "id": "国际教育交流学院",
+   "name": "国际教育交流学院",
+   "sources": [],
+   "count": 0
+  },
+  {
+   "id": "经济管理学院",
+   "name": "经济管理学院",
+   "sources": [],
+   "count": 0
+  },
+  {
+   "id": "外国语学院",
+   "name": "外国语学院",
+   "sources": [],
+   "count": 0
+  },
+  {
+   "id": "资源与环境学院",
+   "name": "资源与环境学院",
+   "sources": [],
+   "count": 0
   }
  ],
  "sourceCatalog": [
@@ -28,13 +65,83 @@
    "name": "教务处·通知公告",
    "url": "https://jwc.jlau.edu.cn/portal/index/list?id=d5eca07682de44eb87e5080c8186a018",
    "unit": "教务处"
+  },
+  {
+   "id": "econ-tzgg",
+   "name": "经济管理学院·通知公告",
+   "url": "http://jjgl.jlau.edu.cn/tzgg.htm",
+   "unit": "经济管理学院"
+  },
+  {
+   "id": "marxism-tzgg",
+   "name": "马克思主义学院·通知公告",
+   "url": "https://mkszy.jlau.edu.cn/tzgg/tzgg.htm",
+   "unit": "马克思主义学院"
+  },
+  {
+   "id": "env-tzgg",
+   "name": "资源与环境学院·通知公告",
+   "url": "http://ziyuan.jlau.edu.cn/notice.html",
+   "unit": "资源与环境学院"
+  },
+  {
+   "id": "education-tzgg",
+   "name": "国际教育交流学院·通知公告",
+   "url": "https://gjjy.jlau.edu.cn/",
+   "unit": "国际教育交流学院"
+  },
+  {
+   "id": "foreign-tzgg",
+   "name": "外国语学院·通知公告",
+   "url": "http://waiyu.jlau.edu.cn/tzgg.htm",
+   "unit": "外国语学院"
   }
  ],
  "sourceChecks": {
   "jwc-tzgg": {
    "name": "教务处·通知公告",
-   "checkedAt": "2026-12-14T03:48:11.591Z",
+   "checkedAt": "2026-12-14T04:18:07.008Z",
    "lastSuccessAt": "2026-12-13T23:34:21.582Z",
+   "outcome": "network",
+   "status": null,
+   "items": 0
+  },
+  "econ-tzgg": {
+   "name": "经济管理学院·通知公告",
+   "checkedAt": "2026-12-14T04:17:53.977Z",
+   "lastSuccessAt": null,
+   "outcome": "network",
+   "status": null,
+   "items": 0
+  },
+  "marxism-tzgg": {
+   "name": "马克思主义学院·通知公告",
+   "checkedAt": "2026-12-14T04:17:53.977Z",
+   "lastSuccessAt": "2026-12-14T04:17:53.977Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 15
+  },
+  "env-tzgg": {
+   "name": "资源与环境学院·通知公告",
+   "checkedAt": "2026-12-14T04:17:53.977Z",
+   "lastSuccessAt": null,
+   "outcome": "network",
+   "status": null,
+   "items": 0
+  },
+  "education-tzgg": {
+   "name": "国际教育交流学院·通知公告",
+   "checkedAt": "2026-12-14T04:17:53.977Z",
+   "lastSuccessAt": null,
+   "outcome": "network",
+   "status": null,
+   "items": 0
+  },
+  "foreign-tzgg": {
+   "name": "外国语学院·通知公告",
+   "checkedAt": "2026-12-14T04:17:53.977Z",
+   "lastSuccessAt": null,
    "outcome": "network",
    "status": null,
    "items": 0
@@ -146,6 +253,81 @@
    "tier": "digest",
    "firstSeenAt": "2026-12-13T23:34:21.592Z",
    "unit": "教务处"
+  },
+  {
+   "id": "4e75f96b7e2916e5",
+   "sourceId": "marxism-tzgg",
+   "sourceName": "马克思主义学院·通知公告",
+   "school": "jlau",
+   "title": "马克思主义学院2027届本科毕业生推荐免试攻读硕士研究生公示",
+   "url": "https://mkszy.jlau.edu.cn/info/1052/2270.htm",
+   "date": "2026-09-08",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-14T04:17:53.990Z",
+   "unit": "马克思主义学院"
+  },
+  {
+   "id": "e27f894862d02123",
+   "sourceId": "marxism-tzgg",
+   "sourceName": "马克思主义学院·通知公告",
+   "school": "jlau",
+   "title": "马克思主义学院关于公布2025级本科生转专业入围面试学生名单的公示",
+   "url": "https://mkszy.jlau.edu.cn/info/1052/2208.htm",
+   "date": "2026-04-03",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-14T04:17:53.990Z",
+   "unit": "马克思主义学院"
+  },
+  {
+   "id": "819f695a6965566c",
+   "sourceId": "marxism-tzgg",
+   "sourceName": "马克思主义学院·通知公告",
+   "school": "jlau",
+   "title": "马克思主义学院推荐优秀应届本科毕业生免试攻读硕士研究生发表学术论文加分细则",
+   "url": "https://mkszy.jlau.edu.cn/info/1052/2166.htm",
+   "date": "2025-12-03",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-14T04:17:53.990Z",
+   "unit": "马克思主义学院"
+  },
+  {
+   "id": "ca3c65eebeb3b253",
+   "sourceId": "marxism-tzgg",
+   "sourceName": "马克思主义学院·通知公告",
+   "school": "jlau",
+   "title": "马克思主义学院本科学生转专业接收条件与考核要求",
+   "url": "https://mkszy.jlau.edu.cn/info/1052/2165.htm",
+   "date": "2025-12-03",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-14T04:17:53.990Z",
+   "unit": "马克思主义学院"
+  },
+  {
+   "id": "7b8743ec39d58e66",
+   "sourceId": "marxism-tzgg",
+   "sourceName": "马克思主义学院·通知公告",
+   "school": "jlau",
+   "title": "马克思主义学院2026年推荐免试攻读硕士学位研究生公示",
+   "url": "https://mkszy.jlau.edu.cn/info/1052/2156.htm",
+   "date": "2025-09-12",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-14T04:17:53.990Z",
+   "unit": "马克思主义学院"
   }
  ]
 }

@@ -3,13 +3,23 @@
  "name": "西安科技大学",
  "province": "陕西省",
  "city": "西安市",
- "generatedAt": "2026-12-14T03:55:04.691Z",
- "total": 23,
+ "generatedAt": "2026-12-14T04:25:26.634Z",
+ "total": 20,
  "bySource": [
   {
    "sourceId": "jwc-tzgg",
    "sourceName": "教务处·通知公告",
-   "count": 23
+   "count": 15
+  },
+  {
+   "sourceId": "sem-tzgg",
+   "sourceName": "管理学院·通知公告",
+   "count": 1
+  },
+  {
+   "sourceId": "foreign-tzgg",
+   "sourceName": "人文与外国语学院·通知公告",
+   "count": 4
   }
  ],
  "units": [
@@ -19,7 +29,35 @@
    "sources": [
     "教务处·通知公告"
    ],
-   "count": 23
+   "count": 15
+  },
+  {
+   "id": "人文与外国语学院",
+   "name": "人文与外国语学院",
+   "sources": [
+    "人文与外国语学院·通知公告"
+   ],
+   "count": 4
+  },
+  {
+   "id": "管理学院",
+   "name": "管理学院",
+   "sources": [
+    "管理学院·通知公告"
+   ],
+   "count": 1
+  },
+  {
+   "id": "建筑与土木工程学院",
+   "name": "建筑与土木工程学院",
+   "sources": [],
+   "count": 0
+  },
+  {
+   "id": "通信与信息工程学院",
+   "name": "通信与信息工程学院",
+   "sources": [],
+   "count": 0
   }
  ],
  "sourceCatalog": [
@@ -28,16 +66,72 @@
    "name": "教务处·通知公告",
    "url": "https://jwc.xust.edu.cn/News_list.jsp?urltype=tree.TreeTempUrl&wbtreeid=1010",
    "unit": "教务处"
+  },
+  {
+   "id": "comm-eng-tzgg",
+   "name": "通信与信息工程学院·通知公告",
+   "url": "https://txxy.xust.edu.cn/tzgz.htm",
+   "unit": "通信与信息工程学院"
+  },
+  {
+   "id": "civil-tzgg",
+   "name": "建筑与土木工程学院·通知公告",
+   "url": "https://jgxy.xust.edu.cn/xygg.htm",
+   "unit": "建筑与土木工程学院"
+  },
+  {
+   "id": "foreign-tzgg",
+   "name": "人文与外国语学院·通知公告",
+   "url": "http://rwxy.xust.edu.cn/sylm/tzgg1.htm",
+   "unit": "人文与外国语学院"
+  },
+  {
+   "id": "sem-tzgg",
+   "name": "管理学院·通知公告",
+   "url": "http://glxy.xust.edu.cn/tzgg/tzgg.htm",
+   "unit": "管理学院"
   }
  ],
  "sourceChecks": {
   "jwc-tzgg": {
    "name": "教务处·通知公告",
-   "checkedAt": "2026-12-14T03:54:03.695Z",
-   "lastSuccessAt": "2026-12-14T03:54:03.695Z",
+   "checkedAt": "2026-12-14T04:24:47.305Z",
+   "lastSuccessAt": "2026-12-14T04:24:47.305Z",
    "outcome": "ok",
    "status": 200,
    "items": 41
+  },
+  "comm-eng-tzgg": {
+   "name": "通信与信息工程学院·通知公告",
+   "checkedAt": "2026-12-14T04:24:43.197Z",
+   "lastSuccessAt": null,
+   "outcome": "network",
+   "status": null,
+   "items": 0
+  },
+  "civil-tzgg": {
+   "name": "建筑与土木工程学院·通知公告",
+   "checkedAt": "2026-12-14T04:24:43.197Z",
+   "lastSuccessAt": null,
+   "outcome": "network",
+   "status": null,
+   "items": 0
+  },
+  "foreign-tzgg": {
+   "name": "人文与外国语学院·通知公告",
+   "checkedAt": "2026-12-14T04:24:43.197Z",
+   "lastSuccessAt": "2026-12-14T04:24:43.197Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 30
+  },
+  "sem-tzgg": {
+   "name": "管理学院·通知公告",
+   "checkedAt": "2026-12-14T04:24:43.197Z",
+   "lastSuccessAt": "2026-12-14T04:24:43.197Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 14
   }
  },
  "items": [
@@ -87,6 +181,21 @@
    "unit": "教务处"
   },
   {
+   "id": "2a840231ff141d07",
+   "sourceId": "sem-tzgg",
+   "sourceName": "管理学院·通知公告",
+   "school": "xust",
+   "title": "2026-10-142027年管理学院各专业转专业转入接收条件",
+   "url": "http://glxy.xust.edu.cn/info/1207/9218.htm",
+   "date": "2026-10-14",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-14T04:24:43.210Z",
+   "unit": "管理学院"
+  },
+  {
    "id": "aeec77badd59ecf1",
    "sourceId": "jwc-tzgg",
    "sourceName": "教务处·通知公告",
@@ -115,6 +224,66 @@
    "tier": "urgent",
    "firstSeenAt": "2026-12-13T07:58:43.717Z",
    "unit": "教务处"
+  },
+  {
+   "id": "0128221671727420",
+   "sourceId": "foreign-tzgg",
+   "sourceName": "人文与外国语学院·通知公告",
+   "school": "xust",
+   "title": "人文与外国语学院2026年国际中文教育研究生招生调剂复试结果公示",
+   "url": "http://rwxy.xust.edu.cn/info/1078/5166.htm",
+   "date": "2026-04-12",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-14T04:24:43.210Z",
+   "unit": "人文与外国语学院"
+  },
+  {
+   "id": "1a9b7330d785ab4f",
+   "sourceId": "foreign-tzgg",
+   "sourceName": "人文与外国语学院·通知公告",
+   "school": "xust",
+   "title": "人文与外国语学院2026年翻译研究生招生调剂复试结果公示",
+   "url": "http://rwxy.xust.edu.cn/info/1078/5165.htm",
+   "date": "2026-04-12",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-14T04:24:43.210Z",
+   "unit": "人文与外国语学院"
+  },
+  {
+   "id": "22ff5f34761eb3e3",
+   "sourceId": "foreign-tzgg",
+   "sourceName": "人文与外国语学院·通知公告",
+   "school": "xust",
+   "title": "人文与外国语学院2026年翻译研究生招生一志愿拟录取名单公示",
+   "url": "http://rwxy.xust.edu.cn/info/1078/5156.htm",
+   "date": "2026-04-01",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-14T04:24:43.210Z",
+   "unit": "人文与外国语学院"
+  },
+  {
+   "id": "f763264453548a7c",
+   "sourceId": "foreign-tzgg",
+   "sourceName": "人文与外国语学院·通知公告",
+   "school": "xust",
+   "title": "人文与外国语学院2026年国际中文教育研究生招生一志愿拟录取名单公示",
+   "url": "http://rwxy.xust.edu.cn/info/1078/5153.htm",
+   "date": "2026-04-01",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-14T04:24:43.210Z",
+   "unit": "人文与外国语学院"
   },
   {
    "id": "6098ad3b3a332d23",
@@ -260,126 +429,6 @@
    "title": "关于2025-2026学年第一学期本科生美育课选课的通知",
    "url": "https://jwc.xust.edu.cn/info/1004/6093.htm",
    "date": "2025-09-17",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-13T07:58:43.717Z",
-   "unit": "教务处"
-  },
-  {
-   "id": "00247756d3876b5f",
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务处·通知公告",
-   "school": "xust",
-   "title": "关于2025-2026学年第一学期课程补修和第二学士学位专业配课的通知",
-   "url": "https://jwc.xust.edu.cn/info/1004/6083.htm",
-   "date": "2025-09-02",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-13T07:58:43.717Z",
-   "unit": "教务处"
-  },
-  {
-   "id": "422d2e43f1ec5e53",
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务处·通知公告",
-   "school": "xust",
-   "title": "关于2025-2026学年第一学期课程重修安排通知",
-   "url": "https://jwc.xust.edu.cn/info/1004/6080.htm",
-   "date": "2025-08-29",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-13T07:58:43.717Z",
-   "unit": "教务处"
-  },
-  {
-   "id": "5749f30412619a1e",
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务处·通知公告",
-   "school": "xust",
-   "title": "2025年本科生校内转专业接收计划",
-   "url": "https://jwc.xust.edu.cn/info/1004/6066.htm",
-   "date": "2025-07-07",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-13T07:58:43.717Z",
-   "unit": "教务处"
-  },
-  {
-   "id": "4647575f2f8fee40",
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务处·通知公告",
-   "school": "xust",
-   "title": "关于对第十八届校级教学成果奖拟获奖名单的公示",
-   "url": "https://jwc.xust.edu.cn/info/1010/6063.htm",
-   "date": "2025-06-25",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-13T07:58:43.717Z",
-   "unit": "教务处"
-  },
-  {
-   "id": "adab2ad8daa515db",
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务处·通知公告",
-   "school": "xust",
-   "title": "2024-2025-2学期期末考试安排（本科生）",
-   "url": "https://jwc.xust.edu.cn/info/1004/6050.htm",
-   "date": "2025-05-21",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-13T07:58:43.717Z",
-   "unit": "教务处"
-  },
-  {
-   "id": "b6f6f4e0cc90af4e",
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务处·通知公告",
-   "school": "xust",
-   "title": "关于开展2025年度本科生转专业工作的通知",
-   "url": "https://jwc.xust.edu.cn/info/1004/6041.htm",
-   "date": "2025-05-12",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-13T07:58:43.717Z",
-   "unit": "教务处"
-  },
-  {
-   "id": "55ec38bd48f4fc80",
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务处·通知公告",
-   "school": "xust",
-   "title": "2024-2025-2学期高等数学A(2)期中考试安排",
-   "url": "https://jwc.xust.edu.cn/info/1004/6031.htm",
-   "date": "2025-04-28",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-13T07:58:43.717Z",
-   "unit": "教务处"
-  },
-  {
-   "id": "becfc782a6ecc495",
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务处·通知公告",
-   "school": "xust",
-   "title": "关于2024-2025学年第二学期网络公选课选课与学习的通知",
-   "url": "https://jwc.xust.edu.cn/info/1004/5976.htm",
-   "date": "2025-03-12",
    "tag": null,
    "category": null,
    "alsoIn": [],

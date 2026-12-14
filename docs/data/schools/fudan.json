@@ -3,8 +3,8 @@
  "name": "复旦大学",
  "province": "上海市",
  "city": "",
- "generatedAt": "2026-12-14T03:55:04.691Z",
- "total": 4,
+ "generatedAt": "2026-12-14T04:25:26.634Z",
+ "total": 9,
  "bySource": [
   {
    "sourceId": "jwc-tzgg",
@@ -15,9 +15,22 @@
    "sourceId": "law-tzgg",
    "sourceName": "法学院·通知公告",
    "count": 1
+  },
+  {
+   "sourceId": "life-tzgg",
+   "sourceName": "生命科学学院·通知公告",
+   "count": 5
   }
  ],
  "units": [
+  {
+   "id": "生命科学学院",
+   "name": "生命科学学院",
+   "sources": [
+    "生命科学学院·通知公告"
+   ],
+   "count": 5
+  },
   {
    "id": "教务",
    "name": "教务",
@@ -49,12 +62,6 @@
   {
    "id": "计算与智能创新学院",
    "name": "计算与智能创新学院",
-   "sources": [],
-   "count": 0
-  },
-  {
-   "id": "生命科学学院",
-   "name": "生命科学学院",
    "sources": [],
    "count": 0
   },
@@ -112,7 +119,7 @@
  "sourceChecks": {
   "jwc-tzgg": {
    "name": "教务·通知公告",
-   "checkedAt": "2026-12-14T03:45:39.592Z",
+   "checkedAt": "2026-12-14T04:15:02.472Z",
    "lastSuccessAt": "2026-12-08T15:55:05.240Z",
    "outcome": "network",
    "status": null,
@@ -120,7 +127,7 @@
   },
   "cs-zytz": {
    "name": "计算与智能创新学院·重要通知",
-   "checkedAt": "2026-12-14T03:45:32.791Z",
+   "checkedAt": "2026-12-14T04:14:59.261Z",
    "lastSuccessAt": null,
    "outcome": "network",
    "status": null,
@@ -128,7 +135,7 @@
   },
   "math-tzgg": {
    "name": "数学科学学院·通知公告",
-   "checkedAt": "2026-12-14T03:45:32.791Z",
+   "checkedAt": "2026-12-14T04:14:59.261Z",
    "lastSuccessAt": null,
    "outcome": "network",
    "status": null,
@@ -136,7 +143,7 @@
   },
   "chemistry-tzgg": {
    "name": "化学系·通知公告",
-   "checkedAt": "2026-12-14T03:45:32.791Z",
+   "checkedAt": "2026-12-14T04:14:59.261Z",
    "lastSuccessAt": null,
    "outcome": "network",
    "status": null,
@@ -144,23 +151,23 @@
   },
   "life-tzgg": {
    "name": "生命科学学院·通知公告",
-   "checkedAt": "2026-12-14T03:45:32.791Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-14T04:14:59.261Z",
+   "lastSuccessAt": "2026-12-14T04:14:59.261Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 14
   },
   "law-tzgg": {
    "name": "法学院·通知公告",
-   "checkedAt": "2026-12-14T03:45:32.791Z",
-   "lastSuccessAt": "2026-12-13T23:32:55.520Z",
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-14T04:14:59.261Z",
+   "lastSuccessAt": "2026-12-14T04:14:59.261Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 14
   },
   "sds-xwgg": {
    "name": "大数据学院·新闻公告",
-   "checkedAt": "2026-12-14T03:45:32.791Z",
+   "checkedAt": "2026-12-14T04:14:59.261Z",
    "lastSuccessAt": null,
    "outcome": "network",
    "status": null,
@@ -228,6 +235,81 @@
    "tier": "digest",
    "firstSeenAt": "2026-11-08T22:46:07.470Z",
    "unit": "教务"
+  },
+  {
+   "id": "9b767b89df4acbd3",
+   "sourceId": "life-tzgg",
+   "sourceName": "生命科学学院·通知公告",
+   "school": "fudan",
+   "title": "生命科学学院关于推荐2027届优秀本科毕业生免试攻读研究生工作的实施办法",
+   "url": "https://life.fudan.edu.cn/0c/15/c28139a789525/page.htm",
+   "date": "2026-09-03",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-14T04:14:59.272Z",
+   "unit": "生命科学学院"
+  },
+  {
+   "id": "ef4b9de735ef3437",
+   "sourceId": "life-tzgg",
+   "sourceName": "生命科学学院·通知公告",
+   "school": "fudan",
+   "title": "生命科学学院2025-2026学年第二学期本科生期末考试补考（缓考）安排",
+   "url": "https://life.fudan.edu.cn/09/dd/c28139a788957/page.htm",
+   "date": "2026-08-28",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-14T04:14:59.272Z",
+   "unit": "生命科学学院"
+  },
+  {
+   "id": "1e5e5bb79addd6a1",
+   "sourceId": "life-tzgg",
+   "sourceName": "生命科学学院·通知公告",
+   "school": "fudan",
+   "title": "推免生预报名通知|复旦大学和广州国家实验室联合培养博士研究生项目 2027 年预推免招生通知",
+   "url": "https://life.fudan.edu.cn/04/59/c28139a787545/page.htm",
+   "date": "2026-08-04",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-14T04:14:59.272Z",
+   "unit": "生命科学学院"
+  },
+  {
+   "id": "bb3eb153909f89cb",
+   "sourceId": "life-tzgg",
+   "sourceName": "生命科学学院·通知公告",
+   "school": "fudan",
+   "title": "推免生预报名通知|复旦大学和中国农业科学院联合培养研究生项目未来农业高层次交叉创新人才培养专项2027年推免生预报名通知",
+   "url": "https://life.fudan.edu.cn/fd/83/c28139a785795/page.htm",
+   "date": "2026-07-09",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-14T04:14:59.272Z",
+   "unit": "生命科学学院"
+  },
+  {
+   "id": "ddcbd8306edf7ec3",
+   "sourceId": "life-tzgg",
+   "sourceName": "生命科学学院·通知公告",
+   "school": "fudan",
+   "title": "生命科学学院2025-2026学年第一学期本科生期末考试补考（缓考）安排",
+   "url": "https://life.fudan.edu.cn/c0/0d/c28139a770061/page.htm",
+   "date": "2026-02-22",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-14T04:14:59.272Z",
+   "unit": "生命科学学院"
   }
  ]
 }
