@@ -1,0 +1,86 @@
+# 北京航空航天大学学院级通知源
+#
+# 2026-12-14 广州节点直抓验证：以下 6 个源 doctor 全部正常（经济管理学院12条、电子信息工程学院12条、计算机学院12条、法学院12条、化学学院10条、数学科学学院6条）。
+# 学院源只采集不推送（collectOnly）。
+
+school: buaa
+name: 北京航空航天大学
+
+sources:
+  - id: econ-tzgg
+    name: 经济管理学院·通知公告
+    url: http://sem.buaa.edu.cn/xwdt/gggs.htm
+    adapter: html-list
+    collectOnly: true
+    selectors:
+      item: '.notice-list li'
+      title: 'h3'
+      link: 'a@href'
+      date: 'span'
+    include: [选课, 退课, 补选, 重修, 缓考, 补考, 考试, 四六级, 成绩, 学籍, 毕业, 学位, 推免, 保研, 奖学金, 助学金, 报名, 公示, 名单, 转专业, 竞赛, 大创, 培养方案]
+    exclude: [招聘, 招标, 采购, 中标, 成交, 校友, 捐赠]
+
+  - id: ee-tzgg
+    name: 电子信息工程学院·通知公告
+    url: https://ee.buaa.edu.cn/xwdt/gggs.htm
+    adapter: html-list
+    collectOnly: true
+    selectors:
+      item: '.notice-list li'
+      title: 'h3'
+      link: 'a@href'
+      date: 'span'
+    include: [选课, 退课, 补选, 重修, 缓考, 补考, 考试, 四六级, 成绩, 学籍, 毕业, 学位, 推免, 保研, 奖学金, 助学金, 报名, 公示, 名单, 转专业, 竞赛, 大创, 培养方案]
+    exclude: [招聘, 招标, 采购, 中标, 成交, 校友, 捐赠]
+
+  - id: cs-tzgg
+    name: 计算机学院·通知公告
+    url: http://scse.buaa.edu.cn/xwdt/gggs/tzgg.htm
+    adapter: html-list
+    collectOnly: true
+    selectors:
+      item: '.notice-list li'
+      title: 'h3'
+      link: 'a@href'
+      date: 'span'
+    include: [选课, 退课, 补选, 重修, 缓考, 补考, 考试, 四六级, 成绩, 学籍, 毕业, 学位, 推免, 保研, 奖学金, 助学金, 报名, 公示, 名单, 转专业, 竞赛, 大创, 培养方案]
+    exclude: [招聘, 招标, 采购, 中标, 成交, 校友, 捐赠]
+
+  - id: law-tzgg
+    name: 法学院·通知公告
+    url: https://fxy.buaa.edu.cn/xwdt/gggs.htm
+    adapter: html-list
+    collectOnly: true
+    selectors:
+      item: '.notice-list li'
+      title: 'h3'
+      link: 'a@href'
+      date: 'span'
+    include: [选课, 退课, 补选, 重修, 缓考, 补考, 考试, 四六级, 成绩, 学籍, 毕业, 学位, 推免, 保研, 奖学金, 助学金, 报名, 公示, 名单, 转专业, 竞赛, 大创, 培养方案]
+    exclude: [招聘, 招标, 采购, 中标, 成交, 校友, 捐赠]
+
+  - id: chem-tzgg
+    name: 化学学院·通知公告
+    url: http://sce.buaa.edu.cn/xwdt/gggs.htm
+    adapter: html-list
+    collectOnly: true
+    selectors:
+      item: '.notice-list li'
+      title: 'h3'
+      link: 'a@href'
+      date: 'span'
+    include: [选课, 退课, 补选, 重修, 缓考, 补考, 考试, 四六级, 成绩, 学籍, 毕业, 学位, 推免, 保研, 奖学金, 助学金, 报名, 公示, 名单, 转专业, 竞赛, 大创, 培养方案]
+    exclude: [招聘, 招标, 采购, 中标, 成交, 校友, 捐赠]
+
+  - id: math-tzgg
+    name: 数学科学学院·通知公告
+    url: http://math.buaa.edu.cn/xwdt/gggs.htm
+    adapter: html-list
+    collectOnly: true
+    selectors:
+      item: '.notice-list li'
+      title: 'h3'
+      link: 'a@href'
+      date: 'span'
+    include: [选课, 退课, 补选, 重修, 缓考, 补考, 考试, 四六级, 成绩, 学籍, 毕业, 学位, 推免, 保研, 奖学金, 助学金, 报名, 公示, 名单, 转专业, 竞赛, 大创, 培养方案]
+    exclude: [招聘, 招标, 采购, 中标, 成交, 校友, 捐赠]
