@@ -1,0 +1,18 @@
+# 重庆第二师范学院（4150014388）—— 2026-12-14 重庆/四川校级扩容接入，doctor 实测验证。
+# 状态：只采集不通知（collectOnly: true）。
+# 站点结构：教务通知列表，探站 24 条，最新《重庆第二师范学院与合川区启动教师教育创新机制改革实验项目》。
+school: "4150014388"
+name: 重庆第二师范学院
+sources:
+  - id: jwc-tzgg
+    name: 教务·通知公告
+    url: https://www.cque.edu.cn/jwc/
+    adapter: html-list
+    collectOnly: true
+    selectors:
+      item: 'table tr'
+      title: 'a@title'
+      link: a@href
+      date: 'td:last-child'
+    include: [选课, 退课, 考试, 成绩, 学籍, 毕业, 学位, 推免, 报名, 奖学金, 转专业]
+    exclude: [招聘, 招标, 采购, 中标]

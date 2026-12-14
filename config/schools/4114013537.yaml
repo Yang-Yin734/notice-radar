@@ -1,0 +1,18 @@
+# 山西电子科技学院（4114013537）—— 2026-12-14 北京/山西校级扩容接入，doctor 实测验证。
+# 状态：只采集不通知（collectOnly: true）。
+# 站点结构：教务通知列表，探站 15 条，最新《关于对南、北楼教室标识公开征求意见的通知》。
+school: "4114013537"
+name: 山西电子科技学院
+sources:
+  - id: jwc-tzgg
+    name: 教务·通知公告
+    url: https://jwb.sxdzkj.edu.cn/tzgg.htm
+    adapter: html-list
+    collectOnly: true
+    selectors:
+      item: '.list_box ul li'
+      title: 'a@title'
+      link: a@href
+      date: 'span'
+    include: [选课, 退课, 考试, 成绩, 学籍, 毕业, 学位, 推免, 报名, 奖学金, 转专业]
+    exclude: [招聘, 招标, 采购, 中标]

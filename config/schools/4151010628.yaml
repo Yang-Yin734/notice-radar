@@ -1,0 +1,18 @@
+# 西昌学院（4151010628）—— 2026-12-14 重庆/四川校级扩容接入，doctor 实测验证。
+# 状态：只采集不通知（collectOnly: true）。
+# 站点结构：教务通知列表，探站 10 条，最新《西昌学院关于2026年特色学院建设情况的公示》。
+school: "4151010628"
+name: 西昌学院
+sources:
+  - id: jwc-tzgg
+    name: 教务·通知公告
+    url: https://www.xcc.edu.cn/jwc/sy47/gsgg/index.html
+    adapter: html-list
+    collectOnly: true
+    selectors:
+      item: 'ul li'
+      title: 'a@title'
+      link: a@href
+      date: 'span'
+    include: [选课, 退课, 考试, 成绩, 学籍, 毕业, 学位, 推免, 报名, 奖学金, 转专业]
+    exclude: [招聘, 招标, 采购, 中标]

@@ -1,0 +1,17 @@
+# 中国农业大学（4111010019）—— 2026-12-14 北京/山西校级扩容接入，doctor 实测验证。
+# 状态：只采集不通知（collectOnly: true）。
+# 站点结构：教务通知列表，探站 12 条，最新《学籍通知 12/11, 2026 2027年加拿大阿尔伯塔大学本科生实习项目拟推》。
+school: "4111010019"
+name: 中国农业大学
+sources:
+  - id: jwc-tzgg
+    name: 教务·通知公告
+    url: https://jwc.cau.edu.cn/
+    adapter: html-list
+    collectOnly: true
+    selectors:
+      item: 'table tr'
+      title: 'a'
+      link: a@href
+    include: [选课, 退课, 考试, 成绩, 学籍, 毕业, 学位, 推免, 报名, 奖学金, 转专业]
+    exclude: [招聘, 招标, 采购, 中标]

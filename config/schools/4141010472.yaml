@@ -1,0 +1,18 @@
+# 河南医药大学（4141010472）—— 2026-12-14 河南校级扩容接入，doctor 实测验证。
+# 状态：只采集不通知（collectOnly: true）。
+# 站点结构：教务通知列表，探站 14 条，最新《关于确认2027年度个税专项附加扣除的通知》。
+school: "4141010472"
+name: 河南医药大学
+sources:
+  - id: jwc-tzgg
+    name: 教务·通知公告
+    url: https://www.xxmu.edu.cn/index/ggtz.htm
+    adapter: html-list
+    collectOnly: true
+    selectors:
+      item: 'ul li'
+      title: 'a'
+      link: a@href
+      date: 'span.date'
+    include: [选课, 退课, 考试, 成绩, 学籍, 毕业, 学位, 推免, 报名, 奖学金, 转专业]
+    exclude: [招聘, 招标, 采购, 中标]

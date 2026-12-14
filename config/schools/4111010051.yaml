@@ -1,0 +1,18 @@
+# 北京舞蹈学院（4111010051）—— 2026-12-14 北京/山西校级扩容接入，doctor 实测验证。
+# 状态：只采集不通知（collectOnly: true）。
+# 站点结构：教务通知列表，探站 20 条，最新《京舞蹈学院2027年面向港澳台地区招收硕士研究生招生简章》。
+school: "4111010051"
+name: 北京舞蹈学院
+sources:
+  - id: jwc-tzgg
+    name: 教务·通知公告
+    url: https://www.bda.edu.cn/tzgg/index.htm
+    adapter: html-list
+    collectOnly: true
+    selectors:
+      item: 'ul li'
+      title: 'a'
+      link: a@href
+      date: 'span'
+    include: [选课, 退课, 考试, 成绩, 学籍, 毕业, 学位, 推免, 报名, 奖学金, 转专业]
+    exclude: [招聘, 招标, 采购, 中标]

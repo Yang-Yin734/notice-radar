@@ -1,0 +1,17 @@
+# 西安工业大学（4161010702）—— 2026-12-14 陕西/甘肃/青海/宁夏/新疆校级扩容接入，doctor 实测验证。
+# 状态：只采集不通知（collectOnly: true）。
+# 站点结构：教务通知列表，探站 15 条，最新《关于举办2027年全国数字建筑创新应用大赛校内选拔赛的通知》。
+school: "4161010702"
+name: 西安工业大学
+sources:
+  - id: jwc-tzgg
+    name: 教务·通知公告
+    url: https://jwc.xatu.edu.cn/index/tzgg.htm
+    adapter: html-list
+    collectOnly: true
+    selectors:
+      item: '.list li'
+      title: 'a@title'
+      link: a@href
+    include: [选课, 退课, 考试, 成绩, 学籍, 毕业, 学位, 推免, 报名, 奖学金, 转专业]
+    exclude: [招聘, 招标, 采购, 中标]

@@ -1,0 +1,18 @@
+# 西安工商学院（4161013682）—— 2026-12-14 陕西/甘肃/青海/宁夏/新疆校级扩容接入，doctor 实测验证。
+# 状态：只采集不通知（collectOnly: true）。
+# 站点结构：教务通知列表，探站 9 条，最新《陕西高校教师教学创新巡讲回放上线通知》。
+school: "4161013682"
+name: 西安工商学院
+sources:
+  - id: jwc-tzgg
+    name: 教务·通知公告
+    url: https://jwc.bxait.cn/tz/E1408index_1.htm
+    adapter: html-list
+    collectOnly: true
+    selectors:
+      item: 'ul li'
+      title: 'a@title'
+      link: a@href
+      date: 'span'
+    include: [选课, 退课, 考试, 成绩, 学籍, 毕业, 学位, 推免, 报名, 奖学金, 转专业]
+    exclude: [招聘, 招标, 采购, 中标]

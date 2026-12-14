@@ -1,0 +1,18 @@
+# 湖北汽车工业学院（4142010525）—— 2026-12-14 湖北/湖南校级扩容接入，doctor 实测验证。
+# 状态：只采集不通知（collectOnly: true）。
+# 站点结构：教务通知列表，探站 18 条，最新《【专业建设】关于开展2027年微专业招生工作的通知》。
+school: "4142010525"
+name: 湖北汽车工业学院
+sources:
+  - id: jwc-tzgg
+    name: 教务·通知公告
+    url: https://jwc.huat.edu.cn/index/tzgg.htm
+    adapter: html-list
+    collectOnly: true
+    selectors:
+      item: '.list li'
+      title: 'a@title'
+      link: a@href
+      date: 'i'
+    include: [选课, 退课, 考试, 成绩, 学籍, 毕业, 学位, 推免, 报名, 奖学金, 转专业]
+    exclude: [招聘, 招标, 采购, 中标]

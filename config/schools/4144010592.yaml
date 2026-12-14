@@ -1,0 +1,18 @@
+# 广东财经大学（4144010592）—— 2026-12-14 广东/广西/海南校级扩容接入，doctor 实测验证。
+# 状态：只采集不通知（collectOnly: true）。
+# 站点结构：教务通知列表，探站 37 条，最新《走进双创盛会，汇聚青年动能:我校组织学生参加三水区创新创业发展赋能大会》。
+school: "4144010592"
+name: 广东财经大学
+sources:
+  - id: jwc-tzgg
+    name: 教务·通知公告
+    url: https://jwc.gdufe.edu.cn/
+    adapter: html-list
+    collectOnly: true
+    selectors:
+      item: 'ul.news_list li'
+      title: 'a@title'
+      link: a@href
+      dateFromLink: '/(\d{4})/(\d{2})(\d{2})/'
+    include: [选课, 退课, 考试, 成绩, 学籍, 毕业, 学位, 推免, 报名, 奖学金, 转专业]
+    exclude: [招聘, 招标, 采购, 中标]

@@ -1,0 +1,18 @@
+# 安徽工程大学（4134010363）—— 2026-12-14 浙江/安徽校级扩容接入，doctor 实测验证。
+# 状态：只采集不通知（collectOnly: true）。
+# 站点结构：教务通知列表，探站 14 条，最新《2026年下半年全国大学英语四、六级考试考前提醒》。
+school: "4134010363"
+name: 安徽工程大学
+sources:
+  - id: jwc-tzgg
+    name: 教务·通知公告
+    url: https://jwc.ahpu.edu.cn/tzgg_8515/list.htm
+    adapter: html-list
+    collectOnly: true
+    selectors:
+      item: 'table tr'
+      title: 'a@title'
+      link: a@href
+      date: 'td:last-child'
+    include: [选课, 退课, 考试, 成绩, 学籍, 毕业, 学位, 推免, 报名, 奖学金, 转专业]
+    exclude: [招聘, 招标, 采购, 中标]

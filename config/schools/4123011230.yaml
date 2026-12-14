@@ -1,0 +1,18 @@
+# 齐齐哈尔医学院（4123011230）—— 2026-12-14 吉林/黑龙江校级扩容接入，doctor 实测验证。
+# 状态：只采集不通知（collectOnly: true）。
+# 站点结构：教务通知列表，探站 22 条，最新《【2026-10-08】 齐齐哈尔医学院2027年硕士研究生招生简章 【研究生院》 【2026-10-08】 齐齐哈尔医学院2027年硕士研究生招生简章。
+school: "4123011230"
+name: 齐齐哈尔医学院
+sources:
+  - id: jwc-tzgg
+    name: 教务·通知公告
+    url: https://www.qmu.edu.cn/tztg/list.htm
+    adapter: html-list
+    collectOnly: true
+    selectors:
+      item: 'ul.news_list li'
+      title: 'a'
+      link: a@href
+      date: 'span'
+    include: [选课, 退课, 考试, 成绩, 学籍, 毕业, 学位, 推免, 报名, 奖学金, 转专业]
+    exclude: [招聘, 招标, 采购, 中标]

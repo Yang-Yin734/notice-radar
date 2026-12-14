@@ -1,0 +1,18 @@
+# 福建医科大学（4135010392）—— 2026-12-14 福建/江西校级扩容接入，doctor 实测验证。
+# 状态：只采集不通知（collectOnly: true）。
+# 站点结构：教务通知列表，探站 28 条，最新《关于2026年福建省“健康海丝”大学生公共卫生创新大赛拟获奖名单的公示》。
+school: "4135010392"
+name: 福建医科大学
+sources:
+  - id: jwc-tzgg
+    name: 教务·通知公告
+    url: https://jwc.fjmu.edu.cn/2235/list.htm
+    adapter: html-list
+    collectOnly: true
+    selectors:
+      item: 'table tr'
+      title: 'a@title'
+      link: a@href
+      date: 'td:last-child'
+    include: [选课, 退课, 考试, 成绩, 学籍, 毕业, 学位, 推免, 报名, 奖学金, 转专业]
+    exclude: [招聘, 招标, 采购, 中标]

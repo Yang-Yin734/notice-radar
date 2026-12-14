@@ -1,0 +1,18 @@
+# 安徽新华学院（4134012216）—— 2026-12-14 浙江/安徽校级扩容接入，doctor 实测验证。
+# 状态：只采集不通知（collectOnly: true）。
+# 站点结构：教务通知列表，探站 6 条，最新《关于我校项目入围第十五届“挑战杯”中国大学生创业计划竞赛全国赛事的公示》。
+school: "4134012216"
+name: 安徽新华学院
+sources:
+  - id: jwc-tzgg
+    name: 教务·通知公告
+    url: https://www.axhu.edu.cn/channels/48.html
+    adapter: html-list
+    collectOnly: true
+    selectors:
+      item: '.item'
+      title: 'a'
+      link: a@href
+      date: 'span'
+    include: [选课, 退课, 考试, 成绩, 学籍, 毕业, 学位, 推免, 报名, 奖学金, 转专业]
+    exclude: [招聘, 招标, 采购, 中标]

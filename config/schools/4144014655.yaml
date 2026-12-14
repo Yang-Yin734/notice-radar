@@ -1,0 +1,18 @@
+# 深圳技术大学（4144014655）—— 2026-12-14 广东/广西/海南校级扩容接入，doctor 实测验证。
+# 状态：只采集不通知（collectOnly: true）。
+# 站点结构：教务通知列表，探站 10 条，最新《关于全国大学英语四、六级考试相关证件的通知》。
+school: "4144014655"
+name: 深圳技术大学
+sources:
+  - id: jwc-tzgg
+    name: 教务·通知公告
+    url: https://jw.sztu.edu.cn/xxg.htm
+    adapter: html-list
+    collectOnly: true
+    selectors:
+      item: '.news-list li'
+      title: 'a@title'
+      link: a@href
+      date: 'i'
+    include: [选课, 退课, 考试, 成绩, 学籍, 毕业, 学位, 推免, 报名, 奖学金, 转专业]
+    exclude: [招聘, 招标, 采购, 中标]

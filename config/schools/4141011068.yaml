@@ -1,0 +1,18 @@
+# 郑州工程技术学院（4141011068）—— 2026-12-14 河南校级扩容接入，doctor 实测验证。
+# 状态：只采集不通知（collectOnly: true）。
+# 站点结构：教务通知列表，探站 21 条，最新《关于开展2026年校级新形态教材建设项目结项验收工作的通知》。
+school: "4141011068"
+name: 郑州工程技术学院
+sources:
+  - id: jwc-tzgg
+    name: 教务·通知公告
+    url: https://jwc.zzut.edu.cn/bmdt/tzgg.htm
+    adapter: html-list
+    collectOnly: true
+    selectors:
+      item: 'table tr'
+      title: 'a'
+      link: a@href
+      date: 'td:last-child'
+    include: [选课, 退课, 考试, 成绩, 学籍, 毕业, 学位, 推免, 报名, 奖学金, 转专业]
+    exclude: [招聘, 招标, 采购, 中标]

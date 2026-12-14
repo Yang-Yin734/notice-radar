@@ -1,0 +1,18 @@
+# 贵州师范学院（4152014223）—— 2026-12-14 贵州/云南/西藏校级扩容接入，doctor 实测验证。
+# 状态：只采集不通知（collectOnly: true）。
+# 站点结构：教务通知列表，探站 9 条，最新《毕业证学位证作废声明》。
+school: "4152014223"
+name: 贵州师范学院
+sources:
+  - id: jwc-tzgg
+    name: 教务·通知公告
+    url: https://jiaowu.gznc.edu.cn/list.jsp?urltype=tree.TreeTempUrl&wbtreeid=1887
+    adapter: html-list
+    collectOnly: true
+    selectors:
+      item: 'ul li'
+      title: 'a'
+      link: a@href
+      date: 'span'
+    include: [选课, 退课, 考试, 成绩, 学籍, 毕业, 学位, 推免, 报名, 奖学金, 转专业]
+    exclude: [招聘, 招标, 采购, 中标]

@@ -1,0 +1,18 @@
+# 广东第二师范学院（4144014278）—— 2026-12-14 广东/广西/海南校级扩容接入，doctor 实测验证。
+# 状态：只采集不通知（collectOnly: true）。
+# 站点结构：教务通知列表，探站 14 条，最新《关于广东第二师范学院第三十二届田径运动会期间停课的通知》。
+school: "4144014278"
+name: 广东第二师范学院
+sources:
+  - id: jwc-tzgg
+    name: 教务·通知公告
+    url: https://www.gdei.edu.cn/jwc/883/list.htm
+    adapter: html-list
+    collectOnly: true
+    selectors:
+      item: '.wp_article_list li'
+      title: 'a@title'
+      link: a@href
+      dateFromLink: '/(\d{4})/(\d{2})(\d{2})/'
+    include: [选课, 退课, 考试, 成绩, 学籍, 毕业, 学位, 推免, 报名, 奖学金, 转专业]
+    exclude: [招聘, 招标, 采购, 中标]

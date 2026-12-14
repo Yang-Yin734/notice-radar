@@ -1,0 +1,17 @@
+# 首都师范大学（4111010028）—— 2026-12-14 北京/山西校级扩容接入，doctor 实测验证。
+# 状态：只采集不通知（collectOnly: true）。
+# 站点结构：教务通知列表，探站 20 条，最新《10 2026-12 教学公示 关于公布2027年度首都师范大学大学生创新创业训》。
+school: "4111010028"
+name: 首都师范大学
+sources:
+  - id: jwc-tzgg
+    name: 教务·通知公告
+    url: https://jwc.cnu.edu.cn/tzgg/index.htm
+    adapter: html-list
+    collectOnly: true
+    selectors:
+      item: 'ul li'
+      title: 'a'
+      link: a@href
+    include: [选课, 退课, 考试, 成绩, 学籍, 毕业, 学位, 推免, 报名, 奖学金, 转专业]
+    exclude: [招聘, 招标, 采购, 中标]

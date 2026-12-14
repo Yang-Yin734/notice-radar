@@ -1,0 +1,18 @@
+# 中国社会科学院大学（4111014596）—— 2026-12-14 北京/山西校级扩容接入，doctor 实测验证。
+# 状态：只采集不通知（collectOnly: true）。
+# 站点结构：教务通知列表，探站 15 条，最新《关于2027届本科毕业生推荐免试攻读研究生 选拔工作安排及推免名额分配方案的通知》。
+school: "4111014596"
+name: 中国社会科学院大学
+sources:
+  - id: jwc-tzgg
+    name: 教务·通知公告
+    url: https://jw.ucass.edu.cn/tzgg.htm
+    adapter: html-list
+    collectOnly: true
+    selectors:
+      item: 'ul li'
+      title: 'a@title'
+      link: a@href
+      date: 'span'
+    include: [选课, 退课, 考试, 成绩, 学籍, 毕业, 学位, 推免, 报名, 奖学金, 转专业]
+    exclude: [招聘, 招标, 采购, 中标]

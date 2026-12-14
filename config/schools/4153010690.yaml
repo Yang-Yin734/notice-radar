@@ -1,0 +1,18 @@
+# 云南艺术学院（4153010690）—— 2026-12-14 贵州/云南/西藏校级扩容接入，doctor 实测验证。
+# 状态：只采集不通知（collectOnly: true）。
+# 站点结构：教务通知列表，探站 15 条，最新《云南艺术学院微专业 2027 年招生简章》。
+school: "4153010690"
+name: 云南艺术学院
+sources:
+  - id: jwc-tzgg
+    name: 教务·通知公告
+    url: https://jwc.ynart.edu.cn/tzgg/jxtz.htm
+    adapter: html-list
+    collectOnly: true
+    selectors:
+      item: 'ul li'
+      title: 'a@title'
+      link: a@href
+      date: 'span'
+    include: [选课, 退课, 考试, 成绩, 学籍, 毕业, 学位, 推免, 报名, 奖学金, 转专业]
+    exclude: [招聘, 招标, 采购, 中标]

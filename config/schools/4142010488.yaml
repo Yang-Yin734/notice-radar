@@ -1,0 +1,17 @@
+# 武汉科技大学（4142010488）—— 2026-12-14 湖北/湖南校级扩容接入，doctor 实测验证。
+# 状态：只采集不通知（collectOnly: true）。
+# 站点结构：教务通知列表，探站 19 条，最新《聚焦内涵建设 互鉴育人经验 —青岛科技大学一行来校调研本科教学管理工作》。
+school: "4142010488"
+name: 武汉科技大学
+sources:
+  - id: jwc-tzgg
+    name: 教务·通知公告
+    url: https://jwc.wust.edu.cn/
+    adapter: html-list
+    collectOnly: true
+    selectors:
+      item: '.newslist li'
+      title: 'a'
+      link: a@href
+    include: [选课, 退课, 考试, 成绩, 学籍, 毕业, 学位, 推免, 报名, 奖学金, 转专业]
+    exclude: [招聘, 招标, 采购, 中标]

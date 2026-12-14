@@ -1,0 +1,18 @@
+# 伊犁师范大学（4165010764）—— 2026-12-14 陕西/甘肃/青海/宁夏/新疆校级扩容接入，doctor 实测验证。
+# 状态：只采集不通知（collectOnly: true）。
+# 站点结构：教务通知列表，探站 12 条，最新《新疆司法警官职业学院党委副书记、院长张峥一行来校调研交流》。
+school: "4165010764"
+name: 伊犁师范大学
+sources:
+  - id: jwc-tzgg
+    name: 教务·通知公告
+    url: https://jwc.ylnu.edu.cn/
+    adapter: html-list
+    collectOnly: true
+    selectors:
+      item: 'ul li'
+      title: 'a@title'
+      link: a@href
+      date: 'span'
+    include: [选课, 退课, 考试, 成绩, 学籍, 毕业, 学位, 推免, 报名, 奖学金, 转专业]
+    exclude: [招聘, 招标, 采购, 中标]

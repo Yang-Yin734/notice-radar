@@ -1,0 +1,18 @@
+# 齐鲁工业大学（4137010431）—— 2026-12-14 山东校级扩容接入，doctor 实测验证。
+# 状态：只采集不通知（collectOnly: true）。
+# 站点结构：教务通知列表，探站 14 条，最新《关于齐鲁工业大学（山东省科学院） 2026年度“最美家庭”评选通知》。
+school: "4137010431"
+name: 齐鲁工业大学
+sources:
+  - id: jwc-tzgg
+    name: 教务·通知公告
+    url: https://www.qlu.edu.cn/tzggsh/list.htm
+    adapter: html-list
+    collectOnly: true
+    selectors:
+      item: 'ul.news_list li'
+      title: 'a'
+      link: a@href
+      dateFromLink: '/(\d{4})/(\d{2})(\d{2})/'
+    include: [选课, 退课, 考试, 成绩, 学籍, 毕业, 学位, 推免, 报名, 奖学金, 转专业]
+    exclude: [招聘, 招标, 采购, 中标]

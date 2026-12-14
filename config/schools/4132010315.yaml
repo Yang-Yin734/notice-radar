@@ -1,0 +1,18 @@
+# 南京中医药大学（4132010315）—— 2026-12-14 上海/江苏校级扩容接入，doctor 实测验证。
+# 状态：只采集不通知（collectOnly: true）。
+# 站点结构：教务通知列表，探站 14 条，最新《关于做好2026-2027学年第一学期期末考试工作的通知》。
+school: "4132010315"
+name: 南京中医药大学
+sources:
+  - id: jwc-tzgg
+    name: 教务·通知公告
+    url: https://jwc.njucm.edu.cn/jstz/list.htm
+    adapter: html-list
+    collectOnly: true
+    selectors:
+      item: 'ul.news_list li'
+      title: 'a@title'
+      link: a@href
+      date: 'span'
+    include: [选课, 退课, 考试, 成绩, 学籍, 毕业, 学位, 推免, 报名, 奖学金, 转专业]
+    exclude: [招聘, 招标, 采购, 中标]

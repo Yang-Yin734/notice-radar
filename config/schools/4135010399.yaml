@@ -1,0 +1,18 @@
+# 泉州师范学院（4135010399）—— 2026-12-14 福建/江西校级扩容接入，doctor 实测验证。
+# 状态：只采集不通知（collectOnly: true）。
+# 站点结构：教务通知列表，探站 28 条，最新《学校召开教材申报动员暨建设分享交流会》。
+school: "4135010399"
+name: 泉州师范学院
+sources:
+  - id: jwc-tzgg
+    name: 教务·通知公告
+    url: https://www.qztc.edu.cn/jwc/
+    adapter: html-list
+    collectOnly: true
+    selectors:
+      item: 'ul.news_list li'
+      title: 'a@title'
+      link: a@href
+      dateFromLink: '/(\d{4})/(\d{2})(\d{2})/'
+    include: [选课, 退课, 考试, 成绩, 学籍, 毕业, 学位, 推免, 报名, 奖学金, 转专业]
+    exclude: [招聘, 招标, 采购, 中标]

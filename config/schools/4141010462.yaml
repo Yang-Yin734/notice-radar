@@ -1,0 +1,18 @@
+# 郑州轻工业大学（4141010462）—— 2026-12-14 河南校级扩容接入，doctor 实测验证。
+# 状态：只采集不通知（collectOnly: true）。
+# 站点结构：教务通知列表，探站 29 条，最新《严肃考试纪律，拒绝考试作弊  ——致全体同学的一封信》。
+school: "4141010462"
+name: 郑州轻工业大学
+sources:
+  - id: jwc-tzgg
+    name: 教务·通知公告
+    url: https://jwc.zzuli.edu.cn/3160/list.htm
+    adapter: html-list
+    collectOnly: true
+    selectors:
+      item: 'table tr'
+      title: 'a@title'
+      link: a@href
+      dateFromLink: '/(\d{4})/(\d{2})(\d{2})/'
+    include: [选课, 退课, 考试, 成绩, 学籍, 毕业, 学位, 推免, 报名, 奖学金, 转专业]
+    exclude: [招聘, 招标, 采购, 中标]
