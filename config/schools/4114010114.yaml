@@ -1,0 +1,18 @@
+# 山西医科大学（4114010114）—— 2026-12-14 校级扩容接入，doctor 实测验证。
+# 状态：只采集不通知（collectOnly: true）。
+# 站点结构：教务通知列表，探站 10 条，最新《关于进一步规范考试期间监考教师履职行为和考生考试行为的通知》。
+school: "4114010114"
+name: 山西医科大学
+sources:
+  - id: jwc-tzgg
+    name: 教务·通知公告
+    url: https://www.sxmu.edu.cn/jwc/index/zxtz.htm
+    adapter: html-list
+    collectOnly: true
+    selectors:
+      item: 'ul li'
+      title: 'a'
+      link: 'a@href'
+      date: 'span'
+    include: [选课, 退课, 补选, 重修, 缓考, 补考, 考试, 四六级, 成绩, 学籍, 毕业, 学位, 推免, 保研, 奖学金, 助学金, 报名, 公示, 名单, 转专业]
+    exclude: [招聘, 招标, 采购, 中标, 成交, 校友, 捐赠]
