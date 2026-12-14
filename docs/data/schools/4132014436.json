@@ -1,0 +1,75 @@
+{
+ "school": "4132014436",
+ "name": "江苏第二师范学院",
+ "province": "江苏省",
+ "city": "南京市",
+ "generatedAt": "2026-12-14T00:37:21.864Z",
+ "total": 2,
+ "bySource": [
+  {
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "count": 2
+  }
+ ],
+ "units": [
+  {
+   "id": "教务",
+   "name": "教务",
+   "sources": [
+    "教务·通知公告"
+   ],
+   "count": 2
+  }
+ ],
+ "sourceCatalog": [
+  {
+   "id": "jwc-tzgg",
+   "name": "教务·通知公告",
+   "url": "https://www.jssnu.edu.cn/NotificationwAnnouncement/list.htm",
+   "unit": "教务"
+  }
+ ],
+ "sourceChecks": {
+  "jwc-tzgg": {
+   "name": "教务·通知公告",
+   "checkedAt": "2026-12-14T00:18:48.023Z",
+   "lastSuccessAt": "2026-12-14T00:18:48.023Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 21
+  }
+ },
+ "items": [
+  {
+   "id": "70fe7de113e5284a",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4132014436",
+   "title": "教育部考试中心",
+   "url": "http://www.neea.edu.cn/",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-14T00:18:48.038Z",
+   "unit": "教务"
+  },
+  {
+   "id": "1f4eb3b720965a3d",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4132014436",
+   "title": "江苏省教育考试院",
+   "url": "http://www.jseea.cn/",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-14T00:18:48.038Z",
+   "unit": "教务"
+  }
+ ]
+}

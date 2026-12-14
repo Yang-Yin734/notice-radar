@@ -3,9 +3,14 @@
  "name": "南京航空航天大学",
  "province": "江苏省",
  "city": "南京市",
- "generatedAt": "2026-12-13T23:38:19.922Z",
- "total": 10,
+ "generatedAt": "2026-12-14T00:37:21.864Z",
+ "total": 20,
  "bySource": [
+  {
+   "sourceId": "econ-tzgg",
+   "sourceName": "经济与管理学院·通知公告",
+   "count": 10
+  },
   {
    "sourceId": "aao-tzgg",
    "sourceName": "教务处·通知公告",
@@ -18,6 +23,14 @@
    "name": "教务处",
    "sources": [
     "教务处·通知公告"
+   ],
+   "count": 10
+  },
+  {
+   "id": "经济与管理学院",
+   "name": "经济与管理学院",
+   "sources": [
+    "经济与管理学院·通知公告"
    ],
    "count": 10
   }
@@ -33,14 +46,107 @@
  "sourceChecks": {
   "aao-tzgg": {
    "name": "教务处·通知公告",
-   "checkedAt": "2026-12-13T23:34:58.931Z",
+   "checkedAt": "2026-12-14T00:33:20.552Z",
    "lastSuccessAt": "2026-12-13T23:34:58.931Z",
+   "outcome": "network",
+   "status": null,
+   "items": 0
+  },
+  "materials-tzgg": {
+   "name": "材料科学与技术学院·通知公告",
+   "checkedAt": "2026-12-14T00:33:19.343Z",
+   "lastSuccessAt": null,
+   "outcome": "network",
+   "status": null,
+   "items": 0
+  },
+  "auto-tzgg": {
+   "name": "自动化学院·通知公告",
+   "checkedAt": "2026-12-14T00:33:19.343Z",
+   "lastSuccessAt": null,
+   "outcome": "network",
+   "status": null,
+   "items": 0
+  },
+  "aero-tzgg": {
+   "name": "通用航空与飞行学院·通知公告",
+   "checkedAt": "2026-12-14T00:33:19.343Z",
+   "lastSuccessAt": null,
+   "outcome": "network",
+   "status": null,
+   "items": 0
+  },
+  "astro-tzgg": {
+   "name": "航天学院·通知公告",
+   "checkedAt": "2026-12-14T00:33:19.343Z",
+   "lastSuccessAt": null,
+   "outcome": "network",
+   "status": null,
+   "items": 0
+  },
+  "ee-tzgg": {
+   "name": "电子信息工程学院·通知公告",
+   "checkedAt": "2026-12-14T00:33:19.343Z",
+   "lastSuccessAt": null,
+   "outcome": "network",
+   "status": null,
+   "items": 0
+  },
+  "econ-tzgg": {
+   "name": "经济与管理学院·通知公告",
+   "checkedAt": "2026-12-14T00:33:19.343Z",
+   "lastSuccessAt": "2026-12-14T00:33:19.343Z",
    "outcome": "ok",
    "status": 200,
-   "items": 12
+   "items": 14
   }
  },
  "items": [
+  {
+   "id": "19ae14c9ef8f1786",
+   "sourceId": "econ-tzgg",
+   "sourceName": "经济与管理学院·通知公告",
+   "school": "nuaa",
+   "title": "【教材公示】经济与管理学院 2026-2027 学年第二学期研究生教材选用公示",
+   "url": "http://cem.nuaa.edu.cn/2026/1211/c3621a420102/page.htm",
+   "date": "2026-12-11",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-14T00:33:19.356Z",
+   "unit": "经济与管理学院"
+  },
+  {
+   "id": "e99f4874e1277b27",
+   "sourceId": "econ-tzgg",
+   "sourceName": "经济与管理学院·通知公告",
+   "school": "nuaa",
+   "title": "经济与管理学院2026-2027学年第二学期本科生教材选用公示",
+   "url": "http://cem.nuaa.edu.cn/2026/1210/c3621a420035/page.htm",
+   "date": "2026-12-10",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-14T00:33:19.356Z",
+   "unit": "经济与管理学院"
+  },
+  {
+   "id": "a2bcf7536d1231fb",
+   "sourceId": "econ-tzgg",
+   "sourceName": "经济与管理学院·通知公告",
+   "school": "nuaa",
+   "title": "南京航空航天大学经济与管理学院2025-2026学年教学优秀奖评选结果公示",
+   "url": "http://cem.nuaa.edu.cn/2026/1209/c3621a419921/page.htm",
+   "date": "2026-12-09",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-14T00:33:19.356Z",
+   "unit": "经济与管理学院"
+  },
   {
    "id": "851c4123d8055b87",
    "sourceId": "aao-tzgg",
@@ -88,6 +194,21 @@
    "unit": "教务处"
   },
   {
+   "id": "92206dc90f3ef3e9",
+   "sourceId": "econ-tzgg",
+   "sourceName": "经济与管理学院·通知公告",
+   "school": "nuaa",
+   "title": "【成果替代毕设】关于经济与管理学院2027届本科生高水平创新成果替代毕业设计（论文）答辩通过名单的公示",
+   "url": "http://cem.nuaa.edu.cn/2026/1207/c3621a419711/page.htm",
+   "date": "2026-12-07",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-14T00:33:19.356Z",
+   "unit": "经济与管理学院"
+  },
+  {
    "id": "533e49ffe3dfd976",
    "sourceId": "aao-tzgg",
    "sourceName": "教务处·通知公告",
@@ -116,6 +237,21 @@
    "tier": "urgent",
    "firstSeenAt": "2026-12-07T04:55:34.056Z",
    "unit": "教务处"
+  },
+  {
+   "id": "c29d5f8eaf2cfc90",
+   "sourceId": "econ-tzgg",
+   "sourceName": "经济与管理学院·通知公告",
+   "school": "nuaa",
+   "title": "【硕导申报】经济与管理学院 2026 年第二批次拟申报硕士生指导教师名单公示",
+   "url": "http://cem.nuaa.edu.cn/2026/1204/c3621a419659/page.htm",
+   "date": "2026-12-04",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-14T00:33:19.356Z",
+   "unit": "经济与管理学院"
   },
   {
    "id": "e1cb8f47f3bfb33e",
@@ -191,6 +327,81 @@
    "tier": "digest",
    "firstSeenAt": "2026-11-30T13:28:25.641Z",
    "unit": "教务处"
+  },
+  {
+   "id": "c111eb4ffc44212b",
+   "sourceId": "econ-tzgg",
+   "sourceName": "经济与管理学院·通知公告",
+   "school": "nuaa",
+   "title": "关于推荐参评南京航空航天大学与电子工业出版社教材建设合作项目申报的公示",
+   "url": "http://cem.nuaa.edu.cn/2026/1112/c3621a417603/page.htm",
+   "date": "2026-11-12",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-14T00:33:19.356Z",
+   "unit": "经济与管理学院"
+  },
+  {
+   "id": "812dbc9a219dce8a",
+   "sourceId": "econ-tzgg",
+   "sourceName": "经济与管理学院·通知公告",
+   "school": "nuaa",
+   "title": "【学业奖学金公示】经济与管理学院2026级硕士研究生学业奖学金评定名单公示",
+   "url": "http://cem.nuaa.edu.cn/2026/1105/c3621a416955/page.htm",
+   "date": "2026-11-05",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-14T00:33:19.356Z",
+   "unit": "经济与管理学院"
+  },
+  {
+   "id": "b9610e2bc45c23d6",
+   "sourceId": "econ-tzgg",
+   "sourceName": "经济与管理学院·通知公告",
+   "school": "nuaa",
+   "title": "【新生特别奖学金公示】经济与管理学院2026年研究生新生特别奖学金名单公示",
+   "url": "http://cem.nuaa.edu.cn/2026/1105/c3621a416954/page.htm",
+   "date": "2026-11-05",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-14T00:33:19.356Z",
+   "unit": "经济与管理学院"
+  },
+  {
+   "id": "fee17921b0b6dbe4",
+   "sourceId": "econ-tzgg",
+   "sourceName": "经济与管理学院·通知公告",
+   "school": "nuaa",
+   "title": "【学业奖学金细则】经济与管理学院2026级硕士研究生学业奖学金评定细则",
+   "url": "http://cem.nuaa.edu.cn/2026/1023/c3621a415487/page.htm",
+   "date": "2026-10-23",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-14T00:33:19.356Z",
+   "unit": "经济与管理学院"
+  },
+  {
+   "id": "9e0990d06edc5c77",
+   "sourceId": "econ-tzgg",
+   "sourceName": "经济与管理学院·通知公告",
+   "school": "nuaa",
+   "title": "【新生特别奖学金细则】南京航空航天大学经济与管理学院2026级研究生新生特别奖学金评定实施细则",
+   "url": "http://cem.nuaa.edu.cn/2026/1022/c3621a415449/page.htm",
+   "date": "2026-10-22",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-14T00:33:19.356Z",
+   "unit": "经济与管理学院"
   }
  ]
 }

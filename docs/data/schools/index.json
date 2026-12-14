@@ -1,11 +1,11 @@
 {
- "generatedAt": "2026-12-13T23:38:19.922Z",
+ "generatedAt": "2026-12-14T00:37:21.864Z",
  "source": "教育部《全国高等学校名单》（config/schools/directory.tsv，见 config/schools/README.md）",
  "note": "status=active 表示真抓过、能出通知；pending 只是目录条目，选中会提示尚未接入。接入方法见 docs/add-your-school.md",
  "counts": {
   "total": 3167,
-  "active": 152,
-  "pending": 3015,
+  "active": 203,
+  "pending": 2964,
   "featured": 196,
   "doubleFirst": 144,
   "bachelor": 1365,
@@ -384,9 +384,34 @@
      "id": "教务部",
      "name": "教务部",
      "count": 36
+    },
+    {
+     "id": "哲学院",
+     "name": "哲学院",
+     "count": 13
+    },
+    {
+     "id": "历史学院",
+     "name": "历史学院",
+     "count": 11
+    },
+    {
+     "id": "心理学部",
+     "name": "心理学部",
+     "count": 6
+    },
+    {
+     "id": "文学院",
+     "name": "文学院",
+     "count": 5
+    },
+    {
+     "id": "物理学院",
+     "name": "物理学院",
+     "count": 3
     }
    ],
-   "total": 36
+   "total": 74
   },
   {
    "id": "4111010028",
@@ -591,7 +616,16 @@
    "tags": [
     "教育部直属"
    ],
-   "status": "pending"
+   "status": "active",
+   "file": "4111010042.json",
+   "units": [
+    {
+     "id": "教务",
+     "name": "教务",
+     "count": 4
+    }
+   ],
+   "total": 4
   },
   {
    "id": "4111010043",
@@ -870,14 +904,32 @@
    "tags": [
     "双一流"
    ],
-   "status": "pending"
+   "status": "active",
+   "file": "4111014430.json",
+   "units": [
+    {
+     "id": "教务",
+     "name": "教务",
+     "count": 8
+    }
+   ],
+   "total": 8
   },
   {
    "id": "4111014596",
    "name": "中国社会科学院大学",
    "province": "北京市",
    "level": "本科",
-   "status": "pending"
+   "status": "active",
+   "file": "4111014596.json",
+   "units": [
+    {
+     "id": "教务",
+     "name": "教务",
+     "count": 8
+    }
+   ],
+   "total": 8
   },
   {
    "id": "4111014139",
@@ -2996,7 +3048,16 @@
    "province": "山西省",
    "city": "晋中市",
    "level": "本科",
-   "status": "pending"
+   "status": "active",
+   "file": "4114010121.json",
+   "units": [
+    {
+     "id": "教务",
+     "name": "教务",
+     "count": 3
+    }
+   ],
+   "total": 3
   },
   {
    "id": "4114010122",
@@ -3106,7 +3167,16 @@
    "province": "山西省",
    "city": "临汾市",
    "level": "本科",
-   "status": "pending"
+   "status": "active",
+   "file": "4114013537.json",
+   "units": [
+    {
+     "id": "教务",
+     "name": "教务",
+     "count": 7
+    }
+   ],
+   "total": 7
   },
   {
    "id": "4114013538",
@@ -3166,7 +3236,16 @@
    "province": "山西省",
    "city": "太原市",
    "level": "本科",
-   "status": "pending"
+   "status": "active",
+   "file": "4114014101.json",
+   "units": [
+    {
+     "id": "教务",
+     "name": "教务",
+     "count": 4
+    }
+   ],
+   "total": 4
   },
   {
    "id": "4114014226",
@@ -5377,7 +5456,16 @@
    "province": "吉林省",
    "city": "长春市",
    "level": "本科",
-   "status": "pending"
+   "status": "active",
+   "file": "4122010186.json",
+   "units": [
+    {
+     "id": "教务",
+     "name": "教务",
+     "count": 3
+    }
+   ],
+   "total": 3
   },
   {
    "id": "4122010188",
@@ -5524,7 +5612,16 @@
    "province": "吉林省",
    "city": "白城市",
    "level": "本科",
-   "status": "pending"
+   "status": "active",
+   "file": "4122010206.json",
+   "units": [
+    {
+     "id": "教务",
+     "name": "教务",
+     "count": 6
+    }
+   ],
+   "total": 6
   },
   {
    "id": "4122010207",
@@ -5599,7 +5696,16 @@
    "province": "吉林省",
    "city": "长春市",
    "level": "本科",
-   "status": "pending"
+   "status": "active",
+   "file": "4122011726.json",
+   "units": [
+    {
+     "id": "教务",
+     "name": "教务",
+     "count": 5
+    }
+   ],
+   "total": 5
   },
   {
    "id": "4122013600",
@@ -6142,7 +6248,16 @@
    "province": "黑龙江省",
    "city": "大庆市",
    "level": "本科",
-   "status": "pending"
+   "status": "active",
+   "file": "4123010223.json",
+   "units": [
+    {
+     "id": "教务",
+     "name": "教务",
+     "count": 11
+    }
+   ],
+   "total": 11
   },
   {
    "id": "neau",
@@ -7036,7 +7151,16 @@
    "tags": [
     "双一流"
    ],
-   "status": "pending"
+   "status": "active",
+   "file": "4131010268.json",
+   "units": [
+    {
+     "id": "教务",
+     "name": "教务",
+     "count": 2
+    }
+   ],
+   "total": 2
   },
   {
    "id": "ecnu",
@@ -7229,7 +7353,16 @@
    "name": "上海电机学院",
    "province": "上海市",
    "level": "本科",
-   "status": "pending"
+   "status": "active",
+   "file": "4131011458.json",
+   "units": [
+    {
+     "id": "教务",
+     "name": "教务",
+     "count": 5
+    }
+   ],
+   "total": 5
   },
   {
    "id": "4131011833",
@@ -7713,9 +7846,14 @@
      "id": "教务处",
      "name": "教务处",
      "count": 10
+    },
+    {
+     "id": "经济与管理学院",
+     "name": "经济与管理学院",
+     "count": 10
     }
    ],
-   "total": 10
+   "total": 20
   },
   {
    "id": "njust",
@@ -7977,7 +8115,16 @@
    "province": "江苏省",
    "city": "徐州市",
    "level": "本科",
-   "status": "pending"
+   "status": "active",
+   "file": "4132010313.json",
+   "units": [
+    {
+     "id": "教务",
+     "name": "教务",
+     "count": 5
+    }
+   ],
+   "total": 5
   },
   {
    "id": "4132010315",
@@ -8144,7 +8291,16 @@
    "province": "江苏省",
    "city": "南京市",
    "level": "本科",
-   "status": "pending"
+   "status": "active",
+   "file": "4132011276.json",
+   "units": [
+    {
+     "id": "教务",
+     "name": "教务",
+     "count": 1
+    }
+   ],
+   "total": 1
   },
   {
    "id": "4132011287",
@@ -8515,7 +8671,16 @@
    "province": "江苏省",
    "city": "宿迁市",
    "level": "本科",
-   "status": "pending"
+   "status": "active",
+   "file": "4132014160.json",
+   "units": [
+    {
+     "id": "教务",
+     "name": "教务",
+     "count": 2
+    }
+   ],
+   "total": 2
   },
   {
    "id": "4132014436",
@@ -8523,7 +8688,16 @@
    "province": "江苏省",
    "city": "南京市",
    "level": "本科",
-   "status": "pending"
+   "status": "active",
+   "file": "4132014436.json",
+   "units": [
+    {
+     "id": "教务",
+     "name": "教务",
+     "count": 2
+    }
+   ],
+   "total": 2
   },
   {
    "id": "4132016403",
@@ -9458,7 +9632,16 @@
    "province": "浙江省",
    "city": "舟山市",
    "level": "本科",
-   "status": "pending"
+   "status": "active",
+   "file": "4133010340.json",
+   "units": [
+    {
+     "id": "教务",
+     "name": "教务",
+     "count": 3
+    }
+   ],
+   "total": 3
   },
   {
    "id": "zafu",
@@ -9486,7 +9669,16 @@
    "province": "浙江省",
    "city": "杭州市",
    "level": "本科",
-   "status": "pending"
+   "status": "active",
+   "file": "4133010344.json",
+   "units": [
+    {
+     "id": "教务",
+     "name": "教务",
+     "count": 11
+    }
+   ],
+   "total": 11
   },
   {
    "id": "4133010345",
@@ -9871,7 +10063,16 @@
    "province": "浙江省",
    "city": "温州市",
    "level": "本科",
-   "status": "pending"
+   "status": "active",
+   "file": "4133013289.json",
+   "units": [
+    {
+     "id": "教务",
+     "name": "教务",
+     "count": 14
+    }
+   ],
+   "total": 14
   },
   {
    "id": "4133013290",
@@ -10538,9 +10739,39 @@
      "id": "教务处",
      "name": "教务处",
      "count": 19
+    },
+    {
+     "id": "资源与环境工程学院",
+     "name": "资源与环境工程学院",
+     "count": 11
+    },
+    {
+     "id": "机械工程学院",
+     "name": "机械工程学院",
+     "count": 9
+    },
+    {
+     "id": "材料科学与工程学院",
+     "name": "材料科学与工程学院",
+     "count": 8
+    },
+    {
+     "id": "数学学院",
+     "name": "数学学院",
+     "count": 8
+    },
+    {
+     "id": "物理学院",
+     "name": "物理学院",
+     "count": 8
+    },
+    {
+     "id": "微电子学院",
+     "name": "微电子学院",
+     "count": 4
     }
    ],
-   "total": 19
+   "total": 67
   },
   {
    "id": "4134010360",
@@ -11685,7 +11916,16 @@
    "province": "福建省",
    "city": "泉州市",
    "level": "本科",
-   "status": "pending"
+   "status": "active",
+   "file": "4135010385.json",
+   "units": [
+    {
+     "id": "教务",
+     "name": "教务",
+     "count": 7
+    }
+   ],
+   "total": 7
   },
   {
    "id": "fzu",
@@ -11778,7 +12018,16 @@
    "province": "福建省",
    "city": "福州市",
    "level": "本科",
-   "status": "pending"
+   "status": "active",
+   "file": "4135010394.json",
+   "units": [
+    {
+     "id": "教务",
+     "name": "教务",
+     "count": 1
+    }
+   ],
+   "total": 1
   },
   {
    "id": "4135010395",
@@ -11834,7 +12083,16 @@
    "province": "福建省",
    "city": "三明市",
    "level": "本科",
-   "status": "pending"
+   "status": "active",
+   "file": "4135011311.json",
+   "units": [
+    {
+     "id": "教务",
+     "name": "教务",
+     "count": 10
+    }
+   ],
+   "total": 10
   },
   {
    "id": "4135011312",
@@ -11866,7 +12124,16 @@
    "province": "福建省",
    "city": "莆田市",
    "level": "本科",
-   "status": "pending"
+   "status": "active",
+   "file": "4135011498.json",
+   "units": [
+    {
+     "id": "教务",
+     "name": "教务",
+     "count": 6
+    }
+   ],
+   "total": 6
   },
   {
    "id": "4135011784",
@@ -11877,7 +12144,16 @@
    "tags": [
     "民办"
    ],
-   "status": "pending"
+   "status": "active",
+   "file": "4135011784.json",
+   "units": [
+    {
+     "id": "教务",
+     "name": "教务",
+     "count": 8
+    }
+   ],
+   "total": 8
   },
   {
    "id": "4135012631",
@@ -11984,7 +12260,16 @@
    "tags": [
     "民办"
    ],
-   "status": "pending"
+   "status": "active",
+   "file": "4135013470.json",
+   "units": [
+    {
+     "id": "教务",
+     "name": "教务",
+     "count": 6
+    }
+   ],
+   "total": 6
   },
   {
    "id": "4135013471",
@@ -12017,7 +12302,16 @@
    "tags": [
     "民办"
    ],
-   "status": "pending"
+   "status": "active",
+   "file": "4135013762.json",
+   "units": [
+    {
+     "id": "教务",
+     "name": "教务",
+     "count": 8
+    }
+   ],
+   "total": 8
   },
   {
    "id": "4135013763",
@@ -12047,7 +12341,16 @@
    "tags": [
     "民办"
    ],
-   "status": "pending"
+   "status": "active",
+   "file": "4135013773.json",
+   "units": [
+    {
+     "id": "教务",
+     "name": "教务",
+     "count": 4
+    }
+   ],
+   "total": 4
   },
   {
    "id": "4135014046",
@@ -12747,7 +13050,16 @@
    "province": "江西省",
    "city": "九江市",
    "level": "本科",
-   "status": "pending"
+   "status": "active",
+   "file": "4136011843.json",
+   "units": [
+    {
+     "id": "教务",
+     "name": "教务",
+     "count": 2
+    }
+   ],
+   "total": 2
   },
   {
    "id": "4136012766",
@@ -12769,7 +13081,16 @@
    "tags": [
     "民办"
    ],
-   "status": "pending"
+   "status": "active",
+   "file": "4136012795.json",
+   "units": [
+    {
+     "id": "教务",
+     "name": "教务",
+     "count": 6
+    }
+   ],
+   "total": 6
   },
   {
    "id": "4136012938",
@@ -13732,7 +14053,16 @@
    "province": "山东省",
    "city": "济南市",
    "level": "本科",
-   "status": "pending"
+   "status": "active",
+   "file": "4137010430.json",
+   "units": [
+    {
+     "id": "教务",
+     "name": "教务",
+     "count": 22
+    }
+   ],
+   "total": 22
   },
   {
    "id": "4137010431",
@@ -13961,7 +14291,16 @@
    "tags": [
     "民办"
    ],
-   "status": "pending"
+   "status": "active",
+   "file": "4137010868.json",
+   "units": [
+    {
+     "id": "教务",
+     "name": "教务",
+     "count": 1
+    }
+   ],
+   "total": 1
   },
   {
    "id": "4137010904",
@@ -14252,7 +14591,16 @@
    "tags": [
     "民办"
    ],
-   "status": "pending"
+   "status": "active",
+   "file": "4137013995.json",
+   "units": [
+    {
+     "id": "教务",
+     "name": "教务",
+     "count": 6
+    }
+   ],
+   "total": 6
   },
   {
    "id": "4137013997",
@@ -17314,7 +17662,16 @@
    "province": "湖北省",
    "city": "武汉市",
    "level": "本科",
-   "status": "pending"
+   "status": "active",
+   "file": "4142011654.json",
+   "units": [
+    {
+     "id": "教务",
+     "name": "教务",
+     "count": 1
+    }
+   ],
+   "total": 1
   },
   {
    "id": "4142011798",
@@ -17622,7 +17979,16 @@
    "tags": [
     "民办"
    ],
-   "status": "pending"
+   "status": "active",
+   "file": "4142013634.json",
+   "units": [
+    {
+     "id": "教务",
+     "name": "教务",
+     "count": 3
+    }
+   ],
+   "total": 3
   },
   {
    "id": "4142013664",
@@ -18449,7 +18815,16 @@
    "province": "湖南省",
    "city": "衡阳市",
    "level": "本科",
-   "status": "pending"
+   "status": "active",
+   "file": "4143010546.json",
+   "units": [
+    {
+     "id": "教务",
+     "name": "教务",
+     "count": 3
+    }
+   ],
+   "total": 3
   },
   {
    "id": "4143010547",
@@ -18580,7 +18955,16 @@
    "province": "湖南省",
    "city": "长沙市",
    "level": "本科",
-   "status": "pending"
+   "status": "active",
+   "file": "4143011538.json",
+   "units": [
+    {
+     "id": "教务",
+     "name": "教务",
+     "count": 8
+    }
+   ],
+   "total": 8
   },
   {
    "id": "4143012034",
@@ -19847,7 +20231,16 @@
    "province": "广东省",
    "city": "肇庆市",
    "level": "本科",
-   "status": "pending"
+   "status": "active",
+   "file": "4144010580.json",
+   "units": [
+    {
+     "id": "教务",
+     "name": "教务",
+     "count": 1
+    }
+   ],
+   "total": 1
   },
   {
    "id": "4144010582",
@@ -19971,7 +20364,16 @@
    "province": "广东省",
    "city": "江门市",
    "level": "本科",
-   "status": "pending"
+   "status": "active",
+   "file": "4144011349.json",
+   "units": [
+    {
+     "id": "教务",
+     "name": "教务",
+     "count": 7
+    }
+   ],
+   "total": 7
   },
   {
    "id": "4144011540",
@@ -20060,7 +20462,16 @@
    "province": "广东省",
    "city": "佛山市",
    "level": "本科",
-   "status": "pending"
+   "status": "active",
+   "file": "4144011847.json",
+   "units": [
+    {
+     "id": "教务",
+     "name": "教务",
+     "count": 6
+    }
+   ],
+   "total": 6
   },
   {
    "id": "4144012059",
@@ -20123,7 +20534,16 @@
    "tags": [
     "民办"
    ],
-   "status": "pending"
+   "status": "active",
+   "file": "4144012619.json",
+   "units": [
+    {
+     "id": "教务",
+     "name": "教务",
+     "count": 4
+    }
+   ],
+   "total": 4
   },
   {
    "id": "4144012620",
@@ -20211,7 +20631,16 @@
    "tags": [
     "民办"
    ],
-   "status": "pending"
+   "status": "active",
+   "file": "4144013657.json",
+   "units": [
+    {
+     "id": "教务",
+     "name": "教务",
+     "count": 8
+    }
+   ],
+   "total": 8
   },
   {
    "id": "4144013667",
@@ -20222,7 +20651,16 @@
    "tags": [
     "民办"
    ],
-   "status": "pending"
+   "status": "active",
+   "file": "4144013667.json",
+   "units": [
+    {
+     "id": "教务",
+     "name": "教务",
+     "count": 7
+    }
+   ],
+   "total": 7
   },
   {
    "id": "4144013675",
@@ -22111,9 +22549,29 @@
    "file": "hnu2.json",
    "units": [
     {
+     "id": "材料科学与工程学院",
+     "name": "材料科学与工程学院",
+     "count": 12
+    },
+    {
+     "id": "生命健康学院",
+     "name": "生命健康学院",
+     "count": 11
+    },
+    {
      "id": "教务",
      "name": "教务",
      "count": 7
+    },
+    {
+     "id": "计算机科学与技术学院",
+     "name": "计算机科学与技术学院",
+     "count": 6
+    },
+    {
+     "id": "国际商学院",
+     "name": "国际商学院",
+     "count": 5
     },
     {
      "id": "本科生院",
@@ -22121,7 +22579,7 @@
      "count": 2
     }
    ],
-   "total": 9
+   "total": 43
   },
   {
    "id": "4146011100",
@@ -22483,7 +22941,16 @@
    "name": "四川美术学院",
    "province": "重庆市",
    "level": "本科",
-   "status": "pending"
+   "status": "active",
+   "file": "4150010655.json",
+   "units": [
+    {
+     "id": "教务",
+     "name": "教务",
+     "count": 7
+    }
+   ],
+   "total": 7
   },
   {
    "id": "4150011551",
@@ -23208,7 +23675,16 @@
    "province": "四川省",
    "city": "德阳市",
    "level": "本科",
-   "status": "pending"
+   "status": "active",
+   "file": "4151010624.json",
+   "units": [
+    {
+     "id": "教务",
+     "name": "教务",
+     "count": 3
+    }
+   ],
+   "total": 3
   },
   {
    "id": "sicau",
@@ -25319,7 +25795,16 @@
    "province": "云南省",
    "city": "昆明市",
    "level": "本科",
-   "status": "pending"
+   "status": "active",
+   "file": "4153010689.json",
+   "units": [
+    {
+     "id": "教务",
+     "name": "教务",
+     "count": 2
+    }
+   ],
+   "total": 2
   },
   {
    "id": "4153010690",
@@ -25327,7 +25812,16 @@
    "province": "云南省",
    "city": "昆明市",
    "level": "本科",
-   "status": "pending"
+   "status": "active",
+   "file": "4153010690.json",
+   "units": [
+    {
+     "id": "教务",
+     "name": "教务",
+     "count": 5
+    }
+   ],
+   "total": 5
   },
   {
    "id": "4153010691",
@@ -25367,7 +25861,16 @@
    "province": "云南省",
    "city": "昆明市",
    "level": "本科",
-   "status": "pending"
+   "status": "active",
+   "file": "4153011393.json",
+   "units": [
+    {
+     "id": "教务",
+     "name": "教务",
+     "count": 6
+    }
+   ],
+   "total": 6
   },
   {
    "id": "4153011556",
@@ -26312,7 +26815,16 @@
    "province": "陕西省",
    "city": "西安市",
    "level": "本科",
-   "status": "pending"
+   "status": "active",
+   "file": "4161010708.json",
+   "units": [
+    {
+     "id": "教务",
+     "name": "教务",
+     "count": 4
+    }
+   ],
+   "total": 4
   },
   {
    "id": "4161010709",
@@ -26570,7 +27082,16 @@
    "tags": [
     "民办"
    ],
-   "status": "pending"
+   "status": "active",
+   "file": "4161012712.json",
+   "units": [
+    {
+     "id": "教务",
+     "name": "教务",
+     "count": 6
+    }
+   ],
+   "total": 6
   },
   {
    "id": "4161012713",
@@ -26592,7 +27113,16 @@
    "tags": [
     "民办"
    ],
-   "status": "pending"
+   "status": "active",
+   "file": "4161012714.json",
+   "units": [
+    {
+     "id": "教务",
+     "name": "教务",
+     "count": 1
+    }
+   ],
+   "total": 1
   },
   {
    "id": "4161012715",
@@ -26713,7 +27243,16 @@
    "tags": [
     "民办"
    ],
-   "status": "pending"
+   "status": "active",
+   "file": "4161013682.json",
+   "units": [
+    {
+     "id": "教务",
+     "name": "教务",
+     "count": 3
+    }
+   ],
+   "total": 3
   },
   {
    "id": "4161013683",
