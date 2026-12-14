@@ -1,0 +1,86 @@
+# 东华大学学院级通知源（staging，未接入 registry）
+#
+# 2026-12-14 广州节点直抓验证：以下 6 个源复抓合格（外语学院30条、纺织学院20条、马克思主义学院15条、材料科学与工程学院14条、物理学院22条、数学与统计学院13条）。
+# 学院源只采集不推送（collectOnly）。
+
+school: dhu
+name: 东华大学
+
+sources:
+  - id: flc-tzgg
+    name: 外语学院·通知公告
+    url: https://flc.dhu.edu.cn/tzgg/index.psp
+    adapter: html-list
+    collectOnly: true
+    selectors:
+      item: '.news_list li.news'
+      title: 'a@title'
+      link: 'a@href'
+      date: 'span.news_meta'
+    include: [选课, 退课, 补选, 重修, 缓考, 补考, 考试, 四六级, 成绩, 学籍, 毕业, 学位, 推免, 保研, 奖学金, 助学金, 报名, 公示, 名单, 转专业, 竞赛, 大创, 培养方案]
+    exclude: [招聘, 招标, 采购, 中标, 成交, 校友, 捐赠]
+
+  - id: texcol-tzgg
+    name: 纺织学院·通知公告
+    url: https://texcol.dhu.edu.cn/tzgg/list.htm
+    adapter: html-list
+    collectOnly: true
+    selectors:
+      item: '.fz_lb_ulR li'
+      title: 'a'
+      link: 'a@href'
+      date: 'a span.fz_lb_ulR_time'
+    include: [选课, 退课, 补选, 重修, 缓考, 补考, 考试, 四六级, 成绩, 学籍, 毕业, 学位, 推免, 保研, 奖学金, 助学金, 报名, 公示, 名单, 转专业, 竞赛, 大创, 培养方案]
+    exclude: [招聘, 招标, 采购, 中标, 成交, 校友, 捐赠]
+
+  - id: marx-tzgg
+    name: 马克思主义学院·通知公告
+    url: https://marx.dhu.edu.cn/tzgg/list.htm
+    adapter: html-list
+    collectOnly: true
+    selectors:
+      item: '.news_list li.news'
+      title: 'a@title'
+      link: 'a@href'
+      date: 'span.news_meta'
+    include: [选课, 退课, 补选, 重修, 缓考, 补考, 考试, 四六级, 成绩, 学籍, 毕业, 学位, 推免, 保研, 奖学金, 助学金, 报名, 公示, 名单, 转专业, 竞赛, 大创, 培养方案]
+    exclude: [招聘, 招标, 采购, 中标, 成交, 校友, 捐赠]
+
+  - id: cmse-tzgg
+    name: 材料科学与工程学院·通知公告
+    url: https://cmse.dhu.edu.cn/tzgg/list.htm
+    adapter: html-list
+    collectOnly: true
+    selectors:
+      item: '.articlelist2_tbl li.articlelist2_tr'
+      title: 'a@title'
+      link: 'a@href'
+      date: 'span.news_meta'
+    include: [选课, 退课, 补选, 重修, 缓考, 补考, 考试, 四六级, 成绩, 学籍, 毕业, 学位, 推免, 保研, 奖学金, 助学金, 报名, 公示, 名单, 转专业, 竞赛, 大创, 培养方案]
+    exclude: [招聘, 招标, 采购, 中标, 成交, 校友, 捐赠]
+
+  - id: phys-tzgg
+    name: 物理学院·通知公告
+    url: https://phys.dhu.edu.cn/tzgg/index.psp
+    adapter: html-list
+    collectOnly: true
+    selectors:
+      item: '.news_list li.news'
+      title: 'a@title'
+      link: 'a@href'
+      dateFromLink: '/(\d{4})/(\d{2})(\d{2})/'
+    include: [选课, 退课, 补选, 重修, 缓考, 补考, 考试, 四六级, 成绩, 学籍, 毕业, 学位, 推免, 保研, 奖学金, 助学金, 报名, 公示, 名单, 转专业, 竞赛, 大创, 培养方案]
+    exclude: [招聘, 招标, 采购, 中标, 成交, 校友, 捐赠]
+
+  - id: maths-tzgg
+    name: 数学与统计学院·通知公告
+    url: https://maths.dhu.edu.cn/tzgg/list.htm
+    adapter: html-list
+    collectOnly: true
+    selectors:
+      item: '.news_list li.news'
+      title: 'a@title'
+      link: 'a@href'
+      date: 'span.news_meta'
+    include: [选课, 退课, 补选, 重修, 缓考, 补考, 考试, 四六级, 成绩, 学籍, 毕业, 学位, 推免, 保研, 奖学金, 助学金, 报名, 公示, 名单, 转专业, 竞赛, 大创, 培养方案]
+    exclude: [招聘, 招标, 采购, 中标, 成交, 校友, 捐赠]

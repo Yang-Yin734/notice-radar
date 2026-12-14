@@ -1,0 +1,86 @@
+# 广州大学学院级通知源（staging，未接入 registry）
+#
+# 2026-12-14 广州节点直抓验证：以下 6 个源复抓合格（公共管理学院16条、外国语学院15条、体育学院12条、生命科学学院12条、人文学院10条、人工智能学院10条）。
+# 学院源只采集不推送（collectOnly）。
+
+school: gzhu
+name: 广州大学
+
+sources:
+  - id: gupa-tzgg
+    name: 公共管理学院·通知公告
+    url: http://gupa.gzhu.edu.cn/index/tzgg.htm
+    adapter: html-list
+    collectOnly: true
+    selectors:
+      item: '.main_conRCb li'
+      title: 'a'
+      link: 'a@href'
+      date: 'a span'
+    include: [选课, 退课, 补选, 重修, 缓考, 补考, 考试, 四六级, 成绩, 学籍, 毕业, 学位, 推免, 保研, 奖学金, 助学金, 报名, 公示, 名单, 转专业, 竞赛, 大创, 培养方案]
+    exclude: [招聘, 招标, 采购, 中标, 成交, 校友, 捐赠]
+
+  - id: fs-tzgg
+    name: 外国语学院·通知公告
+    url: http://fs.gzhu.edu.cn/index/tzgg.htm
+    adapter: html-list
+    collectOnly: true
+    selectors:
+      item: '.ss li'
+      title: 'a@title'
+      link: 'a@href'
+      date: 'span'
+    include: [选课, 退课, 补选, 重修, 缓考, 补考, 考试, 四六级, 成绩, 学籍, 毕业, 学位, 推免, 保研, 奖学金, 助学金, 报名, 公示, 名单, 转专业, 竞赛, 大创, 培养方案]
+    exclude: [招聘, 招标, 采购, 中标, 成交, 校友, 捐赠]
+
+  - id: pess-tzgg
+    name: 体育学院·通知公告
+    url: http://pess.gzhu.edu.cn/index/tzgg.htm
+    adapter: html-list
+    collectOnly: true
+    selectors:
+      item: '.cleafix li'
+      title: 'a'
+      link: 'a@href'
+      date: 'a span'
+    include: [选课, 退课, 补选, 重修, 缓考, 补考, 考试, 四六级, 成绩, 学籍, 毕业, 学位, 推免, 保研, 奖学金, 助学金, 报名, 公示, 名单, 转专业, 竞赛, 大创, 培养方案]
+    exclude: [招聘, 招标, 采购, 中标, 成交, 校友, 捐赠]
+
+  - id: lifesciences-tzgg
+    name: 生命科学学院·通知公告
+    url: http://lifesciences.gzhu.edu.cn/index/tzgg.htm
+    adapter: html-list
+    collectOnly: true
+    selectors:
+      item: '.list-text li'
+      title: 'a@title'
+      link: 'a@href'
+      date: 'div.date'
+    include: [选课, 退课, 补选, 重修, 缓考, 补考, 考试, 四六级, 成绩, 学籍, 毕业, 学位, 推免, 保研, 奖学金, 助学金, 报名, 公示, 名单, 转专业, 竞赛, 大创, 培养方案]
+    exclude: [招聘, 招标, 采购, 中标, 成交, 校友, 捐赠]
+
+  - id: rw-tzgg
+    name: 人文学院·通知公告
+    url: http://rw.gzhu.edu.cn/index/tzgg.htm
+    adapter: html-list
+    collectOnly: true
+    selectors:
+      item: '.list li'
+      title: 'a'
+      link: 'a@href'
+      date: 'a span'
+    include: [选课, 退课, 补选, 重修, 缓考, 补考, 考试, 四六级, 成绩, 学籍, 毕业, 学位, 推免, 保研, 奖学金, 助学金, 报名, 公示, 名单, 转专业, 竞赛, 大创, 培养方案]
+    exclude: [招聘, 招标, 采购, 中标, 成交, 校友, 捐赠]
+
+  - id: ai-tzgg
+    name: 人工智能学院·通知公告
+    url: http://ai.gzhu.edu.cn/notice.htm
+    adapter: html-list
+    collectOnly: true
+    selectors:
+      item: '.list li.cleafix'
+      title: 'a'
+      link: 'a@href'
+      date: 'p.day'
+    include: [选课, 退课, 补选, 重修, 缓考, 补考, 考试, 四六级, 成绩, 学籍, 毕业, 学位, 推免, 保研, 奖学金, 助学金, 报名, 公示, 名单, 转专业, 竞赛, 大创, 培养方案]
+    exclude: [招聘, 招标, 采购, 中标, 成交, 校友, 捐赠]

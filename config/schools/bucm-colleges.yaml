@@ -1,0 +1,60 @@
+# 北京中医药大学学院级通知源（staging，未接入 registry）
+#
+# 2026-12-14 广州节点直抓验证：以下 4 个源复抓合格（岐黄学院17条、中医学院14条、未来医学学院13条、管理学院6条）。
+# 学院源只采集不推送（collectOnly）。
+
+school: bucm
+name: 北京中医药大学
+
+sources:
+  - id: qihuang-tzgg
+    name: 岐黄学院·通知公告
+    url: https://qihuang.bucm.edu.cn/tzgg/index.htm
+    adapter: html-list
+    collectOnly: true
+    selectors:
+      item: '.announcement li'
+      title: 'a'
+      link: 'a@href'
+      date: 'span'
+    include: [选课, 退课, 补选, 重修, 缓考, 补考, 考试, 四六级, 成绩, 学籍, 毕业, 学位, 推免, 保研, 奖学金, 助学金, 报名, 公示, 名单, 转专业, 竞赛, 大创, 培养方案]
+    exclude: [招聘, 招标, 采购, 中标, 成交, 校友, 捐赠]
+
+  - id: jichu-tzgg
+    name: 中医学院·通知公告
+    url: https://jichu.bucm.edu.cn/tzgg1/index.htm
+    adapter: html-list
+    collectOnly: true
+    selectors:
+      item: '.block-list64 li'
+      title: 'a'
+      link: 'a@href'
+      date: 'a span.gp-hide'
+    include: [选课, 退课, 补选, 重修, 缓考, 补考, 考试, 四六级, 成绩, 学籍, 毕业, 学位, 推免, 保研, 奖学金, 助学金, 报名, 公示, 名单, 转专业, 竞赛, 大创, 培养方案]
+    exclude: [招聘, 招标, 采购, 中标, 成交, 校友, 捐赠]
+
+  - id: futuremedicine-tzgg
+    name: 未来医学学院·通知公告
+    url: https://futuremedicine.bucm.edu.cn/tzgg/index.htm
+    adapter: html-list
+    collectOnly: true
+    selectors:
+      item: '.block-list64 li'
+      title: 'a'
+      link: 'a@href'
+      date: 'a span.gp-f14'
+    include: [选课, 退课, 补选, 重修, 缓考, 补考, 考试, 四六级, 成绩, 学籍, 毕业, 学位, 推免, 保研, 奖学金, 助学金, 报名, 公示, 名单, 转专业, 竞赛, 大创, 培养方案]
+    exclude: [招聘, 招标, 采购, 中标, 成交, 校友, 捐赠]
+
+  - id: sm-tzgg
+    name: 管理学院·通知公告
+    url: https://sm.bucm.edu.cn/
+    adapter: html-list
+    collectOnly: true
+    selectors:
+      item: '.news-rows li'
+      title: 'a@title'
+      link: 'a@href'
+      date: 'span.nr-date'
+    include: [选课, 退课, 补选, 重修, 缓考, 补考, 考试, 四六级, 成绩, 学籍, 毕业, 学位, 推免, 保研, 奖学金, 助学金, 报名, 公示, 名单, 转专业, 竞赛, 大创, 培养方案]
+    exclude: [招聘, 招标, 采购, 中标, 成交, 校友, 捐赠]

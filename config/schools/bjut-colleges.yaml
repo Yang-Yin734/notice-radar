@@ -1,0 +1,86 @@
+# 北京工业大学学院级通知源（staging，未接入 registry）
+#
+# 2026-12-14 广州节点直抓验证：以下 6 个源复抓合格（社会学院15条、马克思主义学院49条、创新创业学院10条、经济与管理学院10条、计算机学院21条、机械工程学院6条）。
+# 学院源只采集不推送（collectOnly）。
+
+school: bjut
+name: 北京工业大学
+
+sources:
+  - id: fhss-tzgg
+    name: 社会学院·通知公告
+    url: https://fhss.bjut.edu.cn/index/tzgg.htm
+    adapter: html-list
+    collectOnly: true
+    selectors:
+      item: '.Newslist li'
+      title: 'a@title'
+      link: 'a@href'
+      date: 'span'
+    include: [选课, 退课, 补选, 重修, 缓考, 补考, 考试, 四六级, 成绩, 学籍, 毕业, 学位, 推免, 保研, 奖学金, 助学金, 报名, 公示, 名单, 转专业, 竞赛, 大创, 培养方案]
+    exclude: [招聘, 招标, 采购, 中标, 成交, 校友, 捐赠]
+
+  - id: marx-tzgg
+    name: 马克思主义学院·通知公告
+    url: https://marx.bjut.edu.cn/
+    adapter: html-list
+    collectOnly: true
+    selectors:
+      item: '.Newslist2 li'
+      title: 'a'
+      link: 'a@href'
+      date: 'span.gray'
+    include: [选课, 退课, 补选, 重修, 缓考, 补考, 考试, 四六级, 成绩, 学籍, 毕业, 学位, 推免, 保研, 奖学金, 助学金, 报名, 公示, 名单, 转专业, 竞赛, 大创, 培养方案]
+    exclude: [招聘, 招标, 采购, 中标, 成交, 校友, 捐赠]
+
+  - id: cie-tzgg
+    name: 创新创业学院·通知公告
+    url: https://cie.bjut.edu.cn/tzgg.htm
+    adapter: html-list
+    collectOnly: true
+    selectors:
+      item: '.Newslist li'
+      title: 'a'
+      link: 'a@href'
+      date: 'span'
+    include: [选课, 退课, 补选, 重修, 缓考, 补考, 考试, 四六级, 成绩, 学籍, 毕业, 学位, 推免, 保研, 奖学金, 助学金, 报名, 公示, 名单, 转专业, 竞赛, 大创, 培养方案]
+    exclude: [招聘, 招标, 采购, 中标, 成交, 校友, 捐赠]
+
+  - id: jjyglxy-tzgg
+    name: 经济与管理学院·通知公告
+    url: https://jjyglxy.bjut.edu.cn/tzgg.htm
+    adapter: html-list
+    collectOnly: true
+    selectors:
+      item: '.list li.clearfix'
+      title: 'a'
+      link: 'a@href'
+      date: 'a div.date'
+    include: [选课, 退课, 补选, 重修, 缓考, 补考, 考试, 四六级, 成绩, 学籍, 毕业, 学位, 推免, 保研, 奖学金, 助学金, 报名, 公示, 名单, 转专业, 竞赛, 大创, 培养方案]
+    exclude: [招聘, 招标, 采购, 中标, 成交, 校友, 捐赠]
+
+  - id: cs-tzgg
+    name: 计算机学院·通知公告
+    url: https://cs.bjut.edu.cn
+    adapter: html-list
+    collectOnly: true
+    selectors:
+      item: '.fl li'
+      title: 'a@title'
+      link: 'a@href'
+      date: 'span'
+    include: [选课, 退课, 补选, 重修, 缓考, 补考, 考试, 四六级, 成绩, 学籍, 毕业, 学位, 推免, 保研, 奖学金, 助学金, 报名, 公示, 名单, 转专业, 竞赛, 大创, 培养方案]
+    exclude: [招聘, 招标, 采购, 中标, 成交, 校友, 捐赠]
+
+  - id: jxny-tzgg
+    name: 机械工程学院·通知公告
+    url: https://jxny.bjut.edu.cn/index/tzgg.htm
+    adapter: html-list
+    collectOnly: true
+    selectors:
+      item: '.list li.clearfix'
+      title: 'a'
+      link: 'a@href'
+      date: 'a div.date'
+    include: [选课, 退课, 补选, 重修, 缓考, 补考, 考试, 四六级, 成绩, 学籍, 毕业, 学位, 推免, 保研, 奖学金, 助学金, 报名, 公示, 名单, 转专业, 竞赛, 大创, 培养方案]
+    exclude: [招聘, 招标, 采购, 中标, 成交, 校友, 捐赠]

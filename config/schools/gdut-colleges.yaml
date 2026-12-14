@@ -1,0 +1,86 @@
+# 广东工业大学学院级通知源（staging，未接入 registry）
+#
+# 2026-12-14 广州节点直抓验证：以下 6 个源复抓合格（外国语学院20条、自动化学院20条、管理学院15条、集成电路学院15条、法学院89条、信息工程学院14条）。
+# 学院源只采集不推送（collectOnly）。
+
+school: gdut
+name: 广东工业大学
+
+sources:
+  - id: wgyxy-tzgg
+    name: 外国语学院·通知公告
+    url: https://wgyxy.gdut.edu.cn/tzgg.htm
+    adapter: html-list
+    collectOnly: true
+    selectors:
+      item: '.text-list li'
+      title: 'a'
+      link: 'a@href'
+      date: 'span'
+    include: [选课, 退课, 补选, 重修, 缓考, 补考, 考试, 四六级, 成绩, 学籍, 毕业, 学位, 推免, 保研, 奖学金, 助学金, 报名, 公示, 名单, 转专业, 竞赛, 大创, 培养方案]
+    exclude: [招聘, 招标, 采购, 中标, 成交, 校友, 捐赠]
+
+  - id: automation-tzgg
+    name: 自动化学院·通知公告
+    url: https://automation.gdut.edu.cn/tzgg.htm
+    adapter: html-list
+    collectOnly: true
+    selectors:
+      item: '.main_list li'
+      title: 'a@title'
+      link: 'a@href'
+      date: 'a span.date'
+    include: [选课, 退课, 补选, 重修, 缓考, 补考, 考试, 四六级, 成绩, 学籍, 毕业, 学位, 推免, 保研, 奖学金, 助学金, 报名, 公示, 名单, 转专业, 竞赛, 大创, 培养方案]
+    exclude: [招聘, 招标, 采购, 中标, 成交, 校友, 捐赠]
+
+  - id: glxy-tzgg
+    name: 管理学院·通知公告
+    url: https://glxy.gdut.edu.cn/kxyj/tzgg.htm
+    adapter: html-list
+    collectOnly: true
+    selectors:
+      item: '.n_list_text li'
+      title: 'a'
+      link: 'a@href'
+      date: 'a i'
+    include: [选课, 退课, 补选, 重修, 缓考, 补考, 考试, 四六级, 成绩, 学籍, 毕业, 学位, 推免, 保研, 奖学金, 助学金, 报名, 公示, 名单, 转专业, 竞赛, 大创, 培养方案]
+    exclude: [招聘, 招标, 采购, 中标, 成交, 校友, 捐赠]
+
+  - id: sme-tzgg
+    name: 集成电路学院·通知公告
+    url: https://sme.gdut.edu.cn/index/tzgg.htm
+    adapter: html-list
+    collectOnly: true
+    selectors:
+      item: '.list li'
+      title: 'a@title'
+      link: 'a@href'
+      date: 'a span'
+    include: [选课, 退课, 补选, 重修, 缓考, 补考, 考试, 四六级, 成绩, 学籍, 毕业, 学位, 推免, 保研, 奖学金, 助学金, 报名, 公示, 名单, 转专业, 竞赛, 大创, 培养方案]
+    exclude: [招聘, 招标, 采购, 中标, 成交, 校友, 捐赠]
+
+  - id: law-tzgg
+    name: 法学院·通知公告
+    url: https://law.gdut.edu.cn/
+    adapter: html-list
+    collectOnly: true
+    selectors:
+      item: '.linkcontent li'
+      title: 'a'
+      link: 'a@href'
+      date: 'a span'
+    include: [选课, 退课, 补选, 重修, 缓考, 补考, 考试, 四六级, 成绩, 学籍, 毕业, 学位, 推免, 保研, 奖学金, 助学金, 报名, 公示, 名单, 转专业, 竞赛, 大创, 培养方案]
+    exclude: [招聘, 招标, 采购, 中标, 成交, 校友, 捐赠]
+
+  - id: xxgcxy-tzgg
+    name: 信息工程学院·通知公告
+    url: https://xxgcxy.gdut.edu.cn
+    adapter: html-list
+    collectOnly: true
+    selectors:
+      item: '.newlist li.fix'
+      title: 'a@title'
+      link: 'a@href'
+      date: 'span.date1'
+    include: [选课, 退课, 补选, 重修, 缓考, 补考, 考试, 四六级, 成绩, 学籍, 毕业, 学位, 推免, 保研, 奖学金, 助学金, 报名, 公示, 名单, 转专业, 竞赛, 大创, 培养方案]
+    exclude: [招聘, 招标, 采购, 中标, 成交, 校友, 捐赠]

@@ -1,0 +1,73 @@
+# 南京邮电大学学院级通知源（staging，未接入 registry）
+#
+# 2026-12-14 广州节点直抓验证：以下 6 个源复抓合格（自动化学院38条、物联网学院37条、理学院56条、管理学院14条、经济学院10条、波特兰学院6条）。
+# 学院源只采集不推送（collectOnly）。
+
+school: njupt
+name: 南京邮电大学
+
+sources:
+  - id: coa-tzgg
+    name: 自动化学院·通知公告
+    url: http://coa.njupt.edu.cn/tzgg/index.psp
+    adapter: html-list
+    collectOnly: true
+    selectors:
+      item: '.wp_article_list li.list_item'
+      title: 'a@title'
+      link: 'a@href'
+      date: 'div.fields'
+    include: [选课, 退课, 补选, 重修, 缓考, 补考, 考试, 四六级, 成绩, 学籍, 毕业, 学位, 推免, 保研, 奖学金, 助学金, 报名, 公示, 名单, 转专业, 竞赛, 大创, 培养方案]
+    exclude: [招聘, 招标, 采购, 中标, 成交, 校友, 捐赠]
+
+  - id: ciot-tzgg
+    name: 物联网学院·通知公告
+    url: http://ciot.njupt.edu.cn/tzgg/index.psp
+    adapter: html-list
+    collectOnly: true
+    selectors:
+      item: '.wp_article_list li.list_item'
+      title: 'a@title'
+      link: 'a@href'
+      date: 'div.fields'
+    include: [选课, 退课, 补选, 重修, 缓考, 补考, 考试, 四六级, 成绩, 学籍, 毕业, 学位, 推免, 保研, 奖学金, 助学金, 报名, 公示, 名单, 转专业, 竞赛, 大创, 培养方案]
+    exclude: [招聘, 招标, 采购, 中标, 成交, 校友, 捐赠]
+
+  - id: bc-tzgg
+    name: 管理学院·通知公告
+    url: http://bc.njupt.edu.cn/tzgg/list.htm
+    adapter: html-list
+    collectOnly: true
+    selectors:
+      item: '.news_list li.news'
+      title: 'a@title'
+      link: 'a@href'
+      date: 'span.news_meta'
+    include: [选课, 退课, 补选, 重修, 缓考, 补考, 考试, 四六级, 成绩, 学籍, 毕业, 学位, 推免, 保研, 奖学金, 助学金, 报名, 公示, 名单, 转专业, 竞赛, 大创, 培养方案]
+    exclude: [招聘, 招标, 采购, 中标, 成交, 校友, 捐赠]
+
+  - id: jjxy-tzgg
+    name: 经济学院·通知公告
+    url: http://jjxy.njupt.edu.cn/tzgg/index.psp
+    adapter: html-list
+    collectOnly: true
+    selectors:
+      item: '.achievement-list li.achievement-news'
+      title: 'a@title'
+      link: 'a@href'
+      date: 'a span.achievement-time'
+    include: [选课, 退课, 补选, 重修, 缓考, 补考, 考试, 四六级, 成绩, 学籍, 毕业, 学位, 推免, 保研, 奖学金, 助学金, 报名, 公示, 名单, 转专业, 竞赛, 大创, 培养方案]
+    exclude: [招聘, 招标, 采购, 中标, 成交, 校友, 捐赠]
+
+  - id: psu-tzgg
+    name: 波特兰学院·通知公告
+    url: http://psu.njupt.edu.cn/tzgg/index.psp
+    adapter: html-list
+    collectOnly: true
+    selectors:
+      item: '.getNews li.aos-init'
+      title: 'a'
+      link: 'a@href'
+      date: 'a p.date'
+    include: [选课, 退课, 补选, 重修, 缓考, 补考, 考试, 四六级, 成绩, 学籍, 毕业, 学位, 推免, 保研, 奖学金, 助学金, 报名, 公示, 名单, 转专业, 竞赛, 大创, 培养方案]
+    exclude: [招聘, 招标, 采购, 中标, 成交, 校友, 捐赠]

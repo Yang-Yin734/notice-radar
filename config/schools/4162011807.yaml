@@ -1,0 +1,18 @@
+# 兰州工业学院（4162011807）—— 2026-12-14 校级扩容 r3 staging，广州节点 doctor 验证见 manifest。
+# 状态：只采集不通知（collectOnly: true）。
+# 站点结构：校级·通知公告列表（替代通知栏目），探站 15 条，最新《兰州工业学院报考点（6227）关于2027年全国研究生招生考试统一配发文具的公告》。
+school: "4162011807"
+name: 兰州工业学院
+sources:
+  - id: jwc-tzgg
+    name: 校级·通知公告
+    url: https://www.lzit.edu.cn/xwzx1/tzgg.htm
+    adapter: html-list
+    collectOnly: true
+    selectors:
+      item: '.nymain li'
+      title: 'a@title'
+      link: 'a@href'
+      date: 'span'
+    include: [选课, 退课, 补选, 重修, 缓考, 补考, 考试, 四六级, 成绩, 学籍, 毕业, 学位, 推免, 保研, 奖学金, 助学金, 报名, 公示, 名单, 转专业]
+    exclude: [招聘, 招标, 采购, 中标, 成交, 校友, 捐赠]

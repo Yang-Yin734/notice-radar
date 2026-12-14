@@ -1,0 +1,47 @@
+# 浙江工业大学学院级通知源（staging，未接入 registry）
+#
+# 2026-12-14 广州节点直抓验证：以下 3 个源复抓合格（信息工程学院15条、数学科学学院14条、浙江工业大学埃克塞特联合学院5条）。
+# 学院源只采集不推送（collectOnly）。
+
+school: zjut
+name: 浙江工业大学
+
+sources:
+  - id: ie-tzgg
+    name: 信息工程学院·通知公告
+    url: https://ie.zjut.edu.cn/9799/list.htm
+    adapter: html-list
+    collectOnly: true
+    selectors:
+      item: '.news_list li.news'
+      title: 'a@title'
+      link: 'a@href'
+      date: 'span.news_meta'
+    include: [选课, 退课, 补选, 重修, 缓考, 补考, 考试, 四六级, 成绩, 学籍, 毕业, 学位, 推免, 保研, 奖学金, 助学金, 报名, 公示, 名单, 转专业, 竞赛, 大创, 培养方案]
+    exclude: [招聘, 招标, 采购, 中标, 成交, 校友, 捐赠]
+
+  - id: sxkxxy-tzgg
+    name: 数学科学学院·通知公告
+    url: http://sxkxxy.zjut.edu.cn/8371/list.htm
+    adapter: html-list
+    collectOnly: true
+    selectors:
+      item: '.news_list li.news'
+      title: 'a@title'
+      link: 'a@href'
+      date: 'span.news_meta'
+    include: [选课, 退课, 补选, 重修, 缓考, 补考, 考试, 四六级, 成绩, 学籍, 毕业, 学位, 推免, 保研, 奖学金, 助学金, 报名, 公示, 名单, 转专业, 竞赛, 大创, 培养方案]
+    exclude: [招聘, 招标, 采购, 中标, 成交, 校友, 捐赠]
+
+  - id: zute-tzgg
+    name: 浙江工业大学埃克塞特联合学院·通知公告
+    url: https://zute.zjut.edu.cn/
+    adapter: html-list
+    collectOnly: true
+    selectors:
+      item: 'div.contentbox'
+      title: 'a'
+      link: 'a@href'
+      date: 'a div'
+    include: [选课, 退课, 补选, 重修, 缓考, 补考, 考试, 四六级, 成绩, 学籍, 毕业, 学位, 推免, 保研, 奖学金, 助学金, 报名, 公示, 名单, 转专业, 竞赛, 大创, 培养方案]
+    exclude: [招聘, 招标, 采购, 中标, 成交, 校友, 捐赠]

@@ -1,0 +1,85 @@
+# 青海大学学院级通知源（staging，未接入 registry）
+#
+# 2026-12-14 广州节点直抓验证：以下 6 个源复抓合格（农牧学院20条、财经学院20条、藏医学院14条、数理学院10条、外国语学院10条、林草学院7条）。
+# 学院源只采集不推送（collectOnly）。
+
+school: qhu
+name: 青海大学
+
+sources:
+  - id: nmxy1-tzgg
+    name: 农牧学院·通知公告
+    url: https://nmxy1.qhu.edu.cn/tzgg/index.htm
+    adapter: html-list
+    collectOnly: true
+    selectors:
+      item: '.block-list64 li'
+      title: 'a'
+      link: 'a@href'
+      date: 'a span.gp-f14'
+    include: [选课, 退课, 补选, 重修, 缓考, 补考, 考试, 四六级, 成绩, 学籍, 毕业, 学位, 推免, 保研, 奖学金, 助学金, 报名, 公示, 名单, 转专业, 竞赛, 大创, 培养方案]
+    exclude: [招聘, 招标, 采购, 中标, 成交, 校友, 捐赠]
+
+  - id: cjxy-tzgg
+    name: 财经学院·通知公告
+    url: https://cjxy.qhu.edu.cn/tzgg/index.htm
+    adapter: html-list
+    collectOnly: true
+    selectors:
+      item: '.list_ct011 li.on'
+      title: 'a'
+      link: 'a@href'
+    include: [选课, 退课, 补选, 重修, 缓考, 补考, 考试, 四六级, 成绩, 学籍, 毕业, 学位, 推免, 保研, 奖学金, 助学金, 报名, 公示, 名单, 转专业, 竞赛, 大创, 培养方案]
+    exclude: [招聘, 招标, 采购, 中标, 成交, 校友, 捐赠]
+
+  - id: zyxy-tzgg
+    name: 藏医学院·通知公告
+    url: https://zyxy.qhu.edu.cn/kxyj/tzgg_kxyj/index.htm
+    adapter: html-list
+    collectOnly: true
+    selectors:
+      item: '.articleList2 li'
+      title: 'a'
+      link: 'a@href'
+      date: 'span'
+    include: [选课, 退课, 补选, 重修, 缓考, 补考, 考试, 四六级, 成绩, 学籍, 毕业, 学位, 推免, 保研, 奖学金, 助学金, 报名, 公示, 名单, 转专业, 竞赛, 大创, 培养方案]
+    exclude: [招聘, 招标, 采购, 中标, 成交, 校友, 捐赠]
+
+  - id: slxy-tzgg
+    name: 数理学院·通知公告
+    url: https://slxy.qhu.edu.cn/tzgg/index.htm
+    adapter: html-list
+    collectOnly: true
+    selectors:
+      item: '.block-list54 li.gpTextArea'
+      title: 'a'
+      link: 'a@href'
+      date: 'span.gpArticleDate'
+    include: [选课, 退课, 补选, 重修, 缓考, 补考, 考试, 四六级, 成绩, 学籍, 毕业, 学位, 推免, 保研, 奖学金, 助学金, 报名, 公示, 名单, 转专业, 竞赛, 大创, 培养方案]
+    exclude: [招聘, 招标, 采购, 中标, 成交, 校友, 捐赠]
+
+  - id: wgyxy-tzgg
+    name: 外国语学院·通知公告
+    url: https://wgyxy.qhu.edu.cn/index/tzgg.htm
+    adapter: html-list
+    collectOnly: true
+    selectors:
+      item: '.list li'
+      title: 'a@title'
+      link: 'a@href'
+      date: 'i'
+    include: [选课, 退课, 补选, 重修, 缓考, 补考, 考试, 四六级, 成绩, 学籍, 毕业, 学位, 推免, 保研, 奖学金, 助学金, 报名, 公示, 名单, 转专业, 竞赛, 大创, 培养方案]
+    exclude: [招聘, 招标, 采购, 中标, 成交, 校友, 捐赠]
+
+  - id: lcxy-tzgg
+    name: 林草学院·通知公告
+    url: https://lcxy.qhu.edu.cn/tzgg/index.htm
+    adapter: html-list
+    collectOnly: true
+    selectors:
+      item: '.block-list li'
+      title: 'a'
+      link: 'a@href'
+      date: 'a span.gpArticleDate'
+    include: [选课, 退课, 补选, 重修, 缓考, 补考, 考试, 四六级, 成绩, 学籍, 毕业, 学位, 推免, 保研, 奖学金, 助学金, 报名, 公示, 名单, 转专业, 竞赛, 大创, 培养方案]
+    exclude: [招聘, 招标, 采购, 中标, 成交, 校友, 捐赠]

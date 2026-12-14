@@ -1,0 +1,85 @@
+# 西南财经大学学院级通知源（staging，未接入 registry）
+#
+# 2026-12-14 广州节点直抓验证：以下 6 个源复抓合格（体育学院32条、会计学院18条、国际商学院30条、经济学院15条、数学学院10条、西部商学院12条）。
+# 学院源只采集不推送（collectOnly）。
+
+school: swufe
+name: 西南财经大学
+
+sources:
+  - id: tyxy-tzgg
+    name: 体育学院·通知公告
+    url: https://tyxy.swufe.edu.cn/tzgg.htm
+    adapter: html-list
+    collectOnly: true
+    selectors:
+      item: 'tr'
+      title: 'a@title'
+      link: 'a@href'
+      date: 'td'
+    include: [选课, 退课, 补选, 重修, 缓考, 补考, 考试, 四六级, 成绩, 学籍, 毕业, 学位, 推免, 保研, 奖学金, 助学金, 报名, 公示, 名单, 转专业, 竞赛, 大创, 培养方案]
+    exclude: [招聘, 招标, 采购, 中标, 成交, 校友, 捐赠]
+
+  - id: kj-tzgg
+    name: 会计学院·通知公告
+    url: https://kj.swufe.edu.cn/index/tzgg.htm
+    adapter: html-list
+    collectOnly: true
+    selectors:
+      item: '.list li'
+      title: 'a'
+      link: 'a@href'
+      date: 'a span'
+    include: [选课, 退课, 补选, 重修, 缓考, 补考, 考试, 四六级, 成绩, 学籍, 毕业, 学位, 推免, 保研, 奖学金, 助学金, 报名, 公示, 名单, 转专业, 竞赛, 大创, 培养方案]
+    exclude: [招聘, 招标, 采购, 中标, 成交, 校友, 捐赠]
+
+  - id: sib-tzgg
+    name: 国际商学院·通知公告
+    url: https://sib.swufe.edu.cn/
+    adapter: html-list
+    collectOnly: true
+    selectors:
+      item: '.modelList li'
+      title: 'a'
+      link: 'a@href'
+      date: 'span'
+    include: [选课, 退课, 补选, 重修, 缓考, 补考, 考试, 四六级, 成绩, 学籍, 毕业, 学位, 推免, 保研, 奖学金, 助学金, 报名, 公示, 名单, 转专业, 竞赛, 大创, 培养方案]
+    exclude: [招聘, 招标, 采购, 中标, 成交, 校友, 捐赠]
+
+  - id: econ-tzgg
+    name: 经济学院·通知公告
+    url: https://econ.swufe.edu.cn/xwzx/tzgg.htm
+    adapter: html-list
+    collectOnly: true
+    selectors:
+      item: '#noticelist li'
+      title: 'a@title'
+      link: 'a@href'
+    include: [选课, 退课, 补选, 重修, 缓考, 补考, 考试, 四六级, 成绩, 学籍, 毕业, 学位, 推免, 保研, 奖学金, 助学金, 报名, 公示, 名单, 转专业, 竞赛, 大创, 培养方案]
+    exclude: [招聘, 招标, 采购, 中标, 成交, 校友, 捐赠]
+
+  - id: math-tzgg
+    name: 数学学院·通知公告
+    url: https://math.swufe.edu.cn/xyxw/tzgs.htm
+    adapter: html-list
+    collectOnly: true
+    selectors:
+      item: '.imageText20 li.clearfix'
+      title: 'a'
+      link: 'a@href'
+      date: 'a p.time'
+    include: [选课, 退课, 补选, 重修, 缓考, 补考, 考试, 四六级, 成绩, 学籍, 毕业, 学位, 推免, 保研, 奖学金, 助学金, 报名, 公示, 名单, 转专业, 竞赛, 大创, 培养方案]
+    exclude: [招聘, 招标, 采购, 中标, 成交, 校友, 捐赠]
+
+  - id: wbs-tzgg
+    name: 西部商学院·通知公告
+    url: https://wbs.swufe.edu.cn/xwzx/tztg.htm
+    adapter: html-list
+    collectOnly: true
+    selectors:
+      item: '.ny-news-list li.col-md-6'
+      title: 'a@title'
+      link: 'a@href'
+      date: 'div.news-time'
+    include: [选课, 退课, 补选, 重修, 缓考, 补考, 考试, 四六级, 成绩, 学籍, 毕业, 学位, 推免, 保研, 奖学金, 助学金, 报名, 公示, 名单, 转专业, 竞赛, 大创, 培养方案]
+    exclude: [招聘, 招标, 采购, 中标, 成交, 校友, 捐赠]

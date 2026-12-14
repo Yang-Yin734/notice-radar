@@ -1,0 +1,47 @@
+# 北京林业大学学院级通知源（staging，未接入 registry）
+#
+# 2026-12-14 广州节点直抓验证：以下 3 个源复抓合格（北京林业大学环境科学与工程学院20条、生物科学与技术学院20条、材料科学与技术学院50条）。
+# 学院源只采集不推送（collectOnly）。
+
+school: bjfu
+name: 北京林业大学
+
+sources:
+  - id: hjxy-tzgg
+    name: 北京林业大学环境科学与工程学院·通知公告
+    url: https://hjxy.bjfu.edu.cn/tzgg2/index.htm
+    adapter: html-list
+    collectOnly: true
+    selectors:
+      item: '.block-list57 li'
+      title: 'a'
+      link: 'a@href'
+      date: 'a span.gpArticleDate'
+    include: [选课, 退课, 补选, 重修, 缓考, 补考, 考试, 四六级, 成绩, 学籍, 毕业, 学位, 推免, 保研, 奖学金, 助学金, 报名, 公示, 名单, 转专业, 竞赛, 大创, 培养方案]
+    exclude: [招聘, 招标, 采购, 中标, 成交, 校友, 捐赠]
+
+  - id: biology-tzgg
+    name: 生物科学与技术学院·通知公告
+    url: https://biology.bjfu.edu.cn/tzgg/index.htm
+    adapter: html-list
+    collectOnly: true
+    selectors:
+      item: '.view_list li'
+      title: 'a'
+      link: 'a@href'
+      date: 'p'
+    include: [选课, 退课, 补选, 重修, 缓考, 补考, 考试, 四六级, 成绩, 学籍, 毕业, 学位, 推免, 保研, 奖学金, 助学金, 报名, 公示, 名单, 转专业, 竞赛, 大创, 培养方案]
+    exclude: [招聘, 招标, 采购, 中标, 成交, 校友, 捐赠]
+
+  - id: clxy-tzgg
+    name: 材料科学与技术学院·通知公告
+    url: https://clxy.bjfu.edu.cn/
+    adapter: html-list
+    collectOnly: true
+    selectors:
+      item: '.clearfix li'
+      title: 'a@title'
+      link: 'a@href'
+      date: 'a span.fr'
+    include: [选课, 退课, 补选, 重修, 缓考, 补考, 考试, 四六级, 成绩, 学籍, 毕业, 学位, 推免, 保研, 奖学金, 助学金, 报名, 公示, 名单, 转专业, 竞赛, 大创, 培养方案]
+    exclude: [招聘, 招标, 采购, 中标, 成交, 校友, 捐赠]

@@ -1,0 +1,86 @@
+# 杭州电子科技大学学院级通知源（staging，未接入 registry）
+#
+# 2026-12-14 广州节点直抓验证：以下 6 个源复抓合格（会计学院14条、管理学院14条、经济学院14条、卓越学院14条、外国语学院14条、机械工程学院14条）。
+# 学院源只采集不推送（collectOnly）。
+
+school: hdu
+name: 杭州电子科技大学
+
+sources:
+  - id: acc-tzgg
+    name: 会计学院·通知公告
+    url: https://acc.hdu.edu.cn/12448/list.htm
+    adapter: html-list
+    collectOnly: true
+    selectors:
+      item: 'div.jzlb'
+      title: 'a'
+      link: 'a@href'
+      date: 'div.fbsj4'
+    include: [选课, 退课, 补选, 重修, 缓考, 补考, 考试, 四六级, 成绩, 学籍, 毕业, 学位, 推免, 保研, 奖学金, 助学金, 报名, 公示, 名单, 转专业, 竞赛, 大创, 培养方案]
+    exclude: [招聘, 招标, 采购, 中标, 成交, 校友, 捐赠]
+
+  - id: mgmt-tzgg
+    name: 管理学院·通知公告
+    url: https://mgmt.hdu.edu.cn/12261/list.htm
+    adapter: html-list
+    collectOnly: true
+    selectors:
+      item: 'div.jzlb'
+      title: 'a'
+      link: 'a@href'
+      date: 'div.fbsj4'
+    include: [选课, 退课, 补选, 重修, 缓考, 补考, 考试, 四六级, 成绩, 学籍, 毕业, 学位, 推免, 保研, 奖学金, 助学金, 报名, 公示, 名单, 转专业, 竞赛, 大创, 培养方案]
+    exclude: [招聘, 招标, 采购, 中标, 成交, 校友, 捐赠]
+
+  - id: eco-tzgg
+    name: 经济学院·通知公告
+    url: https://eco.hdu.edu.cn/12427/list.htm
+    adapter: html-list
+    collectOnly: true
+    selectors:
+      item: 'div.jzlb'
+      title: 'a'
+      link: 'a@href'
+      date: 'div.fbsj4'
+    include: [选课, 退课, 补选, 重修, 缓考, 补考, 考试, 四六级, 成绩, 学籍, 毕业, 学位, 推免, 保研, 奖学金, 助学金, 报名, 公示, 名单, 转专业, 竞赛, 大创, 培养方案]
+    exclude: [招聘, 招标, 采购, 中标, 成交, 校友, 捐赠]
+
+  - id: honor-tzgg
+    name: 卓越学院·通知公告
+    url: https://honor.hdu.edu.cn/12326/list.htm
+    adapter: html-list
+    collectOnly: true
+    selectors:
+      item: 'div.jzlb'
+      title: 'a'
+      link: 'a@href'
+      date: 'div.fbsj4'
+    include: [选课, 退课, 补选, 重修, 缓考, 补考, 考试, 四六级, 成绩, 学籍, 毕业, 学位, 推免, 保研, 奖学金, 助学金, 报名, 公示, 名单, 转专业, 竞赛, 大创, 培养方案]
+    exclude: [招聘, 招标, 采购, 中标, 成交, 校友, 捐赠]
+
+  - id: forstu-tzgg
+    name: 外国语学院·通知公告
+    url: https://forstu.hdu.edu.cn/12757/list.htm
+    adapter: html-list
+    collectOnly: true
+    selectors:
+      item: 'div.jzlb'
+      title: 'a'
+      link: 'a@href'
+      date: 'div.fbsj4'
+    include: [选课, 退课, 补选, 重修, 缓考, 补考, 考试, 四六级, 成绩, 学籍, 毕业, 学位, 推免, 保研, 奖学金, 助学金, 报名, 公示, 名单, 转专业, 竞赛, 大创, 培养方案]
+    exclude: [招聘, 招标, 采购, 中标, 成交, 校友, 捐赠]
+
+  - id: me-tzgg
+    name: 机械工程学院·通知公告
+    url: https://me.hdu.edu.cn/12685/list.htm
+    adapter: html-list
+    collectOnly: true
+    selectors:
+      item: 'div.jzlb'
+      title: 'a'
+      link: 'a@href'
+      date: 'div.fbsj4'
+    include: [选课, 退课, 补选, 重修, 缓考, 补考, 考试, 四六级, 成绩, 学籍, 毕业, 学位, 推免, 保研, 奖学金, 助学金, 报名, 公示, 名单, 转专业, 竞赛, 大创, 培养方案]
+    exclude: [招聘, 招标, 采购, 中标, 成交, 校友, 捐赠]

@@ -1,0 +1,86 @@
+# 武汉理工大学学院级通知源（staging，未接入 registry）
+#
+# 2026-12-14 广州节点直抓验证：以下 6 个源复抓合格（武汉理工大学外国语学院20条、武汉理工大学管理学院24条、武汉理工大学安全科学与应急管理学院15条、武汉理工大学经济学院30条、武汉理工大学人工智能学院10条、武汉理工大学数学与统计学院10条）。
+# 学院源只采集不推送（collectOnly）。
+
+school: wut
+name: 武汉理工大学
+
+sources:
+  - id: sfl-tzgg
+    name: 武汉理工大学外国语学院·通知公告
+    url: http://sfl.whut.edu.cn/tzgg/
+    adapter: html-list
+    collectOnly: true
+    selectors:
+      item: '.list-t li'
+      title: 'a@title'
+      link: 'a@href'
+      date: 'span.date'
+    include: [选课, 退课, 补选, 重修, 缓考, 补考, 考试, 四六级, 成绩, 学籍, 毕业, 学位, 推免, 保研, 奖学金, 助学金, 报名, 公示, 名单, 转专业, 竞赛, 大创, 培养方案]
+    exclude: [招聘, 招标, 采购, 中标, 成交, 校友, 捐赠]
+
+  - id: som-tzgg
+    name: 武汉理工大学管理学院·通知公告
+    url: http://som.whut.edu.cn/rsgz/tzgg/
+    adapter: html-list
+    collectOnly: true
+    selectors:
+      item: '.list_content li'
+      title: 'a'
+      link: 'a@href'
+      date: 'span'
+    include: [选课, 退课, 补选, 重修, 缓考, 补考, 考试, 四六级, 成绩, 学籍, 毕业, 学位, 推免, 保研, 奖学金, 助学金, 报名, 公示, 名单, 转专业, 竞赛, 大创, 培养方案]
+    exclude: [招聘, 招标, 采购, 中标, 成交, 校友, 捐赠]
+
+  - id: sem-tzgg
+    name: 武汉理工大学安全科学与应急管理学院·通知公告
+    url: http://sem.whut.edu.cn/rsrc/tzgg/
+    adapter: html-list
+    collectOnly: true
+    selectors:
+      item: '.am-list li'
+      title: 'a'
+      link: 'a@href'
+      date: 'a i'
+    include: [选课, 退课, 补选, 重修, 缓考, 补考, 考试, 四六级, 成绩, 学籍, 毕业, 学位, 推免, 保研, 奖学金, 助学金, 报名, 公示, 名单, 转专业, 竞赛, 大创, 培养方案]
+    exclude: [招聘, 招标, 采购, 中标, 成交, 校友, 捐赠]
+
+  - id: econ-tzgg
+    name: 武汉理工大学经济学院·通知公告
+    url: http://econ.whut.edu.cn/
+    adapter: html-list
+    collectOnly: true
+    selectors:
+      item: '.tit_list li'
+      title: 'a@title'
+      link: 'a@href'
+      date: 'span'
+    include: [选课, 退课, 补选, 重修, 缓考, 补考, 考试, 四六级, 成绩, 学籍, 毕业, 学位, 推免, 保研, 奖学金, 助学金, 报名, 公示, 名单, 转专业, 竞赛, 大创, 培养方案]
+    exclude: [招聘, 招标, 采购, 中标, 成交, 校友, 捐赠]
+
+  - id: ai-tzgg
+    name: 武汉理工大学人工智能学院·通知公告
+    url: https://ai.whut.edu.cn/bksjy/tzgg/
+    adapter: html-list
+    collectOnly: true
+    selectors:
+      item: '.list1 li'
+      title: 'a'
+      link: 'a@href'
+      date: 'a p'
+    include: [选课, 退课, 补选, 重修, 缓考, 补考, 考试, 四六级, 成绩, 学籍, 毕业, 学位, 推免, 保研, 奖学金, 助学金, 报名, 公示, 名单, 转专业, 竞赛, 大创, 培养方案]
+    exclude: [招聘, 招标, 采购, 中标, 成交, 校友, 捐赠]
+
+  - id: maths-tzgg
+    name: 武汉理工大学数学与统计学院·通知公告
+    url: http://maths.whut.edu.cn/bkjy/tzgg/
+    adapter: html-list
+    collectOnly: true
+    selectors:
+      item: '.dqgz_list li'
+      title: 'a@title'
+      link: 'a@href'
+      date: 'div.date'
+    include: [选课, 退课, 补选, 重修, 缓考, 补考, 考试, 四六级, 成绩, 学籍, 毕业, 学位, 推免, 保研, 奖学金, 助学金, 报名, 公示, 名单, 转专业, 竞赛, 大创, 培养方案]
+    exclude: [招聘, 招标, 采购, 中标, 成交, 校友, 捐赠]
