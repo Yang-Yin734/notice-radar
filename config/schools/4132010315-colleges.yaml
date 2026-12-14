@@ -1,0 +1,86 @@
+# 南京中医药大学学院级通知源（staging，未接入 registry）
+#
+# 2026-12-14 广州节点直抓探站：以下 6 个源待 doctor 复核（护理学院29条/score105、医学院29条/score101、药学院12条/score77、卫生经济管理学院14条/score64、第一临床医学院14条/score64、中医学院14条/score57）。
+# 学院源只采集不推送（collectOnly）。
+
+school: "4132010315"
+name: 南京中医药大学
+
+sources:
+  - id: nursing-tzgg
+    name: 护理学院·通知公告
+    url: https://huli.njucm.edu.cn/6281/list.htm
+    adapter: html-list
+    collectOnly: true
+    selectors:
+      item: 'table tr'
+      title: 'a@title'
+      link: 'a@href'
+      date: 'td:last-child'
+    include: [选课, 退课, 补选, 重修, 缓考, 补考, 考试, 四六级, 成绩, 学籍, 毕业, 学位, 推免, 保研, 奖学金, 助学金, 报名, 公示, 名单, 转专业, 竞赛, 大创, 培养方案]
+    exclude: [招聘, 招标, 采购, 中标, 成交, 校友, 捐赠]
+
+  - id: med-tzgg
+    name: 医学院·通知公告
+    url: https://smls.njucm.edu.cn/5282/list.htm
+    adapter: html-list
+    collectOnly: true
+    selectors:
+      item: 'table tr'
+      title: 'a@title'
+      link: 'a@href'
+      date: 'td:last-child'
+    include: [选课, 退课, 补选, 重修, 缓考, 补考, 考试, 四六级, 成绩, 学籍, 毕业, 学位, 推免, 保研, 奖学金, 助学金, 报名, 公示, 名单, 转专业, 竞赛, 大创, 培养方案]
+    exclude: [招聘, 招标, 采购, 中标, 成交, 校友, 捐赠]
+
+  - id: pharm-tzgg
+    name: 药学院·通知公告
+    url: https://yxy.njucm.edu.cn/3027/list.htm
+    adapter: html-list
+    collectOnly: true
+    selectors:
+      item: 'ul.news_list li'
+      title: 'a@title'
+      link: 'a@href'
+      dateFromLink: '/(\d{4})/(\d{2})(\d{2})/'
+    include: [选课, 退课, 补选, 重修, 缓考, 补考, 考试, 四六级, 成绩, 学籍, 毕业, 学位, 推免, 保研, 奖学金, 助学金, 报名, 公示, 名单, 转专业, 竞赛, 大创, 培养方案]
+    exclude: [招聘, 招标, 采购, 中标, 成交, 校友, 捐赠]
+
+  - id: econ-tzgg
+    name: 卫生经济管理学院·通知公告
+    url: https://jmzx.njucm.edu.cn/7300/list.htm
+    adapter: html-list
+    collectOnly: true
+    selectors:
+      item: 'ul.news_list li'
+      title: 'a@title'
+      link: 'a@href'
+      dateFromLink: '/(\d{4})/(\d{2})(\d{2})/'
+    include: [选课, 退课, 补选, 重修, 缓考, 补考, 考试, 四六级, 成绩, 学籍, 毕业, 学位, 推免, 保研, 奖学金, 助学金, 报名, 公示, 名单, 转专业, 竞赛, 大创, 培养方案]
+    exclude: [招聘, 招标, 采购, 中标, 成交, 校友, 捐赠]
+
+  - id: ylc-tzgg
+    name: 第一临床医学院·通知公告
+    url: https://ylc.njucm.edu.cn/6972/list.htm
+    adapter: html-list
+    collectOnly: true
+    selectors:
+      item: 'ul.news_list li'
+      title: 'a@title'
+      link: 'a@href'
+      dateFromLink: '/(\d{4})/(\d{2})(\d{2})/'
+    include: [选课, 退课, 补选, 重修, 缓考, 补考, 考试, 四六级, 成绩, 学籍, 毕业, 学位, 推免, 保研, 奖学金, 助学金, 报名, 公示, 名单, 转专业, 竞赛, 大创, 培养方案]
+    exclude: [招聘, 招标, 采购, 中标, 成交, 校友, 捐赠]
+
+  - id: jcyxy-tzgg
+    name: 中医学院·通知公告
+    url: https://jcyxy.njucm.edu.cn/tzgg_4605/list.htm
+    adapter: html-list
+    collectOnly: true
+    selectors:
+      item: 'ul.news_list li'
+      title: 'a@title'
+      link: 'a@href'
+      dateFromLink: '/(\d{4})/(\d{2})(\d{2})/'
+    include: [选课, 退课, 补选, 重修, 缓考, 补考, 考试, 四六级, 成绩, 学籍, 毕业, 学位, 推免, 保研, 奖学金, 助学金, 报名, 公示, 名单, 转专业, 竞赛, 大创, 培养方案]
+    exclude: [招聘, 招标, 采购, 中标, 成交, 校友, 捐赠]

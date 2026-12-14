@@ -1,0 +1,60 @@
+# 苏州城市学院学院级通知源（staging，未接入 registry）
+#
+# 2026-12-14 广州节点直抓探站：以下 4 个源待 doctor 复核（艺术与创意设计学院13条/score101、基础教学部14条/score61、数字经济与管理学院10条/score55、光学与电子信息学院16条/score54）。
+# 学院源只采集不推送（collectOnly）。
+
+school: "4132013983"
+name: 苏州城市学院
+
+sources:
+  - id: art-tzgg
+    name: 艺术与创意设计学院·通知公告
+    url: https://art.szcu.edu.cn/2766/list.htm
+    adapter: html-list
+    collectOnly: true
+    selectors:
+      item: 'ul.news_list li'
+      title: 'a@title'
+      link: 'a@href'
+      date: 'span'
+    include: [选课, 退课, 补选, 重修, 缓考, 补考, 考试, 四六级, 成绩, 学籍, 毕业, 学位, 推免, 保研, 奖学金, 助学金, 报名, 公示, 名单, 转专业, 竞赛, 大创, 培养方案]
+    exclude: [招聘, 招标, 采购, 中标, 成交, 校友, 捐赠]
+
+  - id: jcb-tzgg
+    name: 基础教学部·通知公告
+    url: https://jcb.szcu.edu.cn/2911/list.htm
+    adapter: html-list
+    collectOnly: true
+    selectors:
+      item: 'ul.news_list li'
+      title: 'a@title'
+      link: 'a@href'
+      dateFromLink: '/(\d{4})/(\d{2})(\d{2})/'
+    include: [选课, 退课, 补选, 重修, 缓考, 补考, 考试, 四六级, 成绩, 学籍, 毕业, 学位, 推免, 保研, 奖学金, 助学金, 报名, 公示, 名单, 转专业, 竞赛, 大创, 培养方案]
+    exclude: [招聘, 招标, 采购, 中标, 成交, 校友, 捐赠]
+
+  - id: econ-tzgg
+    name: 数字经济与管理学院·通知公告
+    url: https://sdem.szcu.edu.cn/2662/list.htm
+    adapter: html-list
+    collectOnly: true
+    selectors:
+      item: 'ul.news_list li'
+      title: 'a@title'
+      link: 'a@href'
+      dateFromLink: '/(\d{4})/(\d{2})(\d{2})/'
+    include: [选课, 退课, 补选, 重修, 缓考, 补考, 考试, 四六级, 成绩, 学籍, 毕业, 学位, 推免, 保研, 奖学金, 助学金, 报名, 公示, 名单, 转专业, 竞赛, 大创, 培养方案]
+    exclude: [招聘, 招标, 采购, 中标, 成交, 校友, 捐赠]
+
+  - id: ee-tzgg
+    name: 光学与电子信息学院·通知公告
+    url: https://oei.szcu.edu.cn/2419/list.htm
+    adapter: html-list
+    collectOnly: true
+    selectors:
+      item: 'ul.news_list li'
+      title: 'a@title'
+      link: 'a@href'
+      dateFromLink: '/(\d{4})/(\d{2})(\d{2})/'
+    include: [选课, 退课, 补选, 重修, 缓考, 补考, 考试, 四六级, 成绩, 学籍, 毕业, 学位, 推免, 保研, 奖学金, 助学金, 报名, 公示, 名单, 转专业, 竞赛, 大创, 培养方案]
+    exclude: [招聘, 招标, 采购, 中标, 成交, 校友, 捐赠]
