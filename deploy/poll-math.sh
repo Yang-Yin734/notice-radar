@@ -11,7 +11,7 @@ set -uo pipefail
 SELF_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
 APP_DIR="${APP_DIR:-$(dirname "$SELF_DIR")}"
 DATA_DIR="${DATA_DIR:-/var/lib/notice-radar}"
-CONFIGS="${CONFIGS:-${CONFIG:-config/schools/uestc-math.yaml config/schools/uestc-colleges-d.yaml config/schools/uestc-colleges-e.yaml config/schools/uestc-colleges-f.yaml}}"
+CONFIGS="${CONFIGS:-${CONFIG:-config/schools/uestc-math.yaml config/schools/uestc-colleges-d.yaml config/schools/uestc-colleges-e.yaml config/schools/uestc-colleges-f.yaml config/schools/ecnu.yaml config/schools/ecnu-colleges.yaml config/schools/4134010357-colleges.yaml}}"
 RETRIES="${RETRIES:-2}"
 DELAY="${DELAY:-2000}"
 
