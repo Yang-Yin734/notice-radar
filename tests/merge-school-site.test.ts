@@ -128,3 +128,34 @@ test('merge-school-site：无实质变化时保留 generatedAt', () => {
   assert.equal(summary.changed, false);
   assert.equal(data.generatedAt, original.generatedAt);
 });
+
+test('merge-school-site：标识码别名条目并入短 id 归档并改写 school', () => {
+  const emptyBase = {
+    school: 'ahu', name: '安徽大学', province: '安徽省', city: '合肥市',
+    generatedAt: '1970-01-01T00:00:00.000Z', total: 0,
+    bySource: [], units: [], sourceCatalog: [], sourceChecks: {}, items: [],
+  };
+  const incoming = {
+    items: [
+      item({ id: 'cs1', school: '4134010357', sourceId: 'cs-jx-tzgg', sourceName: '计算机科学与技术学院·教学通知', unit: undefined }),
+      item({ id: 'other', school: 'scu', title: '别校通知' }),
+    ],
+  };
+  const { data, summary } = mergeSchoolData(emptyBase, incoming, {}, new Date('2026-12-14T03:00:00.000Z'), { aliases: ['4134010357'] });
+  assert.equal(data.total, 1);
+  assert.deepEqual(summary.addedIds, ['cs1']);
+  assert.equal(data.items[0].school, 'ahu');
+  assert.equal(data.items[0].unit, '计算机科学与技术学院');
+  assert.equal(data.generatedAt, '2026-12-14T03:00:00.000Z');
+});
+
+test('merge-school-site：sourceCatalog 两侧 union，空目录能被后生成的补上', () => {
+  const original = base();
+  original.sourceCatalog = [];
+  const incoming = {
+    items: original.items,
+    sourceCatalog: [{ id: 'news-notice', name: '新闻网·公告', url: 'https://example.edu.cn/', unit: '新闻网' }],
+  };
+  const { data } = mergeSchoolData(original, incoming, original.sourceChecks, new Date('2026-12-11T09:13:00.000Z'));
+  assert.deepEqual(data.sourceCatalog.map((s: any) => s.id), ['news-notice']);
+});

@@ -1,15 +1,23 @@
 #!/usr/bin/env bash
-# 常驻节点 · 把电子科大数据发布到公开站（uestc.json + feeds/uestc.xml + dashboard-data.json 电子科大部分）。
+# 常驻节点 · 把节点抓到的每所学校数据发布到公开站
+# （data/schools/<id>.json + feeds/<id>.xml + dashboard-data.json + 选校目录 index.json）。
 #
 # 为什么单独一个 timer，而不是挂在 poll 后面：
 #   抓取成功与发布成功是两件事。发布失败不能把抓取判红，抓取失败也不该挡住
 #   上一轮已抓到的数据上站。这里每 5 分钟独立跑，靠 flock 互斥、靠语义哈希幂等。
 #
+# 发布哪些学校：以节点 history.json 里实际抓到的学校为准自动发现
+# （电子科大 + poll-math.sh 的浏览器源学校，如华东师大、安徽大学），
+# 以后 poll 配置加了学校不用改这里。抓取配置里写学校标识码的
+# （如安徽大学 4134010357），按 curated.json 映射到公开站短 id（ahu）发布。
+#
 # 安全边界：
 #   - 只用一把仅对 notice-radar-site 可写的部署密钥（与读私有源码仓的密钥分离）；
+#     GitHub 部署密钥是仓库级写权限，没有路径级限制——本脚本只 add 下面列出的
+#     数据文件，version.json/APK 不碰；
 #   - site checkout 放在 DATA_DIR（仓库外），不会污染 /opt/notice-radar 的 git pull；
-#   - 合并走 tools/merge-school-site.mjs：公开归档只增不减，校验不过不推；
-#   - 只提交三个文件：dashboard 只替换电子科大条目、其余学校原样保留（Actions schedule 被限流，全站汇总靠节点保鲜）；version.json/APK 不碰；
+#   - 合并走 tools/merge-school-site.mjs：公开归档只增不减（union），
+#     条数校验不过不推；dashboard/index 只刷本节点学校的条目，其余原样保留；
 #   - 条目变化立刻发；只有 sourceChecks 变新时最多每 10 分钟发一次心跳，
 #     避免 checkedAt 每 5 分钟变一次就产生一个提交。
 #
@@ -69,19 +77,55 @@ sync_site() {
   git -C "$SITE_DIR" reset --hard -q origin/main
 }
 
-merge_once() {
-  local out_json="$1" out_feed="$2" attempt
+# 发现节点抓到的学校，输出 \x1f 分隔：短id / 别名(逗号) / 校名 / 省 / 市 / 节点条数
+# （不用 tab：bash read 会把连续的 IFS 空白折叠，空别名/空城市会让字段错位）
+# 校名/省/市取公开站选校目录（教育部名单），查不到的学校校名为空，调用方决定跳过。
+discover_schools() {
+  node -e '
+    const fs = require("fs");
+    const history = JSON.parse(fs.readFileSync(process.argv[1], "utf8"));
+    const curated = JSON.parse(fs.readFileSync(process.argv[2], "utf8")).schools ?? {};
+    const index = JSON.parse(fs.readFileSync(process.argv[3], "utf8"));
+    const idByCode = new Map(Object.entries(curated).filter(([, c]) => c.code).map(([id, c]) => [c.code, id]));
+    const entryById = new Map((index.schools ?? []).map((s) => [s.id, s]));
+    const groups = new Map();
+    for (const item of history.items ?? []) {
+      if (!item.school) continue;
+      const canonical = idByCode.get(item.school) ?? item.school;
+      const group = groups.get(canonical) ?? { aliases: new Set(), count: 0 };
+      if (item.school !== canonical) group.aliases.add(item.school);
+      group.count += 1;
+      groups.set(canonical, group);
+    }
+    for (const [id, group] of [...groups].sort(([a], [b]) => a.localeCompare(b))) {
+      const entry = entryById.get(id) ?? {};
+      const clean = (v) => String(v ?? "").replace(/[\x1f\n]/g, " ");
+      console.log([id, [...group.aliases].join(","), clean(entry.name), clean(entry.province), clean(entry.city), group.count].join("\x1f"));
+    }
+  ' "$HISTORY_FILE" "$APP_DIR/config/schools/curated.json" "$SITE_DIR/data/schools/index.json"
+}
+
+# 合并一所学校：公开站已有归档做基线；还没有的用校名合成空基线。
+# poll 写 history/runs 不是原子写，偶发读到半截 JSON 时等一下再读；
+# 真数据损坏则三轮后报错退出，绝不拿坏数据覆盖公开站。
+merge_school() {
+  local id="$1" aliases="$2" name="$3" province="$4" city="$5" attempt
+  local base_args=()
+  if [ -f "$SITE_DIR/data/schools/$id.json" ]; then
+    base_args=(--base="$SITE_DIR/data/schools/$id.json")
+  else
+    base_args=(--school-id="$id" --name="$name" --province="$province" --city="$city")
+  fi
   for attempt in 1 2 3; do
     if node "$APP_DIR/tools/merge-school-site.mjs" \
-      --base="$SITE_DIR/data/schools/uestc.json" \
+      "${base_args[@]}" \
+      --aliases="$aliases" \
       --incoming="$HISTORY_FILE" \
       --runs="$RUNS_FILE" \
-      --out-json="$out_json" \
-      --out-feed="$out_feed"; then
+      --out-json="$tmp_dir/$id.json" \
+      --out-feed="$tmp_dir/$id.xml"; then
       return 0
     fi
-    # poll 写 history/runs 不是原子写，偶发读到半截 JSON 时等一下再读；
-    # 真数据损坏则三轮后报错退出，绝不拿坏数据覆盖公开站。
     [ "$attempt" -lt 3 ] && sleep 2
   done
   return 1
@@ -105,19 +149,21 @@ state_field() {
   ' "$STATE_FILE" "$1"
 }
 
+# $1=组合语义哈希 $2=各校 summary 的 JSON 数组
 write_state() {
-  local summary="$1" tmp="$STATE_FILE.tmp-$$"
+  local combined_hash="$1" summaries="$2" tmp="$STATE_FILE.tmp-$$"
   node -e '
     const fs = require("fs");
-    const summary = JSON.parse(process.argv[1]);
-    fs.writeFileSync(process.argv[2], JSON.stringify({
-      semanticHash: summary.semanticHash,
-      itemsHash: summary.itemsHash,
-      checksHash: summary.checksHash,
-      total: summary.total,
+    const summaries = JSON.parse(process.argv[2]);
+    fs.writeFileSync(process.argv[3], JSON.stringify({
+      semanticHash: process.argv[1],
+      schools: Object.fromEntries(summaries.map((s) => [s.school, {
+        total: s.total,
+        semanticHash: s.semanticHash,
+      }])),
       lastPublishedAt: new Date().toISOString(),
     }, null, 2) + "\n");
-  ' "$summary" "$tmp"
+  ' "$combined_hash" "$summaries" "$tmp"
   mv "$tmp" "$STATE_FILE"
 }
 
@@ -126,31 +172,70 @@ trap 'rm -rf "$tmp_dir"' EXIT
 
 for attempt in 1 2 3; do
   sync_site
-  summary=$(merge_once "$tmp_dir/uestc.json" "$tmp_dir/uestc.xml")
+  summaries=()
+  school_files=()
+  publish_paths=()
+  totals_text=""
+  changed_items="false"
+  # 先单独跑发现：history 半截 JSON 时在这里报错退出，而不是静默跳过发布。
+  discover_schools > "$tmp_dir/schools.tsv"
+  while IFS=$'\x1f' read -r id aliases name province city node_count; do
+    [ -n "$id" ] || continue
+    if [ ! -f "$SITE_DIR/data/schools/$id.json" ] && [ -z "$name" ]; then
+      echo "▸ $id 不在公开站选校目录里且站点无归档，跳过发布（节点有 $node_count 条）" >&2
+      continue
+    fi
+    summary=$(merge_school "$id" "$aliases" "$name" "$province" "$city")
+    summaries+=("$summary")
+    school_files+=(--school="$tmp_dir/$id.json")
+    publish_paths+=("data/schools/$id.json" "feeds/$id.xml")
+    total=$(summary_field "$summary" total)
+    totals_text="${totals_text:+$totals_text · }$id $total 条"
+    [ "$(summary_field "$summary" changedItems)" = "true" ] && changed_items="true"
+    if [ "$DRY_RUN" = "1" ]; then
+      echo "▸ dry-run：$id（${name:-$id}）节点 $node_count 条，合并后 $total 条，新增 id：$(summary_field "$summary" addedIds)"
+    fi
+  done < "$tmp_dir/schools.tsv"
+
+  if [ "${#summaries[@]}" -eq 0 ]; then
+    echo "▸ 节点 history 里没有可发布的学校，跳过"
+    exit 0
+  fi
+
   dash_summary=$(node "$APP_DIR/tools/rebuild-dashboard.mjs" \
     --dashboard="$SITE_DIR/dashboard-data.json" \
-    --school="$tmp_dir/uestc.json" \
+    "${school_files[@]}" \
     --out="$tmp_dir/dashboard-data.json")
+  index_summary=$(node "$APP_DIR/tools/patch-school-index.mjs" \
+    --index="$SITE_DIR/data/schools/index.json" \
+    "${school_files[@]}" \
+    --out="$tmp_dir/index.json")
   dash_changed=$(summary_field "$dash_summary" changed)
-  total=$(summary_field "$summary" total)
-  added=$(summary_field "$summary" addedIds)
-  changed_items=$(summary_field "$summary" changedItems)
-  semantic_hash=$(summary_field "$summary" semanticHash)
+  index_changed=$(summary_field "$index_summary" changed)
+  summaries_json=$(printf '%s\n' "${summaries[@]}" | node -e '
+    const lines = require("fs").readFileSync(0, "utf8").trim().split("\n");
+    process.stdout.write(JSON.stringify(lines.map((l) => JSON.parse(l))));
+  ')
+  semantic_hash=$(node -e '
+    const { createHash } = require("crypto");
+    const summaries = JSON.parse(process.argv[1]);
+    const parts = summaries.map((s) => `${s.school}:${s.semanticHash}`).sort();
+    process.stdout.write(createHash("sha256").update(parts.join("\n")).digest("hex"));
+  ' "$summaries_json")
   last_hash=$(state_field semanticHash)
   last_published=$(state_field lastPublishedAt)
 
   if [ "$DRY_RUN" = "1" ]; then
-    echo "▸ dry-run：合并后 $total 条，新增 id：${added:-（无）}"
-    echo "$summary"
+    echo "▸ dry-run：dashboard 变化=$dash_changed，index 变化=$index_changed（$totals_text）"
     exit 0
   fi
 
-  if [ "$semantic_hash" = "$last_hash" ] && [ "$dash_changed" != "true" ] && [ "$FORCE" != "1" ]; then
-    echo "▸ 公开数据无变化（$total 条），跳过发布"
+  if [ "$semantic_hash" = "$last_hash" ] && [ "$dash_changed" != "true" ] && [ "$index_changed" != "true" ] && [ "$FORCE" != "1" ]; then
+    echo "▸ 公开数据无变化（$totals_text），跳过发布"
     exit 0
   fi
 
-  if [ "$changed_items" != "true" ] && [ "$dash_changed" != "true" ] && [ "$FORCE" != "1" ] && [ -n "$last_published" ]; then
+  if [ "$changed_items" != "true" ] && [ "$dash_changed" != "true" ] && [ "$index_changed" != "true" ] && [ "$FORCE" != "1" ] && [ -n "$last_published" ]; then
     age=$(node -e 'const t=Date.parse(process.argv[1]); process.stdout.write(Number.isFinite(t)?String(Math.floor((Date.now()-t)/1000)):"999999")' "$last_published")
     if [ "$age" -lt 600 ]; then
       echo "▸ 只有检查时间变新，距上次发布 ${age}s（<600s），本轮不发心跳"
@@ -158,23 +243,26 @@ for attempt in 1 2 3; do
     fi
   fi
 
-  install -m 0644 "$tmp_dir/uestc.json" "$SITE_DIR/data/schools/uestc.json"
-  install -m 0644 "$tmp_dir/uestc.xml" "$SITE_DIR/feeds/uestc.xml"
+  mkdir -p "$SITE_DIR/data/schools" "$SITE_DIR/feeds"
+  for path in "${publish_paths[@]}"; do
+    install -m 0644 "$tmp_dir/$(basename "$path")" "$SITE_DIR/$path"
+  done
   install -m 0644 "$tmp_dir/dashboard-data.json" "$SITE_DIR/dashboard-data.json"
-  git -C "$SITE_DIR" add -- data/schools/uestc.json feeds/uestc.xml dashboard-data.json
+  install -m 0644 "$tmp_dir/index.json" "$SITE_DIR/data/schools/index.json"
+  git -C "$SITE_DIR" add -- "${publish_paths[@]}" dashboard-data.json data/schools/index.json
   if git -C "$SITE_DIR" diff --cached --quiet; then
-    write_state "$summary"
-    echo "▸ 产物与公开站一致（$total 条），跳过推送"
+    write_state "$semantic_hash" "$summaries_json"
+    echo "▸ 产物与公开站一致（$totals_text），跳过推送"
     exit 0
   fi
 
   git -C "$SITE_DIR" \
     -c user.name='notice-radar-bot' \
     -c user.email='notice-radar-bot@users.noreply.github.com' \
-    commit -q -m "chore(site): 节点发布电子科大数据（$total 条）"
+    commit -q -m "chore(site): 节点发布学校数据（$totals_text）"
   if git -C "$SITE_DIR" push -q origin main; then
-    write_state "$summary"
-    echo "✓ 已发布电子科大数据到公开站（$total 条，新增 id：${added:-（无）}）"
+    write_state "$semantic_hash" "$summaries_json"
+    echo "✓ 已发布到公开站（$totals_text）"
     exit 0
   fi
 

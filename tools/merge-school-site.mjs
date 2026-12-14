@@ -2,8 +2,11 @@
  * 把一所学校的公开归档与另一份归档做只增不减的 union 合并。
  *
  * 两个调用方共用这一份逻辑，避免规则漂移：
- *   1. GitHub Actions 同步整站前：公开站现有 uestc.json + 本轮生成的 uestc.json；
- *   2. 广州节点发布时：公开站现有 uestc.json + 节点 history.json/runs.json。
+ *   1. GitHub Actions 同步整站前：公开站现有 <校>.json + 本轮生成的 <校>.json
+ *      （tools/preserve-site-schools.mjs 对全部学校做，节点先发布的数据不被整站同步盖掉）；
+ *   2. 广州节点发布时：公开站现有 <校>.json + 节点 history.json/runs.json
+ *      （节点抓到的每所学校都发布，不再只发电子科大；公开站还没有的学校用
+ *      --school-id/--name 合成空基线，--aliases 处理标识码与短 id 的对应）。
  *
  * 合并口径：
  *   - 已有条目一条不删；同 id 合并字段；
@@ -146,15 +149,22 @@ function validate(base, merged) {
   if (bySourceTotal !== merged.total || unitsTotal !== merged.total) throw new Error('合并聚合计数不一致，中止');
 }
 
-export function mergeSchoolData(baseInput, incomingInput, incomingChecks = {}, now = new Date()) {
+export function mergeSchoolData(baseInput, incomingInput, incomingChecks = {}, now = new Date(), options = {}) {
   const base = clone(baseInput);
+  // 同一所学校在不同链路可能用不同 id：抓取配置里写学校标识码（如安徽大学
+  // 4134010357），公开站目录用 curated 短 id（ahu）。aliases 是这所学校的其他
+  // id，合并时统一改写成 base.school，避免同一所学校拆成两份归档。
+  const aliases = new Set((options.aliases ?? []).filter((a) => a && a !== base.school));
+  const isThisSchool = (school) => school === base.school || aliases.has(school);
   const incomingItems = Array.isArray(incomingInput?.items) ? incomingInput.items : [];
-  const items = clone(base.items ?? []);
+  const items = clone(base.items ?? []).map((item) =>
+    isThisSchool(item.school) && item.school !== base.school ? { ...item, school: base.school } : item,
+  );
   const addedIds = [];
 
   for (const raw of incomingItems) {
-    if (!raw?.id || raw.school !== base.school) continue;
-    const incoming = { ...clone(raw), unit: raw.unit || unitOf(raw.sourceName) };
+    if (!raw?.id || !isThisSchool(raw.school)) continue;
+    const incoming = { ...clone(raw), school: base.school, unit: raw.unit || unitOf(raw.sourceName) };
     const match = findMatch(items, incoming);
     if (match) {
       Object.assign(match, mergeItem(match, incoming));
@@ -170,16 +180,22 @@ export function mergeSchoolData(baseInput, incomingInput, incomingChecks = {}, n
     String(a.id).localeCompare(String(b.id)),
   );
 
-  const sourceCatalog = clone(base.sourceCatalog ?? incomingInput?.sourceCatalog ?? []);
+  // sourceCatalog 同样只增不减：节点先发布的新校目录可能是空的（base 是合成的），
+  // Actions 后生成的目录要能补进来；反过来节点学院源目录也不能被校级目录盖掉。
+  const catalogById = new Map();
+  for (const entry of [...(base.sourceCatalog ?? []), ...(incomingInput?.sourceCatalog ?? [])]) {
+    if (entry?.id) catalogById.set(entry.id, clone(entry));
+  }
+  const sourceCatalog = [...catalogById.values()];
   const { bySource, units } = aggregates(items, sourceCatalog);
   const checksFromIncoming = { ...(incomingInput?.sourceChecks ?? {}), ...incomingChecks };
   const sourceChecks = mergeChecks(base.sourceChecks ?? {}, checksFromIncoming);
 
   const merged = {
     school: base.school,
-    name: base.name,
-    province: base.province ?? '',
-    city: base.city ?? '',
+    name: base.name || incomingInput?.name || base.school,
+    province: base.province || incomingInput?.province || '',
+    city: base.city || incomingInput?.city || '',
     generatedAt: base.generatedAt,
     total: items.length,
     bySource,
@@ -255,23 +271,47 @@ function parseArgs(argv) {
 
 function main() {
   const args = parseArgs(process.argv.slice(2));
-  for (const required of ['base', 'incoming', 'out-json', 'out-feed']) {
+  for (const required of ['incoming', 'out-json', 'out-feed']) {
     if (!args[required]) throw new Error(`缺少 --${required}=路径`);
   }
-  const base = readJson(args.base);
+  const aliases = (args.aliases ?? '').split(',').map((s) => s.trim()).filter(Boolean);
+  let base;
+  if (args.base && fs.existsSync(args.base)) {
+    base = readJson(args.base);
+  } else if (args['school-id'] && args.name) {
+    // 公开站还没有这所学校（节点先抓到、Actions 还没生成过）：合成一份空归档做
+    // union 基线。条数护栏照常：合并结果为 0 时下面直接报错，不发布空学校。
+    base = {
+      school: args['school-id'],
+      name: args.name,
+      province: args.province ?? '',
+      city: args.city ?? '',
+      generatedAt: '1970-01-01T00:00:00.000Z',
+      total: 0,
+      bySource: [],
+      units: [],
+      sourceCatalog: [],
+      sourceChecks: {},
+      items: [],
+    };
+  } else {
+    throw new Error('缺少 --base=路径（或用 --school-id/--name 合成空基线）');
+  }
   const incoming = readJson(args.incoming);
   let checks = {};
   if (args.runs) {
     const runs = readJson(args.runs);
+    const prefixes = [base.school, ...aliases].map((id) => `${id}:`);
     checks = Object.fromEntries(
       Object.entries(runs.checks ?? {})
-        .filter(([key]) => key.startsWith(`${base.school}:`))
-        .map(([key, value]) => [key.slice(base.school.length + 1), value]),
+        .filter(([key]) => prefixes.some((p) => key.startsWith(p)))
+        .map(([key, value]) => [key.slice(key.indexOf(':') + 1), value]),
     );
   }
   const now = args.now ? new Date(args.now) : new Date();
   if (!Number.isFinite(now.getTime())) throw new Error('--now 不是合法时间');
-  const { data, summary } = mergeSchoolData(base, incoming, checks, now);
+  const { data, summary } = mergeSchoolData(base, incoming, checks, now, { aliases });
+  if (data.total === 0) throw new Error(`${base.school} 合并后 0 条，拒绝发布空学校`);
   if (!args.dryRun) {
     writeAtomic(args['out-json'], `${JSON.stringify(data, null, 1)}\n`);
     writeAtomic(args['out-feed'], renderSchoolFeed(data));
