@@ -3,17 +3,37 @@
  "name": "西北工业大学",
  "province": "陕西省",
  "city": "西安市",
- "generatedAt": "2026-12-14T03:24:34.748Z",
- "total": 34,
+ "generatedAt": "2026-12-14T03:55:04.691Z",
+ "total": 50,
  "bySource": [
+  {
+   "sourceId": "math-tzgg",
+   "sourceName": "数学与统计学院·通知公告",
+   "count": 8
+  },
+  {
+   "sourceId": "marx-tzgg",
+   "sourceName": "马克思主义学院·通知公告",
+   "count": 3
+  },
   {
    "sourceId": "jiaowu-tzgg",
    "sourceName": "教务部·通知公告",
    "count": 32
   },
   {
+   "sourceId": "huaxue-tzgg",
+   "sourceName": "化学与化工学院·通知公告",
+   "count": 3
+  },
+  {
    "sourceId": "cailiao-xs-tzgg",
    "sourceName": "材料学院·学生通知公告",
+   "count": 2
+  },
+  {
+   "sourceId": "dianzi-tzgg",
+   "sourceName": "电子信息学院·通知公告",
    "count": 2
   }
  ],
@@ -27,12 +47,62 @@
    "count": 32
   },
   {
+   "id": "数学与统计学院",
+   "name": "数学与统计学院",
+   "sources": [
+    "数学与统计学院·通知公告"
+   ],
+   "count": 8
+  },
+  {
+   "id": "化学与化工学院",
+   "name": "化学与化工学院",
+   "sources": [
+    "化学与化工学院·通知公告"
+   ],
+   "count": 3
+  },
+  {
+   "id": "马克思主义学院",
+   "name": "马克思主义学院",
+   "sources": [
+    "马克思主义学院·通知公告"
+   ],
+   "count": 3
+  },
+  {
    "id": "材料学院",
    "name": "材料学院",
    "sources": [
     "材料学院·学生通知公告"
    ],
    "count": 2
+  },
+  {
+   "id": "电子信息学院",
+   "name": "电子信息学院",
+   "sources": [
+    "电子信息学院·通知公告"
+   ],
+   "count": 2
+  },
+  {
+   "id": "航海学院",
+   "name": "航海学院",
+   "sources": [],
+   "count": 0
+  },
+  {
+   "id": "航空学院",
+   "name": "航空学院",
+   "sources": [],
+   "count": 0
+  },
+  {
+   "id": "航天学院",
+   "name": "航天学院",
+   "sources": [],
+   "count": 0
   }
  ],
  "sourceCatalog": [
@@ -41,28 +111,76 @@
    "name": "教务部·通知公告",
    "url": "https://jiaowu.nwpu.edu.cn/jxxx1/tzgg.htm",
    "unit": "教务部"
+  },
+  {
+   "id": "hangkong-bks-tzgg",
+   "name": "航空学院·本科教学通知公告",
+   "url": "https://hangkong.nwpu.edu.cn/index/tzgg/bksjx.htm",
+   "unit": "航空学院"
+  },
+  {
+   "id": "hangtian-tzgg",
+   "name": "航天学院·通知公告",
+   "url": "https://hangtian.nwpu.edu.cn/tzgg/tzgg.htm",
+   "unit": "航天学院"
+  },
+  {
+   "id": "hanghai-tzgg",
+   "name": "航海学院·通知公告",
+   "url": "https://hanghai.nwpu.edu.cn/tzgg/tzgg.htm",
+   "unit": "航海学院"
+  },
+  {
+   "id": "cailiao-xs-tzgg",
+   "name": "材料学院·学生通知公告",
+   "url": "https://cailiao.nwpu.edu.cn/tzgg/xstzgg.htm",
+   "unit": "材料学院"
+  },
+  {
+   "id": "dianzi-tzgg",
+   "name": "电子信息学院·通知公告",
+   "url": "https://dianzi.nwpu.edu.cn/x2020/tzgg.htm",
+   "unit": "电子信息学院"
+  },
+  {
+   "id": "huaxue-tzgg",
+   "name": "化学与化工学院·通知公告",
+   "url": "https://huaxue.nwpu.edu.cn/index/tzgg.htm",
+   "unit": "化学与化工学院"
+  },
+  {
+   "id": "math-tzgg",
+   "name": "数学与统计学院·通知公告",
+   "url": "https://math.nwpu.edu.cn/tzgg/tzgg.htm",
+   "unit": "数学与统计学院"
+  },
+  {
+   "id": "marx-tzgg",
+   "name": "马克思主义学院·通知公告",
+   "url": "https://marx.nwpu.edu.cn/xwgg/tzgg.htm",
+   "unit": "马克思主义学院"
   }
  ],
  "sourceChecks": {
   "jiaowu-tzgg": {
    "name": "教务部·通知公告",
-   "checkedAt": "2026-12-14T03:19:19.140Z",
-   "lastSuccessAt": "2026-12-13T23:35:02.652Z",
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-14T03:49:57.734Z",
+   "lastSuccessAt": "2026-12-14T03:49:57.734Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 15
   },
   "hangkong-bks-tzgg": {
    "name": "航空学院·本科教学通知公告",
-   "checkedAt": "2026-12-14T03:19:13.069Z",
+   "checkedAt": "2026-12-14T03:49:54.003Z",
    "lastSuccessAt": null,
-   "outcome": "network",
+   "outcome": "error",
    "status": null,
    "items": 0
   },
   "hangtian-tzgg": {
    "name": "航天学院·通知公告",
-   "checkedAt": "2026-12-14T03:19:13.069Z",
+   "checkedAt": "2026-12-14T03:49:54.003Z",
    "lastSuccessAt": null,
    "outcome": "network",
    "status": null,
@@ -70,54 +188,84 @@
   },
   "hanghai-tzgg": {
    "name": "航海学院·通知公告",
-   "checkedAt": "2026-12-14T03:19:13.069Z",
+   "checkedAt": "2026-12-14T03:49:54.003Z",
    "lastSuccessAt": null,
-   "outcome": "network",
+   "outcome": "error",
    "status": null,
    "items": 0
   },
   "cailiao-xs-tzgg": {
    "name": "材料学院·学生通知公告",
-   "checkedAt": "2026-12-14T03:19:13.069Z",
+   "checkedAt": "2026-12-14T03:49:54.003Z",
    "lastSuccessAt": "2026-12-14T03:19:13.069Z",
-   "outcome": "ok",
-   "status": 200,
-   "items": 15
+   "outcome": "error",
+   "status": null,
+   "items": 0
   },
   "dianzi-tzgg": {
    "name": "电子信息学院·通知公告",
-   "checkedAt": "2026-12-14T03:19:13.069Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-14T03:49:54.003Z",
+   "lastSuccessAt": "2026-12-14T03:49:54.003Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 33
   },
   "huaxue-tzgg": {
    "name": "化学与化工学院·通知公告",
-   "checkedAt": "2026-12-14T03:19:13.069Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-14T03:49:54.003Z",
+   "lastSuccessAt": "2026-12-14T03:49:54.003Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 10
   },
   "math-tzgg": {
    "name": "数学与统计学院·通知公告",
-   "checkedAt": "2026-12-14T03:19:13.069Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-14T03:49:54.003Z",
+   "lastSuccessAt": "2026-12-14T03:49:54.003Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 16
   },
   "marx-tzgg": {
    "name": "马克思主义学院·通知公告",
-   "checkedAt": "2026-12-14T03:19:13.069Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-14T03:49:54.003Z",
+   "lastSuccessAt": "2026-12-14T03:49:54.003Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 10
   }
  },
  "items": [
+  {
+   "id": "d42b567755415851",
+   "sourceId": "math-tzgg",
+   "sourceName": "数学与统计学院·通知公告",
+   "school": "nwpu",
+   "title": "数学与统计学院2027年第一次博士研究生申请考核拟录取结果公示",
+   "url": "https://math.nwpu.edu.cn/info/1051/50557.htm",
+   "date": "2026-12-11",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-14T03:49:54.021Z",
+   "unit": "数学与统计学院"
+  },
+  {
+   "id": "2180de35b9670a69",
+   "sourceId": "marx-tzgg",
+   "sourceName": "马克思主义学院·通知公告",
+   "school": "nwpu",
+   "title": "马克思主义学院2027年第一次硕博连读研究生选拔拟录取名单",
+   "url": "https://marx.nwpu.edu.cn/info/1011/61161.htm",
+   "date": "2026-12-11",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-14T03:49:54.021Z",
+   "unit": "马克思主义学院"
+  },
   {
    "id": "455888aa2b709928",
    "sourceId": "jiaowu-tzgg",
@@ -164,6 +312,81 @@
    "unit": "教务部"
   },
   {
+   "id": "dd9506a678691551",
+   "sourceId": "huaxue-tzgg",
+   "sourceName": "化学与化工学院·通知公告",
+   "school": "nwpu",
+   "title": "化学与化工学院2027年博士研究生翱翔快响专项计划（第一批）拟录取名单公示",
+   "url": "https://huaxue.nwpu.edu.cn/info/1821/21951.htm",
+   "date": "2026-12-09",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-14T03:49:54.021Z",
+   "unit": "化学与化工学院"
+  },
+  {
+   "id": "d41d4a869e63a8c5",
+   "sourceId": "huaxue-tzgg",
+   "sourceName": "化学与化工学院·通知公告",
+   "school": "nwpu",
+   "title": "化学与化工学院2027年第一次硕博连读拟录取名单公示",
+   "url": "https://huaxue.nwpu.edu.cn/info/1821/21941.htm",
+   "date": "2026-12-09",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-14T03:49:54.021Z",
+   "unit": "化学与化工学院"
+  },
+  {
+   "id": "88c28c29a9a76d5c",
+   "sourceId": "huaxue-tzgg",
+   "sourceName": "化学与化工学院·通知公告",
+   "school": "nwpu",
+   "title": "西北工业大学化学与化工学院2027年博士研究生第一次招生复试名单",
+   "url": "https://huaxue.nwpu.edu.cn/info/1821/21931.htm",
+   "date": "2026-12-09",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-14T03:49:54.021Z",
+   "unit": "化学与化工学院"
+  },
+  {
+   "id": "6c5bba343c96b4f0",
+   "sourceId": "math-tzgg",
+   "sourceName": "数学与统计学院·通知公告",
+   "school": "nwpu",
+   "title": "西北工业大学数学与统计学院2027年第一次硕博连读选拔拟录取名单公示",
+   "url": "https://math.nwpu.edu.cn/info/1051/50417.htm",
+   "date": "2026-12-03",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-14T03:49:54.021Z",
+   "unit": "数学与统计学院"
+  },
+  {
+   "id": "a4d78d95c12c82b0",
+   "sourceId": "math-tzgg",
+   "sourceName": "数学与统计学院·通知公告",
+   "school": "nwpu",
+   "title": "关于2026年数学与统计学院第六届研究生学术论坛获奖名单公示",
+   "url": "https://math.nwpu.edu.cn/info/1051/50247.htm",
+   "date": "2026-11-27",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-14T03:49:54.021Z",
+   "unit": "数学与统计学院"
+  },
+  {
    "id": "44f2d73ceb84c42c",
    "sourceId": "jiaowu-tzgg",
    "sourceName": "教务部·通知公告",
@@ -195,6 +418,21 @@
    "unit": "材料学院"
   },
   {
+   "id": "31293529e27c4132",
+   "sourceId": "math-tzgg",
+   "sourceName": "数学与统计学院·通知公告",
+   "school": "nwpu",
+   "title": "关于2027年数学与统计学院博士研究生翱翔快响专项 （第一批）拟录取名单的公示",
+   "url": "https://math.nwpu.edu.cn/info/1051/49947.htm",
+   "date": "2026-11-20",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-14T03:49:54.021Z",
+   "unit": "数学与统计学院"
+  },
+  {
    "id": "f5638c6cea35aa9e",
    "sourceId": "jiaowu-tzgg",
    "sourceName": "教务部·通知公告",
@@ -208,6 +446,36 @@
    "tier": "digest",
    "firstSeenAt": "2026-11-20T14:45:56.472Z",
    "unit": "教务部"
+  },
+  {
+   "id": "1f4b92e3eec23676",
+   "sourceId": "math-tzgg",
+   "sourceName": "数学与统计学院·通知公告",
+   "school": "nwpu",
+   "title": "关于第六届陕西省大学数学课程教学创新竞赛拟获奖名单的公示",
+   "url": "https://math.nwpu.edu.cn/info/1051/49917.htm",
+   "date": "2026-11-19",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-14T03:49:54.021Z",
+   "unit": "数学与统计学院"
+  },
+  {
+   "id": "6ff382d796642aa5",
+   "sourceId": "marx-tzgg",
+   "sourceName": "马克思主义学院·通知公告",
+   "school": "nwpu",
+   "title": "马克思主义学院2027年博士研究生翱翔快响专项计划（第一批）招生拟录取名单",
+   "url": "https://marx.nwpu.edu.cn/info/1011/60771.htm",
+   "date": "2026-11-19",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-14T03:49:54.021Z",
+   "unit": "马克思主义学院"
   },
   {
    "id": "5cde099d34a3105e",
@@ -302,6 +570,21 @@
    "unit": "教务部"
   },
   {
+   "id": "ee492f6d01b207ff",
+   "sourceId": "math-tzgg",
+   "sourceName": "数学与统计学院·通知公告",
+   "school": "nwpu",
+   "title": "西北工业大学数学与统计学院2027年博士研究生翱翔快响招生报名通知",
+   "url": "https://math.nwpu.edu.cn/info/1051/41497.htm",
+   "date": "2026-10-30",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-14T03:49:54.021Z",
+   "unit": "数学与统计学院"
+  },
+  {
    "id": "426a3c4fa823df3c",
    "sourceId": "jiaowu-tzgg",
    "sourceName": "教务部·通知公告",
@@ -372,6 +655,21 @@
    "unit": "教务部"
   },
   {
+   "id": "084283e5b00e404f",
+   "sourceId": "math-tzgg",
+   "sourceName": "数学与统计学院·通知公告",
+   "school": "nwpu",
+   "title": "关于举办第六届陕西省大学数学课程教学创新竞赛决赛的通知",
+   "url": "https://math.nwpu.edu.cn/info/1312/48837.htm",
+   "date": "2026-10-20",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-14T03:49:54.021Z",
+   "unit": "数学与统计学院"
+  },
+  {
    "id": "3bfdeced0e7279c9",
    "sourceId": "jiaowu-tzgg",
    "sourceName": "教务部·通知公告",
@@ -425,6 +723,21 @@
    "unit": "教务部"
   },
   {
+   "id": "9f3b3a3a5fa0f58e",
+   "sourceId": "dianzi-tzgg",
+   "sourceName": "电子信息学院·通知公告",
+   "school": "nwpu",
+   "title": "本科生学习社区录取学生名单公示",
+   "url": "https://dianzi.nwpu.edu.cn/info/1456/46291.htm",
+   "date": "2026-09-30",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-14T03:49:54.021Z",
+   "unit": "电子信息学院"
+  },
+  {
    "id": "32431b10ef832388",
    "sourceId": "jiaowu-tzgg",
    "sourceName": "教务部·通知公告",
@@ -476,6 +789,21 @@
    "alsoIn": [],
    "firstSeenAt": "2026-10-04T06:15:55.247Z",
    "unit": "教务部"
+  },
+  {
+   "id": "b5e9e5d86bc84f06",
+   "sourceId": "dianzi-tzgg",
+   "sourceName": "电子信息学院·通知公告",
+   "school": "nwpu",
+   "title": "关于拟聘用魏栋东来院工作的公示",
+   "url": "https://dianzi.nwpu.edu.cn/info/1455/46191.htm",
+   "date": "2026-09-24",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-14T03:49:54.021Z",
+   "unit": "电子信息学院"
   },
   {
    "id": "7f369d97a1961e17",
@@ -597,6 +925,37 @@
    "firstSeenAt": "2026-10-04T06:15:55.247Z",
    "deadline": "2026-11-22",
    "unit": "教务部"
+  },
+  {
+   "id": "80b3401b759c61bf",
+   "sourceId": "math-tzgg",
+   "sourceName": "数学与统计学院·通知公告",
+   "school": "nwpu",
+   "title": "西北工业大学数学与统计学院2027年接收推荐免试研究生预报名的通知",
+   "url": "https://math.nwpu.edu.cn/info/1051/48117.htm",
+   "date": "2026-09-04",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2026-09-16",
+   "tier": "digest",
+   "firstSeenAt": "2026-12-14T03:49:54.021Z",
+   "unit": "数学与统计学院"
+  },
+  {
+   "id": "1f87eecfb3b87894",
+   "sourceId": "marx-tzgg",
+   "sourceName": "马克思主义学院·通知公告",
+   "school": "nwpu",
+   "title": "马克思主义学院2026年硕士研究生招生考试拟录取名单公示",
+   "url": "https://marx.nwpu.edu.cn/info/1011/55921.htm",
+   "date": "2026-04-01",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-14T03:49:54.021Z",
+   "unit": "马克思主义学院"
   }
  ]
 }

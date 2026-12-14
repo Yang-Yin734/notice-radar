@@ -3,7 +3,7 @@
  "name": "中国传媒大学",
  "province": "北京市",
  "city": "",
- "generatedAt": "2026-12-14T03:24:34.748Z",
+ "generatedAt": "2026-12-14T03:55:04.691Z",
  "total": 16,
  "bySource": [
   {
@@ -59,6 +59,24 @@
     "新闻学院·通知公告"
    ],
    "count": 1
+  },
+  {
+   "id": "经济与管理学院",
+   "name": "经济与管理学院",
+   "sources": [],
+   "count": 0
+  },
+  {
+   "id": "文化产业管理学院",
+   "name": "文化产业管理学院",
+   "sources": [],
+   "count": 0
+  },
+  {
+   "id": "信息与通信工程学院",
+   "name": "信息与通信工程学院",
+   "sources": [],
+   "count": 0
   }
  ],
  "sourceCatalog": [
@@ -67,12 +85,48 @@
    "name": "教务处·通知公告",
    "url": "https://jwc.cuc.edu.cn/6364/list.htm",
    "unit": "教务处"
+  },
+  {
+   "id": "xinwen-tzgg",
+   "name": "新闻学院·通知公告",
+   "url": "https://xinwenxueyuan.cuc.edu.cn/7473/list.htm",
+   "unit": "新闻学院"
+  },
+  {
+   "id": "tft-ggxx",
+   "name": "戏剧影视学院·公告信息",
+   "url": "https://tft.cuc.edu.cn/ggxx/list.htm",
+   "unit": "戏剧影视学院"
+  },
+  {
+   "id": "ices-tzgg",
+   "name": "信息与通信工程学院·通知公告",
+   "url": "https://ices.cuc.edu.cn/628/list.htm",
+   "unit": "信息与通信工程学院"
+  },
+  {
+   "id": "sem-tzgg",
+   "name": "经济与管理学院·通知公告",
+   "url": "https://sem.cuc.edu.cn/220/list.htm",
+   "unit": "经济与管理学院"
+  },
+  {
+   "id": "boyin-tzgg",
+   "name": "播音主持艺术学院·通知公告",
+   "url": "https://boyin.cuc.edu.cn/1266/list.htm",
+   "unit": "播音主持艺术学院"
+  },
+  {
+   "id": "scim-tzgg",
+   "name": "文化产业管理学院·通知公告",
+   "url": "https://scim.cuc.edu.cn/2673/list.htm",
+   "unit": "文化产业管理学院"
   }
  ],
  "sourceChecks": {
   "jwc-tzgg": {
    "name": "教务处·通知公告",
-   "checkedAt": "2026-12-14T02:59:58.068Z",
+   "checkedAt": "2026-12-14T03:26:25.636Z",
    "lastSuccessAt": "2026-12-13T23:30:10.126Z",
    "outcome": "network",
    "status": null,
@@ -80,7 +134,7 @@
   },
   "xinwen-tzgg": {
    "name": "新闻学院·通知公告",
-   "checkedAt": "2026-12-14T02:59:55.432Z",
+   "checkedAt": "2026-12-14T03:26:24.477Z",
    "lastSuccessAt": "2026-12-13T23:30:08.469Z",
    "outcome": "network",
    "status": null,
@@ -88,23 +142,23 @@
   },
   "tft-ggxx": {
    "name": "戏剧影视学院·公告信息",
-   "checkedAt": "2026-12-14T02:59:55.432Z",
-   "lastSuccessAt": "2026-12-13T23:30:08.469Z",
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-14T03:26:24.477Z",
+   "lastSuccessAt": "2026-12-14T03:26:24.477Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 2
   },
   "ices-tzgg": {
    "name": "信息与通信工程学院·通知公告",
-   "checkedAt": "2026-12-14T02:59:55.432Z",
-   "lastSuccessAt": "2026-12-13T23:30:08.469Z",
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-14T03:26:24.477Z",
+   "lastSuccessAt": "2026-12-14T03:26:24.477Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 14
   },
   "sem-tzgg": {
    "name": "经济与管理学院·通知公告",
-   "checkedAt": "2026-12-14T02:59:55.432Z",
+   "checkedAt": "2026-12-14T03:26:24.477Z",
    "lastSuccessAt": "2026-12-13T23:30:08.469Z",
    "outcome": "network",
    "status": null,
@@ -112,7 +166,7 @@
   },
   "boyin-tzgg": {
    "name": "播音主持艺术学院·通知公告",
-   "checkedAt": "2026-12-14T02:59:55.432Z",
+   "checkedAt": "2026-12-14T03:26:24.477Z",
    "lastSuccessAt": "2026-12-13T23:30:08.469Z",
    "outcome": "network",
    "status": null,
@@ -120,7 +174,7 @@
   },
   "scim-tzgg": {
    "name": "文化产业管理学院·通知公告",
-   "checkedAt": "2026-12-14T02:59:55.432Z",
+   "checkedAt": "2026-12-14T03:26:24.477Z",
    "lastSuccessAt": "2026-12-13T23:30:08.469Z",
    "outcome": "network",
    "status": null,

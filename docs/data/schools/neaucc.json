@@ -3,9 +3,14 @@
  "name": "东北师范大学",
  "province": "吉林省",
  "city": "长春市",
- "generatedAt": "2026-12-14T03:24:34.748Z",
- "total": 15,
+ "generatedAt": "2026-12-14T03:55:04.691Z",
+ "total": 45,
  "bySource": [
+  {
+   "sourceId": "law-tzgg",
+   "sourceName": "政法学院·通知公告",
+   "count": 7
+  },
   {
    "sourceId": "jwc-tzgg",
    "sourceName": "教务处·通知公告",
@@ -15,9 +20,27 @@
    "sourceId": "econ-tzgg",
    "sourceName": "经济与管理学院·通知公告",
    "count": 9
+  },
+  {
+   "sourceId": "chem-tzgg",
+   "sourceName": "化学学院·通知公告",
+   "count": 15
+  },
+  {
+   "sourceId": "geo-tzgg",
+   "sourceName": "地理科学学院·通知公告",
+   "count": 8
   }
  ],
  "units": [
+  {
+   "id": "化学学院",
+   "name": "化学学院",
+   "sources": [
+    "化学学院·通知公告"
+   ],
+   "count": 15
+  },
   {
    "id": "经济与管理学院",
    "name": "经济与管理学院",
@@ -27,12 +50,40 @@
    "count": 9
   },
   {
+   "id": "地理科学学院",
+   "name": "地理科学学院",
+   "sources": [
+    "地理科学学院·通知公告"
+   ],
+   "count": 8
+  },
+  {
+   "id": "政法学院",
+   "name": "政法学院",
+   "sources": [
+    "政法学院·通知公告"
+   ],
+   "count": 7
+  },
+  {
    "id": "教务处",
    "name": "教务处",
    "sources": [
     "教务处·通知公告"
    ],
    "count": 6
+  },
+  {
+   "id": "数学与统计学院",
+   "name": "数学与统计学院",
+   "sources": [],
+   "count": 0
+  },
+  {
+   "id": "文学院",
+   "name": "文学院",
+   "sources": [],
+   "count": 0
   }
  ],
  "sourceCatalog": [
@@ -41,20 +92,56 @@
    "name": "教务处·通知公告",
    "url": "https://jwc.nenu.edu.cn/index.htm",
    "unit": "教务处"
+  },
+  {
+   "id": "literature-tzgg",
+   "name": "文学院·通知公告",
+   "url": "https://chinese.nenu.edu.cn/index/tzgg.htm",
+   "unit": "文学院"
+  },
+  {
+   "id": "econ-tzgg",
+   "name": "经济与管理学院·通知公告",
+   "url": "https://bs.nenu.edu.cn/index/zxgg.htm",
+   "unit": "经济与管理学院"
+  },
+  {
+   "id": "law-tzgg",
+   "name": "政法学院·通知公告",
+   "url": "https://zf.nenu.edu.cn/index/tzgg.htm",
+   "unit": "政法学院"
+  },
+  {
+   "id": "chem-tzgg",
+   "name": "化学学院·通知公告",
+   "url": "https://chem.nenu.edu.cn/xxgk/gsnr.htm",
+   "unit": "化学学院"
+  },
+  {
+   "id": "geo-tzgg",
+   "name": "地理科学学院·通知公告",
+   "url": "https://geo.nenu.edu.cn/dtzx/tzgg/qb.htm",
+   "unit": "地理科学学院"
+  },
+  {
+   "id": "math-tzgg",
+   "name": "数学与统计学院·通知公告",
+   "url": "https://math.nenu.edu.cn/yjsjy/dbgs.htm",
+   "unit": "数学与统计学院"
   }
  ],
  "sourceChecks": {
   "jwc-tzgg": {
    "name": "教务处·通知公告",
-   "checkedAt": "2026-12-14T03:18:20.061Z",
-   "lastSuccessAt": "2026-12-13T17:25:39.478Z",
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-14T03:48:58.680Z",
+   "lastSuccessAt": "2026-12-14T03:48:58.680Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 25
   },
   "literature-tzgg": {
    "name": "文学院·通知公告",
-   "checkedAt": "2026-12-14T03:18:19.108Z",
+   "checkedAt": "2026-12-14T03:48:55.334Z",
    "lastSuccessAt": null,
    "outcome": "network",
    "status": null,
@@ -62,39 +149,39 @@
   },
   "econ-tzgg": {
    "name": "经济与管理学院·通知公告",
-   "checkedAt": "2026-12-14T03:18:19.108Z",
-   "lastSuccessAt": "2026-12-14T03:18:19.108Z",
+   "checkedAt": "2026-12-14T03:48:55.334Z",
+   "lastSuccessAt": "2026-12-14T03:48:55.334Z",
    "outcome": "ok",
    "status": 200,
    "items": 36
   },
   "law-tzgg": {
    "name": "政法学院·通知公告",
-   "checkedAt": "2026-12-14T03:18:19.108Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-14T03:48:55.334Z",
+   "lastSuccessAt": "2026-12-14T03:48:55.334Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 20
   },
   "chem-tzgg": {
    "name": "化学学院·通知公告",
-   "checkedAt": "2026-12-14T03:18:19.108Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-14T03:48:55.334Z",
+   "lastSuccessAt": "2026-12-14T03:48:55.334Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 54
   },
   "geo-tzgg": {
    "name": "地理科学学院·通知公告",
-   "checkedAt": "2026-12-14T03:18:19.108Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-14T03:48:55.334Z",
+   "lastSuccessAt": "2026-12-14T03:48:55.334Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 10
   },
   "math-tzgg": {
    "name": "数学与统计学院·通知公告",
-   "checkedAt": "2026-12-14T03:18:19.108Z",
+   "checkedAt": "2026-12-14T03:48:55.334Z",
    "lastSuccessAt": null,
    "outcome": "network",
    "status": null,
@@ -102,6 +189,21 @@
   }
  },
  "items": [
+  {
+   "id": "6fbb3d9aebe3bc13",
+   "sourceId": "law-tzgg",
+   "sourceName": "政法学院·通知公告",
+   "school": "neaucc",
+   "title": "政法学院关于2026年教师岗位评聘申报人员材料的公示",
+   "url": "https://zf.nenu.edu.cn/content.jsp?urltype=news.NewsContentUrl&wbtreeid=1063&wbnewsid=10768",
+   "date": "2026-12-13",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-14T03:48:55.353Z",
+   "unit": "政法学院"
+  },
   {
    "id": "5e0c147d0162b528",
    "sourceId": "jwc-tzgg",
@@ -133,6 +235,21 @@
    "unit": "教务处"
   },
   {
+   "id": "f05f607c9cc7f0f2",
+   "sourceId": "law-tzgg",
+   "sourceName": "政法学院·通知公告",
+   "school": "neaucc",
+   "title": "2026年秋季学期法律硕士学位论文答辩公告",
+   "url": "https://zf.nenu.edu.cn/info/1063/10468.htm",
+   "date": "2026-11-23",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-14T03:48:55.353Z",
+   "unit": "政法学院"
+  },
+  {
    "id": "eb3fcde133b1353c",
    "sourceId": "jwc-tzgg",
    "sourceName": "教务处·通知公告",
@@ -146,6 +263,21 @@
    "tier": "urgent",
    "firstSeenAt": "2026-12-13T07:36:46.826Z",
    "unit": "教务处"
+  },
+  {
+   "id": "b0f98bcb2350294d",
+   "sourceId": "law-tzgg",
+   "sourceName": "政法学院·通知公告",
+   "school": "neaucc",
+   "title": "东北师范大学政法学院 2026 年秋季学期教育硕士学科教学（思政）学位论文答辩公告",
+   "url": "https://zf.nenu.edu.cn/info/1063/10318.htm",
+   "date": "2026-11-17",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-14T03:48:55.353Z",
+   "unit": "政法学院"
   },
   {
    "id": "8affaa6eeb5bb270",
@@ -283,6 +415,66 @@
    "unit": "经济与管理学院"
   },
   {
+   "id": "d52733265c8215cb",
+   "sourceId": "law-tzgg",
+   "sourceName": "政法学院·通知公告",
+   "school": "neaucc",
+   "title": "政法学院2027年推免招生录取综合考核日程安排",
+   "url": "https://zf.nenu.edu.cn/info/1063/9478.htm",
+   "date": "2026-09-16",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-14T03:48:55.353Z",
+   "unit": "政法学院"
+  },
+  {
+   "id": "6790cb97acfd2771",
+   "sourceId": "law-tzgg",
+   "sourceName": "政法学院·通知公告",
+   "school": "neaucc",
+   "title": "东北师范大学政法学院2027年推免招生录取综合考核名单",
+   "url": "https://zf.nenu.edu.cn/info/1063/9468.htm",
+   "date": "2026-09-15",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-14T03:48:55.353Z",
+   "unit": "政法学院"
+  },
+  {
+   "id": "df271d8a17ae13e7",
+   "sourceId": "law-tzgg",
+   "sourceName": "政法学院·通知公告",
+   "school": "neaucc",
+   "title": "东北师范大学政法学院2027年推免招生录取综合考核实施细则",
+   "url": "https://zf.nenu.edu.cn/info/1063/9458.htm",
+   "date": "2026-09-11",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-14T03:48:55.353Z",
+   "unit": "政法学院"
+  },
+  {
+   "id": "c931dec1789c64a8",
+   "sourceId": "law-tzgg",
+   "sourceName": "政法学院·通知公告",
+   "school": "neaucc",
+   "title": "政法学院推荐2027届全日制本科毕业生免试攻读硕士学位研究生名单公示",
+   "url": "https://zf.nenu.edu.cn/info/1063/9448.htm",
+   "date": "2026-09-07",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-14T03:48:55.353Z",
+   "unit": "政法学院"
+  },
+  {
    "id": "fa40e0b54bb87478",
    "sourceId": "jwc-tzgg",
    "sourceName": "教务处·通知公告",
@@ -326,6 +518,353 @@
    "tier": "urgent",
    "firstSeenAt": "2026-12-13T07:36:46.826Z",
    "unit": "教务处"
+  },
+  {
+   "id": "ffc4a574054aef6f",
+   "sourceId": "chem-tzgg",
+   "sourceName": "化学学院·通知公告",
+   "school": "neaucc",
+   "title": "2020-05-09关于对我院2020年度本科教学实验室建设项目实施方案进行公示的通知",
+   "url": "https://chem.nenu.edu.cn/info/1042/3539.htm",
+   "date": "2020-05-09",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-14T03:48:55.353Z",
+   "unit": "化学学院"
+  },
+  {
+   "id": "39d4cb889d2f0d88",
+   "sourceId": "chem-tzgg",
+   "sourceName": "化学学院·通知公告",
+   "school": "neaucc",
+   "title": "2019-06-12有关化学学院引进人才教师系列人员名单的公示",
+   "url": "https://chem.nenu.edu.cn/info/1042/2781.htm",
+   "date": "2019-06-12",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-14T03:48:55.353Z",
+   "unit": "化学学院"
+  },
+  {
+   "id": "a1e476658ad9aa98",
+   "sourceId": "chem-tzgg",
+   "sourceName": "化学学院·通知公告",
+   "school": "neaucc",
+   "title": "2019-06-12有关化学学院2019年教师及教师以外专业技术人员职务晋升人员名单的公示",
+   "url": "https://chem.nenu.edu.cn/info/1042/2782.htm",
+   "date": "2019-06-12",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-14T03:48:55.353Z",
+   "unit": "化学学院"
+  },
+  {
+   "id": "b0de49bc69036f5e",
+   "sourceId": "chem-tzgg",
+   "sourceName": "化学学院·通知公告",
+   "school": "neaucc",
+   "title": "2019-05-23化学学院2019年发展学生党员公示（2019年春季学期）",
+   "url": "https://chem.nenu.edu.cn/info/1042/2739.htm",
+   "date": "2019-05-23",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-14T03:48:55.353Z",
+   "unit": "化学学院"
+  },
+  {
+   "id": "26f901b1b8325e64",
+   "sourceId": "chem-tzgg",
+   "sourceName": "化学学院·通知公告",
+   "school": "neaucc",
+   "title": "2019-05-05关于拟推荐第十五批享受吉林省政府津贴（省突专家）人选的公示",
+   "url": "https://chem.nenu.edu.cn/info/1039/2693.htm",
+   "date": "2019-05-05",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-14T03:48:55.353Z",
+   "unit": "化学学院"
+  },
+  {
+   "id": "1a55494144bc7231",
+   "sourceId": "chem-tzgg",
+   "sourceName": "化学学院·通知公告",
+   "school": "neaucc",
+   "title": "2019-05-05关于2019年拟推荐百千万人才工程国家级人选的公示",
+   "url": "https://chem.nenu.edu.cn/info/1039/2692.htm",
+   "date": "2019-05-05",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-14T03:48:55.353Z",
+   "unit": "化学学院"
+  },
+  {
+   "id": "43a0b929e6dbec39",
+   "sourceId": "chem-tzgg",
+   "sourceName": "化学学院·通知公告",
+   "school": "neaucc",
+   "title": "2019-03-08关于推荐刘群同志为2019年长春市五一劳动奖章候选人的公示",
+   "url": "https://chem.nenu.edu.cn/info/1042/2551.htm",
+   "date": "2019-03-08",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-14T03:48:55.353Z",
+   "unit": "化学学院"
+  },
+  {
+   "id": "b2c2e760ed08ea88",
+   "sourceId": "chem-tzgg",
+   "sourceName": "化学学院·通知公告",
+   "school": "neaucc",
+   "title": "2018-11-202018年秋季学期化学学院学生党员发展对象公示",
+   "url": "https://chem.nenu.edu.cn/info/1042/2378.htm",
+   "date": "2018-11-20",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-14T03:48:55.353Z",
+   "unit": "化学学院"
+  },
+  {
+   "id": "f025c62f2e72df79",
+   "sourceId": "chem-tzgg",
+   "sourceName": "化学学院·通知公告",
+   "school": "neaucc",
+   "title": "2018-09-12化学学院2019届本科毕业生推免资格公示名单",
+   "url": "https://chem.nenu.edu.cn/info/1042/2198.htm",
+   "date": "2018-09-12",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2018-09-19",
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-14T03:48:55.353Z",
+   "unit": "化学学院"
+  },
+  {
+   "id": "9cbb767ae47484b2",
+   "sourceId": "chem-tzgg",
+   "sourceName": "化学学院·通知公告",
+   "school": "neaucc",
+   "title": "2018-06-06化学学院学生党员发展对象公示",
+   "url": "https://chem.nenu.edu.cn/info/1042/2090.htm",
+   "date": "2018-06-06",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-14T03:48:55.353Z",
+   "unit": "化学学院"
+  },
+  {
+   "id": "56860eeb2658466e",
+   "sourceId": "chem-tzgg",
+   "sourceName": "化学学院·通知公告",
+   "school": "neaucc",
+   "title": "2018-05-23有关2018年度吉林省优秀硕士学术学位论文推荐的公示",
+   "url": "https://chem.nenu.edu.cn/info/1042/2067.htm",
+   "date": "2018-05-23",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-14T03:48:55.353Z",
+   "unit": "化学学院"
+  },
+  {
+   "id": "c019470aab385372",
+   "sourceId": "chem-tzgg",
+   "sourceName": "化学学院·通知公告",
+   "school": "neaucc",
+   "title": "2018-05-23有关2018年度吉林省硕士专业学位示范论文推荐的公示",
+   "url": "https://chem.nenu.edu.cn/info/1042/2064.htm",
+   "date": "2018-05-23",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-14T03:48:55.353Z",
+   "unit": "化学学院"
+  },
+  {
+   "id": "3c030877422f9992",
+   "sourceId": "chem-tzgg",
+   "sourceName": "化学学院·通知公告",
+   "school": "neaucc",
+   "title": "2018-05-22有关2018年度吉林省优秀博士学位论文推荐的公示",
+   "url": "https://chem.nenu.edu.cn/info/1042/2061.htm",
+   "date": "2018-05-22",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-14T03:48:55.353Z",
+   "unit": "化学学院"
+  },
+  {
+   "id": "5970ce45ae6fbfa9",
+   "sourceId": "chem-tzgg",
+   "sourceName": "化学学院·通知公告",
+   "school": "neaucc",
+   "title": "2018-05-16有关东北师范大学化学学院2018年博士研究生拟录取（申请-考核）公示",
+   "url": "https://chem.nenu.edu.cn/info/1042/2049.htm",
+   "date": "2018-05-16",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-14T03:48:55.353Z",
+   "unit": "化学学院"
+  },
+  {
+   "id": "34a38f815df79413",
+   "sourceId": "chem-tzgg",
+   "sourceName": "化学学院·通知公告",
+   "school": "neaucc",
+   "title": "公示内容",
+   "url": "https://chem.nenu.edu.cn/xxgk/gsnr.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-14T03:48:55.353Z",
+   "unit": "化学学院"
+  },
+  {
+   "id": "45a38d011404b1fc",
+   "sourceId": "geo-tzgg",
+   "sourceName": "地理科学学院·通知公告",
+   "school": "neaucc",
+   "title": "地理科学学院关于2026年教师岗位评聘申报人员材料的公示",
+   "url": "https://geo.nenu.edu.cn/info/1102/13865.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2026-12-18",
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-14T03:48:55.353Z",
+   "unit": "地理科学学院"
+  },
+  {
+   "id": "f6c4eae5ba8711b4",
+   "sourceId": "geo-tzgg",
+   "sourceName": "地理科学学院·通知公告",
+   "school": "neaucc",
+   "title": "关于地理科学学院2026年教职工年度考核优秀人员名单的公示",
+   "url": "https://geo.nenu.edu.cn/info/1101/13845.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-14T03:48:55.353Z",
+   "unit": "地理科学学院"
+  },
+  {
+   "id": "db86748ea1fc9e12",
+   "sourceId": "geo-tzgg",
+   "sourceName": "地理科学学院·通知公告",
+   "school": "neaucc",
+   "title": "关于地理科学学院2026年秋季学期研究生教材选用结果的公示",
+   "url": "https://geo.nenu.edu.cn/info/1101/13595.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-14T03:48:55.353Z",
+   "unit": "地理科学学院"
+  },
+  {
+   "id": "f617a9e9fc4a6c36",
+   "sourceId": "geo-tzgg",
+   "sourceName": "地理科学学院·通知公告",
+   "school": "neaucc",
+   "title": "关于2026年秋季学期本科教材选用情况的公示",
+   "url": "https://geo.nenu.edu.cn/info/1101/13575.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-14T03:48:55.353Z",
+   "unit": "地理科学学院"
+  },
+  {
+   "id": "225aac07eb697177",
+   "sourceId": "geo-tzgg",
+   "sourceName": "地理科学学院·通知公告",
+   "school": "neaucc",
+   "title": "地理科学学院2025级地理科学类专业分流结果公示",
+   "url": "https://geo.nenu.edu.cn/info/1104/13345.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-14T03:48:55.353Z",
+   "unit": "地理科学学院"
+  },
+  {
+   "id": "3e5791a6300ee54b",
+   "sourceId": "geo-tzgg",
+   "sourceName": "地理科学学院·通知公告",
+   "school": "neaucc",
+   "title": "地理科学学院关于2026年专业技术职务评聘推荐人选的公示",
+   "url": "https://geo.nenu.edu.cn/info/1102/13285.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-14T03:48:55.353Z",
+   "unit": "地理科学学院"
+  },
+  {
+   "id": "7b862c272bb52c93",
+   "sourceId": "geo-tzgg",
+   "sourceName": "地理科学学院·通知公告",
+   "school": "neaucc",
+   "title": "地理科学学院2027年硕博连读研究生拟推荐名单公示",
+   "url": "https://geo.nenu.edu.cn/info/1103/13275.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-14T03:48:55.353Z",
+   "unit": "地理科学学院"
+  },
+  {
+   "id": "ac879537110e100a",
+   "sourceId": "geo-tzgg",
+   "sourceName": "地理科学学院·通知公告",
+   "school": "neaucc",
+   "title": "关于2026-2027学年优秀教师奖拟推荐人选的公示",
+   "url": "https://geo.nenu.edu.cn/info/1102/13245.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-14T03:48:55.353Z",
+   "unit": "地理科学学院"
   }
  ]
 }

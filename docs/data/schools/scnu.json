@@ -3,13 +3,18 @@
  "name": "华南师范大学",
  "province": "广东省",
  "city": "广州市",
- "generatedAt": "2026-12-14T03:24:34.748Z",
- "total": 33,
+ "generatedAt": "2026-12-14T03:55:04.691Z",
+ "total": 41,
  "bySource": [
   {
    "sourceId": "jky-tzgg",
    "sourceName": "教育科学学院·通知公告",
    "count": 7
+  },
+  {
+   "sourceId": "em-tzgg",
+   "sourceName": "经济与管理学院·通知公告",
+   "count": 2
   },
   {
    "sourceId": "maths-tzgg",
@@ -25,6 +30,11 @@
    "sourceId": "fxy-bks-tzgg",
    "sourceName": "法学院·本科生教学通知公告",
    "count": 17
+  },
+  {
+   "sourceId": "geo-yjs-tzgg",
+   "sourceName": "地理科学学院·研究生通知公告",
+   "count": 6
   }
  ],
  "units": [
@@ -45,6 +55,14 @@
    "count": 7
   },
   {
+   "id": "地理科学学院",
+   "name": "地理科学学院",
+   "sources": [
+    "地理科学学院·研究生通知公告"
+   ],
+   "count": 6
+  },
+  {
    "id": "数学科学学院",
    "name": "数学科学学院",
    "sources": [
@@ -61,6 +79,14 @@
    "count": 4
   },
   {
+   "id": "经济与管理学院",
+   "name": "经济与管理学院",
+   "sources": [
+    "经济与管理学院·通知公告"
+   ],
+   "count": 2
+  },
+  {
    "id": "本科生院",
    "name": "本科生院",
    "sources": [],
@@ -73,64 +99,100 @@
    "name": "本科生院·教学动态",
    "url": "https://jw.scnu.edu.cn/events/",
    "unit": "本科生院"
+  },
+  {
+   "id": "maths-tzgg",
+   "name": "数学科学学院·最新通知",
+   "url": "http://maths.scnu.edu.cn/zuixintongzhi/",
+   "unit": "数学科学学院"
+  },
+  {
+   "id": "em-tzgg",
+   "name": "经济与管理学院·通知公告",
+   "url": "http://em.scnu.edu.cn/",
+   "unit": "经济与管理学院"
+  },
+  {
+   "id": "fxy-bks-tzgg",
+   "name": "法学院·本科生教学通知公告",
+   "url": "http://fxy.scnu.edu.cn/benkeshengjiaoxue/tzgg/",
+   "unit": "法学院"
+  },
+  {
+   "id": "psy-tzgg",
+   "name": "心理学院·通知公告",
+   "url": "http://psy.scnu.edu.cn/xinwenzixun/tongzhigonggao/",
+   "unit": "心理学院"
+  },
+  {
+   "id": "jky-tzgg",
+   "name": "教育科学学院·通知公告",
+   "url": "http://jky.scnu.edu.cn/student/tongzhigonggao/",
+   "unit": "教育科学学院"
+  },
+  {
+   "id": "geo-yjs-tzgg",
+   "name": "地理科学学院·研究生通知公告",
+   "url": "http://geography.scnu.edu.cn/yanjiushengtongzhigonggao/",
+   "unit": "地理科学学院"
   }
  ],
  "sourceChecks": {
   "jwc-tzgg": {
    "name": "本科生院·教学动态",
-   "checkedAt": "2026-12-14T03:20:02.657Z",
-   "lastSuccessAt": "2026-12-14T00:34:00.212Z",
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-14T03:50:36.035Z",
+   "lastSuccessAt": "2026-12-14T03:50:36.035Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 12
   },
   "maths-tzgg": {
    "name": "数学科学学院·最新通知",
-   "checkedAt": "2026-12-14T03:20:01.429Z",
-   "lastSuccessAt": "2026-12-14T03:20:01.429Z",
+   "checkedAt": "2026-12-14T03:50:34.187Z",
+   "lastSuccessAt": "2026-12-14T03:50:34.187Z",
    "outcome": "ok",
    "status": 200,
    "items": 15
   },
   "em-tzgg": {
    "name": "经济与管理学院·通知公告",
-   "checkedAt": "2026-12-14T03:20:01.429Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-14T03:50:34.187Z",
+   "lastSuccessAt": "2026-12-14T03:50:34.187Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 8
   },
   "fxy-bks-tzgg": {
    "name": "法学院·本科生教学通知公告",
-   "checkedAt": "2026-12-14T03:20:01.429Z",
-   "lastSuccessAt": "2026-12-14T03:20:01.429Z",
+   "checkedAt": "2026-12-14T03:50:34.187Z",
+   "lastSuccessAt": "2026-12-14T03:50:34.187Z",
    "outcome": "ok",
    "status": 200,
    "items": 19
   },
   "psy-tzgg": {
    "name": "心理学院·通知公告",
-   "checkedAt": "2026-12-14T03:20:01.429Z",
+   "checkedAt": "2026-12-14T03:50:34.187Z",
    "lastSuccessAt": "2026-12-14T03:20:01.429Z",
-   "outcome": "ok",
-   "status": 200,
-   "items": 20
+   "outcome": "network",
+   "status": null,
+   "items": 0
   },
   "jky-tzgg": {
    "name": "教育科学学院·通知公告",
-   "checkedAt": "2026-12-14T03:20:01.429Z",
-   "lastSuccessAt": "2026-12-14T03:20:01.429Z",
+   "checkedAt": "2026-12-14T03:50:34.187Z",
+   "lastSuccessAt": "2026-12-14T03:50:34.187Z",
    "outcome": "ok",
    "status": 200,
    "items": 8
   },
   "geo-yjs-tzgg": {
    "name": "地理科学学院·研究生通知公告",
-   "checkedAt": "2026-12-14T03:20:01.429Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-14T03:50:34.187Z",
+   "lastSuccessAt": "2026-12-14T03:50:34.187Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 16
   }
  },
  "items": [
@@ -148,6 +210,21 @@
    "tier": "urgent",
    "firstSeenAt": "2026-12-14T03:20:01.442Z",
    "unit": "教育科学学院"
+  },
+  {
+   "id": "eae898f9a24ae471",
+   "sourceId": "em-tzgg",
+   "sourceName": "经济与管理学院·通知公告",
+   "school": "scnu",
+   "title": "华南师范大学2025－2026学年本科生优秀学生奖学金推荐名单公示",
+   "url": "https://module.scnu.edu.cn/article-3692-11294-1.html",
+   "date": "2026-12-09",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-14T03:50:34.205Z",
+   "unit": "经济与管理学院"
   },
   {
    "id": "b6f3bd4cf96bd669",
@@ -238,6 +315,21 @@
    "tier": "urgent",
    "firstSeenAt": "2026-12-14T03:20:01.442Z",
    "unit": "教育科学学院"
+  },
+  {
+   "id": "13c7f20b1f3d176b",
+   "sourceId": "em-tzgg",
+   "sourceName": "经济与管理学院·通知公告",
+   "school": "scnu",
+   "title": "关于编制和提交2025年学位点建设年度报告的通知",
+   "url": "https://module.scnu.edu.cn/article-3694-11243-1.html",
+   "date": "2026-11-06",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-14T03:50:34.205Z",
+   "unit": "经济与管理学院"
   },
   {
    "id": "1329769ad8d853cc",
@@ -436,6 +528,36 @@
    "unit": "法学院"
   },
   {
+   "id": "f0555761e9610c19",
+   "sourceId": "geo-yjs-tzgg",
+   "sourceName": "地理科学学院·研究生通知公告",
+   "school": "scnu",
+   "title": "2025-07-01地理科学学院2025年秋季博士学位答辩安排表",
+   "url": "http://geography.scnu.edu.cn/a/20250701/1908.html",
+   "date": "2025-07-01",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-14T03:50:34.205Z",
+   "unit": "地理科学学院"
+  },
+  {
+   "id": "90cc61b54b38790a",
+   "sourceId": "geo-yjs-tzgg",
+   "sourceName": "地理科学学院·研究生通知公告",
+   "school": "scnu",
+   "title": "2025-06-05地理科学学院2025年秋季硕士学位答辩安排表",
+   "url": "http://geography.scnu.edu.cn/a/20250605/1898.html",
+   "date": "2025-06-05",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-14T03:50:34.205Z",
+   "unit": "地理科学学院"
+  },
+  {
    "id": "32b68bfe670dd619",
    "sourceId": "fxy-bks-tzgg",
    "sourceName": "法学院·本科生教学通知公告",
@@ -464,6 +586,36 @@
    "tier": "digest",
    "firstSeenAt": "2026-12-14T03:20:01.442Z",
    "unit": "法学院"
+  },
+  {
+   "id": "2c7f01e64dbf5577",
+   "sourceId": "geo-yjs-tzgg",
+   "sourceName": "地理科学学院·研究生通知公告",
+   "school": "scnu",
+   "title": "2025-04-09地理科学学院2025年夏季博士学位答辩安排表",
+   "url": "http://geography.scnu.edu.cn/a/20250409/1869.html",
+   "date": "2025-04-09",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-14T03:50:34.205Z",
+   "unit": "地理科学学院"
+  },
+  {
+   "id": "a6d89f2edaa9d537",
+   "sourceId": "geo-yjs-tzgg",
+   "sourceName": "地理科学学院·研究生通知公告",
+   "school": "scnu",
+   "title": "2025-04-08地理科学学院2025年夏季硕士学位答辩安排表",
+   "url": "http://geography.scnu.edu.cn/a/20250408/1868.html",
+   "date": "2025-04-08",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-14T03:50:34.205Z",
+   "unit": "地理科学学院"
   },
   {
    "id": "c37d18acee97bcc7",
@@ -630,6 +782,36 @@
    "tier": "urgent",
    "firstSeenAt": "2026-12-14T03:20:01.442Z",
    "unit": "法学院"
+  },
+  {
+   "id": "0fbca5fcb18e25fa",
+   "sourceId": "geo-yjs-tzgg",
+   "sourceName": "地理科学学院·研究生通知公告",
+   "school": "scnu",
+   "title": "2021-01-05华南师范大学地理科学学院2021年接收推荐免试攻读硕士学位研究生章程",
+   "url": "http://geography.scnu.edu.cn/a/20210105/1047.html",
+   "date": "2021-01-05",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-14T03:50:34.205Z",
+   "unit": "地理科学学院"
+  },
+  {
+   "id": "300e5135e079bdcc",
+   "sourceId": "geo-yjs-tzgg",
+   "sourceName": "地理科学学院·研究生通知公告",
+   "school": "scnu",
+   "title": "培养方案",
+   "url": "http://geography.scnu.edu.cn/yanjiusheng/peiyangfangan/",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-14T03:50:34.205Z",
+   "unit": "地理科学学院"
   }
  ]
 }

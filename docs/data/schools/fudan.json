@@ -3,7 +3,7 @@
  "name": "复旦大学",
  "province": "上海市",
  "city": "",
- "generatedAt": "2026-12-14T03:24:34.748Z",
+ "generatedAt": "2026-12-14T03:55:04.691Z",
  "total": 4,
  "bySource": [
   {
@@ -33,6 +33,36 @@
     "法学院·通知公告"
    ],
    "count": 1
+  },
+  {
+   "id": "大数据学院",
+   "name": "大数据学院",
+   "sources": [],
+   "count": 0
+  },
+  {
+   "id": "化学系",
+   "name": "化学系",
+   "sources": [],
+   "count": 0
+  },
+  {
+   "id": "计算与智能创新学院",
+   "name": "计算与智能创新学院",
+   "sources": [],
+   "count": 0
+  },
+  {
+   "id": "生命科学学院",
+   "name": "生命科学学院",
+   "sources": [],
+   "count": 0
+  },
+  {
+   "id": "数学科学学院",
+   "name": "数学科学学院",
+   "sources": [],
+   "count": 0
   }
  ],
  "sourceCatalog": [
@@ -41,12 +71,48 @@
    "name": "教务·通知公告",
    "url": "https://jwc.fudan.edu.cn/",
    "unit": "教务"
+  },
+  {
+   "id": "cs-zytz",
+   "name": "计算与智能创新学院·重要通知",
+   "url": "https://cs.fudan.edu.cn/24257/list.htm",
+   "unit": "计算与智能创新学院"
+  },
+  {
+   "id": "math-tzgg",
+   "name": "数学科学学院·通知公告",
+   "url": "https://math.fudan.edu.cn/30286/list.htm",
+   "unit": "数学科学学院"
+  },
+  {
+   "id": "chemistry-tzgg",
+   "name": "化学系·通知公告",
+   "url": "https://chemistry.fudan.edu.cn/45208/list.htm",
+   "unit": "化学系"
+  },
+  {
+   "id": "life-tzgg",
+   "name": "生命科学学院·通知公告",
+   "url": "https://life.fudan.edu.cn/28139/list.htm",
+   "unit": "生命科学学院"
+  },
+  {
+   "id": "law-tzgg",
+   "name": "法学院·通知公告",
+   "url": "https://law.fudan.edu.cn/28093/list.htm",
+   "unit": "法学院"
+  },
+  {
+   "id": "sds-xwgg",
+   "name": "大数据学院·新闻公告",
+   "url": "https://sds.fudan.edu.cn/17412/list.htm",
+   "unit": "大数据学院"
   }
  ],
  "sourceChecks": {
   "jwc-tzgg": {
    "name": "教务·通知公告",
-   "checkedAt": "2026-12-14T03:15:19.464Z",
+   "checkedAt": "2026-12-14T03:45:39.592Z",
    "lastSuccessAt": "2026-12-08T15:55:05.240Z",
    "outcome": "network",
    "status": null,
@@ -54,7 +120,7 @@
   },
   "cs-zytz": {
    "name": "计算与智能创新学院·重要通知",
-   "checkedAt": "2026-12-14T03:15:15.555Z",
+   "checkedAt": "2026-12-14T03:45:32.791Z",
    "lastSuccessAt": null,
    "outcome": "network",
    "status": null,
@@ -62,7 +128,7 @@
   },
   "math-tzgg": {
    "name": "数学科学学院·通知公告",
-   "checkedAt": "2026-12-14T03:15:15.555Z",
+   "checkedAt": "2026-12-14T03:45:32.791Z",
    "lastSuccessAt": null,
    "outcome": "network",
    "status": null,
@@ -70,7 +136,7 @@
   },
   "chemistry-tzgg": {
    "name": "化学系·通知公告",
-   "checkedAt": "2026-12-14T03:15:15.555Z",
+   "checkedAt": "2026-12-14T03:45:32.791Z",
    "lastSuccessAt": null,
    "outcome": "network",
    "status": null,
@@ -78,7 +144,7 @@
   },
   "life-tzgg": {
    "name": "生命科学学院·通知公告",
-   "checkedAt": "2026-12-14T03:15:15.555Z",
+   "checkedAt": "2026-12-14T03:45:32.791Z",
    "lastSuccessAt": null,
    "outcome": "network",
    "status": null,
@@ -86,7 +152,7 @@
   },
   "law-tzgg": {
    "name": "法学院·通知公告",
-   "checkedAt": "2026-12-14T03:15:15.555Z",
+   "checkedAt": "2026-12-14T03:45:32.791Z",
    "lastSuccessAt": "2026-12-13T23:32:55.520Z",
    "outcome": "network",
    "status": null,
@@ -94,7 +160,7 @@
   },
   "sds-xwgg": {
    "name": "大数据学院·新闻公告",
-   "checkedAt": "2026-12-14T03:15:15.555Z",
+   "checkedAt": "2026-12-14T03:45:32.791Z",
    "lastSuccessAt": null,
    "outcome": "network",
    "status": null,

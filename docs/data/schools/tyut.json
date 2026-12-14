@@ -3,8 +3,8 @@
  "name": "太原理工大学",
  "province": "山西省",
  "city": "太原市",
- "generatedAt": "2026-12-14T03:24:34.748Z",
- "total": 7,
+ "generatedAt": "2026-12-14T03:55:04.691Z",
+ "total": 4,
  "bySource": [
   {
    "sourceId": "physics-tzgg",
@@ -20,22 +20,9 @@
    "sourceId": "math-tzgg",
    "sourceName": "数学学院·通知公告",
    "count": 2
-  },
-  {
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务·通知公告",
-   "count": 3
   }
  ],
  "units": [
-  {
-   "id": "教务",
-   "name": "教务",
-   "sources": [
-    "教务·通知公告"
-   ],
-   "count": 3
-  },
   {
    "id": "数学学院",
    "name": "数学学院",
@@ -59,6 +46,18 @@
     "物理与光电工程学院·通知公告"
    ],
    "count": 1
+  },
+  {
+   "id": "教务",
+   "name": "教务",
+   "sources": [],
+   "count": 0
+  },
+  {
+   "id": "经济管理学院",
+   "name": "经济管理学院",
+   "sources": [],
+   "count": 0
   }
  ],
  "sourceCatalog": [
@@ -67,45 +66,69 @@
    "name": "教务·通知公告",
    "url": "https://jwc.tyut.edu.cn/",
    "unit": "教务"
+  },
+  {
+   "id": "math-tzgg",
+   "name": "数学学院·通知公告",
+   "url": "https://math.tyut.edu.cn/xyxw/tzgg.htm",
+   "unit": "数学学院"
+  },
+  {
+   "id": "physics-tzgg",
+   "name": "物理与光电工程学院·通知公告",
+   "url": "https://wlxy.tyut.edu.cn/index/tzgg.htm",
+   "unit": "物理与光电工程学院"
+  },
+  {
+   "id": "chem-tzgg",
+   "name": "化学工程与技术学院·通知公告",
+   "url": "https://hgxy.tyut.edu.cn/tzgg.htm",
+   "unit": "化学工程与技术学院"
+  },
+  {
+   "id": "econ-tzgg",
+   "name": "经济管理学院·通知公告",
+   "url": "https://jgxy.tyut.edu.cn/",
+   "unit": "经济管理学院"
   }
  ],
  "sourceChecks": {
   "jwc-tzgg": {
    "name": "教务·通知公告",
-   "checkedAt": "2026-12-14T03:22:08.099Z",
-   "lastSuccessAt": "2026-12-14T03:22:08.099Z",
+   "checkedAt": "2026-12-14T03:52:33.729Z",
+   "lastSuccessAt": "2026-12-14T03:52:33.729Z",
    "outcome": "ok",
    "status": 200,
    "items": 5
   },
   "math-tzgg": {
    "name": "数学学院·通知公告",
-   "checkedAt": "2026-12-14T03:22:05.510Z",
-   "lastSuccessAt": "2026-12-14T03:22:05.510Z",
+   "checkedAt": "2026-12-14T03:52:31.849Z",
+   "lastSuccessAt": "2026-12-14T03:52:31.849Z",
    "outcome": "ok",
    "status": 200,
    "items": 15
   },
   "physics-tzgg": {
    "name": "物理与光电工程学院·通知公告",
-   "checkedAt": "2026-12-14T03:22:05.510Z",
-   "lastSuccessAt": "2026-12-14T03:22:05.510Z",
+   "checkedAt": "2026-12-14T03:52:31.849Z",
+   "lastSuccessAt": "2026-12-14T03:52:31.849Z",
    "outcome": "ok",
    "status": 200,
    "items": 5
   },
   "chem-tzgg": {
    "name": "化学工程与技术学院·通知公告",
-   "checkedAt": "2026-12-14T03:22:05.510Z",
-   "lastSuccessAt": "2026-12-14T03:22:05.510Z",
+   "checkedAt": "2026-12-14T03:52:31.849Z",
+   "lastSuccessAt": "2026-12-14T03:52:31.849Z",
    "outcome": "ok",
    "status": 200,
    "items": 10
   },
   "econ-tzgg": {
    "name": "经济管理学院·通知公告",
-   "checkedAt": "2026-12-14T03:22:05.510Z",
-   "lastSuccessAt": "2026-12-14T03:22:05.510Z",
+   "checkedAt": "2026-12-14T03:52:31.849Z",
+   "lastSuccessAt": "2026-12-14T03:52:31.849Z",
    "outcome": "ok",
    "status": 200,
    "items": 6
@@ -171,51 +194,6 @@
    "tier": "digest",
    "firstSeenAt": "2026-12-14T03:22:05.525Z",
    "unit": "数学学院"
-  },
-  {
-   "id": "520b357b99a28b04",
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务·通知公告",
-   "school": "tyut",
-   "title": "关于2027届毕业生图像信息采集的通知",
-   "url": "https://jwc.tyut.edu.cn/content.jsp?urltype=news.NewsContentUrl&wbtreeid=1057&wbnewsid=16915",
-   "date": null,
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-04T09:57:28.075Z",
-   "unit": "教务"
-  },
-  {
-   "id": "5ce3733f613a1569",
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务·通知公告",
-   "school": "tyut",
-   "title": "关于开展2026年微专业报名与选修工作的通知",
-   "url": "https://jwc.tyut.edu.cn/content.jsp?urltype=news.NewsContentUrl&wbtreeid=1057&wbnewsid=16875",
-   "date": null,
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-11-12T15:59:09.208Z",
-   "unit": "教务"
-  },
-  {
-   "id": "335636c3f2ff16c3",
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务·通知公告",
-   "school": "tyut",
-   "title": "关于2025年级2026-2027学年秋季学期人文艺术科学素养类通识选修课的选课通知",
-   "url": "https://jwc.tyut.edu.cn/content.jsp?urltype=news.NewsContentUrl&wbtreeid=1057&wbnewsid=16775",
-   "date": null,
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-11-08T22:46:34.961Z",
-   "unit": "教务"
   }
  ]
 }

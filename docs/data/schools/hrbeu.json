@@ -3,13 +3,18 @@
  "name": "哈尔滨工程大学",
  "province": "黑龙江省",
  "city": "哈尔滨市",
- "generatedAt": "2026-12-14T03:24:34.748Z",
- "total": 9,
+ "generatedAt": "2026-12-14T03:55:04.691Z",
+ "total": 15,
  "bySource": [
   {
    "sourceId": "jwc-tzgg",
    "sourceName": "教务处·通知公告",
    "count": 9
+  },
+  {
+   "sourceId": "cnst-tzgg",
+   "sourceName": "核科学与技术学院·通知公告",
+   "count": 6
   }
  ],
  "units": [
@@ -20,6 +25,44 @@
     "教务处·通知公告"
    ],
    "count": 9
+  },
+  {
+   "id": "核科学与技术学院",
+   "name": "核科学与技术学院",
+   "sources": [
+    "核科学与技术学院·通知公告"
+   ],
+   "count": 6
+  },
+  {
+   "id": "动力与能源工程学院",
+   "name": "动力与能源工程学院",
+   "sources": [],
+   "count": 0
+  },
+  {
+   "id": "经济管理学院",
+   "name": "经济管理学院",
+   "sources": [],
+   "count": 0
+  },
+  {
+   "id": "数学科学学院",
+   "name": "数学科学学院",
+   "sources": [],
+   "count": 0
+  },
+  {
+   "id": "水声工程学院",
+   "name": "水声工程学院",
+   "sources": [],
+   "count": 0
+  },
+  {
+   "id": "外国语学院",
+   "name": "外国语学院",
+   "sources": [],
+   "count": 0
   }
  ],
  "sourceCatalog": [
@@ -28,12 +71,48 @@
    "name": "教务处·通知公告",
    "url": "https://ugs.hrbeu.edu.cn/2821/list.htm",
    "unit": "教务处"
+  },
+  {
+   "id": "pnec-tzgg",
+   "name": "动力与能源工程学院·通知公告",
+   "url": "http://pnec.hrbeu.edu.cn/tzgg.htm",
+   "unit": "动力与能源工程学院"
+  },
+  {
+   "id": "uae-jztz",
+   "name": "水声工程学院·讲座通知",
+   "url": "http://uae.hrbeu.edu.cn/hzjl1/jztz.htm",
+   "unit": "水声工程学院"
+  },
+  {
+   "id": "sem-tzgg",
+   "name": "经济管理学院·通知公告",
+   "url": "http://sem.hrbeu.edu.cn/index/tzgg.htm",
+   "unit": "经济管理学院"
+  },
+  {
+   "id": "math-tzgg",
+   "name": "数学科学学院·通知公告",
+   "url": "http://math.hrbeu.edu.cn/index/tzgg.htm",
+   "unit": "数学科学学院"
+  },
+  {
+   "id": "cnst-tzgg",
+   "name": "核科学与技术学院·通知公告",
+   "url": "http://cnst.hrbeu.edu.cn/cx_xzzx/tzgg.htm",
+   "unit": "核科学与技术学院"
+  },
+  {
+   "id": "fld-tzgg",
+   "name": "外国语学院·通知公告",
+   "url": "http://fld.hrbeu.edu.cn/tzgg.htm",
+   "unit": "外国语学院"
   }
  ],
  "sourceChecks": {
   "jwc-tzgg": {
    "name": "教务处·通知公告",
-   "checkedAt": "2026-12-14T03:17:05.155Z",
+   "checkedAt": "2026-12-14T03:47:45.666Z",
    "lastSuccessAt": "2026-12-13T07:56:01.829Z",
    "outcome": "network",
    "status": null,
@@ -41,7 +120,7 @@
   },
   "pnec-tzgg": {
    "name": "动力与能源工程学院·通知公告",
-   "checkedAt": "2026-12-14T03:17:00.974Z",
+   "checkedAt": "2026-12-14T03:47:44.664Z",
    "lastSuccessAt": null,
    "outcome": "network",
    "status": null,
@@ -49,7 +128,7 @@
   },
   "uae-jztz": {
    "name": "水声工程学院·讲座通知",
-   "checkedAt": "2026-12-14T03:17:00.974Z",
+   "checkedAt": "2026-12-14T03:47:44.664Z",
    "lastSuccessAt": null,
    "outcome": "network",
    "status": null,
@@ -57,7 +136,7 @@
   },
   "sem-tzgg": {
    "name": "经济管理学院·通知公告",
-   "checkedAt": "2026-12-14T03:17:00.974Z",
+   "checkedAt": "2026-12-14T03:47:44.664Z",
    "lastSuccessAt": null,
    "outcome": "network",
    "status": null,
@@ -65,7 +144,7 @@
   },
   "math-tzgg": {
    "name": "数学科学学院·通知公告",
-   "checkedAt": "2026-12-14T03:17:00.974Z",
+   "checkedAt": "2026-12-14T03:47:44.664Z",
    "lastSuccessAt": null,
    "outcome": "network",
    "status": null,
@@ -73,15 +152,15 @@
   },
   "cnst-tzgg": {
    "name": "核科学与技术学院·通知公告",
-   "checkedAt": "2026-12-14T03:17:00.974Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-14T03:47:44.664Z",
+   "lastSuccessAt": "2026-12-14T03:47:44.664Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 18
   },
   "fld-tzgg": {
    "name": "外国语学院·通知公告",
-   "checkedAt": "2026-12-14T03:17:00.974Z",
+   "checkedAt": "2026-12-14T03:47:44.664Z",
    "lastSuccessAt": null,
    "outcome": "network",
    "status": null,
@@ -181,6 +260,21 @@
    "unit": "教务处"
   },
   {
+   "id": "e34c6213a21f49ac",
+   "sourceId": "cnst-tzgg",
+   "sourceName": "核科学与技术学院·通知公告",
+   "school": "hrbeu",
+   "title": "核科学与技术学院2027年以硕博连读方式攻读博士学位秋季学期招生工作通知 2026.12.03",
+   "url": "http://cnst.hrbeu.edu.cn/info/1046/19081.htm",
+   "date": "2026-12-03",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-14T03:47:44.680Z",
+   "unit": "核科学与技术学院"
+  },
+  {
    "id": "174b124db0ad20c5",
    "sourceId": "jwc-tzgg",
    "sourceName": "教务处·通知公告",
@@ -224,6 +318,81 @@
    "tier": "urgent",
    "firstSeenAt": "2026-12-13T07:36:25.155Z",
    "unit": "教务处"
+  },
+  {
+   "id": "383c8ed9e52ec8eb",
+   "sourceId": "cnst-tzgg",
+   "sourceName": "核科学与技术学院·通知公告",
+   "school": "hrbeu",
+   "title": "关于2025年度黑龙江省科学技术奖励候选项目的公示 2026.10.16",
+   "url": "http://cnst.hrbeu.edu.cn/info/1046/18671.htm",
+   "date": "2026-10-16",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-14T03:47:44.680Z",
+   "unit": "核科学与技术学院"
+  },
+  {
+   "id": "4284b0f901eeb681",
+   "sourceId": "cnst-tzgg",
+   "sourceName": "核科学与技术学院·通知公告",
+   "school": "hrbeu",
+   "title": "核科学与技术学院2027年预推免工作通知 2026.09.03",
+   "url": "https://mp.weixin.qq.com/s/QaXkuk9XPnqC6ky_c3ex8w",
+   "date": "2026-09-03",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-14T03:47:44.680Z",
+   "unit": "核科学与技术学院"
+  },
+  {
+   "id": "3d475e2514cfb4af",
+   "sourceId": "cnst-tzgg",
+   "sourceName": "核科学与技术学院·通知公告",
+   "school": "hrbeu",
+   "title": "核科学与技术学院关于2025级学习成绩优秀本科生转专业工作宣讲会的通知 2026.04.20",
+   "url": "http://cnst.hrbeu.edu.cn/info/1046/17581.htm",
+   "date": "2026-04-20",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-14T03:47:44.680Z",
+   "unit": "核科学与技术学院"
+  },
+  {
+   "id": "07c8c9a34d82f80a",
+   "sourceId": "cnst-tzgg",
+   "sourceName": "核科学与技术学院·通知公告",
+   "school": "hrbeu",
+   "title": "核科学与技术学院2026年预推免工作通知 2025.09.07",
+   "url": "http://cnst.hrbeu.edu.cn/info/1046/4553.htm",
+   "date": "2025-09-07",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-14T03:47:44.680Z",
+   "unit": "核科学与技术学院"
+  },
+  {
+   "id": "ecae4bf827fd9a93",
+   "sourceId": "cnst-tzgg",
+   "sourceName": "核科学与技术学院·通知公告",
+   "school": "hrbeu",
+   "title": "核科学与技术学院关于2024级学习成绩优秀本科生转专业工作宣讲会的通知 2025.04.18",
+   "url": "http://cnst.hrbeu.edu.cn/info/1046/4491.htm",
+   "date": "2025-04-18",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-14T03:47:44.680Z",
+   "unit": "核科学与技术学院"
   }
  ]
 }

@@ -3,8 +3,8 @@
  "name": "北京大学",
  "province": "北京市",
  "city": "",
- "generatedAt": "2026-12-14T03:24:34.748Z",
- "total": 41,
+ "generatedAt": "2026-12-14T03:55:04.691Z",
+ "total": 40,
  "bySource": [
   {
    "sourceId": "jwc-tzgg",
@@ -30,11 +30,6 @@
    "sourceId": "econ-tzgg",
    "sourceName": "经济学院·通知公告",
    "count": 14
-  },
-  {
-   "sourceId": "chinese-bxgg",
-   "sourceName": "中国语言文学系·本系公告",
-   "count": 1
   }
  ],
  "units": [
@@ -79,12 +74,16 @@
    "count": 3
   },
   {
+   "id": "物理学院",
+   "name": "物理学院",
+   "sources": [],
+   "count": 0
+  },
+  {
    "id": "中国语言文学系",
    "name": "中国语言文学系",
-   "sources": [
-    "中国语言文学系·本系公告"
-   ],
-   "count": 1
+   "sources": [],
+   "count": 0
   }
  ],
  "sourceCatalog": [
@@ -93,12 +92,48 @@
    "name": "教务·通知公告",
    "url": "https://dean.pku.edu.cn/web/notice.php",
    "unit": "教务"
+  },
+  {
+   "id": "eecs-tzgg",
+   "name": "信息科学技术学院·通知公告",
+   "url": "https://eecs.pku.edu.cn/jyjx/tzgg.htm",
+   "unit": "信息科学技术学院"
+  },
+  {
+   "id": "math-zygg",
+   "name": "数学科学学院·重要公告",
+   "url": "https://math.pku.edu.cn/zygg/index.htm",
+   "unit": "数学科学学院"
+  },
+  {
+   "id": "phy-tzgg",
+   "name": "物理学院·通知公告",
+   "url": "https://www.phy.pku.edu.cn/xwgg/tzgg.htm",
+   "unit": "物理学院"
+  },
+  {
+   "id": "bio-tzgg",
+   "name": "生命科学学院·通知公告",
+   "url": "https://www.bio.pku.edu.cn/homes/Index/news/21/21.html",
+   "unit": "生命科学学院"
+  },
+  {
+   "id": "chinese-bxgg",
+   "name": "中国语言文学系·本系公告",
+   "url": "https://chinese.pku.edu.cn/xwgg/bxgg/index.htm",
+   "unit": "中国语言文学系"
+  },
+  {
+   "id": "econ-tzgg",
+   "name": "经济学院·通知公告",
+   "url": "https://econ.pku.edu.cn/jxxm_20211101101134110383/jxtzgg/index.htm",
+   "unit": "经济学院"
   }
  ],
  "sourceChecks": {
   "jwc-tzgg": {
    "name": "教务·通知公告",
-   "checkedAt": "2026-12-14T03:19:44.246Z",
+   "checkedAt": "2026-12-14T03:50:18.644Z",
    "lastSuccessAt": "2026-12-13T23:35:16.791Z",
    "outcome": "network",
    "status": null,
@@ -106,7 +141,7 @@
   },
   "eecs-tzgg": {
    "name": "信息科学技术学院·通知公告",
-   "checkedAt": "2026-12-14T03:19:40.658Z",
+   "checkedAt": "2026-12-14T03:50:17.688Z",
    "lastSuccessAt": "2026-12-13T23:35:15.551Z",
    "outcome": "network",
    "status": null,
@@ -114,7 +149,7 @@
   },
   "math-zygg": {
    "name": "数学科学学院·重要公告",
-   "checkedAt": "2026-12-14T03:19:40.658Z",
+   "checkedAt": "2026-12-14T03:50:17.688Z",
    "lastSuccessAt": "2026-12-13T23:35:15.551Z",
    "outcome": "network",
    "status": null,
@@ -122,7 +157,7 @@
   },
   "phy-tzgg": {
    "name": "物理学院·通知公告",
-   "checkedAt": "2026-12-14T03:19:40.658Z",
+   "checkedAt": "2026-12-14T03:50:17.688Z",
    "lastSuccessAt": "2026-12-13T23:35:15.551Z",
    "outcome": "network",
    "status": null,
@@ -130,15 +165,15 @@
   },
   "bio-tzgg": {
    "name": "生命科学学院·通知公告",
-   "checkedAt": "2026-12-14T03:19:40.658Z",
-   "lastSuccessAt": "2026-12-14T03:19:40.658Z",
+   "checkedAt": "2026-12-14T03:50:17.688Z",
+   "lastSuccessAt": "2026-12-14T03:50:17.688Z",
    "outcome": "ok",
    "status": 200,
    "items": 20
   },
   "chinese-bxgg": {
    "name": "中国语言文学系·本系公告",
-   "checkedAt": "2026-12-14T03:19:40.658Z",
+   "checkedAt": "2026-12-14T03:50:17.688Z",
    "lastSuccessAt": "2026-12-13T23:35:15.551Z",
    "outcome": "network",
    "status": null,
@@ -146,7 +181,7 @@
   },
   "econ-tzgg": {
    "name": "经济学院·通知公告",
-   "checkedAt": "2026-12-14T03:19:40.658Z",
+   "checkedAt": "2026-12-14T03:50:17.688Z",
    "lastSuccessAt": "2026-12-13T23:35:15.551Z",
    "outcome": "network",
    "status": null,
@@ -762,21 +797,6 @@
    "tier": "urgent",
    "firstSeenAt": "2026-12-13T23:35:15.560Z",
    "unit": "经济学院"
-  },
-  {
-   "id": "ec838d483a2e3752",
-   "sourceId": "chinese-bxgg",
-   "sourceName": "中国语言文学系·本系公告",
-   "school": "pku",
-   "title": "2026年秋季学期中文系博士学位论文答辩信息",
-   "url": "https://chinese.pku.edu.cn/jyjx/yjspy/596f13f490164abe989d41d633ad586f.htm",
-   "date": null,
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-13T17:26:27.068Z",
-   "unit": "中国语言文学系"
   }
  ]
 }

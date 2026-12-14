@@ -3,8 +3,8 @@
  "name": "吉林大学",
  "province": "吉林省",
  "city": "长春市",
- "generatedAt": "2026-12-14T03:24:34.748Z",
- "total": 67,
+ "generatedAt": "2026-12-14T03:55:04.691Z",
+ "total": 57,
  "bySource": [
   {
    "sourceId": "life-tzgg",
@@ -29,18 +29,10 @@
   {
    "sourceId": "law-tzgg",
    "sourceName": "法学院·通知公告",
-   "count": 15
+   "count": 5
   }
  ],
  "units": [
-  {
-   "id": "法学院",
-   "name": "法学院",
-   "sources": [
-    "法学院·通知公告"
-   ],
-   "count": 15
-  },
   {
    "id": "生命科学学院",
    "name": "生命科学学院",
@@ -72,6 +64,26 @@
     "教务处·通知公告"
    ],
    "count": 11
+  },
+  {
+   "id": "法学院",
+   "name": "法学院",
+   "sources": [
+    "法学院·通知公告"
+   ],
+   "count": 5
+  },
+  {
+   "id": "数学学院",
+   "name": "数学学院",
+   "sources": [],
+   "count": 0
+  },
+  {
+   "id": "物理学院",
+   "name": "物理学院",
+   "sources": [],
+   "count": 0
   }
  ],
  "sourceCatalog": [
@@ -80,12 +92,48 @@
    "name": "教务处·通知公告",
    "url": "https://jwc.jlu.edu.cn/zxzx/tzgg.htm",
    "unit": "教务处"
+  },
+  {
+   "id": "math-xxgg",
+   "name": "数学学院·信息公告",
+   "url": "https://math.jlu.edu.cn/xsyd1/bksgl/xxgg.htm",
+   "unit": "数学学院"
+  },
+  {
+   "id": "phy-tzgg",
+   "name": "物理学院·通知公告",
+   "url": "https://phy.jlu.edu.cn/xzgz/tzgg.htm",
+   "unit": "物理学院"
+  },
+  {
+   "id": "chem-tzgg",
+   "name": "化学学院·通知公告",
+   "url": "https://chem.jlu.edu.cn/xwtz/tzgg.htm",
+   "unit": "化学学院"
+  },
+  {
+   "id": "life-tzgg",
+   "name": "生命科学学院·通知公告",
+   "url": "https://life.jlu.edu.cn/tzgg.htm",
+   "unit": "生命科学学院"
+  },
+  {
+   "id": "law-tzgg",
+   "name": "法学院·通知公告",
+   "url": "https://law.jlu.edu.cn/rcpy/tzgg.htm",
+   "unit": "法学院"
+  },
+  {
+   "id": "auto-jxtz",
+   "name": "汽车工程学院·教学通知",
+   "url": "https://auto.jlu.edu.cn/bkjx/jxtz.htm",
+   "unit": "汽车工程学院"
   }
  ],
  "sourceChecks": {
   "jwc-tzgg": {
    "name": "教务处·通知公告",
-   "checkedAt": "2026-12-14T03:17:36.397Z",
+   "checkedAt": "2026-12-14T03:48:16.790Z",
    "lastSuccessAt": "2026-12-13T23:34:30.897Z",
    "outcome": "network",
    "status": null,
@@ -93,7 +141,7 @@
   },
   "math-xxgg": {
    "name": "数学学院·信息公告",
-   "checkedAt": "2026-12-14T03:17:35.537Z",
+   "checkedAt": "2026-12-14T03:48:15.700Z",
    "lastSuccessAt": null,
    "outcome": "network",
    "status": null,
@@ -101,7 +149,7 @@
   },
   "phy-tzgg": {
    "name": "物理学院·通知公告",
-   "checkedAt": "2026-12-14T03:17:35.537Z",
+   "checkedAt": "2026-12-14T03:48:15.700Z",
    "lastSuccessAt": null,
    "outcome": "network",
    "status": null,
@@ -109,7 +157,7 @@
   },
   "chem-tzgg": {
    "name": "化学学院·通知公告",
-   "checkedAt": "2026-12-14T03:17:35.537Z",
+   "checkedAt": "2026-12-14T03:48:15.700Z",
    "lastSuccessAt": "2026-12-13T23:34:29.109Z",
    "outcome": "network",
    "status": null,
@@ -117,7 +165,7 @@
   },
   "life-tzgg": {
    "name": "生命科学学院·通知公告",
-   "checkedAt": "2026-12-14T03:17:35.537Z",
+   "checkedAt": "2026-12-14T03:48:15.700Z",
    "lastSuccessAt": "2026-12-13T23:34:29.109Z",
    "outcome": "network",
    "status": null,
@@ -125,7 +173,7 @@
   },
   "law-tzgg": {
    "name": "法学院·通知公告",
-   "checkedAt": "2026-12-14T03:17:35.537Z",
+   "checkedAt": "2026-12-14T03:48:15.700Z",
    "lastSuccessAt": "2026-12-13T23:34:29.109Z",
    "outcome": "network",
    "status": null,
@@ -133,7 +181,7 @@
   },
   "auto-jxtz": {
    "name": "汽车工程学院·教学通知",
-   "checkedAt": "2026-12-14T03:17:35.537Z",
+   "checkedAt": "2026-12-14T03:48:15.700Z",
    "lastSuccessAt": "2026-12-13T23:34:29.109Z",
    "outcome": "network",
    "status": null,
@@ -991,156 +1039,6 @@
    "school": "jlu",
    "title": "关于法学院2024级陈琪同学思想政治理论课实践教学课程成绩更正的公示",
    "url": "https://law.jlu.edu.cn/info/1087/25543.htm",
-   "date": null,
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-13T23:34:29.118Z",
-   "unit": "法学院"
-  },
-  {
-   "id": "0c8a49f20c43de16",
-   "sourceId": "law-tzgg",
-   "sourceName": "法学院·通知公告",
-   "school": "jlu",
-   "title": "关于法学院2025级孙宇星同学形势与政策Ⅱ课程成绩更正的公示",
-   "url": "https://law.jlu.edu.cn/info/1087/25530.htm",
-   "date": null,
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-13T23:34:29.118Z",
-   "unit": "法学院"
-  },
-  {
-   "id": "de990b76a693ea98",
-   "sourceId": "law-tzgg",
-   "sourceName": "法学院·通知公告",
-   "school": "jlu",
-   "title": "关于法学院2024级宫书睿同学思想政治理论课实践教学课程成绩更正的公示",
-   "url": "https://law.jlu.edu.cn/info/1087/25528.htm",
-   "date": null,
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-13T23:34:29.118Z",
-   "unit": "法学院"
-  },
-  {
-   "id": "fc88927c8cfec204",
-   "sourceId": "law-tzgg",
-   "sourceName": "法学院·通知公告",
-   "school": "jlu",
-   "title": "关于法学院2024级刘涵同学思想政治理论课实践教学课程成绩更正的公示",
-   "url": "https://law.jlu.edu.cn/info/1087/25527.htm",
-   "date": null,
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-13T23:34:29.118Z",
-   "unit": "法学院"
-  },
-  {
-   "id": "293812ae0d6ee236",
-   "sourceId": "law-tzgg",
-   "sourceName": "法学院·通知公告",
-   "school": "jlu",
-   "title": "关于公示法学院2027年拟推荐优秀应届本科毕业生免试攻读研究生名单的通知",
-   "url": "https://law.jlu.edu.cn/info/1087/25456.htm",
-   "date": null,
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-13T23:34:29.118Z",
-   "unit": "法学院"
-  },
-  {
-   "id": "89f24679dbf2d7e4",
-   "sourceId": "law-tzgg",
-   "sourceName": "法学院·通知公告",
-   "school": "jlu",
-   "title": "关于公示法学院2027年推荐优秀应届本科毕业生免试攻读研究生综合排名的通知",
-   "url": "https://law.jlu.edu.cn/info/1087/25437.htm",
-   "date": null,
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-13T23:34:29.118Z",
-   "unit": "法学院"
-  },
-  {
-   "id": "f5f6a125943b56e7",
-   "sourceId": "law-tzgg",
-   "sourceName": "法学院·通知公告",
-   "school": "jlu",
-   "title": "关于公示法学院2027年推荐优秀应届本科毕业生免试攻读研究生素质类项目加分名单的通知",
-   "url": "https://law.jlu.edu.cn/info/1087/25432.htm",
-   "date": null,
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-13T23:34:29.118Z",
-   "unit": "法学院"
-  },
-  {
-   "id": "c7a60e39e182d068",
-   "sourceId": "law-tzgg",
-   "sourceName": "法学院·通知公告",
-   "school": "jlu",
-   "title": "关于公示法学院2027年推荐优秀应届本科毕业生免试攻读研究生学业成绩排名的通知",
-   "url": "https://law.jlu.edu.cn/info/1087/25426.htm",
-   "date": null,
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-13T23:34:29.118Z",
-   "unit": "法学院"
-  },
-  {
-   "id": "a7b95334e429f891",
-   "sourceId": "law-tzgg",
-   "sourceName": "法学院·通知公告",
-   "school": "jlu",
-   "title": "关于公示法学院2023级本科生推免成绩中限定选修课程的通知",
-   "url": "https://law.jlu.edu.cn/info/1087/25425.htm",
-   "date": null,
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-13T23:34:29.118Z",
-   "unit": "法学院"
-  },
-  {
-   "id": "5f902427ff708de5",
-   "sourceId": "law-tzgg",
-   "sourceName": "法学院·通知公告",
-   "school": "jlu",
-   "title": "法学院2027年推荐优秀应届本科毕业生免试攻读研究生工作实施细则及素质类项目加分标准",
-   "url": "https://law.jlu.edu.cn/info/1087/25424.htm",
-   "date": null,
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-13T23:34:29.118Z",
-   "unit": "法学院"
-  },
-  {
-   "id": "351e15171a4d3f78",
-   "sourceId": "law-tzgg",
-   "sourceName": "法学院·通知公告",
-   "school": "jlu",
-   "title": "关于公示法学院2026年度“大学生创新创业训练计划”拟立项名单的通知",
-   "url": "https://law.jlu.edu.cn/info/1087/25218.htm",
    "date": null,
    "tag": null,
    "category": null,

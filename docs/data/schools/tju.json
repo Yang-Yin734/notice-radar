@@ -3,7 +3,7 @@
  "name": "天津大学",
  "province": "天津市",
  "city": "",
- "generatedAt": "2026-12-14T03:24:34.748Z",
+ "generatedAt": "2026-12-14T03:55:04.691Z",
  "total": 4,
  "bySource": [
   {
@@ -20,6 +20,30 @@
     "本科生院·通知公告"
    ],
    "count": 4
+  },
+  {
+   "id": "法学院",
+   "name": "法学院",
+   "sources": [],
+   "count": 0
+  },
+  {
+   "id": "机械工程学院",
+   "name": "机械工程学院",
+   "sources": [],
+   "count": 0
+  },
+  {
+   "id": "计算机学院",
+   "name": "计算机学院",
+   "sources": [],
+   "count": 0
+  },
+  {
+   "id": "数学学院",
+   "name": "数学学院",
+   "sources": [],
+   "count": 0
   }
  ],
  "sourceCatalog": [
@@ -28,12 +52,36 @@
    "name": "本科生院·通知公告",
    "url": "https://oaa.tju.edu.cn/bszy/tzgg.htm",
    "unit": "本科生院"
+  },
+  {
+   "id": "law-tzgg",
+   "name": "法学院·通知公告",
+   "url": "https://law.tju.edu.cn/tzgg.htm",
+   "unit": "法学院"
+  },
+  {
+   "id": "math-tzgg",
+   "name": "数学学院·通知公告",
+   "url": "https://math.tju.edu.cn/",
+   "unit": "数学学院"
+  },
+  {
+   "id": "cs-tzgg",
+   "name": "计算机学院·通知公告",
+   "url": "https://cs.tju.edu.cn/xwgg/notices.htm",
+   "unit": "计算机学院"
+  },
+  {
+   "id": "me-tzgg",
+   "name": "机械工程学院·通知公告",
+   "url": "https://me.tju.edu.cn/xwzx/tzgg.htm",
+   "unit": "机械工程学院"
   }
  ],
  "sourceChecks": {
   "oaa-tzgg": {
    "name": "本科生院·通知公告",
-   "checkedAt": "2026-12-14T03:21:51.240Z",
+   "checkedAt": "2026-12-14T03:52:21.237Z",
    "lastSuccessAt": "2026-12-13T23:36:27.065Z",
    "outcome": "network",
    "status": null,
@@ -41,7 +89,7 @@
   },
   "law-tzgg": {
    "name": "法学院·通知公告",
-   "checkedAt": "2026-12-14T03:21:50.436Z",
+   "checkedAt": "2026-12-14T03:52:20.378Z",
    "lastSuccessAt": null,
    "outcome": "network",
    "status": null,
@@ -49,7 +97,7 @@
   },
   "math-tzgg": {
    "name": "数学学院·通知公告",
-   "checkedAt": "2026-12-14T03:21:50.436Z",
+   "checkedAt": "2026-12-14T03:52:20.378Z",
    "lastSuccessAt": null,
    "outcome": "network",
    "status": null,
@@ -57,7 +105,7 @@
   },
   "cs-tzgg": {
    "name": "计算机学院·通知公告",
-   "checkedAt": "2026-12-14T03:21:50.436Z",
+   "checkedAt": "2026-12-14T03:52:20.378Z",
    "lastSuccessAt": null,
    "outcome": "network",
    "status": null,
@@ -65,7 +113,7 @@
   },
   "me-tzgg": {
    "name": "机械工程学院·通知公告",
-   "checkedAt": "2026-12-14T03:21:50.436Z",
+   "checkedAt": "2026-12-14T03:52:20.378Z",
    "lastSuccessAt": null,
    "outcome": "network",
    "status": null,

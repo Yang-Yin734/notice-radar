@@ -3,7 +3,7 @@
  "name": "华中师范大学",
  "province": "湖北省",
  "city": "武汉市",
- "generatedAt": "2026-12-14T03:24:34.748Z",
+ "generatedAt": "2026-12-14T03:55:04.691Z",
  "total": 20,
  "bySource": [
   {
@@ -33,6 +33,30 @@
     "教务处·通知公告"
    ],
    "count": 7
+  },
+  {
+   "id": "法学院",
+   "name": "法学院",
+   "sources": [],
+   "count": 0
+  },
+  {
+   "id": "化学学院",
+   "name": "化学学院",
+   "sources": [],
+   "count": 0
+  },
+  {
+   "id": "计算机学院",
+   "name": "计算机学院",
+   "sources": [],
+   "count": 0
+  },
+  {
+   "id": "数学与统计学学院",
+   "name": "数学与统计学学院",
+   "sources": [],
+   "count": 0
   }
  ],
  "sourceCatalog": [
@@ -41,20 +65,50 @@
    "name": "教务处·通知公告",
    "url": "https://jwc.ccnu.edu.cn/index/tzgg.htm",
    "unit": "教务处"
+  },
+  {
+   "id": "cs-tzgg",
+   "name": "计算机学院·通知公告",
+   "url": "https://cs.ccnu.edu.cn/xwzx/tzgg.htm",
+   "unit": "计算机学院"
+  },
+  {
+   "id": "math-tzgg",
+   "name": "数学与统计学学院·通知公告",
+   "url": "https://maths.ccnu.edu.cn/",
+   "unit": "数学与统计学学院"
+  },
+  {
+   "id": "physics-tzgg",
+   "name": "物理科学与技术学院·通知公告",
+   "url": "https://phy.ccnu.edu.cn/",
+   "unit": "物理科学与技术学院"
+  },
+  {
+   "id": "chem-tzgg",
+   "name": "化学学院·通知公告",
+   "url": "https://chem.ccnu.edu.cn/index/tzgg.htm",
+   "unit": "化学学院"
+  },
+  {
+   "id": "law-tzgg",
+   "name": "法学院·通知公告",
+   "url": "https://law.ccnu.edu.cn/index/tzgg.htm",
+   "unit": "法学院"
   }
  ],
  "sourceChecks": {
   "jwc-tzgg": {
    "name": "教务处·通知公告",
-   "checkedAt": "2026-12-14T03:14:03.166Z",
-   "lastSuccessAt": "2026-12-14T03:14:03.166Z",
+   "checkedAt": "2026-12-14T03:44:21.308Z",
+   "lastSuccessAt": "2026-12-14T03:44:21.308Z",
    "outcome": "ok",
    "status": 200,
    "items": 15
   },
   "cs-tzgg": {
    "name": "计算机学院·通知公告",
-   "checkedAt": "2026-12-14T03:14:00.196Z",
+   "checkedAt": "2026-12-14T03:44:18.753Z",
    "lastSuccessAt": null,
    "outcome": "network",
    "status": null,
@@ -62,7 +116,7 @@
   },
   "math-tzgg": {
    "name": "数学与统计学学院·通知公告",
-   "checkedAt": "2026-12-14T03:14:00.196Z",
+   "checkedAt": "2026-12-14T03:44:18.753Z",
    "lastSuccessAt": null,
    "outcome": "network",
    "status": null,
@@ -70,15 +124,15 @@
   },
   "physics-tzgg": {
    "name": "物理科学与技术学院·通知公告",
-   "checkedAt": "2026-12-14T03:14:00.196Z",
-   "lastSuccessAt": "2026-12-14T03:14:00.196Z",
+   "checkedAt": "2026-12-14T03:44:18.753Z",
+   "lastSuccessAt": "2026-12-14T03:44:18.753Z",
    "outcome": "ok",
    "status": 200,
    "items": 28
   },
   "chem-tzgg": {
    "name": "化学学院·通知公告",
-   "checkedAt": "2026-12-14T03:14:00.196Z",
+   "checkedAt": "2026-12-14T03:44:18.753Z",
    "lastSuccessAt": null,
    "outcome": "network",
    "status": null,
@@ -86,7 +140,7 @@
   },
   "law-tzgg": {
    "name": "法学院·通知公告",
-   "checkedAt": "2026-12-14T03:14:00.196Z",
+   "checkedAt": "2026-12-14T03:44:18.753Z",
    "lastSuccessAt": null,
    "outcome": "network",
    "status": null,
