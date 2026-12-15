@@ -21,10 +21,15 @@ export function normalizeTitle(input: string): string {
  *
  * 只用于判重，**不参与 makeId**：改这里不能让历史 ID 变掉。
  */
+const contentCoreCache = new Map<string, string>();
+
 export function contentCore(title: string): string {
+  // 合并判重会对同一标题反复算内容核（776 校发布时是热点），缓存住。
+  const cached = contentCoreCache.get(title);
+  if (cached !== undefined) return cached;
   // 标题里并入的日期块（「12.29 2025 …」「… 2026-12-15」）不属于内容本身：
   // 剥掉后，存量旧标题与修正后的新标题才能判成同一件事，不会重复推送。
-  return normalizeTitle(stripTitleDate(title, new Date('2100-01-01T00:00:00Z')).title)
+  const core = normalizeTitle(stripTitleDate(title, new Date('2100-01-01T00:00:00Z')).title)
     .replace(/^关于/, '')
     // 括号里的补充说明：栏目名、文号、承办单位
     .replace(/[（(][^）)]{0,40}[)）]/g, '')
@@ -33,6 +38,9 @@ export function contentCore(title: string): string {
     // "报名工作" 与 "报名" 在公文里是同一件事；这一步要在去掉文种之后做
     .replace(/工作$/, '')
     .replace(/[\s，,。.、：:；;！!？?\-—_·|~/\\]+/g, '');
+  if (contentCoreCache.size > 60000) contentCoreCache.clear();
+  contentCoreCache.set(title, core);
+  return core;
 }
 
 /**

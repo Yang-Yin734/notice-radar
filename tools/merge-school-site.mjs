@@ -19,7 +19,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { createHash } from 'node:crypto';
 import { fileURLToPath } from 'node:url';
-import { collapseDuplicateNotices, fixNoticeDate, sameEvent } from '../src/core/normalize.ts';
+import { collapseDuplicateNotices, contentCore, fixNoticeDate, sameEvent } from '../src/core/normalize.ts';
 import { renderRssFeed } from '../src/core/feed.ts';
 
 function unitOf(sourceName) {
@@ -178,14 +178,46 @@ export function mergeSchoolData(baseInput, incomingInput, incomingChecks = {}, n
   const collapsedIds = new Set(fixedBase.filter((item) => !keptIds.has(item.id)).map((item) => item.id));
   const addedIds = [];
 
+  // 匹配索引：逐条线性扫 sameEvent 在大校（上千条）上是 O(n²)，
+  // 776 校发布曾逼近 5 分钟超时。按 id / 内容核建索引，只比同核候选。
+  const byId = new Map(items.map((item) => [item.id, item]));
+  const byCore = new Map();
+  const byUrl = new Map();
+  const indexItem = (item) => {
+    byId.set(item.id, item);
+    const core = contentCore(item.title);
+    const list = byCore.get(core);
+    if (list) list.push(item);
+    else byCore.set(core, [item]);
+    if (item.url) {
+      const urls = byUrl.get(item.url);
+      if (urls) urls.push(item);
+      else byUrl.set(item.url, [item]);
+    }
+  };
+  for (const item of items) indexItem(item);
+  const findIndexed = (incoming) => {
+    const byIdHit = byId.get(incoming.id);
+    if (byIdHit) return byIdHit;
+    const candidates = [
+      ...(byCore.get(contentCore(incoming.title)) ?? []),
+      ...(incoming.url ? byUrl.get(incoming.url) ?? [] : []),
+    ];
+    return candidates.find((item) =>
+      sameEvent(item, incoming) ||
+      (item.school === incoming.school && item.url && item.url === incoming.url && item.date && item.date === incoming.date),
+    );
+  };
+
   for (const raw of incomingItems) {
     if (!raw?.id || !isThisSchool(raw.school)) continue;
     const incoming = fixNoticeDate({ ...clone(raw), school: base.school, unit: raw.unit || unitOf(raw.sourceName) });
-    const match = findMatch(items, incoming);
+    const match = findIndexed(incoming);
     if (match) {
       Object.assign(match, mergeItem(match, incoming));
     } else {
       items.push(incoming);
+      indexItem(incoming);
       addedIds.push(incoming.id);
     }
   }
