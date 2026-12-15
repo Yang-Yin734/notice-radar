@@ -1,0 +1,45 @@
+# 宜宾学院学院级通知源（staging，未接入 registry）
+#
+# 2026-12-15 广州节点直抓探站：以下 3 个源待 doctor 复核（艺术设计学院9条/score86、质量管理与检验检测学部12条/score35、文学与新闻传媒学院15条/score33）。
+# 学院源只采集不推送（collectOnly）。
+
+school: "4151010641"
+name: 宜宾学院
+
+sources:
+  - id: art-tzgg
+    name: 艺术设计学院·通知公告
+    url: https://ycxb.yibinu.edu.cn/tzgg.htm
+    adapter: html-list
+    collectOnly: true
+    selectors:
+      item: '.list li'
+      title: 'a@title'
+      link: 'a@href'
+      date: '.time'
+    include: [选课, 退课, 补选, 重修, 缓考, 补考, 考试, 四六级, 成绩, 学籍, 毕业, 学位, 推免, 保研, 奖学金, 助学金, 报名, 公示, 名单, 转专业, 竞赛, 大创, 培养方案]
+    exclude: [招聘, 招标, 采购, 中标, 成交, 校友, 捐赠]
+
+  - id: sem-tzgg
+    name: 质量管理与检验检测学部·通知公告
+    url: https://zj.yibinu.edu.cn/zhxw/tzgg.htm
+    adapter: html-list
+    collectOnly: true
+    selectors:
+      item: 'table tr'
+      title: 'a@title'
+      link: 'a@href'
+    include: [选课, 退课, 补选, 重修, 缓考, 补考, 考试, 四六级, 成绩, 学籍, 毕业, 学位, 推免, 保研, 奖学金, 助学金, 报名, 公示, 名单, 转专业, 竞赛, 大创, 培养方案]
+    exclude: [招聘, 招标, 采购, 中标, 成交, 校友, 捐赠]
+
+  - id: literature-tzgg
+    name: 文学与新闻传媒学院·通知公告
+    url: https://wxxb.yibinu.edu.cn/
+    adapter: html-list
+    collectOnly: true
+    selectors:
+      item: 'ul li'
+      title: 'a@title'
+      link: 'a@href'
+    include: [选课, 退课, 补选, 重修, 缓考, 补考, 考试, 四六级, 成绩, 学籍, 毕业, 学位, 推免, 保研, 奖学金, 助学金, 报名, 公示, 名单, 转专业, 竞赛, 大创, 培养方案]
+    exclude: [招聘, 招标, 采购, 中标, 成交, 校友, 捐赠]

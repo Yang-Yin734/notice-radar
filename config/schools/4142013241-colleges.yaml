@@ -1,0 +1,82 @@
+# 武昌工学院学院级通知源（staging，未接入 registry）
+#
+# 2026-12-15 广州节点直抓探站：以下 6 个源待 doctor 复核（会计学院18条/score95、人文与教育学院20条/score92、信息与人工智能学院27条/score45、马克思主义学院16条/score45、艺术设计学院21条/score45、体育学院25条/score41）。
+# 学院源只采集不推送（collectOnly）。
+
+school: "4142013241"
+name: 武昌工学院
+
+sources:
+  - id: accounting-tzgg
+    name: 会计学院·通知公告
+    url: https://kj.wuit.cn/
+    adapter: html-list
+    collectOnly: true
+    selectors:
+      item: 'table tr'
+      title: 'a@title'
+      link: 'a@href'
+      date: 'td:last-child'
+    include: [选课, 退课, 补选, 重修, 缓考, 补考, 考试, 四六级, 成绩, 学籍, 毕业, 学位, 推免, 保研, 奖学金, 助学金, 报名, 公示, 名单, 转专业, 竞赛, 大创, 培养方案]
+    exclude: [招聘, 招标, 采购, 中标, 成交, 校友, 捐赠]
+
+  - id: education-tzgg
+    name: 人文与教育学院·通知公告
+    url: https://wyx.wuit.cn/
+    adapter: html-list
+    collectOnly: true
+    selectors:
+      item: 'table tr'
+      title: 'a@title'
+      link: 'a@href'
+      date: 'td:last-child'
+    include: [选课, 退课, 补选, 重修, 缓考, 补考, 考试, 四六级, 成绩, 学籍, 毕业, 学位, 推免, 保研, 奖学金, 助学金, 报名, 公示, 名单, 转专业, 竞赛, 大创, 培养方案]
+    exclude: [招聘, 招标, 采购, 中标, 成交, 校友, 捐赠]
+
+  - id: ai-tzgg
+    name: 信息与人工智能学院·通知公告
+    url: https://dq.wuit.cn/index/tzgg.htm
+    adapter: html-list
+    collectOnly: true
+    selectors:
+      item: 'table tr'
+      title: 'a@title'
+      link: 'a@href'
+    include: [选课, 退课, 补选, 重修, 缓考, 补考, 考试, 四六级, 成绩, 学籍, 毕业, 学位, 推免, 保研, 奖学金, 助学金, 报名, 公示, 名单, 转专业, 竞赛, 大创, 培养方案]
+    exclude: [招聘, 招标, 采购, 中标, 成交, 校友, 捐赠]
+
+  - id: marxism-tzgg
+    name: 马克思主义学院·通知公告
+    url: https://pgb.wuit.cn/tzgg.htm
+    adapter: html-list
+    collectOnly: true
+    selectors:
+      item: 'table tr'
+      title: 'a@title'
+      link: 'a@href'
+    include: [选课, 退课, 补选, 重修, 缓考, 补考, 考试, 四六级, 成绩, 学籍, 毕业, 学位, 推免, 保研, 奖学金, 助学金, 报名, 公示, 名单, 转专业, 竞赛, 大创, 培养方案]
+    exclude: [招聘, 招标, 采购, 中标, 成交, 校友, 捐赠]
+
+  - id: art-tzgg
+    name: 艺术设计学院·通知公告
+    url: https://ysx.wuit.cn/index/tzgg.htm
+    adapter: html-list
+    collectOnly: true
+    selectors:
+      item: 'table tr'
+      title: 'a@title'
+      link: 'a@href'
+    include: [选课, 退课, 补选, 重修, 缓考, 补考, 考试, 四六级, 成绩, 学籍, 毕业, 学位, 推免, 保研, 奖学金, 助学金, 报名, 公示, 名单, 转专业, 竞赛, 大创, 培养方案]
+    exclude: [招聘, 招标, 采购, 中标, 成交, 校友, 捐赠]
+
+  - id: sports-tzgg
+    name: 体育学院·通知公告
+    url: https://jichu.wuit.cn/tzgg.htm
+    adapter: html-list
+    collectOnly: true
+    selectors:
+      item: 'table tr'
+      title: 'a@title'
+      link: 'a@href'
+    include: [选课, 退课, 补选, 重修, 缓考, 补考, 考试, 四六级, 成绩, 学籍, 毕业, 学位, 推免, 保研, 奖学金, 助学金, 报名, 公示, 名单, 转专业, 竞赛, 大创, 培养方案]
+    exclude: [招聘, 招标, 采购, 中标, 成交, 校友, 捐赠]

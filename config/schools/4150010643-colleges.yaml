@@ -1,0 +1,69 @@
+# 重庆三峡学院学院级通知源（staging，未接入 registry）
+#
+# 2026-12-15 广州节点直抓探站：以下 5 个源待 doctor 复核（文学院11条/score82、体育与健康学院11条/score47、工商管理学院12条/score44、电子与信息工程学院9条/score36、土木工程学院12条/score35）。
+# 学院源只采集不推送（collectOnly）。
+
+school: "4150010643"
+name: 重庆三峡学院
+
+sources:
+  - id: literature-tzgg
+    name: 文学院·通知公告
+    url: https://wx.sanxiau.edu.cn/yjsjy/tzgg.htm
+    adapter: html-list
+    collectOnly: true
+    selectors:
+      item: 'ul li'
+      title: 'a@title'
+      link: 'a@href'
+      date: 'span'
+    include: [选课, 退课, 补选, 重修, 缓考, 补考, 考试, 四六级, 成绩, 学籍, 毕业, 学位, 推免, 保研, 奖学金, 助学金, 报名, 公示, 名单, 转专业, 竞赛, 大创, 培养方案]
+    exclude: [招聘, 招标, 采购, 中标, 成交, 校友, 捐赠]
+
+  - id: sports-tzgg
+    name: 体育与健康学院·通知公告
+    url: https://tyx.sanxiau.edu.cn/index/tzgg.htm
+    adapter: html-list
+    collectOnly: true
+    selectors:
+      item: 'table tr'
+      title: 'a@title'
+      link: 'a@href'
+    include: [选课, 退课, 补选, 重修, 缓考, 补考, 考试, 四六级, 成绩, 学籍, 毕业, 学位, 推免, 保研, 奖学金, 助学金, 报名, 公示, 名单, 转专业, 竞赛, 大创, 培养方案]
+    exclude: [招聘, 招标, 采购, 中标, 成交, 校友, 捐赠]
+
+  - id: sem-tzgg
+    name: 工商管理学院·通知公告
+    url: https://jgy.sanxiau.edu.cn/index/tzgg.htm
+    adapter: html-list
+    collectOnly: true
+    selectors:
+      item: 'table tr'
+      title: 'a'
+      link: 'a@href'
+    include: [选课, 退课, 补选, 重修, 缓考, 补考, 考试, 四六级, 成绩, 学籍, 毕业, 学位, 推免, 保研, 奖学金, 助学金, 报名, 公示, 名单, 转专业, 竞赛, 大创, 培养方案]
+    exclude: [招聘, 招标, 采购, 中标, 成交, 校友, 捐赠]
+
+  - id: ee-tzgg
+    name: 电子与信息工程学院·通知公告
+    url: https://dxy.sanxiau.edu.cn/list.jsp?urltype=tree.TreeTempUrl&wbtreeid=1081
+    adapter: html-list
+    collectOnly: true
+    selectors:
+      item: 'ul li'
+      title: 'a@title'
+      link: 'a@href'
+    include: [选课, 退课, 补选, 重修, 缓考, 补考, 考试, 四六级, 成绩, 学籍, 毕业, 学位, 推免, 保研, 奖学金, 助学金, 报名, 公示, 名单, 转专业, 竞赛, 大创, 培养方案]
+    exclude: [招聘, 招标, 采购, 中标, 成交, 校友, 捐赠]
+
+  - id: civil-tzgg
+    name: 土木工程学院·通知公告
+    url: https://tm.sanxiau.edu.cn/tzdt/tzgg.htm
+    adapter: html-list
+    collectOnly: true
+    selectors:
+      item: '.list li'
+      title: 'a@title'
+      link: 'a@href'
+    include: [选课, 退课, 补选, 重修, 缓考, 补考, 考试, 四六级, 成绩, 学籍, 毕业, 学位, 推免, 保研, 奖学金, 助学金, 报名, 公示, 名单, 转专业, 竞赛, 大创, 培养方案]
+    exclude: [招聘, 招标, 采购, 中标, 成交, 校友, 捐赠]

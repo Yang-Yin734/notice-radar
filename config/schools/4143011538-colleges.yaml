@@ -1,0 +1,47 @@
+# 湖南女子学院学院级通知源（staging，未接入 registry）
+#
+# 2026-12-15 广州节点直抓探站：以下 3 个源待 doctor 复核（文学与传播学院19条/score98、马克思主义学院30条/score95、音乐与舞蹈学院12条/score87）。
+# 学院源只采集不推送（collectOnly）。
+
+school: "4143011538"
+name: 湖南女子学院
+
+sources:
+  - id: literature-tzgg
+    name: 文学与传播学院·通知公告
+    url: https://wxy.hnwu.edu.cn/21390/
+    adapter: html-list
+    collectOnly: true
+    selectors:
+      item: 'ul li'
+      title: 'a@title'
+      link: 'a@href'
+      date: 'span'
+    include: [选课, 退课, 补选, 重修, 缓考, 补考, 考试, 四六级, 成绩, 学籍, 毕业, 学位, 推免, 保研, 奖学金, 助学金, 报名, 公示, 名单, 转专业, 竞赛, 大创, 培养方案]
+    exclude: [招聘, 招标, 采购, 中标, 成交, 校友, 捐赠]
+
+  - id: marxism-tzgg
+    name: 马克思主义学院·通知公告
+    url: https://sxzz.hnwu.edu.cn/19082/
+    adapter: html-list
+    collectOnly: true
+    selectors:
+      item: 'ul li'
+      title: 'a@title'
+      link: 'a@href'
+      date: 'span'
+    include: [选课, 退课, 补选, 重修, 缓考, 补考, 考试, 四六级, 成绩, 学籍, 毕业, 学位, 推免, 保研, 奖学金, 助学金, 报名, 公示, 名单, 转专业, 竞赛, 大创, 培养方案]
+    exclude: [招聘, 招标, 采购, 中标, 成交, 校友, 捐赠]
+
+  - id: music-tzgg
+    name: 音乐与舞蹈学院·通知公告
+    url: https://ysby.hnwu.edu.cn/19983/
+    adapter: html-list
+    collectOnly: true
+    selectors:
+      item: 'ul li'
+      title: 'a@title'
+      link: 'a@href'
+      date: 'span'
+    include: [选课, 退课, 补选, 重修, 缓考, 补考, 考试, 四六级, 成绩, 学籍, 毕业, 学位, 推免, 保研, 奖学金, 助学金, 报名, 公示, 名单, 转专业, 竞赛, 大创, 培养方案]
+    exclude: [招聘, 招标, 采购, 中标, 成交, 校友, 捐赠]

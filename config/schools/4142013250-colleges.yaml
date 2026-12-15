@@ -1,0 +1,70 @@
+# 湖北恩施学院学院级通知源（staging，未接入 registry）
+#
+# 2026-12-15 广州节点直抓探站：以下 5 个源待 doctor 复核（财经政法学院8条/score91、艺术与体育学院8条/score80、文化与传媒学院10条/score40、智能工程学院10条/score34、医学部11条/score33）。
+# 学院源只采集不推送（collectOnly）。
+
+school: "4142013250"
+name: 湖北恩施学院
+
+sources:
+  - id: law-tzgg
+    name: 财经政法学院·通知公告
+    url: https://cjzf.hbesxy.edu.cn/xydt/xygg.htm
+    adapter: html-list
+    collectOnly: true
+    selectors:
+      item: '.article-list li'
+      title: 'a'
+      link: 'a@href'
+      date: '.date'
+    include: [选课, 退课, 补选, 重修, 缓考, 补考, 考试, 四六级, 成绩, 学籍, 毕业, 学位, 推免, 保研, 奖学金, 助学金, 报名, 公示, 名单, 转专业, 竞赛, 大创, 培养方案]
+    exclude: [招聘, 招标, 采购, 中标, 成交, 校友, 捐赠]
+
+  - id: art-tzgg
+    name: 艺术与体育学院·通知公告
+    url: https://ytxy.hbesxy.edu.cn/xydt/xygg.htm
+    adapter: html-list
+    collectOnly: true
+    selectors:
+      item: '.article-list li'
+      title: 'a'
+      link: 'a@href'
+      date: '.date'
+    include: [选课, 退课, 补选, 重修, 缓考, 补考, 考试, 四六级, 成绩, 学籍, 毕业, 学位, 推免, 保研, 奖学金, 助学金, 报名, 公示, 名单, 转专业, 竞赛, 大创, 培养方案]
+    exclude: [招聘, 招标, 采购, 中标, 成交, 校友, 捐赠]
+
+  - id: wcxy-tzgg
+    name: 文化与传媒学院·通知公告
+    url: https://wcxy.hbesxy.edu.cn/xydt/xygg.htm
+    adapter: html-list
+    collectOnly: true
+    selectors:
+      item: 'ul li'
+      title: 'a@title'
+      link: 'a@href'
+    include: [选课, 退课, 补选, 重修, 缓考, 补考, 考试, 四六级, 成绩, 学籍, 毕业, 学位, 推免, 保研, 奖学金, 助学金, 报名, 公示, 名单, 转专业, 竞赛, 大创, 培养方案]
+    exclude: [招聘, 招标, 采购, 中标, 成交, 校友, 捐赠]
+
+  - id: engineering-tzgg
+    name: 智能工程学院·通知公告
+    url: https://xgxy.hbesxy.edu.cn/xydt/xygg.htm
+    adapter: html-list
+    collectOnly: true
+    selectors:
+      item: 'ul li'
+      title: 'a@title'
+      link: 'a@href'
+    include: [选课, 退课, 补选, 重修, 缓考, 补考, 考试, 四六级, 成绩, 学籍, 毕业, 学位, 推免, 保研, 奖学金, 助学金, 报名, 公示, 名单, 转专业, 竞赛, 大创, 培养方案]
+    exclude: [招聘, 招标, 采购, 中标, 成交, 校友, 捐赠]
+
+  - id: med-tzgg
+    name: 医学部·通知公告
+    url: https://yxy.hbesxy.edu.cn/xbdt/xbgg.htm
+    adapter: html-list
+    collectOnly: true
+    selectors:
+      item: 'ul li'
+      title: 'a@title'
+      link: 'a@href'
+    include: [选课, 退课, 补选, 重修, 缓考, 补考, 考试, 四六级, 成绩, 学籍, 毕业, 学位, 推免, 保研, 奖学金, 助学金, 报名, 公示, 名单, 转专业, 竞赛, 大创, 培养方案]
+    exclude: [招聘, 招标, 采购, 中标, 成交, 校友, 捐赠]

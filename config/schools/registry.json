@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-14",
+  "updatedAt": "2026-12-15",
   "readme": "适配器市场：登记每个学校预设由谁维护、上次验证是什么时候。加自己的学校见 docs/add-your-school.md；这份文件被 CI 校验（预设文件必须存在、每个 config/schools/*.yaml 都要有登记）。",
   "statusLegend": {
     "verified": "维护者近期亲自跑通过",
@@ -560,15 +560,16 @@
       "name": "合肥大学",
       "city": "合肥",
       "presets": [
-        "config/schools/hfuu.yaml"
+        "config/schools/hfuu.yaml",
+        "config/schools/hfuu-colleges.yaml"
       ],
       "sources": 1,
       "maintainers": [
         "Yang-Yin734"
       ],
       "status": "verified",
-      "lastVerified": "2026-11-08",
-      "notes": "公开教务通知，仅采集"
+      "lastVerified": "2026-12-15",
+      "notes": "公开教务通知，仅采集；学院级通知源 3 个（collectOnly，广州节点直抓，2026-12-15 doctor 验证）"
     },
     {
       "id": "shu",
@@ -847,15 +848,16 @@
       "id": "4114012779",
       "name": "山西应用科技学院",
       "presets": [
-        "config/schools/4114012779.yaml"
+        "config/schools/4114012779.yaml",
+        "config/schools/4114012779-colleges.yaml"
       ],
       "sources": 1,
       "maintainers": [
         "Yang-Yin734"
       ],
       "status": "verified",
-      "lastVerified": "2026-12-14",
-      "notes": "2026-12-14 批量接入：通知列表页，广州节点 doctor 实测可抓；collectOnly=true（只采集不通知）"
+      "lastVerified": "2026-12-15",
+      "notes": "2026-12-14 批量接入：通知列表页，广州节点 doctor 实测可抓；collectOnly=true（只采集不通知）；学院级通知源 6 个（collectOnly，广州节点直抓，2026-12-15 doctor 验证）"
     },
     {
       "id": "4114013534",
@@ -891,15 +893,16 @@
       "id": "4114013598",
       "name": "晋中健康学院",
       "presets": [
-        "config/schools/4114013598.yaml"
+        "config/schools/4114013598.yaml",
+        "config/schools/4114013598-colleges.yaml"
       ],
       "sources": 1,
       "maintainers": [
         "Yang-Yin734"
       ],
       "status": "verified",
-      "lastVerified": "2026-12-14",
-      "notes": "2026-12-14 批量接入：通知列表页，广州节点 doctor 实测可抓；collectOnly=true（只采集不通知）"
+      "lastVerified": "2026-12-15",
+      "notes": "2026-12-14 批量接入：通知列表页，广州节点 doctor 实测可抓；collectOnly=true（只采集不通知）；学院级通知源 3 个（collectOnly，广州节点直抓，2026-12-15 doctor 验证）"
     },
     {
       "id": "4114014898",
@@ -1081,15 +1084,16 @@
       "id": "4121013599",
       "name": "大连艺术学院",
       "presets": [
-        "config/schools/4121013599.yaml"
+        "config/schools/4121013599.yaml",
+        "config/schools/4121013599-colleges.yaml"
       ],
       "sources": 1,
       "maintainers": [
         "Yang-Yin734"
       ],
       "status": "verified",
-      "lastVerified": "2026-12-14",
-      "notes": "2026-12-14 批量接入：通知列表页，广州节点 doctor 实测可抓；collectOnly=true（只采集不通知）"
+      "lastVerified": "2026-12-15",
+      "notes": "2026-12-14 批量接入：通知列表页，广州节点 doctor 实测可抓；collectOnly=true（只采集不通知）；学院级通知源 4 个（collectOnly，广州节点直抓，2026-12-15 doctor 验证）"
     },
     {
       "id": "4121013900",
@@ -1109,15 +1113,16 @@
       "id": "4122010964",
       "name": "吉林外国语大学",
       "presets": [
-        "config/schools/4122010964.yaml"
+        "config/schools/4122010964.yaml",
+        "config/schools/4122010964-colleges.yaml"
       ],
       "sources": 1,
       "maintainers": [
         "Yang-Yin734"
       ],
       "status": "verified",
-      "lastVerified": "2026-12-14",
-      "notes": "2026-12-14 批量接入：通知列表页，广州节点 doctor 实测可抓；collectOnly=true（只采集不通知）"
+      "lastVerified": "2026-12-15",
+      "notes": "2026-12-14 批量接入：通知列表页，广州节点 doctor 实测可抓；collectOnly=true（只采集不通知）；学院级通知源 5 个（collectOnly，广州节点直抓，2026-12-15 doctor 验证）"
     },
     {
       "id": "4122011436",
@@ -1249,15 +1254,16 @@
       "id": "4123013303",
       "name": "哈尔滨剑桥学院",
       "presets": [
-        "config/schools/4123013303.yaml"
+        "config/schools/4123013303.yaml",
+        "config/schools/4123013303-colleges.yaml"
       ],
       "sources": 1,
       "maintainers": [
         "Yang-Yin734"
       ],
       "status": "verified",
-      "lastVerified": "2026-12-14",
-      "notes": "2026-12-14 批量接入：通知列表页，广州节点 doctor 实测可抓；collectOnly=true（只采集不通知）"
+      "lastVerified": "2026-12-15",
+      "notes": "2026-12-14 批量接入：通知列表页，广州节点 doctor 实测可抓；collectOnly=true（只采集不通知）；学院级通知源 3 个（collectOnly，广州节点直抓，2026-12-15 doctor 验证）"
     },
     {
       "id": "4132010290",
@@ -1336,15 +1342,16 @@
       "id": "4136011785",
       "name": "江西职业技术大学",
       "presets": [
-        "config/schools/4136011785.yaml"
+        "config/schools/4136011785.yaml",
+        "config/schools/4136011785-colleges.yaml"
       ],
       "sources": 1,
       "maintainers": [
         "Yang-Yin734"
       ],
       "status": "verified",
-      "lastVerified": "2026-12-14",
-      "notes": "2026-12-14 批量接入：通知列表页，广州节点 doctor 实测可抓；collectOnly=true（只采集不通知）"
+      "lastVerified": "2026-12-15",
+      "notes": "2026-12-14 批量接入：通知列表页，广州节点 doctor 实测可抓；collectOnly=true（只采集不通知）；学院级通知源 5 个（collectOnly，广州节点直抓，2026-12-15 doctor 验证）"
     },
     {
       "id": "4136013432",
@@ -2758,15 +2765,16 @@
       "name": "西安航空学院",
       "city": "西安",
       "presets": [
-        "config/schools/xaau.yaml"
+        "config/schools/xaau.yaml",
+        "config/schools/xaau-colleges.yaml"
       ],
       "sources": 1,
       "maintainers": [
         "Yang-Yin734"
       ],
       "status": "verified",
-      "lastVerified": "2026-12-13",
-      "notes": "2026-12-13 批量接入第二轮：教务处通知列表页，doctor 实测可抓；collectOnly=true（只采集不通知）"
+      "lastVerified": "2026-12-15",
+      "notes": "2026-12-13 批量接入第二轮：教务处通知列表页，doctor 实测可抓；collectOnly=true（只采集不通知）；学院级通知源 5 个（collectOnly，广州节点直抓，2026-12-15 doctor 验证）"
     },
     {
       "id": "xaut",
@@ -2835,29 +2843,31 @@
       "id": "4143012652",
       "name": "长沙工业学院",
       "presets": [
-        "config/schools/4143012652.yaml"
+        "config/schools/4143012652.yaml",
+        "config/schools/4143012652-colleges.yaml"
       ],
       "sources": 1,
       "maintainers": [
         "Yang-Yin734"
       ],
       "status": "verified",
-      "lastVerified": "2026-12-14",
-      "notes": "2026-12-14 批量接入：通知列表页，广州节点 doctor 实测可抓；collectOnly=true（只采集不通知）"
+      "lastVerified": "2026-12-15",
+      "notes": "2026-12-14 批量接入：通知列表页，广州节点 doctor 实测可抓；collectOnly=true（只采集不通知）；学院级通知源 5 个（collectOnly，广州节点直抓，2026-12-15 doctor 验证）"
     },
     {
       "id": "4143013937",
       "name": "湖南汽车工程职业大学",
       "presets": [
-        "config/schools/4143013937.yaml"
+        "config/schools/4143013937.yaml",
+        "config/schools/4143013937-colleges.yaml"
       ],
       "sources": 1,
       "maintainers": [
         "Yang-Yin734"
       ],
       "status": "verified",
-      "lastVerified": "2026-12-14",
-      "notes": "2026-12-14 批量接入：通知列表页，广州节点 doctor 实测可抓；collectOnly=true（只采集不通知）"
+      "lastVerified": "2026-12-15",
+      "notes": "2026-12-14 批量接入：通知列表页，广州节点 doctor 实测可抓；collectOnly=true（只采集不通知）；学院级通知源 4 个（collectOnly，广州节点直抓，2026-12-15 doctor 验证）"
     },
     {
       "id": "4144012046",
@@ -2919,15 +2929,16 @@
       "id": "4150012215",
       "name": "重庆工业职业技术大学",
       "presets": [
-        "config/schools/4150012215.yaml"
+        "config/schools/4150012215.yaml",
+        "config/schools/4150012215-colleges.yaml"
       ],
       "sources": 1,
       "maintainers": [
         "Yang-Yin734"
       ],
       "status": "verified",
-      "lastVerified": "2026-12-14",
-      "notes": "2026-12-14 批量接入：通知列表页，广州节点 doctor 实测可抓；collectOnly=true（只采集不通知）"
+      "lastVerified": "2026-12-15",
+      "notes": "2026-12-14 批量接入：通知列表页，广州节点 doctor 实测可抓；collectOnly=true（只采集不通知）；学院级通知源 5 个（collectOnly，广州节点直抓，2026-12-15 doctor 验证）"
     },
     {
       "id": "4150012609",
@@ -3984,15 +3995,16 @@
       "name": "齐齐哈尔医学院",
       "city": "齐齐哈尔市",
       "presets": [
-        "config/schools/4123011230.yaml"
+        "config/schools/4123011230.yaml",
+        "config/schools/4123011230-colleges.yaml"
       ],
       "sources": 1,
       "maintainers": [
         "Yang-Yin734"
       ],
       "status": "verified",
-      "lastVerified": "2026-12-14",
-      "notes": "2026-12-14 批量接入：教务处通知列表页，doctor 实测可抓；collectOnly=true（只采集不通知）"
+      "lastVerified": "2026-12-15",
+      "notes": "2026-12-14 批量接入：教务处通知列表页，doctor 实测可抓；collectOnly=true（只采集不通知）；学院级通知源 3 个（collectOnly，广州节点直抓，2026-12-15 doctor 验证）"
     },
     {
       "id": "4123013744",
@@ -4292,15 +4304,16 @@
       "name": "盐城工学院",
       "city": "盐城市",
       "presets": [
-        "config/schools/4132010305.yaml"
+        "config/schools/4132010305.yaml",
+        "config/schools/4132010305-colleges.yaml"
       ],
       "sources": 1,
       "maintainers": [
         "Yang-Yin734"
       ],
       "status": "verified",
-      "lastVerified": "2026-12-14",
-      "notes": "2026-12-14 批量接入：教务处通知列表页，doctor 实测可抓；collectOnly=true（只采集不通知）"
+      "lastVerified": "2026-12-15",
+      "notes": "2026-12-14 批量接入：教务处通知列表页，doctor 实测可抓；collectOnly=true（只采集不通知）；学院级通知源 6 个（collectOnly，广州节点直抓，2026-12-15 doctor 验证）"
     },
     {
       "id": "4132010313",
@@ -4931,15 +4944,16 @@
       "name": "仰恩大学",
       "city": "泉州市",
       "presets": [
-        "config/schools/4135011784.yaml"
+        "config/schools/4135011784.yaml",
+        "config/schools/4135011784-colleges.yaml"
       ],
       "sources": 1,
       "maintainers": [
         "Yang-Yin734"
       ],
       "status": "verified",
-      "lastVerified": "2026-12-14",
-      "notes": "2026-12-14 批量接入：教务处通知列表页，doctor 实测可抓；collectOnly=true（只采集不通知）"
+      "lastVerified": "2026-12-15",
+      "notes": "2026-12-14 批量接入：教务处通知列表页，doctor 实测可抓；collectOnly=true（只采集不通知）；学院级通知源 3 个（collectOnly，广州节点直抓，2026-12-15 doctor 验证）"
     },
     {
       "id": "4135012631",
@@ -4976,30 +4990,32 @@
       "name": "闽南理工学院",
       "city": "泉州市",
       "presets": [
-        "config/schools/4135012710.yaml"
+        "config/schools/4135012710.yaml",
+        "config/schools/4135012710-colleges.yaml"
       ],
       "sources": 1,
       "maintainers": [
         "Yang-Yin734"
       ],
       "status": "verified",
-      "lastVerified": "2026-12-14",
-      "notes": "2026-12-14 批量接入：教务处通知列表页，doctor 实测可抓；collectOnly=true（只采集不通知）"
+      "lastVerified": "2026-12-15",
+      "notes": "2026-12-14 批量接入：教务处通知列表页，doctor 实测可抓；collectOnly=true（只采集不通知）；学院级通知源 4 个（collectOnly，广州节点直抓，2026-12-15 doctor 验证）"
     },
     {
       "id": "4135012992",
       "name": "闽南科技学院",
       "city": "泉州市",
       "presets": [
-        "config/schools/4135012992.yaml"
+        "config/schools/4135012992.yaml",
+        "config/schools/4135012992-colleges.yaml"
       ],
       "sources": 1,
       "maintainers": [
         "Yang-Yin734"
       ],
       "status": "verified",
-      "lastVerified": "2026-12-14",
-      "notes": "2026-12-14 批量接入：教务处通知列表页，doctor 实测可抓；collectOnly=true（只采集不通知）"
+      "lastVerified": "2026-12-15",
+      "notes": "2026-12-14 批量接入：教务处通知列表页，doctor 实测可抓；collectOnly=true（只采集不通知）；学院级通知源 6 个（collectOnly，广州节点直抓，2026-12-15 doctor 验证）"
     },
     {
       "id": "4135013470",
@@ -5813,15 +5829,16 @@
       "name": "郑州财经学院",
       "city": "郑州市",
       "presets": [
-        "config/schools/4141013497.yaml"
+        "config/schools/4141013497.yaml",
+        "config/schools/4141013497-colleges.yaml"
       ],
       "sources": 1,
       "maintainers": [
         "Yang-Yin734"
       ],
       "status": "verified",
-      "lastVerified": "2026-12-14",
-      "notes": "2026-12-14 批量接入：教务处通知列表页，doctor 实测可抓；collectOnly=true（只采集不通知）"
+      "lastVerified": "2026-12-15",
+      "notes": "2026-12-14 批量接入：教务处通知列表页，doctor 实测可抓；collectOnly=true（只采集不通知）；学院级通知源 6 个（collectOnly，广州节点直抓，2026-12-15 doctor 验证）"
     },
     {
       "id": "4141013498",
@@ -5858,30 +5875,32 @@
       "name": "郑州工商学院",
       "city": "郑州市",
       "presets": [
-        "config/schools/4141013507.yaml"
+        "config/schools/4141013507.yaml",
+        "config/schools/4141013507-colleges.yaml"
       ],
       "sources": 1,
       "maintainers": [
         "Yang-Yin734"
       ],
       "status": "verified",
-      "lastVerified": "2026-12-14",
-      "notes": "2026-12-14 批量接入：教务处通知列表页，doctor 实测可抓；collectOnly=true（只采集不通知）"
+      "lastVerified": "2026-12-15",
+      "notes": "2026-12-14 批量接入：教务处通知列表页，doctor 实测可抓；collectOnly=true（只采集不通知）；学院级通知源 6 个（collectOnly，广州节点直抓，2026-12-15 doctor 验证）"
     },
     {
       "id": "4141013508",
       "name": "郑州经贸学院",
       "city": "郑州市",
       "presets": [
-        "config/schools/4141013508.yaml"
+        "config/schools/4141013508.yaml",
+        "config/schools/4141013508-colleges.yaml"
       ],
       "sources": 1,
       "maintainers": [
         "Yang-Yin734"
       ],
       "status": "verified",
-      "lastVerified": "2026-12-14",
-      "notes": "2026-12-14 批量接入：教务处通知列表页，doctor 实测可抓；collectOnly=true（只采集不通知）"
+      "lastVerified": "2026-12-15",
+      "notes": "2026-12-14 批量接入：教务处通知列表页，doctor 实测可抓；collectOnly=true（只采集不通知）；学院级通知源 6 个（collectOnly，广州节点直抓，2026-12-15 doctor 验证）"
     },
     {
       "id": "4141014040",
@@ -6028,15 +6047,16 @@
       "name": "湖北科技学院",
       "city": "咸宁市",
       "presets": [
-        "config/schools/4142010927.yaml"
+        "config/schools/4142010927.yaml",
+        "config/schools/4142010927-colleges.yaml"
       ],
       "sources": 1,
       "maintainers": [
         "Yang-Yin734"
       ],
       "status": "verified",
-      "lastVerified": "2026-12-14",
-      "notes": "2026-12-14 批量接入：教务处通知列表页，doctor 实测可抓；collectOnly=true（只采集不通知）"
+      "lastVerified": "2026-12-15",
+      "notes": "2026-12-14 批量接入：教务处通知列表页，doctor 实测可抓；collectOnly=true（只采集不通知）；学院级通知源 3 个（collectOnly，广州节点直抓，2026-12-15 doctor 验证）"
     },
     {
       "id": "4142011336",
@@ -6073,15 +6093,16 @@
       "name": "湖北商贸学院",
       "city": "武汉市",
       "presets": [
-        "config/schools/4142013247.yaml"
+        "config/schools/4142013247.yaml",
+        "config/schools/4142013247-colleges.yaml"
       ],
       "sources": 1,
       "maintainers": [
         "Yang-Yin734"
       ],
       "status": "verified",
-      "lastVerified": "2026-12-14",
-      "notes": "2026-12-14 批量接入：教务处通知列表页，doctor 实测可抓；collectOnly=true（只采集不通知）"
+      "lastVerified": "2026-12-15",
+      "notes": "2026-12-14 批量接入：教务处通知列表页，doctor 实测可抓；collectOnly=true（只采集不通知）；学院级通知源 6 个（collectOnly，广州节点直抓，2026-12-15 doctor 验证）"
     },
     {
       "id": "4142013262",
@@ -6118,15 +6139,16 @@
       "name": "湖北第二师范学院",
       "city": "武汉市",
       "presets": [
-        "config/schools/4142014099.yaml"
+        "config/schools/4142014099.yaml",
+        "config/schools/4142014099-colleges.yaml"
       ],
       "sources": 1,
       "maintainers": [
         "Yang-Yin734"
       ],
       "status": "verified",
-      "lastVerified": "2026-12-14",
-      "notes": "2026-12-14 批量接入：教务处通知列表页，doctor 实测可抓；collectOnly=true（只采集不通知）"
+      "lastVerified": "2026-12-15",
+      "notes": "2026-12-14 批量接入：教务处通知列表页，doctor 实测可抓；collectOnly=true（只采集不通知）；学院级通知源 4 个（collectOnly，广州节点直抓，2026-12-15 doctor 验证）"
     },
     {
       "id": "4143010531",
@@ -6179,15 +6201,16 @@
       "name": "衡阳师范学院",
       "city": "衡阳市",
       "presets": [
-        "config/schools/4143010546.yaml"
+        "config/schools/4143010546.yaml",
+        "config/schools/4143010546-colleges.yaml"
       ],
       "sources": 1,
       "maintainers": [
         "Yang-Yin734"
       ],
       "status": "verified",
-      "lastVerified": "2026-12-14",
-      "notes": "2026-12-14 批量接入：教务处通知列表页，doctor 实测可抓；collectOnly=true（只采集不通知）"
+      "lastVerified": "2026-12-15",
+      "notes": "2026-12-14 批量接入：教务处通知列表页，doctor 实测可抓；collectOnly=true（只采集不通知）；学院级通知源 3 个（collectOnly，广州节点直抓，2026-12-15 doctor 验证）"
     },
     {
       "id": "4143010547",
@@ -6240,15 +6263,16 @@
       "name": "湖南工程学院",
       "city": "湘潭市",
       "presets": [
-        "config/schools/4143011342.yaml"
+        "config/schools/4143011342.yaml",
+        "config/schools/4143011342-colleges.yaml"
       ],
       "sources": 1,
       "maintainers": [
         "Yang-Yin734"
       ],
       "status": "verified",
-      "lastVerified": "2026-12-14",
-      "notes": "2026-12-14 批量接入：教务处通知列表页，doctor 实测可抓；collectOnly=true（只采集不通知）"
+      "lastVerified": "2026-12-15",
+      "notes": "2026-12-14 批量接入：教务处通知列表页，doctor 实测可抓；collectOnly=true（只采集不通知）；学院级通知源 6 个（collectOnly，广州节点直抓，2026-12-15 doctor 验证）"
     },
     {
       "id": "4143011532",
@@ -6270,15 +6294,16 @@
       "name": "湖南女子学院",
       "city": "长沙市",
       "presets": [
-        "config/schools/4143011538.yaml"
+        "config/schools/4143011538.yaml",
+        "config/schools/4143011538-colleges.yaml"
       ],
       "sources": 1,
       "maintainers": [
         "Yang-Yin734"
       ],
       "status": "verified",
-      "lastVerified": "2026-12-14",
-      "notes": "2026-12-14 批量接入：教务处通知列表页，doctor 实测可抓；collectOnly=true（只采集不通知）"
+      "lastVerified": "2026-12-15",
+      "notes": "2026-12-14 批量接入：教务处通知列表页，doctor 实测可抓；collectOnly=true（只采集不通知）；学院级通知源 3 个（collectOnly，广州节点直抓，2026-12-15 doctor 验证）"
     },
     {
       "id": "4143012034",
@@ -6300,15 +6325,16 @@
       "name": "湖南医药学院",
       "city": "怀化市",
       "presets": [
-        "config/schools/4143012214.yaml"
+        "config/schools/4143012214.yaml",
+        "config/schools/4143012214-colleges.yaml"
       ],
       "sources": 1,
       "maintainers": [
         "Yang-Yin734"
       ],
       "status": "verified",
-      "lastVerified": "2026-12-14",
-      "notes": "2026-12-14 批量接入：教务处通知列表页，doctor 实测可抓；collectOnly=true（只采集不通知）"
+      "lastVerified": "2026-12-15",
+      "notes": "2026-12-14 批量接入：教务处通知列表页，doctor 实测可抓；collectOnly=true（只采集不通知）；学院级通知源 5 个（collectOnly，广州节点直抓，2026-12-15 doctor 验证）"
     },
     {
       "id": "4143013836",
@@ -6376,15 +6402,16 @@
       "name": "肇庆学院",
       "city": "肇庆市",
       "presets": [
-        "config/schools/4144010580.yaml"
+        "config/schools/4144010580.yaml",
+        "config/schools/4144010580-colleges.yaml"
       ],
       "sources": 1,
       "maintainers": [
         "Yang-Yin734"
       ],
       "status": "verified",
-      "lastVerified": "2026-12-14",
-      "notes": "2026-12-14 批量接入：教务处通知列表页，doctor 实测可抓；collectOnly=true（只采集不通知）"
+      "lastVerified": "2026-12-15",
+      "notes": "2026-12-14 批量接入：教务处通知列表页，doctor 实测可抓；collectOnly=true（只采集不通知）；学院级通知源 4 个（collectOnly，广州节点直抓，2026-12-15 doctor 验证）"
     },
     {
       "id": "4144010592",
@@ -6407,15 +6434,16 @@
       "name": "广州航海学院",
       "city": "广州市",
       "presets": [
-        "config/schools/4144011106.yaml"
+        "config/schools/4144011106.yaml",
+        "config/schools/4144011106-colleges.yaml"
       ],
       "sources": 1,
       "maintainers": [
         "Yang-Yin734"
       ],
       "status": "verified",
-      "lastVerified": "2026-12-14",
-      "notes": "2026-12-14 批量接入：教务处通知列表页，doctor 实测可抓；collectOnly=true（只采集不通知）"
+      "lastVerified": "2026-12-15",
+      "notes": "2026-12-14 批量接入：教务处通知列表页，doctor 实测可抓；collectOnly=true（只采集不通知）；学院级通知源 6 个（collectOnly，广州节点直抓，2026-12-15 doctor 验证）"
     },
     {
       "id": "4144011349",
@@ -6438,30 +6466,32 @@
       "name": "广东金融学院",
       "city": "广州市",
       "presets": [
-        "config/schools/4144011540.yaml"
+        "config/schools/4144011540.yaml",
+        "config/schools/4144011540-colleges.yaml"
       ],
       "sources": 1,
       "maintainers": [
         "Yang-Yin734"
       ],
       "status": "verified",
-      "lastVerified": "2026-12-14",
-      "notes": "2026-12-14 批量接入：教务处通知列表页，doctor 实测可抓；collectOnly=true（只采集不通知）"
+      "lastVerified": "2026-12-15",
+      "notes": "2026-12-14 批量接入：教务处通知列表页，doctor 实测可抓；collectOnly=true（只采集不通知）；学院级通知源 5 个（collectOnly，广州节点直抓，2026-12-15 doctor 验证）"
     },
     {
       "id": "4144011656",
       "name": "广东石油化工学院",
       "city": "茂名市",
       "presets": [
-        "config/schools/4144011656.yaml"
+        "config/schools/4144011656.yaml",
+        "config/schools/4144011656-colleges.yaml"
       ],
       "sources": 1,
       "maintainers": [
         "Yang-Yin734"
       ],
       "status": "verified",
-      "lastVerified": "2026-12-14",
-      "notes": "2026-12-14 批量接入：教务处通知列表页，doctor 实测可抓；collectOnly=true（只采集不通知）"
+      "lastVerified": "2026-12-15",
+      "notes": "2026-12-14 批量接入：教务处通知列表页，doctor 实测可抓；collectOnly=true（只采集不通知）；学院级通知源 3 个（collectOnly，广州节点直抓，2026-12-15 doctor 验证）"
     },
     {
       "id": "4144011847",
@@ -6498,30 +6528,32 @@
       "name": "广州南方学院",
       "city": "广州市",
       "presets": [
-        "config/schools/4144012619.yaml"
+        "config/schools/4144012619.yaml",
+        "config/schools/4144012619-colleges.yaml"
       ],
       "sources": 1,
       "maintainers": [
         "Yang-Yin734"
       ],
       "status": "verified",
-      "lastVerified": "2026-12-14",
-      "notes": "2026-12-14 批量接入：教务处通知列表页，doctor 实测可抓；collectOnly=true（只采集不通知）"
+      "lastVerified": "2026-12-15",
+      "notes": "2026-12-14 批量接入：教务处通知列表页，doctor 实测可抓；collectOnly=true（只采集不通知）；学院级通知源 6 个（collectOnly，广州节点直抓，2026-12-15 doctor 验证）"
     },
     {
       "id": "4144012621",
       "name": "广州华商学院",
       "city": "广州市",
       "presets": [
-        "config/schools/4144012621.yaml"
+        "config/schools/4144012621.yaml",
+        "config/schools/4144012621-colleges.yaml"
       ],
       "sources": 1,
       "maintainers": [
         "Yang-Yin734"
       ],
       "status": "verified",
-      "lastVerified": "2026-12-14",
-      "notes": "2026-12-14 批量接入：教务处通知列表页，doctor 实测可抓；collectOnly=true（只采集不通知）"
+      "lastVerified": "2026-12-15",
+      "notes": "2026-12-14 批量接入：教务处通知列表页，doctor 实测可抓；collectOnly=true（只采集不通知）；学院级通知源 3 个（collectOnly，广州节点直抓，2026-12-15 doctor 验证）"
     },
     {
       "id": "4144013657",
@@ -6543,15 +6575,16 @@
       "name": "广州商学院",
       "city": "广州市",
       "presets": [
-        "config/schools/4144013667.yaml"
+        "config/schools/4144013667.yaml",
+        "config/schools/4144013667-colleges.yaml"
       ],
       "sources": 1,
       "maintainers": [
         "Yang-Yin734"
       ],
       "status": "verified",
-      "lastVerified": "2026-12-14",
-      "notes": "2026-12-14 批量接入：教务处通知列表页，doctor 实测可抓；collectOnly=true（只采集不通知）"
+      "lastVerified": "2026-12-15",
+      "notes": "2026-12-14 批量接入：教务处通知列表页，doctor 实测可抓；collectOnly=true（只采集不通知）；学院级通知源 5 个（collectOnly，广州节点直抓，2026-12-15 doctor 验证）"
     },
     {
       "id": "4144013844",
@@ -6635,15 +6668,16 @@
       "name": "广西医科大学",
       "city": "南宁市",
       "presets": [
-        "config/schools/4145010598.yaml"
+        "config/schools/4145010598.yaml",
+        "config/schools/4145010598-colleges.yaml"
       ],
       "sources": 1,
       "maintainers": [
         "Yang-Yin734"
       ],
       "status": "verified",
-      "lastVerified": "2026-12-14",
-      "notes": "2026-12-14 批量接入：教务处通知列表页，doctor 实测可抓；collectOnly=true（只采集不通知）"
+      "lastVerified": "2026-12-15",
+      "notes": "2026-12-14 批量接入：教务处通知列表页，doctor 实测可抓；collectOnly=true（只采集不通知）；学院级通知源 3 个（collectOnly，广州节点直抓，2026-12-15 doctor 验证）"
     },
     {
       "id": "4145010603",
@@ -6666,60 +6700,64 @@
       "name": "河池学院",
       "city": "河池市",
       "presets": [
-        "config/schools/4145010605.yaml"
+        "config/schools/4145010605.yaml",
+        "config/schools/4145010605-colleges.yaml"
       ],
       "sources": 1,
       "maintainers": [
         "Yang-Yin734"
       ],
       "status": "verified",
-      "lastVerified": "2026-12-14",
-      "notes": "2026-12-14 批量接入：教务处通知列表页，doctor 实测可抓；collectOnly=true（只采集不通知）"
+      "lastVerified": "2026-12-15",
+      "notes": "2026-12-14 批量接入：教务处通知列表页，doctor 实测可抓；collectOnly=true（只采集不通知）；学院级通知源 3 个（collectOnly，广州节点直抓，2026-12-15 doctor 验证）"
     },
     {
       "id": "4145010606",
       "name": "玉林师范学院",
       "city": "玉林市",
       "presets": [
-        "config/schools/4145010606.yaml"
+        "config/schools/4145010606.yaml",
+        "config/schools/4145010606-colleges.yaml"
       ],
       "sources": 1,
       "maintainers": [
         "Yang-Yin734"
       ],
       "status": "verified",
-      "lastVerified": "2026-12-14",
-      "notes": "2026-12-14 批量接入：教务处通知列表页，doctor 实测可抓；collectOnly=true（只采集不通知）"
+      "lastVerified": "2026-12-15",
+      "notes": "2026-12-14 批量接入：教务处通知列表页，doctor 实测可抓；collectOnly=true（只采集不通知）；学院级通知源 3 个（collectOnly，广州节点直抓，2026-12-15 doctor 验证）"
     },
     {
       "id": "4145011546",
       "name": "广西科技师范学院",
       "city": "来宾市",
       "presets": [
-        "config/schools/4145011546.yaml"
+        "config/schools/4145011546.yaml",
+        "config/schools/4145011546-colleges.yaml"
       ],
       "sources": 1,
       "maintainers": [
         "Yang-Yin734"
       ],
       "status": "verified",
-      "lastVerified": "2026-12-14",
-      "notes": "2026-12-14 批量接入：教务处通知列表页，doctor 实测可抓；collectOnly=true（只采集不通知）"
+      "lastVerified": "2026-12-15",
+      "notes": "2026-12-14 批量接入：教务处通知列表页，doctor 实测可抓；collectOnly=true（只采集不通知）；学院级通知源 6 个（collectOnly，广州节点直抓，2026-12-15 doctor 验证）"
     },
     {
       "id": "4145011549",
       "name": "南宁学院",
       "city": "南宁市",
       "presets": [
-        "config/schools/4145011549.yaml"
+        "config/schools/4145011549.yaml",
+        "config/schools/4145011549-colleges.yaml"
       ],
       "sources": 1,
       "maintainers": [
         "Yang-Yin734"
       ],
       "status": "verified",
-      "lastVerified": "2026-12-14",
-      "notes": "2026-12-14 批量接入：教务处通知列表页，doctor 实测可抓；collectOnly=true（只采集不通知）"
+      "lastVerified": "2026-12-15",
+      "notes": "2026-12-14 批量接入：教务处通知列表页，doctor 实测可抓；collectOnly=true（只采集不通知）；学院级通知源 5 个（collectOnly，广州节点直抓，2026-12-15 doctor 验证）"
     },
     {
       "id": "4145011825",
@@ -6771,45 +6809,48 @@
       "name": "重庆医科大学",
       "city": "重庆市",
       "presets": [
-        "config/schools/4150010631.yaml"
+        "config/schools/4150010631.yaml",
+        "config/schools/4150010631-colleges.yaml"
       ],
       "sources": 1,
       "maintainers": [
         "Yang-Yin734"
       ],
       "status": "verified",
-      "lastVerified": "2026-12-14",
-      "notes": "2026-12-14 批量接入：教务处通知列表页，doctor 实测可抓；collectOnly=true（只采集不通知）"
+      "lastVerified": "2026-12-15",
+      "notes": "2026-12-14 批量接入：教务处通知列表页，doctor 实测可抓；collectOnly=true（只采集不通知）；学院级通知源 6 个（collectOnly，广州节点直抓，2026-12-15 doctor 验证）"
     },
     {
       "id": "4150010643",
       "name": "重庆三峡学院",
       "city": "重庆市",
       "presets": [
-        "config/schools/4150010643.yaml"
+        "config/schools/4150010643.yaml",
+        "config/schools/4150010643-colleges.yaml"
       ],
       "sources": 1,
       "maintainers": [
         "Yang-Yin734"
       ],
       "status": "verified",
-      "lastVerified": "2026-12-14",
-      "notes": "2026-12-14 批量接入：教务处通知列表页，doctor 实测可抓；collectOnly=true（只采集不通知）"
+      "lastVerified": "2026-12-15",
+      "notes": "2026-12-14 批量接入：教务处通知列表页，doctor 实测可抓；collectOnly=true（只采集不通知）；学院级通知源 5 个（collectOnly，广州节点直抓，2026-12-15 doctor 验证）"
     },
     {
       "id": "4150010647",
       "name": "长江师范学院",
       "city": "重庆市",
       "presets": [
-        "config/schools/4150010647.yaml"
+        "config/schools/4150010647.yaml",
+        "config/schools/4150010647-colleges.yaml"
       ],
       "sources": 1,
       "maintainers": [
         "Yang-Yin734"
       ],
       "status": "verified",
-      "lastVerified": "2026-12-14",
-      "notes": "2026-12-14 批量接入：教务处通知列表页，doctor 实测可抓；collectOnly=true（只采集不通知）"
+      "lastVerified": "2026-12-15",
+      "notes": "2026-12-14 批量接入：教务处通知列表页，doctor 实测可抓；collectOnly=true（只采集不通知）；学院级通知源 5 个（collectOnly，广州节点直抓，2026-12-15 doctor 验证）"
     },
     {
       "id": "4150010655",
@@ -6894,15 +6935,16 @@
       "name": "中国民用航空飞行学院",
       "city": "德阳市",
       "presets": [
-        "config/schools/4151010624.yaml"
+        "config/schools/4151010624.yaml",
+        "config/schools/4151010624-colleges.yaml"
       ],
       "sources": 1,
       "maintainers": [
         "Yang-Yin734"
       ],
       "status": "verified",
-      "lastVerified": "2026-12-14",
-      "notes": "2026-12-14 批量接入：教务处通知列表页，doctor 实测可抓；collectOnly=true（只采集不通知）"
+      "lastVerified": "2026-12-15",
+      "notes": "2026-12-14 批量接入：教务处通知列表页，doctor 实测可抓；collectOnly=true（只采集不通知）；学院级通知源 3 个（collectOnly，广州节点直抓，2026-12-15 doctor 验证）"
     },
     {
       "id": "4151010628",
@@ -6970,45 +7012,48 @@
       "name": "绵阳师范学院",
       "city": "绵阳市",
       "presets": [
-        "config/schools/4151010639.yaml"
+        "config/schools/4151010639.yaml",
+        "config/schools/4151010639-colleges.yaml"
       ],
       "sources": 1,
       "maintainers": [
         "Yang-Yin734"
       ],
       "status": "verified",
-      "lastVerified": "2026-12-14",
-      "notes": "2026-12-14 批量接入：教务处通知列表页，doctor 实测可抓；collectOnly=true（只采集不通知）"
+      "lastVerified": "2026-12-15",
+      "notes": "2026-12-14 批量接入：教务处通知列表页，doctor 实测可抓；collectOnly=true（只采集不通知）；学院级通知源 4 个（collectOnly，广州节点直抓，2026-12-15 doctor 验证）"
     },
     {
       "id": "4151010641",
       "name": "宜宾学院",
       "city": "宜宾市",
       "presets": [
-        "config/schools/4151010641.yaml"
+        "config/schools/4151010641.yaml",
+        "config/schools/4151010641-colleges.yaml"
       ],
       "sources": 1,
       "maintainers": [
         "Yang-Yin734"
       ],
       "status": "verified",
-      "lastVerified": "2026-12-14",
-      "notes": "2026-12-14 批量接入：教务处通知列表页，doctor 实测可抓；collectOnly=true（只采集不通知）"
+      "lastVerified": "2026-12-15",
+      "notes": "2026-12-14 批量接入：教务处通知列表页，doctor 实测可抓；collectOnly=true（只采集不通知）；学院级通知源 3 个（collectOnly，广州节点直抓，2026-12-15 doctor 验证）"
     },
     {
       "id": "4151010644",
       "name": "四川文理学院",
       "city": "达州市",
       "presets": [
-        "config/schools/4151010644.yaml"
+        "config/schools/4151010644.yaml",
+        "config/schools/4151010644-colleges.yaml"
       ],
       "sources": 1,
       "maintainers": [
         "Yang-Yin734"
       ],
       "status": "verified",
-      "lastVerified": "2026-12-14",
-      "notes": "2026-12-14 批量接入：教务处通知列表页，doctor 实测可抓；collectOnly=true（只采集不通知）"
+      "lastVerified": "2026-12-15",
+      "notes": "2026-12-14 批量接入：教务处通知列表页，doctor 实测可抓；collectOnly=true（只采集不通知）；学院级通知源 3 个（collectOnly，广州节点直抓，2026-12-15 doctor 验证）"
     },
     {
       "id": "4151010646",
@@ -7061,15 +7106,16 @@
       "name": "四川民族学院",
       "city": "甘孜藏族自治州",
       "presets": [
-        "config/schools/4151011661.yaml"
+        "config/schools/4151011661.yaml",
+        "config/schools/4151011661-colleges.yaml"
       ],
       "sources": 1,
       "maintainers": [
         "Yang-Yin734"
       ],
       "status": "verified",
-      "lastVerified": "2026-12-14",
-      "notes": "2026-12-14 批量接入：教务处通知列表页，doctor 实测可抓；collectOnly=true（只采集不通知）"
+      "lastVerified": "2026-12-15",
+      "notes": "2026-12-14 批量接入：教务处通知列表页，doctor 实测可抓；collectOnly=true（只采集不通知）；学院级通知源 5 个（collectOnly，广州节点直抓，2026-12-15 doctor 验证）"
     },
     {
       "id": "4151013669",
@@ -7121,30 +7167,32 @@
       "name": "兴义民族师范学院",
       "city": "黔西南布依族苗族自治州",
       "presets": [
-        "config/schools/4152010666.yaml"
+        "config/schools/4152010666.yaml",
+        "config/schools/4152010666-colleges.yaml"
       ],
       "sources": 1,
       "maintainers": [
         "Yang-Yin734"
       ],
       "status": "verified",
-      "lastVerified": "2026-12-14",
-      "notes": "2026-12-14 批量接入：教务处通知列表页，doctor 实测可抓；collectOnly=true（只采集不通知）"
+      "lastVerified": "2026-12-15",
+      "notes": "2026-12-14 批量接入：教务处通知列表页，doctor 实测可抓；collectOnly=true（只采集不通知）；学院级通知源 3 个（collectOnly，广州节点直抓，2026-12-15 doctor 验证）"
     },
     {
       "id": "4152010667",
       "name": "安顺学院",
       "city": "安顺市",
       "presets": [
-        "config/schools/4152010667.yaml"
+        "config/schools/4152010667.yaml",
+        "config/schools/4152010667-colleges.yaml"
       ],
       "sources": 1,
       "maintainers": [
         "Yang-Yin734"
       ],
       "status": "verified",
-      "lastVerified": "2026-12-14",
-      "notes": "2026-12-14 批量接入：教务处通知列表页，doctor 实测可抓；collectOnly=true（只采集不通知）"
+      "lastVerified": "2026-12-15",
+      "notes": "2026-12-14 批量接入：教务处通知列表页，doctor 实测可抓；collectOnly=true（只采集不通知）；学院级通知源 4 个（collectOnly，广州节点直抓，2026-12-15 doctor 验证）"
     },
     {
       "id": "4152010977",
@@ -7166,15 +7214,16 @@
       "name": "贵州师范学院",
       "city": "贵阳市",
       "presets": [
-        "config/schools/4152014223.yaml"
+        "config/schools/4152014223.yaml",
+        "config/schools/4152014223-colleges.yaml"
       ],
       "sources": 1,
       "maintainers": [
         "Yang-Yin734"
       ],
       "status": "verified",
-      "lastVerified": "2026-12-14",
-      "notes": "2026-12-14 批量接入：教务处通知列表页，doctor 实测可抓；collectOnly=true（只采集不通知）"
+      "lastVerified": "2026-12-15",
+      "notes": "2026-12-14 批量接入：教务处通知列表页，doctor 实测可抓；collectOnly=true（只采集不通知）；学院级通知源 5 个（collectOnly，广州节点直抓，2026-12-15 doctor 验证）"
     },
     {
       "id": "4152014440",
@@ -7350,15 +7399,16 @@
       "name": "西安建筑科技大学",
       "city": "西安市",
       "presets": [
-        "config/schools/4161010703.yaml"
+        "config/schools/4161010703.yaml",
+        "config/schools/4161010703-colleges.yaml"
       ],
       "sources": 1,
       "maintainers": [
         "Yang-Yin734"
       ],
       "status": "verified",
-      "lastVerified": "2026-12-14",
-      "notes": "2026-12-14 批量接入：教务处通知列表页，doctor 实测可抓；collectOnly=true（只采集不通知）"
+      "lastVerified": "2026-12-15",
+      "notes": "2026-12-14 批量接入：教务处通知列表页，doctor 实测可抓；collectOnly=true（只采集不通知）；学院级通知源 6 个（collectOnly，广州节点直抓，2026-12-15 doctor 验证）"
     },
     {
       "id": "4161010708",
@@ -7397,15 +7447,16 @@
       "name": "延安大学",
       "city": "延安市",
       "presets": [
-        "config/schools/4161010719.yaml"
+        "config/schools/4161010719.yaml",
+        "config/schools/4161010719-colleges.yaml"
       ],
       "sources": 1,
       "maintainers": [
         "Yang-Yin734"
       ],
       "status": "verified",
-      "lastVerified": "2026-12-14",
-      "notes": "2026-12-14 批量接入：教务处通知列表页，doctor 实测可抓；collectOnly=true（只采集不通知）"
+      "lastVerified": "2026-12-15",
+      "notes": "2026-12-14 批量接入：教务处通知列表页，doctor 实测可抓；collectOnly=true（只采集不通知）；学院级通知源 6 个（collectOnly，广州节点直抓，2026-12-15 doctor 验证）"
     },
     {
       "id": "4161010722",
@@ -7427,15 +7478,16 @@
       "name": "渭南师范学院",
       "city": "渭南市",
       "presets": [
-        "config/schools/4161010723.yaml"
+        "config/schools/4161010723.yaml",
+        "config/schools/4161010723-colleges.yaml"
       ],
       "sources": 1,
       "maintainers": [
         "Yang-Yin734"
       ],
       "status": "verified",
-      "lastVerified": "2026-12-14",
-      "notes": "2026-12-14 批量接入：教务处通知列表页，doctor 实测可抓；collectOnly=true（只采集不通知）"
+      "lastVerified": "2026-12-15",
+      "notes": "2026-12-14 批量接入：教务处通知列表页，doctor 实测可抓；collectOnly=true（只采集不通知）；学院级通知源 4 个（collectOnly，广州节点直抓，2026-12-15 doctor 验证）"
     },
     {
       "id": "4161010728",
@@ -7487,15 +7539,16 @@
       "name": "榆林学院",
       "city": "榆林市",
       "presets": [
-        "config/schools/4161011395.yaml"
+        "config/schools/4161011395.yaml",
+        "config/schools/4161011395-colleges.yaml"
       ],
       "sources": 1,
       "maintainers": [
         "Yang-Yin734"
       ],
       "status": "verified",
-      "lastVerified": "2026-12-14",
-      "notes": "2026-12-14 批量接入：教务处通知列表页，doctor 实测可抓；collectOnly=true（只采集不通知）"
+      "lastVerified": "2026-12-15",
+      "notes": "2026-12-14 批量接入：教务处通知列表页，doctor 实测可抓；collectOnly=true（只采集不通知）；学院级通知源 6 个（collectOnly，广州节点直抓，2026-12-15 doctor 验证）"
     },
     {
       "id": "4161011400",
@@ -7577,30 +7630,32 @@
       "name": "河西学院",
       "city": "张掖市",
       "presets": [
-        "config/schools/4162010740.yaml"
+        "config/schools/4162010740.yaml",
+        "config/schools/4162010740-colleges.yaml"
       ],
       "sources": 1,
       "maintainers": [
         "Yang-Yin734"
       ],
       "status": "verified",
-      "lastVerified": "2026-12-14",
-      "notes": "2026-12-14 批量接入：教务处通知列表页，doctor 实测可抓；collectOnly=true（只采集不通知）"
+      "lastVerified": "2026-12-15",
+      "notes": "2026-12-14 批量接入：教务处通知列表页，doctor 实测可抓；collectOnly=true（只采集不通知）；学院级通知源 6 个（collectOnly，广州节点直抓，2026-12-15 doctor 验证）"
     },
     {
       "id": "4162010742",
       "name": "西北民族大学",
       "city": "兰州市",
       "presets": [
-        "config/schools/4162010742.yaml"
+        "config/schools/4162010742.yaml",
+        "config/schools/4162010742-colleges.yaml"
       ],
       "sources": 1,
       "maintainers": [
         "Yang-Yin734"
       ],
       "status": "verified",
-      "lastVerified": "2026-12-14",
-      "notes": "2026-12-14 批量接入：教务处通知列表页，doctor 实测可抓；collectOnly=true（只采集不通知）"
+      "lastVerified": "2026-12-15",
+      "notes": "2026-12-14 批量接入：教务处通知列表页，doctor 实测可抓；collectOnly=true（只采集不通知）；学院级通知源 4 个（collectOnly，广州节点直抓，2026-12-15 doctor 验证）"
     },
     {
       "id": "4164010753",
@@ -7637,30 +7692,32 @@
       "name": "新疆医科大学",
       "city": "乌鲁木齐市",
       "presets": [
-        "config/schools/4165010760.yaml"
+        "config/schools/4165010760.yaml",
+        "config/schools/4165010760-colleges.yaml"
       ],
       "sources": 1,
       "maintainers": [
         "Yang-Yin734"
       ],
       "status": "verified",
-      "lastVerified": "2026-12-14",
-      "notes": "2026-12-14 批量接入：教务处通知列表页，doctor 实测可抓；collectOnly=true（只采集不通知）"
+      "lastVerified": "2026-12-15",
+      "notes": "2026-12-14 批量接入：教务处通知列表页，doctor 实测可抓；collectOnly=true（只采集不通知）；学院级通知源 4 个（collectOnly，广州节点直抓，2026-12-15 doctor 验证）"
     },
     {
       "id": "4165010762",
       "name": "新疆师范大学",
       "city": "乌鲁木齐市",
       "presets": [
-        "config/schools/4165010762.yaml"
+        "config/schools/4165010762.yaml",
+        "config/schools/4165010762-colleges.yaml"
       ],
       "sources": 1,
       "maintainers": [
         "Yang-Yin734"
       ],
       "status": "verified",
-      "lastVerified": "2026-12-14",
-      "notes": "2026-12-14 批量接入：教务处通知列表页，doctor 实测可抓；collectOnly=true（只采集不通知）"
+      "lastVerified": "2026-12-15",
+      "notes": "2026-12-14 批量接入：教务处通知列表页，doctor 实测可抓；collectOnly=true（只采集不通知）；学院级通知源 6 个（collectOnly，广州节点直抓，2026-12-15 doctor 验证）"
     },
     {
       "id": "4165010763",
@@ -7682,15 +7739,16 @@
       "name": "伊犁师范大学",
       "city": "伊犁哈萨克自治州",
       "presets": [
-        "config/schools/4165010764.yaml"
+        "config/schools/4165010764.yaml",
+        "config/schools/4165010764-colleges.yaml"
       ],
       "sources": 1,
       "maintainers": [
         "Yang-Yin734"
       ],
       "status": "verified",
-      "lastVerified": "2026-12-14",
-      "notes": "2026-12-14 批量接入：教务处通知列表页，doctor 实测可抓；collectOnly=true（只采集不通知）"
+      "lastVerified": "2026-12-15",
+      "notes": "2026-12-14 批量接入：教务处通知列表页，doctor 实测可抓；collectOnly=true（只采集不通知）；学院级通知源 6 个（collectOnly，广州节点直抓，2026-12-15 doctor 验证）"
     },
     {
       "id": "4165010766",
@@ -8283,15 +8341,16 @@
       "name": "湖南工学院",
       "city": "衡阳市",
       "presets": [
-        "config/schools/4143011528.yaml"
+        "config/schools/4143011528.yaml",
+        "config/schools/4143011528-colleges.yaml"
       ],
       "sources": 1,
       "maintainers": [
         "Yang-Yin734"
       ],
       "status": "verified",
-      "lastVerified": "2026-12-14",
-      "notes": "2026-12-14 批量接入：教务处通知列表页，doctor 实测可抓；collectOnly=true（只采集不通知）"
+      "lastVerified": "2026-12-15",
+      "notes": "2026-12-14 批量接入：教务处通知列表页，doctor 实测可抓；collectOnly=true（只采集不通知）；学院级通知源 4 个（collectOnly，广州节点直抓，2026-12-15 doctor 验证）"
     },
     {
       "id": "4113010082",
@@ -8328,15 +8387,16 @@
       "name": "琼台师范学院",
       "city": "海口市",
       "presets": [
-        "config/schools/4146013811.yaml"
+        "config/schools/4146013811.yaml",
+        "config/schools/4146013811-colleges.yaml"
       ],
       "sources": 1,
       "maintainers": [
         "Yang-Yin734"
       ],
       "status": "verified",
-      "lastVerified": "2026-12-14",
-      "notes": "2026-12-14 批量接入：教务处通知列表页，doctor 实测可抓；collectOnly=true（只采集不通知）"
+      "lastVerified": "2026-12-15",
+      "notes": "2026-12-14 批量接入：教务处通知列表页，doctor 实测可抓；collectOnly=true（只采集不通知）；学院级通知源 5 个（collectOnly，广州节点直抓，2026-12-15 doctor 验证）"
     },
     {
       "id": "4122010191",
@@ -8359,15 +8419,16 @@
       "name": "西安财经大学",
       "city": "西安市",
       "presets": [
-        "config/schools/4161011560.yaml"
+        "config/schools/4161011560.yaml",
+        "config/schools/4161011560-colleges.yaml"
       ],
       "sources": 1,
       "maintainers": [
         "Yang-Yin734"
       ],
       "status": "verified",
-      "lastVerified": "2026-12-14",
-      "notes": "2026-12-14 批量接入：教务处通知列表页，doctor 实测可抓；collectOnly=true（只采集不通知）"
+      "lastVerified": "2026-12-15",
+      "notes": "2026-12-14 批量接入：教务处通知列表页，doctor 实测可抓；collectOnly=true（只采集不通知）；学院级通知源 5 个（collectOnly，广州节点直抓，2026-12-15 doctor 验证）"
     },
     {
       "id": "4112010059",
@@ -8435,15 +8496,16 @@
       "name": "宿州学院",
       "city": "宿州市",
       "presets": [
-        "config/schools/4134010379.yaml"
+        "config/schools/4134010379.yaml",
+        "config/schools/4134010379-colleges.yaml"
       ],
       "sources": 1,
       "maintainers": [
         "Yang-Yin734"
       ],
       "status": "verified",
-      "lastVerified": "2026-12-14",
-      "notes": "2026-12-14 批量接入：教务处通知列表页，doctor 实测可抓；collectOnly=true（只采集不通知）"
+      "lastVerified": "2026-12-15",
+      "notes": "2026-12-14 批量接入：教务处通知列表页，doctor 实测可抓；collectOnly=true（只采集不通知）；学院级通知源 4 个（collectOnly，广州节点直抓，2026-12-15 doctor 验证）"
     },
     {
       "id": "4142011075",
@@ -8633,15 +8695,16 @@
       "id": "4150010642",
       "name": "重庆文理学院",
       "presets": [
-        "config/schools/4150010642.yaml"
+        "config/schools/4150010642.yaml",
+        "config/schools/4150010642-colleges.yaml"
       ],
       "sources": 1,
       "maintainers": [
         "Yang-Yin734"
       ],
       "status": "verified",
-      "lastVerified": "2026-12-14",
-      "notes": "2026-12-14 批量接入：教务处通知列表页，doctor 实测可抓；collectOnly=true（只采集不通知）"
+      "lastVerified": "2026-12-15",
+      "notes": "2026-12-14 批量接入：教务处通知列表页，doctor 实测可抓；collectOnly=true（只采集不通知）；学院级通知源 3 个（collectOnly，广州节点直抓，2026-12-15 doctor 验证）"
     },
     {
       "id": "4152010671",
@@ -8710,30 +8773,32 @@
       "name": "梧州学院",
       "city": "梧州市",
       "presets": [
-        "config/schools/4145011354.yaml"
+        "config/schools/4145011354.yaml",
+        "config/schools/4145011354-colleges.yaml"
       ],
       "sources": 1,
       "maintainers": [
         "Yang-Yin734"
       ],
       "status": "verified",
-      "lastVerified": "2026-12-14",
-      "notes": "2026-12-14 批量接入：教务处通知列表页，doctor 实测可抓；collectOnly=true（只采集不通知）"
+      "lastVerified": "2026-12-15",
+      "notes": "2026-12-14 批量接入：教务处通知列表页，doctor 实测可抓；collectOnly=true（只采集不通知）；学院级通知源 5 个（collectOnly，广州节点直抓，2026-12-15 doctor 验证）"
     },
     {
       "id": "4152010976",
       "name": "贵阳学院",
       "city": "贵阳市",
       "presets": [
-        "config/schools/4152010976.yaml"
+        "config/schools/4152010976.yaml",
+        "config/schools/4152010976-colleges.yaml"
       ],
       "sources": 1,
       "maintainers": [
         "Yang-Yin734"
       ],
       "status": "verified",
-      "lastVerified": "2026-12-14",
-      "notes": "2026-12-14 批量接入：教务处通知列表页，doctor 实测可抓；collectOnly=true（只采集不通知）"
+      "lastVerified": "2026-12-15",
+      "notes": "2026-12-14 批量接入：教务处通知列表页，doctor 实测可抓；collectOnly=true（只采集不通知）；学院级通知源 5 个（collectOnly，广州节点直抓，2026-12-15 doctor 验证）"
     },
     {
       "id": "4112010792",
@@ -8768,15 +8833,16 @@
       "id": "4112010066",
       "name": "天津职业技术师范大学",
       "presets": [
-        "config/schools/4112010066.yaml"
+        "config/schools/4112010066.yaml",
+        "config/schools/4112010066-colleges.yaml"
       ],
       "sources": 1,
       "maintainers": [
         "Yang-Yin734"
       ],
       "status": "verified",
-      "lastVerified": "2026-12-14",
-      "notes": "2026-12-14 批量接入：教务处通知列表页，doctor 实测可抓；collectOnly=true（只采集不通知）"
+      "lastVerified": "2026-12-15",
+      "notes": "2026-12-14 批量接入：教务处通知列表页，doctor 实测可抓；collectOnly=true（只采集不通知）；学院级通知源 6 个（collectOnly，广州节点直抓，2026-12-15 doctor 验证）"
     },
     {
       "id": "4114010118",
@@ -9214,15 +9280,16 @@
       "name": "浙江农林大学",
       "city": "杭州市",
       "presets": [
-        "config/schools/zafu.yaml"
+        "config/schools/zafu.yaml",
+        "config/schools/zafu-colleges.yaml"
       ],
       "sources": 1,
       "maintainers": [
         "Yang-Yin734"
       ],
       "status": "verified",
-      "lastVerified": "2026-12-14",
-      "notes": "2026-12-14 批量接入：通知列表页，广州节点 doctor 实测可抓；collectOnly=true（只采集不通知）"
+      "lastVerified": "2026-12-15",
+      "notes": "2026-12-14 批量接入：通知列表页，广州节点 doctor 实测可抓；collectOnly=true（只采集不通知）；学院级通知源 3 个（collectOnly，广州节点直抓，2026-12-15 doctor 验证）"
     },
     {
       "id": "4131010259",
@@ -9474,15 +9541,16 @@
       "name": "贵州医科大学",
       "city": "贵阳市",
       "presets": [
-        "config/schools/4152010660.yaml"
+        "config/schools/4152010660.yaml",
+        "config/schools/4152010660-colleges.yaml"
       ],
       "sources": 1,
       "maintainers": [
         "Yang-Yin734"
       ],
       "status": "verified",
-      "lastVerified": "2026-12-14",
-      "notes": "2026-12-14 批量接入：通知列表页，广州节点 doctor 实测可抓；collectOnly=true（只采集不通知）"
+      "lastVerified": "2026-12-15",
+      "notes": "2026-12-14 批量接入：通知列表页，广州节点 doctor 实测可抓；collectOnly=true（只采集不通知）；学院级通知源 6 个（collectOnly，广州节点直抓，2026-12-15 doctor 验证）"
     },
     {
       "id": "4114010812",
@@ -10678,15 +10746,16 @@
       "name": "深圳理工大学",
       "city": "深圳市",
       "presets": [
-        "config/schools/4144014880.yaml"
+        "config/schools/4144014880.yaml",
+        "config/schools/4144014880-colleges.yaml"
       ],
       "sources": 1,
       "maintainers": [
         "Yang-Yin734"
       ],
       "status": "verified",
-      "lastVerified": "2026-12-14",
-      "notes": "2026-12-14 批量接入：通知列表页，广州节点 doctor 实测可抓；collectOnly=true（只采集不通知）"
+      "lastVerified": "2026-12-15",
+      "notes": "2026-12-14 批量接入：通知列表页，广州节点 doctor 实测可抓；collectOnly=true（只采集不通知）；学院级通知源 3 个（collectOnly，广州节点直抓，2026-12-15 doctor 验证）"
     },
     {
       "id": "4150014830",
@@ -10750,15 +10819,16 @@
       "id": "4165014897",
       "name": "新疆工业学院",
       "presets": [
-        "config/schools/4165014897.yaml"
+        "config/schools/4165014897.yaml",
+        "config/schools/4165014897-colleges.yaml"
       ],
       "sources": 1,
       "maintainers": [
         "Yang-Yin734"
       ],
       "status": "verified",
-      "lastVerified": "2026-12-14",
-      "notes": "2026-12-14 批量接入：通知列表页，广州节点 doctor 实测可抓；collectOnly=true（只采集不通知）"
+      "lastVerified": "2026-12-15",
+      "notes": "2026-12-14 批量接入：通知列表页，广州节点 doctor 实测可抓；collectOnly=true（只采集不通知）；学院级通知源 4 个（collectOnly，广州节点直抓，2026-12-15 doctor 验证）"
     },
     {
       "id": "4165014947",
@@ -10792,15 +10862,16 @@
       "id": "4131013636",
       "name": "上海外国语大学贤达经济人文学院",
       "presets": [
-        "config/schools/4131013636.yaml"
+        "config/schools/4131013636.yaml",
+        "config/schools/4131013636-colleges.yaml"
       ],
       "sources": 1,
       "maintainers": [
         "Yang-Yin734"
       ],
       "status": "verified",
-      "lastVerified": "2026-12-14",
-      "notes": "2026-12-14 批量接入：通知列表页，广州节点 doctor 实测可抓；collectOnly=true（只采集不通知）"
+      "lastVerified": "2026-12-15",
+      "notes": "2026-12-14 批量接入：通知列表页，广州节点 doctor 实测可抓；collectOnly=true（只采集不通知）；学院级通知源 5 个（collectOnly，广州节点直抓，2026-12-15 doctor 验证）"
     },
     {
       "id": "4132012689",
@@ -10960,15 +11031,16 @@
       "id": "4133011842",
       "name": "浙江树人学院",
       "presets": [
-        "config/schools/4133011842.yaml"
+        "config/schools/4133011842.yaml",
+        "config/schools/4133011842-colleges.yaml"
       ],
       "sources": 1,
       "maintainers": [
         "Yang-Yin734"
       ],
       "status": "verified",
-      "lastVerified": "2026-12-14",
-      "notes": "2026-12-14 批量接入：通知列表页，广州节点 doctor 实测可抓；collectOnly=true（只采集不通知）"
+      "lastVerified": "2026-12-15",
+      "notes": "2026-12-14 批量接入：通知列表页，广州节点 doctor 实测可抓；collectOnly=true（只采集不通知）；学院级通知源 4 个（collectOnly，广州节点直抓，2026-12-15 doctor 验证）"
     },
     {
       "id": "4133012792",
@@ -10988,29 +11060,31 @@
       "id": "4133013275",
       "name": "浙江工业大学之江学院",
       "presets": [
-        "config/schools/4133013275.yaml"
+        "config/schools/4133013275.yaml",
+        "config/schools/4133013275-colleges.yaml"
       ],
       "sources": 1,
       "maintainers": [
         "Yang-Yin734"
       ],
       "status": "verified",
-      "lastVerified": "2026-12-14",
-      "notes": "2026-12-14 批量接入：通知列表页，广州节点 doctor 实测可抓；collectOnly=true（只采集不通知）"
+      "lastVerified": "2026-12-15",
+      "notes": "2026-12-14 批量接入：通知列表页，广州节点 doctor 实测可抓；collectOnly=true（只采集不通知）；学院级通知源 4 个（collectOnly，广州节点直抓，2026-12-15 doctor 验证）"
     },
     {
       "id": "4133013276",
       "name": "浙江师范大学行知学院",
       "presets": [
-        "config/schools/4133013276.yaml"
+        "config/schools/4133013276.yaml",
+        "config/schools/4133013276-colleges.yaml"
       ],
       "sources": 1,
       "maintainers": [
         "Yang-Yin734"
       ],
       "status": "verified",
-      "lastVerified": "2026-12-14",
-      "notes": "2026-12-14 批量接入：通知列表页，广州节点 doctor 实测可抓；collectOnly=true（只采集不通知）"
+      "lastVerified": "2026-12-15",
+      "notes": "2026-12-14 批量接入：通知列表页，广州节点 doctor 实测可抓；collectOnly=true（只采集不通知）；学院级通知源 5 个（collectOnly，广州节点直抓，2026-12-15 doctor 验证）"
     },
     {
       "id": "4133013279",
@@ -11184,15 +11258,16 @@
       "id": "4135013468",
       "name": "阳光学院",
       "presets": [
-        "config/schools/4135013468.yaml"
+        "config/schools/4135013468.yaml",
+        "config/schools/4135013468-colleges.yaml"
       ],
       "sources": 1,
       "maintainers": [
         "Yang-Yin734"
       ],
       "status": "verified",
-      "lastVerified": "2026-12-14",
-      "notes": "2026-12-14 批量接入：通知列表页，广州节点 doctor 实测可抓；collectOnly=true（只采集不通知）"
+      "lastVerified": "2026-12-15",
+      "notes": "2026-12-14 批量接入：通知列表页，广州节点 doctor 实测可抓；collectOnly=true（只采集不通知）；学院级通知源 6 个（collectOnly，广州节点直抓，2026-12-15 doctor 验证）"
     },
     {
       "id": "4135013469",
@@ -11226,15 +11301,16 @@
       "id": "4135014896",
       "name": "福建福耀科技大学",
       "presets": [
-        "config/schools/4135014896.yaml"
+        "config/schools/4135014896.yaml",
+        "config/schools/4135014896-colleges.yaml"
       ],
       "sources": 1,
       "maintainers": [
         "Yang-Yin734"
       ],
       "status": "verified",
-      "lastVerified": "2026-12-14",
-      "notes": "2026-12-14 批量接入：通知列表页，广州节点 doctor 实测可抓；collectOnly=true（只采集不通知）"
+      "lastVerified": "2026-12-15",
+      "notes": "2026-12-14 批量接入：通知列表页，广州节点 doctor 实测可抓；collectOnly=true（只采集不通知）；学院级通知源 3 个（collectOnly，广州节点直抓，2026-12-15 doctor 验证）"
     },
     {
       "id": "4136012766",
@@ -11282,15 +11358,16 @@
       "id": "4136013431",
       "name": "南昌交通学院",
       "presets": [
-        "config/schools/4136013431.yaml"
+        "config/schools/4136013431.yaml",
+        "config/schools/4136013431-colleges.yaml"
       ],
       "sources": 1,
       "maintainers": [
         "Yang-Yin734"
       ],
       "status": "verified",
-      "lastVerified": "2026-12-14",
-      "notes": "2026-12-14 批量接入：通知列表页，广州节点 doctor 实测可抓；collectOnly=true（只采集不通知）"
+      "lastVerified": "2026-12-15",
+      "notes": "2026-12-14 批量接入：通知列表页，广州节点 doctor 实测可抓；collectOnly=true（只采集不通知）；学院级通知源 5 个（collectOnly，广州节点直抓，2026-12-15 doctor 验证）"
     },
     {
       "id": "4136013433",
@@ -11310,15 +11387,16 @@
       "id": "4136013435",
       "name": "景德镇艺术职业大学",
       "presets": [
-        "config/schools/4136013435.yaml"
+        "config/schools/4136013435.yaml",
+        "config/schools/4136013435-colleges.yaml"
       ],
       "sources": 1,
       "maintainers": [
         "Yang-Yin734"
       ],
       "status": "verified",
-      "lastVerified": "2026-12-14",
-      "notes": "2026-12-14 批量接入：通知列表页，广州节点 doctor 实测可抓；collectOnly=true（只采集不通知）"
+      "lastVerified": "2026-12-15",
+      "notes": "2026-12-14 批量接入：通知列表页，广州节点 doctor 实测可抓；collectOnly=true（只采集不通知）；学院级通知源 3 个（collectOnly，广州节点直抓，2026-12-15 doctor 验证）"
     },
     {
       "id": "4136013436",
@@ -11380,15 +11458,16 @@
       "id": "4137013015",
       "name": "青岛恒星科技学院",
       "presets": [
-        "config/schools/4137013015.yaml"
+        "config/schools/4137013015.yaml",
+        "config/schools/4137013015-colleges.yaml"
       ],
       "sources": 1,
       "maintainers": [
         "Yang-Yin734"
       ],
       "status": "verified",
-      "lastVerified": "2026-12-14",
-      "notes": "2026-12-14 批量接入：通知列表页，广州节点 doctor 实测可抓；collectOnly=true（只采集不通知）"
+      "lastVerified": "2026-12-15",
+      "notes": "2026-12-14 批量接入：通知列表页，广州节点 doctor 实测可抓；collectOnly=true（只采集不通知）；学院级通知源 3 个（collectOnly，广州节点直抓，2026-12-15 doctor 验证）"
     },
     {
       "id": "4137013320",
@@ -11422,15 +11501,16 @@
       "id": "4137013359",
       "name": "烟台理工学院",
       "presets": [
-        "config/schools/4137013359.yaml"
+        "config/schools/4137013359.yaml",
+        "config/schools/4137013359-colleges.yaml"
       ],
       "sources": 1,
       "maintainers": [
         "Yang-Yin734"
       ],
       "status": "verified",
-      "lastVerified": "2026-12-14",
-      "notes": "2026-12-14 批量接入：通知列表页，广州节点 doctor 实测可抓；collectOnly=true（只采集不通知）"
+      "lastVerified": "2026-12-15",
+      "notes": "2026-12-14 批量接入：通知列表页，广州节点 doctor 实测可抓；collectOnly=true（只采集不通知）；学院级通知源 3 个（collectOnly，广州节点直抓，2026-12-15 doctor 验证）"
     },
     {
       "id": "4137013373",
@@ -11478,15 +11558,16 @@
       "id": "4137014002",
       "name": "烟台科技学院",
       "presets": [
-        "config/schools/4137014002.yaml"
+        "config/schools/4137014002.yaml",
+        "config/schools/4137014002-colleges.yaml"
       ],
       "sources": 1,
       "maintainers": [
         "Yang-Yin734"
       ],
       "status": "verified",
-      "lastVerified": "2026-12-14",
-      "notes": "2026-12-14 批量接入：通知列表页，广州节点 doctor 实测可抓；collectOnly=true（只采集不通知）"
+      "lastVerified": "2026-12-15",
+      "notes": "2026-12-14 批量接入：通知列表页，广州节点 doctor 实测可抓；collectOnly=true（只采集不通知）；学院级通知源 3 个（collectOnly，广州节点直抓，2026-12-15 doctor 验证）"
     },
     {
       "id": "4137014327",
@@ -11506,29 +11587,31 @@
       "id": "4141012746",
       "name": "郑州科技学院",
       "presets": [
-        "config/schools/4141012746.yaml"
+        "config/schools/4141012746.yaml",
+        "config/schools/4141012746-colleges.yaml"
       ],
       "sources": 1,
       "maintainers": [
         "Yang-Yin734"
       ],
       "status": "verified",
-      "lastVerified": "2026-12-14",
-      "notes": "2026-12-14 批量接入：通知列表页，广州节点 doctor 实测可抓；collectOnly=true（只采集不通知）"
+      "lastVerified": "2026-12-15",
+      "notes": "2026-12-14 批量接入：通知列表页，广州节点 doctor 实测可抓；collectOnly=true（只采集不通知）；学院级通知源 3 个（collectOnly，广州节点直抓，2026-12-15 doctor 验证）"
     },
     {
       "id": "4141012747",
       "name": "郑州工业应用技术学院",
       "presets": [
-        "config/schools/4141012747.yaml"
+        "config/schools/4141012747.yaml",
+        "config/schools/4141012747-colleges.yaml"
       ],
       "sources": 1,
       "maintainers": [
         "Yang-Yin734"
       ],
       "status": "verified",
-      "lastVerified": "2026-12-14",
-      "notes": "2026-12-14 批量接入：通知列表页，广州节点 doctor 实测可抓；collectOnly=true（只采集不通知）"
+      "lastVerified": "2026-12-15",
+      "notes": "2026-12-14 批量接入：通知列表页，广州节点 doctor 实测可抓；collectOnly=true（只采集不通知）；学院级通知源 5 个（collectOnly，广州节点直抓，2026-12-15 doctor 验证）"
     },
     {
       "id": "4141013500",
@@ -11548,30 +11631,32 @@
       "id": "4141013501",
       "name": "河南开封科技传媒学院",
       "presets": [
-        "config/schools/4141013501.yaml"
+        "config/schools/4141013501.yaml",
+        "config/schools/4141013501-colleges.yaml"
       ],
       "sources": 1,
       "maintainers": [
         "Yang-Yin734"
       ],
       "status": "verified",
-      "lastVerified": "2026-12-14",
-      "notes": "2026-12-14 批量接入：通知列表页，广州节点 doctor 实测可抓；collectOnly=true（只采集不通知）"
+      "lastVerified": "2026-12-15",
+      "notes": "2026-12-14 批量接入：通知列表页，广州节点 doctor 实测可抓；collectOnly=true（只采集不通知）；学院级通知源 3 个（collectOnly，广州节点直抓，2026-12-15 doctor 验证）"
     },
     {
       "id": "4141013503",
       "name": "信阳学院",
       "city": "信阳市",
       "presets": [
-        "config/schools/4141013503.yaml"
+        "config/schools/4141013503.yaml",
+        "config/schools/4141013503-colleges.yaml"
       ],
       "sources": 1,
       "maintainers": [
         "Yang-Yin734"
       ],
       "status": "verified",
-      "lastVerified": "2026-12-14",
-      "notes": "2026-12-14 批量接入：通知列表页，广州节点 doctor 实测可抓；collectOnly=true（只采集不通知）"
+      "lastVerified": "2026-12-15",
+      "notes": "2026-12-14 批量接入：通知列表页，广州节点 doctor 实测可抓；collectOnly=true（只采集不通知）；学院级通知源 6 个（collectOnly，广州节点直抓，2026-12-15 doctor 验证）"
     },
     {
       "id": "4141013506",
@@ -11608,15 +11693,16 @@
       "name": "郑州升达经贸管理学院",
       "city": "郑州市",
       "presets": [
-        "config/schools/4141014333.yaml"
+        "config/schools/4141014333.yaml",
+        "config/schools/4141014333-colleges.yaml"
       ],
       "sources": 1,
       "maintainers": [
         "Yang-Yin734"
       ],
       "status": "verified",
-      "lastVerified": "2026-12-14",
-      "notes": "2026-12-14 批量接入：通知列表页，广州节点 doctor 实测可抓；collectOnly=true（只采集不通知）"
+      "lastVerified": "2026-12-15",
+      "notes": "2026-12-14 批量接入：通知列表页，广州节点 doctor 实测可抓；collectOnly=true（只采集不通知）；学院级通知源 4 个（collectOnly，广州节点直抓，2026-12-15 doctor 验证）"
     },
     {
       "id": "4141014654",
@@ -11698,15 +11784,16 @@
       "name": "武汉生物工程学院",
       "city": "武汉市",
       "presets": [
-        "config/schools/4142012362.yaml"
+        "config/schools/4142012362.yaml",
+        "config/schools/4142012362-colleges.yaml"
       ],
       "sources": 1,
       "maintainers": [
         "Yang-Yin734"
       ],
       "status": "verified",
-      "lastVerified": "2026-12-14",
-      "notes": "2026-12-14 批量接入：通知列表页，广州节点 doctor 实测可抓；collectOnly=true（只采集不通知）"
+      "lastVerified": "2026-12-15",
+      "notes": "2026-12-14 批量接入：通知列表页，广州节点 doctor 实测可抓；collectOnly=true（只采集不通知）；学院级通知源 4 个（collectOnly，广州节点直抓，2026-12-15 doctor 验证）"
     },
     {
       "id": "4142013188",
@@ -11728,15 +11815,16 @@
       "name": "湖北大学知行学院",
       "city": "武汉市",
       "presets": [
-        "config/schools/4142013234.yaml"
+        "config/schools/4142013234.yaml",
+        "config/schools/4142013234-colleges.yaml"
       ],
       "sources": 1,
       "maintainers": [
         "Yang-Yin734"
       ],
       "status": "verified",
-      "lastVerified": "2026-12-14",
-      "notes": "2026-12-14 批量接入：通知列表页，广州节点 doctor 实测可抓；collectOnly=true（只采集不通知）"
+      "lastVerified": "2026-12-15",
+      "notes": "2026-12-14 批量接入：通知列表页，广州节点 doctor 实测可抓；collectOnly=true（只采集不通知）；学院级通知源 5 个（collectOnly，广州节点直抓，2026-12-15 doctor 验证）"
     },
     {
       "id": "4142013235",
@@ -11773,15 +11861,16 @@
       "name": "武汉文理学院",
       "city": "武汉市",
       "presets": [
-        "config/schools/4142013237.yaml"
+        "config/schools/4142013237.yaml",
+        "config/schools/4142013237-colleges.yaml"
       ],
       "sources": 1,
       "maintainers": [
         "Yang-Yin734"
       ],
       "status": "verified",
-      "lastVerified": "2026-12-14",
-      "notes": "2026-12-14 批量接入：通知列表页，广州节点 doctor 实测可抓；collectOnly=true（只采集不通知）"
+      "lastVerified": "2026-12-15",
+      "notes": "2026-12-14 批量接入：通知列表页，广州节点 doctor 实测可抓；collectOnly=true（只采集不通知）；学院级通知源 3 个（collectOnly，广州节点直抓，2026-12-15 doctor 验证）"
     },
     {
       "id": "4142013240",
@@ -11803,15 +11892,16 @@
       "name": "武昌工学院",
       "city": "武汉市",
       "presets": [
-        "config/schools/4142013241.yaml"
+        "config/schools/4142013241.yaml",
+        "config/schools/4142013241-colleges.yaml"
       ],
       "sources": 1,
       "maintainers": [
         "Yang-Yin734"
       ],
       "status": "verified",
-      "lastVerified": "2026-12-14",
-      "notes": "2026-12-14 批量接入：通知列表页，广州节点 doctor 实测可抓；collectOnly=true（只采集不通知）"
+      "lastVerified": "2026-12-15",
+      "notes": "2026-12-14 批量接入：通知列表页，广州节点 doctor 实测可抓；collectOnly=true（只采集不通知）；学院级通知源 6 个（collectOnly，广州节点直抓，2026-12-15 doctor 验证）"
     },
     {
       "id": "4142013242",
@@ -11833,15 +11923,16 @@
       "name": "湖北恩施学院",
       "city": "恩施土家族苗族自治州",
       "presets": [
-        "config/schools/4142013250.yaml"
+        "config/schools/4142013250.yaml",
+        "config/schools/4142013250-colleges.yaml"
       ],
       "sources": 1,
       "maintainers": [
         "Yang-Yin734"
       ],
       "status": "verified",
-      "lastVerified": "2026-12-14",
-      "notes": "2026-12-14 批量接入：通知列表页，广州节点 doctor 实测可抓；collectOnly=true（只采集不通知）"
+      "lastVerified": "2026-12-15",
+      "notes": "2026-12-14 批量接入：通知列表页，广州节点 doctor 实测可抓；collectOnly=true（只采集不通知）；学院级通知源 5 个（collectOnly，广州节点直抓，2026-12-15 doctor 验证）"
     },
     {
       "id": "4142013251",
@@ -12088,15 +12179,16 @@
       "name": "广州城市理工学院",
       "city": "广州市",
       "presets": [
-        "config/schools/4144012617.yaml"
+        "config/schools/4144012617.yaml",
+        "config/schools/4144012617-colleges.yaml"
       ],
       "sources": 1,
       "maintainers": [
         "Yang-Yin734"
       ],
       "status": "verified",
-      "lastVerified": "2026-12-14",
-      "notes": "2026-12-14 批量接入：通知列表页，广州节点 doctor 实测可抓；collectOnly=true（只采集不通知）"
+      "lastVerified": "2026-12-15",
+      "notes": "2026-12-14 批量接入：通知列表页，广州节点 doctor 实测可抓；collectOnly=true（只采集不通知）；学院级通知源 5 个（collectOnly，广州节点直抓，2026-12-15 doctor 验证）"
     },
     {
       "id": "4144012620",
@@ -12133,15 +12225,16 @@
       "name": "华南农业大学珠江学院",
       "city": "广州市",
       "presets": [
-        "config/schools/4144012623.yaml"
+        "config/schools/4144012623.yaml",
+        "config/schools/4144012623-colleges.yaml"
       ],
       "sources": 1,
       "maintainers": [
         "Yang-Yin734"
       ],
       "status": "verified",
-      "lastVerified": "2026-12-14",
-      "notes": "2026-12-14 批量接入：通知列表页，广州节点 doctor 实测可抓；collectOnly=true（只采集不通知）"
+      "lastVerified": "2026-12-15",
+      "notes": "2026-12-14 批量接入：通知列表页，广州节点 doctor 实测可抓；collectOnly=true（只采集不通知）；学院级通知源 5 个（collectOnly，广州节点直抓，2026-12-15 doctor 验证）"
     },
     {
       "id": "4144012668",
@@ -12223,15 +12316,16 @@
       "name": "广东理工学院",
       "city": "肇庆市",
       "presets": [
-        "config/schools/4144013720.yaml"
+        "config/schools/4144013720.yaml",
+        "config/schools/4144013720-colleges.yaml"
       ],
       "sources": 1,
       "maintainers": [
         "Yang-Yin734"
       ],
       "status": "verified",
-      "lastVerified": "2026-12-14",
-      "notes": "2026-12-14 批量接入：通知列表页，广州节点 doctor 实测可抓；collectOnly=true（只采集不通知）"
+      "lastVerified": "2026-12-15",
+      "notes": "2026-12-14 批量接入：通知列表页，广州节点 doctor 实测可抓；collectOnly=true（只采集不通知）；学院级通知源 5 个（collectOnly，广州节点直抓，2026-12-15 doctor 验证）"
     },
     {
       "id": "4144013721",
@@ -12268,15 +12362,16 @@
       "name": "柳州工学院",
       "city": "柳州市",
       "presets": [
-        "config/schools/4145013639.yaml"
+        "config/schools/4145013639.yaml",
+        "config/schools/4145013639-colleges.yaml"
       ],
       "sources": 1,
       "maintainers": [
         "Yang-Yin734"
       ],
       "status": "verified",
-      "lastVerified": "2026-12-14",
-      "notes": "2026-12-14 批量接入：通知列表页，广州节点 doctor 实测可抓；collectOnly=true（只采集不通知）"
+      "lastVerified": "2026-12-15",
+      "notes": "2026-12-14 批量接入：通知列表页，广州节点 doctor 实测可抓；collectOnly=true（只采集不通知）；学院级通知源 3 个（collectOnly，广州节点直抓，2026-12-15 doctor 验证）"
     },
     {
       "id": "4145013643",
@@ -12580,30 +12675,32 @@
       "name": "陕西服装工程学院",
       "city": "咸阳市",
       "presets": [
-        "config/schools/4161013125.yaml"
+        "config/schools/4161013125.yaml",
+        "config/schools/4161013125-colleges.yaml"
       ],
       "sources": 1,
       "maintainers": [
         "Yang-Yin734"
       ],
       "status": "verified",
-      "lastVerified": "2026-12-14",
-      "notes": "2026-12-14 批量接入：通知列表页，广州节点 doctor 实测可抓；collectOnly=true（只采集不通知）"
+      "lastVerified": "2026-12-15",
+      "notes": "2026-12-14 批量接入：通知列表页，广州节点 doctor 实测可抓；collectOnly=true（只采集不通知）；学院级通知源 6 个（collectOnly，广州节点直抓，2026-12-15 doctor 验证）"
     },
     {
       "id": "4161013569",
       "name": "西安交通工程学院",
       "city": "西安市",
       "presets": [
-        "config/schools/4161013569.yaml"
+        "config/schools/4161013569.yaml",
+        "config/schools/4161013569-colleges.yaml"
       ],
       "sources": 1,
       "maintainers": [
         "Yang-Yin734"
       ],
       "status": "verified",
-      "lastVerified": "2026-12-14",
-      "notes": "2026-12-14 批量接入：通知列表页，广州节点 doctor 实测可抓；collectOnly=true（只采集不通知）"
+      "lastVerified": "2026-12-15",
+      "notes": "2026-12-14 批量接入：通知列表页，广州节点 doctor 实测可抓；collectOnly=true（只采集不通知）；学院级通知源 4 个（collectOnly，广州节点直抓，2026-12-15 doctor 验证）"
     },
     {
       "id": "4161013677",
@@ -12655,15 +12752,16 @@
       "name": "兰州工商学院",
       "city": "兰州市",
       "presets": [
-        "config/schools/4162013511.yaml"
+        "config/schools/4162013511.yaml",
+        "config/schools/4162013511-colleges.yaml"
       ],
       "sources": 1,
       "maintainers": [
         "Yang-Yin734"
       ],
       "status": "verified",
-      "lastVerified": "2026-12-14",
-      "notes": "2026-12-14 批量接入：通知列表页，广州节点 doctor 实测可抓；collectOnly=true（只采集不通知）"
+      "lastVerified": "2026-12-15",
+      "notes": "2026-12-14 批量接入：通知列表页，广州节点 doctor 实测可抓；collectOnly=true（只采集不通知）；学院级通知源 3 个（collectOnly，广州节点直抓，2026-12-15 doctor 验证）"
     },
     {
       "id": "4162013514",

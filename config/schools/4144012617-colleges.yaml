@@ -1,0 +1,73 @@
+# 广州城市理工学院学院级通知源（staging，未接入 registry）
+#
+# 2026-12-15 广州节点直抓探站：以下 5 个源待 doctor 复核（马克思主义学院23条/score109、管理学院37条/score99、土木工程学院14条/score98、建筑学院13条/score96、机械工程学院/机器人工程学院14条/score57）。
+# 学院源只采集不推送（collectOnly）。
+
+school: "4144012617"
+name: 广州城市理工学院
+
+sources:
+  - id: marxism-tzgg
+    name: 马克思主义学院·通知公告
+    url: https://sxzz.gcut.edu.cn/jwtz/list.htm
+    adapter: html-list
+    collectOnly: true
+    selectors:
+      item: '.article-list li'
+      title: 'a'
+      link: 'a@href'
+      date: 'span.date'
+    include: [选课, 退课, 补选, 重修, 缓考, 补考, 考试, 四六级, 成绩, 学籍, 毕业, 学位, 推免, 保研, 奖学金, 助学金, 报名, 公示, 名单, 转专业, 竞赛, 大创, 培养方案]
+    exclude: [招聘, 招标, 采购, 中标, 成交, 校友, 捐赠]
+
+  - id: sem-tzgg
+    name: 管理学院·通知公告
+    url: https://gl.gcut.edu.cn/tzgg/list.htm
+    adapter: html-list
+    collectOnly: true
+    selectors:
+      item: '.list li'
+      title: 'a@title'
+      link: 'a@href'
+      date: 'span'
+    include: [选课, 退课, 补选, 重修, 缓考, 补考, 考试, 四六级, 成绩, 学籍, 毕业, 学位, 推免, 保研, 奖学金, 助学金, 报名, 公示, 名单, 转专业, 竞赛, 大创, 培养方案]
+    exclude: [招聘, 招标, 采购, 中标, 成交, 校友, 捐赠]
+
+  - id: civil-tzgg
+    name: 土木工程学院·通知公告
+    url: https://tmjt.gcut.edu.cn/5218/list.htm
+    adapter: html-list
+    collectOnly: true
+    selectors:
+      item: 'table tr'
+      title: 'a@title'
+      link: 'a@href'
+      dateFromLink: '/(\d{4})/(\d{2})(\d{2})/'
+    include: [选课, 退课, 补选, 重修, 缓考, 补考, 考试, 四六级, 成绩, 学籍, 毕业, 学位, 推免, 保研, 奖学金, 助学金, 报名, 公示, 名单, 转专业, 竞赛, 大创, 培养方案]
+    exclude: [招聘, 招标, 采购, 中标, 成交, 校友, 捐赠]
+
+  - id: arch-tzgg
+    name: 建筑学院·通知公告
+    url: https://jz.gcut.edu.cn/jxgg/list.htm
+    adapter: html-list
+    collectOnly: true
+    selectors:
+      item: 'table tr'
+      title: 'a@title'
+      link: 'a@href'
+      date: 'td:last-child'
+    include: [选课, 退课, 补选, 重修, 缓考, 补考, 考试, 四六级, 成绩, 学籍, 毕业, 学位, 推免, 保研, 奖学金, 助学金, 报名, 公示, 名单, 转专业, 竞赛, 大创, 培养方案]
+    exclude: [招聘, 招标, 采购, 中标, 成交, 校友, 捐赠]
+
+  - id: me-tzgg
+    name: 机械工程学院/机器人工程学院·通知公告
+    url: https://jx.gcut.edu.cn/bringup/list.htm
+    adapter: html-list
+    collectOnly: true
+    selectors:
+      item: '.wp_article_list li'
+      title: 'a@title'
+      link: 'a@href'
+      dateFromLink: '/(\d{4})/(\d{2})(\d{2})/'
+    include: [选课, 退课, 补选, 重修, 缓考, 补考, 考试, 四六级, 成绩, 学籍, 毕业, 学位, 推免, 保研, 奖学金, 助学金, 报名, 公示, 名单, 转专业, 竞赛, 大创, 培养方案]
+    exclude: [招聘, 招标, 采购, 中标, 成交, 校友, 捐赠]
