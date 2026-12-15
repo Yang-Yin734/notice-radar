@@ -1002,7 +1002,12 @@ export function renderDashboard(history: History, options: DashboardOptions = {}
     var hit = pool.slice().sort(schoolSort);
     if (countEl) {
       countEl.hidden = hit.length <= 40;
-      countEl.textContent = countEl.hidden ? '' : '显示前 40 所，共 ' + hit.length + ' 所';
+      // 口径说清：没输关键词时列的是「已接入 + 重点」，不是全国总数；
+      // 已接入数单独报，免得看起来像新学校没同步进来。
+      var activeCount = all.filter(function (s) { return s.status === 'active'; }).length;
+      countEl.textContent = countEl.hidden ? '' : qq
+        ? '显示前 40 所，共命中 ' + hit.length + ' 所（已接入 ' + activeCount + ' 所）'
+        : '显示前 40 所，已接入 ' + activeCount + ' 所';
     }
     hit = hit.slice(0, 40);
 

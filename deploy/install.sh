@@ -197,7 +197,8 @@ say "8/8 systemd 定时任务"
 UNITS=/etc/systemd/system
 for tpl in notice-radar-poll.service notice-radar-poll.timer \
            notice-radar-math.service notice-radar-math.timer \
-           notice-radar-publish.service notice-radar-publish.timer; do
+           notice-radar-publish.service notice-radar-publish.timer \
+           notice-radar-poll-all.service notice-radar-poll-all.timer; do
   sed -e "s|@APP_DIR@|$APP_DIR|g" \
       -e "s|@DATA_DIR@|$DATA_DIR|g" \
       -e "s|@APP_USER@|$APP_USER|g" \
@@ -209,6 +210,8 @@ systemctl daemon-reload
 systemctl enable --now notice-radar-poll.timer >/dev/null 2>&1
 ok "notice-radar-poll.timer（每 $POLL_MINUTES 分钟）"
 systemctl enable --now notice-radar-publish.timer >/dev/null 2>&1
+systemctl enable --now notice-radar-poll-all.timer >/dev/null 2>&1
+ok "notice-radar-poll-all.timer（每 2 小时全量抓取全部已接入学校）"
 if [ -f "$DATA_DIR/.ssh/notice-radar-site-deploy" ]; then
   ok "notice-radar-publish.timer（每 5 分钟发布电子科大数据到公开站）"
 else

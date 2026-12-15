@@ -1,0 +1,15 @@
+# 模板：由 deploy/install.sh 直接写入（无需替换变量）
+# /etc/systemd/system/notice-radar-poll-all.timer
+[Unit]
+Description=notice-radar 定时全量抓取全部学校（每 2 小时）
+
+[Timer]
+# 为什么是节点跑：Actions 逐份串行跑不完 1200+ 份配置，整站同步被饿死。
+# 每 2 小时一轮全量，电子科大主链路仍是 poll 的 5 分钟，不受影响。
+OnCalendar=*-*-* 00/2:20:00
+AccuracySec=5min
+Persistent=true
+Unit=notice-radar-poll-all.service
+
+[Install]
+WantedBy=timers.target

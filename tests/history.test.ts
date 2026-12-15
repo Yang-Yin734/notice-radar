@@ -141,3 +141,14 @@ test('统计：空归档不炸，也能在终端渲染出来', () => {
   assert.match(text, /星期分布/);
   assert.match(text, /最近 12 周/);
 });
+
+test('history：多校共用归档时裁剪按校保底，整所学校不会被抹掉', () => {
+  const history = emptyHistory();
+  const many: Notice[] = [];
+  // A 校日期全新、B 校日期偏旧：纯按日期裁剪会把 B 校整所丢掉
+  for (let i = 0; i < 20; i++) many.push(notice({ id: `a${i}`, school: 'aaa', date: '2026-12-01' }));
+  for (let i = 0; i < 5; i++) many.push(notice({ id: `b${i}`, school: 'bbb', date: '2026-01-01' }));
+  appendHistory(history, many, { cap: 20 });
+  assert.equal(history.items.length, 20);
+  assert.ok(history.items.some((i) => i.school === 'bbb'), 'B 校应保底留下最新几条');
+});

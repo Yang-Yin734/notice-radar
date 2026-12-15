@@ -10,7 +10,10 @@ import { contentCore, sameEvent } from './normalize.ts';
  *
  * 设计取舍：
  *   - 只存通知本身（标题/链接/日期/来源），不存正文 —— 体积小、也不涉及内容版权
- *   - 有上限（默认 3000 条），超了丢最旧的，避免仓库无限膨胀
+ *   - 有上限（默认 20000 条），超了丢最旧的，避免仓库无限膨胀；
+ *     裁剪时每所学校保底留最新 8 条——全国 800+ 所学校共用一份归档时，
+ *     全局按日期裁剪会把整所学校（日期偏旧的那批）从归档里抹掉，
+ *     选校目录里就只剩两百来所「已接入」，其余学校像没接过一样
  *   - 只在"真有新通知"时才写（和 state 同样的门控），所以不会每 20 分钟产生一次提交
  */
 
@@ -26,7 +29,9 @@ export interface History {
 }
 
 export const DEFAULT_HISTORY_FILE = path.join('data', 'history.json');
-export const DEFAULT_CAP = 3000;
+export const DEFAULT_CAP = 20000;
+/** 裁剪时每所学校保底保留的最新条数（见文件头说明） */
+export const PER_SCHOOL_FLOOR = 8;
 
 export const emptyHistory = (): History => ({ version: 1, updatedAt: new Date(0).toISOString(), items: [] });
 
@@ -123,7 +128,7 @@ export function appendHistory(
 
     const id = usedIds.has(notice.id) ? `${notice.school}:${notice.id}` : notice.id;
     usedIds.add(id);
-    const fresh: HistoryItem = { ...notice, id, firstSeenAt: at };
+    const fresh: HistoryItem = { ...notice, id, firstSeenAt: (notice as HistoryItem).firstSeenAt ?? at };
     history.items.push(fresh);
     const list = buckets.get(core);
     if (list) list.push(fresh);
@@ -133,7 +138,26 @@ export function appendHistory(
 
   // 日期新的在前；同一天按"第一次看到"的时间排
   history.items.sort((a, b) => (b.date ?? '').localeCompare(a.date ?? '') || b.firstSeenAt.localeCompare(a.firstSeenAt));
-  if (history.items.length > cap) history.items = history.items.slice(0, cap);
+  if (history.items.length > cap) {
+    // 先给每所学校保底留最新 PER_SCHOOL_FLOOR 条，再按新旧填满剩余额度。
+    // 保底总量超过上限时按比例缩（小 cap 的测试/单校场景退化为纯按日期裁剪）。
+    const schools = new Set(history.items.map((i) => i.school)).size;
+    const floor = Math.max(1, Math.min(PER_SCHOOL_FLOOR, Math.floor(cap / Math.max(1, schools))));
+    const kept = new Set<HistoryItem>();
+    const perSchool = new Map<string, number>();
+    for (const item of history.items) {
+      const n = perSchool.get(item.school) ?? 0;
+      if (n < floor) {
+        kept.add(item);
+        perSchool.set(item.school, n + 1);
+      }
+    }
+    for (const item of history.items) {
+      if (kept.size >= cap) break;
+      kept.add(item);
+    }
+    history.items = history.items.filter((i) => kept.has(i));
+  }
 
   history.updatedAt = at;
   history.version = 1;

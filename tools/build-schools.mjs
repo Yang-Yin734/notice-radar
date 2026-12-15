@@ -15,8 +15,14 @@
  *   docs/data/schools/<学校id>.json   已接入学校的通知（按学院/栏目分组）
  *
  * 状态只有两种，且**不撒谎**：
- *   active  = 真抓过、能出通知（目前只有电子科技大学）
+ *   active  = 已有抓取配置（config/schools/*.yaml）——配置在、源在，
+ *             只是当前归档里可能暂时 0 条（新接入还没抓到/条目被上限裁掉），
+ *             也写一份空归档，选中能打开、学院能选，不冒充「待接入」
  *   pending = 只是目录条目，选中会明确提示"尚未接入"并给出接入指引
+ *
+ * 为什么 active 不能只看「归档里有没有条目」：全国 800+ 所共用一份有上限的
+ * 归档，按日期裁剪后整所学校会从归档消失（实测只剩 224 所），选校处就显示
+ * 「共两百多所」，看起来像新学校根本没同步进来。接入与否以配置为准。
  *
  * 用法：node tools/build-schools.mjs
  */
@@ -250,6 +256,26 @@ function build() {
     canonicalGroups.set(meta.id, group);
   }
 
+  // 已配置但归档里暂时没条目的学校：补进分组（空条目），照样算 active。
+  const configDir = path.join(repo, 'config', 'schools');
+  const configuredIds = new Set();
+  for (const f of fs.readdirSync(configDir)) {
+    if (!f.endsWith('.yaml')) continue;
+    try {
+      const cfg = parseYaml(fs.readFileSync(path.join(configDir, f), 'utf8'));
+      if (cfg?.school) configuredIds.add(String(cfg.school));
+    } catch { /* 坏配置不该让目录生成整体失败 */ }
+  }
+  for (const sid of configuredIds) {
+    const configName = schoolNameFromConfig(sid);
+    const meta =
+      byId.get(sid) ??
+      entries.find((e) => e.code === sid) ??
+      (configName ? entries.find((e) => e.name === configName) : undefined);
+    if (!meta || canonicalGroups.has(meta.id)) continue;
+    canonicalGroups.set(meta.id, { meta, items: [] });
+  }
+
   const activeEntries = [];
   const written = [];
   for (const [id, { meta, items }] of canonicalGroups) {
@@ -364,7 +390,7 @@ function build() {
     generatedAt: data.generatedAt,
     source: '教育部《全国高等学校名单》（config/schools/directory.tsv，见 config/schools/README.md）',
     note:
-      'status=active 表示真抓过、能出通知；pending 只是目录条目，选中会提示尚未接入。' +
+      'status=active 表示已有抓取配置（归档条目可能暂时为 0）；pending 只是目录条目，选中会提示尚未接入。' +
       '接入方法见 docs/add-your-school.md',
     counts,
   };
