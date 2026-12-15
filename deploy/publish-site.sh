@@ -105,6 +105,44 @@ discover_schools() {
   ' "$HISTORY_FILE" "$APP_DIR/config/schools/curated.json" "$SITE_DIR/data/schools/index.json"
 }
 
+
+# 把主 history/runs 按学校预拆成小文件：全量抓取后主归档 776 所/19050 条，
+# merge_school 若每所都重读整份归档，一轮发布要十几分钟（5 分钟 timer 永远
+# 排队）。拆一次、每所只读自己的那份，发布回到分钟级。
+split_incoming() {
+  mkdir -p "$tmp_dir/incoming" "$tmp_dir/runs"
+  node -e '
+    const fs = require("fs");
+    const path = require("path");
+    const [historyFile, runsFile, curatedFile, outHist, outRuns] = process.argv.slice(1);
+    const history = JSON.parse(fs.readFileSync(historyFile, "utf8"));
+    const curated = JSON.parse(fs.readFileSync(curatedFile, "utf8")).schools ?? {};
+    const idByCode = new Map(Object.entries(curated).filter(([, c]) => c.code).map(([id, c]) => [c.code, id]));
+    const bySchool = new Map();
+    for (const item of history.items ?? []) {
+      if (!item.school) continue;
+      const canonical = idByCode.get(item.school) ?? item.school;
+      if (!bySchool.has(canonical)) bySchool.set(canonical, []);
+      bySchool.get(canonical).push(item);
+    }
+    for (const [id, items] of bySchool) {
+      fs.writeFileSync(path.join(outHist, id + ".json"), JSON.stringify({ items }));
+    }
+    let checks = {};
+    try { checks = JSON.parse(fs.readFileSync(runsFile, "utf8")).checks ?? {}; } catch {}
+    const runsBySchool = new Map();
+    for (const [key, value] of Object.entries(checks)) {
+      const school = key.slice(0, key.indexOf(":"));
+      const canonical = idByCode.get(school) ?? school;
+      if (!runsBySchool.has(canonical)) runsBySchool.set(canonical, {});
+      runsBySchool.get(canonical)[key] = value;
+    }
+    for (const [id, c] of runsBySchool) {
+      fs.writeFileSync(path.join(outRuns, id + ".json"), JSON.stringify({ checks: c }));
+    }
+  ' "$HISTORY_FILE" "$RUNS_FILE" "$APP_DIR/config/schools/curated.json" "$tmp_dir/incoming" "$tmp_dir/runs"
+}
+
 # 合并一所学校：公开站已有归档做基线；还没有的用校名合成空基线。
 # poll 写 history/runs 不是原子写，偶发读到半截 JSON 时等一下再读；
 # 真数据损坏则三轮后报错退出，绝不拿坏数据覆盖公开站。
@@ -116,12 +154,15 @@ merge_school() {
   else
     base_args=(--school-id="$id" --name="$name" --province="$province" --city="$city")
   fi
+  local incoming="$HISTORY_FILE" runs="$RUNS_FILE"
+  [ -f "$tmp_dir/incoming/$id.json" ] && incoming="$tmp_dir/incoming/$id.json"
+  [ -f "$tmp_dir/runs/$id.json" ] && runs="$tmp_dir/runs/$id.json"
   for attempt in 1 2 3; do
     if node "$APP_DIR/tools/merge-school-site.mjs" \
       "${base_args[@]}" \
       --aliases="$aliases" \
-      --incoming="$HISTORY_FILE" \
-      --runs="$RUNS_FILE" \
+      --incoming="$incoming" \
+      --runs="$runs" \
       --out-json="$tmp_dir/$id.json" \
       --out-feed="$tmp_dir/$id.xml"; then
       return 0
@@ -179,6 +220,7 @@ for attempt in 1 2 3; do
   changed_items="false"
   # 先单独跑发现：history 半截 JSON 时在这里报错退出，而不是静默跳过发布。
   discover_schools > "$tmp_dir/schools.tsv"
+  split_incoming
   while IFS=$'\x1f' read -r id aliases name province city node_count; do
     [ -n "$id" ] || continue
     if [ ! -f "$SITE_DIR/data/schools/$id.json" ] && [ -z "$name" ]; then
