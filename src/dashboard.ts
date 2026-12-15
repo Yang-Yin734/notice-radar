@@ -645,7 +645,8 @@ export function renderDashboard(history: History, options: DashboardOptions = {}
     var seen = String(it.firstSeenAt || '').slice(0, 10);
     var seenMs = Date.parse(it.firstSeenAt || '');
     var fresh = seenMs && Date.now() - seenMs < DAY ? '新抓到 · ' : '';
-    var published = it.date ? '发布 ' + it.date : '发布日期未知';
+    var bjToday = new Date(Date.now() + BJ).toISOString().slice(0, 10);
+    var published = !it.date ? '发布日期未知' : it.date > bjToday ? '日期待核' : '发布 ' + it.date;
     return fresh + published + (seen ? ' · ' + seen + ' 抓到' : '');
   }
 
@@ -673,9 +674,10 @@ export function renderDashboard(history: History, options: DashboardOptions = {}
       // 发布日期与抓到时间是两回事，分开标：未来日期（错年残留）不顶最前，
       // 归「日期待核」；没解析出发布日期的标「发布日期未知」，不冒充当天发布。
       var bjToday = new Date(Date.now() + BJ).toISOString().slice(0, 10);
-      var futureLimit = new Date(Date.parse(bjToday + 'T00:00:00Z') + 2 * DAY).toISOString().slice(0, 10);
       items.forEach(function (it) {
-        var day = !it.date ? '发布日期未知' : it.date > futureLimit ? '日期待核' : it.date;
+        // 零容忍：只要标的发布日比北京时间今天晚，哪怕只晚一天，
+        // 就归「日期待核」排在真实日期之后，不许顶到列表最前。
+        var day = !it.date ? '发布日期未知' : it.date > bjToday ? '日期待核' : it.date;
         if (!groups.has(day)) groups.set(day, []);
         groups.get(day).push(it);
       });

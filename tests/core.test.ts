@@ -26,7 +26,16 @@ test('parseDateLoose：吃得下国内高校常见的各种日期写法', () => 
   assert.equal(parseDateLoose('12-14', dec15), '2026-12-14', '昨天的不回退');
   assert.equal(parseDateLoose('09-02', dec15), '2026-09-02');
   assert.equal(parseDateLoose('09-02', new Date('2026-01-01T12:00:00+08:00')), '2025-09-02');
-  // 带年份的未来日期不采信，宁可无日期也不顶到最前
+  // 零容忍：补年只晚一天也要回退（三峡大学样本：12-15 抓到列表「12-16」）
+  assert.equal(parseDateLoose('12-16', dec15), '2025-12-16', '明天不许冒充已发布');
+  assert.equal(parseDateLoose('12-15', dec15), '2026-12-15', '今天的不回退');
+  // 跨年边界：12-31 抓到「01-01」补当年是明天 → 回退上一年；01-01 当天抓到不回退
+  assert.equal(parseDateLoose('01-01', new Date('2026-12-31T12:00:00+08:00')), '2026-01-01');
+  assert.equal(parseDateLoose('01-01', new Date('2027-01-01T12:00:00+08:00')), '2027-01-01');
+  assert.equal(parseDateLoose('12-31', new Date('2027-01-01T12:00:00+08:00')), '2026-12-31');
+  // 带年份的未来日期不采信，宁可无日期也不顶到最前；只晚一天同样不采信
+  assert.equal(parseDateLoose('2026-12-16', dec15), null, '带年份标明天也不采信');
+  assert.equal(parseDateLoose('12.16 2026', dec15), null, '分块形态标明天也不采信');
   assert.equal(parseDateLoose('2026-12-29', dec15), null);
   assert.equal(parseDateLoose('11/30 2026', new Date('2026-01-01T12:00:00+08:00')), null);
   assert.equal(parseDateLoose(''), null);
@@ -148,6 +157,21 @@ test('stripTitleDate / fixNoticeDate：标题日期块剥离与存量自愈，id
   });
   assert.equal(suspect.date, null, '无据的未来日期置空');
   assert.equal((suspect as { dateSuspect?: string }).dateSuspect, '2027-01-01');
+  // 三峡大学样本：今天抓到、标明天发布 → 置空留痕，id 不变
+  const tomorrow = fixNoticeDate({
+    id: 'ctgu', title: '艺术学院关于发布2026年“挑战杯”大学生创业计划竞赛院内选拔赛的通知',
+    date: '2026-12-16', url: 'https://ysxy.ctgu.edu.cn/content.jsp?wbnewsid=10150',
+    firstSeenAt: '2026-12-15T05:07:15.237Z',
+  }, new Date('2026-12-15T22:54:00+08:00'));
+  assert.equal(tomorrow.id, 'ctgu');
+  assert.equal(tomorrow.date, null, '标明天的一律不采信');
+  assert.equal((tomorrow as { dateSuspect?: string }).dateSuspect, '2026-12-16');
+  // 标今天、今天抓到：正常保留
+  const today = fixNoticeDate({
+    id: 'td', title: '关于考试的通知', date: '2026-12-15',
+    url: 'https://x.edu.cn/3.htm', firstSeenAt: '2026-12-15T05:07:15.237Z',
+  }, new Date('2026-12-15T22:54:00+08:00'));
+  assert.equal(today.date, '2026-12-15');
 });
 
 test('collapseDuplicateNotices：错年版与修正版并存时折叠成一条', () => {

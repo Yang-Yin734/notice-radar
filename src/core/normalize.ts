@@ -51,8 +51,8 @@ export function contentCore(title: string): string {
  * 真·重发（隔周/隔月再发一次同名通知）会远超出容差，仍会各报一次。
  */
 export function sameEvent(
-  a: { title: string; date?: string | null; school?: string; url?: string },
-  b: { title: string; date?: string | null; school?: string; url?: string },
+  a: { title: string; date?: string | null; dateSuspect?: string; school?: string; url?: string },
+  b: { title: string; date?: string | null; dateSuspect?: string; school?: string; url?: string },
   toleranceDays = 2,
 ): boolean {
   if (a.school && b.school && a.school !== b.school) return false;
@@ -64,8 +64,10 @@ export function sameEvent(
   // （存量「2026-12-29」vs 修正后「2025-12-29」）：日期差再大也合并，
   // 否则日期一修正就变成「新通知」重复推送、归档里还会并存两条。
   if (core.length >= 6 && a.url && b.url && a.url === b.url && /^https?:\/\//i.test(a.url)) return true;
-  const da = a.date ?? null;
-  const db = b.date ?? null;
+  // dateSuspect 是被置空的原标示日期：不展示，但判重时仍是同一条的线索
+  // （双胞胎一条标明天被置空、另一条正常标今天，靠它才能认出是同一件事）。
+  const da = a.date ?? a.dateSuspect ?? null;
+  const db = b.date ?? b.dateSuspect ?? null;
   // 缺日期时只凭标题会误并隔周重发的同名公告，须有相同的原文链接。
   if (!da || !db) return Boolean(a.url && b.url && a.url === b.url);
   const diff = Math.abs(Date.parse(da) - Date.parse(db));
@@ -86,10 +88,12 @@ export function makeId(sourceId: string, title: string, date: string | null): st
  *
  * 两道防错年护栏（2026-12-15 实测：去年 12 月的公告被补成今年 12 月，
  * 变成「未来公告」顶到列表最前，北工商 2022 年的甚至显示 2026 年）：
- *   1. 月日无年份时补当前年，但补完晚于今天超过 2 天就回退一年——
- *      列表页挂的只会是已发布的公告，不会是下个月的；
- *   2. 带年份的日期晚于今天超过 2 天不采信（返回 null），
- *      宁可标「发布日期未知」，也不把错年日期顶到最前。
+ *   1. 月日无年份时补当前年，但补完只要晚于今天就回退一年——
+ *      列表页挂的只会是已发布的公告，不会是明天的；
+ *   2. 带年份的日期只要晚于今天就不采信（返回 null），
+ *      宁可标「发布日期未知」，也不把未来日期顶到最前。
+ * 未来日期零容忍：曾留 2 天容差，结果三峡大学列表「12-16」在 12-15
+ * 被补成明天并排到最前（2026-12-15 晚用户实报），容差已去掉。
  * 「今天」按北京时间自然日算，与 deadline.ts 口径一致。
  */
 export function parseDateLoose(input: string | null | undefined, now = new Date()): string | null {
@@ -104,7 +108,7 @@ export function parseDateLoose(input: string | null | undefined, now = new Date(
     new Date(Date.UTC(y, m - 1, d)).getUTCDate() === d;
   const ymd = (y: number, m: number, d: number) => `${y}-${pad(m)}-${pad(d)}`;
   const bjToday = new Date(now.getTime() + 8 * 3600000);
-  const limit = new Date(bjToday.getTime() + 2 * 86400000).toISOString().slice(0, 10);
+  const limit = bjToday.toISOString().slice(0, 10);
   const accept = (y: number, m: number, d: number): string | null => {
     if (!valid(y, m, d)) return null;
     const out = ymd(y, m, d);
@@ -136,7 +140,8 @@ export function parseDateLoose(input: string | null | undefined, now = new Date(
     const [m, d] = [Number(short[1]), Number(short[2])];
     let y = bjToday.getUTCFullYear();
     if (!valid(y, m, d)) return null;
-    // 补当前年后明显在未来（>2 天）→ 这是去年的公告，回退一年。
+    // 补当前年后只要在未来（哪怕只晚一天）→ 这是去年的公告，回退一年。
+    // 跨年同理：12-31 抓到「01-01」补当年是明天，回退到上一年 01-01。
     if (ymd(y, m, d) > limit) y -= 1;
     return accept(y, m, d);
   }
@@ -216,14 +221,17 @@ export function dateFromUrl(url: string | null | undefined, now = new Date()): s
  *
  * 为什么 id 必须不变：微信推送与已读/收藏都按 id 记账，换 id 会被当成
  * 新通知重复推送。纠正只改 date/title，身份靠 id + 原文链接延续。
- * 纠不了的未来日期（晚于首次抓到 +2 天且无据可依）置空并留 dateSuspect，
- * 显示层标「发布日期未知」，不再顶到列表最前冒充最新。
+ * 纠不了的未来日期置空并留 dateSuspect，显示层标「发布日期未知」，
+ * 不再顶到列表最前冒充最新。零容忍口径：date 不得晚于首次抓到的
+ * 北京自然日，也不得晚于今天——今天抓到、标明天发布的（原站预发或
+ * 月日补年补错）一律置空，原值留在 dateSuspect 里可查。
  */
 export function fixNoticeDate<T extends { title: string; date?: string | null; url?: string; firstSeenAt?: string }>(
   item: T,
+  realNow = new Date(),
 ): T {
-  const seenAt = item.firstSeenAt ? new Date(item.firstSeenAt) : new Date();
-  const now = Number.isFinite(seenAt.getTime()) ? seenAt : new Date();
+  const seenAt = item.firstSeenAt ? new Date(item.firstSeenAt) : realNow;
+  const now = Number.isFinite(seenAt.getTime()) ? seenAt : realNow;
   const stripped = stripTitleDate(item.title, now);
   let date = item.date ?? null;
   const extra: Record<string, unknown> = {};
@@ -235,9 +243,10 @@ export function fixNoticeDate<T extends { title: string; date?: string | null; u
     date = dateFromUrl(item.url, now);
   }
 
-  if (date && item.firstSeenAt) {
-    const seenDay = new Date(now.getTime() + 8 * 3600000 + 2 * 86400000).toISOString().slice(0, 10);
-    if (date > seenDay) {
+  if (date) {
+    const bjDay = (t: Date) => new Date(t.getTime() + 8 * 3600000).toISOString().slice(0, 10);
+    const cap = bjDay(now) < bjDay(realNow) ? bjDay(now) : bjDay(realNow);
+    if (date > cap) {
       extra.dateSuspect = date;
       date = null;
     }

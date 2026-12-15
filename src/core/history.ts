@@ -135,7 +135,11 @@ export function appendHistory(
 
     const id = usedIds.has(notice.id) ? `${notice.school}:${notice.id}` : notice.id;
     usedIds.add(id);
-    const fresh: HistoryItem = { ...notice, id, firstSeenAt: (notice as HistoryItem).firstSeenAt ?? at };
+    // 入档前过一遍日期自愈：适配器若给出未来日期（如 RSS 预发），
+    // 不能原样存进归档顶到列表最前，置空留 dateSuspect。
+    const fresh: HistoryItem = fixNoticeDate({
+      ...notice, id, firstSeenAt: (notice as HistoryItem).firstSeenAt ?? at,
+    });
     history.items.push(fresh);
     const list = buckets.get(core);
     if (list) list.push(fresh);

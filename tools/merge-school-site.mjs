@@ -70,7 +70,9 @@ function mergeItem(existing, incoming) {
   else if (fixedExisting.date !== merged.date) merged.date = fixedExisting.date;
   if (fixedIncoming.title && fixedIncoming.title.length >= 4) merged.title = fixedIncoming.title;
   else merged.title = fixedExisting.title;
-  if (fixedExisting.dateSuspect && !merged.date) merged.dateSuspect = fixedExisting.dateSuspect;
+  if (!merged.date && (fixedExisting.dateSuspect || fixedIncoming.dateSuspect)) {
+    merged.dateSuspect = fixedExisting.dateSuspect || fixedIncoming.dateSuspect;
+  }
   const alsoIn = new Set([...(existing.alsoIn ?? []), ...(incoming.alsoIn ?? [])]);
   if (incoming.sourceName && incoming.sourceName !== existing.sourceName) alsoIn.add(incoming.sourceName);
   alsoIn.delete(existing.sourceName);
@@ -93,7 +95,7 @@ function findMatch(items, incoming) {
   if (byId) return byId;
   return items.find((item) =>
     sameEvent(item, incoming) ||
-    (item.school === incoming.school && item.url && item.url === incoming.url && item.date && item.date === incoming.date),
+    (item.school === incoming.school && item.url && item.url === incoming.url && (item.date || item.dateSuspect) && (item.date || item.dateSuspect) === (incoming.date || incoming.dateSuspect)),
   );
 }
 
@@ -205,7 +207,7 @@ export function mergeSchoolData(baseInput, incomingInput, incomingChecks = {}, n
     ];
     return candidates.find((item) =>
       sameEvent(item, incoming) ||
-      (item.school === incoming.school && item.url && item.url === incoming.url && item.date && item.date === incoming.date),
+      (item.school === incoming.school && item.url && item.url === incoming.url && (item.date || item.dateSuspect) && (item.date || item.dateSuspect) === (incoming.date || incoming.dateSuspect)),
     );
   };
 

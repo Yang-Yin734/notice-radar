@@ -10,6 +10,11 @@ export interface Notice {
   url: string;
   /** ISO 日期（YYYY-MM-DD），拿不到就是 null */
   date: string | null;
+  /**
+   * 被判为不可信而置空的原标示日期（如今天抓到却标明天发布）。
+   * 只留痕/判重用，绝不作为发布日期展示。
+   */
+  dateSuspect?: string;
   /** 列表里自带的分类标签，如「考试」「教管」 */
   tag: string | null;
   /**
