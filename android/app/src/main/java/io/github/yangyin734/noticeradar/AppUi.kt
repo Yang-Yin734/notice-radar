@@ -1487,7 +1487,8 @@ private fun SchoolPickerCard(
                 } else if (ready == null) {
                     val matched = searchSchools(list, query, limit = Int.MAX_VALUE)
                     if (matched.size > 40) Text(
-                        "显示前 40 所，共 ${matched.size} 所",
+                        if (query.isBlank()) "显示前 40 所，已接入 ${list.count { it.active }} 所"
+                        else "显示前 40 所，共命中 ${matched.size} 所（已接入 ${list.count { it.active }} 所）",
                         style = Type.micro,
                         color = AppColors.muted,
                     )
