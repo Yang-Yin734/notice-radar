@@ -19,7 +19,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { createHash } from 'node:crypto';
 import { fileURLToPath } from 'node:url';
-import { sameEvent } from '../src/core/normalize.ts';
+import { collapseDuplicateNotices, fixNoticeDate, sameEvent } from '../src/core/normalize.ts';
 import { renderRssFeed } from '../src/core/feed.ts';
 
 function unitOf(sourceName) {
@@ -62,6 +62,15 @@ function later(a, b) {
 
 function mergeItem(existing, incoming) {
   const merged = { ...existing };
+  // 日期修正采用新值：incoming 已过 fixNoticeDate，existing 的错年日期不能靠
+  // union「只增不减」活下去。id 不变，微信水位线/已读收藏不受影响。
+  const fixedExisting = fixNoticeDate(existing);
+  const fixedIncoming = fixNoticeDate({ ...incoming, firstSeenAt: existing.firstSeenAt ?? incoming.firstSeenAt });
+  if (fixedIncoming.date && fixedIncoming.date !== merged.date) merged.date = fixedIncoming.date;
+  else if (fixedExisting.date !== merged.date) merged.date = fixedExisting.date;
+  if (fixedIncoming.title && fixedIncoming.title.length >= 4) merged.title = fixedIncoming.title;
+  else merged.title = fixedExisting.title;
+  if (fixedExisting.dateSuspect && !merged.date) merged.dateSuspect = fixedExisting.dateSuspect;
   const alsoIn = new Set([...(existing.alsoIn ?? []), ...(incoming.alsoIn ?? [])]);
   if (incoming.sourceName && incoming.sourceName !== existing.sourceName) alsoIn.add(incoming.sourceName);
   alsoIn.delete(existing.sourceName);
@@ -133,14 +142,14 @@ function aggregates(items, sourceCatalog = []) {
   return { bySource, units };
 }
 
-function validate(base, merged) {
+function validate(base, merged, allowedLost = new Set()) {
   if (!base?.school || !Array.isArray(base.items)) throw new Error('base 不是单校 JSON（缺 school/items）');
   const ids = merged.items.map((item) => item.id);
   if (new Set(ids).size !== ids.length) throw new Error('合并结果出现重复 id，中止');
   const mergedIds = new Set(ids);
-  const lost = base.items.filter((item) => !mergedIds.has(item.id));
+  const lost = base.items.filter((item) => !mergedIds.has(item.id) && !allowedLost.has(item.id));
   if (lost.length) throw new Error(`合并会丢失 ${lost.length} 条已有归档，中止`);
-  if (merged.total !== merged.items.length || merged.total < base.items.length) {
+  if (merged.total !== merged.items.length || merged.total < base.items.length - allowedLost.size) {
     throw new Error('合并条数校验失败，中止');
   }
   if (merged.items.some((item) => item.school !== base.school)) throw new Error('合并结果混入其他学校条目，中止');
@@ -157,14 +166,21 @@ export function mergeSchoolData(baseInput, incomingInput, incomingChecks = {}, n
   const aliases = new Set((options.aliases ?? []).filter((a) => a && a !== base.school));
   const isThisSchool = (school) => school === base.school || aliases.has(school);
   const incomingItems = Array.isArray(incomingInput?.items) ? incomingInput.items : [];
-  const items = clone(base.items ?? []).map((item) =>
-    isThisSchool(item.school) && item.school !== base.school ? { ...item, school: base.school } : item,
+  // 基线存量先自愈：错年日期/日期块标题在合并入口就纠正，
+  // 否则 union 只增不减会把错误条目一轮轮带回来，永远收敛不了。
+  const fixedBase = clone(base.items ?? []).map((item) =>
+    fixNoticeDate(isThisSchool(item.school) && item.school !== base.school ? { ...item, school: base.school } : item),
   );
+  // 错年版与修正版已并存的，折叠成一条（保留更早 id）；被折叠掉的 id 是
+  // 唯一允许从归档消失的，validate 据此放行，其余丢失仍中止发布。
+  const items = collapseDuplicateNotices(fixedBase);
+  const keptIds = new Set(items.map((item) => item.id));
+  const collapsedIds = new Set(fixedBase.filter((item) => !keptIds.has(item.id)).map((item) => item.id));
   const addedIds = [];
 
   for (const raw of incomingItems) {
     if (!raw?.id || !isThisSchool(raw.school)) continue;
-    const incoming = { ...clone(raw), school: base.school, unit: raw.unit || unitOf(raw.sourceName) };
+    const incoming = fixNoticeDate({ ...clone(raw), school: base.school, unit: raw.unit || unitOf(raw.sourceName) });
     const match = findMatch(items, incoming);
     if (match) {
       Object.assign(match, mergeItem(match, incoming));
@@ -204,7 +220,7 @@ export function mergeSchoolData(baseInput, incomingInput, incomingChecks = {}, n
     sourceChecks,
     items,
   };
-  validate(base, merged);
+  validate(base, merged, collapsedIds);
 
   const semantic = { ...merged };
   delete semantic.generatedAt;

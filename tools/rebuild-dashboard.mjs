@@ -16,6 +16,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { collapseDuplicateNotices } from '../src/core/normalize.ts';
 
 export function rebuildDashboard(dash, schoolDatas) {
   if (!Array.isArray(dash.items)) throw new Error('dashboard items 不是数组，拒绝重建');
@@ -25,12 +26,13 @@ export function rebuildDashboard(dash, schoolDatas) {
       throw new Error('school 不是单校 JSON（缺 school/items），拒绝重建');
     }
     // dashboard 条目不带 unit 字段（那是单校文件的），替换时剥掉保持格式一致
-    freshBySchool.set(school.school, school.items.map(({ unit, ...rest }) => rest));
+    freshBySchool.set(school.school, collapseDuplicateNotices(school.items.map(({ unit, ...rest }) => rest)));
   }
   // 只增不减护栏：每所被替换学校的条目不得比基线已有该校条目少——
   // 合并端已保证只增，这里再兜一层，宁可报错也不让汇总回退。
+  const fixedBase = collapseDuplicateNotices(dash.items);
   for (const [schoolId, fresh] of freshBySchool) {
-    const baseCount = dash.items.filter((i) => i.school === schoolId).length;
+    const baseCount = fixedBase.filter((i) => i.school === schoolId).length;
     if (fresh.length < baseCount) {
       throw new Error(`${schoolId} 条目 ${fresh.length} < 基线 ${baseCount}，拒绝回退`);
     }
@@ -38,7 +40,7 @@ export function rebuildDashboard(dash, schoolDatas) {
   const freshIds = new Set([...freshBySchool.values()].flat().map((i) => i.id));
   // 基线里保留：非被替换学校、且 id 不在新条目里的。同 id 但 school 写法不同
   // （标识码 vs 短 id）的旧条目会被新条目顶掉，不会一件事在汇总里出现两次。
-  const others = dash.items.filter((i) => !freshBySchool.has(i.school) && !freshIds.has(i.id));
+  const others = fixedBase.filter((i) => !freshBySchool.has(i.school) && !freshIds.has(i.id));
   const items = [...others, ...[...freshBySchool.values()].flat()].sort((a, b) => {
     const d = String(b.date || '').localeCompare(String(a.date || ''));
     if (d) return d;

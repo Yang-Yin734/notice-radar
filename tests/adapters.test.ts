@@ -391,14 +391,15 @@ test('通用 html-list：南开大学（日期取不到时用 dateFromLink 从�
     baseUrl: 'https://jwc.nankai.edu.cn/tzgg/list.htm',
   };
 
-  // 只写页面选择器：这页日期被拆成"日 / 年月"两块，解析不出来 → date 全是 null
+  // 只写页面选择器：页面日期解析不出来时，通用链接日期兜底（dateFromUrl）
+  // 也能从 /2026/0930/ 取到日期——5709 条无日期存量里这类占大头，不必逐源配 dateFromLink
   const withoutLink = htmlListAdapter.parse({
     school: 'nankai',
     html,
     source: source({ ...base, selectors: { item: 'div.item', title: '.t a', link: 'a@href' } }),
   });
   assert.ok(withoutLink.length >= 5, `条目太少：${withoutLink.length}`);
-  assert.ok(withoutLink.every((n) => n.date === null), '这页的日期本来就不该解析出来');
+  assert.ok(withoutLink.every((n) => /^\d{4}-\d{2}-\d{2}$/.test(n.date ?? '')), '链接日期兜底应给出 ISO 日期');
 
   // 加上 dateFromLink：从 /2026/0930/ 里取到日期
   const withLink = htmlListAdapter.parse({

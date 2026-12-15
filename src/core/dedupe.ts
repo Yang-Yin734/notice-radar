@@ -87,9 +87,16 @@ export function splitNew(items: Notice[], state: RadarState): Notice[] {
     if (n.school === 'uestc' && (state.seen[n.sourceId] ?? []).includes(n.id)) return false;
     const core = contentCore(n.title);
     const date = n.date ?? '';
-    return !events.some((e) => e.school === n.school && e.core === core &&
-      (core.length >= 6 || Boolean(e.url && e.url === n.url)) &&
-      withinTolerance(e.date, date, e.url, n.url));
+    return !events.some((e) => {
+      if (e.school !== n.school) return false;
+      // 日期修正迁移：旧记录的内容核含日期块数字、新核已剥掉，日期也可能差一年；
+      // 但原文链接相同且新核是旧核的子串（或反之），就是同一条报过的通知，不重推。
+      if (e.url && n.url && e.url === n.url && core.length >= 6 &&
+        (e.core === core || e.core.includes(core) || core.includes(e.core))) return true;
+      return e.core === core &&
+        (core.length >= 6 || Boolean(e.url && e.url === n.url)) &&
+        withinTolerance(e.date, date, e.url, n.url);
+    });
   });
 }
 

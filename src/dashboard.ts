@@ -639,6 +639,16 @@ export function renderDashboard(history: History, options: DashboardOptions = {}
     document.getElementById('order').setAttribute('aria-pressed', state.order === 'due');
   }
 
+  // 时间标注：发布日期（原站标示）与抓到时间（我们首次看到）分开写；
+  // 24 小时内抓到的标「新抓到」——新的是抓取，不是公告刚发布。
+  function timeLabel(it) {
+    var seen = String(it.firstSeenAt || '').slice(0, 10);
+    var seenMs = Date.parse(it.firstSeenAt || '');
+    var fresh = seenMs && Date.now() - seenMs < DAY ? '新抓到 · ' : '';
+    var published = it.date ? '发布 ' + it.date : '发布日期未知';
+    return fresh + published + (seen ? ' · ' + seen + ' 抓到' : '');
+  }
+
   function renderList() {
     var items = visible();
     var box = document.getElementById('list');
@@ -660,11 +670,19 @@ export function renderDashboard(history: History, options: DashboardOptions = {}
         groups.get(head).push(it);
       });
     } else {
+      // 发布日期与抓到时间是两回事，分开标：未来日期（错年残留）不顶最前，
+      // 归「日期待核」；没解析出发布日期的标「发布日期未知」，不冒充当天发布。
+      var bjToday = new Date(Date.now() + BJ).toISOString().slice(0, 10);
+      var futureLimit = new Date(Date.parse(bjToday + 'T00:00:00Z') + 2 * DAY).toISOString().slice(0, 10);
       items.forEach(function (it) {
-        var day = it.date || '日期未知';
+        var day = !it.date ? '发布日期未知' : it.date > futureLimit ? '日期待核' : it.date;
         if (!groups.has(day)) groups.set(day, []);
         groups.get(day).push(it);
       });
+      var rank = function (day) { return day === '日期待核' ? 1 : day === '发布日期未知' ? 2 : 0; };
+      groups = new Map(Array.from(groups.entries()).sort(function (a, b) {
+        return rank(a[0]) - rank(b[0]) || String(b[0]).localeCompare(String(a[0]));
+      }));
     }
     var html = '';
     groups.forEach(function (list, day) {
@@ -673,7 +691,8 @@ export function renderDashboard(history: History, options: DashboardOptions = {}
         var isRead = state.read.has(it.id), isFav = state.fav.has(it.id);
         var watched = hitKeywords(it, state.watch);
         html += '<article class="item ' + (isRead ? 'read' : 'unread') + '">' +
-          '<div class="meta"><span class="from">' + esc(it.sourceName) + '</span>' + dueBadge(it) + '</div>' +
+          '<div class="meta"><span class="from">' + esc(it.sourceName) + '</span>' + dueBadge(it) +
+            '<span class="from">' + esc(timeLabel(it)) + '</span></div>' +
           '<a class="title" href="' + esc(it.url) + '" target="_blank" rel="noreferrer" data-open="' + esc(it.id) + '">' +
             (watched ? '<span class="tag tag-watch">关注</span>' : '') +
             (it.tag ? '<span class="tag" style="--c:' + tagColor(it.tag) + '">' + esc(it.tag) + '</span>' : '') + esc(it.title) + '</a>' +
@@ -714,8 +733,8 @@ export function renderDashboard(history: History, options: DashboardOptions = {}
       : 0;
     document.getElementById('stats-overview').innerHTML = [
       [items.length, '累计归档'],
-      [recent(7), '最近 7 天'],
-      [recent(30), '最近 30 天'],
+      [recent(7), '最近 7 天抓到'],
+      [recent(30), '最近 30 天抓到'],
       [dayKeys.length + ' / ' + span, '有新增天数 / 跨度'],
       [busiest ? perDay[busiest] : 0, busiest ? '单日最多（' + busiest + '）' : '单日最多'],
       [BOOT.bySource.length, '覆盖来源'],

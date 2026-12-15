@@ -2,7 +2,7 @@ import { load } from 'cheerio';
 import type { CheerioAPI } from 'cheerio';
 import type { Adapter, AdapterContext } from './index.ts';
 import type { SourceConfig } from '../core/config.ts';
-import { makeId, normalizeTitle, parseDateLoose, resolveUrl } from '../core/normalize.ts';
+import { dateFromUrl, makeId, normalizeTitle, parseDateLoose, resolveUrl, stripTitleDate } from '../core/normalize.ts';
 import type { Notice } from '../types.ts';
 
 /**
@@ -32,16 +32,21 @@ export const htmlListAdapter: Adapter = {
     const seen = new Set<string>();
 
     $(selectors.item).each((_, el) => {
-      const title = pick($, el, selectors.title);
-      if (!title) return;
+      const rawTitle = pick($, el, selectors.title);
+      if (!rawTitle) return;
       const href = selectors.link ? pick($, el, selectors.link) : '';
       const url = resolveUrl(href, base, source.url);
-      // 页面上的日期优先；解析不出来时再从链接里抠（博达 CMS 的链接形如 /2026/0930/xxx/page.htm）
-      let date = selectors.date ? parseDateLoose(pick($, el, selectors.date)) : null;
+      // 标题选择器常把日期块一起抓进来（「12.29 2025 …公示」）：剥掉并抽出日期，
+      // 它带明确年份，比单独的日期选择器更可信（旧解析丢年份补当前年正是错年主因）。
+      const stripped = stripTitleDate(rawTitle);
+      const title = stripped.title;
+      let date = stripped.date ?? (selectors.date ? parseDateLoose(pick($, el, selectors.date)) : null);
       if (!date && selectors.dateFromLink) {
         const m = new RegExp(selectors.dateFromLink).exec(url);
-        if (m && m[1] && m[2] && m[3]) date = `${m[1]}-${m[2]}-${m[3]}`;
+        if (m && m[1] && m[2] && m[3]) date = parseDateLoose(`${m[1]}-${m[2]}-${m[3]}`);
       }
+      // 还没有日期时从链接里抠（博达 CMS 的链接形如 /2026/0930/xxx/page.htm）
+      if (!date) date = dateFromUrl(url);
       const tag = selectors.tag ? pick($, el, selectors.tag) || null : null;
       const id = makeId(source.id, title, date);
       if (seen.has(id)) return;

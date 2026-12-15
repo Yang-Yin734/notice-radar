@@ -1,6 +1,6 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { makeId, normalizeTitle, parseDateLoose, resolveUrl } from '../src/core/normalize.ts';
+import { collapseDuplicateNotices, fixNoticeDate, makeId, normalizeTitle, parseDateLoose, resolveUrl, stripTitleDate } from '../src/core/normalize.ts';
 import { evaluate } from '../src/core/filter.ts';
 import { emptyState, markSeen, splitNew, dedupeAcrossSources } from '../src/core/dedupe.ts';
 import type { Notice } from '../src/types.ts';
@@ -11,9 +11,24 @@ test('parseDateLoose：吃得下国内高校常见的各种日期写法', () => 
   assert.equal(parseDateLoose('2026.09.02'), '2026-09-02');
   assert.equal(parseDateLoose('2026年9月2日'), '2026-09-02');
   assert.equal(parseDateLoose('30 2026.10'), '2026-10-30', '日在前、年月在后（同济 .li-data 写法）');
-  assert.equal(parseDateLoose('11/30 2026', new Date('2026-01-01')), '2026-11-30');
   assert.equal(parseDateLoose('发布时间：2026-09-02 10:30'), '2026-09-02');
-  assert.equal(parseDateLoose('09-02', new Date('2026-01-01')), '2026-09-02');
+  const dec15 = new Date('2026-12-15T12:00:00+08:00');
+  // 月日与年份分块：年份不能丢（错年主因，2026-12-15 实测样本）
+  assert.equal(parseDateLoose('12.29 2025', dec15), '2025-12-29', '黄淮学院样本');
+  assert.equal(parseDateLoose('12.29 2022', dec15), '2022-12-29', '北京工商大学样本');
+  assert.equal(parseDateLoose('12.24 2025', dec15), '2025-12-24', '川北医学院样本');
+  assert.equal(parseDateLoose('12.24 2024', dec15), '2024-12-24', '湖北民族大学样本');
+  assert.equal(parseDateLoose('12-15 2026', dec15), '2026-12-15');
+  assert.equal(parseDateLoose('12/08 2026', dec15), '2026-12-08');
+  assert.equal(parseDateLoose('2025 12.29', dec15), '2025-12-29');
+  // 月日无年份：补当前年后明显在未来 → 回退一年；正常近期日期不回退
+  assert.equal(parseDateLoose('12-29', dec15), '2025-12-29', '下旬日期在中旬抓到只能是去年的');
+  assert.equal(parseDateLoose('12-14', dec15), '2026-12-14', '昨天的不回退');
+  assert.equal(parseDateLoose('09-02', dec15), '2026-09-02');
+  assert.equal(parseDateLoose('09-02', new Date('2026-01-01T12:00:00+08:00')), '2025-09-02');
+  // 带年份的未来日期不采信，宁可无日期也不顶到最前
+  assert.equal(parseDateLoose('2026-12-29', dec15), null);
+  assert.equal(parseDateLoose('11/30 2026', new Date('2026-01-01T12:00:00+08:00')), null);
   assert.equal(parseDateLoose(''), null);
   assert.equal(parseDateLoose(null), null);
   assert.equal(parseDateLoose('没有任何日期'), null);
@@ -106,4 +121,53 @@ test('跨源去重：只有空白差异的标题视为同一条', () => {
   ]);
   assert.equal(merged.length, 1);
   assert.deepEqual(merged[0].alsoIn, ['另一个源']);
+});
+
+test('stripTitleDate / fixNoticeDate：标题日期块剥离与存量自愈，id 不变', () => {
+  const seen = '2026-12-15T05:06:23.101Z';
+  assert.deepEqual(
+    stripTitleDate('12.29 2025 计算机与人工智能学院 2025 年本科生转专业拟接收学生名单公示', new Date(seen)),
+    { title: '计算机与人工智能学院 2025 年本科生转专业拟接收学生名单公示', date: '2025-12-29' },
+  );
+  assert.equal(stripTitleDate('2025-2026学年同济大学奖学金公示').date, null, '学年不是发布日期');
+  const fixed = fixNoticeDate({
+    id: 'abc', title: '12.29 2025 转专业拟接收名单公示', date: '2026-12-29',
+    url: 'https://x.edu.cn/1.htm', firstSeenAt: seen,
+  });
+  assert.equal(fixed.id, 'abc', '纠正日期不能换 id，否则微信会重复推送');
+  assert.equal(fixed.date, '2025-12-29');
+  assert.equal(fixed.title, '转专业拟接收名单公示');
+  const filled = fixNoticeDate({
+    id: 'def', title: '关于考试的通知', date: null,
+    url: 'https://x.edu.cn/2026/0930/c1/page.htm', firstSeenAt: seen,
+  });
+  assert.equal(filled.date, '2026-09-30', '无日期时从链接补');
+  const suspect = fixNoticeDate({
+    id: 'ghi', title: '关于考试的通知', date: '2027-01-01',
+    url: 'https://x.edu.cn/2.htm', firstSeenAt: seen,
+  });
+  assert.equal(suspect.date, null, '无据的未来日期置空');
+  assert.equal((suspect as { dateSuspect?: string }).dateSuspect, '2027-01-01');
+});
+
+test('collapseDuplicateNotices：错年版与修正版并存时折叠成一条', () => {
+  const items = collapseDuplicateNotices([
+    { id: 'old', school: 's', title: '12.29 2025 转专业公示名单', date: '2026-12-29', url: 'https://x.edu.cn/1.htm', firstSeenAt: '2026-12-15T05:00:00Z' },
+    { id: 'new', school: 's', title: '转专业公示名单', date: '2025-12-29', url: 'https://x.edu.cn/1.htm', firstSeenAt: '2026-12-16T05:00:00Z' },
+    { id: 'other', school: 's', title: '另一条完全不同的通知', date: '2026-12-10', url: 'https://x.edu.cn/2.htm', firstSeenAt: '2026-12-15T05:00:00Z' },
+  ]);
+  assert.equal(items.length, 2);
+  assert.equal(items[0].id, 'old', '保留更早的 id');
+  assert.equal(items[0].date, '2025-12-29');
+});
+
+test('dedupe：日期修正后的同一条不算新通知，不重复推送', () => {
+  const state = emptyState();
+  const before: Notice = {
+    id: 'old-id', sourceId: 's1', sourceName: '源', school: 'x',
+    title: '12.29 2025 转专业拟接收名单公示', url: 'https://x.edu.cn/1.htm', date: '2026-12-29', tag: null,
+  };
+  markSeen([before], state);
+  const after: Notice = { ...before, id: 'new-id', title: '转专业拟接收名单公示', date: '2025-12-29' };
+  assert.equal(splitNew([after], state).length, 0);
 });

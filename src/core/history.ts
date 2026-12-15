@@ -2,7 +2,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import type { Notice } from '../types.ts';
 import { notifiable } from './tiers.ts';
-import { contentCore, sameEvent } from './normalize.ts';
+import { collapseDuplicateNotices, contentCore, fixNoticeDate, sameEvent } from './normalize.ts';
 
 /**
  * 历史归档：state.json 只记"见过哪些 ID"（为了去重），不保存内容。
@@ -93,6 +93,9 @@ export function appendHistory(
 ): { history: History; added: number; merged: number } {
   const at = options.at ?? new Date().toISOString();
   const cap = options.cap ?? DEFAULT_CAP;
+  // 存量自愈：错年/日期块标题就地纠正（id 不变，不会重复推送），
+  // 这样归档不必等一次性清理脚本，每轮抓取都会收敛。
+  history.items = collapseDuplicateNotices(history.items);
   // 旧 ID 只哈希「源 id + 标题 + 日期」，没有学校。跨校同名公告可能撞 ID。
   // 归档按学校+原始 ID 判重；新撞车条目再给一个带学校前缀的展示 ID。
   const originalId = (item: { school: string; id: string }) =>
@@ -119,6 +122,10 @@ export function appendHistory(
     const core = `${notice.school}\u001f${contentCore(notice.title)}`;
     const twin = (buckets.get(core) ?? []).find((item) => sameEvent(item, notice));
     if (twin) {
+      // 同一条的新抓取带着修正后的日期/干净标题时，采用新值（id 与 firstSeenAt 不变）。
+      const fixed = fixNoticeDate({ ...notice, firstSeenAt: twin.firstSeenAt });
+      if (fixed.date && fixed.date !== twin.date) twin.date = fixed.date;
+      if (fixed.title && fixed.title.length >= 4) twin.title = fixed.title;
       const others = twin.alsoIn ?? [];
       if (notice.sourceName !== twin.sourceName && !others.includes(notice.sourceName)) others.push(notice.sourceName);
       twin.alsoIn = others;
