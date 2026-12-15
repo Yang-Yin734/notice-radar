@@ -190,12 +190,13 @@ state_field() {
   ' "$STATE_FILE" "$1"
 }
 
-# $1=组合语义哈希 $2=各校 summary 的 JSON 数组
+# $1=组合语义哈希 $2=各校 summary 的 JSON 数组文件（776 校时 summaries 有几百 KB，
+# 经 argv 传会 Argument list too long，一律走文件）
 write_state() {
   local combined_hash="$1" summaries="$2" tmp="$STATE_FILE.tmp-$$"
   node -e '
     const fs = require("fs");
-    const summaries = JSON.parse(process.argv[2]);
+    const summaries = JSON.parse(fs.readFileSync(process.argv[2], "utf8"));
     fs.writeFileSync(process.argv[3], JSON.stringify({
       semanticHash: process.argv[1],
       schools: Object.fromEntries(summaries.map((s) => [s.school, {
@@ -232,13 +233,14 @@ for attempt in 1 2 3; do
     school_files+=(--school="$tmp_dir/$id.json")
     publish_paths+=("data/schools/$id.json" "feeds/$id.xml")
     total=$(summary_field "$summary" total)
-    totals_text="${totals_text:+$totals_text · }$id $total 条"
+    [ "${#summaries[@]}" -le 3 ] && totals_text="${totals_text:+$totals_text · }$id $total 条"
     [ "$(summary_field "$summary" changedItems)" = "true" ] && changed_items="true"
     if [ "$DRY_RUN" = "1" ]; then
       echo "▸ dry-run：$id（${name:-$id}）节点 $node_count 条，合并后 $total 条，新增 id：$(summary_field "$summary" addedIds)"
     fi
   done < "$tmp_dir/schools.tsv"
 
+  [ "${#summaries[@]}" -gt 3 ] && totals_text="$totals_text · 等 ${#summaries[@]} 校"
   if [ "${#summaries[@]}" -eq 0 ]; then
     echo "▸ 节点 history 里没有可发布的学校，跳过"
     exit 0
@@ -254,13 +256,15 @@ for attempt in 1 2 3; do
     --out="$tmp_dir/index.json")
   dash_changed=$(summary_field "$dash_summary" changed)
   index_changed=$(summary_field "$index_summary" changed)
-  summaries_json=$(printf '%s\n' "${summaries[@]}" | node -e '
-    const lines = require("fs").readFileSync(0, "utf8").trim().split("\n");
-    process.stdout.write(JSON.stringify(lines.map((l) => JSON.parse(l))));
-  ')
+  summaries_json="$tmp_dir/summaries.json"
+  printf '%s\n' "${summaries[@]}" | node -e '
+    const fs = require("fs");
+    const lines = fs.readFileSync(0, "utf8").trim().split("\n");
+    fs.writeFileSync(process.argv[1], JSON.stringify(lines.map((l) => JSON.parse(l))));
+  ' "$summaries_json"
   semantic_hash=$(node -e '
     const { createHash } = require("crypto");
-    const summaries = JSON.parse(process.argv[1]);
+    const summaries = JSON.parse(require("fs").readFileSync(process.argv[1], "utf8"));
     const parts = summaries.map((s) => `${s.school}:${s.semanticHash}`).sort();
     process.stdout.write(createHash("sha256").update(parts.join("\n")).digest("hex"));
   ' "$summaries_json")
