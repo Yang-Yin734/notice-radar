@@ -101,9 +101,15 @@ for (const s of activeSchools) {
     process.exit(1);
   }
   const payload = JSON.parse(fs.readFileSync(src, 'utf8'));
-  if (!Array.isArray(payload.items) || payload.items.length === 0) {
-    console.error(`${s.file} 里没有通知条目，选中该校会是空列表`);
+  if (!Array.isArray(payload.items)) {
+    console.error(`${s.file} 的 items 不是数组，数据损坏（先重跑 build-schools）`);
     process.exit(1);
+  }
+  // 已接入 = 已配置，不等于已抓到通知：新接入学校首轮可能 0 条（如北京工商大学）。
+  // 空文件照样打进 APK——选中该校暂时空列表是实话，联网刷新后补上；
+  // 若在此 exit(1)，整个安卓包会因一所零通知学校构建失败。
+  if (payload.items.length === 0) {
+    console.log(`  · ${s.name}（${s.file}）：已接入但暂无通知，空数据文件照常打包`);
   }
   if (!payload.items.every((n) => n.id && n.title && n.url && n.unit !== undefined)) {
     console.error(`${s.file} 的条目缺字段（id/title/url/unit），按学院过滤会漏通知`);
