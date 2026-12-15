@@ -699,10 +699,15 @@ private fun NoticeList(
                     list.forEach { out += Entry.Item(it.first) }
                 }
         } else {
-            filtered.groupBy { it.date.ifEmpty { "日期未知" } }.forEach { (date, list) ->
-                out += Entry.Day(date)
-                list.forEach { out += Entry.Item(it) }
-            }
+            // 未来日期防线（与网页版同一口径）：date 晚于北京时间今天归「日期待核」
+            // 排在正常日期组之后，不顶最前；无日期归「发布日期未知」。
+            val today = beijingToday()
+            sortNoticesByDate(filtered, today)
+                .groupBy { dateGroupKey(it.date, today) }
+                .forEach { (date, list) ->
+                    out += Entry.Day(date)
+                    list.forEach { out += Entry.Item(it) }
+                }
         }
         out
     }
@@ -919,6 +924,18 @@ private fun NoticeRow(
                     maxLines = 3,
                     overflow = TextOverflow.Ellipsis,
                 )
+                // 发布与抓到分开标（与网页版一致）：未来日期只说「日期待核」不直写，
+                // 24 小时内抓到的标「新抓到」——是新抓到，不是刚发布。
+                Spacer(Modifier.height(4.dp))
+                Row(horizontalArrangement = Arrangement.spacedBy(6.dp), verticalAlignment = Alignment.CenterVertically) {
+                    Text(
+                        noticeDateLine(notice.date, notice.firstSeenAt, beijingToday()),
+                        style = Type.micro,
+                        color = AppColors.muted,
+                        maxLines = 1,
+                    )
+                    if (isNewlyFetched(notice.firstSeenAt)) TagLabel("新抓到")
+                }
                 if (notice.tag != null || isWatched) {
                     Spacer(Modifier.height(7.dp))
                     Row(horizontalArrangement = Arrangement.spacedBy(6.dp), verticalAlignment = Alignment.CenterVertically) {

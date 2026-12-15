@@ -597,8 +597,9 @@ class Store(private val ctx: Context) {
 
     private fun mergePilot(base: Snapshot?, pilot: Snapshot?): Snapshot? {
         if (pilot == null) return base
-        val items = (base?.items.orEmpty() + pilot.items).distinctBy { it.id }
-            .sortedByDescending { it.date }
+        val items = sortNoticesByDate(
+            (base?.items.orEmpty() + pilot.items).distinctBy { it.id },
+        )
         val bySource = items.groupBy { it.sourceId }.map { (id, entries) ->
             SourceStat(id, entries.first().sourceName, entries.size)
         }
