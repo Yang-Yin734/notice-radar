@@ -271,17 +271,39 @@ for attempt in 1 2 3; do
   last_hash=$(state_field semanticHash)
   last_published=$(state_field lastPublishedAt)
 
+  # 网页外壳（index.html + sw.js）也由节点同步，不再只靠 Actions poll 整站同步：
+  # poll 经常超时被取消，外壳会长期停在旧版，而 version.json 已是新版，
+  # 页面提示「刷新即可更新」却永远刷不上去（2026-12-16 v0.19.0 实测）。
+  # 节点每轮 git pull 拿最新源码，外壳随数据一起发；版本守卫防节点代码
+  # 偶发落后时把站点新外壳盖回旧版。
+  shell_changed=false
+  if [ -f "$APP_DIR/docs/index.html" ] && ! cmp -s "$APP_DIR/docs/index.html" "$SITE_DIR/index.html"; then
+    if node -e '
+      const fs = require("fs");
+      const ver = (p) => { try { const m = fs.readFileSync(p, "utf8").match(/v(\d+)\.(\d+)\.(\d+)/g); return m ? m.map((s) => s.slice(1).split(".").map(Number)).sort((a, b) => b[0] - a[0] || b[1] - a[1] || b[2] - a[2])[0] : [0, 0, 0]; } catch { return [0, 0, 0]; } };
+      const a = ver(process.argv[1]), b = ver(process.argv[2]);
+      process.exit(a[0] !== b[0] ? (a[0] > b[0] ? 0 : 1) : a[1] !== b[1] ? (a[1] > b[1] ? 0 : 1) : a[2] >= b[2] ? 0 : 1);
+    ' "$APP_DIR/docs/index.html" "$SITE_DIR/index.html"; then
+      shell_changed=true
+    else
+      echo "▸ 节点外壳版本低于公开站，跳过外壳同步（等 git pull 跟上）" >&2
+    fi
+  fi
+  if [ -f "$APP_DIR/docs/sw.js" ] && ! cmp -s "$APP_DIR/docs/sw.js" "$SITE_DIR/sw.js"; then
+    shell_changed=true
+  fi
+
   if [ "$DRY_RUN" = "1" ]; then
-    echo "▸ dry-run：dashboard 变化=$dash_changed，index 变化=$index_changed（$totals_text）"
+    echo "▸ dry-run：dashboard 变化=$dash_changed，index 变化=$index_changed，外壳变化=$shell_changed（$totals_text）"
     exit 0
   fi
 
-  if [ "$semantic_hash" = "$last_hash" ] && [ "$dash_changed" != "true" ] && [ "$index_changed" != "true" ] && [ "$FORCE" != "1" ]; then
+  if [ "$semantic_hash" = "$last_hash" ] && [ "$dash_changed" != "true" ] && [ "$index_changed" != "true" ] && [ "$shell_changed" != "true" ] && [ "$FORCE" != "1" ]; then
     echo "▸ 公开数据无变化（$totals_text），跳过发布"
     exit 0
   fi
 
-  if [ "$changed_items" != "true" ] && [ "$dash_changed" != "true" ] && [ "$index_changed" != "true" ] && [ "$FORCE" != "1" ] && [ -n "$last_published" ]; then
+  if [ "$changed_items" != "true" ] && [ "$dash_changed" != "true" ] && [ "$index_changed" != "true" ] && [ "$shell_changed" != "true" ] && [ "$FORCE" != "1" ] && [ -n "$last_published" ]; then
     age=$(node -e 'const t=Date.parse(process.argv[1]); process.stdout.write(Number.isFinite(t)?String(Math.floor((Date.now()-t)/1000)):"999999")' "$last_published")
     if [ "$age" -lt 600 ]; then
       echo "▸ 只有检查时间变新，距上次发布 ${age}s（<600s），本轮不发心跳"
@@ -295,7 +317,16 @@ for attempt in 1 2 3; do
   done
   install -m 0644 "$tmp_dir/dashboard-data.json" "$SITE_DIR/dashboard-data.json"
   install -m 0644 "$tmp_dir/index.json" "$SITE_DIR/data/schools/index.json"
-  git -C "$SITE_DIR" add -- "${publish_paths[@]}" dashboard-data.json data/schools/index.json
+  shell_paths=()
+  if [ "$shell_changed" = "true" ]; then
+    install -m 0644 "$APP_DIR/docs/index.html" "$SITE_DIR/index.html"
+    shell_paths+=(index.html)
+    if [ -f "$APP_DIR/docs/sw.js" ]; then
+      install -m 0644 "$APP_DIR/docs/sw.js" "$SITE_DIR/sw.js"
+      shell_paths+=(sw.js)
+    fi
+  fi
+  git -C "$SITE_DIR" add -- "${publish_paths[@]}" dashboard-data.json data/schools/index.json "${shell_paths[@]}"
   if git -C "$SITE_DIR" diff --cached --quiet; then
     write_state "$semantic_hash" "$summaries_json"
     echo "▸ 产物与公开站一致（$totals_text），跳过推送"
