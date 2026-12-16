@@ -452,6 +452,9 @@ export function renderDashboard(history: History, options: DashboardOptions = {}
   var KEY_READ = 'notice-radar:read', KEY_FAV = 'notice-radar:fav', KEY_THEME = 'notice-radar:theme';
   // 选校功能：记住"选了哪所学校、勾了哪些学院"（都只在本机）
   var KEY_SCHOOL = 'notice-radar:school', KEY_UNITS = 'notice-radar:units';
+  // 学院勾选按学校分别记：学院名（教务处/数学科学学院…）各校重名，
+  // 全局一份勾选会串到别的学校头上——没勾的学院因此"自己冒出来"。
+  var KEY_UNITS_BY_SCHOOL = 'notice-radar:units-by-school';
   var KEY_ORDER = 'notice-radar:order';
   var KEY_WATCH = 'notice-radar:watch', KEY_MUTE = 'notice-radar:mute';
   var state = {
@@ -459,7 +462,18 @@ export function renderDashboard(history: History, options: DashboardOptions = {}
     read: new Set(lsRead(KEY_READ)), fav: new Set(lsRead(KEY_FAV)),
     // school=null 表示"没主动选过"→ 继续显示内置/默认学校的数据（老用户不受影响）
     school: lsRead(KEY_SCHOOL)[0] || null,
-    units: lsRead(KEY_UNITS),
+    // units 永远是"当前学校"的勾选；unitsBySchool 是各校各自的存档
+    units: [],
+    unitsBySchool: (function () {
+      var map = lsReadObj(KEY_UNITS_BY_SCHOOL);
+      var school = lsRead(KEY_SCHOOL)[0] || null;
+      // 老版本只有全局一份勾选：它属于当时选的那所学校，迁过去，不丢用户的勾选
+      if (school && !Array.isArray(map[school])) {
+        var legacy = lsRead(KEY_UNITS);
+        if (legacy.length) map[school] = legacy;
+      }
+      return map;
+    })(),
     watch: lsRead(KEY_WATCH),
     mute: lsRead(KEY_MUTE),
     // 列表顺序：date = 按发布日分组（默认）；due = 只看临近截止的，按剩余天数升序
@@ -468,6 +482,23 @@ export function renderDashboard(history: History, options: DashboardOptions = {}
   };
 
   function lsRead(key) { try { return JSON.parse(localStorage.getItem(key) || '[]'); } catch (e) { return []; } }
+  function lsReadObj(key) { try { var v = JSON.parse(localStorage.getItem(key) || '{}'); return v && typeof v === 'object' && !Array.isArray(v) ? v : {}; } catch (e) { return {}; } }
+  /** 某所学校勾了哪些学院（没勾过就是空数组 = 全不选，这是产品默认值） */
+  function unitsFor(schoolId) {
+    var v = schoolId ? state.unitsBySchool[schoolId] : null;
+    return Array.isArray(v) ? v.slice() : [];
+  }
+  /** 保存某所学校的勾选；改的是当前学校时同步 state.units 并刷新主页 */
+  function saveUnitsFor(schoolId, units) {
+    if (!schoolId) return;
+    state.unitsBySchool[schoolId] = units.slice();
+    lsWrite(KEY_UNITS_BY_SCHOOL, state.unitsBySchool);
+    if (schoolId === state.school) {
+      state.units = units.slice();
+      lsWrite(KEY_UNITS, state.units);
+    }
+  }
+  state.units = unitsFor(state.school);
   function lsWrite(key, arr) { try { localStorage.setItem(key, JSON.stringify(arr)); } catch (e) {} }
   function esc(s) { return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) {
     return { '&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;' }[c]; }); }
@@ -567,6 +598,18 @@ export function renderDashboard(history: History, options: DashboardOptions = {}
     return it.unit || String(it.sourceName || '').split('·')[0] || '其它';
   }
 
+  /**
+   * 条目是否在"已选学校 + 已勾选学院"范围内。
+   * 学校必须对上：学院名各校重名（教务处到处都是），只按学院名过滤的话，
+   * 全校汇总数据一旦混进来，别校同名学院的通知就会冒充已勾选的显示。
+   * 没主动选过学校 → 不设限（老用户照旧看全部）。
+   */
+  function inScope(it) {
+    if (!state.school) return true;
+    return it.school === state.school && state.units.indexOf(unitOf(it)) >= 0;
+  }
+  function scopedItems() { return state.items.filter(inScope); }
+
   function visible() {
     var q = state.query.trim().toLowerCase();
     var out = state.items.filter(function (it) {
@@ -576,10 +619,7 @@ export function renderDashboard(history: History, options: DashboardOptions = {}
       // 主动选过学校之后：
       //   勾了学院 → 只看勾选的；一个都没勾 → 什么都不显示（列表会提示"请选择你关心的学院"）
       // 没主动选过学校 → 保持原来的全部显示（老用户不受影响）
-      if (state.school) {
-        if (!state.units.length) return false;
-        if (state.units.indexOf(unitOf(it)) < 0) return false;
-      }
+      if (state.school && !inScope(it)) return false;
       if (!q) return true;
       return (it.title + ' ' + (it.tag || '') + ' ' + it.sourceName).toLowerCase().indexOf(q) >= 0;
     });
@@ -596,9 +636,18 @@ export function renderDashboard(history: History, options: DashboardOptions = {}
     box.hidden = !state.school;
     if (box.hidden) return;
     var sources = new Map();
-    BOOT.bySource.forEach(function(s) { sources.set(s.sourceId, [s.sourceName, '']); });
-    schoolCatalog.forEach(function(s) { sources.set(s.id, [s.name, s.url]); });
+    // 只列已勾选学院的栏目：没勾的学院不该在主页任何一处出现
+    var scopedSources = {};
+    state.items.forEach(function (it) { if (inScope(it)) scopedSources[it.sourceId] = 1; });
+    var unitOfSource = function (name) { return String(name || '').split('·')[0] || '其它'; };
+    BOOT.bySource.forEach(function(s) {
+      if (scopedSources[s.sourceId] || state.units.indexOf(unitOfSource(s.sourceName)) >= 0) sources.set(s.sourceId, [s.sourceName, '']);
+    });
+    schoolCatalog.forEach(function(s) {
+      if (sources.has(s.id) || state.units.indexOf(unitOfSource(s.name)) >= 0) sources.set(s.id, [s.name, s.url]);
+    });
     Object.keys(schoolChecks).forEach(function(id) {
+      if (!sources.has(id)) return;
       var known = sources.get(id);
       sources.set(id, [schoolChecks[id].name || (known && known[0]) || id, known ? known[1] : '']);
     });
@@ -624,7 +673,7 @@ export function renderDashboard(history: History, options: DashboardOptions = {}
     if (state.school) {
       allowed = {};
       state.items.forEach(function (it) {
-        if (state.units.indexOf(unitOf(it)) >= 0) allowed[it.sourceId] = 1;
+        if (inScope(it)) allowed[it.sourceId] = 1;
       });
     }
     BOOT.bySource.forEach(function (s) {
@@ -713,7 +762,13 @@ export function renderDashboard(history: History, options: DashboardOptions = {}
   }
 
   function renderStats() {
-    var items = state.items;
+    var items = scopedItems();
+    var bySource = BOOT.bySource.filter(function (s) {
+      return items.some(function (it) { return it.sourceId === s.sourceId; });
+    }).map(function (s) {
+      return { sourceId: s.sourceId, sourceName: s.sourceName,
+        count: items.filter(function (it) { return it.sourceId === s.sourceId; }).length };
+    });
     var now = Date.now(), dayMs = 86400000;
 
     // 总览：累计 / 最近 7 天 / 最近 30 天 / 有新增天数 / 单日最多
@@ -739,7 +794,7 @@ export function renderDashboard(history: History, options: DashboardOptions = {}
       [recent(30), '最近 30 天抓到'],
       [dayKeys.length + ' / ' + span, '有新增天数 / 跨度'],
       [busiest ? perDay[busiest] : 0, busiest ? '单日最多（' + busiest + '）' : '单日最多'],
-      [BOOT.bySource.length, '覆盖来源'],
+      [bySource.length, '覆盖来源'],
     ]
       .map(function (r) {
         return '<div><b>' + esc(String(r[0])) + '</b><span>' + esc(String(r[1])) + '</span></div>';
@@ -753,8 +808,8 @@ export function renderDashboard(history: History, options: DashboardOptions = {}
         Math.round(t.count / max * 100) + '%"></span><em>' + esc(t.day.slice(8)) + '</em></div>';
     }).join('') || '<div class="empty">还没有数据</div>';
 
-    var maxSrc = Math.max.apply(null, [1].concat(BOOT.bySource.map(function (s) { return s.count; })));
-    document.getElementById('sources').innerHTML = BOOT.bySource.map(function (s) {
+    var maxSrc = Math.max.apply(null, [1].concat(bySource.map(function (s) { return s.count; })));
+    document.getElementById('sources').innerHTML = bySource.map(function (s) {
       return '<div class="src"><span class="src-name">' + esc(s.sourceName) + '</span><span class="src-bar"><i style="width:' +
         Math.round(s.count / maxSrc * 100) + '%"></i></span><b>' + s.count + '</b></div>';
     }).join('') || '<div class="empty">还没有数据</div>';
@@ -787,7 +842,7 @@ export function renderDashboard(history: History, options: DashboardOptions = {}
   }
 
   function renderChrome() {
-    var unread = state.items.filter(function (it) { return !state.read.has(it.id); }).length;
+    var unread = scopedItems().filter(function (it) { return !state.read.has(it.id); }).length;
     var bu = document.getElementById('badge-unread');
     bu.hidden = unread === 0; bu.textContent = unread > 99 ? '99+' : String(unread);
     var bf = document.getElementById('badge-fav');
@@ -977,17 +1032,19 @@ export function renderDashboard(history: History, options: DashboardOptions = {}
     if (!school || !school.units || !school.units.length) { box.hidden = true; return; }
     box.hidden = false;
     var list = document.getElementById('unit-list');
+    var picked = unitsFor(school.id);
     list.innerHTML = school.units.map(function (u) {
-      var on = state.units.indexOf(u.name) >= 0;
+      var on = picked.indexOf(u.name) >= 0;
       return '<button data-unit="' + esc(u.name) + '" aria-pressed="' + on + '" style="' + chipStyle(on) + '">' +
         esc(u.name) + '</button>';
     }).join('');
     Array.prototype.forEach.call(list.querySelectorAll('[data-unit]'), function (b) {
       b.addEventListener('click', function () {
         var n = b.getAttribute('data-unit');
-        var i = state.units.indexOf(n);
-        if (i >= 0) state.units.splice(i, 1); else state.units.push(n);
-        lsWrite(KEY_UNITS, state.units);
+        var next = unitsFor(school.id);
+        var i = next.indexOf(n);
+        if (i >= 0) next.splice(i, 1); else next.push(n);
+        saveUnitsFor(school.id, next);
         renderUnitChips(school); renderSchoolState(); renderChips(); renderList();
       });
     });
@@ -1088,17 +1145,20 @@ export function renderDashboard(history: History, options: DashboardOptions = {}
     var btn = document.getElementById('school-confirm');
     if (btn) btn.hidden = false;
   }
-  function applySchool(id) {
+  function applySchool(id, quiet) {
     var s = schoolById(id);
     if (!s || !s.file) return Promise.resolve(false);
     return fetchJson(schoolUrls(s.file)).then(function (data) {
       if (!data || !data.items || !data.items.length) {
-        toast('这所学校的数据暂时取不到（镜像/网络问题），仍显示原来的通知');
+        if (!quiet) toast('这所学校的数据暂时取不到（镜像/网络问题），仍显示原来的通知');
         return false;
       }
       state.items = data.items;
       state.source = 'all';
       state.school = id;
+      state.units = unitsFor(id);
+      if (data.generatedAt) BOOT.generatedAt = data.generatedAt;
+      BOOT.total = data.total || data.items.length;
       schoolChecks = data.sourceChecks || {};
       schoolCatalog = Array.isArray(data.sourceCatalog) ? data.sourceCatalog : [];
       state.pendingSchool = null;
@@ -1109,8 +1169,9 @@ export function renderDashboard(history: History, options: DashboardOptions = {}
       state.items.forEach(function (it) {
         if (!seen[it.sourceId]) { seen[it.sourceId] = 1; BOOT.bySource.push({ sourceId: it.sourceId, sourceName: it.sourceName }); }
       });
-      renderAll(); renderSchoolState();
-      toast('已切换到 ' + s.name + (state.units.length ? '（已选 ' + state.units.length + ' 个学院）' : ''));
+      computeTrend();
+      renderAll(); renderSchoolState(); renderDataInfo();
+      if (!quiet) toast('已切换到 ' + s.name + (state.units.length ? '（已选 ' + state.units.length + ' 个学院）' : ''));
       return true;
     });
   }
@@ -1160,7 +1221,8 @@ export function renderDashboard(history: History, options: DashboardOptions = {}
     confirmBtn.addEventListener('click', function () {
       var s = schoolById(state.pendingSchool);
       if (!s) { note('先在上面选一所学校。'); return; }
-      var unitText = state.units.length ? '（' + state.units.join('、') + '）' : '（尚未勾选学院，列表会提示你先勾选）';
+      var pickedUnits = unitsFor(s.id);
+      var unitText = pickedUnits.length ? '（' + pickedUnits.join('、') + '）' : '（尚未勾选学院，列表会提示你先勾选）';
       if (!confirm('切换到「' + s.name + '」？\\n\\n将立即刷新为该学校的通知' + unitText)) return;
       applySchool(s.id).then(function (ok) { if (ok) setPickerOpen(false, false); });
     });
@@ -1168,18 +1230,17 @@ export function renderDashboard(history: History, options: DashboardOptions = {}
       // 注意：确认切换后 pendingSchool 会被清空，所以这里两个都要看
       var s = schoolById(state.pendingSchool || state.school);
       if (!s) return;
-      state.units = (s.units || []).map(function (u) { return u.name; });
-      lsWrite(KEY_UNITS, state.units);
+      saveUnitsFor(s.id, (s.units || []).map(function (u) { return u.name; }));
       renderUnitChips(s); renderSchoolState(); renderChips(); renderList();
     });
     document.getElementById('unit-none').addEventListener('click', function () {
       var s = schoolById(state.pendingSchool || state.school);
-      state.units = [];
-      lsWrite(KEY_UNITS, state.units);
+      if (!s) return;
+      saveUnitsFor(s.id, []);
       renderUnitChips(s); renderSchoolState(); renderChips(); renderList();
     });
     // 回过头的用户：直接恢复上次选的学校
-    if (state.school) ensureIndex().then(function () { return applySchool(state.school); });
+    if (state.school) ensureIndex().then(function () { return applySchool(state.school, true); });
     // 深链：URL 带 #school 时直接打开"设置 → 学校/学院"（也方便自动化验证）
     if (location.hash === '#school') { showView('settings'); setPickerOpen(true, false); }
   })();
@@ -1201,6 +1262,9 @@ export function renderDashboard(history: History, options: DashboardOptions = {}
   }
   function applyData(data, sourceLabel) {
     if (!data || !data.items) return false;
+    // 全校汇总数据绝不能盖掉已选学校的数据：学院名各校重名，
+    // 一盖上，别校同名学院的通知就会冒充已勾选的出现在主页。
+    if (state.school) return false;
     state.items = data.items;
     BOOT.total = data.total || data.items.length;
     if (data.bySource) BOOT.bySource = data.bySource;
@@ -1230,6 +1294,16 @@ export function renderDashboard(history: History, options: DashboardOptions = {}
     el.textContent = '更新于 ' + when + (dataIsStale() ? ' · 数据较久未更新，请稍后刷新' : '');
   }
   function refreshFromNetwork(manual) {
+    // 选过学校：刷新的是"那所学校"的数据，不是全校汇总（与安卓端同一规则）
+    if (state.school) {
+      if (manual) toast('正在检查更新…');
+      ensureIndex()
+        .then(function () { return applySchool(state.school, true); })
+        .then(function (ok) {
+          if (manual) toast(ok ? '已更新 ' + scopedItems().length + ' 条' : '暂时连不上网络，继续显示本地数据');
+        });
+      return;
+    }
     var urls = [BOOT.dataPath].concat(BOOT.dataUrls || []);
     var i = 0;
     if (manual) toast('正在检查更新…');
@@ -1274,7 +1348,7 @@ export function renderDashboard(history: History, options: DashboardOptions = {}
     }
     var index = {};
     days.forEach(function (d, i) { index[d.day] = i; });
-    state.items.forEach(function (it) {
+    scopedItems().forEach(function (it) {
       var day = String(it.firstSeenAt || '').slice(0, 10);
       if (day in index) days[index[day]].count++;
     });
@@ -1460,11 +1534,13 @@ export function renderDashboard(history: History, options: DashboardOptions = {}
           if (!obj || obj.app !== 'notice-radar') throw new Error('无效配置文件');
           state.school = obj.schoolId || null;
           state.units = Array.isArray(obj.units) ? obj.units.filter(Boolean) : [];
+          if (state.school) state.unitsBySchool[state.school] = state.units.slice();
           state.watch = Array.isArray(obj.watchKeywords) ? obj.watchKeywords.filter(Boolean) : [];
           state.mute = Array.isArray(obj.muteKeywords) ? obj.muteKeywords.filter(Boolean) : [];
           state.fav = new Set(Array.isArray(obj.fav) ? obj.fav.filter(Boolean) : []);
           lsWrite(KEY_SCHOOL, state.school ? [state.school] : []);
           lsWrite(KEY_UNITS, state.units);
+          lsWrite(KEY_UNITS_BY_SCHOOL, state.unitsBySchool);
           lsWrite(KEY_WATCH, state.watch);
           lsWrite(KEY_MUTE, state.mute);
           lsWrite(KEY_FAV, Array.from(state.fav));
@@ -1504,7 +1580,7 @@ export function renderDashboard(history: History, options: DashboardOptions = {}
   // 启动：先用本机缓存（若比内置的新），再静默尝试网络；两者都失败也不影响打开
   (function boot() {
     var cached = loadCached();
-    if (cached && isNewer(cached.data.generatedAt, BOOT.generatedAt)) {
+    if (!state.school && cached && isNewer(cached.data.generatedAt, BOOT.generatedAt)) {
       applyData(cached.data, cached.source || '本机缓存');
     } else {
       renderDataInfo();

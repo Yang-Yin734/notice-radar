@@ -318,10 +318,36 @@ fun filterNotices(
         (!favOnly || n.id in fav) &&
             (favOnly || muteKeywords.isEmpty() || !matchesAnyKeyword(n, muteKeywords)) &&
             (sourceFilter == null || n.sourceId == sourceFilter) &&
-            (schoolId.isEmpty() || (units.isNotEmpty() && unitOf(n) in units)) &&
+            // 学校必须对上：学院名各校重名（教务处到处都是），只按学院名过滤的话，
+            // 全校汇总数据一旦混进来，别校同名学院的通知就会冒充已勾选的显示。
+            (schoolId.isEmpty() || (n.school == schoolId && units.isNotEmpty() && unitOf(n) in units)) &&
             (q.isEmpty() || (n.title + " " + (n.tag ?: "") + " " + n.sourceName).lowercase().contains(q))
     }
 }
+
+/**
+ * 主页栏目 tab 只显示已勾选学院的来源（与网页版 chips 同一规则）。
+ * 没主动选过学校 → 全部来源照旧；选过 → 只留范围内条目实际用到的来源，
+ * 没勾的学院栏目不出现（点了也只会是空列表）。
+ */
+fun visibleSources(
+    sources: List<SourceStat>,
+    items: List<Notice>,
+    schoolId: String,
+    units: Set<String>,
+): List<SourceStat> {
+    if (schoolId.isEmpty()) return sources
+    val allowed = items
+        .filter { it.school == schoolId && unitOf(it) in units }
+        .map { it.sourceId }
+        .toSet()
+    return sources.filter { it.sourceId in allowed }
+}
+
+/** 已选学校 + 已勾选学院范围内的条目（统计/角标用）；没选过学校 → 全部 */
+fun scopedNotices(items: List<Notice>, schoolId: String, units: Set<String>): List<Notice> =
+    if (schoolId.isEmpty()) items
+    else items.filter { it.school == schoolId && unitOf(it) in units }
 
 fun labelOf(url: String): String = when {
     url.contains("myqcloud.com") -> "国内镜像"
@@ -525,13 +551,29 @@ class Store(private val ctx: Context) {
             }
         }
 
-    /** 已勾选的学院/栏目（空集合 = 全不选，这是产品要求的默认值） */
-    fun schoolUnits(): Set<String> = HashSet(prefs.getStringSet("schoolUnits", emptySet()) ?: emptySet())
+    /**
+     * 已勾选的学院/栏目，按学校分别记（空集合 = 全不选，这是产品要求的默认值）。
+     * 学院名各校重名，全局一份勾选会串到别的学校——没勾的学院因此"自己冒出来"。
+     * 老版本只有全局一份：它属于当时选的那所学校，读的时候迁过去，不丢勾选。
+     */
+    fun schoolUnits(forSchoolId: String = schoolId): Set<String> {
+        if (forSchoolId.isEmpty()) return emptySet()
+        prefs.getStringSet("schoolUnits:$forSchoolId", null)?.let { return HashSet(it) }
+        if (forSchoolId == schoolId) {
+            val legacy = prefs.getStringSet("schoolUnits", null)
+            if (legacy != null) return HashSet(legacy)
+        }
+        return emptySet()
+    }
 
-    fun saveSchoolUnits(units: Set<String>) {
+    fun saveSchoolUnits(units: Set<String>, forSchoolId: String = schoolId) {
+        if (forSchoolId.isEmpty()) return
         synchronized(notificationPrefsLock) {
-            val editor = prefs.edit().putStringSet("schoolUnits", HashSet(units))
-            if (units != schoolUnits()) editor.putString("notifySince", utcNowIso())
+            val editor = prefs.edit().putStringSet("schoolUnits:$forSchoolId", HashSet(units))
+            if (forSchoolId == schoolId) {
+                editor.putStringSet("schoolUnits", HashSet(units))
+                if (units != schoolUnits()) editor.putString("notifySince", utcNowIso())
+            }
             editor.apply()
         }
     }
@@ -797,6 +839,7 @@ class Store(private val ctx: Context) {
                 .putString("schoolId", profile.schoolId)
                 .putString("schoolFile", profile.schoolFile)
                 .putStringSet("schoolUnits", HashSet(profile.units))
+                .putStringSet("schoolUnits:${profile.schoolId}", HashSet(profile.units))
                 .putString("notifySince", utcNowIso())
                 .apply()
         }

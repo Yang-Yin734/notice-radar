@@ -237,6 +237,8 @@ fun NoticeRadarApp(store: Store, updateRequests: Int = 0) {
             store.schoolId = school.id
             store.schoolFile = file
             schoolId = school.id
+            // 勾选按学校记：切过去用那所学校自己的勾选，别把上一所的串过来
+            units = store.schoolUnits(school.id)
             snapshot = fresh.first
             sourceFilter = null
             refreshWidgets()
@@ -391,7 +393,7 @@ fun NoticeRadarApp(store: Store, updateRequests: Int = 0) {
                                 },
                             )
                         }
-                        2 -> StatsScreen(snapshot)
+                        2 -> StatsScreen(snapshot, schoolId, units)
                         else -> SettingsScreen(
                             openSchoolPicker = openSchoolPicker,
                             store = store,
@@ -404,10 +406,13 @@ fun NoticeRadarApp(store: Store, updateRequests: Int = 0) {
                             schoolIndex = schoolIndex,
                             indexLoading = indexLoading,
                             onNeedIndex = { loadSchoolIndex() },
-                            onUnitsChange = { next ->
-                                units = next
-                                store.saveSchoolUnits(next)
-                                refreshWidgets()
+                            onUnitsChange = { forSchoolId, next ->
+                                store.saveSchoolUnits(next, forSchoolId)
+                                // 改的是待切换学校时不动主页的勾选，确认切换后才生效
+                                if (forSchoolId == schoolId) {
+                                    units = next
+                                    refreshWidgets()
+                                }
                             },
                             onSwitchSchool = { school -> switchSchool(school) },
                             onSaveKeywords = { watch, mute ->
@@ -653,7 +658,9 @@ private fun NoticeList(
     onToggleFav: (Notice) -> Unit,
 ) {
     val all = snapshot?.items ?: emptyList()
-    val sources = snapshot?.bySource ?: emptyList()
+    // 栏目 tab 只显示已勾选学院的来源（上次只修了网页 chips，安卓 tab 漏了）
+    val sources = visibleSources(snapshot?.bySource ?: emptyList(), all, schoolId, units)
+    val effectiveSourceFilter = sourceFilter?.takeIf { id -> sources.any { it.sourceId == id } }
 
     // 「按截止」是列表的排序口径，不是来源筛选：来源 tab 说的是"换一页报纸"，
     // 这个说的是"这一页按还剩几天排"。开关状态不落盘——它是临时视角，不是偏好。
@@ -681,8 +688,8 @@ private fun NoticeList(
     }
 
     // 过滤规则全在 filterNotices（纯函数，有 JVM 单测钉住"选了学校却没勾学院 = 什么都不显示"）
-    val filtered = remember(all, query, sourceFilter, favOnly, fav, schoolId, units, muteKeywords) {
-        filterNotices(all, query, sourceFilter, favOnly, fav, schoolId, units, if (favOnly) emptyList() else muteKeywords)
+    val filtered = remember(all, query, effectiveSourceFilter, favOnly, fav, schoolId, units, muteKeywords) {
+        filterNotices(all, query, effectiveSourceFilter, favOnly, fav, schoolId, units, if (favOnly) emptyList() else muteKeywords)
     }
 
     val rows = remember(filtered, dueOrder) {
@@ -752,9 +759,9 @@ private fun NoticeList(
                         .padding(start = Space.page, end = Space.page),
                     horizontalArrangement = Arrangement.spacedBy(Space.page),
                 ) {
-                    NavTab(text = "全部", active = sourceFilter == null) { onSourceFilter(null) }
+                    NavTab(text = "全部", active = effectiveSourceFilter == null) { onSourceFilter(null) }
                     sources.forEach { s ->
-                        NavTab(text = s.sourceName, active = sourceFilter == s.sourceId) {
+                        NavTab(text = s.sourceName, active = effectiveSourceFilter == s.sourceId) {
                             onSourceFilter(s.sourceId)
                         }
                     }
@@ -1034,8 +1041,10 @@ private fun TagLabel(tag: String) {
 // ---------------------------------------------------------------- 统计
 
 @Composable
-private fun StatsScreen(snapshot: Snapshot?) {
-    val items = snapshot?.items ?: emptyList()
+private fun StatsScreen(snapshot: Snapshot?, schoolId: String, units: Set<String>) {
+    // 统计只算已选学校 + 已勾选学院范围内的，没勾的学院不进任何数字
+    val items = scopedNotices(snapshot?.items ?: emptyList(), schoolId, units)
+    val scopedSources = visibleSources(snapshot?.bySource ?: emptyList(), snapshot?.items ?: emptyList(), schoolId, units)
     val now = System.currentTimeMillis()
     val dayMs = 86400000L
 
@@ -1084,7 +1093,7 @@ private fun StatsScreen(snapshot: Snapshot?) {
                     VDivider()
                     StatBox(busiest?.let { "${it.value}" } ?: "0", "单日最多", Modifier.weight(1f))
                     VDivider()
-                    StatBox("${snapshot?.bySource?.size ?: 0}", "覆盖来源", Modifier.weight(1f))
+                    StatBox("${scopedSources.size}", "覆盖来源", Modifier.weight(1f))
                 }
                 busiest?.let {
                     Spacer(Modifier.height(Space.s))
@@ -1101,8 +1110,8 @@ private fun StatsScreen(snapshot: Snapshot?) {
             )
         }
         item {
-            SectionTitle("按来源", "${snapshot?.bySource?.size ?: 0} 个")
-            BarList(snapshot?.bySource?.map { it.sourceName to it.count } ?: emptyList())
+            SectionTitle("按来源", "${scopedSources.size} 个")
+            BarList(scopedSources.map { src -> src.sourceName to items.count { it.sourceId == src.sourceId } })
         }
         item {
             SectionTitle("按标签", "${tags.size} 类")
@@ -1408,10 +1417,11 @@ private fun SchoolPickerCard(
     schoolId: String,
     schoolName: String,
     units: Set<String>,
+    unitsForSchool: (String) -> Set<String>,
     schoolIndex: List<SchoolInfo>?,
     indexLoading: Boolean,
     onNeedIndex: () -> Unit,
-    onUnitsChange: (Set<String>) -> Unit,
+    onUnitsChange: (String, Set<String>) -> Unit,
     onSwitchSchool: (SchoolInfo) -> Unit,
 ) {
     var open by remember { mutableStateOf(initiallyOpen) }
@@ -1426,6 +1436,10 @@ private fun SchoolPickerCard(
 
     // 学院面板优先跟着"待确认的学校"；没有待确认的就跟着当前学校（老用户也能补勾学院）
     val viewing = pending ?: schoolIndex?.firstOrNull { it.id == schoolId }
+    // 面板里勾的是"正在看的这所学校"的学院，按校存取，不串到当前学校头上
+    var picked by remember(viewing?.id) {
+        mutableStateOf(viewing?.let { unitsForSchool(it.id) } ?: units)
+    }
 
     SettingsSection("学校 / 学院") {
         // 展开选校面板时高度会突变上百 dp，animateContentSize 让它是"掀开"而不是"跳一下"
@@ -1472,9 +1486,11 @@ private fun SchoolPickerCard(
                                 row.forEach { u ->
                                     FilterChip(
                                         text = u.name,
-                                        active = u.name in units,
+                                        active = u.name in picked,
                                         onClick = {
-                                            onUnitsChange(if (u.name in units) units - u.name else units + u.name)
+                                            val next = if (u.name in picked) picked - u.name else picked + u.name
+                                            picked = next
+                                            onUnitsChange(s.id, next)
                                         },
                                     )
                                     Spacer(Modifier.width(6.dp))
@@ -1482,9 +1498,16 @@ private fun SchoolPickerCard(
                             }
                         }
                         Row(verticalAlignment = Alignment.CenterVertically) {
-                            TextLink("全选") { onUnitsChange(s.units.map { it.name }.toSet()) }
+                            TextLink("全选") {
+                                val next = s.units.map { it.name }.toSet()
+                                picked = next
+                                onUnitsChange(s.id, next)
+                            }
                             Spacer(Modifier.width(Space.m))
-                            TextLink("全不选") { onUnitsChange(emptySet()) }
+                            TextLink("全不选") {
+                                picked = emptySet()
+                                onUnitsChange(s.id, emptySet())
+                            }
                         }
                     }
                 }
@@ -1560,7 +1583,7 @@ private fun SchoolPickerCard(
             onDismissRequest = { asking = false },
             title = { Text("切换到「${target.name}」？", style = Type.body, fontWeight = FontWeight.SemiBold, color = AppColors.ink) },
             text = {
-                val hint = if (units.isEmpty()) "切换后可在设置中勾选关注的学院。" else "确定切换为该学校的通知吗？"
+                val hint = if (picked.isEmpty()) "切换后可在设置中勾选关注的学院。" else "确定切换为该学校的通知吗？"
                 Text(hint, style = Type.label, color = AppColors.ink2)
             },
             confirmButton = {
@@ -1602,7 +1625,7 @@ private fun SettingsScreen(
     schoolIndex: List<SchoolInfo>?,
     indexLoading: Boolean,
     onNeedIndex: () -> Unit,
-    onUnitsChange: (Set<String>) -> Unit,
+    onUnitsChange: (String, Set<String>) -> Unit,
     onSwitchSchool: (SchoolInfo) -> Unit,
     onSaveKeywords: (List<String>, List<String>) -> Unit,
     onApplyProfile: (UserProfile) -> Unit,
@@ -1657,6 +1680,7 @@ private fun SettingsScreen(
                 schoolId = schoolId,
                 schoolName = schoolName,
                 units = units,
+                unitsForSchool = { id -> store.schoolUnits(id) },
                 schoolIndex = schoolIndex,
                 indexLoading = indexLoading,
                 onNeedIndex = onNeedIndex,
