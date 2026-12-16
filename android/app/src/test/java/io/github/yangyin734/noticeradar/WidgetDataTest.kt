@@ -15,6 +15,7 @@ class WidgetDataTest {
         firstSeenAt = "${date}T00:00:00.000Z",
         unit = "教务处",
         deadline = deadline,
+        school = "uestc",
     )
 
     @Test

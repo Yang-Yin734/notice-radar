@@ -113,9 +113,10 @@ test('回归：未勾选学院不进主页——学校与学院双对上才显�
 
   // 把内联脚本里的 unitOf/inScope 抽出来真跑一遍：勾 A 不勾 B → 只有 A；
   // 别校同名学院（中科大数学科学学院）不许混进电子科大的主页。
-  const unitOfSrc = html.match(/function unitOf\(it\) \{[\s\S]*?\n  \}/)[0];
-  const inScopeSrc = html.match(/function inScope\(it\) \{[\s\S]*?\n  \}/)[0];
-  const makeInScope = (state) => new Function('state', `${unitOfSrc}\n${inScopeSrc}\nreturn inScope;`)(state);
+  const unitOfSrc = html.match(/function unitOf\(it\) \{[\s\S]*?\n  \}/)?.[0] as string;
+  const inScopeSrc = html.match(/function inScope\(it\) \{[\s\S]*?\n  \}/)?.[0] as string;
+  const makeInScope = (state: { school: string | null; units: string[] }) =>
+    new Function('state', `${unitOfSrc}\n${inScopeSrc}\nreturn inScope;`)(state);
   const items = [
     { id: 'a', school: 'uestc', sourceName: '数学科学学院·通知公告' },
     { id: 'b', school: 'uestc', sourceName: '物理学院·通知公告' },
