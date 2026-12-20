@@ -12,13 +12,17 @@
 // 用法：node tools/rebuild-dashboard.mjs --dashboard=<site>/dashboard-data.json \
 //         --school=<merged 校1.json> [--school=<merged 校2.json> ...] \
 //         --out=<tmp dashboard-data.json>
-// 输出一行 JSON：{changed,total,schools:{<id>:条数}}；changed 只看条目集合，不看 generatedAt。
+// 输出一行 JSON：{changed,total,schools:{<id>:条数}}；changed 看条目集合，
+// 另加心跳：条目没变但 generatedAt 超过 1 小时也算 changed 并刷新时间戳。
+// 否则周末/假期全校无新通知时 generatedAt 会停在最后一条新通知的时刻，
+// data-watch 按 6 小时新鲜度判滞后误报（2026-12-20 实测：抓取发布都正常，
+// generatedAt 停在 00:36 超 15 小时）。心跳上限每小时一个提交，可接受。
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { collapseDuplicateNotices } from '../src/core/normalize.ts';
 
-export function rebuildDashboard(dash, schoolDatas) {
+export function rebuildDashboard(dash, schoolDatas, now = new Date()) {
   if (!Array.isArray(dash.items)) throw new Error('dashboard items 不是数组，拒绝重建');
   const freshBySchool = new Map();
   for (const school of schoolDatas) {
@@ -53,11 +57,14 @@ export function rebuildDashboard(dash, schoolDatas) {
     bySourceMap.set(i.sourceId, cur);
   }
   const bySource = [...bySourceMap.values()].sort((a, b) => b.count - a.count);
-  const changed = JSON.stringify(items) !== JSON.stringify(dash.items)
+  const itemsChanged = JSON.stringify(items) !== JSON.stringify(dash.items)
     || JSON.stringify(bySource) !== JSON.stringify(dash.bySource)
     || dash.total !== items.length;
+  const stamp = Date.parse(dash.generatedAt);
+  const heartbeatDue = !Number.isFinite(stamp) || now.getTime() - stamp >= 60 * 60_000;
+  const changed = itemsChanged || heartbeatDue;
   const out = {
-    generatedAt: changed ? new Date().toISOString() : dash.generatedAt,
+    generatedAt: changed ? now.toISOString() : dash.generatedAt,
     total: items.length,
     bySource,
     items,

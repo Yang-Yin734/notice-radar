@@ -71,6 +71,40 @@ test('rebuild-dashboard：任一校条目少于基线切片时拒绝回退', () 
   assert.throws(() => rebuildDashboard(dash, [schoolData('uestc', [item()])]), /拒绝回退/);
 });
 
+test('rebuild-dashboard：条目没变且 generatedAt 新鲜时不刷新时间戳', () => {
+  const dash = {
+    generatedAt: '2026-12-20T00:36:02.670Z',
+    total: 1,
+    bySource: [{ sourceId: 'news-notice', sourceName: '新闻网·公告', count: 1 }],
+    items: [item()],
+  };
+  const { data, summary } = rebuildDashboard(
+    dash,
+    [schoolData('uestc', [item()])],
+    new Date('2026-12-20T01:00:00.000Z'),
+  );
+  assert.equal(summary.changed, false);
+  assert.equal(data.generatedAt, '2026-12-20T00:36:02.670Z');
+});
+
+test('rebuild-dashboard：条目没变但 generatedAt 超过 1 小时刷心跳（防周末无新通知误报滞后）', () => {
+  const dash = {
+    generatedAt: '2026-12-19T16:36:02.670Z',
+    total: 1,
+    bySource: [{ sourceId: 'news-notice', sourceName: '新闻网·公告', count: 1 }],
+    items: [item()],
+  };
+  const { data, summary } = rebuildDashboard(
+    dash,
+    [schoolData('uestc', [item()])],
+    new Date('2026-12-20T07:30:00.000Z'),
+  );
+  assert.equal(summary.changed, true);
+  assert.equal(data.generatedAt, '2026-12-20T07:30:00.000Z');
+  assert.equal(data.total, 1);
+  assert.deepEqual(data.items, dash.items);
+});
+
 test('patch-school-index：pending 学校刷成 active，counts 重算，别校不动', () => {
   const index = {
     generatedAt: '2026-12-14T00:00:00.000Z',
