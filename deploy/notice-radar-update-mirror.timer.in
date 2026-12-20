@@ -1,0 +1,13 @@
+# 模板：由 deploy/install.sh 替换占位符后写入
+# /etc/systemd/system/notice-radar-update-mirror.timer
+[Unit]
+Description=notice-radar 每 15 分钟同步应用更新包到本机镜像
+
+[Timer]
+OnBootSec=3min
+OnUnitActiveSec=15min
+RandomizedDelaySec=60s
+Persistent=true
+
+[Install]
+WantedBy=timers.target

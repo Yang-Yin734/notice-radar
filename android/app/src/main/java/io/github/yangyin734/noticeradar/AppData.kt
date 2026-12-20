@@ -116,7 +116,17 @@ val DATA_URLS = if (PILOT_BASE.isNotBlank()) {
     SITE_DATA_URLS
 }
 
-val VERSION_URLS = SITE_DATA_URLS.map { it.substringBefore("dashboard-data.json") + "version.json" }
+/**
+ * 国内更新镜像（广州常驻节点静态托管，deploy/update-mirror-sync.sh 每 15 分钟
+ * 从官方站点同步并校验 sha256 后落盘）。GitHub Pages 在国内直连经常慢到
+ * 下不动 APK，所以版本检查与下载都优先走这里，官方站点做兜底。
+ * 明文 HTTP 只对这个地址放行（res/xml/network_security_config.xml）；
+ * 下载完整性不靠传输层：UpdateInstaller 仍从官方 HTTPS 清单取 sha256 校验。
+ */
+const val UPDATE_MIRROR_BASE = "http://1.12.50.71"
+
+val VERSION_URLS = listOf("$UPDATE_MIRROR_BASE/version.json") +
+    SITE_DATA_URLS.map { it.substringBefore("dashboard-data.json") + "version.json" }
 
 /**
  * 给镜像 URL 加一个按分钟取整的穿透参数。
@@ -788,13 +798,11 @@ class Store(private val ctx: Context) {
         set(value) = prefs.edit().putString("dismissedUpdateVersion", value).apply()
 
     /**
-     * 下载地址。
-     *
-     * 不能再指向 `releases/download/android-latest/...` —— 源码仓库私有后，
-     * Release 附件要登录才能下，App 里点「下载」会拿到 401。
-     * 站点仓库根目录放的就是同一份 APK，匿名可下。
+     * 下载地址：国内镜像优先（广州节点），官方站点兜底。
+     * UpdateInstaller 会按这个顺序逐个尝试，并用官方 HTTPS 清单的
+     * sha256 校验下载结果，镜像被篡改也装不上。
      */
-    fun apkUrl(): String = "$SITE_BASE/notice-radar.apk"
+    fun apkUrl(): String = "$UPDATE_MIRROR_BASE/notice-radar.apk"
 
     // ---------- 已读 / 收藏 ----------
     fun readIds(): MutableSet<String> = HashSet(prefs.getStringSet("read", emptySet()) ?: emptySet())

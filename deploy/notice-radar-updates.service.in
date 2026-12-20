@@ -1,0 +1,31 @@
+# 模板：由 deploy/install.sh 替换 @APP_DIR@ / @DATA_DIR@ / @APP_USER@ 后写入
+# /etc/systemd/system/notice-radar-updates.service
+# 静态托管应用更新包（version.json + notice-radar.apk），供国内直连下载。
+# 只读目录、只绑 80 端口；包内容由 update-mirror-sync.sh 校验 sha256 后落盘，
+# 客户端另有官方 HTTPS 清单做信任锚，这里被篡改也过不了客户端校验。
+[Unit]
+Description=notice-radar 应用更新包静态托管（@DATA_DIR@/updates）
+Documentation=file://@APP_DIR@/deploy/README.md
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=@APP_USER@
+WorkingDirectory=@DATA_DIR@/updates
+Environment=PATH=/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin
+ExecStart=/usr/bin/python3 -m http.server 80 --bind 0.0.0.0 --directory @DATA_DIR@/updates
+AmbientCapabilities=CAP_NET_BIND_SERVICE
+CapabilityBoundingSet=CAP_NET_BIND_SERVICE
+NoNewPrivileges=true
+ProtectSystem=strict
+ReadOnlyPaths=@DATA_DIR@/updates
+PrivateTmp=true
+Restart=on-failure
+RestartSec=10s
+Nice=10
+IOSchedulingClass=best-effort
+IOSchedulingPriority=7
+
+[Install]
+WantedBy=multi-user.target

@@ -25,20 +25,33 @@ object UpdateInstaller {
     /** 下载目录：应用私有 cache，不需要任何存储权限 */
     private fun updateDir(context: Context): File = File(context.cacheDir, "updates").apply { mkdirs() }
 
-    /** 只接受公开发布清单中与所选版本一致的安装包。 */
+    /**
+     * 只接受公开发布清单中与所选版本一致的安装包。
+     *
+     * 信任锚是官方站点 HTTPS 的 version.json（版本 + sha256 从这里取）；
+     * APK 字节优先从国内镜像（广州节点，明文 HTTP）下载、官方站点兜底，
+     * 两条路都过 ApkDownload 的 sha256 校验，镜像被篡改也装不上。
+     */
     fun download(context: Context, url: String, version: String, onProgress: (Int) -> Unit): File {
         val officialApk = "$SITE_BASE/notice-radar.apk"
-        require(url == officialApk) { "安装包地址与官方发布地址不一致" }
+        val mirrorApk = "$UPDATE_MIRROR_BASE/notice-radar.apk"
+        require(url == mirrorApk || url == officialApk) { "安装包地址与官方发布地址不一致" }
         val raw = Net.get(bust("$SITE_BASE/version.json", slotMinutes = 1), 8_000)
             ?: throw IOException("无法读取官方更新清单，请重试")
         val manifest = JSONObject(raw)
         val sha = manifest.optString("apkSha256")
         if (manifest.optString("app") != "notice-radar" || manifest.optString("version") != version ||
-            manifest.optString("apkUrl") != officialApk || !ApkDownload.isDigest(sha)
+            (manifest.optString("apkUrl") != officialApk && manifest.optString("apkUrl") != mirrorApk) ||
+            !ApkDownload.isDigest(sha)
         ) throw IOException("官方更新清单与所选版本不一致，请重新检查更新")
 
         val target = File(updateDir(context), apkFileName(version))
-        val apk = ApkDownload.fetch(URL("$officialApk?sha256=$sha"), target, sha, onProgress)
+        val apk = try {
+            ApkDownload.fetch(URL("$mirrorApk?sha256=$sha"), target, sha, onProgress)
+        } catch (e: Exception) {
+            // 镜像不可达/校验不过时回官方站点再试一次（校验标准不变）
+            ApkDownload.fetch(URL("$officialApk?sha256=$sha"), target, sha, onProgress)
+        }
         val header = ByteArray(2)
         apk.inputStream().use { it.read(header) }
         if (!looksLikeApk(header, apk.length())) {

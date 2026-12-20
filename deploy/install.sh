@@ -198,7 +198,9 @@ UNITS=/etc/systemd/system
 for tpl in notice-radar-poll.service notice-radar-poll.timer \
            notice-radar-math.service notice-radar-math.timer \
            notice-radar-publish.service notice-radar-publish.timer \
-           notice-radar-poll-all.service notice-radar-poll-all.timer; do
+           notice-radar-poll-all.service notice-radar-poll-all.timer \
+           notice-radar-updates.service \
+           notice-radar-update-mirror.service notice-radar-update-mirror.timer; do
   sed -e "s|@APP_DIR@|$APP_DIR|g" \
       -e "s|@DATA_DIR@|$DATA_DIR|g" \
       -e "s|@APP_USER@|$APP_USER|g" \
@@ -206,7 +208,14 @@ for tpl in notice-radar-poll.service notice-radar-poll.timer \
       "$APP_DIR/deploy/$tpl.in" >"$UNITS/$tpl"
   chmod 644 "$UNITS/$tpl"
 done
+mkdir -p "$DATA_DIR/updates"
+chown "$APP_USER" "$DATA_DIR/updates" 2>/dev/null || true
 systemctl daemon-reload
+systemctl enable --now notice-radar-updates.service >/dev/null 2>&1 \
+  && ok "notice-radar-updates.service（80 端口静态托管应用更新包）" \
+  || warn "notice-radar-updates.service 未能启动（80 端口被占？），更新包镜像不可用，抓取不受影响"
+systemctl enable --now notice-radar-update-mirror.timer >/dev/null 2>&1
+ok "notice-radar-update-mirror.timer（每 15 分钟同步更新包到本机镜像）"
 systemctl enable --now notice-radar-poll.timer >/dev/null 2>&1
 ok "notice-radar-poll.timer（每 $POLL_MINUTES 分钟）"
 systemctl enable --now notice-radar-publish.timer >/dev/null 2>&1

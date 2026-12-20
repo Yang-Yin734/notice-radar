@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 默认禁止明文；只对国内更新镜像（广州常驻节点）放行 HTTP。
+     该镜像只提供 version.json 与 APK，APK 完整性由官方 HTTPS 清单的
+     sha256 在 UpdateInstaller 里校验，不依赖传输层。 -->
+<network-security-config>
+    <base-config cleartextTrafficPermitted="false" />
+    <domain-config cleartextTrafficPermitted="true">
+        <domain includeSubdomains="false">1.12.50.71</domain>
+    </domain-config>
+</network-security-config>
