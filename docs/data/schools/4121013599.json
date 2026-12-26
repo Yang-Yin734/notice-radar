@@ -3,10 +3,24 @@
  "name": "大连艺术学院",
  "province": "辽宁省",
  "city": "大连市",
- "generatedAt": "2026-12-26T13:51:14.313Z",
- "total": 0,
- "bySource": [],
+ "generatedAt": "2026-12-26T18:58:01.905Z",
+ "total": 5,
+ "bySource": [
+  {
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "count": 5
+  }
+ ],
  "units": [
+  {
+   "id": "教务",
+   "name": "教务",
+   "sources": [
+    "教务·通知公告"
+   ],
+   "count": 5
+  },
   {
    "id": "创新创业学院",
    "name": "创新创业学院",
@@ -16,12 +30,6 @@
   {
    "id": "服装学院",
    "name": "服装学院",
-   "sources": [],
-   "count": 0
-  },
-  {
-   "id": "教务",
-   "name": "教务",
    "sources": [],
    "count": 0
   },
@@ -70,6 +78,91 @@
    "unit": "服装学院"
   }
  ],
- "sourceChecks": {},
- "items": []
+ "sourceChecks": {
+  "jwc-tzgg": {
+   "name": "教务·通知公告",
+   "checkedAt": "2026-12-26T18:45:45.461Z",
+   "lastSuccessAt": "2026-12-26T18:45:45.461Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 19
+  }
+ },
+ "items": [
+  {
+   "id": "d8f95bc263c43206",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4121013599",
+   "title": "关于做好2025-2026学年第二学期学生选课工作的通知",
+   "url": "https://jwc.dac.edu.cn/detail/2588_28807e2675513af0ba0c4ae2537231f2.html",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-26T18:45:45.477Z",
+   "unit": "教务"
+  },
+  {
+   "id": "0a79783465e55a37",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4121013599",
+   "title": "关于规范使用学生成绩单、学籍证明等文件自助打印系统的通知",
+   "url": "https://jwc.dac.edu.cn/detail/2588_32dd6f39b8969c18963ae10a6ff72f04.html",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-26T18:45:45.477Z",
+   "unit": "教务"
+  },
+  {
+   "id": "6cd2c6354295c491",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4121013599",
+   "title": "关于公布2024-2025学年第二学期期末成绩的通知",
+   "url": "https://jwc.dac.edu.cn/detail/2588_c78f720d1024610c792aa69ee5c93d29.html",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-26T18:45:45.477Z",
+   "unit": "教务"
+  },
+  {
+   "id": "557e471e93107b8c",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4121013599",
+   "title": "学生评教、选课操作手册",
+   "url": "https://jwc.dac.edu.cn/detail/296_8c9a1fa329a19b749caacc2938a84d0d.html",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-26T18:45:45.477Z",
+   "unit": "教务"
+  },
+  {
+   "id": "0590f422d62ba1a1",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4121013599",
+   "title": "正方教务管理系统学生选课操作流程",
+   "url": "https://jwc.dac.edu.cn/detail/296_ed9c44aee0c1bad0617fc7a2218353bb.html",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-26T18:45:45.477Z",
+   "unit": "教务"
+  }
+ ]
 }

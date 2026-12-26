@@ -1,0 +1,35 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//notice-radar//Campus DDL Calendar//ZH
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:金陵科技学院 · DDL 日历
+X-WR-CALDESC:金陵科技学院公开通知截止日期订阅日历（RFC 5545）
+X-WR-TIMEZONE:Asia/Shanghai
+BEGIN:VEVENT
+UID:e34037633871ddb6@notice-radar
+DTSTART;VALUE=DATE:20190425
+DTEND;VALUE=DATE:20190426
+SUMMARY:【截止】关于2020年考研政治辅导班报名事项的通知
+DESCRIPTION:来源：马克思主义学院·通知公告\n原文：https://my.jit.edu.cn/info/1008/1873.htm
+URL:https://my.jit.edu.cn/info/1008/1873.htm
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:明天截止：关于2020年考研政治辅导班报名事项的通知
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:27fe7ac6b8168dd5@notice-radar
+DTSTART;VALUE=DATE:20211013
+DTEND;VALUE=DATE:20211014
+SUMMARY:【截止】2021年江苏省微课教学比赛拟推荐申报作品名单及校级微课教学比赛获奖结果公示
+DESCRIPTION:来源：马克思主义学院·通知公告\n原文：https://my.jit.edu.cn/info/1008/2384.htm
+URL:https://my.jit.edu.cn/info/1008/2384.htm
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:明天截止：2021年江苏省微课教学比赛拟推荐申报作品名单及校级微课教学比赛获奖结果公示
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -3,15 +3,23 @@
  "name": "浙江机电职业技术大学",
  "province": "浙江省",
  "city": "杭州市",
- "generatedAt": "2026-12-26T13:51:14.313Z",
- "total": 0,
- "bySource": [],
+ "generatedAt": "2026-12-26T18:58:01.905Z",
+ "total": 5,
+ "bySource": [
+  {
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "count": 5
+  }
+ ],
  "units": [
   {
    "id": "教务",
    "name": "教务",
-   "sources": [],
-   "count": 0
+   "sources": [
+    "教务·通知公告"
+   ],
+   "count": 5
   }
  ],
  "sourceCatalog": [
@@ -22,6 +30,91 @@
    "unit": "教务"
   }
  ],
- "sourceChecks": {},
- "items": []
+ "sourceChecks": {
+  "jwc-tzgg": {
+   "name": "教务·通知公告",
+   "checkedAt": "2026-12-26T18:55:23.772Z",
+   "lastSuccessAt": "2026-12-26T18:55:23.772Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 6
+  }
+ },
+ "items": [
+  {
+   "id": "7193cf6f17ca6a7b",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4133012861",
+   "title": "关于2027年新增职业本科专业申报的公示",
+   "url": "https://www.zime.edu.cn/zjjdjwc/info/1065/1812.htm",
+   "date": "2026-11-30",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-26T18:55:23.787Z",
+   "unit": "教务"
+  },
+  {
+   "id": "fd1debbf9f8f700b",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4133012861",
+   "title": "2026年浙江省高职院校教学能力比赛浙江机电职业技术大学参赛团队信息公示",
+   "url": "https://www.zime.edu.cn/zjjdjwc/info/1065/1771.htm",
+   "date": "2026-05-27",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-26T18:55:23.787Z",
+   "unit": "教务"
+  },
+  {
+   "id": "aa90a1b4c9abf933",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4133012861",
+   "title": "关于下发2025-2026学年第二学期学生校内转专业计划的通知",
+   "url": "https://www.zime.edu.cn/zjjdjwc/info/1065/1762.htm",
+   "date": "2026-04-27",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-26T18:55:23.787Z",
+   "unit": "教务"
+  },
+  {
+   "id": "ab02f936224f19c7",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4133012861",
+   "title": "关于2023-2024学年第二学期学生校内转专业拟录取名单公示的通知",
+   "url": "https://www.zime.edu.cn/zjjdjwc/content.jsp?urltype=news.NewsContentUrl&wbtreeid=1065&wbnewsid=1576",
+   "date": "2024-06-18",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-26T18:55:23.787Z",
+   "unit": "教务"
+  },
+  {
+   "id": "1d518fc5af78c727",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4133012861",
+   "title": "关于下发2023-2024学年第二学期学生校内转专业计划的通知",
+   "url": "https://www.zime.edu.cn/zjjdjwc/info/1065/1572.htm",
+   "date": "2024-04-24",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-26T18:55:23.787Z",
+   "unit": "教务"
+  }
+ ]
 }

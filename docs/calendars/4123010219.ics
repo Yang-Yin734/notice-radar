@@ -1,0 +1,35 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//notice-radar//Campus DDL Calendar//ZH
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:黑龙江科技大学 · DDL 日历
+X-WR-CALDESC:黑龙江科技大学公开通知截止日期订阅日历（RFC 5545）
+X-WR-TIMEZONE:Asia/Shanghai
+BEGIN:VEVENT
+UID:c9478c3967d7d8f8@notice-radar
+DTSTART;VALUE=DATE:20260510
+DTEND;VALUE=DATE:20260511
+SUMMARY:【截止】黑龙江科技大学2026年博士研究生招生考试“申请-考核”制综合考核成绩查询公告
+DESCRIPTION:来源：安全与应急工程学院·通知公告\n原文：https://sse.usth.edu.cn/info/1053/2655.htm
+URL:https://sse.usth.edu.cn/info/1053/2655.htm
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:明天截止：黑龙江科技大学2026年博士研究生招生考试“申请-考核”制综合考核成绩查询公告
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:cf827cd9dc6c4a52@notice-radar
+DTSTART;VALUE=DATE:20271008
+DTEND;VALUE=DATE:20271009
+SUMMARY:【截止】关于黑龙江科技大学人文社会科学学院2026年研究生国家奖学金评审结果的公示
+DESCRIPTION:来源：人文社会科学学院·通知公告\n原文：https://shss.usth.edu.cn/info/1036/2485.htm
+URL:https://shss.usth.edu.cn/info/1036/2485.htm
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:明天截止：关于黑龙江科技大学人文社会科学学院2026年研究生国家奖学金评审结果的公示
+END:VALARM
+END:VEVENT
+END:VCALENDAR

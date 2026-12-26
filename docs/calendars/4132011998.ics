@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//notice-radar//Campus DDL Calendar//ZH
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:徐州工程学院 · DDL 日历
+X-WR-CALDESC:徐州工程学院公开通知截止日期订阅日历（RFC 5545）
+X-WR-TIMEZONE:Asia/Shanghai
+BEGIN:VEVENT
+UID:46299986097a358b@notice-radar
+DTSTART;VALUE=DATE:20270630
+DTEND;VALUE=DATE:20270701
+SUMMARY:【截止】关于我校2023届校级优秀毕业设计（论文）评审结果的公示
+DESCRIPTION:来源：化学学院·通知公告\n原文：https://jwc.xzit.edu.cn/d3/54/c6056a185172/page.htm
+URL:https://jwc.xzit.edu.cn/d3/54/c6056a185172/page.htm
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:明天截止：关于我校2023届校级优秀毕业设计（论文）评审结果的公示
+END:VALARM
+END:VEVENT
+END:VCALENDAR

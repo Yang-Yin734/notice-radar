@@ -1,0 +1,35 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//notice-radar//Campus DDL Calendar//ZH
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:嘉兴大学 · DDL 日历
+X-WR-CALDESC:嘉兴大学公开通知截止日期订阅日历（RFC 5545）
+X-WR-TIMEZONE:Asia/Shanghai
+BEGIN:VEVENT
+UID:0ec79053a3dc66ed@notice-radar
+DTSTART;VALUE=DATE:20251116
+DTEND;VALUE=DATE:20251117
+SUMMARY:【截止】建筑工程学院关于2025年本科省级教学改革项目暨2025年校级教学改革项目推荐评审公示
+DESCRIPTION:来源：建筑工程学院·通知公告\n原文：https://ccea.zjxu.edu.cn/info/1223/7834.htm
+URL:https://ccea.zjxu.edu.cn/info/1223/7834.htm
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:明天截止：建筑工程学院关于2025年本科省级教学改革项目暨2025年校级教学改革项目推荐评审公示
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:201eb9e02def055c@notice-radar
+DTSTART;VALUE=DATE:20260921
+DTEND;VALUE=DATE:20260922
+SUMMARY:【截止】建工学院关于“五芳斋芳心教学奖”申报评审公示
+DESCRIPTION:来源：建筑工程学院·通知公告\n原文：https://ccea.zjxu.edu.cn/info/1223/8136.htm
+URL:https://ccea.zjxu.edu.cn/info/1223/8136.htm
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:明天截止：建工学院关于“五芳斋芳心教学奖”申报评审公示
+END:VALARM
+END:VEVENT
+END:VCALENDAR

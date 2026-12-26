@@ -3,10 +3,50 @@
  "name": "苏州城市学院",
  "province": "江苏省",
  "city": "苏州市",
- "generatedAt": "2026-12-26T13:51:14.313Z",
- "total": 0,
- "bySource": [],
+ "generatedAt": "2026-12-26T18:58:01.905Z",
+ "total": 14,
+ "bySource": [
+  {
+   "sourceId": "econ-tzgg",
+   "sourceName": "数字经济与管理学院·通知公告",
+   "count": 5
+  },
+  {
+   "sourceId": "jcb-tzgg",
+   "sourceName": "基础教学部·通知公告",
+   "count": 7
+  },
+  {
+   "sourceId": "art-tzgg",
+   "sourceName": "艺术与创意设计学院·通知公告",
+   "count": 2
+  }
+ ],
  "units": [
+  {
+   "id": "基础教学部",
+   "name": "基础教学部",
+   "sources": [
+    "基础教学部·通知公告"
+   ],
+   "count": 7
+  },
+  {
+   "id": "数字经济与管理学院",
+   "name": "数字经济与管理学院",
+   "sources": [
+    "数字经济与管理学院·通知公告"
+   ],
+   "count": 5
+  },
+  {
+   "id": "艺术与创意设计学院",
+   "name": "艺术与创意设计学院",
+   "sources": [
+    "艺术与创意设计学院·通知公告"
+   ],
+   "count": 2
+  },
   {
    "id": "光学与电子信息学院",
    "name": "光学与电子信息学院",
@@ -14,26 +54,8 @@
    "count": 0
   },
   {
-   "id": "基础教学部",
-   "name": "基础教学部",
-   "sources": [],
-   "count": 0
-  },
-  {
    "id": "教务",
    "name": "教务",
-   "sources": [],
-   "count": 0
-  },
-  {
-   "id": "数字经济与管理学院",
-   "name": "数字经济与管理学院",
-   "sources": [],
-   "count": 0
-  },
-  {
-   "id": "艺术与创意设计学院",
-   "name": "艺术与创意设计学院",
    "sources": [],
    "count": 0
   }
@@ -73,12 +95,257 @@
  "sourceChecks": {
   "jwc-tzgg": {
    "name": "教务·通知公告",
-   "checkedAt": "2026-12-14T04:01:46.040Z",
-   "lastSuccessAt": "2026-12-14T04:01:46.040Z",
+   "checkedAt": "2026-12-26T18:53:53.660Z",
+   "lastSuccessAt": "2026-12-26T18:53:53.660Z",
    "outcome": "ok",
    "status": 200,
    "items": 14
+  },
+  "art-tzgg": {
+   "name": "艺术与创意设计学院·通知公告",
+   "checkedAt": "2026-12-26T18:53:51.260Z",
+   "lastSuccessAt": "2026-12-26T18:53:51.260Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 14
+  },
+  "jcb-tzgg": {
+   "name": "基础教学部·通知公告",
+   "checkedAt": "2026-12-26T18:53:51.260Z",
+   "lastSuccessAt": "2026-12-26T18:53:51.260Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 14
+  },
+  "econ-tzgg": {
+   "name": "数字经济与管理学院·通知公告",
+   "checkedAt": "2026-12-26T18:53:51.260Z",
+   "lastSuccessAt": "2026-12-26T18:53:51.260Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 10
+  },
+  "ee-tzgg": {
+   "name": "光学与电子信息学院·通知公告",
+   "checkedAt": "2026-12-26T18:53:51.260Z",
+   "lastSuccessAt": "2026-12-26T18:53:51.260Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 16
   }
  },
- "items": []
+ "items": [
+  {
+   "id": "9cda8240dd9561fd",
+   "sourceId": "econ-tzgg",
+   "sourceName": "数字经济与管理学院·通知公告",
+   "school": "4132013983",
+   "title": "数字经济与管理学院2026年度教职工师德考核和年度考核结果公示",
+   "url": "https://sdem.szcu.edu.cn/2026/1223/c2662a98069/page.htm",
+   "date": "2026-12-23",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-26T18:53:51.276Z",
+   "unit": "数字经济与管理学院"
+  },
+  {
+   "id": "4841041b013a5d95",
+   "sourceId": "econ-tzgg",
+   "sourceName": "数字经济与管理学院·通知公告",
+   "school": "4132013983",
+   "title": "数字经济与管理学院2026-2027学年第二学期教材选用公示",
+   "url": "https://sdem.szcu.edu.cn/2026/1217/c2662a97908/page.htm",
+   "date": "2026-12-17",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-26T18:53:51.276Z",
+   "unit": "数字经济与管理学院"
+  },
+  {
+   "id": "0c1fd1c359fbe5ac",
+   "sourceId": "jcb-tzgg",
+   "sourceName": "基础教学部·通知公告",
+   "school": "4132013983",
+   "title": "基础教学部2026-2027学年第二学期教材选用情况公示",
+   "url": "https://jcb.szcu.edu.cn/2026/1214/c2911a97822/page.htm",
+   "date": "2026-12-14",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-26T18:53:51.276Z",
+   "unit": "基础教学部"
+  },
+  {
+   "id": "0c104defe5fa38d5",
+   "sourceId": "econ-tzgg",
+   "sourceName": "数字经济与管理学院·通知公告",
+   "school": "4132013983",
+   "title": "数字经济与管理学院2026-2027学年家庭经济困难学生寒假路费补助拟获助名单公示",
+   "url": "https://sdem.szcu.edu.cn/2026/1209/c2662a97616/page.htm",
+   "date": "2026-12-09",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-26T18:53:51.276Z",
+   "unit": "数字经济与管理学院"
+  },
+  {
+   "id": "4d71e2422b4fd3a6",
+   "sourceId": "econ-tzgg",
+   "sourceName": "数字经济与管理学院·通知公告",
+   "school": "4132013983",
+   "title": "数字经济与管理学院2027届初评本科优秀毕业生名单公示",
+   "url": "https://sdem.szcu.edu.cn/2026/1204/c2662a97490/page.htm",
+   "date": "2026-12-04",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-26T18:53:51.276Z",
+   "unit": "数字经济与管理学院"
+  },
+  {
+   "id": "f52b9c1081465aec",
+   "sourceId": "econ-tzgg",
+   "sourceName": "数字经济与管理学院·通知公告",
+   "school": "4132013983",
+   "title": "数字经济与管理学院2026年度江苏省科技创新智库奖励评审结果公示",
+   "url": "https://sdem.szcu.edu.cn/2026/1125/c2662a96939/page.htm",
+   "date": "2026-11-25",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-26T18:53:51.276Z",
+   "unit": "数字经济与管理学院"
+  },
+  {
+   "id": "676298ef9156e2ce",
+   "sourceId": "jcb-tzgg",
+   "sourceName": "基础教学部·通知公告",
+   "school": "4132013983",
+   "title": "关于基础教学部拟推荐工会工作先进集体、优秀工会工作者和优秀工会积极分子的公示",
+   "url": "https://jcb.szcu.edu.cn/2026/1016/c2911a94889/page.htm",
+   "date": "2026-10-16",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-26T18:53:51.276Z",
+   "unit": "基础教学部"
+  },
+  {
+   "id": "a2f0de8b0e7e9ac5",
+   "sourceId": "jcb-tzgg",
+   "sourceName": "基础教学部·通知公告",
+   "school": "4132013983",
+   "title": "基础教学部干部任前公示",
+   "url": "https://jcb.szcu.edu.cn/2026/0920/c2911a93658/page.htm",
+   "date": "2026-09-20",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-26T18:53:51.276Z",
+   "unit": "基础教学部"
+  },
+  {
+   "id": "46627b549cdbed80",
+   "sourceId": "jcb-tzgg",
+   "sourceName": "基础教学部·通知公告",
+   "school": "4132013983",
+   "title": "关于基础教学部拟聘人员和岗位晋升推荐人选的公示",
+   "url": "https://jcb.szcu.edu.cn/2026/0721/c2911a92049/page.htm",
+   "date": "2026-07-21",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-26T18:53:51.276Z",
+   "unit": "基础教学部"
+  },
+  {
+   "id": "553a6e86857c2af1",
+   "sourceId": "jcb-tzgg",
+   "sourceName": "基础教学部·通知公告",
+   "school": "4132013983",
+   "title": "基础教学部2026-2027学年第一学期教材选用情况公示",
+   "url": "https://jcb.szcu.edu.cn/2026/0707/c2911a91586/page.htm",
+   "date": "2026-07-07",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-26T18:53:51.276Z",
+   "unit": "基础教学部"
+  },
+  {
+   "id": "979c7df931a214f5",
+   "sourceId": "jcb-tzgg",
+   "sourceName": "基础教学部·通知公告",
+   "school": "4132013983",
+   "title": "关于基础教学部岗位设置与聘用工作小组成员名单的公示",
+   "url": "https://jcb.szcu.edu.cn/2026/0707/c2911a91589/page.htm",
+   "date": "2026-07-07",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-26T18:53:51.276Z",
+   "unit": "基础教学部"
+  },
+  {
+   "id": "4732b4aed2241c03",
+   "sourceId": "art-tzgg",
+   "sourceName": "艺术与创意设计学院·通知公告",
+   "school": "4132013983",
+   "title": "关于开展艺术与创意设计学院2025—2026学年“迈克”奖学金评审工作的通知",
+   "url": "https://art.szcu.edu.cn/2026/0702/c2766a91501/page.htm",
+   "date": "2026-07-02",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2026-07-08",
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-26T18:53:51.276Z",
+   "unit": "艺术与创意设计学院"
+  },
+  {
+   "id": "b555451d5f521772",
+   "sourceId": "jcb-tzgg",
+   "sourceName": "基础教学部·通知公告",
+   "school": "4132013983",
+   "title": "关于推荐李秋梦同志参评苏州城市学院师德优秀个人的公示",
+   "url": "https://jcb.szcu.edu.cn/2026/0630/c2911a91282/page.htm",
+   "date": "2026-06-30",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-26T18:53:51.276Z",
+   "unit": "基础教学部"
+  },
+  {
+   "id": "68e918d023fe2509",
+   "sourceId": "art-tzgg",
+   "sourceName": "艺术与创意设计学院·通知公告",
+   "school": "4132013983",
+   "title": "关于开展艺术与创意设计学院2025—2026学年学校三好学生及奖学金评审工作的通知",
+   "url": "https://art.szcu.edu.cn/2026/0515/c2766a89089/page.htm",
+   "date": "2026-05-15",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2026-05-22",
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-26T18:53:51.276Z",
+   "unit": "艺术与创意设计学院"
+  }
+ ]
 }

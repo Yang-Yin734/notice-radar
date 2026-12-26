@@ -3,15 +3,23 @@
  "name": "湖州学院",
  "province": "浙江省",
  "city": "湖州市",
- "generatedAt": "2026-12-26T13:51:14.313Z",
- "total": 0,
- "bySource": [],
+ "generatedAt": "2026-12-26T18:58:01.905Z",
+ "total": 5,
+ "bySource": [
+  {
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "count": 5
+  }
+ ],
  "units": [
   {
    "id": "教务",
    "name": "教务",
-   "sources": [],
-   "count": 0
+   "sources": [
+    "教务·通知公告"
+   ],
+   "count": 5
   }
  ],
  "sourceCatalog": [
@@ -22,6 +30,92 @@
    "unit": "教务"
   }
  ],
- "sourceChecks": {},
- "items": []
+ "sourceChecks": {
+  "jwc-tzgg": {
+   "name": "教务·通知公告",
+   "checkedAt": "2026-12-26T18:56:02.976Z",
+   "lastSuccessAt": "2026-12-26T18:56:02.976Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 14
+  }
+ },
+ "items": [
+  {
+   "id": "7e650eedcbb75f20",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4133013287",
+   "title": "期末考试特别提醒",
+   "url": "https://jwc.zjhzu.edu.cn/2026/1224/c669a47612/page.htm",
+   "date": "2026-12-24",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-26T18:56:02.991Z",
+   "unit": "教务"
+  },
+  {
+   "id": "92d367247144377f",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4133013287",
+   "title": "关于首批浙江省高等学校“十五五”重点教材建设项目推荐申报名单的公示",
+   "url": "https://jwc.zjhzu.edu.cn/2026/1222/c669a47546/page.htm",
+   "date": "2026-12-22",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-26T18:56:02.991Z",
+   "unit": "教务"
+  },
+  {
+   "id": "6019ddfb4b4c40a8",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4133013287",
+   "title": "关于2026-2027-2学期教材选用结果的公示",
+   "url": "https://jwc.zjhzu.edu.cn/2026/1222/c669a47541/page.htm",
+   "date": "2026-12-22",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-26T18:56:02.991Z",
+   "unit": "教务"
+  },
+  {
+   "id": "797af50219a9c183",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4133013287",
+   "title": "关于做好湖州学院2027届本科毕业实习工作的通知",
+   "url": "https://jwc.zjhzu.edu.cn/2026/1125/c669a46967/page.htm",
+   "date": "2026-11-25",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-26T18:56:02.991Z",
+   "unit": "教务"
+  },
+  {
+   "id": "aed6023cc490ee08",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4133013287",
+   "title": "2027年全国高等英语专业四、八级考试（TEM）报名通知",
+   "url": "https://jwc.zjhzu.edu.cn/2026/1123/c669a46898/page.htm",
+   "date": "2026-11-23",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2026-11-23",
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-26T18:56:02.991Z",
+   "unit": "教务"
+  }
+ ]
 }

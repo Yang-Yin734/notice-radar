@@ -3,39 +3,75 @@
  "name": "浙江工业大学之江学院",
  "province": "浙江省",
  "city": "杭州市",
- "generatedAt": "2026-12-26T13:51:14.313Z",
- "total": 0,
- "bySource": [],
+ "generatedAt": "2026-12-26T18:58:01.905Z",
+ "total": 25,
+ "bySource": [
+  {
+   "sourceId": "arch-tzgg",
+   "sourceName": "建筑学院·通知公告",
+   "count": 6
+  },
+  {
+   "sourceId": "sem-tzgg",
+   "sourceName": "商学院·通知公告",
+   "count": 13
+  },
+  {
+   "sourceId": "cxcy-tzgg",
+   "sourceName": "创业学院·通知公告",
+   "count": 3
+  },
+  {
+   "sourceId": "tourism-tzgg",
+   "sourceName": "旅游学院·通知公告",
+   "count": 1
+  },
+  {
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "count": 2
+  }
+ ],
  "units": [
   {
-   "id": "创业学院",
-   "name": "创业学院",
-   "sources": [],
-   "count": 0
+   "id": "商学院",
+   "name": "商学院",
+   "sources": [
+    "商学院·通知公告"
+   ],
+   "count": 13
   },
   {
    "id": "建筑学院",
    "name": "建筑学院",
-   "sources": [],
-   "count": 0
+   "sources": [
+    "建筑学院·通知公告"
+   ],
+   "count": 6
+  },
+  {
+   "id": "创业学院",
+   "name": "创业学院",
+   "sources": [
+    "创业学院·通知公告"
+   ],
+   "count": 3
   },
   {
    "id": "教务",
    "name": "教务",
-   "sources": [],
-   "count": 0
+   "sources": [
+    "教务·通知公告"
+   ],
+   "count": 2
   },
   {
    "id": "旅游学院",
    "name": "旅游学院",
-   "sources": [],
-   "count": 0
-  },
-  {
-   "id": "商学院",
-   "name": "商学院",
-   "sources": [],
-   "count": 0
+   "sources": [
+    "旅游学院·通知公告"
+   ],
+   "count": 1
   }
  ],
  "sourceCatalog": [
@@ -70,6 +106,425 @@
    "unit": "商学院"
   }
  ],
- "sourceChecks": {},
- "items": []
+ "sourceChecks": {
+  "cxcy-tzgg": {
+   "name": "创业学院·通知公告",
+   "checkedAt": "2026-12-26T18:55:42.969Z",
+   "lastSuccessAt": "2026-12-26T18:55:42.969Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 10
+  },
+  "arch-tzgg": {
+   "name": "建筑学院·通知公告",
+   "checkedAt": "2026-12-26T18:55:42.969Z",
+   "lastSuccessAt": "2026-12-26T18:55:42.969Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 10
+  },
+  "tourism-tzgg": {
+   "name": "旅游学院·通知公告",
+   "checkedAt": "2026-12-26T18:55:42.969Z",
+   "lastSuccessAt": "2026-12-26T18:55:42.969Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 10
+  },
+  "sem-tzgg": {
+   "name": "商学院·通知公告",
+   "checkedAt": "2026-12-26T18:55:42.969Z",
+   "lastSuccessAt": "2026-12-26T18:55:42.969Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 62
+  },
+  "jwc-tzgg": {
+   "name": "教务·通知公告",
+   "checkedAt": "2026-12-26T18:55:45.329Z",
+   "lastSuccessAt": "2026-12-26T18:55:45.329Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 10
+  }
+ },
+ "items": [
+  {
+   "id": "58d6ecf9d246fd68",
+   "sourceId": "arch-tzgg",
+   "sourceName": "建筑学院·通知公告",
+   "school": "4133013275",
+   "title": "建筑学院2026-2027第2学期教材审核情况公示[2026-12-24]",
+   "url": "https://archi.zzjc.edu.cn/info/1027/2376.htm",
+   "date": "2026-12-24",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-26T18:55:42.985Z",
+   "unit": "建筑学院"
+  },
+  {
+   "id": "ab8886a70e34069c",
+   "sourceId": "sem-tzgg",
+   "sourceName": "商学院·通知公告",
+   "school": "4133013275",
+   "title": "商学院2026年专业技术职称评聘推荐结果公示",
+   "url": "https://sob.zzjc.edu.cn/content.jsp?urltype=news.NewsContentUrl&wbtreeid=1003&wbnewsid=1721",
+   "date": "2026-12-04",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-26T18:55:42.985Z",
+   "unit": "商学院"
+  },
+  {
+   "id": "0e71a2e6a62af407",
+   "sourceId": "arch-tzgg",
+   "sourceName": "建筑学院·通知公告",
+   "school": "4133013275",
+   "title": "建筑学院2026年专业技术职称评聘推荐结果公示[2026-12-02]",
+   "url": "https://archi.zzjc.edu.cn/info/1027/2343.htm",
+   "date": "2026-12-02",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-26T18:55:42.985Z",
+   "unit": "建筑学院"
+  },
+  {
+   "id": "a5c2fe5a6ce290c0",
+   "sourceId": "sem-tzgg",
+   "sourceName": "商学院·通知公告",
+   "school": "4133013275",
+   "title": "商学院2026年度“科研攀高”培育课题申报公示",
+   "url": "https://sob.zzjc.edu.cn/content.jsp?urltype=news.NewsContentUrl&wbtreeid=1003&wbnewsid=1714",
+   "date": "2026-11-03",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-26T18:55:42.985Z",
+   "unit": "商学院"
+  },
+  {
+   "id": "9ef3a914c22c59b8",
+   "sourceId": "sem-tzgg",
+   "sourceName": "商学院·通知公告",
+   "school": "4133013275",
+   "title": "商学院教职工校外兼职公示",
+   "url": "https://sob.zzjc.edu.cn/info/1003/1695.htm",
+   "date": "2026-10-14",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-26T18:55:42.985Z",
+   "unit": "商学院"
+  },
+  {
+   "id": "184a74c1bd42625c",
+   "sourceId": "arch-tzgg",
+   "sourceName": "建筑学院·通知公告",
+   "school": "4133013275",
+   "title": "浙江工业大学之江学院建筑学院关于成立奖学金评审小组的通知[2026-09-24]",
+   "url": "https://archi.zzjc.edu.cn/info/1027/2292.htm",
+   "date": "2026-09-24",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-26T18:55:42.985Z",
+   "unit": "建筑学院"
+  },
+  {
+   "id": "0cfb1cdaa9a3145a",
+   "sourceId": "sem-tzgg",
+   "sourceName": "商学院·通知公告",
+   "school": "4133013275",
+   "title": "商学院2026年专业技术职务申报人员公示",
+   "url": "https://sob.zzjc.edu.cn/content.jsp?urltype=news.NewsContentUrl&wbtreeid=1003&wbnewsid=1692",
+   "date": "2026-09-14",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-26T18:55:42.985Z",
+   "unit": "商学院"
+  },
+  {
+   "id": "10fa573b76317d97",
+   "sourceId": "arch-tzgg",
+   "sourceName": "建筑学院·通知公告",
+   "school": "4133013275",
+   "title": "建筑学院2026-2027第1学期新生教材审核情况公示[2026-07-09]",
+   "url": "https://archi.zzjc.edu.cn/info/1027/2276.htm",
+   "date": "2026-07-09",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-26T18:55:42.985Z",
+   "unit": "建筑学院"
+  },
+  {
+   "id": "daf6533b4b985341",
+   "sourceId": "cxcy-tzgg",
+   "sourceName": "创业学院·通知公告",
+   "school": "4133013275",
+   "title": "浙江工业大学之江学院2026年暑假雅思训练营预报名通知[2026-06-12]",
+   "url": "https://cxcy.zzjc.edu.cn/info/1037/2052.htm",
+   "date": "2026-06-12",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2026-07-17",
+   "tier": "digest",
+   "firstSeenAt": "2026-12-26T18:55:42.985Z",
+   "unit": "创业学院"
+  },
+  {
+   "id": "55ac4071a66f28ea",
+   "sourceId": "cxcy-tzgg",
+   "sourceName": "创业学院·通知公告",
+   "school": "4133013275",
+   "title": "关于 2026 年度创业团队入驻学院大学生创新创业园项目评审结果的公示[2026-06-04]",
+   "url": "https://cxcy.zzjc.edu.cn/info/1037/2051.htm",
+   "date": "2026-06-04",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-26T18:55:42.985Z",
+   "unit": "创业学院"
+  },
+  {
+   "id": "9086f6ae10e51f18",
+   "sourceId": "sem-tzgg",
+   "sourceName": "商学院·通知公告",
+   "school": "4133013275",
+   "title": "商学院2026年“课程思政”优秀教学案例大赛获奖结果公示",
+   "url": "https://sob.zzjc.edu.cn/info/1003/1675.htm",
+   "date": "2026-06-02",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-26T18:55:42.985Z",
+   "unit": "商学院"
+  },
+  {
+   "id": "123cde9d19eabf7a",
+   "sourceId": "arch-tzgg",
+   "sourceName": "建筑学院·通知公告",
+   "school": "4133013275",
+   "title": "建筑学院2026-2027第1学期教材审核情况公示[2026-05-21]",
+   "url": "https://archi.zzjc.edu.cn/info/1027/2259.htm",
+   "date": "2026-05-21",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-26T18:55:42.985Z",
+   "unit": "建筑学院"
+  },
+  {
+   "id": "83b67a58067a9d2d",
+   "sourceId": "tourism-tzgg",
+   "sourceName": "旅游学院·通知公告",
+   "school": "4133013275",
+   "title": "2026年上半年全国大学英语四六级口语考试考前温馨提示",
+   "url": "https://oaa.zzjc.edu.cn/x-news.jsp?urltype=news.NewsContentUrl&wbtreeid=1011&wbnewsid=2416",
+   "date": "2026-05-21",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-26T18:55:42.985Z",
+   "unit": "旅游学院"
+  },
+  {
+   "id": "0dfd54bb842506b0",
+   "sourceId": "sem-tzgg",
+   "sourceName": "商学院·通知公告",
+   "school": "4133013275",
+   "title": "商学院教职工校外兼职公示",
+   "url": "https://sob.zzjc.edu.cn/content.jsp?urltype=news.NewsContentUrl&wbtreeid=1003&wbnewsid=1674",
+   "date": "2026-05-20",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-26T18:55:42.985Z",
+   "unit": "商学院"
+  },
+  {
+   "id": "6eb600f22c7ec6df",
+   "sourceId": "arch-tzgg",
+   "sourceName": "建筑学院·通知公告",
+   "school": "4133013275",
+   "title": "建筑学院召开跨学科竞赛与科研专题研讨会[2026-05-01]",
+   "url": "https://archi.zzjc.edu.cn/info/1027/2244.htm",
+   "date": "2026-05-01",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-26T18:55:42.985Z",
+   "unit": "建筑学院"
+  },
+  {
+   "id": "c3bd972f3cd6e8e2",
+   "sourceId": "sem-tzgg",
+   "sourceName": "商学院·通知公告",
+   "school": "4133013275",
+   "title": "商学院2025年度管理职员等级申报推荐结果公示",
+   "url": "https://sob.zzjc.edu.cn/info/1003/1664.htm",
+   "date": "2026-04-08",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2026-04-10",
+   "tier": "digest",
+   "firstSeenAt": "2026-12-26T18:55:42.985Z",
+   "unit": "商学院"
+  },
+  {
+   "id": "f2c451058fd4df47",
+   "sourceId": "cxcy-tzgg",
+   "sourceName": "创业学院·通知公告",
+   "school": "4133013275",
+   "title": "之江学院2026年“致知”精英班录取名单公示[2026-03-18]",
+   "url": "https://cxcy.zzjc.edu.cn/info/1037/2011.htm",
+   "date": "2026-03-18",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-26T18:55:42.985Z",
+   "unit": "创业学院"
+  },
+  {
+   "id": "c57b1e89878476df",
+   "sourceId": "sem-tzgg",
+   "sourceName": "商学院·通知公告",
+   "school": "4133013275",
+   "title": "商学院2026年绍兴市职业技能等级认定结果公示",
+   "url": "https://sob.zzjc.edu.cn/info/1003/1694.htm",
+   "date": "2026-01-28",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-26T18:55:42.985Z",
+   "unit": "商学院"
+  },
+  {
+   "id": "b5d74526e52a579d",
+   "sourceId": "sem-tzgg",
+   "sourceName": "商学院·通知公告",
+   "school": "4133013275",
+   "title": "商学院2026年绍兴市职业技能等级认定考前公示",
+   "url": "https://sob.zzjc.edu.cn/info/1003/1693.htm",
+   "date": "2026-01-20",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-26T18:55:42.985Z",
+   "unit": "商学院"
+  },
+  {
+   "id": "109e9808c3360c69",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4133013275",
+   "title": "2025-2026学年第二学期“优课优酬”奖励公示[2026-12-07]",
+   "url": "https://oaa.zzjc.edu.cn/x-news.jsp?urltype=news.NewsContentUrl&wbtreeid=1011&wbnewsid=2618",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-26T18:55:45.347Z",
+   "unit": "教务"
+  },
+  {
+   "id": "85989fd02bbf4ad4",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4133013275",
+   "title": "关于浙江工业大学之江学院2025年度大学生学科竞赛优秀指导教师名单的公示[2026-11-30]",
+   "url": "https://oaa.zzjc.edu.cn/x-news.jsp?urltype=news.NewsContentUrl&wbtreeid=1011&wbnewsid=2614",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-26T18:55:45.347Z",
+   "unit": "教务"
+  },
+  {
+   "id": "41a76e9a3ff7671f",
+   "sourceId": "sem-tzgg",
+   "sourceName": "商学院·通知公告",
+   "school": "4133013275",
+   "title": "毕业实训",
+   "url": "https://sob.zzjc.edu.cn/list.jsp?urltype=tree.TreeTempUrl&wbtreeid=1014",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-26T18:55:42.985Z",
+   "unit": "商学院"
+  },
+  {
+   "id": "d3a4e7ac15784b21",
+   "sourceId": "sem-tzgg",
+   "sourceName": "商学院·通知公告",
+   "school": "4133013275",
+   "title": "学科竞赛",
+   "url": "https://sob.zzjc.edu.cn/list.jsp?urltype=tree.TreeTempUrl&wbtreeid=1024",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-26T18:55:42.985Z",
+   "unit": "商学院"
+  },
+  {
+   "id": "17917831b181b187",
+   "sourceId": "sem-tzgg",
+   "sourceName": "商学院·通知公告",
+   "school": "4133013275",
+   "title": "竞赛成绩",
+   "url": "https://sob.zzjc.edu.cn/list.jsp?urltype=tree.TreeTempUrl&wbtreeid=1025",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-26T18:55:42.985Z",
+   "unit": "商学院"
+  },
+  {
+   "id": "12a5bec8320ae2fa",
+   "sourceId": "sem-tzgg",
+   "sourceName": "商学院·通知公告",
+   "school": "4133013275",
+   "title": "竞赛动态",
+   "url": "https://sob.zzjc.edu.cn/list.jsp?urltype=tree.TreeTempUrl&wbtreeid=1026",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-26T18:55:42.985Z",
+   "unit": "商学院"
+  }
+ ]
 }

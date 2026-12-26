@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//notice-radar//Campus DDL Calendar//ZH
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:常州工学院 · DDL 日历
+X-WR-CALDESC:常州工学院公开通知截止日期订阅日历（RFC 5545）
+X-WR-TIMEZONE:Asia/Shanghai
+BEGIN:VEVENT
+UID:1be955b3811c119d@notice-radar
+DTSTART;VALUE=DATE:20270329
+DTEND;VALUE=DATE:20270330
+SUMMARY:【截止】关于做好2027年上半年全国计算机等级考试报名工作的通知
+DESCRIPTION:来源：教务·通知公告\n原文：https://www.czu.cn/2026/1223/c6a181891/page.htm
+URL:https://www.czu.cn/2026/1223/c6a181891/page.htm
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:明天截止：关于做好2027年上半年全国计算机等级考试报名工作的通知
+END:VALARM
+END:VEVENT
+END:VCALENDAR

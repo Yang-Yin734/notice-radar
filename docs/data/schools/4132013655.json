@@ -3,15 +3,23 @@
  "name": "南京航空航天大学金城学院",
  "province": "江苏省",
  "city": "南京市",
- "generatedAt": "2026-12-26T13:51:14.313Z",
- "total": 0,
- "bySource": [],
+ "generatedAt": "2026-12-26T18:58:01.905Z",
+ "total": 4,
+ "bySource": [
+  {
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "count": 4
+  }
+ ],
  "units": [
   {
    "id": "教务",
    "name": "教务",
-   "sources": [],
-   "count": 0
+   "sources": [
+    "教务·通知公告"
+   ],
+   "count": 4
   }
  ],
  "sourceCatalog": [
@@ -22,6 +30,78 @@
    "unit": "教务"
   }
  ],
- "sourceChecks": {},
- "items": []
+ "sourceChecks": {
+  "jwc-tzgg": {
+   "name": "教务·通知公告",
+   "checkedAt": "2026-12-26T18:53:26.411Z",
+   "lastSuccessAt": "2026-12-26T18:53:26.411Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 11
+  }
+ },
+ "items": [
+  {
+   "id": "6306ae40f510e948",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4132013655",
+   "title": "2027年3月全国计算机等级考试报名公告2026-12-21",
+   "url": "https://jkc.nhjcxy.edu.cn/tzgg/jwxj/webinfo/2026/12/1799109213412834.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2027-03-29",
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-26T18:53:26.425Z",
+   "unit": "教务"
+  },
+  {
+   "id": "5b4386ca34aa9be3",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4132013655",
+   "title": "2026-2027-1学期《日本文化概论》重修班课表2026-10-29",
+   "url": "https://jkc.nhjcxy.edu.cn/tzgg/jwxj/webinfo/2026/10/1794773422474021.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-26T18:53:26.425Z",
+   "unit": "教务"
+  },
+  {
+   "id": "ad2945384aecffc4",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4132013655",
+   "title": "关于2026级新生登录学生信息网（学信网）进行学籍信息自查的通知2026-10-09",
+   "url": "https://jkc.nhjcxy.edu.cn/tzgg/jwxj/webinfo/2026/10/1790910171477645.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-26T18:53:26.425Z",
+   "unit": "教务"
+  },
+  {
+   "id": "818073e6f173e1fd",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4132013655",
+   "title": "关于进行2026-2027学年第一学期重修选课的通知2026-09-16",
+   "url": "https://jkc.nhjcxy.edu.cn/tzgg/jwxj/webinfo/2026/09/1790907933797524.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2027-09-17",
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-26T18:53:26.425Z",
+   "unit": "教务"
+  }
+ ]
 }

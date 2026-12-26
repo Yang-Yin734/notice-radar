@@ -3,13 +3,23 @@
  "name": "东北电力大学",
  "province": "吉林省",
  "city": "吉林市",
- "generatedAt": "2026-12-26T13:51:14.313Z",
- "total": 4,
+ "generatedAt": "2026-12-26T18:58:01.905Z",
+ "total": 7,
  "bySource": [
   {
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
    "count": 4
+  },
+  {
+   "sourceId": "art-tzgg",
+   "sourceName": "艺术学院·通知公告",
+   "count": 1
+  },
+  {
+   "sourceId": "foreign-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "count": 2
   }
  ],
  "units": [
@@ -22,6 +32,22 @@
    "count": 4
   },
   {
+   "id": "外国语学院",
+   "name": "外国语学院",
+   "sources": [
+    "外国语学院·通知公告"
+   ],
+   "count": 2
+  },
+  {
+   "id": "艺术学院",
+   "name": "艺术学院",
+   "sources": [
+    "艺术学院·通知公告"
+   ],
+   "count": 1
+  },
+  {
    "id": "电气工程学院",
    "name": "电气工程学院",
    "sources": [],
@@ -30,18 +56,6 @@
   {
    "id": "经济管理学院",
    "name": "经济管理学院",
-   "sources": [],
-   "count": 0
-  },
-  {
-   "id": "外国语学院",
-   "name": "外国语学院",
-   "sources": [],
-   "count": 0
-  },
-  {
-   "id": "艺术学院",
-   "name": "艺术学院",
    "sources": [],
    "count": 0
   }
@@ -81,11 +95,43 @@
  "sourceChecks": {
   "jwc-tzgg": {
    "name": "教务·通知公告",
-   "checkedAt": "2026-12-14T03:59:21.720Z",
+   "checkedAt": "2026-12-26T18:46:10.823Z",
    "lastSuccessAt": "2026-12-14T03:59:21.720Z",
+   "outcome": "network",
+   "status": null,
+   "items": 0
+  },
+  "electrical-tzgg": {
+   "name": "电气工程学院·通知公告",
+   "checkedAt": "2026-12-26T18:46:10.008Z",
+   "lastSuccessAt": null,
+   "outcome": "network",
+   "status": null,
+   "items": 0
+  },
+  "art-tzgg": {
+   "name": "艺术学院·通知公告",
+   "checkedAt": "2026-12-26T18:46:10.008Z",
+   "lastSuccessAt": "2026-12-26T18:46:10.008Z",
    "outcome": "ok",
    "status": 200,
-   "items": 30
+   "items": 10
+  },
+  "foreign-tzgg": {
+   "name": "外国语学院·通知公告",
+   "checkedAt": "2026-12-26T18:46:10.008Z",
+   "lastSuccessAt": "2026-12-26T18:46:10.008Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 11
+  },
+  "econ-tzgg": {
+   "name": "经济管理学院·通知公告",
+   "checkedAt": "2026-12-26T18:46:10.008Z",
+   "lastSuccessAt": null,
+   "outcome": "network",
+   "status": null,
+   "items": 0
   }
  },
  "items": [
@@ -135,6 +181,21 @@
    "unit": "教务"
   },
   {
+   "id": "9c6afcc9f0de3ef5",
+   "sourceId": "art-tzgg",
+   "sourceName": "艺术学院·通知公告",
+   "school": "4122010188",
+   "title": "艺术学院2026年度研究生导师考核结果公示",
+   "url": "https://art.neepu.edu.cn/info/1088/11571.htm",
+   "date": "2026-12-01",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-26T18:46:10.020Z",
+   "unit": "艺术学院"
+  },
+  {
    "id": "93ad32b55c16ad84",
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
@@ -148,6 +209,36 @@
    "tier": "urgent",
    "firstSeenAt": "2026-12-14T03:59:21.730Z",
    "unit": "教务"
+  },
+  {
+   "id": "e862b8a9928f057b",
+   "sourceId": "foreign-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "school": "4122010188",
+   "title": "2026年度研究生指导教师考核工作结果公示",
+   "url": "https://fld.neepu.edu.cn/info/1003/9813.htm",
+   "date": "2026-11-28",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-26T18:46:10.020Z",
+   "unit": "外国语学院"
+  },
+  {
+   "id": "24e908ae288b0b75",
+   "sourceId": "foreign-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "school": "4122010188",
+   "title": "“中语智汇杯”第八届全国高校大学生外语水平能力大赛东北电力大学初赛报名章程",
+   "url": "https://fld.neepu.edu.cn/info/1003/7433.htm",
+   "date": "2025-04-12",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-26T18:46:10.020Z",
+   "unit": "外国语学院"
   }
  ]
 }

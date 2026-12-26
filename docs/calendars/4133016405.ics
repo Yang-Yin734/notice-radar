@@ -1,0 +1,35 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//notice-radar//Campus DDL Calendar//ZH
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:温州肯恩大学 · DDL 日历
+X-WR-CALDESC:温州肯恩大学公开通知截止日期订阅日历（RFC 5545）
+X-WR-TIMEZONE:Asia/Shanghai
+BEGIN:VEVENT
+UID:3bdeaec38b490bff@notice-radar
+DTSTART;VALUE=DATE:20250313
+DTEND;VALUE=DATE:20250314
+SUMMARY:【截止】关于 2025年6月全国大学英语四六级考试报名的通知
+DESCRIPTION:来源：教务·通知公告\n原文：https://www.wku.edu.cn/zh-hans/node/5271
+URL:https://www.wku.edu.cn/zh-hans/node/5271
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:明天截止：关于 2025年6月全国大学英语四六级考试报名的通知
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:873893ae2d2a9722@notice-radar
+DTSTART;VALUE=DATE:20270925
+DTEND;VALUE=DATE:20270926
+SUMMARY:【截止】关于2024年下半年大学英语等级考试报名的通知
+DESCRIPTION:来源：教务·通知公告\n原文：https://www.wku.edu.cn/zh-hans/node/5009
+URL:https://www.wku.edu.cn/zh-hans/node/5009
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:明天截止：关于2024年下半年大学英语等级考试报名的通知
+END:VALARM
+END:VEVENT
+END:VCALENDAR

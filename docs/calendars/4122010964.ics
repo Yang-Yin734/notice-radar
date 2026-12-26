@@ -1,0 +1,35 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//notice-radar//Campus DDL Calendar//ZH
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:吉林外国语大学 · DDL 日历
+X-WR-CALDESC:吉林外国语大学公开通知截止日期订阅日历（RFC 5545）
+X-WR-TIMEZONE:Asia/Shanghai
+BEGIN:VEVENT
+UID:d3b7abe07c148ea0@notice-radar
+DTSTART;VALUE=DATE:20250804
+DTEND;VALUE=DATE:20250805
+SUMMARY:【截止】吉林外国语大学2025年下半年国际人才英语考试报名通知
+DESCRIPTION:来源：教务·通知公告\n原文：https://jwc.jisu.edu.cn/info/1078/1187.htm
+URL:https://jwc.jisu.edu.cn/info/1078/1187.htm
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:明天截止：吉林外国语大学2025年下半年国际人才英语考试报名通知
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:0532f05256453041@notice-radar
+DTSTART;VALUE=DATE:20250926
+DTEND;VALUE=DATE:20250927
+SUMMARY:【截止】吉林外国语大学2025年下半年全国大学英语四六级考试报名通知
+DESCRIPTION:来源：教务·通知公告\n原文：https://jwc.jisu.edu.cn/info/1078/1175.htm
+URL:https://jwc.jisu.edu.cn/info/1078/1175.htm
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:明天截止：吉林外国语大学2025年下半年全国大学英语四六级考试报名通知
+END:VALARM
+END:VEVENT
+END:VCALENDAR

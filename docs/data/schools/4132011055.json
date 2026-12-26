@@ -3,12 +3,27 @@
  "name": "常州工学院",
  "province": "江苏省",
  "city": "常州市",
- "generatedAt": "2026-12-26T13:51:14.313Z",
- "total": 1,
+ "generatedAt": "2026-12-26T18:58:01.905Z",
+ "total": 10,
  "bySource": [
+  {
+   "sourceId": "aero-tzgg",
+   "sourceName": "航空与飞行学院·通知公告",
+   "count": 2
+  },
   {
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
+   "count": 5
+  },
+  {
+   "sourceId": "foreign-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "count": 2
+  },
+  {
+   "sourceId": "art-tzgg",
+   "sourceName": "艺术与设计学院·通知公告",
    "count": 1
   }
  ],
@@ -19,17 +34,35 @@
    "sources": [
     "教务·通知公告"
    ],
+   "count": 5
+  },
+  {
+   "id": "航空与飞行学院",
+   "name": "航空与飞行学院",
+   "sources": [
+    "航空与飞行学院·通知公告"
+   ],
+   "count": 2
+  },
+  {
+   "id": "外国语学院",
+   "name": "外国语学院",
+   "sources": [
+    "外国语学院·通知公告"
+   ],
+   "count": 2
+  },
+  {
+   "id": "艺术与设计学院",
+   "name": "艺术与设计学院",
+   "sources": [
+    "艺术与设计学院·通知公告"
+   ],
    "count": 1
   },
   {
    "id": "电气信息工程学院",
    "name": "电气信息工程学院",
-   "sources": [],
-   "count": 0
-  },
-  {
-   "id": "航空与飞行学院",
-   "name": "航空与飞行学院",
    "sources": [],
    "count": 0
   },
@@ -42,18 +75,6 @@
   {
    "id": "汽车工程学院",
    "name": "汽车工程学院",
-   "sources": [],
-   "count": 0
-  },
-  {
-   "id": "外国语学院",
-   "name": "外国语学院",
-   "sources": [],
-   "count": 0
-  },
-  {
-   "id": "艺术与设计学院",
-   "name": "艺术与设计学院",
    "sources": [],
    "count": 0
   }
@@ -105,14 +126,138 @@
  "sourceChecks": {
   "jwc-tzgg": {
    "name": "教务·通知公告",
-   "checkedAt": "2026-12-14T04:01:25.147Z",
-   "lastSuccessAt": "2026-12-14T04:01:25.147Z",
+   "checkedAt": "2026-12-26T18:52:16.794Z",
+   "lastSuccessAt": "2026-12-26T18:52:16.794Z",
    "outcome": "ok",
    "status": 200,
    "items": 14
+  },
+  "chemeng-tzgg": {
+   "name": "化工与材料学院·通知公告",
+   "checkedAt": "2026-12-26T18:52:14.280Z",
+   "lastSuccessAt": null,
+   "outcome": "network",
+   "status": null,
+   "items": 0
+  },
+  "aero-tzgg": {
+   "name": "航空与飞行学院·通知公告",
+   "checkedAt": "2026-12-26T18:52:14.280Z",
+   "lastSuccessAt": "2026-12-26T18:52:14.280Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 14
+  },
+  "foreign-tzgg": {
+   "name": "外国语学院·通知公告",
+   "checkedAt": "2026-12-26T18:52:14.280Z",
+   "lastSuccessAt": "2026-12-26T18:52:14.280Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 34
+  },
+  "art-tzgg": {
+   "name": "艺术与设计学院·通知公告",
+   "checkedAt": "2026-12-26T18:52:14.280Z",
+   "lastSuccessAt": "2026-12-26T18:52:14.280Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 10
+  },
+  "transport-tzgg": {
+   "name": "汽车工程学院·通知公告",
+   "checkedAt": "2026-12-26T18:52:14.280Z",
+   "lastSuccessAt": null,
+   "outcome": "network",
+   "status": null,
+   "items": 0
+  },
+  "info-tzgg": {
+   "name": "电气信息工程学院·通知公告",
+   "checkedAt": "2026-12-26T18:52:14.280Z",
+   "lastSuccessAt": null,
+   "outcome": "network",
+   "status": null,
+   "items": 0
   }
  },
  "items": [
+  {
+   "id": "adae1e6cd15a1f05",
+   "sourceId": "aero-tzgg",
+   "sourceName": "航空与飞行学院·通知公告",
+   "school": "4132011055",
+   "title": "关于2023级学生创新创业素质拓展学分认定的公示",
+   "url": "https://hfxy.czu.cn/2026/1225/c9644a181962/page.htm",
+   "date": "2026-12-25",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-26T18:52:14.294Z",
+   "unit": "航空与飞行学院"
+  },
+  {
+   "id": "ef8c653782997ec0",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4132011055",
+   "title": "关于2026年新增学士学位授权专业审核结果的公示",
+   "url": "https://www.czu.cn/2026/1223/c6a181922/page.htm",
+   "date": "2026-12-23",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-26T18:52:16.807Z",
+   "unit": "教务"
+  },
+  {
+   "id": "1be955b3811c119d",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4132011055",
+   "title": "关于做好2027年上半年全国计算机等级考试报名工作的通知",
+   "url": "https://www.czu.cn/2026/1223/c6a181891/page.htm",
+   "date": "2026-12-23",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2027-03-29",
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-26T18:52:16.807Z",
+   "unit": "教务"
+  },
+  {
+   "id": "d69211b681704041",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4132011055",
+   "title": "关于2026年专业学位硕士研究生指导教师、行业（企业）指导教师增列结果的公示",
+   "url": "https://www.czu.cn/2026/1222/c6a181871/page.htm",
+   "date": "2026-12-22",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-26T18:52:16.807Z",
+   "unit": "教务"
+  },
+  {
+   "id": "8b6761ea7bab4235",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4132011055",
+   "title": "关于做好《学位授予点建设年度报告（2026年）》编制工作的通知",
+   "url": "https://www.czu.cn/2026/1218/c6a181558/page.htm",
+   "date": "2026-12-18",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-26T18:52:16.807Z",
+   "unit": "教务"
+  },
   {
    "id": "b989108212a3c381",
    "sourceId": "jwc-tzgg",
@@ -127,6 +272,66 @@
    "tier": "urgent",
    "firstSeenAt": "2026-12-14T03:04:22.091Z",
    "unit": "教务"
+  },
+  {
+   "id": "f0f16ed78af1ba07",
+   "sourceId": "aero-tzgg",
+   "sourceName": "航空与飞行学院·通知公告",
+   "school": "4132011055",
+   "title": "“金通杯”主持人大赛——红色经典诵读比赛获奖名单",
+   "url": "https://hfxy.czu.cn/2026/1111/c9644a179515/page.htm",
+   "date": "2026-11-11",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-26T18:52:14.294Z",
+   "unit": "航空与飞行学院"
+  },
+  {
+   "id": "5bee1404cecea0bd",
+   "sourceId": "foreign-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "school": "4132011055",
+   "title": "外国语学院2026-2027学年本科生转专业选拔考核实施方案",
+   "url": "https://wyxy.czu.cn/2026/1030/c4128a178981/page.htm",
+   "date": "2026-10-30",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-26T18:52:14.294Z",
+   "unit": "外国语学院"
+  },
+  {
+   "id": "0e6970d73535c126",
+   "sourceId": "art-tzgg",
+   "sourceName": "艺术与设计学院·通知公告",
+   "school": "4132011055",
+   "title": "关于组织师生参加2026新锐设计竞赛·华灿奖的通知",
+   "url": "https://ysxy.czu.cn/2026/0914/c10051a177343/page.htm",
+   "date": "2026-09-14",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-26T18:52:14.294Z",
+   "unit": "艺术与设计学院"
+  },
+  {
+   "id": "f640d8e8d7abbb37",
+   "sourceId": "foreign-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "school": "4132011055",
+   "title": "培养方案",
+   "url": "https://wyxy.czu.cn/4139/list.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-26T18:52:14.294Z",
+   "unit": "外国语学院"
   }
  ]
 }

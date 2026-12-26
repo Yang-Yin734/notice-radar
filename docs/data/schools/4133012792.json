@@ -3,15 +3,23 @@
  "name": "浙江越秀外国语学院",
  "province": "浙江省",
  "city": "绍兴市",
- "generatedAt": "2026-12-26T13:51:14.313Z",
- "total": 0,
- "bySource": [],
+ "generatedAt": "2026-12-26T18:58:01.905Z",
+ "total": 3,
+ "bySource": [
+  {
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "count": 3
+  }
+ ],
  "units": [
   {
    "id": "教务",
    "name": "教务",
-   "sources": [],
-   "count": 0
+   "sources": [
+    "教务·通知公告"
+   ],
+   "count": 3
   }
  ],
  "sourceCatalog": [
@@ -22,6 +30,61 @@
    "unit": "教务"
   }
  ],
- "sourceChecks": {},
- "items": []
+ "sourceChecks": {
+  "jwc-tzgg": {
+   "name": "教务·通知公告",
+   "checkedAt": "2026-12-26T18:55:21.831Z",
+   "lastSuccessAt": "2026-12-26T18:55:21.831Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 17
+  }
+ },
+ "items": [
+  {
+   "id": "7244184b9efabd54",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4133012792",
+   "title": "关于公布2026年度校级高等教育教学改革研究项目立项名单的通知",
+   "url": "https://jk.zyufl.edu.cn/2026/1111/c2555a85119/page.htm",
+   "date": "2026-11-11",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-26T18:55:21.845Z",
+   "unit": "教务"
+  },
+  {
+   "id": "82a6d91b842660e2",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4133012792",
+   "title": "关于公布2025年度高校继续教育教学改革项目立项名单的通知",
+   "url": "https://jk.zyufl.edu.cn/2026/1111/c2555a85115/page.htm",
+   "date": "2026-11-11",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-26T18:55:21.845Z",
+   "unit": "教务"
+  },
+  {
+   "id": "b1a897e53864f911",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4133012792",
+   "title": "关于公布2025年度校级优秀教研室名单的通知",
+   "url": "https://jk.zyufl.edu.cn/2026/1111/c2555a85114/page.htm",
+   "date": "2026-11-11",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-26T18:55:21.845Z",
+   "unit": "教务"
+  }
+ ]
 }
