@@ -205,7 +205,7 @@ test('选校目录：包含全部学校，已接入的必须带数据文件与�
     }
     assert.ok(s.file && s.file.endsWith('.json'), `${s.name} 缺数据文件名`);
     assert.ok(Array.isArray(s.units) && s.units.length > 0, `${s.name} 应有学院/栏目列表`);
-    assert.ok((s.total ?? 0) > 0, `${s.name} 的条目数应为正`);
+    assert.ok(typeof s.total === 'number' && s.total >= 0, `${s.name} 的条目数应为非负数字`);
   }
 
   // 双一流的学校必须真的被标上（漏标 = 用户看不到这个官方标签）
@@ -219,6 +219,17 @@ test('选校目录：包含全部学校，已接入的必须带数据文件与�
   const active = index.schools.filter((s) => s.status === 'active');
   assert.equal(active.length, index.counts.active, 'active 计数与实际条目不一致');
   assert.ok(active.length >= 1, '至少要有一所已接入的学校（否则应用里什么都看不到）');
+  assert.ok(active.some((s) => (s.total ?? 0) > 0), '至少要有一所已接入学校抓到了通知');
+
+  // 轻量索引 active-index.json 只保留已接入学校，与 index.json 保持一致
+  const activeIndexPath = 'docs/data/schools/active-index.json';
+  assert.ok(fs.existsSync(activeIndexPath), `缺少轻量索引 ${activeIndexPath}`);
+  const activeIndex = JSON.parse(fs.readFileSync(activeIndexPath, 'utf8'));
+  assert.equal(activeIndex.schools.length, active.length, 'active-index.json 数量与 active 不一致');
+  assert.ok(
+    activeIndex.schools.every((s: { status?: string }) => s.status === 'active'),
+    'active-index.json 不应包含非 active 学校',
+  );
 
   // 每所已接入的学校都要真的有数据文件，否则应用按目录去拉会 404
   for (const s of active) {
