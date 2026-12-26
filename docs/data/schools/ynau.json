@@ -3,13 +3,13 @@
  "name": "云南农业大学",
  "province": "云南省",
  "city": "昆明市",
- "generatedAt": "2026-12-26T06:33:38.216Z",
- "total": 11,
+ "generatedAt": "2026-12-26T13:51:14.313Z",
+ "total": 12,
  "bySource": [
   {
    "sourceId": "jwc-tzgg",
-   "sourceName": "教务·通知公告",
-   "count": 11
+   "sourceName": "教务处·通知公告",
+   "count": 12
   }
  ],
  "units": [
@@ -22,14 +22,16 @@
    "count": 11
   },
   {
-   "id": "机电工程学院",
-   "name": "机电工程学院",
-   "sources": [],
-   "count": 0
-  },
-  {
    "id": "教务处",
    "name": "教务处",
+   "sources": [
+    "教务处·通知公告"
+   ],
+   "count": 1
+  },
+  {
+   "id": "机电工程学院",
+   "name": "机电工程学院",
    "sources": [],
    "count": 0
   },
@@ -75,14 +77,29 @@
  "sourceChecks": {
   "jwc-tzgg": {
    "name": "教务处·通知公告",
-   "checkedAt": "2026-12-14T04:24:50.392Z",
-   "lastSuccessAt": "2026-12-14T04:24:50.392Z",
+   "checkedAt": "2026-12-26T13:51:00.263Z",
+   "lastSuccessAt": "2026-12-26T13:51:00.263Z",
    "outcome": "ok",
    "status": 200,
    "items": 15
   }
  },
  "items": [
+  {
+   "id": "8ee6fc1188218d31",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务处·通知公告",
+   "school": "ynau",
+   "title": "关于做好2026-2027学年第二学期2025级本科生转专业工作的通知",
+   "url": "https://jwc.ynau.edu.cn/info/1021/4640.htm",
+   "date": "2026-12-15",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-26T13:51:00.275Z",
+   "unit": "教务处"
+  },
   {
    "id": "628c81f71783e5eb",
    "sourceId": "jwc-tzgg",

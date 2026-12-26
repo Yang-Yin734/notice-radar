@@ -3,23 +3,23 @@
  "name": "西安交通大学",
  "province": "陕西省",
  "city": "西安市",
- "generatedAt": "2026-12-26T06:33:38.216Z",
- "total": 44,
+ "generatedAt": "2026-12-26T13:51:14.313Z",
+ "total": 55,
  "bySource": [
   {
    "sourceId": "jwc-jxtz",
    "sourceName": "教务处·教学通知",
-   "count": 31
+   "count": 33
   },
   {
    "sourceId": "epe-tzgg",
    "sourceName": "能源与动力工程学院·通知公告",
-   "count": 1
+   "count": 3
   },
   {
    "sourceId": "phy-tzgg",
    "sourceName": "物理学院·通知公告",
-   "count": 5
+   "count": 7
   },
   {
    "sourceId": "som-tzgg",
@@ -29,7 +29,12 @@
   {
    "sourceId": "ee-jzxx",
    "sourceName": "电气工程学院·通知公告",
-   "count": 2
+   "count": 3
+  },
+  {
+   "sourceId": "mec-bks-tzgg",
+   "sourceName": "机械工程学院·本科生通知公告",
+   "count": 4
   }
  ],
  "units": [
@@ -39,7 +44,15 @@
    "sources": [
     "教务处·教学通知"
    ],
-   "count": 31
+   "count": 33
+  },
+  {
+   "id": "物理学院",
+   "name": "物理学院",
+   "sources": [
+    "物理学院·通知公告"
+   ],
+   "count": 7
   },
   {
    "id": "管理学院",
@@ -50,12 +63,12 @@
    "count": 5
   },
   {
-   "id": "物理学院",
-   "name": "物理学院",
+   "id": "机械工程学院",
+   "name": "机械工程学院",
    "sources": [
-    "物理学院·通知公告"
+    "机械工程学院·本科生通知公告"
    ],
-   "count": 5
+   "count": 4
   },
   {
    "id": "电气工程学院",
@@ -63,7 +76,7 @@
    "sources": [
     "电气工程学院·通知公告"
    ],
-   "count": 2
+   "count": 3
   },
   {
    "id": "能源与动力工程学院",
@@ -71,13 +84,7 @@
    "sources": [
     "能源与动力工程学院·通知公告"
    ],
-   "count": 1
-  },
-  {
-   "id": "机械工程学院",
-   "name": "机械工程学院",
-   "sources": [],
-   "count": 0
+   "count": 3
   },
   {
    "id": "数学与统计学院",
@@ -133,62 +140,122 @@
  "sourceChecks": {
   "jwc-jxtz": {
    "name": "教务处·教学通知",
-   "checkedAt": "2026-12-14T04:24:33.827Z",
-   "lastSuccessAt": "2026-12-14T04:24:33.827Z",
+   "checkedAt": "2026-12-26T13:50:47.914Z",
+   "lastSuccessAt": "2026-12-26T13:50:47.914Z",
    "outcome": "ok",
    "status": 200,
    "items": 9
   },
   "mec-bks-tzgg": {
    "name": "机械工程学院·本科生通知公告",
-   "checkedAt": "2026-12-14T04:24:32.346Z",
-   "lastSuccessAt": "2026-12-14T04:24:32.346Z",
+   "checkedAt": "2026-12-26T13:50:45.956Z",
+   "lastSuccessAt": "2026-12-26T13:50:45.956Z",
    "outcome": "ok",
    "status": 200,
    "items": 10
   },
   "math-tzgg": {
    "name": "数学与统计学院·通知公告",
-   "checkedAt": "2026-12-14T04:24:32.346Z",
-   "lastSuccessAt": "2026-12-14T04:24:32.346Z",
+   "checkedAt": "2026-12-26T13:50:45.956Z",
+   "lastSuccessAt": "2026-12-26T13:50:45.956Z",
    "outcome": "ok",
    "status": 200,
    "items": 18
   },
   "phy-tzgg": {
    "name": "物理学院·通知公告",
-   "checkedAt": "2026-12-14T04:24:32.346Z",
-   "lastSuccessAt": "2026-12-14T04:24:32.346Z",
+   "checkedAt": "2026-12-26T13:50:45.956Z",
+   "lastSuccessAt": "2026-12-26T13:50:45.956Z",
    "outcome": "ok",
    "status": 200,
    "items": 15
   },
   "ee-jzxx": {
    "name": "电气工程学院·通知公告",
-   "checkedAt": "2026-12-14T04:24:32.346Z",
-   "lastSuccessAt": "2026-12-14T04:24:32.346Z",
+   "checkedAt": "2026-12-26T13:50:45.956Z",
+   "lastSuccessAt": "2026-12-26T13:50:45.956Z",
    "outcome": "ok",
    "status": 200,
    "items": 10
   },
   "epe-tzgg": {
    "name": "能源与动力工程学院·通知公告",
-   "checkedAt": "2026-12-14T04:24:32.346Z",
-   "lastSuccessAt": "2026-12-14T04:24:32.346Z",
+   "checkedAt": "2026-12-26T13:50:45.956Z",
+   "lastSuccessAt": "2026-12-26T13:50:45.956Z",
    "outcome": "ok",
    "status": 200,
    "items": 10
   },
   "som-tzgg": {
    "name": "管理学院·通知公告",
-   "checkedAt": "2026-12-14T04:24:32.346Z",
-   "lastSuccessAt": "2026-12-14T04:24:32.346Z",
+   "checkedAt": "2026-12-26T13:50:45.956Z",
+   "lastSuccessAt": "2026-12-26T13:50:45.956Z",
    "outcome": "ok",
    "status": 200,
    "items": 15
   }
  },
  "items": [
+  {
+   "id": "ec69789f6c4e1bdf",
+   "sourceId": "jwc-jxtz",
+   "sourceName": "教务处·教学通知",
+   "school": "xjtu",
+   "title": "[教改项目]关于首批项目制教学改革专题研究项目立项结果的公示",
+   "url": "https://jwc.xjtu.edu.cn/info/1103/10745.htm",
+   "date": "2026-12-25",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-26T13:50:47.924Z",
+   "unit": "教务处"
+  },
+  {
+   "id": "ca9717fc4a34b751",
+   "sourceId": "epe-tzgg",
+   "sourceName": "能源与动力工程学院·通知公告",
+   "school": "xjtu",
+   "title": "2027年能源与动力工程学院博士申请考核制材料评议结果公示",
+   "url": "https://epe.xjtu.edu.cn/info/1483/6086.htm",
+   "date": "2026-12-24",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-26T13:50:45.967Z",
+   "unit": "能源与动力工程学院"
+  },
+  {
+   "id": "48aa1c4fe16a71bb",
+   "sourceId": "jwc-jxtz",
+   "sourceName": "教务处·教学通知",
+   "school": "xjtu",
+   "title": "[课程安排]关于组织2026-2027学年第二学期选课指导的通知",
+   "url": "https://jwc.xjtu.edu.cn/info/1093/10735.htm",
+   "date": "2026-12-22",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-26T13:50:47.924Z",
+   "unit": "教务处"
+  },
+  {
+   "id": "1e205d69d3b5b833",
+   "sourceId": "epe-tzgg",
+   "sourceName": "能源与动力工程学院·通知公告",
+   "school": "xjtu",
+   "title": "2026年秋季学期能动学院海外访学奖助金公示",
+   "url": "https://epe.xjtu.edu.cn/info/1483/6071.htm",
+   "date": "2026-12-18",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-26T13:50:45.967Z",
+   "unit": "能源与动力工程学院"
+  },
   {
    "id": "50ae46f07b1a6ec0",
    "sourceId": "jwc-jxtz",
@@ -835,6 +902,111 @@
    "tier": "digest",
    "firstSeenAt": "2026-12-13T17:02:16.890Z",
    "unit": "物理学院"
+  },
+  {
+   "id": "bc684110f8a78893",
+   "sourceId": "ee-jzxx",
+   "sourceName": "电气工程学院·通知公告",
+   "school": "xjtu",
+   "title": "2025-2026学年第一学期电气学院本科生选课指导计划",
+   "url": "https://ee.xjtu.edu.cn/info/1124/14228.htm",
+   "date": "2025-07-18",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-26T13:50:45.967Z",
+   "unit": "电气工程学院"
+  },
+  {
+   "id": "c586a522f2f88779",
+   "sourceId": "phy-tzgg",
+   "sourceName": "物理学院·通知公告",
+   "school": "xjtu",
+   "title": "2025年物理试验班补充选拔拟录取名单",
+   "url": "https://phy.xjtu.edu.cn/info/1157/9951.htm",
+   "date": "2025-07-16",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-26T13:50:45.967Z",
+   "unit": "物理学院"
+  },
+  {
+   "id": "1adb0f12798a5f67",
+   "sourceId": "phy-tzgg",
+   "sourceName": "物理学院·通知公告",
+   "school": "xjtu",
+   "title": "2025年物理学（国家拔尖计划）补充选拔初审合格名单",
+   "url": "https://phy.xjtu.edu.cn/info/1157/9935.htm",
+   "date": "2025-07-09",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-26T13:50:45.967Z",
+   "unit": "物理学院"
+  },
+  {
+   "id": "a4f47df56680400a",
+   "sourceId": "mec-bks-tzgg",
+   "sourceName": "机械工程学院·本科生通知公告",
+   "school": "xjtu",
+   "title": "关于智能质量菁英班奖学金评定结果公示的通知",
+   "url": "https://mec.xjtu.edu.cn/info/1056/12560.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-26T13:50:45.967Z",
+   "unit": "机械工程学院"
+  },
+  {
+   "id": "fc976bac12830c71",
+   "sourceId": "mec-bks-tzgg",
+   "sourceName": "机械工程学院·本科生通知公告",
+   "school": "xjtu",
+   "title": "关于组织第十二届国际大学生智能农业装备创新大赛报名的通知",
+   "url": "https://mec.xjtu.edu.cn/info/1056/12446.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-26T13:50:45.967Z",
+   "unit": "机械工程学院"
+  },
+  {
+   "id": "0889b0116b5b702c",
+   "sourceId": "mec-bks-tzgg",
+   "sourceName": "机械工程学院·本科生通知公告",
+   "school": "xjtu",
+   "title": "机械工程学院2026年接收本科生转专业考核安排",
+   "url": "https://mec.xjtu.edu.cn/info/1056/12256.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-26T13:50:45.967Z",
+   "unit": "机械工程学院"
+  },
+  {
+   "id": "f95f88efe7ed1413",
+   "sourceId": "mec-bks-tzgg",
+   "sourceName": "机械工程学院·本科生通知公告",
+   "school": "xjtu",
+   "title": "2026年机械工程学院本科生转专业实施方案",
+   "url": "https://mec.xjtu.edu.cn/info/1056/12193.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-26T13:50:45.967Z",
+   "unit": "机械工程学院"
   }
  ]
 }

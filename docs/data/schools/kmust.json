@@ -3,10 +3,24 @@
  "name": "昆明理工大学",
  "province": "云南省",
  "city": "昆明市",
- "generatedAt": "2026-12-26T06:33:38.216Z",
- "total": 0,
- "bySource": [],
+ "generatedAt": "2026-12-26T13:51:14.313Z",
+ "total": 2,
+ "bySource": [
+  {
+   "sourceId": "marx-tzgg",
+   "sourceName": "马克思主义学院·通知公告",
+   "count": 2
+  }
+ ],
  "units": [
+  {
+   "id": "马克思主义学院",
+   "name": "马克思主义学院",
+   "sources": [
+    "马克思主义学院·通知公告"
+   ],
+   "count": 2
+  },
   {
    "id": "电力工程学院",
    "name": "电力工程学院",
@@ -34,12 +48,6 @@
   {
    "id": "理学院",
    "name": "理学院",
-   "sources": [],
-   "count": 0
-  },
-  {
-   "id": "马克思主义学院",
-   "name": "马克思主义学院",
    "sources": [],
    "count": 0
   },
@@ -97,12 +105,91 @@
  "sourceChecks": {
   "jwc-tzgg": {
    "name": "教务处·教务通知",
-   "checkedAt": "2026-12-14T04:18:41.814Z",
+   "checkedAt": "2026-12-26T13:43:28.620Z",
+   "lastSuccessAt": null,
+   "outcome": "network",
+   "status": null,
+   "items": 0
+  },
+  "mef-tzgg": {
+   "name": "管理与经济学院·通知公告",
+   "checkedAt": "2026-12-26T13:43:27.771Z",
+   "lastSuccessAt": null,
+   "outcome": "network",
+   "status": null,
+   "items": 0
+  },
+  "fflc-tzgg": {
+   "name": "外国语言文化学院·通知公告",
+   "checkedAt": "2026-12-26T13:43:27.771Z",
+   "lastSuccessAt": null,
+   "outcome": "network",
+   "status": null,
+   "items": 0
+  },
+  "pwee-tzgg": {
+   "name": "电力工程学院·通知公告",
+   "checkedAt": "2026-12-26T13:43:27.771Z",
+   "lastSuccessAt": null,
+   "outcome": "network",
+   "status": null,
+   "items": 0
+  },
+  "marx-tzgg": {
+   "name": "马克思主义学院·通知公告",
+   "checkedAt": "2026-12-26T13:43:27.771Z",
+   "lastSuccessAt": "2026-12-26T13:43:27.771Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 15
+  },
+  "law-tzgg": {
+   "name": "法学院·通知公告",
+   "checkedAt": "2026-12-26T13:43:27.771Z",
+   "lastSuccessAt": null,
+   "outcome": "network",
+   "status": null,
+   "items": 0
+  },
+  "lxy-tzgg": {
+   "name": "理学院·通知公告",
+   "checkedAt": "2026-12-26T13:43:27.771Z",
    "lastSuccessAt": null,
    "outcome": "network",
    "status": null,
    "items": 0
   }
  },
- "items": []
+ "items": [
+  {
+   "id": "4f7fbbb397eb8c6b",
+   "sourceId": "marx-tzgg",
+   "sourceName": "马克思主义学院·通知公告",
+   "school": "kmust",
+   "title": "马克思主义学院2021-2022学年研究生优质课程名单",
+   "url": "http://marx.kmust.edu.cn/info/1150/2591.htm",
+   "date": "2022-10-28",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-26T13:43:27.784Z",
+   "unit": "马克思主义学院"
+  },
+  {
+   "id": "1222a574d620e473",
+   "sourceId": "marx-tzgg",
+   "sourceName": "马克思主义学院·通知公告",
+   "school": "kmust",
+   "title": "马克思主义学院研究生奖学金综合评定实施细则",
+   "url": "http://marx.kmust.edu.cn/info/1150/2231.htm",
+   "date": "2022-05-13",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-26T13:43:27.784Z",
+   "unit": "马克思主义学院"
+  }
+ ]
 }

@@ -3,13 +3,28 @@
  "name": "辽宁工程技术大学",
  "province": "辽宁省",
  "city": "阜新市",
- "generatedAt": "2026-12-26T06:33:38.216Z",
- "total": 11,
+ "generatedAt": "2026-12-26T13:51:14.313Z",
+ "total": 26,
  "bySource": [
   {
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
    "count": 11
+  },
+  {
+   "sourceId": "ee-tzgg",
+   "sourceName": "电子与信息工程学院·通知公告",
+   "count": 4
+  },
+  {
+   "sourceId": "materials-tzgg",
+   "sourceName": "材料科学与工程学院·通知公告",
+   "count": 9
+  },
+  {
+   "sourceId": "env-tzgg",
+   "sourceName": "环境科学与工程学院·通知公告",
+   "count": 2
   }
  ],
  "units": [
@@ -24,24 +39,30 @@
   {
    "id": "材料科学与工程学院",
    "name": "材料科学与工程学院",
-   "sources": [],
-   "count": 0
+   "sources": [
+    "材料科学与工程学院·通知公告"
+   ],
+   "count": 9
   },
   {
    "id": "电子与信息工程学院",
    "name": "电子与信息工程学院",
-   "sources": [],
-   "count": 0
-  },
-  {
-   "id": "公共管理与法学院",
-   "name": "公共管理与法学院",
-   "sources": [],
-   "count": 0
+   "sources": [
+    "电子与信息工程学院·通知公告"
+   ],
+   "count": 4
   },
   {
    "id": "环境科学与工程学院",
    "name": "环境科学与工程学院",
+   "sources": [
+    "环境科学与工程学院·通知公告"
+   ],
+   "count": 2
+  },
+  {
+   "id": "公共管理与法学院",
+   "name": "公共管理与法学院",
    "sources": [],
    "count": 0
   }
@@ -81,11 +102,43 @@
  "sourceChecks": {
   "jwc-tzgg": {
    "name": "教务·通知公告",
-   "checkedAt": "2026-12-14T04:18:43.415Z",
+   "checkedAt": "2026-12-26T13:43:54.257Z",
    "lastSuccessAt": "2026-12-14T04:18:43.415Z",
+   "outcome": "network",
+   "status": null,
+   "items": 0
+  },
+  "ee-tzgg": {
+   "name": "电子与信息工程学院·通知公告",
+   "checkedAt": "2026-12-26T13:43:47.190Z",
+   "lastSuccessAt": "2026-12-26T13:43:47.190Z",
    "outcome": "ok",
    "status": 200,
-   "items": 9
+   "items": 15
+  },
+  "materials-tzgg": {
+   "name": "材料科学与工程学院·通知公告",
+   "checkedAt": "2026-12-26T13:43:47.190Z",
+   "lastSuccessAt": "2026-12-26T13:43:47.190Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 49
+  },
+  "env-tzgg": {
+   "name": "环境科学与工程学院·通知公告",
+   "checkedAt": "2026-12-26T13:43:47.190Z",
+   "lastSuccessAt": "2026-12-26T13:43:47.190Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 11
+  },
+  "law-tzgg": {
+   "name": "公共管理与法学院·通知公告",
+   "checkedAt": "2026-12-26T13:43:47.190Z",
+   "lastSuccessAt": null,
+   "outcome": "network",
+   "status": null,
+   "items": 0
   }
  },
  "items": [
@@ -255,6 +308,231 @@
    "tier": "urgent",
    "firstSeenAt": "2026-11-08T22:46:18.201Z",
    "unit": "教务"
+  },
+  {
+   "id": "34a20c2b2bdb341f",
+   "sourceId": "ee-tzgg",
+   "sourceName": "电子与信息工程学院·通知公告",
+   "school": "lntu",
+   "title": "射频微波知识竞赛预告",
+   "url": "https://dxxy.lntu.edu.cn/info/1105/11907.htm",
+   "date": "2025-10-11",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-26T13:43:47.206Z",
+   "unit": "电子与信息工程学院"
+  },
+  {
+   "id": "80b817c0b98f084f",
+   "sourceId": "ee-tzgg",
+   "sourceName": "电子与信息工程学院·通知公告",
+   "school": "lntu",
+   "title": "关于推免硕士研究生的公示",
+   "url": "https://dxxy.lntu.edu.cn/info/1105/11367.htm",
+   "date": "2025-09-10",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-26T13:43:47.206Z",
+   "unit": "电子与信息工程学院"
+  },
+  {
+   "id": "1faf9f2d40b1b6a1",
+   "sourceId": "ee-tzgg",
+   "sourceName": "电子与信息工程学院·通知公告",
+   "school": "lntu",
+   "title": "2024年秋季学期超最长学习年限研究生处理意见的公示",
+   "url": "https://dxxy.lntu.edu.cn/info/1105/7607.htm",
+   "date": "2024-12-27",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-26T13:43:47.206Z",
+   "unit": "电子与信息工程学院"
+  },
+  {
+   "id": "11d20a3505859eb0",
+   "sourceId": "ee-tzgg",
+   "sourceName": "电子与信息工程学院·通知公告",
+   "school": "lntu",
+   "title": "电信学院2025年推免硕士研究生公示",
+   "url": "https://dxxy.lntu.edu.cn/info/1105/5907.htm",
+   "date": "2024-09-09",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-26T13:43:47.206Z",
+   "unit": "电子与信息工程学院"
+  },
+  {
+   "id": "ece2ace2ce7ebf30",
+   "sourceId": "materials-tzgg",
+   "sourceName": "材料科学与工程学院·通知公告",
+   "school": "lntu",
+   "title": "辽宁工程技术大学材料科学与工程学院硕士学位论文答辩公告2025-07-01",
+   "url": "https://clxy.lntu.edu.cn/info/1119/5217.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-26T13:43:47.206Z",
+   "unit": "材料科学与工程学院"
+  },
+  {
+   "id": "b7945df3ef1b7194",
+   "sourceId": "materials-tzgg",
+   "sourceName": "材料科学与工程学院·通知公告",
+   "school": "lntu",
+   "title": "辽宁工程技术大学材料科学与工程学院硕士学位论文答辩公告2025-06-06",
+   "url": "https://clxy.lntu.edu.cn/info/1119/5167.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-26T13:43:47.206Z",
+   "unit": "材料科学与工程学院"
+  },
+  {
+   "id": "b214bfe9480a35de",
+   "sourceId": "materials-tzgg",
+   "sourceName": "材料科学与工程学院·通知公告",
+   "school": "lntu",
+   "title": "辽宁工程技术大学材料科学与工程学院硕士学位论文答辩公告2025-06-03",
+   "url": "https://clxy.lntu.edu.cn/info/1119/5157.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-26T13:43:47.206Z",
+   "unit": "材料科学与工程学院"
+  },
+  {
+   "id": "1931d3c81754db87",
+   "sourceId": "materials-tzgg",
+   "sourceName": "材料科学与工程学院·通知公告",
+   "school": "lntu",
+   "title": "辽宁工程技术大学材料科学与工程学院硕士学位论文答辩公告2025-05-27",
+   "url": "https://clxy.lntu.edu.cn/info/1119/5137.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-26T13:43:47.206Z",
+   "unit": "材料科学与工程学院"
+  },
+  {
+   "id": "308b23297aff358e",
+   "sourceId": "materials-tzgg",
+   "sourceName": "材料科学与工程学院·通知公告",
+   "school": "lntu",
+   "title": "辽宁工程技术大学材料科学与工程学院硕士学位论文答辩公告2025-05-23",
+   "url": "https://clxy.lntu.edu.cn/info/1119/5117.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-26T13:43:47.206Z",
+   "unit": "材料科学与工程学院"
+  },
+  {
+   "id": "483ebe065ff858dc",
+   "sourceId": "materials-tzgg",
+   "sourceName": "材料科学与工程学院·通知公告",
+   "school": "lntu",
+   "title": "辽宁工程技术大学博士学位论文答辩公告2024-12-06",
+   "url": "https://clxy.lntu.edu.cn/info/1119/4897.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-26T13:43:47.206Z",
+   "unit": "材料科学与工程学院"
+  },
+  {
+   "id": "5d199f30332d1574",
+   "sourceId": "materials-tzgg",
+   "sourceName": "材料科学与工程学院·通知公告",
+   "school": "lntu",
+   "title": "辽宁工程技术大学材料科学与工程学院硕士学位论文答辩公告2024-06-18",
+   "url": "https://clxy.lntu.edu.cn/info/1119/4617.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-26T13:43:47.206Z",
+   "unit": "材料科学与工程学院"
+  },
+  {
+   "id": "76f713b1987dcbcf",
+   "sourceId": "materials-tzgg",
+   "sourceName": "材料科学与工程学院·通知公告",
+   "school": "lntu",
+   "title": "辽宁工程技术大学博士学位论文答辩公告2024-06-17",
+   "url": "https://clxy.lntu.edu.cn/info/1119/4607.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-26T13:43:47.206Z",
+   "unit": "材料科学与工程学院"
+  },
+  {
+   "id": "24e9413215c56660",
+   "sourceId": "materials-tzgg",
+   "sourceName": "材料科学与工程学院·通知公告",
+   "school": "lntu",
+   "title": "辽宁工程技术大学材料科学与工程学院硕士学位论文答辩公告2024-06-03",
+   "url": "https://clxy.lntu.edu.cn/info/1119/4577.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-26T13:43:47.206Z",
+   "unit": "材料科学与工程学院"
+  },
+  {
+   "id": "29b0274337e11033",
+   "sourceId": "env-tzgg",
+   "sourceName": "环境科学与工程学院·通知公告",
+   "school": "lntu",
+   "title": "2025届毕业生评优评奖结果",
+   "url": "https://hjxy.lntu.edu.cn/info/1086/6773.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-26T13:43:47.206Z",
+   "unit": "环境科学与工程学院"
+  },
+  {
+   "id": "3a49207c739b0111",
+   "sourceId": "env-tzgg",
+   "sourceName": "环境科学与工程学院·通知公告",
+   "school": "lntu",
+   "title": "毕业剪影",
+   "url": "https://hjxy.lntu.edu.cn/info/1130/1352.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-26T13:43:47.206Z",
+   "unit": "环境科学与工程学院"
   }
  ]
 }

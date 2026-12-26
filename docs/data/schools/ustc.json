@@ -3,18 +3,18 @@
  "name": "中国科学技术大学",
  "province": "安徽省",
  "city": "合肥市",
- "generatedAt": "2026-12-26T06:33:38.216Z",
- "total": 50,
+ "generatedAt": "2026-12-26T13:51:14.313Z",
+ "total": 55,
  "bySource": [
   {
    "sourceId": "math-tzgg",
    "sourceName": "数学科学学院·通知公告",
-   "count": 13
+   "count": 16
   },
   {
    "sourceId": "scms-tzgg",
    "sourceName": "化学与材料科学学院·通知公告",
-   "count": 12
+   "count": 14
   },
   {
    "sourceId": "cs-tzgg",
@@ -44,20 +44,12 @@
  ],
  "units": [
   {
-   "id": "计算机科学与技术学院",
-   "name": "计算机科学与技术学院",
-   "sources": [
-    "计算机科学与技术学院·通知公告"
-   ],
-   "count": 13
-  },
-  {
    "id": "数学科学学院",
    "name": "数学科学学院",
    "sources": [
     "数学科学学院·通知公告"
    ],
-   "count": 13
+   "count": 16
   },
   {
    "id": "化学与材料科学学院",
@@ -65,7 +57,15 @@
    "sources": [
     "化学与材料科学学院·通知公告"
    ],
-   "count": 12
+   "count": 14
+  },
+  {
+   "id": "计算机科学与技术学院",
+   "name": "计算机科学与技术学院",
+   "sources": [
+    "计算机科学与技术学院·通知公告"
+   ],
+   "count": 13
   },
   {
    "id": "信息科学技术学院",
@@ -147,62 +147,139 @@
  "sourceChecks": {
   "tzgg-jxl": {
    "name": "教学类通知",
-   "checkedAt": "2026-12-14T04:23:49.973Z",
-   "lastSuccessAt": "2026-12-14T04:23:49.973Z",
+   "checkedAt": "2026-12-26T13:49:49.705Z",
+   "lastSuccessAt": "2026-12-26T13:49:49.705Z",
    "outcome": "ok",
    "status": 200,
    "items": 30
   },
   "cs-tzgg": {
    "name": "计算机科学与技术学院·通知公告",
-   "checkedAt": "2026-12-14T04:23:48.838Z",
-   "lastSuccessAt": "2026-12-14T04:23:48.838Z",
+   "checkedAt": "2026-12-26T13:49:47.513Z",
+   "lastSuccessAt": "2026-12-26T13:49:47.513Z",
    "outcome": "ok",
    "status": 200,
    "items": 14
   },
   "math-tzgg": {
    "name": "数学科学学院·通知公告",
-   "checkedAt": "2026-12-14T04:23:48.838Z",
-   "lastSuccessAt": "2026-12-14T04:23:48.838Z",
+   "checkedAt": "2026-12-26T13:49:47.513Z",
+   "lastSuccessAt": "2026-12-26T13:49:47.513Z",
    "outcome": "ok",
    "status": 200,
    "items": 14
   },
   "physics-tzgg": {
    "name": "物理学院·通知公告",
-   "checkedAt": "2026-12-14T04:23:48.838Z",
-   "lastSuccessAt": "2026-12-14T04:23:48.838Z",
+   "checkedAt": "2026-12-26T13:49:47.513Z",
+   "lastSuccessAt": "2026-12-26T13:49:47.513Z",
    "outcome": "ok",
    "status": 200,
    "items": 7
   },
   "scms-tzgg": {
    "name": "化学与材料科学学院·通知公告",
-   "checkedAt": "2026-12-14T04:23:48.838Z",
-   "lastSuccessAt": "2026-12-14T04:23:48.838Z",
+   "checkedAt": "2026-12-26T13:49:47.513Z",
+   "lastSuccessAt": "2026-12-26T13:49:47.513Z",
    "outcome": "ok",
    "status": 200,
    "items": 16
   },
   "sist-tzgg": {
    "name": "信息科学技术学院·通知公告",
-   "checkedAt": "2026-12-14T04:23:48.838Z",
+   "checkedAt": "2026-12-26T13:49:47.513Z",
    "lastSuccessAt": "2026-12-14T04:23:48.838Z",
-   "outcome": "ok",
-   "status": 200,
-   "items": 12
+   "outcome": "network",
+   "status": null,
+   "items": 0
   },
   "som-tzgg": {
    "name": "管理学院·通知公告",
-   "checkedAt": "2026-12-14T04:23:48.838Z",
-   "lastSuccessAt": "2026-12-14T04:23:48.838Z",
+   "checkedAt": "2026-12-26T13:49:47.513Z",
+   "lastSuccessAt": "2026-12-26T13:49:47.513Z",
    "outcome": "ok",
    "status": 200,
    "items": 10
   }
  },
  "items": [
+  {
+   "id": "101baf2b450d7440",
+   "sourceId": "math-tzgg",
+   "sourceName": "数学科学学院·通知公告",
+   "school": "ustc",
+   "title": "2027年度新加坡国立大学数理与人工智能前沿实践项目报名通知",
+   "url": "https://math.ustc.edu.cn/2026/1221/c18650a763154/page.htm",
+   "date": "2026-12-21",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2027-01-20",
+   "tier": "digest",
+   "firstSeenAt": "2026-12-26T13:49:47.525Z",
+   "unit": "数学科学学院"
+  },
+  {
+   "id": "49491a01cb9758ea",
+   "sourceId": "math-tzgg",
+   "sourceName": "数学科学学院·通知公告",
+   "school": "ustc",
+   "title": "2027年度加拿大阿尔伯塔大学数学与统计科学系暑期研究实习项目报名通知",
+   "url": "https://math.ustc.edu.cn/2026/1221/c18650a763148/page.htm",
+   "date": "2026-12-21",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2027-03-01",
+   "tier": "digest",
+   "firstSeenAt": "2026-12-26T13:49:47.525Z",
+   "unit": "数学科学学院"
+  },
+  {
+   "id": "0cb14652cb145c9f",
+   "sourceId": "scms-tzgg",
+   "sourceName": "化学与材料科学学院·通知公告",
+   "school": "ustc",
+   "title": "关于聘期制科研人员选聘固定教职的材料公示通知",
+   "url": "https://scms.ustc.edu.cn/2026/1218/c2402a763062/page.htm",
+   "date": "2026-12-21",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-26T13:49:47.525Z",
+   "unit": "化学与材料科学学院"
+  },
+  {
+   "id": "88383cc262c63556",
+   "sourceId": "math-tzgg",
+   "sourceName": "数学科学学院·通知公告",
+   "school": "ustc",
+   "title": "2025-2026学年中国科学技术大学比亚迪辅导员奖教金初评结果公示",
+   "url": "https://math.ustc.edu.cn/2026/1215/c18650a762741/page.htm",
+   "date": "2026-12-15",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-26T13:49:47.525Z",
+   "unit": "数学科学学院"
+  },
+  {
+   "id": "e36cdbc3bf4eac7a",
+   "sourceId": "scms-tzgg",
+   "sourceName": "化学与材料科学学院·通知公告",
+   "school": "ustc",
+   "title": "2025-2026学年华为奖教金、比亚迪辅导员奖教金、校优秀学生工作干部、校优秀班主任学院候选人公示",
+   "url": "https://scms.ustc.edu.cn/2026/1215/c2402a762740/page.htm",
+   "date": "2026-12-15",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-26T13:49:47.525Z",
+   "unit": "化学与材料科学学院"
+  },
   {
    "id": "0e3411da968709ce",
    "sourceId": "math-tzgg",

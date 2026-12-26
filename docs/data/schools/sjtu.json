@@ -3,8 +3,8 @@
  "name": "上海交通大学",
  "province": "上海市",
  "city": "",
- "generatedAt": "2026-12-26T06:33:38.216Z",
- "total": 22,
+ "generatedAt": "2026-12-26T13:51:14.313Z",
+ "total": 29,
  "bySource": [
   {
    "sourceId": "life-tz",
@@ -25,6 +25,11 @@
    "sourceId": "see-bks-tzgg",
    "sourceName": "电气工程学院·本科生通知公告",
    "count": 3
+  },
+  {
+   "sourceId": "physics-notice",
+   "sourceName": "物理与天文学院·通知公告",
+   "count": 7
   }
  ],
  "units": [
@@ -35,6 +40,14 @@
     "数学科学学院·公告信息"
    ],
    "count": 11
+  },
+  {
+   "id": "物理与天文学院",
+   "name": "物理与天文学院",
+   "sources": [
+    "物理与天文学院·通知公告"
+   ],
+   "count": 7
   },
   {
    "id": "生命科学技术学院",
@@ -69,12 +82,6 @@
   {
    "id": "教务处",
    "name": "教务处",
-   "sources": [],
-   "count": 0
-  },
-  {
-   "id": "物理与天文学院",
-   "name": "物理与天文学院",
    "sources": [],
    "count": 0
   }
@@ -126,7 +133,7 @@
  "sourceChecks": {
   "jwc-tzgg": {
    "name": "教务处·通知公告",
-   "checkedAt": "2026-12-14T04:21:52.484Z",
+   "checkedAt": "2026-12-26T13:47:09.057Z",
    "lastSuccessAt": "2026-12-13T23:36:06.956Z",
    "outcome": "network",
    "status": null,
@@ -134,7 +141,7 @@
   },
   "see-bks-tzgg": {
    "name": "电气工程学院·本科生通知公告",
-   "checkedAt": "2026-12-14T04:21:51.732Z",
+   "checkedAt": "2026-12-26T13:47:08.206Z",
    "lastSuccessAt": "2026-12-13T23:36:04.249Z",
    "outcome": "network",
    "status": null,
@@ -142,7 +149,7 @@
   },
   "me-tzgg": {
    "name": "机械与动力工程学院·通知公告",
-   "checkedAt": "2026-12-14T04:21:51.732Z",
+   "checkedAt": "2026-12-26T13:47:08.206Z",
    "lastSuccessAt": "2026-12-13T23:36:04.249Z",
    "outcome": "network",
    "status": null,
@@ -150,7 +157,7 @@
   },
   "math-gonggao": {
    "name": "数学科学学院·公告信息",
-   "checkedAt": "2026-12-14T04:21:51.732Z",
+   "checkedAt": "2026-12-26T13:47:08.206Z",
    "lastSuccessAt": "2026-12-13T23:36:04.249Z",
    "outcome": "network",
    "status": null,
@@ -158,15 +165,15 @@
   },
   "physics-notice": {
    "name": "物理与天文学院·通知公告",
-   "checkedAt": "2026-12-14T04:21:51.732Z",
-   "lastSuccessAt": "2026-12-14T04:21:51.732Z",
+   "checkedAt": "2026-12-26T13:47:08.206Z",
+   "lastSuccessAt": "2026-12-26T13:47:08.206Z",
    "outcome": "ok",
    "status": 200,
    "items": 10
   },
   "scce-notice": {
    "name": "化学化工学院·通知公告",
-   "checkedAt": "2026-12-14T04:21:51.732Z",
+   "checkedAt": "2026-12-26T13:47:08.206Z",
    "lastSuccessAt": "2026-12-13T23:36:04.249Z",
    "outcome": "network",
    "status": null,
@@ -174,7 +181,7 @@
   },
   "life-tz": {
    "name": "生命科学技术学院·通知公告",
-   "checkedAt": "2026-12-14T04:21:51.732Z",
+   "checkedAt": "2026-12-26T13:47:08.206Z",
    "lastSuccessAt": "2026-12-13T23:36:04.249Z",
    "outcome": "network",
    "status": null,
@@ -517,6 +524,111 @@
    "tier": "digest",
    "firstSeenAt": "2026-12-13T17:27:12.522Z",
    "unit": "电气工程学院"
+  },
+  {
+   "id": "cb0be72ded6433e8",
+   "sourceId": "physics-notice",
+   "sourceName": "物理与天文学院·通知公告",
+   "school": "sjtu",
+   "title": "【研究生】2026年上海交通大学优秀博士学位论文（物理学和天文学） 推荐名单公示",
+   "url": "https://www.physics.sjtu.edu.cn/index_notice/6635.html",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-26T13:47:08.216Z",
+   "unit": "物理与天文学院"
+  },
+  {
+   "id": "29f127020dfcee41",
+   "sourceId": "physics-notice",
+   "sourceName": "物理与天文学院·通知公告",
+   "school": "sjtu",
+   "title": "【研究生】2027年物理与天文学院招收推免生综合考核实施细则",
+   "url": "https://www.physics.sjtu.edu.cn/index_notice/6403.html",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-26T13:47:08.216Z",
+   "unit": "物理与天文学院"
+  },
+  {
+   "id": "5c7ad3face8129bb",
+   "sourceId": "physics-notice",
+   "sourceName": "物理与天文学院·通知公告",
+   "school": "sjtu",
+   "title": "【本科生】2026级李政道物理班录取名单公示",
+   "url": "https://www.physics.sjtu.edu.cn/index_notice/6402.html",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-26T13:47:08.216Z",
+   "unit": "物理与天文学院"
+  },
+  {
+   "id": "55d337d02d1fd421",
+   "sourceId": "physics-notice",
+   "sourceName": "物理与天文学院·通知公告",
+   "school": "sjtu",
+   "title": "【本科生】2024、2025级李政道物理班补录名单公示",
+   "url": "https://www.physics.sjtu.edu.cn/index_notice/6401.html",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-26T13:47:08.216Z",
+   "unit": "物理与天文学院"
+  },
+  {
+   "id": "4ca29e8721bd5fa2",
+   "sourceId": "physics-notice",
+   "sourceName": "物理与天文学院·通知公告",
+   "school": "sjtu",
+   "title": "【研究生】上海交通大学物理与天文学院 2027级直博预推免综合考核名单",
+   "url": "https://www.physics.sjtu.edu.cn/index_notice/6389.html",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-26T13:47:08.216Z",
+   "unit": "物理与天文学院"
+  },
+  {
+   "id": "e7542117e2762a9a",
+   "sourceId": "physics-notice",
+   "sourceName": "物理与天文学院·通知公告",
+   "school": "sjtu",
+   "title": "【本科生】物理与天文学院2027届本科生推荐免试攻读研究生名单公示",
+   "url": "https://www.physics.sjtu.edu.cn/index_notice/6379.html",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-26T13:47:08.216Z",
+   "unit": "物理与天文学院"
+  },
+  {
+   "id": "8f74a4684402c8a1",
+   "sourceId": "physics-notice",
+   "sourceName": "物理与天文学院·通知公告",
+   "school": "sjtu",
+   "title": "【研究生】上海交大物理学国家高层次人才培养中心2026年“李政道博士生”入选名单公示",
+   "url": "https://www.physics.sjtu.edu.cn/index_notice/6378.html",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-26T13:47:08.216Z",
+   "unit": "物理与天文学院"
   }
  ]
 }

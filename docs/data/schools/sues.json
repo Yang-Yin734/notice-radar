@@ -3,16 +3,29 @@
  "name": "上海工程技术大学",
  "province": "上海市",
  "city": "",
- "generatedAt": "2026-12-26T06:33:38.216Z",
- "total": 4,
+ "generatedAt": "2026-12-26T13:51:14.313Z",
+ "total": 8,
  "bySource": [
   {
    "sourceId": "jwc-tzgg",
    "sourceName": "教务处·通知公告（学生）",
    "count": 4
+  },
+  {
+   "sourceId": "me-tzgg",
+   "sourceName": "机械与汽车工程学院·通知公告",
+   "count": 4
   }
  ],
  "units": [
+  {
+   "id": "机械与汽车工程学院",
+   "name": "机械与汽车工程学院",
+   "sources": [
+    "机械与汽车工程学院·通知公告"
+   ],
+   "count": 4
+  },
   {
    "id": "教务处",
    "name": "教务处",
@@ -36,12 +49,6 @@
   {
    "id": "化学化工学院",
    "name": "化学化工学院",
-   "sources": [],
-   "count": 0
-  },
-  {
-   "id": "机械与汽车工程学院",
-   "name": "机械与汽车工程学院",
    "sources": [],
    "count": 0
   },
@@ -105,8 +112,56 @@
  "sourceChecks": {
   "jwc-tzgg": {
    "name": "教务处·通知公告（学生）",
-   "checkedAt": "2026-12-14T04:22:05.772Z",
+   "checkedAt": "2026-12-26T13:47:29.279Z",
    "lastSuccessAt": "2026-12-13T23:36:12.411Z",
+   "outcome": "network",
+   "status": null,
+   "items": 0
+  },
+  "materials-tzgg": {
+   "name": "材料科学与工程学院·通知公告",
+   "checkedAt": "2026-12-26T13:47:27.251Z",
+   "lastSuccessAt": null,
+   "outcome": "network",
+   "status": null,
+   "items": 0
+  },
+  "marxism-tzgg": {
+   "name": "马克思主义学院·通知公告",
+   "checkedAt": "2026-12-26T13:47:27.251Z",
+   "lastSuccessAt": null,
+   "outcome": "network",
+   "status": null,
+   "items": 0
+  },
+  "chemeng-tzgg": {
+   "name": "化学化工学院·通知公告",
+   "checkedAt": "2026-12-26T13:47:27.251Z",
+   "lastSuccessAt": null,
+   "outcome": "network",
+   "status": null,
+   "items": 0
+  },
+  "statistics-tzgg": {
+   "name": "数理与统计学院·通知公告",
+   "checkedAt": "2026-12-26T13:47:27.251Z",
+   "lastSuccessAt": null,
+   "outcome": "network",
+   "status": null,
+   "items": 0
+  },
+  "me-tzgg": {
+   "name": "机械与汽车工程学院·通知公告",
+   "checkedAt": "2026-12-26T13:47:27.251Z",
+   "lastSuccessAt": "2026-12-26T13:47:27.251Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 14
+  },
+  "art-tzgg": {
+   "name": "国际创意设计学院·通知公告",
+   "checkedAt": "2026-12-26T13:47:27.251Z",
+   "lastSuccessAt": null,
    "outcome": "network",
    "status": null,
    "items": 0
@@ -172,6 +227,66 @@
    "tier": "urgent",
    "firstSeenAt": "2026-12-13T23:36:12.419Z",
    "unit": "教务处"
+  },
+  {
+   "id": "4680d4ac6b78b9c0",
+   "sourceId": "me-tzgg",
+   "sourceName": "机械与汽车工程学院·通知公告",
+   "school": "sues",
+   "title": "关于机械与汽车工程学院自设二级学科调整的公示",
+   "url": "https://smae.sues.edu.cn/a3/cf/c18091a304079/page.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-26T13:47:27.262Z",
+   "unit": "机械与汽车工程学院"
+  },
+  {
+   "id": "057013ffa6c18e7b",
+   "sourceId": "me-tzgg",
+   "sourceName": "机械与汽车工程学院·通知公告",
+   "school": "sues",
+   "title": "关于机械与汽车工程学院2026年度师德师风考核结果的公示",
+   "url": "https://smae.sues.edu.cn/9f/85/c18091a302981/page.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-26T13:47:27.262Z",
+   "unit": "机械与汽车工程学院"
+  },
+  {
+   "id": "67a95d6d593a8650",
+   "sourceId": "me-tzgg",
+   "sourceName": "机械与汽车工程学院·通知公告",
+   "school": "sues",
+   "title": "关于2027年机械工程学科博士生导师招生资格确认的公示",
+   "url": "https://smae.sues.edu.cn/9d/05/c18091a302341/page.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-26T13:47:27.262Z",
+   "unit": "机械与汽车工程学院"
+  },
+  {
+   "id": "16f2d7ab9b0cf15d",
+   "sourceId": "me-tzgg",
+   "sourceName": "机械与汽车工程学院·通知公告",
+   "school": "sues",
+   "title": "关于2026年度机械与汽车工程学院推荐上海高校本科教育教学改革项目立项建设申报公示",
+   "url": "https://smae.sues.edu.cn/9d/01/c18091a302337/page.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-26T13:47:27.262Z",
+   "unit": "机械与汽车工程学院"
   }
  ]
 }

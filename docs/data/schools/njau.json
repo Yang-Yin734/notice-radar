@@ -3,28 +3,28 @@
  "name": "南京农业大学",
  "province": "江苏省",
  "city": "南京市",
- "generatedAt": "2026-12-26T06:33:38.216Z",
- "total": 61,
+ "generatedAt": "2026-12-26T13:51:14.313Z",
+ "total": 63,
  "bySource": [
+  {
+   "sourceId": "sem-tzgg",
+   "sourceName": "信息管理学院·通知公告",
+   "count": 11
+  },
+  {
+   "sourceId": "life-tzgg",
+   "sourceName": "生命科学学院·通知公告",
+   "count": 11
+  },
   {
    "sourceId": "aao-tzgg",
    "sourceName": "教务处·通知公告",
    "count": 30
   },
   {
-   "sourceId": "sem-tzgg",
-   "sourceName": "信息管理学院·通知公告",
-   "count": 10
-  },
-  {
    "sourceId": "env-tzgg",
    "sourceName": "资源与环境科学学院·通知公告",
    "count": 11
-  },
-  {
-   "sourceId": "life-tzgg",
-   "sourceName": "生命科学学院·通知公告",
-   "count": 10
   }
  ],
  "units": [
@@ -37,20 +37,12 @@
    "count": 30
   },
   {
-   "id": "资源与环境科学学院",
-   "name": "资源与环境科学学院",
-   "sources": [
-    "资源与环境科学学院·通知公告"
-   ],
-   "count": 11
-  },
-  {
    "id": "生命科学学院",
    "name": "生命科学学院",
    "sources": [
     "生命科学学院·通知公告"
    ],
-   "count": 10
+   "count": 11
   },
   {
    "id": "信息管理学院",
@@ -58,7 +50,15 @@
    "sources": [
     "信息管理学院·通知公告"
    ],
-   "count": 10
+   "count": 11
+  },
+  {
+   "id": "资源与环境科学学院",
+   "name": "资源与环境科学学院",
+   "sources": [
+    "资源与环境科学学院·通知公告"
+   ],
+   "count": 11
   },
   {
    "id": "公共管理学院",
@@ -126,7 +126,7 @@
  "sourceChecks": {
   "aao-tzgg": {
    "name": "教务处·通知公告",
-   "checkedAt": "2026-12-14T04:19:25.970Z",
+   "checkedAt": "2026-12-26T13:44:32.090Z",
    "lastSuccessAt": "2026-12-14T03:49:10.189Z",
    "outcome": "network",
    "status": null,
@@ -134,54 +134,84 @@
   },
   "sem-tzgg": {
    "name": "信息管理学院·通知公告",
-   "checkedAt": "2026-12-14T04:19:25.256Z",
-   "lastSuccessAt": "2026-12-14T04:19:25.256Z",
+   "checkedAt": "2026-12-26T13:44:31.228Z",
+   "lastSuccessAt": "2026-12-26T13:44:31.228Z",
    "outcome": "ok",
    "status": 200,
    "items": 44
   },
   "env-tzgg": {
    "name": "资源与环境科学学院·通知公告",
-   "checkedAt": "2026-12-14T04:19:25.256Z",
+   "checkedAt": "2026-12-26T13:44:31.228Z",
    "lastSuccessAt": "2026-12-14T04:19:25.256Z",
-   "outcome": "ok",
-   "status": 200,
-   "items": 15
+   "outcome": "network",
+   "status": null,
+   "items": 0
   },
   "life-tzgg": {
    "name": "生命科学学院·通知公告",
-   "checkedAt": "2026-12-14T04:19:25.256Z",
-   "lastSuccessAt": "2026-12-14T04:19:25.256Z",
+   "checkedAt": "2026-12-26T13:44:31.228Z",
+   "lastSuccessAt": "2026-12-26T13:44:31.228Z",
    "outcome": "ok",
    "status": 200,
    "items": 25
   },
   "sem2-tzgg": {
    "name": "公共管理学院·通知公告",
-   "checkedAt": "2026-12-14T04:19:25.256Z",
+   "checkedAt": "2026-12-26T13:44:31.228Z",
    "lastSuccessAt": "2026-12-14T04:19:25.256Z",
-   "outcome": "ok",
-   "status": 200,
-   "items": 24
+   "outcome": "network",
+   "status": null,
+   "items": 0
   },
   "marxism-tzgg": {
    "name": "马克思主义学院·通知公告",
-   "checkedAt": "2026-12-14T04:19:25.256Z",
+   "checkedAt": "2026-12-26T13:44:31.228Z",
    "lastSuccessAt": "2026-12-14T04:19:25.256Z",
-   "outcome": "ok",
-   "status": 200,
-   "items": 39
+   "outcome": "network",
+   "status": null,
+   "items": 0
   },
   "econ-tzgg": {
    "name": "经济管理学院·通知公告",
-   "checkedAt": "2026-12-14T04:19:25.256Z",
+   "checkedAt": "2026-12-26T13:44:31.228Z",
    "lastSuccessAt": "2026-12-14T04:19:25.256Z",
-   "outcome": "ok",
-   "status": 200,
-   "items": 25
+   "outcome": "network",
+   "status": null,
+   "items": 0
   }
  },
  "items": [
+  {
+   "id": "7853842dc6d79dd2",
+   "sourceId": "sem-tzgg",
+   "sourceName": "信息管理学院·通知公告",
+   "school": "njau",
+   "title": "南京农业大学信息管理学院教材选用公示（2026-2027学年第2学期）",
+   "url": "http://info.njau.edu.cn/info/1031/3967.htm",
+   "date": "2026-12-25",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-26T13:44:31.238Z",
+   "unit": "信息管理学院"
+  },
+  {
+   "id": "6daee6ed53218a84",
+   "sourceId": "life-tzgg",
+   "sourceName": "生命科学学院·通知公告",
+   "school": "njau",
+   "title": "生命科学学院2026年度基层党支部书记抓党建述职评议考核“优秀”候选名单公示",
+   "url": "http://lfc.njau.edu.cn/info/1085/3166.htm",
+   "date": "2026-12-24",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-26T13:44:31.238Z",
+   "unit": "生命科学学院"
+  },
   {
    "id": "cfc3f6b080ecd811",
    "sourceId": "aao-tzgg",

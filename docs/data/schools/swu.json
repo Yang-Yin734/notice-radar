@@ -3,28 +3,28 @@
  "name": "西南大学",
  "province": "重庆市",
  "city": "",
- "generatedAt": "2026-12-26T06:33:38.216Z",
- "total": 47,
+ "generatedAt": "2026-12-26T13:51:14.313Z",
+ "total": 54,
  "bySource": [
-  {
-   "sourceId": "cs-tzgg",
-   "sourceName": "计算机与信息科学学院·通知公告",
-   "count": 4
-  },
   {
    "sourceId": "physics-tzgg",
    "sourceName": "物理科学与技术学院·通知公告",
+   "count": 8
+  },
+  {
+   "sourceId": "chem-tzgg",
+   "sourceName": "化学化工学院·通知公告",
+   "count": 12
+  },
+  {
+   "sourceId": "cs-tzgg",
+   "sourceName": "计算机与信息科学学院·通知公告",
    "count": 6
   },
   {
    "sourceId": "ugs-tzgg",
    "sourceName": "本科生院·通知公告",
-   "count": 11
-  },
-  {
-   "sourceId": "chem-tzgg",
-   "sourceName": "化学化工学院·通知公告",
-   "count": 11
+   "count": 12
   },
   {
    "sourceId": "math-tzgg",
@@ -34,7 +34,7 @@
   {
    "sourceId": "law-tzgg",
    "sourceName": "法学院·通知公告",
-   "count": 6
+   "count": 7
   }
  ],
  "units": [
@@ -44,7 +44,7 @@
    "sources": [
     "本科生院·通知公告"
    ],
-   "count": 11
+   "count": 12
   },
   {
    "id": "化学化工学院",
@@ -52,7 +52,7 @@
    "sources": [
     "化学化工学院·通知公告"
    ],
-   "count": 11
+   "count": 12
   },
   {
    "id": "数学与统计学院",
@@ -63,20 +63,20 @@
    "count": 9
   },
   {
-   "id": "法学院",
-   "name": "法学院",
-   "sources": [
-    "法学院·通知公告"
-   ],
-   "count": 6
-  },
-  {
    "id": "物理科学与技术学院",
    "name": "物理科学与技术学院",
    "sources": [
     "物理科学与技术学院·通知公告"
    ],
-   "count": 6
+   "count": 8
+  },
+  {
+   "id": "法学院",
+   "name": "法学院",
+   "sources": [
+    "法学院·通知公告"
+   ],
+   "count": 7
   },
   {
    "id": "计算机与信息科学学院",
@@ -84,7 +84,7 @@
    "sources": [
     "计算机与信息科学学院·通知公告"
    ],
-   "count": 4
+   "count": 6
   }
  ],
  "sourceCatalog": [
@@ -128,54 +128,144 @@
  "sourceChecks": {
   "ugs-tzgg": {
    "name": "本科生院·通知公告",
-   "checkedAt": "2026-12-14T04:22:18.193Z",
-   "lastSuccessAt": "2026-12-14T04:22:18.193Z",
+   "checkedAt": "2026-12-26T13:47:50.109Z",
+   "lastSuccessAt": "2026-12-26T13:47:50.109Z",
    "outcome": "ok",
    "status": 200,
    "items": 10
   },
   "cs-tzgg": {
    "name": "计算机与信息科学学院·通知公告",
-   "checkedAt": "2026-12-14T04:22:16.914Z",
-   "lastSuccessAt": "2026-12-14T04:22:16.914Z",
+   "checkedAt": "2026-12-26T13:47:48.248Z",
+   "lastSuccessAt": "2026-12-26T13:47:48.248Z",
    "outcome": "ok",
    "status": 200,
-   "items": 4
+   "items": 3
   },
   "math-tzgg": {
    "name": "数学与统计学院·通知公告",
-   "checkedAt": "2026-12-14T04:22:16.914Z",
-   "lastSuccessAt": "2026-12-14T04:22:16.914Z",
+   "checkedAt": "2026-12-26T13:47:48.248Z",
+   "lastSuccessAt": "2026-12-26T13:47:48.248Z",
    "outcome": "ok",
    "status": 200,
    "items": 10
   },
   "physics-tzgg": {
    "name": "物理科学与技术学院·通知公告",
-   "checkedAt": "2026-12-14T04:22:16.914Z",
-   "lastSuccessAt": "2026-12-14T04:22:16.914Z",
+   "checkedAt": "2026-12-26T13:47:48.248Z",
+   "lastSuccessAt": "2026-12-26T13:47:48.248Z",
    "outcome": "ok",
    "status": 200,
    "items": 10
   },
   "chem-tzgg": {
    "name": "化学化工学院·通知公告",
-   "checkedAt": "2026-12-14T04:22:16.914Z",
-   "lastSuccessAt": "2026-12-14T04:22:16.914Z",
+   "checkedAt": "2026-12-26T13:47:48.248Z",
+   "lastSuccessAt": "2026-12-26T13:47:48.248Z",
    "outcome": "ok",
    "status": 200,
    "items": 15
   },
   "law-tzgg": {
    "name": "法学院·通知公告",
-   "checkedAt": "2026-12-14T04:22:16.914Z",
-   "lastSuccessAt": "2026-12-14T04:22:16.914Z",
+   "checkedAt": "2026-12-26T13:47:48.248Z",
+   "lastSuccessAt": "2026-12-26T13:47:48.248Z",
    "outcome": "ok",
    "status": 200,
    "items": 20
   }
  },
  "items": [
+  {
+   "id": "68de6af0f89c29fd",
+   "sourceId": "physics-tzgg",
+   "sourceName": "物理科学与技术学院·通知公告",
+   "school": "swu",
+   "title": "【公示】西南大学物理科学与技术学院2027年博士研究生招生参加综合考核考生名单公示表",
+   "url": "https://physics.swu.edu.cn/info/1059/6294.htm",
+   "date": "2026-12-26",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-26T13:47:48.259Z",
+   "unit": "物理科学与技术学院"
+  },
+  {
+   "id": "56b9d4d88027fbec",
+   "sourceId": "chem-tzgg",
+   "sourceName": "化学化工学院·通知公告",
+   "school": "swu",
+   "title": "西南大学化学化工学院2027年博士研究生招生参加综合考核考生名单公示表",
+   "url": "https://chemistry.swu.edu.cn/info/1082/3672.htm",
+   "date": "2026-12-24",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-26T13:47:48.259Z",
+   "unit": "化学化工学院"
+  },
+  {
+   "id": "769640c1fa256767",
+   "sourceId": "physics-tzgg",
+   "sourceName": "物理科学与技术学院·通知公告",
+   "school": "swu",
+   "title": "【公示】2026年秋季学期普通本科结业证换发毕业证、补授学士学位学生审核名册",
+   "url": "https://physics.swu.edu.cn/info/1059/6288.htm",
+   "date": "2026-12-22",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-26T13:47:48.259Z",
+   "unit": "物理科学与技术学院"
+  },
+  {
+   "id": "8da7a38ca5d618e6",
+   "sourceId": "cs-tzgg",
+   "sourceName": "计算机与信息科学学院·通知公告",
+   "school": "swu",
+   "title": "2026年12月普通全日制本科毕（结）业、授位学生主修专业审核名册公示",
+   "url": "https://cis.swu.edu.cn/info/1146/6155.htm",
+   "date": "2026-12-17",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-26T13:47:48.259Z",
+   "unit": "计算机与信息科学学院"
+  },
+  {
+   "id": "95b06f487df260e5",
+   "sourceId": "ugs-tzgg",
+   "sourceName": "本科生院·通知公告",
+   "school": "swu",
+   "title": "关于2026-2027学年度秋季学期本科课程考试智慧扫描阅卷系统的使用通知",
+   "url": "https://ugs.swu.edu.cn/info/1012/4704.htm",
+   "date": "2026-12-14",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-26T13:47:50.121Z",
+   "unit": "本科生院"
+  },
+  {
+   "id": "284e9716c5904e93",
+   "sourceId": "cs-tzgg",
+   "sourceName": "计算机与信息科学学院·通知公告",
+   "school": "swu",
+   "title": "西南大学拟转化科技成果信息公示",
+   "url": "https://cis.swu.edu.cn/info/1146/6150.htm",
+   "date": "2026-12-14",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-26T13:47:48.259Z",
+   "unit": "计算机与信息科学学院"
+  },
   {
    "id": "31a15d2d7f1834c1",
    "sourceId": "cs-tzgg",
@@ -885,6 +975,21 @@
    "alsoIn": [],
    "tier": "urgent",
    "firstSeenAt": "2026-12-14T03:21:21.257Z",
+   "unit": "法学院"
+  },
+  {
+   "id": "c21d78170eefd7b3",
+   "sourceId": "law-tzgg",
+   "sourceName": "法学院·通知公告",
+   "school": "swu",
+   "title": "西南大学法学院关于接收2026年优秀应届本科毕业生推荐免（初）试攻读研究生的预报名通知",
+   "url": "https://law.swu.edu.cn/info/1004/7618.htm",
+   "date": "2025-09-02",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-26T13:47:48.259Z",
    "unit": "法学院"
   }
  ]

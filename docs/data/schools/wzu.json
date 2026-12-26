@@ -3,15 +3,36 @@
  "name": "温州大学",
  "province": "浙江省",
  "city": "温州市",
- "generatedAt": "2026-12-26T06:33:38.216Z",
- "total": 0,
- "bySource": [],
+ "generatedAt": "2026-12-26T13:51:14.313Z",
+ "total": 9,
+ "bySource": [
+  {
+   "sourceId": "life-tzgg",
+   "sourceName": "生命与环境科学学院·通知公告",
+   "count": 5
+  },
+  {
+   "sourceId": "ee-tzgg",
+   "sourceName": "电气与电子工程学院·通知公告",
+   "count": 4
+  }
+ ],
  "units": [
+  {
+   "id": "生命与环境科学学院",
+   "name": "生命与环境科学学院",
+   "sources": [
+    "生命与环境科学学院·通知公告"
+   ],
+   "count": 5
+  },
   {
    "id": "电气与电子工程学院",
    "name": "电气与电子工程学院",
-   "sources": [],
-   "count": 0
+   "sources": [
+    "电气与电子工程学院·通知公告"
+   ],
+   "count": 4
   },
   {
    "id": "化学与材料工程学院",
@@ -22,12 +43,6 @@
   {
    "id": "教务处",
    "name": "教务处",
-   "sources": [],
-   "count": 0
-  },
-  {
-   "id": "生命与环境科学学院",
-   "name": "生命与环境科学学院",
    "sources": [],
    "count": 0
   }
@@ -61,12 +76,172 @@
  "sourceChecks": {
   "jwc-tzgg": {
    "name": "教务处·教师/学生公告",
-   "checkedAt": "2026-12-14T04:23:59.684Z",
+   "checkedAt": "2026-12-26T13:50:16.298Z",
    "lastSuccessAt": "2026-12-14T04:23:59.684Z",
+   "outcome": "network",
+   "status": null,
+   "items": 0
+  },
+  "chem-tzgg": {
+   "name": "化学与材料工程学院·通知公告",
+   "checkedAt": "2026-12-26T13:50:12.794Z",
+   "lastSuccessAt": null,
+   "outcome": "network",
+   "status": null,
+   "items": 0
+  },
+  "life-tzgg": {
+   "name": "生命与环境科学学院·通知公告",
+   "checkedAt": "2026-12-26T13:50:12.794Z",
+   "lastSuccessAt": "2026-12-26T13:50:12.794Z",
    "outcome": "ok",
    "status": 200,
-   "items": 18
+   "items": 22
+  },
+  "ee-tzgg": {
+   "name": "电气与电子工程学院·通知公告",
+   "checkedAt": "2026-12-26T13:50:12.794Z",
+   "lastSuccessAt": "2026-12-26T13:50:12.794Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 35
   }
  },
- "items": []
+ "items": [
+  {
+   "id": "9fc9b0fdd853e502",
+   "sourceId": "life-tzgg",
+   "sourceName": "生命与环境科学学院·通知公告",
+   "school": "wzu",
+   "title": "关于举办温州大学生命与环境科学学院2026年全日制教育硕士专业学位研究生学科教学（生物）专业教学技能大赛的通知",
+   "url": "https://shxy.wzu.edu.cn/info/1040/159461.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-26T13:50:12.804Z",
+   "unit": "生命与环境科学学院"
+  },
+  {
+   "id": "2dfc043ba2bb265b",
+   "sourceId": "life-tzgg",
+   "sourceName": "生命与环境科学学院·通知公告",
+   "school": "wzu",
+   "title": "2026年温州大学生命与环境科学学院专业学位研究生企（行）业导师选聘通知",
+   "url": "https://shxy.wzu.edu.cn/info/1040/159441.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-26T13:50:12.804Z",
+   "unit": "生命与环境科学学院"
+  },
+  {
+   "id": "3eeaab49fbbcb37e",
+   "sourceId": "life-tzgg",
+   "sourceName": "生命与环境科学学院·通知公告",
+   "school": "wzu",
+   "title": "关于开展2026年温州大学研究生优秀学位论文/实践成果推选工作的通知",
+   "url": "https://shxy.wzu.edu.cn/info/1040/158641.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-26T13:50:12.804Z",
+   "unit": "生命与环境科学学院"
+  },
+  {
+   "id": "189d7d24239254eb",
+   "sourceId": "life-tzgg",
+   "sourceName": "生命与环境科学学院·通知公告",
+   "school": "wzu",
+   "title": "关于开展2025年浙江省专业学位研究生优秀创新成果评选的通知",
+   "url": "https://shxy.wzu.edu.cn/info/1040/157851.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-26T13:50:12.804Z",
+   "unit": "生命与环境科学学院"
+  },
+  {
+   "id": "a0809a3290855157",
+   "sourceId": "life-tzgg",
+   "sourceName": "生命与环境科学学院·通知公告",
+   "school": "wzu",
+   "title": "关于开展2026年浙江省专业学位研究生优秀教学案例认定工作的通知",
+   "url": "https://shxy.wzu.edu.cn/info/1040/157821.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-26T13:50:12.804Z",
+   "unit": "生命与环境科学学院"
+  },
+  {
+   "id": "cd8669cce2364f0d",
+   "sourceId": "ee-tzgg",
+   "sourceName": "电气与电子工程学院·通知公告",
+   "school": "wzu",
+   "title": "（转）关于做好温州大学2026届毕业生党员毕业前集中教育及组织关系转接工作的通知",
+   "url": "https://eee.wzu.edu.cn/info/1041/32450.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-26T13:50:12.804Z",
+   "unit": "电气与电子工程学院"
+  },
+  {
+   "id": "5b6966e4fe15e3fd",
+   "sourceId": "ee-tzgg",
+   "sourceName": "电气与电子工程学院·通知公告",
+   "school": "wzu",
+   "title": "【公示】关于确立陈亚威等34名同学和1位教工为发展对象的公示",
+   "url": "https://eee.wzu.edu.cn/info/1041/8562.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-26T13:50:12.804Z",
+   "unit": "电气与电子工程学院"
+  },
+  {
+   "id": "554e9daaa84b7bdb",
+   "sourceId": "ee-tzgg",
+   "sourceName": "电气与电子工程学院·通知公告",
+   "school": "wzu",
+   "title": "【公示】关于拟确立潘海鸥教师为发展对象的公示",
+   "url": "https://eee.wzu.edu.cn/info/1041/7654.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-26T13:50:12.804Z",
+   "unit": "电气与电子工程学院"
+  },
+  {
+   "id": "49419aa41c66030c",
+   "sourceId": "ee-tzgg",
+   "sourceName": "电气与电子工程学院·通知公告",
+   "school": "wzu",
+   "title": "【公示】关于确立董顺昌等23名同学为发展对象的公示",
+   "url": "https://eee.wzu.edu.cn/info/1041/7652.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-26T13:50:12.804Z",
+   "unit": "电气与电子工程学院"
+  }
+ ]
 }
