@@ -2,6 +2,14 @@
 
 本项目遵循 [语义化版本](https://semver.org/lang/zh-CN/)。
 
+## v0.20.1 — F-Droid / IzzyOnDroid 商店分发就绪
+
+- **双变体隔离（`direct` / `fdroid`）**：`android/app/build.gradle` 新增共享 `applicationId` 的两个 flavor。`direct` 保留国内镜像与自更新；`fdroid` 变体通过 `BuildConfig.ENABLE_SELF_UPDATE = false` 与独立 Manifest 移除 `REQUEST_INSTALL_PACKAGES`、`FOREGROUND_SERVICE`、`FOREGROUND_SERVICE_DATA_SYNC`、`UpdateDownloadService` 及明文 HTTP 例外。
+- **确定性 `versionCode`**：`tools/android-version.mjs` 按 `major * 100000 + minor * 1000 + patch` 推导 `versionCode`（`0.20.1 → 20001`），不再依赖 CI `github.run_number`。
+- **关闭加密依赖块**：启用 `dependenciesInfo { includeInApk = false; includeInBundle = false }`，满足 F-Droid / IzzyOnDroid 扫描要求。
+- **元数据与构建配方**：新增 `fastlane/metadata/android/{zh-CN,en-US}/` 标准商店元数据、`deploy/fdroid/io.github.yangyin734.noticeradar.yml` 配方及 `docs/store-submission.md` 提交指南；`android.yml` 同步改为双变体单测与打包校验。
+- **自动化回归测试**：新增 `tests/android-distribution.test.ts` 校验版本号、Manifest 权限裁剪、Fastlane 字段长度与 F-Droid 配方同步性。
+
 ## v0.20.0 — 线上链路止血、选校瘦身、全学期日历订阅、办事摘要卡与班群播报
 
 - **线上链路止血与运维自检**：`poll.yml` 调度由每 10 分钟放宽到每 30 分钟，并引入 `POLL_OTHER_BUDGET_SEC`（默认 720s）与按小时轮转起点，避免全量轮询长期超限被 cancel；扩容 `deploy/cos-sync.py` 镜像上限（4 MiB / 2500 文件）并补齐 `calendar.ics`、`calendars/*` 与 `active-index.json` 同步；新增 `deploy/node-health-check.sh` 节点失败单元自检与可选 Webhook 告警脚本（见 `deploy/README.md`）。

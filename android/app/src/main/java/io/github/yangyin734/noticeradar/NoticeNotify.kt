@@ -95,6 +95,7 @@ object NoticeNotify {
     }
 
     internal suspend fun checkAppUpdate(ctx: Context, store: Store) {
+        if (!BuildConfig.ENABLE_SELF_UPDATE) return
         if (!canPost(ctx, UPDATE_CHANNEL_ID)) return
         val version = withContext(Dispatchers.IO) { store.remoteVersion() } ?: return
         if (compareVersions(version, store.appVersion()) <= 0) return

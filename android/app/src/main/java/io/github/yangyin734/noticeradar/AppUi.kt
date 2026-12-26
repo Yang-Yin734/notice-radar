@@ -124,7 +124,7 @@ fun NoticeRadarApp(store: Store, updateRequests: Int = 0) {
     var versionChecked by remember { mutableStateOf(false) }
 
     LaunchedEffect(updateRequests) {
-        if (updateRequests > 0) {
+        if (BuildConfig.ENABLE_SELF_UPDATE && updateRequests > 0) {
             tab = 0
             val remote = withContext(Dispatchers.IO) { store.remoteVersion() }
             versionChecked = true
@@ -161,14 +161,16 @@ fun NoticeRadarApp(store: Store, updateRequests: Int = 0) {
         if (store.schoolId.isNotEmpty() && store.schoolFile.isNotEmpty()) {
             (store.cachedSchool(store.schoolFile) ?: store.bundledSchool(store.schoolFile))?.let { snapshot = it }
         }
-        launch(Dispatchers.IO) {
-            val remote = store.remoteVersion()
-            withContext(Dispatchers.Main) {
-                versionChecked = true
-                if (remote != null) {
-                    latestRemoteVersion = remote
-                    if (compareVersions(remote, store.appVersion()) > 0) {
-                        updateVersion = remote
+        if (BuildConfig.ENABLE_SELF_UPDATE) {
+            launch(Dispatchers.IO) {
+                val remote = store.remoteVersion()
+                withContext(Dispatchers.Main) {
+                    versionChecked = true
+                    if (remote != null) {
+                        latestRemoteVersion = remote
+                        if (compareVersions(remote, store.appVersion()) > 0) {
+                            updateVersion = remote
+                        }
                     }
                 }
             }
@@ -346,14 +348,16 @@ fun NoticeRadarApp(store: Store, updateRequests: Int = 0) {
 
                     when (tab) {
                         0, 1 -> {
-                            updateVersion?.let { version ->
-                                UpdateBanner(
-                                    version = version,
-                                    apkUrl = store.apkUrl(),
-                                    onDismiss = {
-                                        updateVersion = null
-                                    },
-                                )
+                            if (BuildConfig.ENABLE_SELF_UPDATE) {
+                                updateVersion?.let { version ->
+                                    UpdateBanner(
+                                        version = version,
+                                        apkUrl = store.apkUrl(),
+                                        onDismiss = {
+                                            updateVersion = null
+                                        },
+                                    )
+                                }
                             }
                             NoticeList(
                                 snapshot = snapshot,
@@ -1749,44 +1753,53 @@ private fun SettingsScreen(
             }
         }
 
-        // 应用更新
+        // 应用更新（fdroid 变体交由应用商店负责分发与更新）
         item {
-            SettingsSection("应用更新") {
-                val appVer = store.appVersion()
-                val remote = remoteVersion
-                val newVersion = remote?.takeIf { compareVersions(it, appVer) > 0 }
-                Row(verticalAlignment = Alignment.CenterVertically) {
-                    Column(Modifier.weight(1f)) {
-                        Text("当前版本 v$appVer", style = Type.body, color = AppColors.ink)
-                        val statusText = when {
-                            busy -> "正在检查更新…"
-                            newVersion != null -> "发现新版本 v$newVersion"
-                            remote != null -> "当前已是最新版本"
-                            manualFailed -> "连不上版本服务器"
-                            else -> ""
+            if (BuildConfig.ENABLE_SELF_UPDATE) {
+                SettingsSection("应用更新") {
+                    val appVer = store.appVersion()
+                    val remote = remoteVersion
+                    val newVersion = remote?.takeIf { compareVersions(it, appVer) > 0 }
+                    Row(verticalAlignment = Alignment.CenterVertically) {
+                        Column(Modifier.weight(1f)) {
+                            Text("当前版本 v$appVer", style = Type.body, color = AppColors.ink)
+                            val statusText = when {
+                                busy -> "正在检查更新…"
+                                newVersion != null -> "发现新版本 v$newVersion"
+                                remote != null -> "当前已是最新版本"
+                                manualFailed -> "连不上版本服务器"
+                                else -> ""
+                            }
+                            if (statusText.isNotEmpty()) {
+                                Text(
+                                    statusText,
+                                    style = Type.micro,
+                                    color = if (newVersion != null) AppColors.accent else AppColors.muted,
+                                )
+                            }
                         }
-                        if (statusText.isNotEmpty()) {
-                            Text(
-                                statusText,
-                                style = Type.micro,
-                                color = if (newVersion != null) AppColors.accent else AppColors.muted,
-                            )
+                        ActionButton("检查更新", enabled = !busy) {
+                            scope.launch {
+                                busy = true
+                                manualFailed = false
+                                val next = withContext(Dispatchers.IO) { store.remoteVersion() }
+                                busy = false
+                                if (next != null) remoteVersion = next else manualFailed = true
+                                onVersionChecked(next)
+                            }
                         }
                     }
-                    ActionButton("检查更新", enabled = !busy) {
-                        scope.launch {
-                            busy = true
-                            manualFailed = false
-                            val next = withContext(Dispatchers.IO) { store.remoteVersion() }
-                            busy = false
-                            if (next != null) remoteVersion = next else manualFailed = true
-                            onVersionChecked(next)
-                        }
+                    if (newVersion != null) {
+                        Spacer(Modifier.height(Space.m))
+                        InAppUpdateRow(version = newVersion, apkUrl = store.apkUrl())
                     }
                 }
-                if (newVersion != null) {
-                    Spacer(Modifier.height(Space.m))
-                    InAppUpdateRow(version = newVersion, apkUrl = store.apkUrl())
+            } else {
+                SettingsSection("版本信息") {
+                    val appVer = store.appVersion()
+                    Text("当前版本 v$appVer", style = Type.body, color = AppColors.ink)
+                    Spacer(Modifier.height(4.dp))
+                    Text("由应用商店（F-Droid）负责版本更新", style = Type.micro, color = AppColors.muted)
                 }
             }
         }

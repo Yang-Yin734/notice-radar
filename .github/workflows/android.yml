@@ -63,8 +63,8 @@ jobs:
           keytool -list -keystore android-signing/notice-radar.p12 -storetype PKCS12 \
             -storepass "${{ secrets.ANDROID_KEYSTORE_PASSWORD }}" | tail -2
 
-      - name: 写入版本号（versionCode 递增才允许覆盖安装）
-        run: node tools/android-version.mjs --version-code="${{ github.run_number }}"
+      - name: 写入版本号（按 package.json 确定性生成 versionCode）
+        run: node tools/android-version.mjs
 
       - name: 接受许可证 + 装构建所需组件
         run: |
@@ -81,8 +81,8 @@ jobs:
         run: |
           chmod +x gradlew
           set +e
-          # test：跑 JVM 单元测试（版本比较等纯逻辑）；assembleRelease：出包
-          ./gradlew test assembleRelease --no-daemon --stacktrace 2>&1 | tee /tmp/gradle.log
+          # 同时验证 direct 与 fdroid 双变体的单测与发布包
+          ./gradlew testDirectReleaseUnitTest testFdroidReleaseUnitTest assembleDirectRelease assembleFdroidRelease --no-daemon --stacktrace 2>&1 | tee /tmp/gradle.log
           status=${PIPESTATUS[0]}
           set -e
           if [ "$status" -ne 0 ]; then
@@ -100,8 +100,16 @@ jobs:
           exec > >(tee /tmp/verify.log) 2>&1
           BT=$(ls -d "$ANDROID_HOME/build-tools"/* | sort -V | tail -1)
           echo "build-tools：$BT"
-          UNSIGNED=$(find android/app/build/outputs/apk/release -name '*unsigned*.apk' | head -1)
-          [ -n "$UNSIGNED" ] || { echo "::error::没找到未签名 APK"; ls -R android/app/build/outputs || true; exit 1; }
+          UNSIGNED=$(find android/app/build/outputs/apk/direct/release -name '*unsigned*.apk' | head -1)
+          [ -n "$UNSIGNED" ] || { echo "::error::没找到 direct 未签名 APK"; ls -R android/app/build/outputs || true; exit 1; }
+          FDROID_UNSIGNED=$(find android/app/build/outputs/apk/fdroid/release -name '*unsigned*.apk' | head -1)
+          [ -n "$FDROID_UNSIGNED" ] || { echo "::error::没找到 fdroid 未签名 APK"; ls -R android/app/build/outputs || true; exit 1; }
+          echo "--- 校验 fdroid 变体不含自更新安装权限 ---"
+          if "$BT/aapt2" dump permissions "$FDROID_UNSIGNED" | grep -q 'REQUEST_INSTALL_PACKAGES'; then
+            echo "::error::fdroid 变体仍包含 REQUEST_INSTALL_PACKAGES 权限"
+            exit 1
+          fi
+          echo "✓ fdroid 变体已移除 REQUEST_INSTALL_PACKAGES"
           ls -lh "$UNSIGNED"
           "$BT/zipalign" -p -f 4 "$UNSIGNED" aligned.apk
           "$BT/apksigner" sign --ks android-signing/notice-radar.p12 --ks-key-alias "$KS_ALIAS" \

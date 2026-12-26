@@ -1,0 +1,28 @@
+Categories:
+  - Reading
+  - Internet
+License: MIT
+AuthorName: Yang-Yin734
+WebSite: https://yang-yin734.github.io/notice-radar-site/
+SourceCode: https://github.com/Yang-Yin734/notice-radar
+IssueTracker: https://github.com/Yang-Yin734/notice-radar/issues
+Changelog: https://github.com/Yang-Yin734/notice-radar/blob/main/CHANGELOG.md
+
+AutoName: Notice Radar
+
+RepoType: git
+Repo: https://github.com/Yang-Yin734/notice-radar.git
+
+Builds:
+  - versionName: 0.20.1
+    versionCode: 20001
+    commit: v0.20.1
+    subdir: android/app
+    gradle:
+      - fdroid
+    prebuild: cd ../.. && node tools/prepare-android-assets.mjs
+
+AutoUpdateMode: Version
+UpdateCheckMode: Tags
+CurrentVersion: 0.20.1
+CurrentVersionCode: 20001

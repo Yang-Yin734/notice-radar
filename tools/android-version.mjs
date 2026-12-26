@@ -15,12 +15,37 @@ const valueOf = (name, fallback) => {
 const dir = path.resolve(valueOf('dir', 'android'));
 const gradleFile = path.join(dir, 'app', 'build.gradle');
 
+/**
+ * 把语义化版本号（X.Y.Z）确定性映射为单调递增的 Android versionCode。
+ *
+ * 公式：major * 100000 + minor * 1000 + patch（例：0.20.0 -> 20000），
+ * 严格大于历史 CI run_number，避免 F-Droid / 本地构建依赖 CI 环境变量。
+ */
+export function semverToVersionCode(version) {
+  const m = /^(\d+)\.(\d+)\.(\d+)$/.exec(String(version).trim());
+  if (!m) {
+    throw new Error(`版本号格式非法（需为 X.Y.Z）：${version}`);
+  }
+  const major = Number(m[1]);
+  const minor = Number(m[2]);
+  const patch = Number(m[3]);
+  if (minor >= 100 || patch >= 1000) {
+    throw new Error(`版本号分段超出 versionCode 编码范围：${version}`);
+  }
+  return major * 100000 + minor * 1000 + patch;
+}
+
 const pkg = JSON.parse(fs.readFileSync('package.json', 'utf8'));
 const version = valueOf('version', pkg.version);
-const versionCode = Number(valueOf('version-code', process.env.RUN_NUMBER ?? '1'));
+const explicitCode = valueOf('version-code', process.env.RUN_NUMBER ?? '');
+const versionCode = explicitCode ? Number(explicitCode) : semverToVersionCode(version);
+if (!Number.isInteger(versionCode) || versionCode <= 0) {
+  console.error(`versionCode 非法：${explicitCode || version}`);
+  process.exit(1);
+}
 
 let gradle = fs.readFileSync(gradleFile, 'utf8');
-gradle = gradle.replace(/versionCode\s+\d+/, `versionCode ${Number.isFinite(versionCode) && versionCode > 0 ? versionCode : 1}`);
+gradle = gradle.replace(/versionCode\s+\d+/, `versionCode ${versionCode}`);
 gradle = gradle.replace(/versionName\s+"[^"]*"/, `versionName "${version}"`);
 fs.writeFileSync(gradleFile, gradle, 'utf8');
 
