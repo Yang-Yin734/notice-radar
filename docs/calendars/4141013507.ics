@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//notice-radar//Campus DDL Calendar//ZH
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:郑州工商学院 · DDL 日历
+X-WR-CALDESC:郑州工商学院公开通知截止日期订阅日历（RFC 5545）
+X-WR-TIMEZONE:Asia/Shanghai
+BEGIN:VEVENT
+UID:b20690e72af719de@notice-radar
+DTSTART;VALUE=DATE:20261120
+DTEND;VALUE=DATE:20261121
+SUMMARY:【截止】关于2027年英语专业四、八级统测报名的通知
+DESCRIPTION:来源：教务·通知公告\n原文：http://jwc.ztbu.edu.cn/2026_11/17_14/content-77320.html
+URL:http://jwc.ztbu.edu.cn/2026_11/17_14/content-77320.html
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:明天截止：关于2027年英语专业四、八级统测报名的通知
+END:VALARM
+END:VEVENT
+END:VCALENDAR

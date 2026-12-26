@@ -1,0 +1,35 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//notice-radar//Campus DDL Calendar//ZH
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:南昌理工学院 · DDL 日历
+X-WR-CALDESC:南昌理工学院公开通知截止日期订阅日历（RFC 5545）
+X-WR-TIMEZONE:Asia/Shanghai
+BEGIN:VEVENT
+UID:371789ddc5e81843@notice-radar
+DTSTART;VALUE=DATE:20260620
+DTEND;VALUE=DATE:20260621
+SUMMARY:【截止】关于做好南昌理工学院2026年上半年高等学历继续教育（自学考试）本科毕业生申请学士学位工作的通知
+DESCRIPTION:来源：教务·通知公告\n原文：https://jwc.nut.edu.cn/index.php/cms/item-view-id-1418.shtml
+URL:https://jwc.nut.edu.cn/index.php/cms/item-view-id-1418.shtml
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:明天截止：关于做好南昌理工学院2026年上半年高等学历继续教育（自学考试）本科毕业生申请学士学位工作的通知
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:8c9b33909acce3b7@notice-radar
+DTSTART;VALUE=DATE:20261125
+DTEND;VALUE=DATE:20261126
+SUMMARY:【截止】南昌理工学院2026年高等学历继续教育本科学生学士学位外语水平考试报名工作通知
+DESCRIPTION:来源：教务·通知公告\n原文：https://jwc.nut.edu.cn/index.php/cms/item-view-id-1432.shtml
+URL:https://jwc.nut.edu.cn/index.php/cms/item-view-id-1432.shtml
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:明天截止：南昌理工学院2026年高等学历继续教育本科学生学士学位外语水平考试报名工作通知
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,35 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//notice-radar//Campus DDL Calendar//ZH
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:杭州电子科技大学 · DDL 日历
+X-WR-CALDESC:杭州电子科技大学公开通知截止日期订阅日历（RFC 5545）
+X-WR-TIMEZONE:Asia/Shanghai
+BEGIN:VEVENT
+UID:4e67e7c71cda15e3@notice-radar
+DTSTART;VALUE=DATE:20261111
+DTEND;VALUE=DATE:20261112
+SUMMARY:【截止】2026-2027-1学期学生《国家学生体质健康测试标准》 测试网上选课的通知
+DESCRIPTION:来源：教务处·通知公告\n原文：https://jwc.hdu.edu.cn/2026/1030/c13022a302496/page.htm
+URL:https://jwc.hdu.edu.cn/2026/1030/c13022a302496/page.htm
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:明天截止：2026-2027-1学期学生《国家学生体质健康测试标准》 测试网上选课的通知
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:c326ef61b45d95d1@notice-radar
+DTSTART;VALUE=DATE:20261209
+DTEND;VALUE=DATE:20261210
+SUMMARY:【截止】2026年浙江省大学生物理（理论）创新竞赛报名及缴费通知
+DESCRIPTION:来源：教务处·通知公告\n原文：https://jwc.hdu.edu.cn/2026/1119/c13022a303037/page.htm
+URL:https://jwc.hdu.edu.cn/2026/1119/c13022a303037/page.htm
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:明天截止：2026年浙江省大学生物理（理论）创新竞赛报名及缴费通知
+END:VALARM
+END:VEVENT
+END:VCALENDAR

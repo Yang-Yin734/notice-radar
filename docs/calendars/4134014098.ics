@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//notice-radar//Campus DDL Calendar//ZH
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:合肥师范学院 · DDL 日历
+X-WR-CALDESC:合肥师范学院公开通知截止日期订阅日历（RFC 5545）
+X-WR-TIMEZONE:Asia/Shanghai
+BEGIN:VEVENT
+UID:8f74f6973f5ffb16@notice-radar
+DTSTART;VALUE=DATE:20251210
+DTEND;VALUE=DATE:20251211
+SUMMARY:【截止】关于做好2025年下半年全日制本科生毕业资格和学士学位授予资格审核工作通知
+DESCRIPTION:来源：教务·通知公告\n原文：https://jwc.hfnu.edu.cn/info/2171/61380.htm
+URL:https://jwc.hfnu.edu.cn/info/2171/61380.htm
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:明天截止：关于做好2025年下半年全日制本科生毕业资格和学士学位授予资格审核工作通知
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//notice-radar//Campus DDL Calendar//ZH
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:西安科技大学 · DDL 日历
+X-WR-CALDESC:西安科技大学公开通知截止日期订阅日历（RFC 5545）
+X-WR-TIMEZONE:Asia/Shanghai
+BEGIN:VEVENT
+UID:1f67da18efba3e7e@notice-radar
+DTSTART;VALUE=DATE:20251203
+DTEND;VALUE=DATE:20251204
+SUMMARY:【截止】关于对高校产教融合专业群立项评审结果的公示
+DESCRIPTION:来源：教务处·通知公告\n原文：https://jwc.xust.edu.cn/info/1010/6131.htm
+URL:https://jwc.xust.edu.cn/info/1010/6131.htm
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:明天截止：关于对高校产教融合专业群立项评审结果的公示
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -3,23 +3,51 @@
  "name": "广州南方学院",
  "province": "广东省",
  "city": "广州市",
- "generatedAt": "2026-12-14T03:55:04.691Z",
- "total": 4,
- "bySource": [
-  {
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务·通知公告",
-   "count": 4
-  }
- ],
+ "generatedAt": "2026-12-26T06:16:14.652Z",
+ "total": 0,
+ "bySource": [],
  "units": [
+  {
+   "id": "公共管理学院",
+   "name": "公共管理学院",
+   "sources": [],
+   "count": 0
+  },
+  {
+   "id": "护理与健康学院",
+   "name": "护理与健康学院",
+   "sources": [],
+   "count": 0
+  },
   {
    "id": "教务",
    "name": "教务",
-   "sources": [
-    "教务·通知公告"
-   ],
-   "count": 4
+   "sources": [],
+   "count": 0
+  },
+  {
+   "id": "马克思主义学院",
+   "name": "马克思主义学院",
+   "sources": [],
+   "count": 0
+  },
+  {
+   "id": "商学院",
+   "name": "商学院",
+   "sources": [],
+   "count": 0
+  },
+  {
+   "id": "设计学院",
+   "name": "设计学院",
+   "sources": [],
+   "count": 0
+  },
+  {
+   "id": "数学与统计学院",
+   "name": "数学与统计学院",
+   "sources": [],
+   "count": 0
   }
  ],
  "sourceCatalog": [
@@ -28,78 +56,53 @@
    "name": "教务·通知公告",
    "url": "https://jw.nfu.edu.cn/jwgs.htm",
    "unit": "教务"
+  },
+  {
+   "id": "marxism-tzgg",
+   "name": "马克思主义学院·通知公告",
+   "url": "https://zhsyx.nfu.edu.cn/index/tzgg.htm",
+   "unit": "马克思主义学院"
+  },
+  {
+   "id": "sem-tzgg",
+   "name": "公共管理学院·通知公告",
+   "url": "https://gggl.nfu.edu.cn/jwjx/tztg.htm",
+   "unit": "公共管理学院"
+  },
+  {
+   "id": "sxy-tzgg",
+   "name": "商学院·通知公告",
+   "url": "https://sxy.nfu.edu.cn/index/tzgg.htm",
+   "unit": "商学院"
+  },
+  {
+   "id": "art-tzgg",
+   "name": "设计学院·通知公告",
+   "url": "https://art.nfu.edu.cn/index/tzgg.htm",
+   "unit": "设计学院"
+  },
+  {
+   "id": "math-tzgg",
+   "name": "数学与统计学院·通知公告",
+   "url": "https://sms.nfu.edu.cn/tzgg/jwtz.htm",
+   "unit": "数学与统计学院"
+  },
+  {
+   "id": "nursing-tzgg",
+   "name": "护理与健康学院·通知公告",
+   "url": "https://hlx.nfu.edu.cn/index/tzgg.htm",
+   "unit": "护理与健康学院"
   }
  ],
  "sourceChecks": {
   "jwc-tzgg": {
    "name": "教务·通知公告",
-   "checkedAt": "2026-12-14T03:39:16.646Z",
-   "lastSuccessAt": "2026-12-14T03:39:16.646Z",
+   "checkedAt": "2026-12-14T04:08:57.204Z",
+   "lastSuccessAt": "2026-12-14T04:08:57.204Z",
    "outcome": "ok",
    "status": 200,
    "items": 15
   }
  },
- "items": [
-  {
-   "id": "0e81db5713557c3e",
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务·通知公告",
-   "school": "4144012619",
-   "title": "教务处关于2026-2027学年第一学期学生转专业申请结果的公示",
-   "url": "https://jw.nfu.edu.cn/info/1201/31113.htm",
-   "date": null,
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-14T00:25:05.270Z",
-   "unit": "教务"
-  },
-  {
-   "id": "4126104ab45c57d9",
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务·通知公告",
-   "school": "4144012619",
-   "title": "教务处关于授予2025-2026学年第二学期（8月）毕业生学士学位情况的公示",
-   "url": "https://jw.nfu.edu.cn/info/1201/29912.htm",
-   "date": null,
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-14T00:25:05.270Z",
-   "unit": "教务"
-  },
-  {
-   "id": "63eb6d0c9c8afdf8",
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务·通知公告",
-   "school": "4144012619",
-   "title": "教务处关于授予2025-2026学年第二学期（7月）毕业生学士学位情况的公示",
-   "url": "https://jw.nfu.edu.cn/info/1201/29882.htm",
-   "date": null,
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-14T00:25:05.270Z",
-   "unit": "教务"
-  },
-  {
-   "id": "8932f6da1dce931d",
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务·通知公告",
-   "school": "4144012619",
-   "title": "教务处关于授予袁颖聪学士学位情况的公示",
-   "url": "https://jw.nfu.edu.cn/info/1201/29662.htm",
-   "date": null,
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-14T00:25:05.270Z",
-   "unit": "教务"
-  }
- ]
+ "items": []
 }

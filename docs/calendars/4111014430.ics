@@ -1,0 +1,35 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//notice-radar//Campus DDL Calendar//ZH
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:中国科学院大学 · DDL 日历
+X-WR-CALDESC:中国科学院大学公开通知截止日期订阅日历（RFC 5545）
+X-WR-TIMEZONE:Asia/Shanghai
+BEGIN:VEVENT
+UID:1e0e521452c3bbdd@notice-radar
+DTSTART;VALUE=DATE:20260518
+DTEND;VALUE=DATE:20260519
+SUMMARY:【截止】关于2026年毕业典礼暨学位授予仪式报名工作的通知
+DESCRIPTION:来源：教务·通知公告\n原文：https://www.ucas.ac.cn/tz/5889942c1e9049dba834b7cbf0878c8e.htm
+URL:https://www.ucas.ac.cn/tz/5889942c1e9049dba834b7cbf0878c8e.htm
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:明天截止：关于2026年毕业典礼暨学位授予仪式报名工作的通知
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:c2c0165ef3570021@notice-radar
+DTSTART;VALUE=DATE:20261012
+DTEND;VALUE=DATE:20261013
+SUMMARY:【截止】关于罗马萨皮恩扎大学（Sapienza）学生交换项目（2026-2027 春季学期）报名工作的通知
+DESCRIPTION:来源：教务·通知公告\n原文：https://www.ucas.ac.cn/tz/296beac21f7e4b75b36c3fad9d4183c5.htm
+URL:https://www.ucas.ac.cn/tz/296beac21f7e4b75b36c3fad9d4183c5.htm
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:明天截止：关于罗马萨皮恩扎大学（Sapienza）学生交换项目（2026-2027 春季学期）报名工作的通知
+END:VALARM
+END:VEVENT
+END:VCALENDAR

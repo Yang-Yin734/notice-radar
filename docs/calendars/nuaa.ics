@@ -1,0 +1,35 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//notice-radar//Campus DDL Calendar//ZH
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:南京航空航天大学 · DDL 日历
+X-WR-CALDESC:南京航空航天大学公开通知截止日期订阅日历（RFC 5545）
+X-WR-TIMEZONE:Asia/Shanghai
+BEGIN:VEVENT
+UID:fd32426c7cd1d47c@notice-radar
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:【截止】关于2027年春季公派出国留学人员英语培训（上外－南理工）报名通知
+DESCRIPTION:来源：材料科学与技术学院·通知公告\n原文：https://hr.nuaa.edu.cn/2026/1207/c379a419738/page.htm
+URL:https://hr.nuaa.edu.cn/2026/1207/c379a419738/page.htm
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:明天截止：关于2027年春季公派出国留学人员英语培训（上外－南理工）报名通知
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:851c4123d8055b87@notice-radar
+DTSTART;VALUE=DATE:20261214
+DTEND;VALUE=DATE:20261215
+SUMMARY:【截止】关于2026-2027学年第二学期选课的通知
+DESCRIPTION:来源：教务处·通知公告\n原文：https://aao.nuaa.edu.cn/2026/1208/c8222a419893/page.htm
+URL:https://aao.nuaa.edu.cn/2026/1208/c8222a419893/page.htm
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:明天截止：关于2026-2027学年第二学期选课的通知
+END:VALARM
+END:VEVENT
+END:VCALENDAR

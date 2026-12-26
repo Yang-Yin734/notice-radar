@@ -1,0 +1,35 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//notice-radar//Campus DDL Calendar//ZH
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:上海理工大学 · DDL 日历
+X-WR-CALDESC:上海理工大学公开通知截止日期订阅日历（RFC 5545）
+X-WR-TIMEZONE:Asia/Shanghai
+BEGIN:VEVENT
+UID:86d866290095a5a9@notice-radar
+DTSTART;VALUE=DATE:20261022
+DTEND;VALUE=DATE:20261023
+SUMMARY:【截止】关于做好2026-2027学年第二学期本科教学任务落实、排课和选课工作的通知
+DESCRIPTION:来源：教务处·教学运行管理\n原文：https://jwc.usst.edu.cn/2026/1019/c10239a372483/page.htm
+URL:https://jwc.usst.edu.cn/2026/1019/c10239a372483/page.htm
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:明天截止：关于做好2026-2027学年第二学期本科教学任务落实、排课和选课工作的通知
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:dbef92b755042d0e@notice-radar
+DTSTART;VALUE=DATE:20261117
+DTEND;VALUE=DATE:20261118
+SUMMARY:【截止】关于2027年度（2024级本科生）普通话水平测试报名的通知
+DESCRIPTION:来源：教务处·教学运行管理\n原文：https://jwc.usst.edu.cn/2026/1110/c10239a374480/page.htm
+URL:https://jwc.usst.edu.cn/2026/1110/c10239a374480/page.htm
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:明天截止：关于2027年度（2024级本科生）普通话水平测试报名的通知
+END:VALARM
+END:VEVENT
+END:VCALENDAR

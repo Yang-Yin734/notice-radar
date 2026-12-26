@@ -1,0 +1,35 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//notice-radar//Campus DDL Calendar//ZH
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:吉林大学 · DDL 日历
+X-WR-CALDESC:吉林大学公开通知截止日期订阅日历（RFC 5545）
+X-WR-TIMEZONE:Asia/Shanghai
+BEGIN:VEVENT
+UID:4e914f838fa425a5@notice-radar
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:【截止】化学学院2027年申请考核制博士研究生资格审核通过学生名单（一）公示
+DESCRIPTION:来源：化学学院·通知公告\n原文：https://chem.jlu.edu.cn/info/1008/18797.htm
+URL:https://chem.jlu.edu.cn/info/1008/18797.htm
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:明天截止：化学学院2027年申请考核制博士研究生资格审核通过学生名单（一）公示
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:6bef2d670158eb85@notice-radar
+DTSTART;VALUE=DATE:20270311
+DTEND;VALUE=DATE:20270312
+SUMMARY:【截止】关于化学学院拟申请2027年6月研究生学位答辩及博士预答辩的通知
+DESCRIPTION:来源：化学学院·通知公告\n原文：https://chem.jlu.edu.cn/info/1008/18768.htm
+URL:https://chem.jlu.edu.cn/info/1008/18768.htm
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:明天截止：关于化学学院拟申请2027年6月研究生学位答辩及博士预答辩的通知
+END:VALARM
+END:VEVENT
+END:VCALENDAR

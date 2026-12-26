@@ -31,11 +31,13 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { parse as parseYaml } from 'yaml';
 import { renderRssFeed } from '../src/core/feed.ts';
+import { renderSchoolCalendar } from '../src/core/calendar.ts';
 
 const repo = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const dataFile = path.join(repo, 'docs', 'dashboard-data.json');
 const outDir = path.join(repo, 'docs', 'data', 'schools');
 const feedsDir = path.join(repo, 'docs', 'feeds');
+const calendarsDir = path.join(repo, 'docs', 'calendars');
 const directoryFile = path.join(repo, 'config', 'schools', 'directory.tsv');
 const curatedFile = path.join(repo, 'config', 'schools', 'curated.json');
 const tagsFile = path.join(repo, 'config', 'schools', 'tags.json');
@@ -229,6 +231,7 @@ function build() {
   const checks = fs.existsSync(runsFile) ? JSON.parse(fs.readFileSync(runsFile, 'utf8')).checks ?? {} : {};
   fs.mkdirSync(outDir, { recursive: true });
   fs.mkdirSync(feedsDir, { recursive: true });
+  fs.mkdirSync(calendarsDir, { recursive: true });
 
   // ---- 已接入的学校：按 school 分组，再按学院/栏目分组 ----
   const bySchool = new Map();
@@ -278,6 +281,7 @@ function build() {
 
   const activeEntries = [];
   const written = [];
+  const calendarEntries = [];
   for (const [id, { meta, items }] of canonicalGroups) {
     const units = [];
     for (const name of new Set(sourcesFromConfig(id, meta.code).map(s => s.unit))) units.push({ id: name, name, sources: [], count: 0 });
@@ -347,6 +351,19 @@ function build() {
     );
     fs.writeFileSync(path.join(feedsDir, `${id}.xml`), rssXml, 'utf8');
 
+    const cal = renderSchoolCalendar(
+      {
+        name: `${schoolName} · DDL 日历`,
+        description: `${schoolName}公开通知截止日期订阅日历（RFC 5545）`,
+      },
+      items,
+      120,
+    );
+    if (cal.eventCount > 0) {
+      fs.writeFileSync(path.join(calendarsDir, `${id}.ics`), cal.ics, 'utf8');
+      calendarEntries.push({ id, name: schoolName, events: cal.eventCount, calendar: `calendars/${id}.ics` });
+    }
+
     // 最新一条的日期：给人看的清单里要有"这所学校还在动"的证据
     const latest = items.reduce((m, it) => (it.date && it.date > m ? it.date : m), '');
 
@@ -412,6 +429,26 @@ function build() {
   }
   const wroteIndex = previous !== cmp(full);
   if (wroteIndex) fs.writeFileSync(indexFile, `${JSON.stringify(full, null, 1)}\n`);
+
+  // 轻量已接入目录：选校首屏仅需已接入学校（体积远小于全量 3167 所），搜索未接入校时再按需拉 index.json
+  const activeIndexFile = path.join(outDir, 'active-index.json');
+  const activePayload = { ...header, schools: activeEntries.map(compactEntry) };
+  let activePrev = '';
+  try {
+    activePrev = cmp(JSON.parse(fs.readFileSync(activeIndexFile, 'utf8')));
+  } catch {
+    activePrev = '';
+  }
+  if (activePrev !== cmp(activePayload)) {
+    fs.writeFileSync(activeIndexFile, `${JSON.stringify(activePayload, null, 1)}\n`);
+  }
+
+  calendarEntries.sort((a, b) => b.events - a.events || a.name.localeCompare(b.name, 'zh'));
+  fs.writeFileSync(
+    path.join(calendarsDir, 'index.json'),
+    `${JSON.stringify({ total: calendarEntries.length, calendars: calendarEntries }, null, 2)}\n`,
+    'utf8',
+  );
 
   // ---- 给人看的接入清单（README / 网页都能引它，省得手写表格总会过期） ----
   const mdFile = path.join(repo, 'docs', 'schools.md');

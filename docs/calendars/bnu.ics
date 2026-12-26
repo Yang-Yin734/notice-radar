@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//notice-radar//Campus DDL Calendar//ZH
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:北京师范大学 · DDL 日历
+X-WR-CALDESC:北京师范大学公开通知截止日期订阅日历（RFC 5545）
+X-WR-TIMEZONE:Asia/Shanghai
+BEGIN:VEVENT
+UID:6afbb6c1d978cb94@notice-radar
+DTSTART;VALUE=DATE:20220715
+DTEND;VALUE=DATE:20220716
+SUMMARY:【截止】第四届中华传统文化民生奖学金评选申报通知
+DESCRIPTION:来源：文学院·通知公告\n原文：https://wxy.bnu.edu.cn/xstd/tzgg/b0ade02ef705463e805ec0dab1207c62.htm
+URL:https://wxy.bnu.edu.cn/xstd/tzgg/b0ade02ef705463e805ec0dab1207c62.htm
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:明天截止：第四届中华传统文化民生奖学金评选申报通知
+END:VALARM
+END:VEVENT
+END:VCALENDAR

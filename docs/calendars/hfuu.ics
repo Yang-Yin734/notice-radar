@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//notice-radar//Campus DDL Calendar//ZH
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:合肥大学 · DDL 日历
+X-WR-CALDESC:合肥大学公开通知截止日期订阅日历（RFC 5545）
+X-WR-TIMEZONE:Asia/Shanghai
+BEGIN:VEVENT
+UID:8981f5c89bd07579@notice-radar
+DTSTART;VALUE=DATE:20261216
+DTEND;VALUE=DATE:20261217
+SUMMARY:【截止】关于开展2026年底批次毕业/学位审核工作的通知
+DESCRIPTION:来源：教务·通知公告\n原文：https://www.hfuu.edu.cn/jwc/85/c5/c7705a165317/page.htm
+URL:https://www.hfuu.edu.cn/jwc/85/c5/c7705a165317/page.htm
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:明天截止：关于开展2026年底批次毕业/学位审核工作的通知
+END:VALARM
+END:VEVENT
+END:VCALENDAR

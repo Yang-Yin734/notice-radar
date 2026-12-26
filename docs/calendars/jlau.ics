@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//notice-radar//Campus DDL Calendar//ZH
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:吉林农业大学 · DDL 日历
+X-WR-CALDESC:吉林农业大学公开通知截止日期订阅日历（RFC 5545）
+X-WR-TIMEZONE:Asia/Shanghai
+BEGIN:VEVENT
+UID:fb10c0e2b28d0fd3@notice-radar
+DTSTART;VALUE=DATE:20261025
+DTEND;VALUE=DATE:20261026
+SUMMARY:【截止】关于2026-2027学年第一学期通识选修课程选课的通知
+DESCRIPTION:来源：教务处·通知公告\n原文：https://jwc.jlau.edu.cn/portal/index/article?id=5c52f0666b0b4c4db32e165eb8b7bc43&position=d5eca07682de44eb87e5080c8186a018
+URL:https://jwc.jlau.edu.cn/portal/index/article?id=5c52f0666b0b4c4db32e165eb8b7bc43&position=d5eca07682de44eb87e5080c8186a018
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:明天截止：关于2026-2027学年第一学期通识选修课程选课的通知
+END:VALARM
+END:VEVENT
+END:VCALENDAR

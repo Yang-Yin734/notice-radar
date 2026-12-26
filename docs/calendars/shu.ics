@@ -1,0 +1,35 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//notice-radar//Campus DDL Calendar//ZH
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:上海大学 · DDL 日历
+X-WR-CALDESC:上海大学公开通知截止日期订阅日历（RFC 5545）
+X-WR-TIMEZONE:Asia/Shanghai
+BEGIN:VEVENT
+UID:8e74d6d9a761e510@notice-radar
+DTSTART;VALUE=DATE:20261115
+DTEND;VALUE=DATE:20261116
+SUMMARY:【截止】关于上海大学2026年本科新生学籍资格自查确认的通知
+DESCRIPTION:来源：教务·通知公告\n原文：https://bksy.shu.edu.cn/info/1015/322584.htm
+URL:https://bksy.shu.edu.cn/info/1015/322584.htm
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:明天截止：关于上海大学2026年本科新生学籍资格自查确认的通知
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:a97da39e48be240c@notice-radar
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261209
+SUMMARY:【截止】2026-2027学年春季学期本科生选课通知
+DESCRIPTION:来源：教务·通知公告\n原文：https://bksy.shu.edu.cn/info/1015/323104.htm
+URL:https://bksy.shu.edu.cn/info/1015/323104.htm
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:明天截止：2026-2027学年春季学期本科生选课通知
+END:VALARM
+END:VEVENT
+END:VCALENDAR

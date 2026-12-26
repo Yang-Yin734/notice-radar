@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//notice-radar//Campus DDL Calendar//ZH
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:东北农业大学 · DDL 日历
+X-WR-CALDESC:东北农业大学公开通知截止日期订阅日历（RFC 5545）
+X-WR-TIMEZONE:Asia/Shanghai
+BEGIN:VEVENT
+UID:dcbfb5aa78ca45de@notice-radar
+DTSTART;VALUE=DATE:20261202
+DTEND;VALUE=DATE:20261203
+SUMMARY:【截止】关于2026-2027-2学期线上线下混合式教学课程开课申请的通知
+DESCRIPTION:来源：教务·通知公告\n原文：https://jwc.neau.edu.cn/info/1003/7417.htm
+URL:https://jwc.neau.edu.cn/info/1003/7417.htm
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:明天截止：关于2026-2027-2学期线上线下混合式教学课程开课申请的通知
+END:VALARM
+END:VEVENT
+END:VCALENDAR

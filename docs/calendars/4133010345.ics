@@ -1,0 +1,35 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//notice-radar//Campus DDL Calendar//ZH
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:浙江师范大学 · DDL 日历
+X-WR-CALDESC:浙江师范大学公开通知截止日期订阅日历（RFC 5545）
+X-WR-TIMEZONE:Asia/Shanghai
+BEGIN:VEVENT
+UID:6308060de3499cb6@notice-radar
+DTSTART;VALUE=DATE:20261115
+DTEND;VALUE=DATE:20261116
+SUMMARY:【截止】关于做好2026年下半年浙江省高校计算机等级考试报名工作的通知
+DESCRIPTION:来源：教务·通知公告\n原文：https://jwc.zjnu.edu.cn/2026/0918/c4331a581642/page.htm
+URL:https://jwc.zjnu.edu.cn/2026/0918/c4331a581642/page.htm
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:明天截止：关于做好2026年下半年浙江省高校计算机等级考试报名工作的通知
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:058d2d2e41d3f4e8@notice-radar
+DTSTART;VALUE=DATE:20261123
+DTEND;VALUE=DATE:20261124
+SUMMARY:【截止】关于落实2026－2027学年第二学期教学任务及排课、选课工作有关事项的通知
+DESCRIPTION:来源：教务·通知公告\n原文：https://jwc.zjnu.edu.cn/2026/1106/c4331a593299/page.htm
+URL:https://jwc.zjnu.edu.cn/2026/1106/c4331a593299/page.htm
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:明天截止：关于落实2026－2027学年第二学期教学任务及排课、选课工作有关事项的通知
+END:VALARM
+END:VEVENT
+END:VCALENDAR

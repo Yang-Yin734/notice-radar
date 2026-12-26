@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//notice-radar//Campus DDL Calendar//ZH
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:福州理工学院 · DDL 日历
+X-WR-CALDESC:福州理工学院公开通知截止日期订阅日历（RFC 5545）
+X-WR-TIMEZONE:Asia/Shanghai
+BEGIN:VEVENT
+UID:537df8063f52a2d3@notice-radar
+DTSTART;VALUE=DATE:20261012
+DTEND;VALUE=DATE:20261013
+SUMMARY:【截止】关于2026-2027学年第一学期网络通识教育选修课选课的通知 【2026-11-20】
+DESCRIPTION:来源：教务·通知公告\n原文：https://www.fit.edu.cn/info/1351/17881.htm
+URL:https://www.fit.edu.cn/info/1351/17881.htm
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:明天截止：关于2026-2027学年第一学期网络通识教育选修课选课的通知 【2026-11-20】
+END:VALARM
+END:VEVENT
+END:VCALENDAR

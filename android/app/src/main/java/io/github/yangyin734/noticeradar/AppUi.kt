@@ -387,6 +387,12 @@ fun NoticeRadarApp(store: Store, updateRequests: Int = 0) {
                                         toast = "未找到可用的日历应用"
                                     }
                                 },
+                                onBroadcast = { notice ->
+                                    val mgr = context.getSystemService(ClipboardManager::class.java)
+                                    val text = formatGroupBroadcast(notice, schoolName.ifBlank { "" })
+                                    mgr?.setPrimaryClip(ClipData.newPlainText("班群播报", text))
+                                    toast = "已复制班群播报"
+                                },
                                 onToggleFav = { notice ->
                                     fav = (if (notice.id in fav) fav - notice.id else fav + notice.id).toMutableSet()
                                     store.saveFav(fav)
@@ -655,6 +661,7 @@ private fun NoticeList(
     muteKeywords: List<String>,
     onOpen: (Notice) -> Unit,
     onAddCalendar: (Notice) -> Unit,
+    onBroadcast: (Notice) -> Unit,
     onToggleFav: (Notice) -> Unit,
 ) {
     val all = snapshot?.items ?: emptyList()
@@ -824,6 +831,7 @@ private fun NoticeList(
                             isWatched = matchesAnyKeyword(row.notice, watchKeywords),
                             onOpen = { onOpen(row.notice) },
                             onAddCalendar = { onAddCalendar(row.notice) },
+                            onBroadcast = { onBroadcast(row.notice) },
                             onToggleFav = { onToggleFav(row.notice) },
                         )
                     }
@@ -869,6 +877,7 @@ private fun NoticeRow(
     isWatched: Boolean,
     onOpen: () -> Unit,
     onAddCalendar: () -> Unit,
+    onBroadcast: () -> Unit,
     onToggleFav: () -> Unit,
 ) {
     Column(Modifier.fillMaxWidth()) {
@@ -951,16 +960,31 @@ private fun NoticeRow(
                     }
                 }
             }
-            // 收藏用矢量星，不用 ★/☆ 字符：字符星在不同 ROM 里字重和基线都不一样
-            IconButton(
-                onClick = onToggleFav,
-                modifier = Modifier.padding(top = 1.dp, end = 2.dp).size(32.dp),
+            Column(
+                modifier = Modifier.padding(top = 1.dp, end = 2.dp),
+                horizontalAlignment = Alignment.CenterHorizontally,
             ) {
-                Icon(
-                    painter = painterResource(if (isFav) R.drawable.ic_star else R.drawable.ic_star_outline),
-                    contentDescription = if (isFav) "取消收藏" else "收藏",
-                    modifier = Modifier.size(16.dp),
-                    tint = if (isFav) AppColors.accent else AppColors.muted,
+                // 收藏用矢量星，不用 ★/☆ 字符：字符星在不同 ROM 里字重和基线都不一样
+                IconButton(
+                    onClick = onToggleFav,
+                    modifier = Modifier.size(32.dp),
+                ) {
+                    Icon(
+                        painter = painterResource(if (isFav) R.drawable.ic_star else R.drawable.ic_star_outline),
+                        contentDescription = if (isFav) "取消收藏" else "收藏",
+                        modifier = Modifier.size(16.dp),
+                        tint = if (isFav) AppColors.accent else AppColors.muted,
+                    )
+                }
+                Text(
+                    "转发",
+                    style = Type.micro,
+                    color = AppColors.muted,
+                    modifier = Modifier
+                        .clip(Shape.tag)
+                        .clickable { onBroadcast() }
+                        .semantics { contentDescription = "复制班群播报" }
+                        .padding(horizontal = 4.dp, vertical = 2.dp),
                 )
             }
         }
@@ -1802,6 +1826,11 @@ private fun SettingsScreen(
                     TextLink("复制 RSS") {
                         copyText("RSS 订阅链接", store.rssFeedUrl(schoolId))
                         onToast("已复制 RSS 订阅链接")
+                    }
+                    Spacer(Modifier.width(Space.m))
+                    TextLink("订阅日历") {
+                        copyText("DDL 日历订阅链接", store.calendarFeedUrl(schoolId))
+                        onToast("已复制日历订阅链接")
                     }
                     Spacer(Modifier.width(Space.m))
                     TextLink("导出配置") {

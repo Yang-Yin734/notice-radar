@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//notice-radar//Campus DDL Calendar//ZH
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:郑州财经学院 · DDL 日历
+X-WR-CALDESC:郑州财经学院公开通知截止日期订阅日历（RFC 5545）
+X-WR-TIMEZONE:Asia/Shanghai
+BEGIN:VEVENT
+UID:414101349759ee941fe3da48f2@notice-radar
+DTSTART;VALUE=DATE:20260917
+DTEND;VALUE=DATE:20260918
+SUMMARY:【截止】关于2026年下半年全国大学英语四、六级考试报名工作的通知
+DESCRIPTION:来源：教务·通知公告\n原文：http://jwc.zzife.edu.cn/2026_09/16_17/content-82883.html
+URL:http://jwc.zzife.edu.cn/2026_09/16_17/content-82883.html
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:明天截止：关于2026年下半年全国大学英语四、六级考试报名工作的通知
+END:VALARM
+END:VEVENT
+END:VCALENDAR

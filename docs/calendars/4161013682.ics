@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//notice-radar//Campus DDL Calendar//ZH
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:西安工商学院 · DDL 日历
+X-WR-CALDESC:西安工商学院公开通知截止日期订阅日历（RFC 5545）
+X-WR-TIMEZONE:Asia/Shanghai
+BEGIN:VEVENT
+UID:29bf38b6f1772e3a@notice-radar
+DTSTART;VALUE=DATE:20260620
+DTEND;VALUE=DATE:20260621
+SUMMARY:【截止】关于西安工商学院往届结业转毕业学生审核结果的公示
+DESCRIPTION:来源：教务·通知公告\n原文：https://jwc.bxait.cn/tz/webinfo/2026/06/1790908115272691.htm
+URL:https://jwc.bxait.cn/tz/webinfo/2026/06/1790908115272691.htm
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:明天截止：关于西安工商学院往届结业转毕业学生审核结果的公示
+END:VALARM
+END:VEVENT
+END:VCALENDAR

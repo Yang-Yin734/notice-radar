@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//notice-radar//Campus DDL Calendar//ZH
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:湖北师范大学 · DDL 日历
+X-WR-CALDESC:湖北师范大学公开通知截止日期订阅日历（RFC 5545）
+X-WR-TIMEZONE:Asia/Shanghai
+BEGIN:VEVENT
+UID:41d9cc3f5bfc6ecb@notice-radar
+DTSTART;VALUE=DATE:20261111
+DTEND;VALUE=DATE:20261112
+SUMMARY:【截止】2026年下半年中小学教师资格考试（面试）黄石考区报名通知
+DESCRIPTION:来源：教务·通知公告\n原文：https://news.hbnu.edu.cn/2026/1022/c2764a201157/page.htm
+URL:https://news.hbnu.edu.cn/2026/1022/c2764a201157/page.htm
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:明天截止：2026年下半年中小学教师资格考试（面试）黄石考区报名通知
+END:VALARM
+END:VEVENT
+END:VCALENDAR

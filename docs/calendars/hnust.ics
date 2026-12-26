@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//notice-radar//Campus DDL Calendar//ZH
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:湖南科技大学 · DDL 日历
+X-WR-CALDESC:湖南科技大学公开通知截止日期订阅日历（RFC 5545）
+X-WR-TIMEZONE:Asia/Shanghai
+BEGIN:VEVENT
+UID:fa8e6ae6ccd64071@notice-radar
+DTSTART;VALUE=DATE:20260622
+DTEND;VALUE=DATE:20260623
+SUMMARY:【截止】关于做好2026-2027学年度第一学期课程重修报名工作的通知
+DESCRIPTION:来源：教务处·教学运行\n原文：https://jwc.hnust.edu.cn/jwk/jwyx/7835f9ad6dcd435da931b458c9934c31.htm
+URL:https://jwc.hnust.edu.cn/jwk/jwyx/7835f9ad6dcd435da931b458c9934c31.htm
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:明天截止：关于做好2026-2027学年度第一学期课程重修报名工作的通知
+END:VALARM
+END:VEVENT
+END:VCALENDAR

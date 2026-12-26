@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//notice-radar//Campus DDL Calendar//ZH
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:广东工业大学 · DDL 日历
+X-WR-CALDESC:广东工业大学公开通知截止日期订阅日历（RFC 5545）
+X-WR-TIMEZONE:Asia/Shanghai
+BEGIN:VEVENT
+UID:7fe1760cb81f6828@notice-radar
+DTSTART;VALUE=DATE:20260930
+DTEND;VALUE=DATE:20261001
+SUMMARY:【截止】2026年秋季学期本科结业生重修报名通知
+DESCRIPTION:来源：教务处·通知公告\n原文：https://jwc.gdut.edu.cn/info/1216/4589.htm
+URL:https://jwc.gdut.edu.cn/info/1216/4589.htm
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:明天截止：2026年秋季学期本科结业生重修报名通知
+END:VALARM
+END:VEVENT
+END:VCALENDAR

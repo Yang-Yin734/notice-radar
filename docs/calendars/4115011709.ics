@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//notice-radar//Campus DDL Calendar//ZH
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:呼和浩特民族学院 · DDL 日历
+X-WR-CALDESC:呼和浩特民族学院公开通知截止日期订阅日历（RFC 5545）
+X-WR-TIMEZONE:Asia/Shanghai
+BEGIN:VEVENT
+UID:f0f2836d0565ee9e@notice-radar
+DTSTART;VALUE=DATE:20261130
+DTEND;VALUE=DATE:20261201
+SUMMARY:【截止】关于做好2026年12月普通话水平培训测试报名工作的通知
+DESCRIPTION:来源：教务·通知公告\n原文：https://www.imnc.edu.cn/jwc/info/1061/4749.htm
+URL:https://www.imnc.edu.cn/jwc/info/1061/4749.htm
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:明天截止：关于做好2026年12月普通话水平培训测试报名工作的通知
+END:VALARM
+END:VEVENT
+END:VCALENDAR

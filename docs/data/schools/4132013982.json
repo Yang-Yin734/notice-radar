@@ -3,23 +3,51 @@
  "name": "无锡学院",
  "province": "江苏省",
  "city": "无锡市",
- "generatedAt": "2026-12-14T03:55:04.691Z",
- "total": 12,
- "bySource": [
-  {
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务·通知公告",
-   "count": 12
-  }
- ],
+ "generatedAt": "2026-12-26T06:16:14.652Z",
+ "total": 0,
+ "bySource": [],
  "units": [
+  {
+   "id": "传媒与艺术学院",
+   "name": "传媒与艺术学院",
+   "sources": [],
+   "count": 0
+  },
+  {
+   "id": "大气与遥感学院",
+   "name": "大气与遥感学院",
+   "sources": [],
+   "count": 0
+  },
+  {
+   "id": "环境科学与工程学院",
+   "name": "环境科学与工程学院",
+   "sources": [],
+   "count": 0
+  },
+  {
+   "id": "交通与车辆工程学院",
+   "name": "交通与车辆工程学院",
+   "sources": [],
+   "count": 0
+  },
   {
    "id": "教务",
    "name": "教务",
-   "sources": [
-    "教务·通知公告"
-   ],
-   "count": 12
+   "sources": [],
+   "count": 0
+  },
+  {
+   "id": "数字经济与管理学院、应急管理学院",
+   "name": "数字经济与管理学院、应急管理学院",
+   "sources": [],
+   "count": 0
+  },
+  {
+   "id": "物联网工程学院",
+   "name": "物联网工程学院",
+   "sources": [],
+   "count": 0
   }
  ],
  "sourceCatalog": [
@@ -28,198 +56,53 @@
    "name": "教务·通知公告",
    "url": "https://jwc.cwxu.edu.cn/index/tzgg.htm",
    "unit": "教务"
+  },
+  {
+   "id": "econ-tzgg",
+   "name": "数字经济与管理学院、应急管理学院·通知公告",
+   "url": "https://sxy.cwxu.edu.cn/index/tzgg.htm",
+   "unit": "数字经济与管理学院、应急管理学院"
+  },
+  {
+   "id": "engineering-tzgg",
+   "name": "物联网工程学院·通知公告",
+   "url": "https://wlwxy.cwxu.edu.cn/index/tzgg.htm",
+   "unit": "物联网工程学院"
+  },
+  {
+   "id": "art-tzgg",
+   "name": "传媒与艺术学院·通知公告",
+   "url": "https://cmyys.cwxu.edu.cn/ggtz/ggtz.htm",
+   "unit": "传媒与艺术学院"
+  },
+  {
+   "id": "env-tzgg",
+   "name": "环境科学与工程学院·通知公告",
+   "url": "https://hjgcxy.cwxu.edu.cn/xsgz/tzgg.htm",
+   "unit": "环境科学与工程学院"
+  },
+  {
+   "id": "transport-tzgg",
+   "name": "交通与车辆工程学院·通知公告",
+   "url": "https://gdjt.cwxu.edu.cn/index/tzgg.htm",
+   "unit": "交通与车辆工程学院"
+  },
+  {
+   "id": "atmospheric-tzgg",
+   "name": "大气与遥感学院·通知公告",
+   "url": "https://dqy.cwxu.edu.cn/index/tzgg.htm",
+   "unit": "大气与遥感学院"
   }
  ],
  "sourceChecks": {
   "jwc-tzgg": {
    "name": "教务·通知公告",
-   "checkedAt": "2026-12-14T03:32:04.993Z",
-   "lastSuccessAt": "2026-12-14T03:32:04.993Z",
+   "checkedAt": "2026-12-14T04:01:43.778Z",
+   "lastSuccessAt": "2026-12-14T04:01:43.778Z",
    "outcome": "ok",
    "status": 200,
    "items": 45
   }
  },
- "items": [
-  {
-   "id": "d57743c3b9b270f9",
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务·通知公告",
-   "school": "4132013982",
-   "title": "公示",
-   "url": "https://jwc.cwxu.edu.cn/gs.htm",
-   "date": null,
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-14T03:32:05.009Z",
-   "unit": "教务"
-  },
-  {
-   "id": "4132013982:b63e50fc140b5ea7",
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务·通知公告",
-   "school": "4132013982",
-   "title": "学籍管理",
-   "url": "https://jwc.cwxu.edu.cn/jwgl/xjgl.htm",
-   "date": null,
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-14T03:32:05.009Z",
-   "unit": "教务"
-  },
-  {
-   "id": "73cf38d49fc430e8",
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务·通知公告",
-   "school": "4132013982",
-   "title": "课程考试管理",
-   "url": "https://jwc.cwxu.edu.cn/jwgl/kcksgl.htm",
-   "date": null,
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-14T03:32:05.009Z",
-   "unit": "教务"
-  },
-  {
-   "id": "3f696fa21f8fce87",
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务·通知公告",
-   "school": "4132013982",
-   "title": "选课管理",
-   "url": "https://jwc.cwxu.edu.cn/jwgl/xkgl.htm",
-   "date": null,
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-14T03:32:05.009Z",
-   "unit": "教务"
-  },
-  {
-   "id": "cc17501529cdb7bf",
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务·通知公告",
-   "school": "4132013982",
-   "title": "毕业论文（设计）",
-   "url": "https://jwc.cwxu.edu.cn/sjjx/bylw_sj_.htm",
-   "date": null,
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-14T03:32:05.009Z",
-   "unit": "教务"
-  },
-  {
-   "id": "ce38465e6989c6ef",
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务·通知公告",
-   "school": "4132013982",
-   "title": "关于做好2027届本科生毕业实习工作的通知2026-12-10",
-   "url": "https://jwc.cwxu.edu.cn/info/1100/6119.htm",
-   "date": null,
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-14T03:32:05.009Z",
-   "unit": "教务"
-  },
-  {
-   "id": "4f1174639b39e7a0",
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务·通知公告",
-   "school": "4132013982",
-   "title": "关于2027年全国硕士研究生招生考试无锡学院考点封楼通知2026-12-08",
-   "url": "https://jwc.cwxu.edu.cn/info/1100/6117.htm",
-   "date": null,
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-14T03:32:05.009Z",
-   "unit": "教务"
-  },
-  {
-   "id": "b3f5f4fa32c9c8e7",
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务·通知公告",
-   "school": "4132013982",
-   "title": "关于2027年全国硕士研究生招生考试监考培训会的通知2026-12-08",
-   "url": "https://jwc.cwxu.edu.cn/info/1100/6116.htm",
-   "date": null,
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-14T03:32:05.009Z",
-   "unit": "教务"
-  },
-  {
-   "id": "0292135cda4fe923",
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务·通知公告",
-   "school": "4132013982",
-   "title": "关于全国大学英语四六级考试期间封楼的通知2026-11-26",
-   "url": "https://jwc.cwxu.edu.cn/info/1100/6106.htm",
-   "date": null,
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-14T03:32:05.009Z",
-   "unit": "教务"
-  },
-  {
-   "id": "11fc434c0333615a",
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务·通知公告",
-   "school": "4132013982",
-   "title": "关于2026年12月全国大学英语四六级考试监考培训会的通知2026-11-26",
-   "url": "https://jwc.cwxu.edu.cn/info/1100/6105.htm",
-   "date": null,
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-14T03:32:05.009Z",
-   "unit": "教务"
-  },
-  {
-   "id": "6bd2e2c90a175e72",
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务·通知公告",
-   "school": "4132013982",
-   "title": "关于2026年12月12日全国大学英语四、六级考试的通知2026-11-26",
-   "url": "https://jwc.cwxu.edu.cn/info/1100/6104.htm",
-   "date": null,
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-14T03:32:05.009Z",
-   "unit": "教务"
-  },
-  {
-   "id": "d2c55ea47c127606",
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务·通知公告",
-   "school": "4132013982",
-   "title": "2026年12月全国大学英语四、六级考试试音通知2026-11-26",
-   "url": "https://jwc.cwxu.edu.cn/info/1100/6103.htm",
-   "date": null,
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-14T03:32:05.009Z",
-   "unit": "教务"
-  }
- ]
+ "items": []
 }

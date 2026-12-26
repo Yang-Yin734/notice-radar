@@ -11,13 +11,12 @@ name: poll
 #   ⚠️ 公共仓库的 Actions 分钟数不计费，所以这对公开仓库是零成本；
 #      若你把本仓库改成私有，288 次/天会很快吃掉私有仓库的免费额度，请把间隔调回 20 或 30 分钟。
 #
-# 两地分工（2026-12-11 切流）：广州节点负责电子科大抓取、通知与公开数据发布；
-# Actions 保留其余学校巡检和整站同步，但电子科大主抓取/补抓一律 --no-notify，
-# 避免节点与 Actions 各记一份 seen 状态时重复推送。cron 保持 10 分钟是为了其余学校，
-# 电子科大公开文件靠同步步的 union 合并保留，不会被这里的旧归档覆盖。
+# 两地分工（2026-12-11 切流，2026-12-26 收敛）：广州节点负责高频抓取、通知、
+# 800+ 校全量分片抓取与公开数据发布；Actions 改为每 30 分钟按时间预算轮转巡检与兜底，
+# 避免 1200+ 份配置串行撑爆 30 分钟超时导致连续 cancelled。
 on:
   schedule:
-    - cron: '*/10 * * * *'
+    - cron: '*/30 * * * *'
   # 改了源配置推上来立刻验证一次，不必等定时；首次部署也能马上确认权限是否配好。
   # 限定 paths，避免每次改文档都触发一轮；状态提交带 [skip ci]，不会形成循环。
   push:
@@ -170,23 +169,38 @@ jobs:
           node tools/health.ts --outcome="$outcome"
 
       - name: 轮询其他已接入学校
-        # 按校归档和发布，Android 端按用户选择的学校和学院判断是否提醒。
-        # 定时触发可能间隔数小时，每次都检查全部预设。
+        # 1200+ 份配置全量串行会超过 30 分钟 job 上限；改为按时间预算（默认 12 分钟）+
+        # 按 UTC 小时轮转起点分批巡检，确保每轮都能按时进入后续重建与同步阶段。
         if: always() && steps.outlet.outputs.skip != 'yes' && vars.POLL_OTHER_SCHOOLS != 'false'
         run: |
           shopt -s nullglob
+          mapfile -t configs < <(printf '%s\n' config/schools/*.yaml | grep -v -E '^config/schools/uestc(-math)?\.yaml$' | sort)
+          total=${#configs[@]}
+          if [ "$total" -eq 0 ]; then
+            echo "▸ 没有可巡检的其他学校预设"
+            exit 0
+          fi
+          budget="${POLL_OTHER_BUDGET_SEC:-720}"
+          hour=$(date -u +%-H)
+          start=$(( (hour * 80) % total ))
+          started_at=$(date +%s)
           selected=0
-          for cfg in config/schools/*.yaml; do
-            case "$cfg" in
-              config/schools/uestc.yaml|config/schools/uestc-math.yaml) continue ;;
-            esac
+          echo "▸ 其它学校总量 $total，本轮从索引 $start 开始，时间预算 ${budget}s"
+          for ((offset = 0; offset < total; offset++)); do
+            now=$(date +%s)
+            if [ $((now - started_at)) -ge "$budget" ]; then
+              echo "▸ 达到本轮时间预算（${budget}s），已巡检 $selected 校，余下留给下一轮"
+              break
+            fi
+            idx=$(( (start + offset) % total ))
+            cfg="${configs[$idx]}"
             selected=$((selected + 1))
-            echo "▸ 其它学校：$cfg"
+            echo "▸ 其它学校[$selected]：$cfg"
             if ! timeout 25s node src/cli.ts run --config="$cfg" --no-notify --delay=1000 --timeout=12000 --concurrency=3 --fetch-retries=0; then
               echo "::warning::$cfg 本轮未完成，保留上次归档，下一轮再试"
             fi
           done
-          echo "▸ 本轮巡检其它学校 $selected 校"
+          echo "▸ 本轮巡检其它学校 $selected / $total 校"
 
       - name: 失败时打印体检表（便于定位）
         if: failure()

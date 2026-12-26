@@ -3,23 +3,51 @@
  "name": "广州大学",
  "province": "广东省",
  "city": "广州市",
- "generatedAt": "2026-12-14T03:24:34.748Z",
- "total": 6,
- "bySource": [
-  {
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务处·教学通知",
-   "count": 6
-  }
- ],
+ "generatedAt": "2026-12-26T06:16:14.652Z",
+ "total": 0,
+ "bySource": [],
  "units": [
+  {
+   "id": "公共管理学院",
+   "name": "公共管理学院",
+   "sources": [],
+   "count": 0
+  },
   {
    "id": "教务处",
    "name": "教务处",
-   "sources": [
-    "教务处·教学通知"
-   ],
-   "count": 6
+   "sources": [],
+   "count": 0
+  },
+  {
+   "id": "人工智能学院",
+   "name": "人工智能学院",
+   "sources": [],
+   "count": 0
+  },
+  {
+   "id": "人文学院",
+   "name": "人文学院",
+   "sources": [],
+   "count": 0
+  },
+  {
+   "id": "生命科学学院",
+   "name": "生命科学学院",
+   "sources": [],
+   "count": 0
+  },
+  {
+   "id": "体育学院",
+   "name": "体育学院",
+   "sources": [],
+   "count": 0
+  },
+  {
+   "id": "外国语学院",
+   "name": "外国语学院",
+   "sources": [],
+   "count": 0
   }
  ],
  "sourceCatalog": [
@@ -28,112 +56,53 @@
    "name": "教务处·教学通知",
    "url": "https://jwc.gzhu.edu.cn/jxtz.htm",
    "unit": "教务处"
+  },
+  {
+   "id": "gupa-tzgg",
+   "name": "公共管理学院·通知公告",
+   "url": "http://gupa.gzhu.edu.cn/index/tzgg.htm",
+   "unit": "公共管理学院"
+  },
+  {
+   "id": "fs-tzgg",
+   "name": "外国语学院·通知公告",
+   "url": "http://fs.gzhu.edu.cn/index/tzgg.htm",
+   "unit": "外国语学院"
+  },
+  {
+   "id": "pess-tzgg",
+   "name": "体育学院·通知公告",
+   "url": "http://pess.gzhu.edu.cn/index/tzgg.htm",
+   "unit": "体育学院"
+  },
+  {
+   "id": "lifesciences-tzgg",
+   "name": "生命科学学院·通知公告",
+   "url": "http://lifesciences.gzhu.edu.cn/index/tzgg.htm",
+   "unit": "生命科学学院"
+  },
+  {
+   "id": "rw-tzgg",
+   "name": "人文学院·通知公告",
+   "url": "http://rw.gzhu.edu.cn/index/tzgg.htm",
+   "unit": "人文学院"
+  },
+  {
+   "id": "ai-tzgg",
+   "name": "人工智能学院·通知公告",
+   "url": "http://ai.gzhu.edu.cn/notice.htm",
+   "unit": "人工智能学院"
   }
  ],
  "sourceChecks": {
   "jwc-tzgg": {
    "name": "教务处·教学通知",
-   "checkedAt": "2026-12-14T03:15:50.566Z",
-   "lastSuccessAt": "2026-12-14T03:15:50.566Z",
+   "checkedAt": "2026-12-14T04:15:33.857Z",
+   "lastSuccessAt": "2026-12-14T04:15:33.857Z",
    "outcome": "ok",
    "status": 200,
    "items": 10
   }
  },
- "items": [
-  {
-   "id": "7622fad3f878500f",
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务处·教学通知",
-   "school": "gzhu",
-   "title": "关于做好2026级本科生选课工作的通知",
-   "url": "https://jwc.gzhu.edu.cn/info/1014/5205.htm",
-   "date": null,
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "deadline": "2027-09-15",
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-13T07:49:34.989Z",
-   "unit": "教务处"
-  },
-  {
-   "id": "91fb49e610adceff",
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务处·教学通知",
-   "school": "gzhu",
-   "title": "关于做好2026年下半年结业生重修选课与换证工作的通知",
-   "url": "https://jwc.gzhu.edu.cn/2026/show.jsp?urltype=news.NewsContentUrl&wbtreeid=1014&wbnewsid=5195",
-   "date": null,
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-13T07:49:34.989Z",
-   "unit": "教务处"
-  },
-  {
-   "id": "1179cbb96d11b038",
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务处·教学通知",
-   "school": "gzhu",
-   "title": "关于做好2025-2026学年第二学期结业生重修选课工作的通知",
-   "url": "https://jwc.gzhu.edu.cn/info/1014/5085.htm",
-   "date": null,
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "deadline": "2027-03-13",
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-13T07:49:34.989Z",
-   "unit": "教务处"
-  },
-  {
-   "id": "d8f8e96b304786ac",
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务处·教学通知",
-   "school": "gzhu",
-   "title": "关于2025级本科新生网上选课工作的通知",
-   "url": "https://jwc.gzhu.edu.cn/info/1014/4825.htm",
-   "date": null,
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "deadline": "2025-09-08",
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-13T07:49:34.989Z",
-   "unit": "教务处"
-  },
-  {
-   "id": "0214d82ecf1869c7",
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务处·教学通知",
-   "school": "gzhu",
-   "title": "关于做好2025-2026学年第一学期结业生重修选课工作的通知",
-   "url": "https://jwc.gzhu.edu.cn/info/1014/4815.htm",
-   "date": null,
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "deadline": "2027-09-12",
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-13T07:49:34.989Z",
-   "unit": "教务处"
-  },
-  {
-   "id": "1c67c05a437523db",
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务处·教学通知",
-   "school": "gzhu",
-   "title": "关于推荐毕业班同学参加国家智慧高教平台“人工智能综合能力提升” 专题培训学习的通知",
-   "url": "https://jwc.gzhu.edu.cn/info/1014/4765.htm",
-   "date": null,
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-13T07:49:34.989Z",
-   "unit": "教务处"
-  }
- ]
+ "items": []
 }

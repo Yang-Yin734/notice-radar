@@ -1,0 +1,35 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//notice-radar//Campus DDL Calendar//ZH
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:外交学院 · DDL 日历
+X-WR-CALDESC:外交学院公开通知截止日期订阅日历（RFC 5545）
+X-WR-TIMEZONE:Asia/Shanghai
+BEGIN:VEVENT
+UID:3f8b4173bd16c782@notice-radar
+DTSTART;VALUE=DATE:20260613
+DTEND;VALUE=DATE:20260614
+SUMMARY:【截止】关于组织2024级本科生报名辅修专业的通知
+DESCRIPTION:来源：教务·通知公告\n原文：https://jwc.cfau.edu.cn/col73/5425fdf15fdc427eae532beeb67d0138.htm
+URL:https://jwc.cfau.edu.cn/col73/5425fdf15fdc427eae532beeb67d0138.htm
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:明天截止：关于组织2024级本科生报名辅修专业的通知
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:05c63d1e14209280@notice-radar
+DTSTART;VALUE=DATE:20260831
+DTEND;VALUE=DATE:20260901
+SUMMARY:【截止】关于2025-2026学年秋季学期沙河高教园区高校联盟资源共享课程选课的通知
+DESCRIPTION:来源：教务·通知公告\n原文：https://jwc.cfau.edu.cn/col73/e6894ee800f944a587d3caa9e7d561fd.htm
+URL:https://jwc.cfau.edu.cn/col73/e6894ee800f944a587d3caa9e7d561fd.htm
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:明天截止：关于2025-2026学年秋季学期沙河高教园区高校联盟资源共享课程选课的通知
+END:VALARM
+END:VEVENT
+END:VCALENDAR

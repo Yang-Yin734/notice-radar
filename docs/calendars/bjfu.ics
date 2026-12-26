@@ -1,0 +1,35 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//notice-radar//Campus DDL Calendar//ZH
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:北京林业大学 · DDL 日历
+X-WR-CALDESC:北京林业大学公开通知截止日期订阅日历（RFC 5545）
+X-WR-TIMEZONE:Asia/Shanghai
+BEGIN:VEVENT
+UID:d04204845c72e90a@notice-radar
+DTSTART;VALUE=DATE:20260712
+DTEND;VALUE=DATE:20260713
+SUMMARY:【截止】关于开展2026年辅修专业（学位）第二轮报名的提醒
+DESCRIPTION:来源：教务处·通知公告\n原文：https://jwc.bjfu.edu.cn/fxxx/3389d23257ca41dca5aa5fa01fd35084.html
+URL:https://jwc.bjfu.edu.cn/fxxx/3389d23257ca41dca5aa5fa01fd35084.html
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:明天截止：关于开展2026年辅修专业（学位）第二轮报名的提醒
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ebdeb2a3a03405e2@notice-radar
+DTSTART;VALUE=DATE:20261009
+DTEND;VALUE=DATE:20261010
+SUMMARY:【截止】关于启动2026年“项目式教学”改革与研究项目申报工作的通知
+DESCRIPTION:来源：教务处·通知公告\n原文：https://jwc.bjfu.edu.cn/jgdt/8da16227dd3941c6ad74cc13622618ff.html
+URL:https://jwc.bjfu.edu.cn/jgdt/8da16227dd3941c6ad74cc13622618ff.html
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:明天截止：关于启动2026年“项目式教学”改革与研究项目申报工作的通知
+END:VALARM
+END:VEVENT
+END:VCALENDAR

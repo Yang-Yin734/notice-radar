@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//notice-radar//Campus DDL Calendar//ZH
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:山东农业大学 · DDL 日历
+X-WR-CALDESC:山东农业大学公开通知截止日期订阅日历（RFC 5545）
+X-WR-TIMEZONE:Asia/Shanghai
+BEGIN:VEVENT
+UID:41a944b35c2a77f1@notice-radar
+DTSTART;VALUE=DATE:20260706
+DTEND;VALUE=DATE:20260707
+SUMMARY:【截止】[国际处] 山东农业大学与亚里士多德大学2026-2027学年冬季学期伊拉斯谟+教职工交流项目报名通知
+DESCRIPTION:来源：教务·通知公告\n原文：https://mp.weixin.qq.com/s/_TuzP8_8QQkrO1-8t-4NTA
+URL:https://mp.weixin.qq.com/s/_TuzP8_8QQkrO1-8t-4NTA
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:明天截止：[国际处] 山东农业大学与亚里士多德大学2026-2027学年冬季学期伊拉斯谟+教职工交流项目报名通知
+END:VALARM
+END:VEVENT
+END:VCALENDAR

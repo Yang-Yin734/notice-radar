@@ -1,0 +1,35 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//notice-radar//Campus DDL Calendar//ZH
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:燕山大学 · DDL 日历
+X-WR-CALDESC:燕山大学公开通知截止日期订阅日历（RFC 5545）
+X-WR-TIMEZONE:Asia/Shanghai
+BEGIN:VEVENT
+UID:fc5ce80e204e5cab@notice-radar
+DTSTART;VALUE=DATE:20261126
+DTEND;VALUE=DATE:20261127
+SUMMARY:【截止】关于重修毕业设计（论文）报名（2026年12月答辩）工作的通知
+DESCRIPTION:来源：教务·通知公告\n原文：https://jwc.ysu.edu.cn/info/1089/9052.htm
+URL:https://jwc.ysu.edu.cn/info/1089/9052.htm
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:明天截止：关于重修毕业设计（论文）报名（2026年12月答辩）工作的通知
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:23388eda2a4c7090@notice-radar
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261209
+SUMMARY:【截止】关于2027年春季学期2025级本科生通用学术外语选课的通知
+DESCRIPTION:来源：教务·通知公告\n原文：https://jwc.ysu.edu.cn/info/1089/9089.htm
+URL:https://jwc.ysu.edu.cn/info/1089/9089.htm
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:明天截止：关于2027年春季学期2025级本科生通用学术外语选课的通知
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -3,23 +3,33 @@
  "name": "五邑大学",
  "province": "广东省",
  "city": "江门市",
- "generatedAt": "2026-12-14T03:55:04.691Z",
- "total": 7,
- "bySource": [
-  {
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务·通知公告",
-   "count": 7
-  }
- ],
+ "generatedAt": "2026-12-26T06:16:14.652Z",
+ "total": 0,
+ "bySource": [],
  "units": [
   {
    "id": "教务",
    "name": "教务",
-   "sources": [
-    "教务·通知公告"
-   ],
-   "count": 7
+   "sources": [],
+   "count": 0
+  },
+  {
+   "id": "经济管理学院",
+   "name": "经济管理学院",
+   "sources": [],
+   "count": 0
+  },
+  {
+   "id": "数学与计算科学学院",
+   "name": "数学与计算科学学院",
+   "sources": [],
+   "count": 0
+  },
+  {
+   "id": "应用物理与材料学院",
+   "name": "应用物理与材料学院",
+   "sources": [],
+   "count": 0
   }
  ],
  "sourceCatalog": [
@@ -28,125 +38,35 @@
    "name": "教务·通知公告",
    "url": "https://www.wyu.edu.cn/jwc/",
    "unit": "教务"
+  },
+  {
+   "id": "math-tzgg",
+   "name": "数学与计算科学学院·通知公告",
+   "url": "https://www.wyu.edu.cn/sxxy/xsgz/gsgg.htm",
+   "unit": "数学与计算科学学院"
+  },
+  {
+   "id": "physics-tzgg",
+   "name": "应用物理与材料学院·通知公告",
+   "url": "https://www.wyu.edu.cn/phy/xydt/tzgg.htm",
+   "unit": "应用物理与材料学院"
+  },
+  {
+   "id": "econ-tzgg",
+   "name": "经济管理学院·通知公告",
+   "url": "https://www.wyu.edu.cn/jjglxy/jcdj/tzgs.htm",
+   "unit": "经济管理学院"
   }
  ],
  "sourceChecks": {
   "jwc-tzgg": {
    "name": "教务·通知公告",
-   "checkedAt": "2026-12-14T03:38:57.847Z",
-   "lastSuccessAt": "2026-12-14T03:38:57.847Z",
+   "checkedAt": "2026-12-14T04:08:46.558Z",
+   "lastSuccessAt": "2026-12-14T04:08:46.558Z",
    "outcome": "ok",
    "status": 200,
    "items": 21
   }
  },
- "items": [
-  {
-   "id": "7347e2fe1ee4ffa3",
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务·通知公告",
-   "school": "4144011349",
-   "title": "关于整合2023-2025级通识教育课程选课范围和选课指导的说明",
-   "url": "https://www.wyu.edu.cn/jwc/info/1098/14531.htm",
-   "date": null,
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-14T00:24:35.571Z",
-   "unit": "教务"
-  },
-  {
-   "id": "d8def9d9f69a8aa7",
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务·通知公告",
-   "school": "4144011349",
-   "title": "关于2026年下半年全国大学英语四、六级考试考前听力测试时间安排及考生注意事项通知",
-   "url": "https://www.wyu.edu.cn/jwc/info/1098/15431.htm",
-   "date": null,
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-14T00:24:35.571Z",
-   "unit": "教务"
-  },
-  {
-   "id": "374380bd36cfff86",
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务·通知公告",
-   "school": "4144011349",
-   "title": "关于2025-2026-2学期开放补考报名的通知",
-   "url": "https://www.wyu.edu.cn/jwc/info/1100/14701.htm",
-   "date": null,
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "deadline": "2027-08-02",
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-14T00:24:35.571Z",
-   "unit": "教务"
-  },
-  {
-   "id": "ac6cdad40755e20c",
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务·通知公告",
-   "school": "4144011349",
-   "title": "关于2025-2026-2学期《大学英语》期末无纸化（好策手机端）考试安排的通知",
-   "url": "https://www.wyu.edu.cn/jwc/info/1100/14581.htm",
-   "date": null,
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-14T00:24:35.571Z",
-   "unit": "教务"
-  },
-  {
-   "id": "6df3f67a08f1122f",
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务·通知公告",
-   "school": "4144011349",
-   "title": "关于2025-2026-2学期《大学生心理健康教育（2)》期末考试的通知",
-   "url": "https://www.wyu.edu.cn/jwc/xljk.doc",
-   "date": null,
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-14T00:24:35.571Z",
-   "unit": "教务"
-  },
-  {
-   "id": "c4756a4848a6f846",
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务·通知公告",
-   "school": "4144011349",
-   "title": "关于2025-2026-1学期开放补考报名的通知",
-   "url": "https://www.wyu.edu.cn/jwc/info/1100/13611.htm",
-   "date": null,
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "deadline": "2027-03-01",
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-14T00:24:35.571Z",
-   "unit": "教务"
-  },
-  {
-   "id": "e45fc6ac66ef41b7",
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务·通知公告",
-   "school": "4144011349",
-   "title": "关于2025-2026-1学期 《大学生心理健康教育(1)》期末考试的通知",
-   "url": "https://www.wyu.edu.cn/jwc/xljk.docx",
-   "date": null,
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-14T00:24:35.571Z",
-   "unit": "教务"
-  }
- ]
+ "items": []
 }

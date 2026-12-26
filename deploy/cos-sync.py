@@ -18,8 +18,8 @@ PREVIEW = f"{PREVIEW_BASE}/data/schools"
 PUBLIC = f"https://{BUCKET}.cos.{REGION}.myqcloud.com" if BUCKET else ""
 DEFAULT_DOCS_DIR = "/var/lib/notice-radar/staging/app/docs"
 DEFAULT_HASH_STATE = "/tmp/notice-radar-cos-mirror-hashes.json"
-MAX_MIRROR_BYTES = 2 * 1024 * 1024
-MAX_MIRROR_FILES = 200
+MAX_MIRROR_BYTES = 4 * 1024 * 1024
+MAX_MIRROR_FILES = 2500
 
 SOURCES = {
     "zzu": {
@@ -109,6 +109,16 @@ def collect_mirror_from_dir(docs_dir: Path):
         feeds_idx = feeds_dir / "index.json"
         if feeds_idx.is_file():
             entries.append(("mirror/feeds/index.json", "application/json; charset=utf-8", feeds_idx.read_bytes()))
+    root_cal = docs_dir / "calendar.ics"
+    if root_cal.is_file():
+        entries.append(("mirror/calendar.ics", "text/calendar; charset=utf-8", root_cal.read_bytes()))
+    cals_dir = docs_dir / "calendars"
+    if cals_dir.is_dir():
+        for path in sorted(cals_dir.glob("*.ics")):
+            entries.append((f"mirror/calendars/{path.name}", "text/calendar; charset=utf-8", path.read_bytes()))
+        cals_idx = cals_dir / "index.json"
+        if cals_idx.is_file():
+            entries.append(("mirror/calendars/index.json", "application/json; charset=utf-8", cals_idx.read_bytes()))
     return validate_mirror_entries(entries)
 
 
@@ -128,6 +138,7 @@ def collect_mirror_from_http(base_url: str):
             raise
 
     try_fetch("dashboard-data.json", "application/json; charset=utf-8", required=True)
+    try_fetch("data/schools/active-index.json", "application/json; charset=utf-8", required=False)
     idx_raw = try_fetch("data/schools/index.json", "application/json; charset=utf-8", required=True)
     idx_obj = json.loads(idx_raw.decode("utf-8"))
     for school in idx_obj.get("schools", []):
@@ -143,6 +154,15 @@ def collect_mirror_from_http(base_url: str):
             rel = str(entry.get("feed") or "").lstrip("/")
             if rel.startswith("feeds/") and rel.endswith(".xml"):
                 try_fetch(rel, "application/rss+xml; charset=utf-8", required=False)
+
+    try_fetch("calendar.ics", "text/calendar; charset=utf-8", required=False)
+    cals_raw = try_fetch("calendars/index.json", "application/json; charset=utf-8", required=False)
+    if cals_raw:
+        cals_obj = json.loads(cals_raw.decode("utf-8"))
+        for entry in cals_obj.get("calendars", []):
+            rel = str(entry.get("calendar") or "").lstrip("/")
+            if rel.startswith("calendars/") and rel.endswith(".ics"):
+                try_fetch(rel, "text/calendar; charset=utf-8", required=False)
 
     return validate_mirror_entries(entries)
 

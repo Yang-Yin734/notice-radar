@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//notice-radar//Campus DDL Calendar//ZH
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:武汉理工大学 · DDL 日历
+X-WR-CALDESC:武汉理工大学公开通知截止日期订阅日历（RFC 5545）
+X-WR-TIMEZONE:Asia/Shanghai
+BEGIN:VEVENT
+UID:ebff4dc77c0a54db@notice-radar
+DTSTART;VALUE=DATE:20270918
+DTEND;VALUE=DATE:20270919
+SUMMARY:【截止】【本科生院】2026秋季《国际化拔尖创新人才培养计划》课程选课通知
+DESCRIPTION:来源：教务处·通知公告\n原文：http://jwc.whut.edu.cn/tzgg/202611/t20261127_1432490.shtml
+URL:http://jwc.whut.edu.cn/tzgg/202611/t20261127_1432490.shtml
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:明天截止：【本科生院】2026秋季《国际化拔尖创新人才培养计划》课程选课通知
+END:VALARM
+END:VEVENT
+END:VCALENDAR

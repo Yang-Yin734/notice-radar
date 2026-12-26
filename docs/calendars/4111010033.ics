@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//notice-radar//Campus DDL Calendar//ZH
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:中国传媒大学 · DDL 日历
+X-WR-CALDESC:中国传媒大学公开通知截止日期订阅日历（RFC 5545）
+X-WR-TIMEZONE:Asia/Shanghai
+BEGIN:VEVENT
+UID:c2bc65429fb3659b@notice-radar
+DTSTART;VALUE=DATE:20260902
+DTEND;VALUE=DATE:20260903
+SUMMARY:【截止】关于暑假期间办理本科生成绩单等材料的通知
+DESCRIPTION:来源：教务处·通知公告\n原文：https://jwc.cuc.edu.cn/2026/0717/c6364a272849/page.htm
+URL:https://jwc.cuc.edu.cn/2026/0717/c6364a272849/page.htm
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:明天截止：关于暑假期间办理本科生成绩单等材料的通知
+END:VALARM
+END:VEVENT
+END:VCALENDAR

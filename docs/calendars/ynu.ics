@@ -1,0 +1,35 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//notice-radar//Campus DDL Calendar//ZH
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:云南大学 · DDL 日历
+X-WR-CALDESC:云南大学公开通知截止日期订阅日历（RFC 5545）
+X-WR-TIMEZONE:Asia/Shanghai
+BEGIN:VEVENT
+UID:b875c483d65d2222@notice-radar
+DTSTART;VALUE=DATE:20260615
+DTEND;VALUE=DATE:20260616
+SUMMARY:【截止】关于2026年秋季学期辅修申请工作的补充通知
+DESCRIPTION:来源：教务·通知公告\n原文：https://jwc.ynu.edu.cn/info/1013/4291.htm
+URL:https://jwc.ynu.edu.cn/info/1013/4291.htm
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:明天截止：关于2026年秋季学期辅修申请工作的补充通知
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:903c4520d64888ea@notice-radar
+DTSTART;VALUE=DATE:20270523
+DTEND;VALUE=DATE:20270524
+SUMMARY:【截止】关于组织2027年第十七届全国大学生计算机应用能力与数字素养大赛报名的通知
+DESCRIPTION:来源：教务·通知公告\n原文：https://jwc.ynu.edu.cn/info/1009/4416.htm
+URL:https://jwc.ynu.edu.cn/info/1009/4416.htm
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:明天截止：关于组织2027年第十七届全国大学生计算机应用能力与数字素养大赛报名的通知
+END:VALARM
+END:VEVENT
+END:VCALENDAR

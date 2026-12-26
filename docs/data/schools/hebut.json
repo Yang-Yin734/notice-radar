@@ -3,23 +3,33 @@
  "name": "河北工业大学",
  "province": "河北省",
  "city": "天津市",
- "generatedAt": "2026-12-14T03:24:34.748Z",
- "total": 10,
- "bySource": [
-  {
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务处·通知公告",
-   "count": 10
-  }
- ],
+ "generatedAt": "2026-12-26T06:16:14.652Z",
+ "total": 0,
+ "bySource": [],
  "units": [
   {
    "id": "教务处",
    "name": "教务处",
-   "sources": [
-    "教务处·通知公告"
-   ],
-   "count": 10
+   "sources": [],
+   "count": 0
+  },
+  {
+   "id": "经济管理学院",
+   "name": "经济管理学院",
+   "sources": [],
+   "count": 0
+  },
+  {
+   "id": "能源与环境工程学院",
+   "name": "能源与环境工程学院",
+   "sources": [],
+   "count": 0
+  },
+  {
+   "id": "生命科学与健康工程学院",
+   "name": "生命科学与健康工程学院",
+   "sources": [],
+   "count": 0
   }
  ],
  "sourceCatalog": [
@@ -28,171 +38,59 @@
    "name": "教务处·通知公告",
    "url": "https://ugs.hebut.edu.cn/tzgg/index.htm",
    "unit": "教务处"
+  },
+  {
+   "id": "econ-tzgg",
+   "name": "经济管理学院·通知公告",
+   "url": "http://sem.hebut.edu.cn/bkspy/tzggx/index.htm",
+   "unit": "经济管理学院"
+  },
+  {
+   "id": "env-tzgg",
+   "name": "能源与环境工程学院·通知公告",
+   "url": "http://see.hebut.edu.cn/tzgg4/index.html",
+   "unit": "能源与环境工程学院"
+  },
+  {
+   "id": "life-tzgg",
+   "name": "生命科学与健康工程学院·通知公告",
+   "url": "https://hsbme.hebut.edu.cn/tzgg/index.htm",
+   "unit": "生命科学与健康工程学院"
   }
  ],
  "sourceChecks": {
   "jwc-tzgg": {
    "name": "教务处·通知公告",
-   "checkedAt": "2026-12-14T03:16:08.618Z",
+   "checkedAt": "2026-12-14T04:16:01.805Z",
    "lastSuccessAt": "2026-12-13T23:33:29.956Z",
+   "outcome": "network",
+   "status": null,
+   "items": 0
+  },
+  "econ-tzgg": {
+   "name": "经济管理学院·通知公告",
+   "checkedAt": "2026-12-14T04:16:00.419Z",
+   "lastSuccessAt": null,
+   "outcome": "network",
+   "status": null,
+   "items": 0
+  },
+  "env-tzgg": {
+   "name": "能源与环境工程学院·通知公告",
+   "checkedAt": "2026-12-14T04:16:00.419Z",
+   "lastSuccessAt": null,
+   "outcome": "network",
+   "status": null,
+   "items": 0
+  },
+  "life-tzgg": {
+   "name": "生命科学与健康工程学院·通知公告",
+   "checkedAt": "2026-12-14T04:16:00.419Z",
+   "lastSuccessAt": null,
    "outcome": "network",
    "status": null,
    "items": 0
   }
  },
- "items": [
-  {
-   "id": "4e8a734f54cd3d73",
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务处·通知公告",
-   "school": "hebut",
-   "title": "关于发布河北工业大学天津校区2026年下半年全国大学英语四、六级考试须知的通知",
-   "url": "https://ugs.hebut.edu.cn/tzgg/1a42f401fdfe4266a13a47aba6264056.htm",
-   "date": null,
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-13T07:35:54.351Z",
-   "unit": "教务处"
-  },
-  {
-   "id": "98e83f3f6a1e9691",
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务处·通知公告",
-   "school": "hebut",
-   "title": "大学英语四、六级考试考前试音的通知",
-   "url": "https://ugs.hebut.edu.cn/tzgg/b3eb3802d54b46f9acf4c7861f6faaa7.htm",
-   "date": null,
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-13T07:35:54.351Z",
-   "unit": "教务处"
-  },
-  {
-   "id": "d129fce12937fd4b",
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务处·通知公告",
-   "school": "hebut",
-   "title": "关于发布2026年下半年全国大学英语四、六级口语考试安排的通知",
-   "url": "https://ugs.hebut.edu.cn/tzgg/8d4dca9fdbac40b7994fa6f29e1ca104.htm",
-   "date": null,
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-13T07:35:54.351Z",
-   "unit": "教务处"
-  },
-  {
-   "id": "5f532aef42289a56",
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务处·通知公告",
-   "school": "hebut",
-   "title": "关于2026级本科生大学英语摸底考试的通知",
-   "url": "https://ugs.hebut.edu.cn/tzgg/6be167a60b3e4bf493815923a6ca2f0e.htm",
-   "date": null,
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-13T07:35:54.351Z",
-   "unit": "教务处"
-  },
-  {
-   "id": "f2b613ed998b94a8",
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务处·通知公告",
-   "school": "hebut",
-   "title": "关于郑怀瑾同学转学的公示",
-   "url": "https://ugs.hebut.edu.cn/tzgg/8a0af2a1d3434ea49a04a11037474c14.htm",
-   "date": null,
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-13T07:35:54.351Z",
-   "unit": "教务处"
-  },
-  {
-   "id": "255d7506b900f6d5",
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务处·通知公告",
-   "school": "hebut",
-   "title": "河北工业大学2027届普通本科预毕业生图像信息采集通知",
-   "url": "https://ugs.hebut.edu.cn/tzgg/088a7d02c68c489f904b4a3a3140806a.htm",
-   "date": null,
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-13T07:35:54.351Z",
-   "unit": "教务处"
-  },
-  {
-   "id": "711714e5a85819af",
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务处·通知公告",
-   "school": "hebut",
-   "title": "关于做好2026年入学本科生学籍电子注册信息查询工作的通知",
-   "url": "https://ugs.hebut.edu.cn/tzgg/2478a5499a3948a2bd3922d36ceadd8f.htm",
-   "date": null,
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "deadline": "2027-10-30",
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-13T07:35:54.351Z",
-   "unit": "教务处"
-  },
-  {
-   "id": "d26aba381666b921",
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务处·通知公告",
-   "school": "hebut",
-   "title": "关于2026年秋季学期大学英语课程免修（含免听）的公示",
-   "url": "https://ugs.hebut.edu.cn/tzgg/654ee012f7d14ba0abfcf18139a01135.htm",
-   "date": null,
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-13T07:35:54.351Z",
-   "unit": "教务处"
-  },
-  {
-   "id": "267dabf109010c02",
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务处·通知公告",
-   "school": "hebut",
-   "title": "关于2026年秋季学期本科生重修选课的通知",
-   "url": "https://ugs.hebut.edu.cn/tzgg/893ef452f7954e40ab76cf9e1546171c.htm",
-   "date": null,
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "deadline": "2027-09-24",
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-13T07:35:54.351Z",
-   "unit": "教务处"
-  },
-  {
-   "id": "hebut:c39a46b5b55c69d0",
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务处·通知公告",
-   "school": "hebut",
-   "title": "关于2026年下半年全国大学英语四、六级考试报名的通知",
-   "url": "https://ugs.hebut.edu.cn/tzgg/0a7c51635e5e489890a365a7dc805350.htm",
-   "date": null,
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "deadline": "2027-09-23",
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-13T07:35:54.351Z",
-   "unit": "教务处"
-  }
- ]
+ "items": []
 }

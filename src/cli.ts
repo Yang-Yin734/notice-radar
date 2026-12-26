@@ -16,6 +16,7 @@ import { appendHistory, countBySource, loadHistory, loadScopedHistory, renderSta
 import { dropLegacyKeys, loadRuns, ratesForSchool, recordRun, saveRuns, scopedKey, summarizeRuns } from './core/runs.ts';
 import { catchUpPlan } from './core/catchup.ts';
 import { renderRssFeed } from './core/feed.ts';
+import { renderSchoolCalendar } from './core/calendar.ts';
 import { auditSources, renderAuditMarkdown } from './core/source-audit.ts';
 import type { ConfiguredSourceInput } from './core/source-audit.ts';
 import { renderDashboard } from './dashboard.ts';
@@ -1063,6 +1064,18 @@ function cmdDashboard(flags: Flags): number {
   );
   fs.writeFileSync(feedFile, feedXml, 'utf8');
   console.log(`▸ 全站 RSS：${feedFile}`);
+
+  const calFile = path.join(path.dirname(outFile), 'calendar.ics');
+  const cal = renderSchoolCalendar(
+    {
+      name: '校园通知雷达 · 全站 DDL 日历',
+      description: '高校官网含截止日期的办事通知订阅日历（RFC 5545）',
+    },
+    history.items,
+    200,
+  );
+  fs.writeFileSync(calFile, cal.ics, 'utf8');
+  console.log(`▸ 全站 DDL 日历：${calFile}（${cal.eventCount} 个截止事件）`);
 
   // 版本清单：应用靠它判断"线上是不是有比我更新的版本"，从而在应用内提示升级
   const versionFile = path.join(path.dirname(outFile), 'version.json');

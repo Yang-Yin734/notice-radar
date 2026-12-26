@@ -2,6 +2,19 @@
 
 本项目遵循 [语义化版本](https://semver.org/lang/zh-CN/)。
 
+## v0.20.0 — 线上链路止血、选校瘦身、全学期日历订阅、办事摘要卡与班群播报
+
+- **线上链路止血与运维自检**：`poll.yml` 调度由每 10 分钟放宽到每 30 分钟，并引入 `POLL_OTHER_BUDGET_SEC`（默认 720s）与按小时轮转起点，避免全量轮询长期超限被 cancel；扩容 `deploy/cos-sync.py` 镜像上限（4 MiB / 2500 文件）并补齐 `calendar.ics`、`calendars/*` 与 `active-index.json` 同步；新增 `deploy/node-health-check.sh` 节点失败单元自检与可选 Webhook 告警脚本（见 `deploy/README.md`）。
+- **选校索引瘦身**：构建时额外生成仅含已接入学校的轻量索引 `docs/data/schools/active-index.json`；网页版首屏优先加载轻量索引、输入搜索词时按需拉取全量 3167 校 `index.json`；Android 端优先拉取轻量索引并与内置索引合并（异常时自动回退全量索引）。
+- **全学期 `.ics` 日历订阅**：新增通用 RFC 5545 生成器 `src/core/calendar.ts`，自动生成全站 `docs/calendar.ics` 与分校 `docs/calendars/<id>.ics` + `index.json`；网页版与 Android 设置页均新增「订阅日历」一键复制链接入口。
+- **办事摘要卡**：新增零依赖规则提取器 `src/core/action-card.ts`，在网页版通知卡片内联展示关键行动要素（截止日期、目标对象、材料/平台等），避免长标题与散落信息遗漏。
+- **班群一键播报**：Android 新增 `GroupBroadcast.kt` 与通知行「转发」按钮，网页版新增 `data-share` 一键复制规范化的群通知文案（含标题、来源、发布时间、截止时间与原文链接）。
+- **文档与版本元数据对齐**：更新 `README.md` / `README.en.md` 至 `v0.19.x–v0.20.0` 实际规模与能力，同步 `package-lock.json` 版本号并补录 `v0.19.3`。
+
+## v0.19.3 — 更新下载改前台服务
+
+- Android 应用内更新下载迁移至前台服务 `UpdateDownloadService.kt`，切换页面或切至后台时可继续下载并保持进度通知。
+
 ## v0.19.2 — 应用更新渠道迁国内镜像
 
 - Android 应用内更新改走国内镜像优先：版本检查与 APK 下载优先直连广州常驻节点（每 15 分钟从官方站点同步并校验 sha256），GitHub Pages 保留为兜底。国内直连下载不再依赖海外 CDN。

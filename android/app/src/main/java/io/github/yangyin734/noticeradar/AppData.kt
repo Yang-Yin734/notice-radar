@@ -588,19 +588,39 @@ class Store(private val ctx: Context) {
         }
     }
 
-    /** 学校目录：先按 DATA_URLS 的镜像顺序试，全失败就退回**内置目录**（离线也要能选校） */
+    /** 学校目录：优先拉取轻量 active-index.json 与内置 3167 校目录合并（省流量、秒开），失败回退全量 index.json */
     fun fetchSchoolIndex(): List<SchoolInfo> {
         var result: Pair<List<SchoolInfo>, Boolean>? = null
-        Net.fromMirrors(schoolUrls("index.json"), 8000, fetch = { url ->
-            val raw = Net.get(bust(url), 6000) ?: return@fromMirrors null
+        var isLightIndex = false
+        Net.fromMirrors(schoolUrls("active-index.json"), 6000, fetch = { url ->
+            val raw = Net.get(bust(url), 4500) ?: return@fromMirrors null
             val entries = parseSchoolIndex(raw).takeIf { it.isNotEmpty() } ?: return@fromMirrors null
             val hasTrial = JSONObject(raw).optJSONObject("counts")?.has("trial") == true
             entries to hasTrial
-        }, accept = { result = it; true })
+        }, accept = { result = it; isLightIndex = true; true })
+
+        if (result == null) {
+            Net.fromMirrors(schoolUrls("index.json"), 8000, fetch = { url ->
+                val raw = Net.get(bust(url), 6000) ?: return@fromMirrors null
+                val entries = parseSchoolIndex(raw).takeIf { it.isNotEmpty() } ?: return@fromMirrors null
+                val hasTrial = JSONObject(raw).optJSONObject("counts")?.has("trial") == true
+                entries to hasTrial
+            }, accept = { result = it; isLightIndex = false; true })
+        }
+
         val online = result
-        val bundled = if (online == null || !online.second) bundledSchoolIndex() else emptyList()
+        val bundled = if (online == null || isLightIndex || !online.second) bundledSchoolIndex() else emptyList()
+        val mergedBase = when {
+            online == null -> bundled
+            isLightIndex && bundled.isNotEmpty() -> {
+                val activeById = online.first.associateBy { it.id }
+                val baseIds = bundled.map { it.id }.toHashSet()
+                bundled.map { activeById[it.id] ?: it } + online.first.filterNot { it.id in baseIds }
+            }
+            else -> online.first
+        }
         val localTrials = bundled.filter { it.trial }.associateBy { it.id }
-        return (online?.first ?: bundled).map { entry ->
+        return mergedBase.map { entry ->
             // 旧目录没有试运行字段。新目录发布后，以线上状态为准。
             val school = if (online?.second == false && entry.status == "pending") {
                 localTrials[entry.id] ?: entry
@@ -830,6 +850,9 @@ class Store(private val ctx: Context) {
 
     fun rssFeedUrl(school: String = schoolId): String =
         if (school.isNotBlank()) "$SITE_BASE/feeds/$school.xml" else "$SITE_BASE/feed.xml"
+
+    fun calendarFeedUrl(school: String = schoolId): String =
+        if (school.isNotBlank()) "$SITE_BASE/calendars/$school.ics" else "$SITE_BASE/calendar.ics"
 
     fun exportProfile(currentFav: Set<String> = favIds()): String = exportProfileJson(
         schoolId = schoolId,

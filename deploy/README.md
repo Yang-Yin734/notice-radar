@@ -284,6 +284,10 @@ cd /opt/notice-radar && sudo -u radar git log --oneline -3   # 配置更新到�
 | 通知推两次 | 第 6 步只改了一半 | 检查两个 workflow 是否都加了 `--no-notify` |
 | 磁盘满了 | 日志 + npm 缓存 | `journalctl --vacuum-size=50M`、`rm -f /var/lib/notice-radar/run.log.1` |
 
+### 9.2 节点自监控脚本（`deploy/node-health-check.sh`）
+
+可手动或通过定时任务执行 `bash /opt/notice-radar/deploy/node-health-check.sh`，自动巡检本机所有 `notice-radar*` systemd 单元是否存在 `failed` 状态并打印最近 5 条日志；若环境变量配置了 `NOTICE_RADAR_WEBHOOK`，会自动推送告警摘要。
+
 ---
 
 ## 10. 回滚

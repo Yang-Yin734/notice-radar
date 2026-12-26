@@ -3,23 +3,39 @@
  "name": "江苏第二师范学院",
  "province": "江苏省",
  "city": "南京市",
- "generatedAt": "2026-12-14T03:55:04.691Z",
- "total": 2,
- "bySource": [
-  {
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务·通知公告",
-   "count": 2
-  }
- ],
+ "generatedAt": "2026-12-26T06:16:14.652Z",
+ "total": 0,
+ "bySource": [],
  "units": [
+  {
+   "id": "计算机工程学院、人工智能学院",
+   "name": "计算机工程学院、人工智能学院",
+   "sources": [],
+   "count": 0
+  },
   {
    "id": "教务",
    "name": "教务",
-   "sources": [
-    "教务·通知公告"
-   ],
-   "count": 2
+   "sources": [],
+   "count": 0
+  },
+  {
+   "id": "生命科学与化学化工学院",
+   "name": "生命科学与化学化工学院",
+   "sources": [],
+   "count": 0
+  },
+  {
+   "id": "体育学院",
+   "name": "体育学院",
+   "sources": [],
+   "count": 0
+  },
+  {
+   "id": "外国语学院",
+   "name": "外国语学院",
+   "sources": [],
+   "count": 0
   }
  ],
  "sourceCatalog": [
@@ -28,48 +44,41 @@
    "name": "教务·通知公告",
    "url": "https://www.jssnu.edu.cn/NotificationwAnnouncement/list.htm",
    "unit": "教务"
+  },
+  {
+   "id": "sports-tzgg",
+   "name": "体育学院·通知公告",
+   "url": "https://tyx.jssnu.edu.cn/872/list.htm",
+   "unit": "体育学院"
+  },
+  {
+   "id": "chemeng-tzgg",
+   "name": "生命科学与化学化工学院·通知公告",
+   "url": "https://bc.jssnu.edu.cn/4185/list.htm",
+   "unit": "生命科学与化学化工学院"
+  },
+  {
+   "id": "cs-tzgg",
+   "name": "计算机工程学院、人工智能学院·通知公告",
+   "url": "https://ce.jssnu.edu.cn/2781/list.htm",
+   "unit": "计算机工程学院、人工智能学院"
+  },
+  {
+   "id": "foreign-tzgg",
+   "name": "外国语学院·通知公告",
+   "url": "https://wy.jssnu.edu.cn/",
+   "unit": "外国语学院"
   }
  ],
  "sourceChecks": {
   "jwc-tzgg": {
    "name": "教务·通知公告",
-   "checkedAt": "2026-12-14T03:32:15.945Z",
+   "checkedAt": "2026-12-14T04:02:00.031Z",
    "lastSuccessAt": "2026-12-14T03:32:15.945Z",
-   "outcome": "ok",
-   "status": 200,
-   "items": 21
+   "outcome": "network",
+   "status": null,
+   "items": 0
   }
  },
- "items": [
-  {
-   "id": "70fe7de113e5284a",
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务·通知公告",
-   "school": "4132014436",
-   "title": "教育部考试中心",
-   "url": "http://www.neea.edu.cn/",
-   "date": null,
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-14T00:18:48.038Z",
-   "unit": "教务"
-  },
-  {
-   "id": "1f4eb3b720965a3d",
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务·通知公告",
-   "school": "4132014436",
-   "title": "江苏省教育考试院",
-   "url": "http://www.jseea.cn/",
-   "date": null,
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-14T00:18:48.038Z",
-   "unit": "教务"
-  }
- ]
+ "items": []
 }

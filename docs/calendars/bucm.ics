@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//notice-radar//Campus DDL Calendar//ZH
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:北京中医药大学 · DDL 日历
+X-WR-CALDESC:北京中医药大学公开通知截止日期订阅日历（RFC 5545）
+X-WR-TIMEZONE:Asia/Shanghai
+BEGIN:VEVENT
+UID:31f8af468ea74f7b@notice-radar
+DTSTART;VALUE=DATE:20250930
+DTEND;VALUE=DATE:20251001
+SUMMARY:【截止】教务处关于办理2026年“香港中医执业资格试”报名材料的通知
+DESCRIPTION:来源：教务·通知公告\n原文：https://jxw.bucm.edu.cn/tz/4b655e9d185c4e95bae85f20e0c56e7d.htm
+URL:https://jxw.bucm.edu.cn/tz/4b655e9d185c4e95bae85f20e0c56e7d.htm
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:明天截止：教务处关于办理2026年“香港中医执业资格试”报名材料的通知
+END:VALARM
+END:VEVENT
+END:VCALENDAR

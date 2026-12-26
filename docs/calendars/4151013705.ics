@@ -1,0 +1,35 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//notice-radar//Campus DDL Calendar//ZH
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:成都医学院 · DDL 日历
+X-WR-CALDESC:成都医学院公开通知截止日期订阅日历（RFC 5545）
+X-WR-TIMEZONE:Asia/Shanghai
+BEGIN:VEVENT
+UID:4ae9f85b11b4ed39@notice-radar
+DTSTART;VALUE=DATE:20260921
+DTEND;VALUE=DATE:20260922
+SUMMARY:【截止】关于2026年下半年全国计算机等级考试报名的通知
+DESCRIPTION:来源：教务·通知公告\n原文：https://jwc.cmc.edu.cn/content.jsp?urltype=news.NewsContentUrl&wbtreeid=2021&wbnewsid=7515
+URL:https://jwc.cmc.edu.cn/content.jsp?urltype=news.NewsContentUrl&wbtreeid=2021&wbnewsid=7515
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:明天截止：关于2026年下半年全国计算机等级考试报名的通知
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:787628c4f99f6d32@notice-radar
+DTSTART;VALUE=DATE:20261122
+DTEND;VALUE=DATE:20261123
+SUMMARY:【截止】关于做好2026年下半年全国大学英语四、六级考试报名工作的通知
+DESCRIPTION:来源：教务·通知公告\n原文：https://jwc.cmc.edu.cn/content.jsp?urltype=news.NewsContentUrl&wbtreeid=2021&wbnewsid=7585
+URL:https://jwc.cmc.edu.cn/content.jsp?urltype=news.NewsContentUrl&wbtreeid=2021&wbnewsid=7585
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:明天截止：关于做好2026年下半年全国大学英语四、六级考试报名工作的通知
+END:VALARM
+END:VEVENT
+END:VCALENDAR

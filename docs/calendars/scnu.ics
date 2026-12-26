@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//notice-radar//Campus DDL Calendar//ZH
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:华南师范大学 · DDL 日历
+X-WR-CALDESC:华南师范大学公开通知截止日期订阅日历（RFC 5545）
+X-WR-TIMEZONE:Asia/Shanghai
+BEGIN:VEVENT
+UID:c323ad12442ca525@notice-radar
+DTSTART;VALUE=DATE:20260402
+DTEND;VALUE=DATE:20260403
+SUMMARY:【截止】关于法学（纪检监察创新班）选拔报名工作的通知
+DESCRIPTION:来源：法学院·本科生教学通知公告\n原文：http://fxy.scnu.edu.cn/a/20260324/1778.html
+URL:http://fxy.scnu.edu.cn/a/20260324/1778.html
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:明天截止：关于法学（纪检监察创新班）选拔报名工作的通知
+END:VALARM
+END:VEVENT
+END:VCALENDAR

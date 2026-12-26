@@ -3,23 +3,33 @@
  "name": "衡阳师范学院",
  "province": "湖南省",
  "city": "衡阳市",
- "generatedAt": "2026-12-14T03:55:04.691Z",
- "total": 3,
- "bySource": [
-  {
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务·通知公告",
-   "count": 3
-  }
- ],
+ "generatedAt": "2026-12-26T06:16:14.652Z",
+ "total": 0,
+ "bySource": [],
  "units": [
+  {
+   "id": "地理与旅游学院",
+   "name": "地理与旅游学院",
+   "sources": [],
+   "count": 0
+  },
   {
    "id": "教务",
    "name": "教务",
-   "sources": [
-    "教务·通知公告"
-   ],
-   "count": 3
+   "sources": [],
+   "count": 0
+  },
+  {
+   "id": "教育科学学院",
+   "name": "教育科学学院",
+   "sources": [],
+   "count": 0
+  },
+  {
+   "id": "外国语学院",
+   "name": "外国语学院",
+   "sources": [],
+   "count": 0
   }
  ],
  "sourceCatalog": [
@@ -28,63 +38,35 @@
    "name": "教务·通知公告",
    "url": "https://jwc.hynu.edu.cn/",
    "unit": "教务"
+  },
+  {
+   "id": "education-tzgg",
+   "name": "教育科学学院·通知公告",
+   "url": "https://jykxxy.hynu.edu.cn/yjsjy/zstz.htm",
+   "unit": "教育科学学院"
+  },
+  {
+   "id": "geo-tzgg",
+   "name": "地理与旅游学院·通知公告",
+   "url": "https://clxy.hynu.edu.cn/index/tzgg.htm",
+   "unit": "地理与旅游学院"
+  },
+  {
+   "id": "foreign-tzgg",
+   "name": "外国语学院·通知公告",
+   "url": "https://wyxy.hynu.edu.cn/bksjy/jxtz.htm",
+   "unit": "外国语学院"
   }
  ],
  "sourceChecks": {
   "jwc-tzgg": {
    "name": "教务·通知公告",
-   "checkedAt": "2026-12-14T03:37:57.603Z",
-   "lastSuccessAt": "2026-12-14T03:37:57.603Z",
+   "checkedAt": "2026-12-14T04:07:49.331Z",
+   "lastSuccessAt": "2026-12-14T04:07:49.331Z",
    "outcome": "ok",
    "status": 200,
    "items": 14
   }
  },
- "items": [
-  {
-   "id": "ccc08a700717fd4b",
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务·通知公告",
-   "school": "4143010546",
-   "title": "(2026教98)关于2026-2027学年第一学期期末考试工作的通知",
-   "url": "https://jwc.hynu.edu.cn/info/1098/8813.htm",
-   "date": null,
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-14T00:23:43.197Z",
-   "unit": "教务"
-  },
-  {
-   "id": "9eecceefb61a817a",
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务·通知公告",
-   "school": "4143010546",
-   "title": "衡阳师范学院2026年“专升本”考试普通计划拟录取名单公示",
-   "url": "https://jwc.hynu.edu.cn/info/1119/8043.htm",
-   "date": null,
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-14T00:23:43.197Z",
-   "unit": "教务"
-  },
-  {
-   "id": "9ae459206bc86f5e",
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务·通知公告",
-   "school": "4143010546",
-   "title": "衡阳师范学院2026年专升本普通计划考试注意事项",
-   "url": "https://jwc.hynu.edu.cn/info/1119/7633.htm",
-   "date": null,
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-14T00:23:43.197Z",
-   "unit": "教务"
-  }
- ]
+ "items": []
 }

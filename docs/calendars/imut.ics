@@ -1,0 +1,35 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//notice-radar//Campus DDL Calendar//ZH
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:内蒙古工业大学 · DDL 日历
+X-WR-CALDESC:内蒙古工业大学公开通知截止日期订阅日历（RFC 5545）
+X-WR-TIMEZONE:Asia/Shanghai
+BEGIN:VEVENT
+UID:cb01f4f071eaa74a@notice-radar
+DTSTART;VALUE=DATE:20261123
+DTEND;VALUE=DATE:20261124
+SUMMARY:【截止】关于组织2026年“学院+研究院”人才培养模式选拔报名的通知
+DESCRIPTION:来源：教务处·教务公告\n原文：http://jwch.imut.edu.cn/info/1038/7032.htm
+URL:http://jwch.imut.edu.cn/info/1038/7032.htm
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:明天截止：关于组织2026年“学院+研究院”人才培养模式选拔报名的通知
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:c4f3c92b70ded7b7@notice-radar
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:【截止】关于往届未毕业学生和拟提前毕业学生申请毕业资格、学位资格审核的通知
+DESCRIPTION:来源：教务处·教务公告\n原文：http://jwch.imut.edu.cn/info/1038/7043.htm
+URL:http://jwch.imut.edu.cn/info/1038/7043.htm
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:明天截止：关于往届未毕业学生和拟提前毕业学生申请毕业资格、学位资格审核的通知
+END:VALARM
+END:VEVENT
+END:VCALENDAR

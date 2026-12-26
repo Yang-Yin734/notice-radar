@@ -1,0 +1,35 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//notice-radar//Campus DDL Calendar//ZH
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:绥化学院 · DDL 日历
+X-WR-CALDESC:绥化学院公开通知截止日期订阅日历（RFC 5545）
+X-WR-TIMEZONE:Asia/Shanghai
+BEGIN:VEVENT
+UID:9374554e04fa4d9d@notice-radar
+DTSTART;VALUE=DATE:20260309
+DTEND;VALUE=DATE:20260310
+SUMMARY:【截止】关于做好2026年上半年全国计算机等级考试报名工作的通知
+DESCRIPTION:来源：教务·通知公告\n原文：https://jwc.shxy.edu.cn/info/1070/2242.htm
+URL:https://jwc.shxy.edu.cn/info/1070/2242.htm
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:明天截止：关于做好2026年上半年全国计算机等级考试报名工作的通知
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:e4f5f4ee38dc39e7@notice-radar
+DTSTART;VALUE=DATE:20260904
+DTEND;VALUE=DATE:20260905
+SUMMARY:【截止】关于做好2026年下半年全国计算机等级考试报名工作的通知
+DESCRIPTION:来源：教务·通知公告\n原文：https://jwc.shxy.edu.cn/info/1070/2278.htm
+URL:https://jwc.shxy.edu.cn/info/1070/2278.htm
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:明天截止：关于做好2026年下半年全国计算机等级考试报名工作的通知
+END:VALARM
+END:VEVENT
+END:VCALENDAR

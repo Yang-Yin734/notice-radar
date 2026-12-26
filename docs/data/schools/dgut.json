@@ -3,23 +3,33 @@
  "name": "东莞理工学院",
  "province": "广东省",
  "city": "东莞市",
- "generatedAt": "2026-12-14T03:24:34.748Z",
- "total": 5,
- "bySource": [
-  {
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务部·教务通知",
-   "count": 5
-  }
- ],
+ "generatedAt": "2026-12-26T06:16:14.652Z",
+ "total": 0,
+ "bySource": [],
  "units": [
+  {
+   "id": "电信工程与智能化学院",
+   "name": "电信工程与智能化学院",
+   "sources": [],
+   "count": 0
+  },
   {
    "id": "教务部",
    "name": "教务部",
-   "sources": [
-    "教务部·教务通知"
-   ],
-   "count": 5
+   "sources": [],
+   "count": 0
+  },
+  {
+   "id": "经济与管理学院",
+   "name": "经济与管理学院",
+   "sources": [],
+   "count": 0
+  },
+  {
+   "id": "生命健康技术学院",
+   "name": "生命健康技术学院",
+   "sources": [],
+   "count": 0
   }
  ],
  "sourceCatalog": [
@@ -28,94 +38,35 @@
    "name": "教务部·教务通知",
    "url": "https://jwb.dgut.edu.cn/tzgg/jwtz.htm",
    "unit": "教务部"
+  },
+  {
+   "id": "life-tzgg",
+   "name": "生命健康技术学院·通知公告",
+   "url": "https://smjk.dgut.edu.cn/tzgg.htm",
+   "unit": "生命健康技术学院"
+  },
+  {
+   "id": "chem-tzgg",
+   "name": "电信工程与智能化学院·通知公告",
+   "url": "https://ee.dgut.edu.cn/jxgz/tzgg.htm",
+   "unit": "电信工程与智能化学院"
+  },
+  {
+   "id": "econ-tzgg",
+   "name": "经济与管理学院·通知公告",
+   "url": "https://jgy.dgut.edu.cn/xwgg/tzggg.htm",
+   "unit": "经济与管理学院"
   }
  ],
  "sourceChecks": {
   "jwc-tzgg": {
    "name": "教务部·教务通知",
-   "checkedAt": "2026-12-14T03:14:43.370Z",
-   "lastSuccessAt": "2026-12-14T03:14:43.370Z",
+   "checkedAt": "2026-12-14T04:14:28.872Z",
+   "lastSuccessAt": "2026-12-14T04:14:28.872Z",
    "outcome": "ok",
    "status": 200,
    "items": 8
   }
  },
- "items": [
-  {
-   "id": "18d882bd4728a8a3",
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务部·教务通知",
-   "school": "dgut",
-   "title": "2026-2027学年第一学期期末考试安排",
-   "url": "https://jwb.dgut.edu.cn/info/1071/33751.htm",
-   "date": null,
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-13T07:48:55.109Z",
-   "unit": "教务部"
-  },
-  {
-   "id": "e0cd3ee5500c2e63",
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务部·教务通知",
-   "school": "dgut",
-   "title": "关于做好2026-2027学年第一学期期末考试工作的通知",
-   "url": "https://jwb.dgut.edu.cn/info/1071/33741.htm",
-   "date": null,
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-13T07:48:55.109Z",
-   "unit": "教务部"
-  },
-  {
-   "id": "91692850a282eec3",
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务部·教务通知",
-   "school": "dgut",
-   "title": "关于2026-2027学年第二学期专业（基础）选修课程网上选课的通知",
-   "url": "https://jwb.dgut.edu.cn/info/1071/33671.htm",
-   "date": null,
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "deadline": "2026-12-28",
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-13T07:48:55.109Z",
-   "unit": "教务部"
-  },
-  {
-   "id": "dgut:3efacc6acc36d9dd",
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务部·教务通知",
-   "school": "dgut",
-   "title": "2026年下半年全国大学英语四、六级考试考生须知",
-   "url": "https://jwb.dgut.edu.cn/info/1071/33631.htm",
-   "date": null,
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-13T07:48:55.109Z",
-   "unit": "教务部"
-  },
-  {
-   "id": "9e3953488c95ad60",
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务部·教务通知",
-   "school": "dgut",
-   "title": "关于做好2026级本科生学籍信息核对及补充工作的通知",
-   "url": "https://jwb.dgut.edu.cn/info/1071/33561.htm",
-   "date": null,
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-13T07:48:55.109Z",
-   "unit": "教务部"
-  }
- ]
+ "items": []
 }

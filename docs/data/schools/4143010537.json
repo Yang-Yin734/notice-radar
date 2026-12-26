@@ -3,23 +3,51 @@
  "name": "湖南农业大学",
  "province": "湖南省",
  "city": "长沙市",
- "generatedAt": "2026-12-14T03:55:04.691Z",
- "total": 4,
- "bySource": [
-  {
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务·通知公告",
-   "count": 4
-  }
- ],
+ "generatedAt": "2026-12-26T06:16:14.652Z",
+ "total": 0,
+ "bySource": [],
  "units": [
+  {
+   "id": "动物医学院",
+   "name": "动物医学院",
+   "sources": [],
+   "count": 0
+  },
+  {
+   "id": "公共管理与法学学院",
+   "name": "公共管理与法学学院",
+   "sources": [],
+   "count": 0
+  },
   {
    "id": "教务",
    "name": "教务",
-   "sources": [
-    "教务·通知公告"
-   ],
-   "count": 4
+   "sources": [],
+   "count": 0
+  },
+  {
+   "id": "商学院",
+   "name": "商学院",
+   "sources": [],
+   "count": 0
+  },
+  {
+   "id": "食品科学技术学院",
+   "name": "食品科学技术学院",
+   "sources": [],
+   "count": 0
+  },
+  {
+   "id": "水产学院",
+   "name": "水产学院",
+   "sources": [],
+   "count": 0
+  },
+  {
+   "id": "水利与土木工程学院",
+   "name": "水利与土木工程学院",
+   "sources": [],
+   "count": 0
   }
  ],
  "sourceCatalog": [
@@ -28,78 +56,53 @@
    "name": "教务·通知公告",
    "url": "https://jwc.hunau.edu.cn/",
    "unit": "教务"
+  },
+  {
+   "id": "civil-tzgg",
+   "name": "水利与土木工程学院·通知公告",
+   "url": "https://sltm.hunau.edu.cn/xyzx/tzgg/",
+   "unit": "水利与土木工程学院"
+  },
+  {
+   "id": "food-tzgg",
+   "name": "食品科学技术学院·通知公告",
+   "url": "https://spkj.hunau.edu.cn/xygk_8280/tzgg/",
+   "unit": "食品科学技术学院"
+  },
+  {
+   "id": "law-tzgg",
+   "name": "公共管理与法学学院·通知公告",
+   "url": "https://gfxy.hunau.edu.cn/tzgg_0/",
+   "unit": "公共管理与法学学院"
+  },
+  {
+   "id": "sem-tzgg",
+   "name": "商学院·通知公告",
+   "url": "https://buc.hunau.edu.cn/xygk_7716/xykx/tzgg_7725/",
+   "unit": "商学院"
+  },
+  {
+   "id": "fisheries-tzgg",
+   "name": "水产学院·通知公告",
+   "url": "https://scxy.hunau.edu.cn/xydt_9216/tztg_9218/",
+   "unit": "水产学院"
+  },
+  {
+   "id": "med-tzgg",
+   "name": "动物医学院·通知公告",
+   "url": "https://dwyxy.hunau.edu.cn/tzgg/202612/t20261211_537213.html",
+   "unit": "动物医学院"
   }
  ],
  "sourceChecks": {
   "jwc-tzgg": {
    "name": "教务·通知公告",
-   "checkedAt": "2026-12-14T03:37:50.897Z",
-   "lastSuccessAt": "2026-12-14T03:37:50.897Z",
+   "checkedAt": "2026-12-14T04:07:45.311Z",
+   "lastSuccessAt": "2026-12-14T04:07:45.311Z",
    "outcome": "ok",
    "status": 200,
    "items": 29
   }
  },
- "items": [
-  {
-   "id": "1607d2b0800e1c5e",
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务·通知公告",
-   "school": "4143010537",
-   "title": "毕业论文管理",
-   "url": "https://portal.hunau.edu.cn/",
-   "date": null,
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-14T03:37:50.912Z",
-   "unit": "教务"
-  },
-  {
-   "id": "02df0fa09569778d",
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务·通知公告",
-   "school": "4143010537",
-   "title": "成绩录入",
-   "url": "https://portal.hunau.edu.cn/",
-   "date": null,
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-14T03:37:50.912Z",
-   "unit": "教务"
-  },
-  {
-   "id": "df7f76f0f68a2979",
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务·通知公告",
-   "school": "4143010537",
-   "title": "学生网上选课",
-   "url": "https://portal.hunau.edu.cn/",
-   "date": null,
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-14T03:37:50.912Z",
-   "unit": "教务"
-  },
-  {
-   "id": "c0798bff52af658f",
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务·通知公告",
-   "school": "4143010537",
-   "title": "成绩查询",
-   "url": "https://portal.hunau.edu.cn/",
-   "date": null,
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-14T03:37:50.912Z",
-   "unit": "教务"
-  }
- ]
+ "items": []
 }

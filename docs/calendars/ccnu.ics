@@ -1,0 +1,35 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//notice-radar//Campus DDL Calendar//ZH
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:华中师范大学 · DDL 日历
+X-WR-CALDESC:华中师范大学公开通知截止日期订阅日历（RFC 5545）
+X-WR-TIMEZONE:Asia/Shanghai
+BEGIN:VEVENT
+UID:675bfcfae726ab0b@notice-radar
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+SUMMARY:【截止】关于华中师范大学首届（2026年）大学生AIGC教学应用竞赛评审结果的公示
+DESCRIPTION:来源：教务处·通知公告\n原文：https://jwc.ccnu.edu.cn/info/1102/29531.htm
+URL:https://jwc.ccnu.edu.cn/info/1102/29531.htm
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:明天截止：关于华中师范大学首届（2026年）大学生AIGC教学应用竞赛评审结果的公示
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:b97ea55d25291d6d@notice-radar
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
+SUMMARY:【截止】关于开展2027年双学士学位复合型人才项目申报工作的通知
+DESCRIPTION:来源：教务处·通知公告\n原文：https://jwc.ccnu.edu.cn/info/1103/29421.htm
+URL:https://jwc.ccnu.edu.cn/info/1103/29421.htm
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:明天截止：关于开展2027年双学士学位复合型人才项目申报工作的通知
+END:VALARM
+END:VEVENT
+END:VCALENDAR

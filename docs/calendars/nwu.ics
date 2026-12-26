@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//notice-radar//Campus DDL Calendar//ZH
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:西北大学 · DDL 日历
+X-WR-CALDESC:西北大学公开通知截止日期订阅日历（RFC 5545）
+X-WR-TIMEZONE:Asia/Shanghai
+BEGIN:VEVENT
+UID:5c6af0fe6953e431@notice-radar
+DTSTART;VALUE=DATE:20261106
+DTEND;VALUE=DATE:20261107
+SUMMARY:【截止】2026年物理学院教师系列职称第二次特别评审资格审查结果公示
+DESCRIPTION:来源：物理学院·通知公告\n原文：https://physics.nwu.edu.cn/info/1067/5859.htm
+URL:https://physics.nwu.edu.cn/info/1067/5859.htm
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:明天截止：2026年物理学院教师系列职称第二次特别评审资格审查结果公示
+END:VALARM
+END:VEVENT
+END:VCALENDAR

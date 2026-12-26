@@ -1,0 +1,35 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//notice-radar//Campus DDL Calendar//ZH
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:辽宁工程技术大学 · DDL 日历
+X-WR-CALDESC:辽宁工程技术大学公开通知截止日期订阅日历（RFC 5545）
+X-WR-TIMEZONE:Asia/Shanghai
+BEGIN:VEVENT
+UID:3c32b4f283a6f2e9@notice-radar
+DTSTART;VALUE=DATE:20260916
+DTEND;VALUE=DATE:20260917
+SUMMARY:【截止】2026年秋季学期校级选修课选课通知
+DESCRIPTION:来源：教务·通知公告\n原文：https://jwzx.lntu.edu.cn/info/1103/6578.htm
+URL:https://jwzx.lntu.edu.cn/info/1103/6578.htm
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:明天截止：2026年秋季学期校级选修课选课通知
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:1174a1517f1cc897@notice-radar
+DTSTART;VALUE=DATE:20260923
+DTEND;VALUE=DATE:20260924
+SUMMARY:【截止】关于2026年秋季学期重新学习选课和补修选课的通知
+DESCRIPTION:来源：教务·通知公告\n原文：https://jwzx.lntu.edu.cn/info/1103/6648.htm
+URL:https://jwzx.lntu.edu.cn/info/1103/6648.htm
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:明天截止：关于2026年秋季学期重新学习选课和补修选课的通知
+END:VALARM
+END:VEVENT
+END:VCALENDAR

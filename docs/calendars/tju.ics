@@ -1,0 +1,35 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//notice-radar//Campus DDL Calendar//ZH
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:天津大学 · DDL 日历
+X-WR-CALDESC:天津大学公开通知截止日期订阅日历（RFC 5545）
+X-WR-TIMEZONE:Asia/Shanghai
+BEGIN:VEVENT
+UID:fb3ad4654705eaa8@notice-radar
+DTSTART;VALUE=DATE:20260325
+DTEND;VALUE=DATE:20260326
+SUMMARY:【截止】《国际化拔尖创新人才培养计划》课程选课通知
+DESCRIPTION:来源：本科生院·通知公告\n原文：https://oaa.tju.edu.cn/info/1059/9000.htm
+URL:https://oaa.tju.edu.cn/info/1059/9000.htm
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:明天截止：《国际化拔尖创新人才培养计划》课程选课通知
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:4ce01a9eb6b3a92c@notice-radar
+DTSTART;VALUE=DATE:20260924
+DTEND;VALUE=DATE:20260925
+SUMMARY:【截止】2026年下半年全国大学英语四、六级考试报名通知
+DESCRIPTION:来源：本科生院·通知公告\n原文：https://mp.weixin.qq.com/s/CSniYqr1LfSYobIeCZA6nw
+URL:https://mp.weixin.qq.com/s/CSniYqr1LfSYobIeCZA6nw
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:明天截止：2026年下半年全国大学英语四、六级考试报名通知
+END:VALARM
+END:VEVENT
+END:VCALENDAR

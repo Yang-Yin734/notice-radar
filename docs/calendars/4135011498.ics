@@ -1,0 +1,35 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//notice-radar//Campus DDL Calendar//ZH
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:莆田学院 · DDL 日历
+X-WR-CALDESC:莆田学院公开通知截止日期订阅日历（RFC 5545）
+X-WR-TIMEZONE:Asia/Shanghai
+BEGIN:VEVENT
+UID:58b3587411dd2817@notice-radar
+DTSTART;VALUE=DATE:20251015
+DTEND;VALUE=DATE:20251016
+SUMMARY:【截止】关于做好2025-2026学年第一学期重修报名工作的通知
+DESCRIPTION:来源：教务·通知公告\n原文：https://www.ptu.edu.cn/jwc/info/1107/5091.htm
+URL:https://www.ptu.edu.cn/jwc/info/1107/5091.htm
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:明天截止：关于做好2025-2026学年第一学期重修报名工作的通知
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:42b1910eddab67e1@notice-radar
+DTSTART;VALUE=DATE:20260320
+DTEND;VALUE=DATE:20260321
+SUMMARY:【截止】关于组织2026年上半年国家级普通话水平测试报名工作的通知
+DESCRIPTION:来源：教务·通知公告\n原文：https://www.ptu.edu.cn/jwc/info/1107/5432.htm
+URL:https://www.ptu.edu.cn/jwc/info/1107/5432.htm
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:明天截止：关于组织2026年上半年国家级普通话水平测试报名工作的通知
+END:VALARM
+END:VEVENT
+END:VCALENDAR

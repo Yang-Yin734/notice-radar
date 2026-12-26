@@ -1,0 +1,35 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//notice-radar//Campus DDL Calendar//ZH
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:宿迁学院 · DDL 日历
+X-WR-CALDESC:宿迁学院公开通知截止日期订阅日历（RFC 5545）
+X-WR-TIMEZONE:Asia/Shanghai
+BEGIN:VEVENT
+UID:a824fdc800f3c77e@notice-radar
+DTSTART;VALUE=DATE:20260915
+DTEND;VALUE=DATE:20260916
+SUMMARY:【截止】关于组织2026年下半年普通话报名和测试工作的通知
+DESCRIPTION:来源：教务·通知公告\n原文：https://jwc.squ.edu.cn/info/1069/5348.htm
+URL:https://jwc.squ.edu.cn/info/1069/5348.htm
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:明天截止：关于组织2026年下半年普通话报名和测试工作的通知
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:50f4e3075c9ec305@notice-radar
+DTSTART;VALUE=DATE:20260923
+DTEND;VALUE=DATE:20260924
+SUMMARY:【截止】关于做好2026-2027学年宿迁学院微专业报名工作的通知
+DESCRIPTION:来源：教务·通知公告\n原文：https://jwc.squ.edu.cn/info/1069/5351.htm
+URL:https://jwc.squ.edu.cn/info/1069/5351.htm
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:明天截止：关于做好2026-2027学年宿迁学院微专业报名工作的通知
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//notice-radar//Campus DDL Calendar//ZH
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:青岛农业大学 · DDL 日历
+X-WR-CALDESC:青岛农业大学公开通知截止日期订阅日历（RFC 5545）
+X-WR-TIMEZONE:Asia/Shanghai
+BEGIN:VEVENT
+UID:b8a2058e47bc1d2b@notice-radar
+DTSTART;VALUE=DATE:20261115
+DTEND;VALUE=DATE:20261116
+SUMMARY:【截止】关于组织申报2026年全国高等农林院校课程思政优秀教学案例的通知
+DESCRIPTION:来源：教务·通知公告\n原文：https://jw.qau.edu.cn/content/jstz/f25866a0d3c94152bb183655b4370d60
+URL:https://jw.qau.edu.cn/content/jstz/f25866a0d3c94152bb183655b4370d60
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:明天截止：关于组织申报2026年全国高等农林院校课程思政优秀教学案例的通知
+END:VALARM
+END:VEVENT
+END:VCALENDAR

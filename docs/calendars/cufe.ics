@@ -1,0 +1,35 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//notice-radar//Campus DDL Calendar//ZH
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:中央财经大学 · DDL 日历
+X-WR-CALDESC:中央财经大学公开通知截止日期订阅日历（RFC 5545）
+X-WR-TIMEZONE:Asia/Shanghai
+BEGIN:VEVENT
+UID:90d61f606958a265@notice-radar
+DTSTART;VALUE=DATE:20261023
+DTEND;VALUE=DATE:20261024
+SUMMARY:【截止】关于做好2027届普通本科毕业生学籍信息确认和毕业图像信息采集工作的通知
+DESCRIPTION:来源：教务处·通知公告\n原文：https://jwc.cufe.edu.cn/info/1101/8159.htm
+URL:https://jwc.cufe.edu.cn/info/1101/8159.htm
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:明天截止：关于做好2027届普通本科毕业生学籍信息确认和毕业图像信息采集工作的通知
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:0730923dfd847429@notice-radar
+DTSTART;VALUE=DATE:20261125
+DTEND;VALUE=DATE:20261126
+SUMMARY:【截止】关于做好2026级普通全日制本科生网上学籍信息补充及核对确认的通知
+DESCRIPTION:来源：教务处·通知公告\n原文：https://jwc.cufe.edu.cn/info/1101/8340.htm
+URL:https://jwc.cufe.edu.cn/info/1101/8340.htm
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:明天截止：关于做好2026级普通全日制本科生网上学籍信息补充及核对确认的通知
+END:VALARM
+END:VEVENT
+END:VCALENDAR

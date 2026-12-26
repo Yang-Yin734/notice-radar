@@ -1,0 +1,35 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//notice-radar//Campus DDL Calendar//ZH
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:晋中学院 · DDL 日历
+X-WR-CALDESC:晋中学院公开通知截止日期订阅日历（RFC 5545）
+X-WR-TIMEZONE:Asia/Shanghai
+BEGIN:VEVENT
+UID:6b8f8f7cf50a523a@notice-radar
+DTSTART;VALUE=DATE:20260927
+DTEND;VALUE=DATE:20260928
+SUMMARY:【截止】关于2026-2027学年第一学期重修(补修) 报名工作的通知
+DESCRIPTION:来源：教务·通知公告\n原文：http://jwc.jzxy.edu.cn/xb_tzgg/content_103530.html
+URL:http://jwc.jzxy.edu.cn/xb_tzgg/content_103530.html
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:明天截止：关于2026-2027学年第一学期重修(补修) 报名工作的通知
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:a2e02b97fc062d2a@notice-radar
+DTSTART;VALUE=DATE:20260930
+DTEND;VALUE=DATE:20261001
+SUMMARY:【截止】关于做好2026-2027学年学籍注册工作的通知
+DESCRIPTION:来源：教务·通知公告\n原文：http://jwc.jzxy.edu.cn/xb_tzgg/content_103438.html
+URL:http://jwc.jzxy.edu.cn/xb_tzgg/content_103438.html
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:明天截止：关于做好2026-2027学年学籍注册工作的通知
+END:VALARM
+END:VEVENT
+END:VCALENDAR

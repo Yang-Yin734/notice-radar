@@ -1,0 +1,35 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//notice-radar//Campus DDL Calendar//ZH
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:江南大学 · DDL 日历
+X-WR-CALDESC:江南大学公开通知截止日期订阅日历（RFC 5545）
+X-WR-TIMEZONE:Asia/Shanghai
+BEGIN:VEVENT
+UID:4d8debc7f3863350@notice-radar
+DTSTART;VALUE=DATE:20260713
+DTEND;VALUE=DATE:20260714
+SUMMARY:【截止】关于核对2026—2027学年第一学期选课情况和补修选课的通知
+DESCRIPTION:来源：教务处·通知公告\n原文：https://jwc.jiangnan.edu.cn/info/1003/7935.htm
+URL:https://jwc.jiangnan.edu.cn/info/1003/7935.htm
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:明天截止：关于核对2026—2027学年第一学期选课情况和补修选课的通知
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:7ef386a7c5620b27@notice-radar
+DTSTART;VALUE=DATE:20260914
+DTEND;VALUE=DATE:20260915
+SUMMARY:【截止】关于2026—2027学年第一学期通识教育选修课网上选课工作的通知
+DESCRIPTION:来源：教务处·通知公告\n原文：https://jwc.jiangnan.edu.cn/info/1003/7984.htm
+URL:https://jwc.jiangnan.edu.cn/info/1003/7984.htm
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:明天截止：关于2026—2027学年第一学期通识教育选修课网上选课工作的通知
+END:VALARM
+END:VEVENT
+END:VCALENDAR

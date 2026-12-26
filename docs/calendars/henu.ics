@@ -1,0 +1,35 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//notice-radar//Campus DDL Calendar//ZH
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:河南大学 · DDL 日历
+X-WR-CALDESC:河南大学公开通知截止日期订阅日历（RFC 5545）
+X-WR-TIMEZONE:Asia/Shanghai
+BEGIN:VEVENT
+UID:6cc198056dcb680e@notice-radar
+DTSTART;VALUE=DATE:20260918
+DTEND;VALUE=DATE:20260919
+SUMMARY:【截止】经济学院2026年国家奖助学金评审工作组公示
+DESCRIPTION:来源：经济学院·通知公告\n原文：https://jjxy.henu.edu.cn/info/1041/44201.htm
+URL:https://jjxy.henu.edu.cn/info/1041/44201.htm
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:明天截止：经济学院2026年国家奖助学金评审工作组公示
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:7c2360e4ba128d3e@notice-radar
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261209
+SUMMARY:【截止】关于做好2026-2027学年第二学期选课工作的通知
+DESCRIPTION:来源：教务处·通知公告\n原文：https://jwc.henu.edu.cn/info/2357/23363.htm
+URL:https://jwc.henu.edu.cn/info/2357/23363.htm
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:明天截止：关于做好2026-2027学年第二学期选课工作的通知
+END:VALARM
+END:VEVENT
+END:VCALENDAR

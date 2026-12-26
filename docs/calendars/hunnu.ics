@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//notice-radar//Campus DDL Calendar//ZH
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:湖南师范大学 · DDL 日历
+X-WR-CALDESC:湖南师范大学公开通知截止日期订阅日历（RFC 5545）
+X-WR-TIMEZONE:Asia/Shanghai
+BEGIN:VEVENT
+UID:2d23b683895820d6@notice-radar
+DTSTART;VALUE=DATE:20261209
+DTEND;VALUE=DATE:20261210
+SUMMARY:【截止】湖南师范大学2025—2026学年教学优秀奖评审结果公示
+DESCRIPTION:来源：教务处·通知公告\n原文：https://jwc.hunnu.edu.cn/info/1094/11053.htm
+URL:https://jwc.hunnu.edu.cn/info/1094/11053.htm
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:明天截止：湖南师范大学2025—2026学年教学优秀奖评审结果公示
+END:VALARM
+END:VEVENT
+END:VCALENDAR

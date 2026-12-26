@@ -1,0 +1,35 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//notice-radar//Campus DDL Calendar//ZH
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:哈尔滨工程大学 · DDL 日历
+X-WR-CALDESC:哈尔滨工程大学公开通知截止日期订阅日历（RFC 5545）
+X-WR-TIMEZONE:Asia/Shanghai
+BEGIN:VEVENT
+UID:a267afc8aa702492@notice-radar
+DTSTART;VALUE=DATE:20260918
+DTEND;VALUE=DATE:20260919
+SUMMARY:【截止】哈尔滨工程大学数学科学学院2027年推免生预报名通知
+DESCRIPTION:来源：数学科学学院·通知公告\n原文：http://math.hrbeu.edu.cn/info/1012/3792.htm
+URL:http://math.hrbeu.edu.cn/info/1012/3792.htm
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:明天截止：哈尔滨工程大学数学科学学院2027年推免生预报名通知
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:e85278ebc918a16b@notice-radar
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261214
+SUMMARY:【截止】关于2026年哈尔滨工程大学本科课程思政优秀教学案例拟认定结果及拟推荐申报2026年黑龙江省本科高校课程思政优秀教学案例的公示
+DESCRIPTION:来源：教务处·通知公告\n原文：https://ugs.hrbeu.edu.cn/2026/1211/c2821a354552/page.htm
+URL:https://ugs.hrbeu.edu.cn/2026/1211/c2821a354552/page.htm
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:明天截止：关于2026年哈尔滨工程大学本科课程思政优秀教学案例拟认定结果及拟推荐申报2026年黑龙江省本科高校课程思政优秀教学案例的公示
+END:VALARM
+END:VEVENT
+END:VCALENDAR

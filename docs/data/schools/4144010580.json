@@ -3,23 +3,39 @@
  "name": "肇庆学院",
  "province": "广东省",
  "city": "肇庆市",
- "generatedAt": "2026-12-14T03:55:04.691Z",
- "total": 1,
- "bySource": [
-  {
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务·通知公告",
-   "count": 1
-  }
- ],
+ "generatedAt": "2026-12-26T06:16:14.652Z",
+ "total": 0,
+ "bySource": [],
  "units": [
+  {
+   "id": "环境与化学工程学院",
+   "name": "环境与化学工程学院",
+   "sources": [],
+   "count": 0
+  },
+  {
+   "id": "计算机科学与软件学院",
+   "name": "计算机科学与软件学院",
+   "sources": [],
+   "count": 0
+  },
   {
    "id": "教务",
    "name": "教务",
-   "sources": [
-    "教务·通知公告"
-   ],
-   "count": 1
+   "sources": [],
+   "count": 0
+  },
+  {
+   "id": "教育科学学院",
+   "name": "教育科学学院",
+   "sources": [],
+   "count": 0
+  },
+  {
+   "id": "外国语言文化学院",
+   "name": "外国语言文化学院",
+   "sources": [],
+   "count": 0
   }
  ],
  "sourceCatalog": [
@@ -28,33 +44,41 @@
    "name": "教务·通知公告",
    "url": "https://www.zqu.edu.cn/index/tzgg.htm",
    "unit": "教务"
+  },
+  {
+   "id": "chem-tzgg",
+   "name": "外国语言文化学院·通知公告",
+   "url": "https://wyxy.zqu.edu.cn/xydt/tzgg.htm",
+   "unit": "外国语言文化学院"
+  },
+  {
+   "id": "education-tzgg",
+   "name": "教育科学学院·通知公告",
+   "url": "https://jky.zqu.edu.cn/index/tzgg.htm",
+   "unit": "教育科学学院"
+  },
+  {
+   "id": "chem2-tzgg",
+   "name": "环境与化学工程学院·通知公告",
+   "url": "https://chem.zqu.edu.cn/index/tzgg.htm",
+   "unit": "环境与化学工程学院"
+  },
+  {
+   "id": "cs-tzgg",
+   "name": "计算机科学与软件学院·通知公告",
+   "url": "https://cs.zqu.edu.cn/index/tzgg.htm",
+   "unit": "计算机科学与软件学院"
   }
  ],
  "sourceChecks": {
   "jwc-tzgg": {
    "name": "教务·通知公告",
-   "checkedAt": "2026-12-14T03:38:47.993Z",
-   "lastSuccessAt": "2026-12-14T03:38:47.993Z",
+   "checkedAt": "2026-12-14T04:08:37.902Z",
+   "lastSuccessAt": "2026-12-14T04:08:37.902Z",
    "outcome": "ok",
    "status": 200,
    "items": 9
   }
  },
- "items": [
-  {
-   "id": "481db946961e2dcb",
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务·通知公告",
-   "school": "4144010580",
-   "title": "“就在南粤”广东省2027届普通高校毕业生系列供需对接活动—肇庆地区专场邀请函",
-   "url": "https://www.zqu.edu.cn/info/1361/144901.htm",
-   "date": null,
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-14T00:24:29.508Z",
-   "unit": "教务"
-  }
- ]
+ "items": []
 }

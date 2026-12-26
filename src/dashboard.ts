@@ -198,6 +198,12 @@ export function renderDashboard(history: History, options: DashboardOptions = {}
   .due.urgent { color:var(--accent); font-weight:600; }
   .due.over { opacity:.6; }
   .tag-watch { --c:var(--accent); font-weight:600; }
+  .share-btn { border:0; background:none; padding:0; font:inherit; font-size:11px; color:var(--muted); cursor:pointer; white-space:nowrap; }
+  .share-btn:hover { color:var(--accent); }
+  .action-card { margin-top:4px; font-size:12px; color:var(--muted); }
+  .action-card summary { cursor:pointer; user-select:none; color:var(--ink2); padding:2px 0; }
+  .action-card p { margin:4px 0 6px; line-height:1.5; }
+  .action-card .action-ops { display:flex; gap:10px; flex-wrap:wrap; }
   .item > details { grid-column:1/-1; }
   .star { grid-column:2; grid-row:1 / span 2; min-height:44px; align-self:center; border:none; background:transparent;
     color:var(--muted); cursor:pointer; display:grid; place-items:center; }
@@ -420,6 +426,7 @@ export function renderDashboard(history: History, options: DashboardOptions = {}
       </div>
       <div class="row" style="margin-top:10px">
         <button class="btn ghost" id="copy-rss" type="button">复制 RSS</button>
+        <button class="btn ghost" id="copy-cal" type="button">订阅日历</button>
         <button class="btn ghost" id="export-profile" type="button">导出配置</button>
         <button class="btn ghost" id="import-profile" type="button">导入配置</button>
         <input id="import-file" type="file" accept=".json,application/json" hidden>
@@ -741,9 +748,11 @@ export function renderDashboard(history: History, options: DashboardOptions = {}
       list.forEach(function (it) {
         var isRead = state.read.has(it.id), isFav = state.fav.has(it.id);
         var watched = hitKeywords(it, state.watch);
+        var acHtml = buildActionCardHtml(it);
         html += '<article class="item ' + (isRead ? 'read' : 'unread') + '">' +
           '<div class="meta"><span class="from">' + esc(it.sourceName) + '</span>' + dueBadge(it) +
-            '<span class="from">' + esc(timeLabel(it)) + '</span></div>' +
+            '<span class="from">' + esc(timeLabel(it)) + '</span>' +
+            '<button type="button" class="share-btn" data-share="' + esc(it.id) + '" title="复制班群播报">转发</button></div>' +
           '<a class="title" href="' + esc(it.url) + '" target="_blank" rel="noreferrer" data-open="' + esc(it.id) + '">' +
             (watched ? '<span class="tag tag-watch">关注</span>' : '') +
             (it.tag ? '<span class="tag" style="--c:' + tagColor(it.tag) + '">' + esc(it.tag) + '</span>' : '') + esc(it.title) + '</a>' +
@@ -752,7 +761,7 @@ export function renderDashboard(history: History, options: DashboardOptions = {}
             '<p>资格：全日制在校且已注册的本科生；原则上主修与微专业不属同一专业，另须满足招生简章。</p>' +
             '<p>时间：2026 年 10 月 20–31 日。每人限报一个微专业。</p>' +
             '<p>入口：校园网主页 → 本科教育教学服务平台 → 微专业申请。请自行登录官网办理。</p>' +
-            '<a href="https://www5.zzu.edu.cn/jwc/info/1125/5413.htm" target="_blank" rel="noreferrer">核对教务部原文：第二、三节</a></details>' : '') +
+            '<a href="https://www5.zzu.edu.cn/jwc/info/1125/5413.htm" target="_blank" rel="noreferrer">核对教务部原文：第二、三节</a></details>' : acHtml) +
           '<button class="star' + (isFav ? ' on' : '') + '" data-fav="' + esc(it.id) + '" aria-label="收藏" aria-pressed="' + isFav + '">' + ICON.star + '</button>' +
         '</article>';
       });
@@ -931,6 +940,13 @@ export function renderDashboard(history: History, options: DashboardOptions = {}
       var targetId = icsBtn.dataset.ics;
       var found = state.items.filter(function (x) { return x.id === targetId; })[0];
       if (found) downloadIcs(found);
+      return;
+    }
+    var shareBtn = e.target.closest('[data-share]');
+    if (shareBtn) {
+      var sid = shareBtn.dataset.share;
+      var sItem = state.items.filter(function (x) { return x.id === sid; })[0];
+      if (sItem) copyBroadcast(sItem);
     }
   });
   document.getElementById('tabbar').addEventListener('click', function (e) {
@@ -1175,14 +1191,72 @@ export function renderDashboard(history: History, options: DashboardOptions = {}
       return true;
     });
   }
-  function ensureIndex() {
-    if (schoolIndex) { renderSchoolList(document.getElementById('school-search').value); renderSchoolState(); return Promise.resolve(schoolIndex); }
+  function buildActionCardHtml(it) {
+    var text = (it.title || '') + ' ' + (it.tag || '') + ' ' + (it.sourceName || '');
+    var hasAny = function (words) {
+      return words.some(function (w) { return text.indexOf(w) >= 0; });
+    };
+    var actWords = ['报名','选课','退课','补选','重修','申请','缴费','注册','补考','缓考','转专业','推免','保研','奖学金','助学金','评优','答辩','实习','体测','四六级','CET','征集','提交'];
+    if (!it.deadline && !hasAny(actWords)) return '';
+    var actionType = hasAny(['四六级','CET','补考','缓考','考试','答辩','体测']) ? '考试与考核'
+      : hasAny(['选课','退课','补选','重修','微专业','辅修','转专业','注册']) ? '选课与学籍'
+      : hasAny(['奖学金','助学金','资助','评优','推免','保研']) ? '资助与评奖'
+      : hasAny(['报名','申请','缴费','征集','实习','提交']) ? '报名与申请' : '常规办理';
+    var audience = text.indexOf('本科') >= 0 && text.indexOf('研究') < 0 ? '本科生'
+      : text.indexOf('研究') >= 0 && text.indexOf('本科') < 0 ? '研究生'
+      : hasAny(['应届','毕业生']) ? '毕业生'
+      : text.indexOf('新生') >= 0 ? '新生' : '全体关注同学';
+    var hint = it.deadline
+      ? '截止日期 ' + esc(it.deadline) + '，请核对原文确认材料与办理入口。'
+      : '请打开原文确认具体办理时间、材料清单与系统入口。';
+    return '<details class="action-card"><summary>办事摘要 · ' + actionType + ' · ' + audience + '</summary>' +
+      '<p>' + hint + '</p>' +
+      '<div class="action-ops">' +
+        (it.deadline ? '<button type="button" class="share-btn" data-ics="' + esc(it.id) + '">导出日历 (.ics)</button>' : '') +
+        '<button type="button" class="share-btn" data-share="' + esc(it.id) + '">复制班群播报</button>' +
+      '</div></details>';
+  }
+  function copyBroadcast(it) {
+    var s = schoolById(state.school);
+    var head = [s ? s.name : '', it.sourceName || ''].filter(Boolean).join(' · ');
+    var lines = [head ? '【' + head + '】' + it.title : it.title];
+    if (it.deadline) lines.push('截止：' + it.deadline);
+    if (it.url) lines.push('原文：' + it.url);
+    var txt = lines.join(String.fromCharCode(10));
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(txt).then(function () {
+        toast('已复制班群播报');
+      }).catch(function () {
+        prompt('复制班群播报：', txt);
+      });
+    } else {
+      prompt('复制班群播报：', txt);
+    }
+  }
+  var fullIndexLoaded = false, fullIndexLoading = false;
+  function ensureFullIndex() {
+    if (fullIndexLoaded || fullIndexLoading) return Promise.resolve(schoolIndex);
+    fullIndexLoading = true;
     return fetchJson(schoolUrls('index.json')).then(function (idx) {
-      if (!idx || !idx.schools) { note('学校目录取不到（镜像/网络问题），稍后再试。'); return null; }
+      fullIndexLoading = false;
+      if (!idx || !idx.schools) return schoolIndex;
       schoolIndex = idx;
+      fullIndexLoaded = true;
       renderSchoolList(document.getElementById('school-search').value);
       renderSchoolState();
       return idx;
+    });
+  }
+  function ensureIndex() {
+    if (schoolIndex) { renderSchoolList(document.getElementById('school-search').value); renderSchoolState(); return Promise.resolve(schoolIndex); }
+    return fetchJson(schoolUrls('active-index.json')).then(function (light) {
+      if (light && light.schools && light.schools.length) {
+        schoolIndex = light;
+        renderSchoolList(document.getElementById('school-search').value);
+        renderSchoolState();
+        return light;
+      }
+      return ensureFullIndex();
     });
   }
   (function initSchoolPicker() {
@@ -1217,7 +1291,10 @@ export function renderDashboard(history: History, options: DashboardOptions = {}
         document.getElementById('unit-box').hidden ? confirmBtn : document.getElementById('unit-box');
       if (!target.hidden) target.scrollIntoView({ block: 'nearest' });
     });
-    search.addEventListener('input', function () { renderSchoolList(search.value); });
+    search.addEventListener('input', function () {
+      renderSchoolList(search.value);
+      if (String(search.value || '').trim() && !fullIndexLoaded) ensureFullIndex();
+    });
     confirmBtn.addEventListener('click', function () {
       var s = schoolById(state.pendingSchool);
       if (!s) { note('先在上面选一所学校。'); return; }
@@ -1492,6 +1569,21 @@ export function renderDashboard(history: History, options: DashboardOptions = {}
         });
       } else {
         prompt('复制 RSS 订阅链接：', rssUrl);
+      }
+    });
+  }
+  var copyCalBtn = document.getElementById('copy-cal');
+  if (copyCalBtn) {
+    copyCalBtn.addEventListener('click', function () {
+      var calUrl = 'https://yang-yin734.github.io/notice-radar-site/' + (state.school ? 'calendars/' + encodeURIComponent(state.school) + '.ics' : 'calendar.ics');
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(calUrl).then(function () {
+          toast('已复制日历订阅链接');
+        }).catch(function () {
+          prompt('复制日历订阅链接：', calUrl);
+        });
+      } else {
+        prompt('复制日历订阅链接：', calUrl);
       }
     });
   }
