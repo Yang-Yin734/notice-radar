@@ -3,16 +3,57 @@
  "name": "郑州工商学院",
  "province": "河南省",
  "city": "郑州市",
- "generatedAt": "2026-12-26T06:16:14.652Z",
- "total": 5,
+ "generatedAt": "2026-12-26T06:33:38.216Z",
+ "total": 36,
  "bySource": [
+  {
+   "sourceId": "info-tzgg",
+   "sourceName": "信息工程学院·通知公告",
+   "count": 4
+  },
+  {
+   "sourceId": "engineering-tzgg",
+   "sourceName": "工学院·通知公告",
+   "count": 4
+  },
+  {
+   "sourceId": "law-tzgg",
+   "sourceName": "文法学院·通知公告",
+   "count": 14
+  },
   {
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
    "count": 5
+  },
+  {
+   "sourceId": "csxy-tzgg",
+   "sourceName": "财税学院·通知公告",
+   "count": 1
+  },
+  {
+   "sourceId": "cxcyxy-tzgg",
+   "sourceName": "创新创业学院·通知公告",
+   "count": 8
   }
  ],
  "units": [
+  {
+   "id": "文法学院",
+   "name": "文法学院",
+   "sources": [
+    "文法学院·通知公告"
+   ],
+   "count": 14
+  },
+  {
+   "id": "创新创业学院",
+   "name": "创新创业学院",
+   "sources": [
+    "创新创业学院·通知公告"
+   ],
+   "count": 8
+  },
   {
    "id": "教务",
    "name": "教务",
@@ -22,38 +63,32 @@
    "count": 5
   },
   {
-   "id": "财税学院",
-   "name": "财税学院",
-   "sources": [],
-   "count": 0
-  },
-  {
-   "id": "创新创业学院",
-   "name": "创新创业学院",
-   "sources": [],
-   "count": 0
-  },
-  {
    "id": "工学院",
    "name": "工学院",
-   "sources": [],
-   "count": 0
-  },
-  {
-   "id": "兰考学院",
-   "name": "兰考学院",
-   "sources": [],
-   "count": 0
-  },
-  {
-   "id": "文法学院",
-   "name": "文法学院",
-   "sources": [],
-   "count": 0
+   "sources": [
+    "工学院·通知公告"
+   ],
+   "count": 4
   },
   {
    "id": "信息工程学院",
    "name": "信息工程学院",
+   "sources": [
+    "信息工程学院·通知公告"
+   ],
+   "count": 4
+  },
+  {
+   "id": "财税学院",
+   "name": "财税学院",
+   "sources": [
+    "财税学院·通知公告"
+   ],
+   "count": 1
+  },
+  {
+   "id": "兰考学院",
+   "name": "兰考学院",
    "sources": [],
    "count": 0
   }
@@ -105,14 +140,107 @@
  "sourceChecks": {
   "jwc-tzgg": {
    "name": "教务·通知公告",
-   "checkedAt": "2026-12-14T04:06:14.009Z",
+   "checkedAt": "2026-12-26T06:28:54.559Z",
    "lastSuccessAt": "2026-12-14T04:06:14.009Z",
+   "outcome": "network",
+   "status": null,
+   "items": 0
+  },
+  "law-tzgg": {
+   "name": "文法学院·通知公告",
+   "checkedAt": "2026-12-26T06:28:53.439Z",
+   "lastSuccessAt": "2026-12-26T06:28:53.439Z",
    "outcome": "ok",
    "status": 200,
-   "items": 8
+   "items": 30
+  },
+  "cxcyxy-tzgg": {
+   "name": "创新创业学院·通知公告",
+   "checkedAt": "2026-12-26T06:28:53.439Z",
+   "lastSuccessAt": "2026-12-26T06:28:53.439Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 29
+  },
+  "engineering-tzgg": {
+   "name": "工学院·通知公告",
+   "checkedAt": "2026-12-26T06:28:53.439Z",
+   "lastSuccessAt": "2026-12-26T06:28:53.439Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 5
+  },
+  "info-tzgg": {
+   "name": "信息工程学院·通知公告",
+   "checkedAt": "2026-12-26T06:28:53.439Z",
+   "lastSuccessAt": "2026-12-26T06:28:53.439Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 5
+  },
+  "lankao-tzgg": {
+   "name": "兰考学院·通知公告",
+   "checkedAt": "2026-12-26T06:28:53.439Z",
+   "lastSuccessAt": "2026-12-26T06:28:53.439Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 5
+  },
+  "csxy-tzgg": {
+   "name": "财税学院·通知公告",
+   "checkedAt": "2026-12-26T06:28:53.439Z",
+   "lastSuccessAt": "2026-12-26T06:28:53.439Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 5
   }
  },
  "items": [
+  {
+   "id": "b2bc1c0d2f502395",
+   "sourceId": "info-tzgg",
+   "sourceName": "信息工程学院·通知公告",
+   "school": "4141013507",
+   "title": "信息工程学院关于开展2027届本科毕业设计开题答辩的通知",
+   "url": "http://xxgcxy.ztbu.edu.cn/2026_12/17_23/content-79458.html",
+   "date": "2026-12-17",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-26T06:28:53.454Z",
+   "unit": "信息工程学院"
+  },
+  {
+   "id": "0fdbdbca626d7acc",
+   "sourceId": "engineering-tzgg",
+   "sourceName": "工学院·通知公告",
+   "school": "4141013507",
+   "title": "关于开展工学院2027届毕业论文（设计）开题答辩的通知",
+   "url": "http://gxy.ztbu.edu.cn/2026_12/15_13/content-79297.html",
+   "date": "2026-12-15",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-26T06:28:53.454Z",
+   "unit": "工学院"
+  },
+  {
+   "id": "94e32e923227579c",
+   "sourceId": "law-tzgg",
+   "sourceName": "文法学院·通知公告",
+   "school": "4141013507",
+   "title": "文法学院关于2027届毕业论文开题答辩安排的通知",
+   "url": "http://wfxywz.ztbu.edu.cn/2026_12/14_17/content-79365.html",
+   "date": "2026-12-14",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-26T06:28:53.454Z",
+   "unit": "文法学院"
+  },
   {
    "id": "f091d7ee40e70a34",
    "sourceId": "jwc-tzgg",
@@ -127,6 +255,21 @@
    "tier": "urgent",
    "firstSeenAt": "2026-12-14T03:36:32.438Z",
    "unit": "教务"
+  },
+  {
+   "id": "655d8cc43fe5bd21",
+   "sourceId": "engineering-tzgg",
+   "sourceName": "工学院·通知公告",
+   "school": "4141013507",
+   "title": "工学院2027届本科毕业论文（设计） 开题答辩工作实施方案",
+   "url": "http://gxy.ztbu.edu.cn/2026_12/08_16/content-78673.html",
+   "date": "2026-12-08",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-26T06:28:53.454Z",
+   "unit": "工学院"
   },
   {
    "id": "55c9f69a3bfb646e",
@@ -175,6 +318,99 @@
    "unit": "教务"
   },
   {
+   "id": "ca39d48132c315e8",
+   "sourceId": "info-tzgg",
+   "sourceName": "信息工程学院·通知公告",
+   "school": "4141013507",
+   "title": "河南省教育厅关于公布2026年河南省本科高校“专创融合特色示范课程结项名单的通知",
+   "url": "http://xxgcxy.ztbu.edu.cn/2026_11/14_22/content-77358.html",
+   "date": "2026-11-14",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-26T06:28:53.454Z",
+   "unit": "信息工程学院"
+  },
+  {
+   "id": "109c611214f34568",
+   "sourceId": "engineering-tzgg",
+   "sourceName": "工学院·通知公告",
+   "school": "4141013507",
+   "title": "往届学生申请补发毕业证的工作通知",
+   "url": "http://gxy.ztbu.edu.cn/2026_11/09_09/content-77016.html",
+   "date": "2026-11-09",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2026-11-19",
+   "tier": "digest",
+   "firstSeenAt": "2026-12-26T06:28:53.454Z",
+   "unit": "工学院"
+  },
+  {
+   "id": "963cd96ebe4bfebb",
+   "sourceId": "info-tzgg",
+   "sourceName": "信息工程学院·通知公告",
+   "school": "4141013507",
+   "title": "关于规范2027届本科毕业设计管理系统使用工作的通知",
+   "url": "http://xxgcxy.ztbu.edu.cn/2026_11/09_22/content-77456.html",
+   "date": "2026-11-09",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-26T06:28:53.454Z",
+   "unit": "信息工程学院"
+  },
+  {
+   "id": "3eeda9d6c16b25c7",
+   "sourceId": "info-tzgg",
+   "sourceName": "信息工程学院·通知公告",
+   "school": "4141013507",
+   "title": "关于信息工程学院往届学生申请补发补授毕业证的工作通知",
+   "url": "http://xxgcxy.ztbu.edu.cn/2026_11/09_21/content-77453.html",
+   "date": "2026-11-09",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2026-11-20",
+   "tier": "digest",
+   "firstSeenAt": "2026-12-26T06:28:53.454Z",
+   "unit": "信息工程学院"
+  },
+  {
+   "id": "35c21bac3cdfd717",
+   "sourceId": "law-tzgg",
+   "sourceName": "文法学院·通知公告",
+   "school": "4141013507",
+   "title": "关于2026年秋季全国高校“听力随身练”大学英语听力学习大赛报名的通知",
+   "url": "http://wfxywz.ztbu.edu.cn/2026_10/30_13/content-76546.html",
+   "date": "2026-10-30",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2026-12-12",
+   "tier": "digest",
+   "firstSeenAt": "2026-12-26T06:28:53.454Z",
+   "unit": "文法学院"
+  },
+  {
+   "id": "0028de0409c97783",
+   "sourceId": "csxy-tzgg",
+   "sourceName": "财税学院·通知公告",
+   "school": "4141013507",
+   "title": "关于第十四届全国高校商业精英挑战赛会计与商业管理案例竞赛的通知",
+   "url": "http://csxy.ztbu.edu.cn/2026_10/30_19/content-76567.html",
+   "date": "2026-10-30",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-26T06:28:53.454Z",
+   "unit": "财税学院"
+  },
+  {
    "id": "5ef8de6da5a295aa",
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
@@ -188,6 +424,326 @@
    "tier": "urgent",
    "firstSeenAt": "2026-12-14T03:36:32.438Z",
    "unit": "教务"
+  },
+  {
+   "id": "0fb662ec868c7ce7",
+   "sourceId": "engineering-tzgg",
+   "sourceName": "工学院·通知公告",
+   "school": "4141013507",
+   "title": "工学院2027届毕业论文（设计）选题工作方案",
+   "url": "http://gxy.ztbu.edu.cn/2026_09/28_15/content-75095.html",
+   "date": "2026-09-28",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-26T06:28:53.454Z",
+   "unit": "工学院"
+  },
+  {
+   "id": "da0c73a39d2a8ede",
+   "sourceId": "law-tzgg",
+   "sourceName": "文法学院·通知公告",
+   "school": "4141013507",
+   "title": "2026年“外研社国才杯”“理解当代中国”全国大学生外语能力大赛校园选拔赛报名通知",
+   "url": "http://wfxywz.ztbu.edu.cn/2026_07/15_19/content-74508.html",
+   "date": "2026-07-15",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2026-07-01",
+   "tier": "digest",
+   "firstSeenAt": "2026-12-26T06:28:53.454Z",
+   "unit": "文法学院"
+  },
+  {
+   "id": "b35f8c62a751a0d7",
+   "sourceId": "law-tzgg",
+   "sourceName": "文法学院·通知公告",
+   "school": "4141013507",
+   "title": "关于2026年全国大学生英语竞赛证书领取的通知",
+   "url": "http://wfxywz.ztbu.edu.cn/2026_06/05_09/content-73257.html",
+   "date": "2026-06-05",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-26T06:28:53.454Z",
+   "unit": "文法学院"
+  },
+  {
+   "id": "75ec1e945ad11397",
+   "sourceId": "law-tzgg",
+   "sourceName": "文法学院·通知公告",
+   "school": "4141013507",
+   "title": "文法学院关于2025级转专业资格审核初审通过学生名单的公示",
+   "url": "http://wfxywz.ztbu.edu.cn/2026_05/07_08/content-71917.html",
+   "date": "2026-05-07",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-26T06:28:53.454Z",
+   "unit": "文法学院"
+  },
+  {
+   "id": "ffe386c1c9c0e60b",
+   "sourceId": "law-tzgg",
+   "sourceName": "文法学院·通知公告",
+   "school": "4141013507",
+   "title": "关于2026年春季全国高校“听力随身练”大学英语听力学习大赛河南省赛报名的通知",
+   "url": "http://wfxywz.ztbu.edu.cn/2026_04/27_08/content-71643.html",
+   "date": "2026-04-27",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2026-06-13",
+   "tier": "digest",
+   "firstSeenAt": "2026-12-26T06:28:53.454Z",
+   "unit": "文法学院"
+  },
+  {
+   "id": "46e36a1e05f26bb0",
+   "sourceId": "law-tzgg",
+   "sourceName": "文法学院·通知公告",
+   "school": "4141013507",
+   "title": "关于文法学院开展2025级学生转专业工作的通知",
+   "url": "http://wfxywz.ztbu.edu.cn/2026_04/23_08/content-71350.html",
+   "date": "2026-04-23",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-26T06:28:53.454Z",
+   "unit": "文法学院"
+  },
+  {
+   "id": "427289f01f20789d",
+   "sourceId": "law-tzgg",
+   "sourceName": "文法学院·通知公告",
+   "school": "4141013507",
+   "title": "关于文法学院第六届英文话剧大赛报名的通知",
+   "url": "http://wfxywz.ztbu.edu.cn/2026_04/16_20/content-71050.html",
+   "date": "2026-04-16",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2026-04-30",
+   "tier": "digest",
+   "firstSeenAt": "2026-12-26T06:28:53.454Z",
+   "unit": "文法学院"
+  },
+  {
+   "id": "ca3c6f96f94f6153",
+   "sourceId": "law-tzgg",
+   "sourceName": "文法学院·通知公告",
+   "school": "4141013507",
+   "title": "关于第六届“外教社·词达人杯”全国大学生英语词汇能力大赛报名的通知",
+   "url": "http://wfxywz.ztbu.edu.cn/2026_04/16_20/content-71049.html",
+   "date": "2026-04-16",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2026-05-17",
+   "tier": "digest",
+   "firstSeenAt": "2026-12-26T06:28:53.454Z",
+   "unit": "文法学院"
+  },
+  {
+   "id": "45f27857760e82ba",
+   "sourceId": "law-tzgg",
+   "sourceName": "文法学院·通知公告",
+   "school": "4141013507",
+   "title": "关于第十届全国高校大学生外语水平能力大赛报名的通知",
+   "url": "http://wfxywz.ztbu.edu.cn/2026_04/16_19/content-71046.html",
+   "date": "2026-04-16",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-26T06:28:53.454Z",
+   "unit": "文法学院"
+  },
+  {
+   "id": "b14caa441475cba6",
+   "sourceId": "law-tzgg",
+   "sourceName": "文法学院·通知公告",
+   "school": "4141013507",
+   "title": "文法学院关于2026届毕业论文答辩安排的通知",
+   "url": "http://wfxywz.ztbu.edu.cn/2026_04/16_12/content-71245.html",
+   "date": "2026-04-16",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-26T06:28:53.454Z",
+   "unit": "文法学院"
+  },
+  {
+   "id": "55065d3497f1eba2",
+   "sourceId": "law-tzgg",
+   "sourceName": "文法学院·通知公告",
+   "school": "4141013507",
+   "title": "2026年全国大学生英语竞赛初赛安排通知",
+   "url": "http://wfxywz.ztbu.edu.cn/2026_04/03_20/content-70600.html",
+   "date": "2026-04-03",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-26T06:28:53.454Z",
+   "unit": "文法学院"
+  },
+  {
+   "id": "c74b0a0f6822454d",
+   "sourceId": "law-tzgg",
+   "sourceName": "文法学院·通知公告",
+   "school": "4141013507",
+   "title": "关于2026年郑州工商学院大学英语写作比赛报名的通知",
+   "url": "http://wfxywz.ztbu.edu.cn/2026_04/03_20/content-70599.html",
+   "date": "2026-04-03",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-26T06:28:53.454Z",
+   "unit": "文法学院"
+  },
+  {
+   "id": "22ffc54a0b82ded0",
+   "sourceId": "law-tzgg",
+   "sourceName": "文法学院·通知公告",
+   "school": "4141013507",
+   "title": "第31届中国日报社“21世纪杯”全国大学生英语演讲比赛报名通知",
+   "url": "http://wfxywz.ztbu.edu.cn/2026_03/20_16/content-69842.html",
+   "date": "2026-03-20",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2026-04-17",
+   "tier": "digest",
+   "firstSeenAt": "2026-12-26T06:28:53.454Z",
+   "unit": "文法学院"
+  },
+  {
+   "id": "56092206f1f76124",
+   "sourceId": "cxcyxy-tzgg",
+   "sourceName": "创新创业学院·通知公告",
+   "school": "4141013507",
+   "title": "关于我校第三届全国大学生职业规划大赛校赛获奖情况的公示",
+   "url": "http://cxcyxy.ztbu.edu.cn/2025_12/30_08/content-68824.html",
+   "date": "2025-12-30",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-26T06:28:53.454Z",
+   "unit": "创新创业学院"
+  },
+  {
+   "id": "73585c21f42900de",
+   "sourceId": "cxcyxy-tzgg",
+   "sourceName": "创新创业学院·通知公告",
+   "school": "4141013507",
+   "title": "第三届全国大学生职业规划大赛进入校赛总决赛名单",
+   "url": "http://cxcyxy.ztbu.edu.cn/2025_12/21_14/content-68479.html",
+   "date": "2025-12-21",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-26T06:28:53.454Z",
+   "unit": "创新创业学院"
+  },
+  {
+   "id": "d0699dafbc2d47d4",
+   "sourceId": "cxcyxy-tzgg",
+   "sourceName": "创新创业学院·通知公告",
+   "school": "4141013507",
+   "title": "关于转发河南省教育厅关于征集河南省大学生创新创业大赛(2025)竞赛命题的通知",
+   "url": "http://cxcyxy.ztbu.edu.cn/2025_03/26_08/content-61546.html",
+   "date": "2025-03-26",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-26T06:28:53.454Z",
+   "unit": "创新创业学院"
+  },
+  {
+   "id": "2dff3844ab4c7710",
+   "sourceId": "cxcyxy-tzgg",
+   "sourceName": "创新创业学院·通知公告",
+   "school": "4141013507",
+   "title": "郑州工商学院关于第二届全国大学生职业规划大赛校赛成绩及获奖名单公示",
+   "url": "http://cxcyxy.ztbu.edu.cn/2024_12/24_14/content-60235.html",
+   "date": "2024-12-24",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-26T06:28:53.454Z",
+   "unit": "创新创业学院"
+  },
+  {
+   "id": "3abb72d74ea9282b",
+   "sourceId": "cxcyxy-tzgg",
+   "sourceName": "创新创业学院·通知公告",
+   "school": "4141013507",
+   "title": "郑州工商学院关于第二届全国大学生职业规划大赛晋级校赛成绩及获奖名单公示",
+   "url": "http://cxcyxy.ztbu.edu.cn/2024_12/17_20/content-60090.html",
+   "date": "2024-12-17",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-26T06:28:53.454Z",
+   "unit": "创新创业学院"
+  },
+  {
+   "id": "0b68c4a8e553a14e",
+   "sourceId": "cxcyxy-tzgg",
+   "sourceName": "创新创业学院·通知公告",
+   "school": "4141013507",
+   "title": "关于举办2024年全国高校商业精英挑战赛创新创业竞赛“精创教育杯”创业模拟赛道河南省赛的通知",
+   "url": "http://cxcyxy.ztbu.edu.cn/2024_12/02_09/content-58989.html",
+   "date": "2024-12-02",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-26T06:28:53.454Z",
+   "unit": "创新创业学院"
+  },
+  {
+   "id": "ee3caf48c32e82b2",
+   "sourceId": "cxcyxy-tzgg",
+   "sourceName": "创新创业学院·通知公告",
+   "school": "4141013507",
+   "title": "关于公布郑州工商学院第一届创新创业教育系列活动先进集体和个人名单的通知",
+   "url": "http://cxcyxy.ztbu.edu.cn/2024_10/25_08/content-57899.html",
+   "date": "2024-10-25",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-26T06:28:53.454Z",
+   "unit": "创新创业学院"
+  },
+  {
+   "id": "51882be6b13a6ff7",
+   "sourceId": "cxcyxy-tzgg",
+   "sourceName": "创新创业学院·通知公告",
+   "school": "4141013507",
+   "title": "关于举办第十一届国际高校BIM毕业设计创新大赛的通知",
+   "url": "http://cxcyxy.ztbu.edu.cn/2024_10/09_08/content-57333.html",
+   "date": "2024-10-09",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-26T06:28:53.454Z",
+   "unit": "创新创业学院"
   }
  ]
 }

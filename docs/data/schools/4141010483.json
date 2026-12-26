@@ -3,33 +3,62 @@
  "name": "商丘师范学院",
  "province": "河南省",
  "city": "商丘市",
- "generatedAt": "2026-12-26T06:16:14.652Z",
- "total": 0,
- "bySource": [],
+ "generatedAt": "2026-12-26T06:33:38.216Z",
+ "total": 21,
+ "bySource": [
+  {
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "count": 6
+  },
+  {
+   "sourceId": "life-tzgg",
+   "sourceName": "生物与食品学院·通知公告",
+   "count": 1
+  },
+  {
+   "sourceId": "info-tzgg",
+   "sourceName": "低空技术与空间信息学院·通知公告",
+   "count": 8
+  },
+  {
+   "sourceId": "education-tzgg",
+   "sourceName": "教师教育学部·通知公告",
+   "count": 6
+  }
+ ],
  "units": [
   {
    "id": "低空技术与空间信息学院",
    "name": "低空技术与空间信息学院",
-   "sources": [],
-   "count": 0
+   "sources": [
+    "低空技术与空间信息学院·通知公告"
+   ],
+   "count": 8
   },
   {
    "id": "教师教育学部",
    "name": "教师教育学部",
-   "sources": [],
-   "count": 0
+   "sources": [
+    "教师教育学部·通知公告"
+   ],
+   "count": 6
   },
   {
    "id": "教务",
    "name": "教务",
-   "sources": [],
-   "count": 0
+   "sources": [
+    "教务·通知公告"
+   ],
+   "count": 6
   },
   {
    "id": "生物与食品学院",
    "name": "生物与食品学院",
-   "sources": [],
-   "count": 0
+   "sources": [
+    "生物与食品学院·通知公告"
+   ],
+   "count": 1
   }
  ],
  "sourceCatalog": [
@@ -61,12 +90,356 @@
  "sourceChecks": {
   "jwc-tzgg": {
    "name": "教务·通知公告",
-   "checkedAt": "2026-12-14T04:05:48.902Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-26T06:26:16.308Z",
+   "lastSuccessAt": "2026-12-26T06:26:16.308Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 37
+  },
+  "info-tzgg": {
+   "name": "低空技术与空间信息学院·通知公告",
+   "checkedAt": "2026-12-26T06:26:13.638Z",
+   "lastSuccessAt": "2026-12-26T06:26:13.638Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 10
+  },
+  "life-tzgg": {
+   "name": "生物与食品学院·通知公告",
+   "checkedAt": "2026-12-26T06:26:13.638Z",
+   "lastSuccessAt": "2026-12-26T06:26:13.638Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 9
+  },
+  "education-tzgg": {
+   "name": "教师教育学部·通知公告",
+   "checkedAt": "2026-12-26T06:26:13.638Z",
+   "lastSuccessAt": "2026-12-26T06:26:13.638Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 10
   }
  },
- "items": []
+ "items": [
+  {
+   "id": "64b8f3ef3c97d86b",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4141010483",
+   "title": "2027年硕士研究生考试考生注意事项",
+   "url": "https://jwc.sqnu.edu.cn/info/1028/10993.htm",
+   "date": "2026-12-11",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-26T06:26:16.320Z",
+   "unit": "教务"
+  },
+  {
+   "id": "b67b9d0dd3ffe831",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4141010483",
+   "title": "关于做好2026年下半年全国大学英语四、六级考试考生申请合理便利工作的通知",
+   "url": "https://jwc.sqnu.edu.cn/info/1030/10941.htm",
+   "date": "2026-09-14",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2026-09-14",
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-26T06:26:16.320Z",
+   "unit": "教务"
+  },
+  {
+   "id": "33a3f073a2e9325d",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4141010483",
+   "title": "2026年下半年全国大学英语四、六级考试报考通知",
+   "url": "https://jwc.sqnu.edu.cn/info/1030/10940.htm",
+   "date": "2026-09-14",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-26T06:26:16.320Z",
+   "unit": "教务"
+  },
+  {
+   "id": "fe0b489af8c29592",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4141010483",
+   "title": "关于做好2026年上半年全国大学英语四、六级考试考生申请合理便利工作的通知",
+   "url": "https://jwc.sqnu.edu.cn/info/1030/10848.htm",
+   "date": "2026-03-24",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2026-03-24",
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-26T06:26:16.320Z",
+   "unit": "教务"
+  },
+  {
+   "id": "97fd8fe23b812a30",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4141010483",
+   "title": "关于2026年上半年全国大学英语四、六级考试报名的补充通知",
+   "url": "https://jwc.sqnu.edu.cn/info/1030/10841.htm",
+   "date": "2026-03-13",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2026-03-27",
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-26T06:26:16.320Z",
+   "unit": "教务"
+  },
+  {
+   "id": "dbf41efa1b13d4c5",
+   "sourceId": "life-tzgg",
+   "sourceName": "生物与食品学院·通知公告",
+   "school": "4141010483",
+   "title": "生物与食品学院2025-2026学年拟接收转专业人数及考核工作方案",
+   "url": "https://smkxxy.sqnu.edu.cn/info/1158/12946.htm",
+   "date": "2026-01-11",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-26T06:26:13.650Z",
+   "unit": "生物与食品学院"
+  },
+  {
+   "id": "f41c646c3ef319b3",
+   "sourceId": "info-tzgg",
+   "sourceName": "低空技术与空间信息学院·通知公告",
+   "school": "4141010483",
+   "title": "测绘与规划学院关于2025年国家奖助学金结果的公示",
+   "url": "https://kxxy.sqnu.edu.cn/info/1053/9172.htm",
+   "date": "2025-09-22",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-26T06:26:13.650Z",
+   "unit": "低空技术与空间信息学院"
+  },
+  {
+   "id": "de24e1d633ca368e",
+   "sourceId": "info-tzgg",
+   "sourceName": "低空技术与空间信息学院·通知公告",
+   "school": "4141010483",
+   "title": "2024-2025学年测绘与规划学院三好学生、三好学生标兵、优秀学生干部、先进班集体名单公示",
+   "url": "https://kxxy.sqnu.edu.cn/info/1053/9168.htm",
+   "date": "2025-09-19",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-26T06:26:13.650Z",
+   "unit": "低空技术与空间信息学院"
+  },
+  {
+   "id": "c9fa140c1505228f",
+   "sourceId": "education-tzgg",
+   "sourceName": "教师教育学部·通知公告",
+   "school": "4141010483",
+   "title": "商丘师范学院关于举行2026届师范教育专业毕业生实习技能展示暨省级教学技能选拔赛的通知",
+   "url": "https://jsjyxb.sqnu.edu.cn/info/1039/1447.htm",
+   "date": "2025-09-14",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-26T06:26:13.650Z",
+   "unit": "教师教育学部"
+  },
+  {
+   "id": "3e066346f13215e5",
+   "sourceId": "education-tzgg",
+   "sourceName": "教师教育学部·通知公告",
+   "school": "4141010483",
+   "title": "转发：《河南省教育厅办公室关于举办第二十三届高等学校师范类专业毕业生教学技能比赛的通知》",
+   "url": "https://jsjyxb.sqnu.edu.cn/info/1039/1448.htm",
+   "date": "2025-09-06",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-26T06:26:13.650Z",
+   "unit": "教师教育学部"
+  },
+  {
+   "id": "e0aa0edec7ea4ce3",
+   "sourceId": "education-tzgg",
+   "sourceName": "教师教育学部·通知公告",
+   "school": "4141010483",
+   "title": "关于2024年度“弘扬践行教育家精神”师德主题教育活动先进单位的公示",
+   "url": "https://jsjyxb.sqnu.edu.cn/info/1039/1449.htm",
+   "date": "2025-01-02",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-26T06:26:13.650Z",
+   "unit": "教师教育学部"
+  },
+  {
+   "id": "8eb1d94f17dbac29",
+   "sourceId": "info-tzgg",
+   "sourceName": "低空技术与空间信息学院·通知公告",
+   "school": "4141010483",
+   "title": "测绘与规划学院关于2024年校内奖学金结果的公示",
+   "url": "https://kxxy.sqnu.edu.cn/info/1053/8901.htm",
+   "date": "2024-10-08",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-26T06:26:13.650Z",
+   "unit": "低空技术与空间信息学院"
+  },
+  {
+   "id": "a1017b2d5c084c37",
+   "sourceId": "info-tzgg",
+   "sourceName": "低空技术与空间信息学院·通知公告",
+   "school": "4141010483",
+   "title": "测绘与规划学院关于2024年国家奖助学金结果的公示",
+   "url": "https://kxxy.sqnu.edu.cn/info/1053/8892.htm",
+   "date": "2024-09-25",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-26T06:26:13.650Z",
+   "unit": "低空技术与空间信息学院"
+  },
+  {
+   "id": "50b14590bc306b78",
+   "sourceId": "info-tzgg",
+   "sourceName": "低空技术与空间信息学院·通知公告",
+   "school": "4141010483",
+   "title": "2023-2024学年三好学生、三好学生标兵、优秀学生干部和先进班集体推荐名单公示",
+   "url": "https://kxxy.sqnu.edu.cn/info/1053/8880.htm",
+   "date": "2024-09-20",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-26T06:26:13.650Z",
+   "unit": "低空技术与空间信息学院"
+  },
+  {
+   "id": "b00aafba35a1572f",
+   "sourceId": "education-tzgg",
+   "sourceName": "教师教育学部·通知公告",
+   "school": "4141010483",
+   "title": "商丘师范学院关于举办第十届\"田家炳杯\"全国师范院校师范生教学技能竞赛的通知",
+   "url": "https://jsjyxb.sqnu.edu.cn/info/1039/1450.htm",
+   "date": "2024-09-14",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-26T06:26:13.650Z",
+   "unit": "教师教育学部"
+  },
+  {
+   "id": "26745d9cfc6deb4b",
+   "sourceId": "education-tzgg",
+   "sourceName": "教师教育学部·通知公告",
+   "school": "4141010483",
+   "title": "关于举办第十届“田家炳杯”全国师范院校师范生教学技能竞赛的通知",
+   "url": "https://jsjyxb.sqnu.edu.cn/info/1039/1451.htm",
+   "date": "2024-09-11",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-26T06:26:13.650Z",
+   "unit": "教师教育学部"
+  },
+  {
+   "id": "8e7af156199b7c1e",
+   "sourceId": "education-tzgg",
+   "sourceName": "教师教育学部·通知公告",
+   "school": "4141010483",
+   "title": "转发：《河南省教育厅办公室关于举办第二十二届高等学校师范类专业毕业生教学技能比赛的通知》",
+   "url": "https://jsjyxb.sqnu.edu.cn/info/1039/1452.htm",
+   "date": "2024-08-27",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-26T06:26:13.650Z",
+   "unit": "教师教育学部"
+  },
+  {
+   "id": "ab7c9b1a49a804a9",
+   "sourceId": "info-tzgg",
+   "sourceName": "低空技术与空间信息学院·通知公告",
+   "school": "4141010483",
+   "title": "测绘与规划学院2024年优秀毕业生评选结果公示",
+   "url": "https://kxxy.sqnu.edu.cn/info/1053/8707.htm",
+   "date": "2024-04-13",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-26T06:26:13.650Z",
+   "unit": "低空技术与空间信息学院"
+  },
+  {
+   "id": "fcd06a851a5da1b2",
+   "sourceId": "info-tzgg",
+   "sourceName": "低空技术与空间信息学院·通知公告",
+   "school": "4141010483",
+   "title": "关于拟推荐2023年河南省普通高等学校三好学生、优秀学生干部、先进班集体的公示",
+   "url": "https://kxxy.sqnu.edu.cn/info/1053/8476.htm",
+   "date": "2023-06-26",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-26T06:26:13.650Z",
+   "unit": "低空技术与空间信息学院"
+  },
+  {
+   "id": "3e81fe38117ff13e",
+   "sourceId": "info-tzgg",
+   "sourceName": "低空技术与空间信息学院·通知公告",
+   "school": "4141010483",
+   "title": "2022-2023学年三好学生、三好学生标兵、优秀学生干部和优秀毕业生推荐名单公示",
+   "url": "https://kxxy.sqnu.edu.cn/info/1053/8422.htm",
+   "date": "2023-05-12",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-26T06:26:13.650Z",
+   "unit": "低空技术与空间信息学院"
+  },
+  {
+   "id": "8f476bcff57d6f34",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4141010483",
+   "title": "毕业生办理毕业证明书申请流程",
+   "url": "https://jwc.sqnu.edu.cn/info/1031/1645.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2013-10-08",
+   "tier": "digest",
+   "firstSeenAt": "2026-12-26T06:26:16.320Z",
+   "unit": "教务"
+  }
+ ]
 }

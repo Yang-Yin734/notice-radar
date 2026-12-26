@@ -3,10 +3,37 @@
  "name": "湖北民族大学",
  "province": "湖北省",
  "city": "恩施土家族苗族自治州",
- "generatedAt": "2026-12-26T06:16:14.652Z",
- "total": 0,
- "bySource": [],
+ "generatedAt": "2026-12-26T06:33:38.216Z",
+ "total": 15,
+ "bySource": [
+  {
+   "sourceId": "econ-tzgg",
+   "sourceName": "经济管理学院·通知公告",
+   "count": 10
+  },
+  {
+   "sourceId": "marxism-tzgg",
+   "sourceName": "马克思主义学院·通知公告",
+   "count": 5
+  }
+ ],
  "units": [
+  {
+   "id": "经济管理学院",
+   "name": "经济管理学院",
+   "sources": [
+    "经济管理学院·通知公告"
+   ],
+   "count": 10
+  },
+  {
+   "id": "马克思主义学院",
+   "name": "马克思主义学院",
+   "sources": [
+    "马克思主义学院·通知公告"
+   ],
+   "count": 5
+  },
   {
    "id": "法学院",
    "name": "法学院",
@@ -16,18 +43,6 @@
   {
    "id": "教务",
    "name": "教务",
-   "sources": [],
-   "count": 0
-  },
-  {
-   "id": "经济管理学院",
-   "name": "经济管理学院",
-   "sources": [],
-   "count": 0
-  },
-  {
-   "id": "马克思主义学院",
-   "name": "马克思主义学院",
    "sources": [],
    "count": 0
   },
@@ -82,6 +97,281 @@
    "unit": "外国语学院"
   }
  ],
- "sourceChecks": {},
- "items": []
+ "sourceChecks": {
+  "econ-tzgg": {
+   "name": "经济管理学院·通知公告",
+   "checkedAt": "2026-12-26T06:31:42.090Z",
+   "lastSuccessAt": "2026-12-26T06:31:42.090Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 20
+  },
+  "law-tzgg": {
+   "name": "法学院·通知公告",
+   "checkedAt": "2026-12-26T06:31:42.090Z",
+   "lastSuccessAt": null,
+   "outcome": "network",
+   "status": null,
+   "items": 0
+  },
+  "marxism-tzgg": {
+   "name": "马克思主义学院·通知公告",
+   "checkedAt": "2026-12-26T06:31:42.090Z",
+   "lastSuccessAt": "2026-12-26T06:31:42.090Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 15
+  },
+  "math-tzgg": {
+   "name": "数学与统计学院·通知公告",
+   "checkedAt": "2026-12-26T06:31:42.090Z",
+   "lastSuccessAt": null,
+   "outcome": "network",
+   "status": null,
+   "items": 0
+  },
+  "foreign-tzgg": {
+   "name": "外国语学院·通知公告",
+   "checkedAt": "2026-12-26T06:31:42.090Z",
+   "lastSuccessAt": null,
+   "outcome": "network",
+   "status": null,
+   "items": 0
+  },
+  "jwc-tzgg": {
+   "name": "教务·通知公告",
+   "checkedAt": "2026-12-26T06:31:43.196Z",
+   "lastSuccessAt": null,
+   "outcome": "network",
+   "status": null,
+   "items": 0
+  }
+ },
+ "items": [
+  {
+   "id": "c4a4301ddfebf5eb",
+   "sourceId": "econ-tzgg",
+   "sourceName": "经济管理学院·通知公告",
+   "school": "4142010517",
+   "title": "关于查看我院转专业相关通知的温馨提示",
+   "url": "https://www.hbmzu.edu.cn/jjglxy/info/1008/13090.htm",
+   "date": "2026-12-24",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-26T06:31:42.102Z",
+   "unit": "经济管理学院"
+  },
+  {
+   "id": "bbd2e54adc545f1e",
+   "sourceId": "marxism-tzgg",
+   "sourceName": "马克思主义学院·通知公告",
+   "school": "4142010517",
+   "title": "马克思主义学院2024级普通本科生转专业工作通知",
+   "url": "https://www.hbmzu.edu.cn/mkszyxy/info/1043/3502.htm",
+   "date": "2026-12-24",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-26T06:31:42.102Z",
+   "unit": "马克思主义学院"
+  },
+  {
+   "id": "0ae431910b500e7e",
+   "sourceId": "marxism-tzgg",
+   "sourceName": "马克思主义学院·通知公告",
+   "school": "4142010517",
+   "title": "马克思主义学院2025年春季硕士研究生毕业论文答辩公告（四）",
+   "url": "https://www.hbmzu.edu.cn/mkszyxy/info/1043/3596.htm",
+   "date": "2026-05-16",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-26T06:31:42.102Z",
+   "unit": "马克思主义学院"
+  },
+  {
+   "id": "39240c61fa3650b4",
+   "sourceId": "econ-tzgg",
+   "sourceName": "经济管理学院·通知公告",
+   "school": "4142010517",
+   "title": "经济与管理学院2026届硕士研究生学位论文答辩公告",
+   "url": "https://www.hbmzu.edu.cn/jjglxy/info/1008/9748.htm",
+   "date": "2026-05-12",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-26T06:31:42.102Z",
+   "unit": "经济管理学院"
+  },
+  {
+   "id": "1e6c8249939859e8",
+   "sourceId": "marxism-tzgg",
+   "sourceName": "马克思主义学院·通知公告",
+   "school": "4142010517",
+   "title": "湖北民族大学马克思主义学院2026年硕士研究生（调剂）复试成绩及递补拟录取情况公示",
+   "url": "https://www.hbmzu.edu.cn/mkszyxy/info/1043/3871.htm",
+   "date": "2026-04-20",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-26T06:31:42.102Z",
+   "unit": "马克思主义学院"
+  },
+  {
+   "id": "90da7928bc5a167c",
+   "sourceId": "econ-tzgg",
+   "sourceName": "经济管理学院·通知公告",
+   "school": "4142010517",
+   "title": "经济与管理学院2026年硕士研究生招生调剂考生总成绩及拟录取情况公示",
+   "url": "https://www.hbmzu.edu.cn/jjglxy/info/1008/9688.htm",
+   "date": "2026-04-14",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-26T06:31:42.102Z",
+   "unit": "经济管理学院"
+  },
+  {
+   "id": "007a38be4f8f0b34",
+   "sourceId": "marxism-tzgg",
+   "sourceName": "马克思主义学院·通知公告",
+   "school": "4142010517",
+   "title": "湖北民族大学马克思主义学院2026年硕士研究生（调剂）复试成绩及拟录取情况公示",
+   "url": "https://www.hbmzu.edu.cn/mkszyxy/info/1043/3867.htm",
+   "date": "2026-04-12",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-26T06:31:42.102Z",
+   "unit": "马克思主义学院"
+  },
+  {
+   "id": "5344aa3a5282dda0",
+   "sourceId": "econ-tzgg",
+   "sourceName": "经济管理学院·通知公告",
+   "school": "4142010517",
+   "title": "经济与管理学院2026年硕士研究生调剂考生复试名单公告",
+   "url": "https://www.hbmzu.edu.cn/jjglxy/info/1008/9681.htm",
+   "date": "2026-04-09",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-26T06:31:42.102Z",
+   "unit": "经济管理学院"
+  },
+  {
+   "id": "c5f682f0cc39329f",
+   "sourceId": "marxism-tzgg",
+   "sourceName": "马克思主义学院·通知公告",
+   "school": "4142010517",
+   "title": "湖北民族大学马克思主义学院2026年硕士研究生复试成绩及拟录取情况公示（第一志愿）",
+   "url": "https://www.hbmzu.edu.cn/mkszyxy/info/1043/3856.htm",
+   "date": "2026-03-30",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-26T06:31:42.102Z",
+   "unit": "马克思主义学院"
+  },
+  {
+   "id": "89f8f164612ec666",
+   "sourceId": "econ-tzgg",
+   "sourceName": "经济管理学院·通知公告",
+   "school": "4142010517",
+   "title": "经济与管理学院2026年硕士研究生招生第一志愿考生总成绩及拟录取情况公示",
+   "url": "https://www.hbmzu.edu.cn/jjglxy/info/1008/9672.htm",
+   "date": "2026-03-28",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-26T06:31:42.102Z",
+   "unit": "经济管理学院"
+  },
+  {
+   "id": "2b36057f8335e0a0",
+   "sourceId": "econ-tzgg",
+   "sourceName": "经济管理学院·通知公告",
+   "school": "4142010517",
+   "title": "经济与管理学院2026年硕士研究生招生复试名单公示（第一志愿）",
+   "url": "https://www.hbmzu.edu.cn/jjglxy/info/1008/9648.htm",
+   "date": "2026-03-20",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-26T06:31:42.102Z",
+   "unit": "经济管理学院"
+  },
+  {
+   "id": "99356ad52f8efa47",
+   "sourceId": "econ-tzgg",
+   "sourceName": "经济管理学院·通知公告",
+   "school": "4142010517",
+   "title": "经济与管理学院2025级普通本科新生转专业实施方案",
+   "url": "https://www.hbmzu.edu.cn/jjglxy/info/1008/9599.htm",
+   "date": "2025-12-17",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-26T06:31:42.102Z",
+   "unit": "经济管理学院"
+  },
+  {
+   "id": "87abfff79d2cc83e",
+   "sourceId": "econ-tzgg",
+   "sourceName": "经济管理学院·通知公告",
+   "school": "4142010517",
+   "title": "经济与管理学院2025年春会计硕士研究生学位论文答辩公告",
+   "url": "https://www.hbmzu.edu.cn/jjglxy/info/1008/9239.htm",
+   "date": "2025-05-07",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-26T06:31:42.102Z",
+   "unit": "经济管理学院"
+  },
+  {
+   "id": "93c3ca680bde4f10",
+   "sourceId": "econ-tzgg",
+   "sourceName": "经济管理学院·通知公告",
+   "school": "4142010517",
+   "title": "经济与管理学院2025年春中国少数民族经济硕士研究生学位论文答辩公告",
+   "url": "https://www.hbmzu.edu.cn/jjglxy/info/1008/9235.htm",
+   "date": "2025-05-07",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-26T06:31:42.102Z",
+   "unit": "经济管理学院"
+  },
+  {
+   "id": "aa7ed6eec35a59a4",
+   "sourceId": "econ-tzgg",
+   "sourceName": "经济管理学院·通知公告",
+   "school": "4142010517",
+   "title": "关于增加2025年会计硕士招生计划及补录考生的公示",
+   "url": "https://www.hbmzu.edu.cn/jjglxy/info/1008/9183.htm",
+   "date": "2025-04-01",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-26T06:31:42.102Z",
+   "unit": "经济管理学院"
+  }
+ ]
 }

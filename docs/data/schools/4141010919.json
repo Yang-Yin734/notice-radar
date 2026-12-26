@@ -3,10 +3,63 @@
  "name": "平顶山学院",
  "province": "河南省",
  "city": "平顶山市",
- "generatedAt": "2026-12-26T06:16:14.652Z",
- "total": 0,
- "bySource": [],
+ "generatedAt": "2026-12-26T06:33:38.216Z",
+ "total": 25,
+ "bySource": [
+  {
+   "sourceId": "electrical-tzgg",
+   "sourceName": "能源与电气工程学院·通知公告",
+   "count": 16
+  },
+  {
+   "sourceId": "literature-tzgg",
+   "sourceName": "文学院·通知公告",
+   "count": 1
+  },
+  {
+   "sourceId": "me-tzgg",
+   "sourceName": "机械工程学院·通知公告",
+   "count": 7
+  },
+  {
+   "sourceId": "education-tzgg",
+   "sourceName": "教师教育学院·通知公告",
+   "count": 1
+  }
+ ],
  "units": [
+  {
+   "id": "能源与电气工程学院",
+   "name": "能源与电气工程学院",
+   "sources": [
+    "能源与电气工程学院·通知公告"
+   ],
+   "count": 16
+  },
+  {
+   "id": "机械工程学院",
+   "name": "机械工程学院",
+   "sources": [
+    "机械工程学院·通知公告"
+   ],
+   "count": 7
+  },
+  {
+   "id": "教师教育学院",
+   "name": "教师教育学院",
+   "sources": [
+    "教师教育学院·通知公告"
+   ],
+   "count": 1
+  },
+  {
+   "id": "文学院",
+   "name": "文学院",
+   "sources": [
+    "文学院·通知公告"
+   ],
+   "count": 1
+  },
   {
    "id": "地理与环境工程学院",
    "name": "地理与环境工程学院",
@@ -14,32 +67,8 @@
    "count": 0
   },
   {
-   "id": "机械工程学院",
-   "name": "机械工程学院",
-   "sources": [],
-   "count": 0
-  },
-  {
-   "id": "教师教育学院",
-   "name": "教师教育学院",
-   "sources": [],
-   "count": 0
-  },
-  {
    "id": "教务",
    "name": "教务",
-   "sources": [],
-   "count": 0
-  },
-  {
-   "id": "能源与电气工程学院",
-   "name": "能源与电气工程学院",
-   "sources": [],
-   "count": 0
-  },
-  {
-   "id": "文学院",
-   "name": "文学院",
    "sources": [],
    "count": 0
   }
@@ -85,12 +114,429 @@
  "sourceChecks": {
   "jwc-tzgg": {
    "name": "教务·通知公告",
-   "checkedAt": "2026-12-14T04:05:53.500Z",
+   "checkedAt": "2026-12-26T06:26:33.443Z",
    "lastSuccessAt": null,
    "outcome": "network",
    "status": null,
    "items": 0
+  },
+  "education-tzgg": {
+   "name": "教师教育学院·通知公告",
+   "checkedAt": "2026-12-26T06:26:30.010Z",
+   "lastSuccessAt": "2026-12-26T06:26:30.010Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 15
+  },
+  "electrical-tzgg": {
+   "name": "能源与电气工程学院·通知公告",
+   "checkedAt": "2026-12-26T06:26:30.010Z",
+   "lastSuccessAt": "2026-12-26T06:26:30.010Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 40
+  },
+  "me-tzgg": {
+   "name": "机械工程学院·通知公告",
+   "checkedAt": "2026-12-26T06:26:30.010Z",
+   "lastSuccessAt": "2026-12-26T06:26:30.010Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 40
+  },
+  "literature-tzgg": {
+   "name": "文学院·通知公告",
+   "checkedAt": "2026-12-26T06:26:30.010Z",
+   "lastSuccessAt": "2026-12-26T06:26:30.010Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 10
+  },
+  "env-tzgg": {
+   "name": "地理与环境工程学院·通知公告",
+   "checkedAt": "2026-12-26T06:26:30.010Z",
+   "lastSuccessAt": "2026-12-26T06:26:30.010Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 8
   }
  },
- "items": []
+ "items": [
+  {
+   "id": "e6db83f91cc4b5cd",
+   "sourceId": "electrical-tzgg",
+   "sourceName": "能源与电气工程学院·通知公告",
+   "school": "4141010919",
+   "title": "2026年下半年入团发展对象公示名单",
+   "url": "https://dxy.pdsu.edu.cn/info/1198/3562.htm",
+   "date": "2026-11-18",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-26T06:26:30.022Z",
+   "unit": "能源与电气工程学院"
+  },
+  {
+   "id": "229a02ed779aef63",
+   "sourceId": "literature-tzgg",
+   "sourceName": "文学院·通知公告",
+   "school": "4141010919",
+   "title": "“鼎山讲坛”系列讲座预告 | 11.19耿红卫：语文教育学位论文的选题与撰写",
+   "url": "https://wxy.pdsu.edu.cn/info/1088/7864.htm",
+   "date": "2026-11-13",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-26T06:26:30.022Z",
+   "unit": "文学院"
+  },
+  {
+   "id": "d3e2f040f4abbe64",
+   "sourceId": "electrical-tzgg",
+   "sourceName": "能源与电气工程学院·通知公告",
+   "school": "4141010919",
+   "title": "能源与电气工程学院2025-2026学年校级优秀学生奖学金拟定名单公示",
+   "url": "https://dxy.pdsu.edu.cn/info/1198/3541.htm",
+   "date": "2026-11-04",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-26T06:26:30.022Z",
+   "unit": "能源与电气工程学院"
+  },
+  {
+   "id": "3eec7b9bb5313a17",
+   "sourceId": "electrical-tzgg",
+   "sourceName": "能源与电气工程学院·通知公告",
+   "school": "4141010919",
+   "title": "能源与电气工程学院2025—2026学年先进集体、先进个人公示名单",
+   "url": "https://dxy.pdsu.edu.cn/info/1198/3537.htm",
+   "date": "2026-10-26",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-26T06:26:30.022Z",
+   "unit": "能源与电气工程学院"
+  },
+  {
+   "id": "bcae5160d5ff0e53",
+   "sourceId": "electrical-tzgg",
+   "sourceName": "能源与电气工程学院·通知公告",
+   "school": "4141010919",
+   "title": "2026下半年入团积极分子公示名单",
+   "url": "https://dxy.pdsu.edu.cn/info/1198/3532.htm",
+   "date": "2026-10-12",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-26T06:26:30.022Z",
+   "unit": "能源与电气工程学院"
+  },
+  {
+   "id": "935aca7e88462fd4",
+   "sourceId": "electrical-tzgg",
+   "sourceName": "能源与电气工程学院·通知公告",
+   "school": "4141010919",
+   "title": "能源与电气工程学院2026-2027学年国家助学金公示名单",
+   "url": "https://dxy.pdsu.edu.cn/info/1198/3542.htm",
+   "date": "2026-09-21",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-26T06:26:30.022Z",
+   "unit": "能源与电气工程学院"
+  },
+  {
+   "id": "377c2618cd008d54",
+   "sourceId": "electrical-tzgg",
+   "sourceName": "能源与电气工程学院·通知公告",
+   "school": "4141010919",
+   "title": "2025-2026学院国家励志奖学金公示名单",
+   "url": "https://dxy.pdsu.edu.cn/info/1198/3523.htm",
+   "date": "2026-09-21",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-26T06:26:30.022Z",
+   "unit": "能源与电气工程学院"
+  },
+  {
+   "id": "0ca638ac20659d0b",
+   "sourceId": "electrical-tzgg",
+   "sourceName": "能源与电气工程学院·通知公告",
+   "school": "4141010919",
+   "title": "能源与电气工程学院2026-2027学年家庭经济困难学生认定公示名单",
+   "url": "https://dxy.pdsu.edu.cn/info/1198/3539.htm",
+   "date": "2026-09-17",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-26T06:26:30.022Z",
+   "unit": "能源与电气工程学院"
+  },
+  {
+   "id": "5fe361f68b179757",
+   "sourceId": "electrical-tzgg",
+   "sourceName": "能源与电气工程学院·通知公告",
+   "school": "4141010919",
+   "title": "能源与电气工程学院2026-2027学年家庭经济困难学生认定公示名单",
+   "url": "https://dxy.pdsu.edu.cn/info/1198/3540.htm",
+   "date": "2026-09-14",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-26T06:26:30.022Z",
+   "unit": "能源与电气工程学院"
+  },
+  {
+   "id": "58e9aeeabd66dbf9",
+   "sourceId": "electrical-tzgg",
+   "sourceName": "能源与电气工程学院·通知公告",
+   "school": "4141010919",
+   "title": "能源与电气工程学院2025-2026学年国家奖学金拟定公示名单",
+   "url": "https://dxy.pdsu.edu.cn/info/1198/3538.htm",
+   "date": "2026-09-14",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-26T06:26:30.022Z",
+   "unit": "能源与电气工程学院"
+  },
+  {
+   "id": "c94c63569cbf1a6a",
+   "sourceId": "electrical-tzgg",
+   "sourceName": "能源与电气工程学院·通知公告",
+   "school": "4141010919",
+   "title": "2026下半年入团积极分子公示名单",
+   "url": "https://dxy.pdsu.edu.cn/info/1198/3533.htm",
+   "date": "2026-09-14",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-26T06:26:30.022Z",
+   "unit": "能源与电气工程学院"
+  },
+  {
+   "id": "96c5d52b1fa3ee32",
+   "sourceId": "me-tzgg",
+   "sourceName": "机械工程学院·通知公告",
+   "school": "4141010919",
+   "title": "平顶山学院2027年硕士研究生入学考试初试自命题科目考试大纲",
+   "url": "https://jxgcxy.pdsu.edu.cn/info/1210/1150.htm",
+   "date": "2026-08-31",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-26T06:26:30.022Z",
+   "unit": "机械工程学院"
+  },
+  {
+   "id": "328cd8facd141790",
+   "sourceId": "education-tzgg",
+   "sourceName": "教师教育学院·通知公告",
+   "school": "4141010919",
+   "title": "关于2026年度职称评审拟报名统计的通知",
+   "url": "https://news.pdsu.edu.cn/info/1018/40820.htm",
+   "date": "2026-05-28",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2026-06-10",
+   "tier": "digest",
+   "firstSeenAt": "2026-12-26T06:26:30.022Z",
+   "unit": "教师教育学院"
+  },
+  {
+   "id": "faeb2b32ed409d63",
+   "sourceId": "electrical-tzgg",
+   "sourceName": "能源与电气工程学院·通知公告",
+   "school": "4141010919",
+   "title": "2026上半年入团发展对象公示名单",
+   "url": "https://dxy.pdsu.edu.cn/info/1198/3530.htm",
+   "date": "2026-04-24",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-26T06:26:30.022Z",
+   "unit": "能源与电气工程学院"
+  },
+  {
+   "id": "2bcfa15acdd9b8db",
+   "sourceId": "electrical-tzgg",
+   "sourceName": "能源与电气工程学院·通知公告",
+   "school": "4141010919",
+   "title": "能源与电气工程学院学科竞赛奖学金公示（共57人次）",
+   "url": "https://dxy.pdsu.edu.cn/info/1198/3522.htm",
+   "date": "2026-04-22",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-26T06:26:30.022Z",
+   "unit": "能源与电气工程学院"
+  },
+  {
+   "id": "8bd5b58d7151bce2",
+   "sourceId": "me-tzgg",
+   "sourceName": "机械工程学院·通知公告",
+   "school": "4141010919",
+   "title": "平顶山学院机械工程学院2026年硕士研究生复试综合成绩公示（调剂第二批次）（已结束）",
+   "url": "https://jxgcxy.pdsu.edu.cn/info/1210/1125.htm",
+   "date": "2026-04-16",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-26T06:26:30.022Z",
+   "unit": "机械工程学院"
+  },
+  {
+   "id": "b5426ad64a11767d",
+   "sourceId": "me-tzgg",
+   "sourceName": "机械工程学院·通知公告",
+   "school": "4141010919",
+   "title": "平顶山学院机械工程学院2026年硕士研究生调剂复试名单公示（第二批次）（已结束）",
+   "url": "https://jxgcxy.pdsu.edu.cn/info/1210/1122.htm",
+   "date": "2026-04-15",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-26T06:26:30.022Z",
+   "unit": "机械工程学院"
+  },
+  {
+   "id": "bc4fabd39a4567e4",
+   "sourceId": "me-tzgg",
+   "sourceName": "机械工程学院·通知公告",
+   "school": "4141010919",
+   "title": "平顶山学院机械工程学院2026年硕士研究生复试综合成绩公示（调剂第一批次）（已结束）",
+   "url": "https://jxgcxy.pdsu.edu.cn/info/1210/1120.htm",
+   "date": "2026-04-10",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-26T06:26:30.022Z",
+   "unit": "机械工程学院"
+  },
+  {
+   "id": "a5908ad17dc824ad",
+   "sourceId": "me-tzgg",
+   "sourceName": "机械工程学院·通知公告",
+   "school": "4141010919",
+   "title": "平顶山学院机械工程学院2026年硕士研究生调剂复试名单公示（第一批次）（已结束）",
+   "url": "https://jxgcxy.pdsu.edu.cn/info/1210/1117.htm",
+   "date": "2026-04-08",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-26T06:26:30.022Z",
+   "unit": "机械工程学院"
+  },
+  {
+   "id": "3606e350cfddfb1a",
+   "sourceId": "me-tzgg",
+   "sourceName": "机械工程学院·通知公告",
+   "school": "4141010919",
+   "title": "平顶山学院机械工程学院2026年硕士研究生复试综合成绩公示（第一志愿）（已结束）",
+   "url": "https://jxgcxy.pdsu.edu.cn/info/1210/1079.htm",
+   "date": "2026-03-27",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-26T06:26:30.022Z",
+   "unit": "机械工程学院"
+  },
+  {
+   "id": "3a894ede036537e8",
+   "sourceId": "electrical-tzgg",
+   "sourceName": "能源与电气工程学院·通知公告",
+   "school": "4141010919",
+   "title": "2026上半年入团积极分子公示名单",
+   "url": "https://dxy.pdsu.edu.cn/info/1198/3543.htm",
+   "date": "2026-03-16",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-26T06:26:30.022Z",
+   "unit": "能源与电气工程学院"
+  },
+  {
+   "id": "eacdaabb2d02fbeb",
+   "sourceId": "electrical-tzgg",
+   "sourceName": "能源与电气工程学院·通知公告",
+   "school": "4141010919",
+   "title": "电气与机械工程学院2022-2023学年学生奖学金获得者名单公示",
+   "url": "https://dxy.pdsu.edu.cn/info/1198/2169.htm",
+   "date": "2023-11-03",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-26T06:26:30.022Z",
+   "unit": "能源与电气工程学院"
+  },
+  {
+   "id": "21f623cec61711b5",
+   "sourceId": "electrical-tzgg",
+   "sourceName": "能源与电气工程学院·通知公告",
+   "school": "4141010919",
+   "title": "电气与机械工程学院2023-2024学年国家助学金公示名单",
+   "url": "https://dxy.pdsu.edu.cn/info/1198/2173.htm",
+   "date": "2023-09-28",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-26T06:26:30.022Z",
+   "unit": "能源与电气工程学院"
+  },
+  {
+   "id": "ff5ad5e6ff68bd27",
+   "sourceId": "electrical-tzgg",
+   "sourceName": "能源与电气工程学院·通知公告",
+   "school": "4141010919",
+   "title": "公示公告",
+   "url": "https://dxy.pdsu.edu.cn/txgz/gsgg.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-26T06:26:30.022Z",
+   "unit": "能源与电气工程学院"
+  },
+  {
+   "id": "8a1758fefebc8c21",
+   "sourceId": "me-tzgg",
+   "sourceName": "机械工程学院·通知公告",
+   "school": "4141010919",
+   "title": "公示公告",
+   "url": "https://jxgcxy.pdsu.edu.cn/txgz/gsgg.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-26T06:26:30.022Z",
+   "unit": "机械工程学院"
+  }
+ ]
 }

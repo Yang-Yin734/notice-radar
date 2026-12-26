@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//notice-radar//Campus DDL Calendar//ZH
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:江西飞行学院 · DDL 日历
+X-WR-CALDESC:江西飞行学院公开通知截止日期订阅日历（RFC 5545）
+X-WR-TIMEZONE:Asia/Shanghai
+BEGIN:VEVENT
+UID:493b3d59b06eeb26@notice-radar
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20261226
+SUMMARY:【截止】关于学校申请学士学位授予单位及2024年首次招生专业申请学士学位授予申报材料的公示
+DESCRIPTION:来源：教务·通知公告\n原文：https://jwc.jxfu.edu.cn/info/1151/14117.htm
+URL:https://jwc.jxfu.edu.cn/info/1151/14117.htm
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:明天截止：关于学校申请学士学位授予单位及2024年首次招生专业申请学士学位授予申报材料的公示
+END:VALARM
+END:VEVENT
+END:VCALENDAR

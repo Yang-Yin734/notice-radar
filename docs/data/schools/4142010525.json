@@ -3,9 +3,14 @@
  "name": "湖北汽车工业学院",
  "province": "湖北省",
  "city": "十堰市",
- "generatedAt": "2026-12-26T06:16:14.652Z",
- "total": 5,
+ "generatedAt": "2026-12-26T06:33:38.216Z",
+ "total": 12,
  "bySource": [
+  {
+   "sourceId": "transport-tzgg",
+   "sourceName": "汽车工程学院·通知公告",
+   "count": 7
+  },
   {
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
@@ -14,18 +19,20 @@
  ],
  "units": [
   {
+   "id": "汽车工程学院",
+   "name": "汽车工程学院",
+   "sources": [
+    "汽车工程学院·通知公告"
+   ],
+   "count": 7
+  },
+  {
    "id": "教务",
    "name": "教务",
    "sources": [
     "教务·通知公告"
    ],
    "count": 5
-  },
-  {
-   "id": "汽车工程学院",
-   "name": "汽车工程学院",
-   "sources": [],
-   "count": 0
   },
   {
    "id": "汽车商学院",
@@ -69,14 +76,143 @@
  "sourceChecks": {
   "jwc-tzgg": {
    "name": "教务·通知公告",
-   "checkedAt": "2026-12-14T04:06:51.084Z",
+   "checkedAt": "2026-12-26T06:32:14.607Z",
    "lastSuccessAt": "2026-12-14T04:06:51.084Z",
+   "outcome": "network",
+   "status": null,
+   "items": 0
+  },
+  "transport-tzgg": {
+   "name": "汽车工程学院·通知公告",
+   "checkedAt": "2026-12-26T06:32:13.509Z",
+   "lastSuccessAt": "2026-12-26T06:32:13.509Z",
    "outcome": "ok",
    "status": 200,
-   "items": 18
+   "items": 10
+  },
+  "foreign-tzgg": {
+   "name": "外语外贸学院·通知公告",
+   "checkedAt": "2026-12-26T06:32:13.509Z",
+   "lastSuccessAt": null,
+   "outcome": "network",
+   "status": null,
+   "items": 0
+  },
+  "sem-tzgg": {
+   "name": "汽车商学院·通知公告",
+   "checkedAt": "2026-12-26T06:32:13.509Z",
+   "lastSuccessAt": null,
+   "outcome": "network",
+   "status": null,
+   "items": 0
   }
  },
  "items": [
+  {
+   "id": "9a53193b77481513",
+   "sourceId": "transport-tzgg",
+   "sourceName": "汽车工程学院·通知公告",
+   "school": "4142010525",
+   "title": "关于汽车工程学院2026年普通本科生转专业选拔结果公示",
+   "url": "https://auto.huat.edu.cn/info/1033/8231.htm",
+   "date": "2026-12-25",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-26T06:32:13.525Z",
+   "unit": "汽车工程学院"
+  },
+  {
+   "id": "c4ed26da9a54bc4f",
+   "sourceId": "transport-tzgg",
+   "sourceName": "汽车工程学院·通知公告",
+   "school": "4142010525",
+   "title": "12月18日汽车工程学院硕士学位论文答辩公告",
+   "url": "https://auto.huat.edu.cn/info/1033/8207.htm",
+   "date": "2026-12-14",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-26T06:32:13.525Z",
+   "unit": "汽车工程学院"
+  },
+  {
+   "id": "25e63d43ac0f6250",
+   "sourceId": "transport-tzgg",
+   "sourceName": "汽车工程学院·通知公告",
+   "school": "4142010525",
+   "title": "2026年下半年汽车工程学院申请硕士研究生导师遴选公示",
+   "url": "https://auto.huat.edu.cn/info/1033/8205.htm",
+   "date": "2026-12-10",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-26T06:32:13.525Z",
+   "unit": "汽车工程学院"
+  },
+  {
+   "id": "0413b72c706df63d",
+   "sourceId": "transport-tzgg",
+   "sourceName": "汽车工程学院·通知公告",
+   "school": "4142010525",
+   "title": "关于拟将谭欣淼等17名同志转为中共正式党员公示",
+   "url": "https://auto.huat.edu.cn/info/1033/8159.htm",
+   "date": "2026-11-18",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-26T06:32:13.525Z",
+   "unit": "汽车工程学院"
+  },
+  {
+   "id": "fa12e0f1db32d21c",
+   "sourceId": "transport-tzgg",
+   "sourceName": "汽车工程学院·通知公告",
+   "school": "4142010525",
+   "title": "关于拟将周震等2名同志转为中共正式党员公示",
+   "url": "https://auto.huat.edu.cn/info/1033/8160.htm",
+   "date": "2026-11-16",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-26T06:32:13.525Z",
+   "unit": "汽车工程学院"
+  },
+  {
+   "id": "515d918b3ea3cffe",
+   "sourceId": "transport-tzgg",
+   "sourceName": "汽车工程学院·通知公告",
+   "school": "4142010525",
+   "title": "关于拟将蔡云凯同志转为中共正式党员的公示",
+   "url": "https://auto.huat.edu.cn/info/1033/8206.htm",
+   "date": "2026-11-16",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-26T06:32:13.525Z",
+   "unit": "汽车工程学院"
+  },
+  {
+   "id": "345beab26e7d24b5",
+   "sourceId": "transport-tzgg",
+   "sourceName": "汽车工程学院·通知公告",
+   "school": "4142010525",
+   "title": "汽车工程学院2026年11月拟发展学生预备党员预审公示",
+   "url": "https://auto.huat.edu.cn/info/1033/8138.htm",
+   "date": "2026-11-12",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-26T06:32:13.525Z",
+   "unit": "汽车工程学院"
+  },
   {
    "id": "bea9cc44fed4a94d",
    "sourceId": "jwc-tzgg",

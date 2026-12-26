@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//notice-radar//Campus DDL Calendar//ZH
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:青岛黄海学院 · DDL 日历
+X-WR-CALDESC:青岛黄海学院公开通知截止日期订阅日历（RFC 5545）
+X-WR-TIMEZONE:Asia/Shanghai
+BEGIN:VEVENT
+UID:8b5a35038a391b52@notice-radar
+DTSTART;VALUE=DATE:20270319
+DTEND;VALUE=DATE:20270320
+SUMMARY:【截止】关于2026年上半年全国大学英语四六级考试笔试报名的通知
+DESCRIPTION:来源：教务·通知公告\n原文：https://www.qdhhc.edu.cn/tzDetail-11796.html
+URL:https://www.qdhhc.edu.cn/tzDetail-11796.html
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:明天截止：关于2026年上半年全国大学英语四六级考试笔试报名的通知
+END:VALARM
+END:VEVENT
+END:VCALENDAR

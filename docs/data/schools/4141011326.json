@@ -3,15 +3,23 @@
  "name": "信阳农林学院",
  "province": "河南省",
  "city": "信阳市",
- "generatedAt": "2026-12-26T06:16:14.652Z",
- "total": 0,
- "bySource": [],
+ "generatedAt": "2026-12-26T06:33:38.216Z",
+ "total": 5,
+ "bySource": [
+  {
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "count": 5
+  }
+ ],
  "units": [
   {
    "id": "教务",
    "name": "教务",
-   "sources": [],
-   "count": 0
+   "sources": [
+    "教务·通知公告"
+   ],
+   "count": 5
   }
  ],
  "sourceCatalog": [
@@ -22,6 +30,92 @@
    "unit": "教务"
   }
  ],
- "sourceChecks": {},
- "items": []
+ "sourceChecks": {
+  "jwc-tzgg": {
+   "name": "教务·通知公告",
+   "checkedAt": "2026-12-26T06:26:48.030Z",
+   "lastSuccessAt": "2026-12-26T06:26:48.030Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 10
+  }
+ },
+ "items": [
+  {
+   "id": "59d31709cce942be",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4141011326",
+   "title": "关于2026-2027学年第一学期期末考试“诚信考场”申请结果的公示",
+   "url": "https://www.xyafu.edu.cn/jwc/info/1091/3288.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-26T06:26:48.042Z",
+   "unit": "教务"
+  },
+  {
+   "id": "6332d55aadf57ac5",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4141011326",
+   "title": "信阳农林学院2026年学生转专业工作通知",
+   "url": "https://www.xyafu.edu.cn/jwc/info/1091/3287.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-26T06:26:48.042Z",
+   "unit": "教务"
+  },
+  {
+   "id": "8e554510a330afc9",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4141011326",
+   "title": "2026年下半年全国大学英语四、六级考试考前温馨提示",
+   "url": "https://www.xyafu.edu.cn/jwc/info/1091/3284.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-26T06:26:48.042Z",
+   "unit": "教务"
+  },
+  {
+   "id": "b32ec78338eeeaf3",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4141011326",
+   "title": "关于2024-2026级学生预选2027春夏学期任选课的通知",
+   "url": "https://www.xyafu.edu.cn/jwc/info/1091/3281.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2026-12-04",
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-26T06:26:48.042Z",
+   "unit": "教务"
+  },
+  {
+   "id": "5395e431460158c2",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4141011326",
+   "title": "信阳农林学院2026-2027学年第一学期学业预警情况公示",
+   "url": "https://www.xyafu.edu.cn/jwc/info/1091/3246.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-26T06:26:48.042Z",
+   "unit": "教务"
+  }
+ ]
 }

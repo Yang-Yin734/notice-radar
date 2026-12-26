@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//notice-radar//Campus DDL Calendar//ZH
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:烟台理工学院 · DDL 日历
+X-WR-CALDESC:烟台理工学院公开通知截止日期订阅日历（RFC 5545）
+X-WR-TIMEZONE:Asia/Shanghai
+BEGIN:VEVENT
+UID:96f195400c0a39e2@notice-radar
+DTSTART;VALUE=DATE:20260821
+DTEND;VALUE=DATE:20260822
+SUMMARY:【截止】烟台理工学院2026年度本科专业设置申报材料公示
+DESCRIPTION:来源：教务·通知公告\n原文：https://jiaowu.yitsd.edu.cn/info/1045/1771.htm
+URL:https://jiaowu.yitsd.edu.cn/info/1045/1771.htm
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:明天截止：烟台理工学院2026年度本科专业设置申报材料公示
+END:VALARM
+END:VEVENT
+END:VCALENDAR

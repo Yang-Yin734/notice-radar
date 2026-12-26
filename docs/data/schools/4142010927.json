@@ -3,13 +3,18 @@
  "name": "湖北科技学院",
  "province": "湖北省",
  "city": "咸宁市",
- "generatedAt": "2026-12-26T06:16:14.652Z",
- "total": 4,
+ "generatedAt": "2026-12-26T06:33:38.216Z",
+ "total": 7,
  "bySource": [
   {
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
-   "count": 4
+   "count": 5
+  },
+  {
+   "sourceId": "chem-tzgg",
+   "sourceName": "自动化学院·通知公告",
+   "count": 2
   }
  ],
  "units": [
@@ -19,7 +24,15 @@
    "sources": [
     "教务·通知公告"
    ],
-   "count": 4
+   "count": 5
+  },
+  {
+   "id": "自动化学院",
+   "name": "自动化学院",
+   "sources": [
+    "自动化学院·通知公告"
+   ],
+   "count": 2
   },
   {
    "id": "教育学院",
@@ -30,12 +43,6 @@
   {
    "id": "口腔与眼视光医学院",
    "name": "口腔与眼视光医学院",
-   "sources": [],
-   "count": 0
-  },
-  {
-   "id": "自动化学院",
-   "name": "自动化学院",
    "sources": [],
    "count": 0
   }
@@ -69,14 +76,54 @@
  "sourceChecks": {
   "jwc-tzgg": {
    "name": "教务·通知公告",
-   "checkedAt": "2026-12-14T04:06:59.656Z",
-   "lastSuccessAt": "2026-12-14T04:06:59.656Z",
+   "checkedAt": "2026-12-26T06:32:25.791Z",
+   "lastSuccessAt": "2026-12-26T06:32:25.791Z",
    "outcome": "ok",
    "status": 200,
    "items": 15
+  },
+  "chem-tzgg": {
+   "name": "自动化学院·通知公告",
+   "checkedAt": "2026-12-26T06:32:22.120Z",
+   "lastSuccessAt": "2026-12-26T06:32:22.120Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 18
+  },
+  "education-tzgg": {
+   "name": "教育学院·通知公告",
+   "checkedAt": "2026-12-26T06:32:22.120Z",
+   "lastSuccessAt": null,
+   "outcome": "network",
+   "status": null,
+   "items": 0
+  },
+  "med-tzgg": {
+   "name": "口腔与眼视光医学院·通知公告",
+   "checkedAt": "2026-12-26T06:32:22.120Z",
+   "lastSuccessAt": null,
+   "outcome": "network",
+   "status": null,
+   "items": 0
   }
  },
  "items": [
+  {
+   "id": "b8742421738a1fc2",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4142010927",
+   "title": "2027年上半年全国计算机等级考试（湖北考区）报名须知",
+   "url": "https://www.hbea.edu.cn/html/2026-12/16377.html",
+   "date": "2026-12-24",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2027-03-29",
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-26T06:32:25.803Z",
+   "unit": "教务"
+  },
   {
    "id": "c8eb16142c07d4b3",
    "sourceId": "jwc-tzgg",
@@ -108,6 +155,21 @@
    "unit": "教务"
   },
   {
+   "id": "b46d8fb6ad589c2a",
+   "sourceId": "chem-tzgg",
+   "sourceName": "自动化学院·通知公告",
+   "school": "4142010927",
+   "title": "自动化学院2025年全日制普通本科生转专业实施细则",
+   "url": "https://automatic.hbust.edu.cn/info/1061/1872.htm",
+   "date": "2025-11-20",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-26T06:32:22.136Z",
+   "unit": "自动化学院"
+  },
+  {
    "id": "727b38e512716416",
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
@@ -137,6 +199,22 @@
    "tier": "urgent",
    "firstSeenAt": "2026-12-14T04:06:59.667Z",
    "unit": "教务"
+  },
+  {
+   "id": "265f6ae5a6b75f61",
+   "sourceId": "chem-tzgg",
+   "sourceName": "自动化学院·通知公告",
+   "school": "4142010927",
+   "title": "2025年全国硕士研究生招生考试湖北科技学院考点网上报名公告",
+   "url": "https://automatic.hbust.edu.cn/info/1061/1507.htm",
+   "date": "2024-10-10",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2024-10-28",
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-26T06:32:22.136Z",
+   "unit": "自动化学院"
   }
  ]
 }

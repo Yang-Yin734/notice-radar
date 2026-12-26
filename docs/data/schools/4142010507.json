@@ -3,37 +3,66 @@
  "name": "湖北中医药大学",
  "province": "湖北省",
  "city": "武汉市",
- "generatedAt": "2026-12-26T06:16:14.652Z",
- "total": 0,
- "bySource": [],
- "units": [
+ "generatedAt": "2026-12-26T06:33:38.216Z",
+ "total": 23,
+ "bySource": [
   {
-   "id": "管理学院",
-   "name": "管理学院",
-   "sources": [],
-   "count": 0
+   "sourceId": "sem-tzgg",
+   "sourceName": "管理学院·通知公告",
+   "count": 6
   },
+  {
+   "sourceId": "nursing-tzgg",
+   "sourceName": "护理学院·通知公告",
+   "count": 13
+  },
+  {
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "count": 3
+  },
+  {
+   "sourceId": "info-tzgg",
+   "sourceName": "信息工程学院·通知公告",
+   "count": 1
+  }
+ ],
+ "units": [
   {
    "id": "护理学院",
    "name": "护理学院",
-   "sources": [],
-   "count": 0
+   "sources": [
+    "护理学院·通知公告"
+   ],
+   "count": 13
+  },
+  {
+   "id": "管理学院",
+   "name": "管理学院",
+   "sources": [
+    "管理学院·通知公告"
+   ],
+   "count": 6
   },
   {
    "id": "教务",
    "name": "教务",
-   "sources": [],
-   "count": 0
-  },
-  {
-   "id": "马克思主义学院",
-   "name": "马克思主义学院",
-   "sources": [],
-   "count": 0
+   "sources": [
+    "教务·通知公告"
+   ],
+   "count": 3
   },
   {
    "id": "信息工程学院",
    "name": "信息工程学院",
+   "sources": [
+    "信息工程学院·通知公告"
+   ],
+   "count": 1
+  },
+  {
+   "id": "马克思主义学院",
+   "name": "马克思主义学院",
    "sources": [],
    "count": 0
   }
@@ -70,6 +99,395 @@
    "unit": "信息工程学院"
   }
  ],
- "sourceChecks": {},
- "items": []
+ "sourceChecks": {
+  "nursing-tzgg": {
+   "name": "护理学院·通知公告",
+   "checkedAt": "2026-12-26T06:31:22.057Z",
+   "lastSuccessAt": "2026-12-26T06:31:22.057Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 37
+  },
+  "marxism-tzgg": {
+   "name": "马克思主义学院·通知公告",
+   "checkedAt": "2026-12-26T06:31:22.057Z",
+   "lastSuccessAt": "2026-12-26T06:31:22.057Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 10
+  },
+  "sem-tzgg": {
+   "name": "管理学院·通知公告",
+   "checkedAt": "2026-12-26T06:31:22.057Z",
+   "lastSuccessAt": "2026-12-26T06:31:22.057Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 21
+  },
+  "info-tzgg": {
+   "name": "信息工程学院·通知公告",
+   "checkedAt": "2026-12-26T06:31:22.057Z",
+   "lastSuccessAt": "2026-12-26T06:31:22.057Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 7
+  },
+  "jwc-tzgg": {
+   "name": "教务·通知公告",
+   "checkedAt": "2026-12-26T06:31:25.087Z",
+   "lastSuccessAt": "2026-12-26T06:31:25.087Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 16
+  }
+ },
+ "items": [
+  {
+   "id": "e1b77ef66d94bfb9",
+   "sourceId": "sem-tzgg",
+   "sourceName": "管理学院·通知公告",
+   "school": "4142010507",
+   "title": "喜报！我院同心圆志愿者协会入选省级“爱心托管班”项目通报表扬名单",
+   "url": "https://gly.hbucm.edu.cn/info/1601/44341.htm",
+   "date": "2026-11-30",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-26T06:31:22.071Z",
+   "unit": "管理学院"
+  },
+  {
+   "id": "e24e6be36adf8c2e",
+   "sourceId": "nursing-tzgg",
+   "sourceName": "护理学院·通知公告",
+   "school": "4142010507",
+   "title": "湖北中医药大学护理学院2025-2026学年校长奖学金拟推荐名单公示",
+   "url": "https://hly.hbucm.edu.cn/info/1440/15925.htm",
+   "date": "2026-11-09",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-26T06:31:22.071Z",
+   "unit": "护理学院"
+  },
+  {
+   "id": "9291f8ad954658e0",
+   "sourceId": "nursing-tzgg",
+   "sourceName": "护理学院·通知公告",
+   "school": "4142010507",
+   "title": "湖北中医药大学护理学院2025-2026学年评先评优评审结果公示",
+   "url": "https://hly.hbucm.edu.cn/info/1440/15915.htm",
+   "date": "2026-11-09",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-26T06:31:22.071Z",
+   "unit": "护理学院"
+  },
+  {
+   "id": "a2fbdbf728d7e889",
+   "sourceId": "nursing-tzgg",
+   "sourceName": "护理学院·通知公告",
+   "school": "4142010507",
+   "title": "湖北中医药大学护理学院2026年研究生学业奖学金拟推荐名单公示",
+   "url": "https://hly.hbucm.edu.cn/info/1440/15905.htm",
+   "date": "2026-11-02",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-26T06:31:22.071Z",
+   "unit": "护理学院"
+  },
+  {
+   "id": "57c00f4e960510ac",
+   "sourceId": "nursing-tzgg",
+   "sourceName": "护理学院·通知公告",
+   "school": "4142010507",
+   "title": "护理学院2027年春季学期新教材选用公示",
+   "url": "https://hly.hbucm.edu.cn/info/1440/15895.htm",
+   "date": "2026-11-02",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-26T06:31:22.071Z",
+   "unit": "护理学院"
+  },
+  {
+   "id": "62e813fa7788f177",
+   "sourceId": "nursing-tzgg",
+   "sourceName": "护理学院·通知公告",
+   "school": "4142010507",
+   "title": "护理学院2026年秋季学期新教材选用公示",
+   "url": "https://hly.hbucm.edu.cn/info/1440/15885.htm",
+   "date": "2026-11-02",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-26T06:31:22.071Z",
+   "unit": "护理学院"
+  },
+  {
+   "id": "68ddf7efd8d63bdf",
+   "sourceId": "nursing-tzgg",
+   "sourceName": "护理学院·通知公告",
+   "school": "4142010507",
+   "title": "湖北中医药大学护理学院2026年国家助学金拟资助名单公示",
+   "url": "https://hly.hbucm.edu.cn/info/1440/15875.htm",
+   "date": "2026-10-28",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-26T06:31:22.071Z",
+   "unit": "护理学院"
+  },
+  {
+   "id": "f3e7e02534493f12",
+   "sourceId": "nursing-tzgg",
+   "sourceName": "护理学院·通知公告",
+   "school": "4142010507",
+   "title": "湖北中医药大学护理学院2026年国家励志奖学金拟推荐名单公示",
+   "url": "https://hly.hbucm.edu.cn/info/1440/15865.htm",
+   "date": "2026-10-28",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-26T06:31:22.071Z",
+   "unit": "护理学院"
+  },
+  {
+   "id": "69bcc6385ce9a504",
+   "sourceId": "nursing-tzgg",
+   "sourceName": "护理学院·通知公告",
+   "school": "4142010507",
+   "title": "护理学院推荐2026年度专业技术职务初定人员公示",
+   "url": "https://hly.hbucm.edu.cn/info/1440/15785.htm",
+   "date": "2026-10-12",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-26T06:31:22.071Z",
+   "unit": "护理学院"
+  },
+  {
+   "id": "f3b651355f776502",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4142010507",
+   "title": "可信智能签章一体化平台上线！成绩单、在读证明掌上即办",
+   "url": "https://jwc.hbucm.edu.cn/info/1103/16187.htm",
+   "date": "2026-10-09",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-26T06:31:25.103Z",
+   "unit": "教务"
+  },
+  {
+   "id": "6ecd7239a07237e8",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4142010507",
+   "title": "关于2026-2027学年第1学期2026级新生体育网上选课的通知",
+   "url": "https://jwc.hbucm.edu.cn/info/1103/16127.htm",
+   "date": "2026-09-21",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-26T06:31:25.103Z",
+   "unit": "教务"
+  },
+  {
+   "id": "874881689944a164",
+   "sourceId": "sem-tzgg",
+   "sourceName": "管理学院·通知公告",
+   "school": "4142010507",
+   "title": "管理学院2026年秋季学期教材选用第二批审查公示",
+   "url": "https://gly.hbucm.edu.cn/info/1601/41131.htm",
+   "date": "2026-09-07",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-26T06:31:22.071Z",
+   "unit": "管理学院"
+  },
+  {
+   "id": "e122ce4bf84288c2",
+   "sourceId": "nursing-tzgg",
+   "sourceName": "护理学院·通知公告",
+   "school": "4142010507",
+   "title": "护理学院2026年推荐申报专业技术职务任职资格人员公示",
+   "url": "https://hly.hbucm.edu.cn/info/1440/14845.htm",
+   "date": "2026-08-28",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2026-09-02",
+   "tier": "digest",
+   "firstSeenAt": "2026-12-26T06:31:22.071Z",
+   "unit": "护理学院"
+  },
+  {
+   "id": "7c18919019b63d12",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4142010507",
+   "title": "关于2025级2026-2027学年第1学期体育网上选课的通知",
+   "url": "https://jwc.hbucm.edu.cn/info/1103/15847.htm",
+   "date": "2026-07-15",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-26T06:31:25.103Z",
+   "unit": "教务"
+  },
+  {
+   "id": "44407dd7cc07d212",
+   "sourceId": "sem-tzgg",
+   "sourceName": "管理学院·通知公告",
+   "school": "4142010507",
+   "title": "关于管理学院研究生国家奖学金、学业奖学金评审细则公示",
+   "url": "https://gly.hbucm.edu.cn/info/1601/40961.htm",
+   "date": "2026-07-09",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-26T06:31:22.071Z",
+   "unit": "管理学院"
+  },
+  {
+   "id": "c7f210fee0a778f5",
+   "sourceId": "sem-tzgg",
+   "sourceName": "管理学院·通知公告",
+   "school": "4142010507",
+   "title": "关于管理学院2026年上半年研究生开题工作完成学生名单的通报",
+   "url": "https://gly.hbucm.edu.cn/info/1601/40881.htm",
+   "date": "2026-06-30",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-26T06:31:22.071Z",
+   "unit": "管理学院"
+  },
+  {
+   "id": "16efea21912e69b2",
+   "sourceId": "sem-tzgg",
+   "sourceName": "管理学院·通知公告",
+   "school": "4142010507",
+   "title": "【竞赛报名】湖北中医药大学关于举办2026年全国高校商业精英挑战赛创业计划赛的通知",
+   "url": "https://gly.hbucm.edu.cn/info/1601/40631.htm",
+   "date": "2026-06-17",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2026-06-28",
+   "tier": "digest",
+   "firstSeenAt": "2026-12-26T06:31:22.071Z",
+   "unit": "管理学院"
+  },
+  {
+   "id": "3bf551a50b901d95",
+   "sourceId": "sem-tzgg",
+   "sourceName": "管理学院·通知公告",
+   "school": "4142010507",
+   "title": "管理学院2026届院级优秀毕业生名单公示",
+   "url": "https://gly.hbucm.edu.cn/info/1601/40611.htm",
+   "date": "2026-06-15",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-26T06:31:22.071Z",
+   "unit": "管理学院"
+  },
+  {
+   "id": "187ba7d26d6e4e7a",
+   "sourceId": "nursing-tzgg",
+   "sourceName": "护理学院·通知公告",
+   "school": "4142010507",
+   "title": "护理学院2026年普通招考博士研究生成绩公示",
+   "url": "https://hly.hbucm.edu.cn/info/1440/13995.htm",
+   "date": "2026-05-07",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-26T06:31:22.071Z",
+   "unit": "护理学院"
+  },
+  {
+   "id": "87218a95976cef1a",
+   "sourceId": "nursing-tzgg",
+   "sourceName": "护理学院·通知公告",
+   "school": "4142010507",
+   "title": "护理学院2026年秋季学期新教材选用公示",
+   "url": "https://hly.hbucm.edu.cn/info/1440/13985.htm",
+   "date": "2026-04-29",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-26T06:31:22.071Z",
+   "unit": "护理学院"
+  },
+  {
+   "id": "e9baec200bc4aaff",
+   "sourceId": "nursing-tzgg",
+   "sourceName": "护理学院·通知公告",
+   "school": "4142010507",
+   "title": "湖北中医药大学护理学院2025-2026学年“个人进步奖”结果公示",
+   "url": "https://hly.hbucm.edu.cn/info/1440/13915.htm",
+   "date": "2026-04-27",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-26T06:31:22.071Z",
+   "unit": "护理学院"
+  },
+  {
+   "id": "0f4f96127c32499d",
+   "sourceId": "nursing-tzgg",
+   "sourceName": "护理学院·通知公告",
+   "school": "4142010507",
+   "title": "护理学院2026年硕士研究生调剂复试成绩公示",
+   "url": "https://hly.hbucm.edu.cn/info/1440/13895.htm",
+   "date": "2026-04-21",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-26T06:31:22.071Z",
+   "unit": "护理学院"
+  },
+  {
+   "id": "8ca44719f0383028",
+   "sourceId": "info-tzgg",
+   "sourceName": "信息工程学院·通知公告",
+   "school": "4142010507",
+   "title": "计算机等级考试介绍",
+   "url": "https://xxy.hbucm.edu.cn/info/1671/15252.htm",
+   "date": "2026-03-01",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-26T06:31:22.071Z",
+   "unit": "信息工程学院"
+  }
+ ]
 }

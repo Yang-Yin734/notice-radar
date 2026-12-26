@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//notice-radar//Campus DDL Calendar//ZH
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:南昌应用技术师范学院 · DDL 日历
+X-WR-CALDESC:南昌应用技术师范学院公开通知截止日期订阅日历（RFC 5545）
+X-WR-TIMEZONE:Asia/Shanghai
+BEGIN:VEVENT
+UID:bdb17474e6151652@notice-radar
+DTSTART;VALUE=DATE:20261118
+DTEND;VALUE=DATE:20261119
+SUMMARY:【截止】应师教字〔2026〕133号关于做好2026年秋季学期微专业报名工作的通知
+DESCRIPTION:来源：教务·通知公告\n原文：https://jwc.nncat.edu.cn/news-1505-show.shtml
+URL:https://jwc.nncat.edu.cn/news-1505-show.shtml
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:明天截止：应师教字〔2026〕133号关于做好2026年秋季学期微专业报名工作的通知
+END:VALARM
+END:VEVENT
+END:VCALENDAR

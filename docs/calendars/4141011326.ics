@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//notice-radar//Campus DDL Calendar//ZH
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:信阳农林学院 · DDL 日历
+X-WR-CALDESC:信阳农林学院公开通知截止日期订阅日历（RFC 5545）
+X-WR-TIMEZONE:Asia/Shanghai
+BEGIN:VEVENT
+UID:b32ec78338eeeaf3@notice-radar
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
+SUMMARY:【截止】关于2024-2026级学生预选2027春夏学期任选课的通知
+DESCRIPTION:来源：教务·通知公告\n原文：https://www.xyafu.edu.cn/jwc/info/1091/3281.htm
+URL:https://www.xyafu.edu.cn/jwc/info/1091/3281.htm
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:明天截止：关于2024-2026级学生预选2027春夏学期任选课的通知
+END:VALARM
+END:VEVENT
+END:VCALENDAR

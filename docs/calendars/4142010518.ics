@@ -1,0 +1,35 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//notice-radar//Campus DDL Calendar//ZH
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:汉江师范学院 · DDL 日历
+X-WR-CALDESC:汉江师范学院公开通知截止日期订阅日历（RFC 5545）
+X-WR-TIMEZONE:Asia/Shanghai
+BEGIN:VEVENT
+UID:b7e1b1e2ddd06a22@notice-radar
+DTSTART;VALUE=DATE:20270510
+DTEND;VALUE=DATE:20270511
+SUMMARY:【截止】【教材建设】关于推荐申报2026年度教育部大中小学课程教材研究项目的公示
+DESCRIPTION:来源：教务·通知公告\n原文：https://jwc.hjnu.edu.cn/info/1141/6317.htm
+URL:https://jwc.hjnu.edu.cn/info/1141/6317.htm
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:明天截止：【教材建设】关于推荐申报2026年度教育部大中小学课程教材研究项目的公示
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:64b3238591da794e@notice-radar
+DTSTART;VALUE=DATE:20271124
+DTEND;VALUE=DATE:20271125
+SUMMARY:【截止】关于丹江口库区水生态环境与健康十堰市重点实验室2025年度开放基金课题立项评审结果的公示
+DESCRIPTION:来源：化学与材料学院·通知公告\n原文：https://scm.hjnu.edu.cn/info/1064/2957.htm
+URL:https://scm.hjnu.edu.cn/info/1064/2957.htm
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:明天截止：关于丹江口库区水生态环境与健康十堰市重点实验室2025年度开放基金课题立项评审结果的公示
+END:VALARM
+END:VEVENT
+END:VCALENDAR

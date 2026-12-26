@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//notice-radar//Campus DDL Calendar//ZH
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:平顶山学院 · DDL 日历
+X-WR-CALDESC:平顶山学院公开通知截止日期订阅日历（RFC 5545）
+X-WR-TIMEZONE:Asia/Shanghai
+BEGIN:VEVENT
+UID:328cd8facd141790@notice-radar
+DTSTART;VALUE=DATE:20260610
+DTEND;VALUE=DATE:20260611
+SUMMARY:【截止】关于2026年度职称评审拟报名统计的通知
+DESCRIPTION:来源：教师教育学院·通知公告\n原文：https://news.pdsu.edu.cn/info/1018/40820.htm
+URL:https://news.pdsu.edu.cn/info/1018/40820.htm
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:明天截止：关于2026年度职称评审拟报名统计的通知
+END:VALARM
+END:VEVENT
+END:VCALENDAR

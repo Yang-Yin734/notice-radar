@@ -3,15 +3,23 @@
  "name": "江西飞行学院",
  "province": "江西省",
  "city": "南昌市",
- "generatedAt": "2026-12-26T06:16:14.652Z",
- "total": 0,
- "bySource": [],
+ "generatedAt": "2026-12-26T06:33:38.216Z",
+ "total": 5,
+ "bySource": [
+  {
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "count": 5
+  }
+ ],
  "units": [
   {
    "id": "教务",
    "name": "教务",
-   "sources": [],
-   "count": 0
+   "sources": [
+    "教务·通知公告"
+   ],
+   "count": 5
   }
  ],
  "sourceCatalog": [
@@ -22,6 +30,92 @@
    "unit": "教务"
   }
  ],
- "sourceChecks": {},
- "items": []
+ "sourceChecks": {
+  "jwc-tzgg": {
+   "name": "教务·通知公告",
+   "checkedAt": "2026-12-26T06:21:27.963Z",
+   "lastSuccessAt": "2026-12-26T06:21:27.963Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 10
+  }
+ },
+ "items": [
+  {
+   "id": "e8f0f5e0df3d2b21",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4136014839",
+   "title": "关于开展2025级普通本科学生转专业工作的通知",
+   "url": "https://jwc.jxfu.edu.cn/info/1151/14847.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-26T06:21:27.976Z",
+   "unit": "教务"
+  },
+  {
+   "id": "25b3b8a7de73aaa3",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4136014839",
+   "title": "关于开展2026届毕业生学信网基本信息核对工作的通知",
+   "url": "https://jwc.jxfu.edu.cn/info/1151/14827.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-26T06:21:27.976Z",
+   "unit": "教务"
+  },
+  {
+   "id": "2b1b1de256c4b99d",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4136014839",
+   "title": "关于开展2025届毕业生基本信息核对工作的通知",
+   "url": "https://jwc.jxfu.edu.cn/info/1151/14097.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-26T06:21:27.976Z",
+   "unit": "教务"
+  },
+  {
+   "id": "8d1e8b5e6414819d",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4136014839",
+   "title": "江西飞行学院2025年学生转专业公示",
+   "url": "https://jwc.jxfu.edu.cn/info/1151/14107.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-26T06:21:27.976Z",
+   "unit": "教务"
+  },
+  {
+   "id": "493b3d59b06eeb26",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4136014839",
+   "title": "关于学校申请学士学位授予单位及2024年首次招生专业申请学士学位授予申报材料的公示",
+   "url": "https://jwc.jxfu.edu.cn/info/1151/14117.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2026-12-25",
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-26T06:21:27.976Z",
+   "unit": "教务"
+  }
+ ]
 }

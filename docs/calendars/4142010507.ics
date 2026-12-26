@@ -1,0 +1,35 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//notice-radar//Campus DDL Calendar//ZH
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:湖北中医药大学 · DDL 日历
+X-WR-CALDESC:湖北中医药大学公开通知截止日期订阅日历（RFC 5545）
+X-WR-TIMEZONE:Asia/Shanghai
+BEGIN:VEVENT
+UID:16efea21912e69b2@notice-radar
+DTSTART;VALUE=DATE:20260628
+DTEND;VALUE=DATE:20260629
+SUMMARY:【截止】【竞赛报名】湖北中医药大学关于举办2026年全国高校商业精英挑战赛创业计划赛的通知
+DESCRIPTION:来源：管理学院·通知公告\n原文：https://gly.hbucm.edu.cn/info/1601/40631.htm
+URL:https://gly.hbucm.edu.cn/info/1601/40631.htm
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:明天截止：【竞赛报名】湖北中医药大学关于举办2026年全国高校商业精英挑战赛创业计划赛的通知
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:e122ce4bf84288c2@notice-radar
+DTSTART;VALUE=DATE:20260902
+DTEND;VALUE=DATE:20260903
+SUMMARY:【截止】护理学院2026年推荐申报专业技术职务任职资格人员公示
+DESCRIPTION:来源：护理学院·通知公告\n原文：https://hly.hbucm.edu.cn/info/1440/14845.htm
+URL:https://hly.hbucm.edu.cn/info/1440/14845.htm
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:明天截止：护理学院2026年推荐申报专业技术职务任职资格人员公示
+END:VALARM
+END:VEVENT
+END:VCALENDAR

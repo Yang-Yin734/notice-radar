@@ -3,31 +3,53 @@
  "name": "汉江师范学院",
  "province": "湖北省",
  "city": "十堰市",
- "generatedAt": "2026-12-26T06:16:14.652Z",
- "total": 0,
- "bySource": [],
- "units": [
+ "generatedAt": "2026-12-26T06:33:38.216Z",
+ "total": 24,
+ "bySource": [
   {
-   "id": "化学与材料学院",
-   "name": "化学与材料学院",
-   "sources": [],
-   "count": 0
+   "sourceId": "history-tzgg",
+   "sourceName": "历史文化与旅游学院·通知公告",
+   "count": 7
   },
+  {
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "count": 13
+  },
+  {
+   "sourceId": "chem-tzgg",
+   "sourceName": "化学与材料学院·通知公告",
+   "count": 4
+  }
+ ],
+ "units": [
   {
    "id": "教务",
    "name": "教务",
-   "sources": [],
-   "count": 0
-  },
-  {
-   "id": "教育学院",
-   "name": "教育学院",
-   "sources": [],
-   "count": 0
+   "sources": [
+    "教务·通知公告"
+   ],
+   "count": 13
   },
   {
    "id": "历史文化与旅游学院",
    "name": "历史文化与旅游学院",
+   "sources": [
+    "历史文化与旅游学院·通知公告"
+   ],
+   "count": 7
+  },
+  {
+   "id": "化学与材料学院",
+   "name": "化学与材料学院",
+   "sources": [
+    "化学与材料学院·通知公告"
+   ],
+   "count": 4
+  },
+  {
+   "id": "教育学院",
+   "name": "教育学院",
    "sources": [],
    "count": 0
   },
@@ -94,6 +116,426 @@
    "unit": "生态与环境学院"
   }
  ],
- "sourceChecks": {},
- "items": []
+ "sourceChecks": {
+  "sports-tzgg": {
+   "name": "体育学院·通知公告",
+   "checkedAt": "2026-12-26T06:31:49.439Z",
+   "lastSuccessAt": null,
+   "outcome": "network",
+   "status": null,
+   "items": 0
+  },
+  "history-tzgg": {
+   "name": "历史文化与旅游学院·通知公告",
+   "checkedAt": "2026-12-26T06:31:49.439Z",
+   "lastSuccessAt": "2026-12-26T06:31:49.439Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 10
+  },
+  "education-tzgg": {
+   "name": "教育学院·通知公告",
+   "checkedAt": "2026-12-26T06:31:49.439Z",
+   "lastSuccessAt": null,
+   "outcome": "network",
+   "status": null,
+   "items": 0
+  },
+  "art-tzgg": {
+   "name": "艺术学院·通知公告",
+   "checkedAt": "2026-12-26T06:31:49.439Z",
+   "lastSuccessAt": null,
+   "outcome": "network",
+   "status": null,
+   "items": 0
+  },
+  "chem-tzgg": {
+   "name": "化学与材料学院·通知公告",
+   "checkedAt": "2026-12-26T06:31:49.439Z",
+   "lastSuccessAt": "2026-12-26T06:31:49.439Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 6
+  },
+  "env-tzgg": {
+   "name": "生态与环境学院·通知公告",
+   "checkedAt": "2026-12-26T06:31:49.439Z",
+   "lastSuccessAt": null,
+   "outcome": "network",
+   "status": null,
+   "items": 0
+  },
+  "jwc-tzgg": {
+   "name": "教务·通知公告",
+   "checkedAt": "2026-12-26T06:31:54.466Z",
+   "lastSuccessAt": "2026-12-26T06:31:54.466Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 20
+  }
+ },
+ "items": [
+  {
+   "id": "40df5054598dab36",
+   "sourceId": "history-tzgg",
+   "sourceName": "历史文化与旅游学院·通知公告",
+   "school": "4142010518",
+   "title": "历史文化与旅游学院2026年本专科国家励志奖学金、国家助学金公示",
+   "url": "https://hct.hjnu.edu.cn/info/1058/3813.htm",
+   "date": "2026-11-24",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-26T06:31:49.452Z",
+   "unit": "历史文化与旅游学院"
+  },
+  {
+   "id": "99191ebdc914c672",
+   "sourceId": "history-tzgg",
+   "sourceName": "历史文化与旅游学院·通知公告",
+   "school": "4142010518",
+   "title": "历史文化与旅游学院2025-2026学年度优秀学生奖学金、先进个人、先进集体公示",
+   "url": "https://hct.hjnu.edu.cn/info/1058/3807.htm",
+   "date": "2026-11-02",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-26T06:31:49.452Z",
+   "unit": "历史文化与旅游学院"
+  },
+  {
+   "id": "bb795d59f18e622a",
+   "sourceId": "history-tzgg",
+   "sourceName": "历史文化与旅游学院·通知公告",
+   "school": "4142010518",
+   "title": "2026-2027学年历史文化与旅游学院学生工作助理岗录用名单公示",
+   "url": "https://hct.hjnu.edu.cn/info/1058/3779.htm",
+   "date": "2026-09-24",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-26T06:31:49.452Z",
+   "unit": "历史文化与旅游学院"
+  },
+  {
+   "id": "8383afbfaa3e1879",
+   "sourceId": "history-tzgg",
+   "sourceName": "历史文化与旅游学院·通知公告",
+   "school": "4142010518",
+   "title": "历史文化与旅游学院2026年新生入学生活补贴受助学生名单公示",
+   "url": "https://hct.hjnu.edu.cn/info/1058/3771.htm",
+   "date": "2026-09-20",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-26T06:31:49.452Z",
+   "unit": "历史文化与旅游学院"
+  },
+  {
+   "id": "d4ae4907679f5e7f",
+   "sourceId": "history-tzgg",
+   "sourceName": "历史文化与旅游学院·通知公告",
+   "school": "4142010518",
+   "title": "汉江师范学院历史文化与旅游学院 “公务员能力与素养”微专业 2026年秋季招生录取学生名单",
+   "url": "https://hct.hjnu.edu.cn/info/1058/3754.htm",
+   "date": "2026-09-15",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-26T06:31:49.452Z",
+   "unit": "历史文化与旅游学院"
+  },
+  {
+   "id": "689dde426debf86e",
+   "sourceId": "history-tzgg",
+   "sourceName": "历史文化与旅游学院·通知公告",
+   "school": "4142010518",
+   "title": "“公务员能力与素养”微专业 2026年秋季招生拟录取学生名单公示",
+   "url": "https://hct.hjnu.edu.cn/info/1058/3752.htm",
+   "date": "2026-09-12",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-26T06:31:49.452Z",
+   "unit": "历史文化与旅游学院"
+  },
+  {
+   "id": "e6407d6761f2e438",
+   "sourceId": "history-tzgg",
+   "sourceName": "历史文化与旅游学院·通知公告",
+   "school": "4142010518",
+   "title": "历史文化与旅游学院2026年暑期临时困难补助申请评审公示",
+   "url": "https://hct.hjnu.edu.cn/info/1058/3753.htm",
+   "date": "2026-09-11",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-26T06:31:49.452Z",
+   "unit": "历史文化与旅游学院"
+  },
+  {
+   "id": "582a311ac071784f",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4142010518",
+   "title": "关于普通专升本考试的严正声明",
+   "url": "https://jwc.hjnu.edu.cn/info/1141/6413.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-26T06:31:54.478Z",
+   "unit": "教务"
+  },
+  {
+   "id": "4d5f1ca2a2681c39",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4142010518",
+   "title": "【学籍学历】2026-2027-1学期本科生转专业考核成绩公示",
+   "url": "https://jwc.hjnu.edu.cn/info/1141/6484.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-26T06:31:54.478Z",
+   "unit": "教务"
+  },
+  {
+   "id": "f32ce3aebd35dc4c",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4142010518",
+   "title": "【学籍学历】关于2026级本科生转专业的通知",
+   "url": "https://jwc.hjnu.edu.cn/info/1141/6460.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-26T06:31:54.478Z",
+   "unit": "教务"
+  },
+  {
+   "id": "462a42ca59b1daa4",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4142010518",
+   "title": "【学籍学历】关于2026级专科生转专业的通知",
+   "url": "https://jwc.hjnu.edu.cn/info/1141/6453.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-26T06:31:54.478Z",
+   "unit": "教务"
+  },
+  {
+   "id": "886cbfe06f6624ed",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4142010518",
+   "title": "【教材建设】汉江师范学院2026年校级规划教材拟立项名单公示",
+   "url": "https://jwc.hjnu.edu.cn/info/1141/6390.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-26T06:31:54.478Z",
+   "unit": "教务"
+  },
+  {
+   "id": "6de2f9544fc43346",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4142010518",
+   "title": "【学籍学历】关于2025级本科生第二学期转专业的通知",
+   "url": "https://jwc.hjnu.edu.cn/info/1141/6365.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-26T06:31:54.478Z",
+   "unit": "教务"
+  },
+  {
+   "id": "3b7b960ef96c819c",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4142010518",
+   "title": "【专升本】汉江师范学院关于2026年普通专升本预录取名单的公示",
+   "url": "https://jwc.hjnu.edu.cn/info/1141/6330.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-26T06:31:54.478Z",
+   "unit": "教务"
+  },
+  {
+   "id": "dbcbf0b3decbae11",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4142010518",
+   "title": "【专升本】汉江师范学院关于发布2026年普通专升本考试单科最低录取控制线的通知",
+   "url": "https://jwc.hjnu.edu.cn/info/1141/6322.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-26T06:31:54.478Z",
+   "unit": "教务"
+  },
+  {
+   "id": "e3642d0e55544702",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4142010518",
+   "title": "【专升本】关于公布2026年普通高等学校专升本考试大学英语科目成绩（含总成绩）的通知",
+   "url": "https://jwc.hjnu.edu.cn/info/1141/6319.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-26T06:31:54.478Z",
+   "unit": "教务"
+  },
+  {
+   "id": "b7e1b1e2ddd06a22",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4142010518",
+   "title": "【教材建设】关于推荐申报2026年度教育部大中小学课程教材研究项目的公示",
+   "url": "https://jwc.hjnu.edu.cn/info/1141/6317.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2027-05-10",
+   "tier": "digest",
+   "firstSeenAt": "2026-12-26T06:31:54.478Z",
+   "unit": "教务"
+  },
+  {
+   "id": "238318ceaa6f3d66",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4142010518",
+   "title": "【专升本】汉江师范学院关于发布2026年普通专升本考试专业课成绩的通知",
+   "url": "https://jwc.hjnu.edu.cn/info/1141/6314.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-26T06:31:54.478Z",
+   "unit": "教务"
+  },
+  {
+   "id": "cbb006da5738bed8",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4142010518",
+   "title": "【专升本】汉江师范学院2026年普通专升本考试艺体类专业技能考试考生须知",
+   "url": "https://jwc.hjnu.edu.cn/info/1141/6308.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-26T06:31:54.478Z",
+   "unit": "教务"
+  },
+  {
+   "id": "44a703f7ce7b01a0",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4142010518",
+   "title": "【专升本】汉江师范学院2026年普通高等学校专升本考试考前提醒",
+   "url": "https://jwc.hjnu.edu.cn/info/1141/6306.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-26T06:31:54.478Z",
+   "unit": "教务"
+  },
+  {
+   "id": "d88a59a76e990e23",
+   "sourceId": "chem-tzgg",
+   "sourceName": "化学与材料学院·通知公告",
+   "school": "4142010518",
+   "title": "关于第十四届全国大学生化学实验竞赛湖北赛区选拔竞赛暨第十一届湖北省普通高校大学生化学实验技能竞赛校级选拔赛获奖名单的公示",
+   "url": "https://scm.hjnu.edu.cn/info/1064/3107.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-26T06:31:49.452Z",
+   "unit": "化学与材料学院"
+  },
+  {
+   "id": "11dddd0d79f738c1",
+   "sourceId": "chem-tzgg",
+   "sourceName": "化学与材料学院·通知公告",
+   "school": "4142010518",
+   "title": "关于化学与环境工程学院2026届本科毕业论文（设计）第一次答辩安排的公示",
+   "url": "https://scm.hjnu.edu.cn/info/1064/3103.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-26T06:31:49.452Z",
+   "unit": "化学与材料学院"
+  },
+  {
+   "id": "2e55f6d112289a25",
+   "sourceId": "chem-tzgg",
+   "sourceName": "化学与材料学院·通知公告",
+   "school": "4142010518",
+   "title": "关于第九届全国大学生化工实验大赛中南赛区竞赛暨2026年中南地区高校化工原理大赛校级选拔赛获奖名单的公示",
+   "url": "https://scm.hjnu.edu.cn/info/1064/3098.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-26T06:31:49.452Z",
+   "unit": "化学与材料学院"
+  },
+  {
+   "id": "64b3238591da794e",
+   "sourceId": "chem-tzgg",
+   "sourceName": "化学与材料学院·通知公告",
+   "school": "4142010518",
+   "title": "关于丹江口库区水生态环境与健康十堰市重点实验室2025年度开放基金课题立项评审结果的公示",
+   "url": "https://scm.hjnu.edu.cn/info/1064/2957.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2027-11-24",
+   "tier": "digest",
+   "firstSeenAt": "2026-12-26T06:31:49.452Z",
+   "unit": "化学与材料学院"
+  }
+ ]
 }
