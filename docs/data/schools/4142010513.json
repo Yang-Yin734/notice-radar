@@ -3,16 +3,42 @@
  "name": "湖北师范大学",
  "province": "湖北省",
  "city": "黄石市",
- "generatedAt": "2026-12-26T18:58:01.905Z",
- "total": 4,
+ "generatedAt": "2026-12-26T22:54:08.341Z",
+ "total": 14,
  "bySource": [
   {
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
    "count": 4
+  },
+  {
+   "sourceId": "math-tzgg",
+   "sourceName": "数学与统计学院·通知公告",
+   "count": 5
+  },
+  {
+   "sourceId": "chem-tzgg",
+   "sourceName": "电气工程与自动化学院·通知公告",
+   "count": 5
   }
  ],
  "units": [
+  {
+   "id": "电气工程与自动化学院",
+   "name": "电气工程与自动化学院",
+   "sources": [
+    "电气工程与自动化学院·通知公告"
+   ],
+   "count": 5
+  },
+  {
+   "id": "数学与统计学院",
+   "name": "数学与统计学院",
+   "sources": [
+    "数学与统计学院·通知公告"
+   ],
+   "count": 5
+  },
   {
    "id": "教务",
    "name": "教务",
@@ -20,12 +46,6 @@
     "教务·通知公告"
    ],
    "count": 4
-  },
-  {
-   "id": "电气工程与自动化学院",
-   "name": "电气工程与自动化学院",
-   "sources": [],
-   "count": 0
   },
   {
    "id": "化学化工学院",
@@ -36,12 +56,6 @@
   {
    "id": "经济管理与法学院",
    "name": "经济管理与法学院",
-   "sources": [],
-   "count": 0
-  },
-  {
-   "id": "数学与统计学院",
-   "name": "数学与统计学院",
    "sources": [],
    "count": 0
   },
@@ -105,7 +119,7 @@
  "sourceChecks": {
   "jwc-tzgg": {
    "name": "教务·通知公告",
-   "checkedAt": "2026-12-26T06:31:33.458Z",
+   "checkedAt": "2026-12-26T22:50:27.775Z",
    "lastSuccessAt": "2026-12-14T04:06:46.169Z",
    "outcome": "network",
    "status": null,
@@ -113,7 +127,7 @@
   },
   "literature-tzgg": {
    "name": "文学院·通知公告",
-   "checkedAt": "2026-12-26T06:31:32.409Z",
+   "checkedAt": "2026-12-26T22:50:26.570Z",
    "lastSuccessAt": null,
    "outcome": "network",
    "status": null,
@@ -121,7 +135,7 @@
   },
   "chemeng-tzgg": {
    "name": "化学化工学院·通知公告",
-   "checkedAt": "2026-12-26T06:31:32.409Z",
+   "checkedAt": "2026-12-26T22:50:26.570Z",
    "lastSuccessAt": null,
    "outcome": "network",
    "status": null,
@@ -129,7 +143,7 @@
   },
   "law-tzgg": {
    "name": "经济管理与法学院·通知公告",
-   "checkedAt": "2026-12-26T06:31:32.409Z",
+   "checkedAt": "2026-12-26T22:50:26.570Z",
    "lastSuccessAt": null,
    "outcome": "network",
    "status": null,
@@ -137,23 +151,23 @@
   },
   "chem-tzgg": {
    "name": "电气工程与自动化学院·通知公告",
-   "checkedAt": "2026-12-26T06:31:32.409Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-26T22:50:26.570Z",
+   "lastSuccessAt": "2026-12-26T22:50:26.570Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 13
   },
   "math-tzgg": {
    "name": "数学与统计学院·通知公告",
-   "checkedAt": "2026-12-26T06:31:32.409Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-26T22:50:26.570Z",
+   "lastSuccessAt": "2026-12-26T22:50:26.570Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 10
   },
   "physics-tzgg": {
    "name": "物理与电子科学学院·通知公告",
-   "checkedAt": "2026-12-26T06:31:32.409Z",
+   "checkedAt": "2026-12-26T22:50:26.570Z",
    "lastSuccessAt": null,
    "outcome": "network",
    "status": null,
@@ -193,6 +207,127 @@
    "unit": "教务"
   },
   {
+   "id": "3d1a492ccb0cdb8f",
+   "sourceId": "math-tzgg",
+   "sourceName": "数学与统计学院·通知公告",
+   "school": "4142010513",
+   "title": "2026年（第十二届）全国大学生统计建模大赛晋级省赛名单公示",
+   "url": "https://math.hbnu.edu.cn/2026/0520/c233a194699/page.htm",
+   "date": "2026-05-20",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-26T22:50:26.589Z",
+   "unit": "数学与统计学院"
+  },
+  {
+   "id": "e62bf16cbd024455",
+   "sourceId": "chem-tzgg",
+   "sourceName": "电气工程与自动化学院·通知公告",
+   "school": "4142010513",
+   "title": "电气工程与自动化学院 2026 届普通全日制本科毕业生学士学位授予工作实施细则",
+   "url": "https://dqxy.hbnu.edu.cn/2026/0515/c1759a194553/page.htm",
+   "date": "2026-05-15",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-26T22:50:26.589Z",
+   "unit": "电气工程与自动化学院"
+  },
+  {
+   "id": "60f8dbf12add88a4",
+   "sourceId": "chem-tzgg",
+   "sourceName": "电气工程与自动化学院·通知公告",
+   "school": "4142010513",
+   "title": "电气工程与自动化学院2026届本科毕业生毕业资格审查工作方案",
+   "url": "https://dqxy.hbnu.edu.cn/2026/0511/c1759a194278/page.htm",
+   "date": "2026-05-11",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2026-04-30",
+   "tier": "digest",
+   "firstSeenAt": "2026-12-26T22:50:26.589Z",
+   "unit": "电气工程与自动化学院"
+  },
+  {
+   "id": "81b6152bc52c306f",
+   "sourceId": "chem-tzgg",
+   "sourceName": "电气工程与自动化学院·通知公告",
+   "school": "4142010513",
+   "title": "2026年湖北师范大学电气工程与自动化学院硕士研究生招生考试复试考生成绩公示",
+   "url": "https://dqxy.hbnu.edu.cn/2026/0410/c1759a192450/page.htm",
+   "date": "2026-04-10",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-26T22:50:26.589Z",
+   "unit": "电气工程与自动化学院"
+  },
+  {
+   "id": "3896682339d546c1",
+   "sourceId": "chem-tzgg",
+   "sourceName": "电气工程与自动化学院·通知公告",
+   "school": "4142010513",
+   "title": "2026年湖北师范大学电气工程与自动化学院硕士研究生招生考试进入复试调剂考生名单公示",
+   "url": "https://dqxy.hbnu.edu.cn/2026/0410/c1759a192447/page.htm",
+   "date": "2026-04-10",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-26T22:50:26.589Z",
+   "unit": "电气工程与自动化学院"
+  },
+  {
+   "id": "bf2c258a87b506da",
+   "sourceId": "math-tzgg",
+   "sourceName": "数学与统计学院·通知公告",
+   "school": "4142010513",
+   "title": "第十二届全国大学生能源经济学术创意大赛湖北师范大学获奖名单公示",
+   "url": "https://math.hbnu.edu.cn/2026/0330/c233a191725/page.htm",
+   "date": "2026-03-30",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-26T22:50:26.589Z",
+   "unit": "数学与统计学院"
+  },
+  {
+   "id": "c6dc58f3fee3a345",
+   "sourceId": "math-tzgg",
+   "sourceName": "数学与统计学院·通知公告",
+   "school": "4142010513",
+   "title": "2026年湖北师范大学数学与统计学院硕士研究生招生考试复试考生成绩公示",
+   "url": "https://math.hbnu.edu.cn/2026/0323/c233a191310/page.htm",
+   "date": "2026-03-23",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-26T22:50:26.589Z",
+   "unit": "数学与统计学院"
+  },
+  {
+   "id": "5169fa1484780e9e",
+   "sourceId": "chem-tzgg",
+   "sourceName": "电气工程与自动化学院·通知公告",
+   "school": "4142010513",
+   "title": "2026年湖北师范大学电气工程与自动化学院硕士研究生招生考试复试考生成绩公示",
+   "url": "https://dqxy.hbnu.edu.cn/2026/0320/c1759a191255/page.htm",
+   "date": "2026-03-20",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-26T22:50:26.589Z",
+   "unit": "电气工程与自动化学院"
+  },
+  {
    "id": "1a75228aa52d0d96",
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
@@ -221,6 +356,36 @@
    "tier": "urgent",
    "firstSeenAt": "2026-12-14T04:06:46.181Z",
    "unit": "教务"
+  },
+  {
+   "id": "8be5c391444a2920",
+   "sourceId": "math-tzgg",
+   "sourceName": "数学与统计学院·通知公告",
+   "school": "4142010513",
+   "title": "数学与统计学院“学业之星”和“优良学风寝室”评选结果公示",
+   "url": "https://math.hbnu.edu.cn/2025/1117/c233a186431/page.htm",
+   "date": "2025-11-17",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-26T22:50:26.589Z",
+   "unit": "数学与统计学院"
+  },
+  {
+   "id": "87b8e2a34f9fde4a",
+   "sourceId": "math-tzgg",
+   "sourceName": "数学与统计学院·通知公告",
+   "school": "4142010513",
+   "title": "第十一届全国大学生能源经济学术创意大赛湖北师范大学获奖名单公示",
+   "url": "https://math.hbnu.edu.cn/2025/0329/c233a175568/page.htm",
+   "date": "2025-03-29",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-26T22:50:26.589Z",
+   "unit": "数学与统计学院"
   }
  ]
 }
