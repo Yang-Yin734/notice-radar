@@ -3,31 +3,53 @@
  "name": "深圳理工大学",
  "province": "广东省",
  "city": "深圳市",
- "generatedAt": "2026-12-27T02:38:27.407Z",
- "total": 0,
- "bySource": [],
- "units": [
+ "generatedAt": "2026-12-27T09:32:31.831Z",
+ "total": 21,
+ "bySource": [
   {
-   "id": "计算机科学与人工智能学院",
-   "name": "计算机科学与人工智能学院",
-   "sources": [],
-   "count": 0
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "count": 13
   },
+  {
+   "sourceId": "cs-tzgg",
+   "sourceName": "计算机科学与人工智能学院·通知公告",
+   "count": 4
+  },
+  {
+   "sourceId": "pharm-tzgg",
+   "sourceName": "药学院·通知公告",
+   "count": 4
+  }
+ ],
+ "units": [
   {
    "id": "教务",
    "name": "教务",
-   "sources": [],
-   "count": 0
+   "sources": [
+    "教务·通知公告"
+   ],
+   "count": 13
   },
   {
-   "id": "算力微电子学院",
-   "name": "算力微电子学院",
-   "sources": [],
-   "count": 0
+   "id": "计算机科学与人工智能学院",
+   "name": "计算机科学与人工智能学院",
+   "sources": [
+    "计算机科学与人工智能学院·通知公告"
+   ],
+   "count": 4
   },
   {
    "id": "药学院",
    "name": "药学院",
+   "sources": [
+    "药学院·通知公告"
+   ],
+   "count": 4
+  },
+  {
+   "id": "算力微电子学院",
+   "name": "算力微电子学院",
    "sources": [],
    "count": 0
   }
@@ -58,6 +80,361 @@
    "unit": "算力微电子学院"
   }
  ],
- "sourceChecks": {},
- "items": []
+ "sourceChecks": {
+  "cs-tzgg": {
+   "name": "计算机科学与人工智能学院·通知公告",
+   "checkedAt": "2026-12-27T09:24:17.854Z",
+   "lastSuccessAt": "2026-12-27T09:24:17.854Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 15
+  },
+  "pharm-tzgg": {
+   "name": "药学院·通知公告",
+   "checkedAt": "2026-12-27T09:24:17.854Z",
+   "lastSuccessAt": "2026-12-27T09:24:17.854Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 6
+  },
+  "ee-tzgg": {
+   "name": "算力微电子学院·通知公告",
+   "checkedAt": "2026-12-27T09:24:17.854Z",
+   "lastSuccessAt": "2026-12-27T09:24:17.854Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 10
+  },
+  "jwc-tzgg": {
+   "name": "教务·通知公告",
+   "checkedAt": "2026-12-27T09:24:40.705Z",
+   "lastSuccessAt": "2026-12-27T09:24:40.705Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 15
+  }
+ },
+ "items": [
+  {
+   "id": "47cd6e4b62c40b78",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4144014880",
+   "title": "深圳理工大学2026年度符合认定高等学校教师资格人员名单公示",
+   "url": "https://www.suat-sz.edu.cn/info/1522/5853.htm",
+   "date": "2026-11-24",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2026-11-30",
+   "tier": "digest",
+   "firstSeenAt": "2026-12-27T09:24:40.729Z",
+   "unit": "教务"
+  },
+  {
+   "id": "0862afcaf064a375",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4144014880",
+   "title": "深圳理工大学明珠校区食堂经营承租项目评审结果公示",
+   "url": "https://www.suat-sz.edu.cn/info/1522/4831.htm",
+   "date": "2026-05-29",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-27T09:24:40.729Z",
+   "unit": "教务"
+  },
+  {
+   "id": "34e3a69bc3ffb824",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4144014880",
+   "title": "关于参与申报2026年湖北省科学技术奖项目的公示",
+   "url": "https://www.suat-sz.edu.cn/info/1522/4509.htm",
+   "date": "2026-03-27",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-27T09:24:40.729Z",
+   "unit": "教务"
+  },
+  {
+   "id": "c28bc3a9c722d84c",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4144014880",
+   "title": "关于2026年度教师教学创新大赛拟推荐名单的公示",
+   "url": "https://www.suat-sz.edu.cn/info/1522/4439.htm",
+   "date": "2026-03-18",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-27T09:24:40.729Z",
+   "unit": "教务"
+  },
+  {
+   "id": "09c85e93ebe3f4cf",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4144014880",
+   "title": "关于推荐申报“十四五”普通高等教育本科国家级规划教材的公示",
+   "url": "https://www.suat-sz.edu.cn/info/1522/4285.htm",
+   "date": "2026-01-23",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2026-01-27",
+   "tier": "digest",
+   "firstSeenAt": "2026-12-27T09:24:40.729Z",
+   "unit": "教务"
+  },
+  {
+   "id": "dd6d754c4e83843f",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4144014880",
+   "title": "关于2026年广东省科技创新战略专项资金（大学生科技创新培育）项目校级评审结果的公示",
+   "url": "https://www.suat-sz.edu.cn/info/1522/4221.htm",
+   "date": "2026-01-05",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2026-01-09",
+   "tier": "digest",
+   "firstSeenAt": "2026-12-27T09:24:40.729Z",
+   "unit": "教务"
+  },
+  {
+   "id": "123381ddcea9c106",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4144014880",
+   "title": "2025年度创新广州自然科学奖三等奖公示表",
+   "url": "https://www.suat-sz.edu.cn/info/1522/4147.htm",
+   "date": "2025-12-10",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-27T09:24:40.729Z",
+   "unit": "教务"
+  },
+  {
+   "id": "c5d344760c1a29b1",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4144014880",
+   "title": "关于2025年本科教学质量与教学改革工程项目拟推荐名单的公示",
+   "url": "https://www.suat-sz.edu.cn/info/1522/4089.htm",
+   "date": "2025-11-06",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-27T09:24:40.729Z",
+   "unit": "教务"
+  },
+  {
+   "id": "d4ae5cc46f46b8f3",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4144014880",
+   "title": "公示",
+   "url": "https://www.suat-sz.edu.cn/info/1522/4090.htm",
+   "date": "2025-10-28",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-27T09:24:40.729Z",
+   "unit": "教务"
+  },
+  {
+   "id": "cb687dabc8eb4a61",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4144014880",
+   "title": "关于深圳理工大学2025年度校级教学成果奖评审结果及省级推荐项目的公示",
+   "url": "https://www.suat-sz.edu.cn/info/1522/4091.htm",
+   "date": "2025-09-24",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2025-09-29",
+   "tier": "digest",
+   "firstSeenAt": "2026-12-27T09:24:40.729Z",
+   "unit": "教务"
+  },
+  {
+   "id": "aa2e8e479e90d04b",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4144014880",
+   "title": "深圳理工大学2025年度拟申请设置本科专业公示",
+   "url": "https://www.suat-sz.edu.cn/info/1522/4092.htm",
+   "date": "2025-07-31",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2025-08-07",
+   "tier": "digest",
+   "firstSeenAt": "2026-12-27T09:24:40.729Z",
+   "unit": "教务"
+  },
+  {
+   "id": "edf25ea79256818b",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4144014880",
+   "title": "关于第二届全国教材建设奖（高等教育类）拟推荐名单的公示",
+   "url": "https://www.suat-sz.edu.cn/info/1522/4093.htm",
+   "date": "2025-07-07",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-27T09:24:40.729Z",
+   "unit": "教务"
+  },
+  {
+   "id": "c7a7733950327c8b",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4144014880",
+   "title": "深圳理工大学收费公示",
+   "url": "https://www.suat-sz.edu.cn/info/1522/4094.htm",
+   "date": "2025-05-28",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-27T09:24:40.729Z",
+   "unit": "教务"
+  },
+  {
+   "id": "79a3bdb550030dd6",
+   "sourceId": "cs-tzgg",
+   "sourceName": "计算机科学与人工智能学院·通知公告",
+   "school": "4144014880",
+   "title": "关于“2026年度四川省自然科学奖”的公示",
+   "url": "https://csce.suat-sz.edu.cn/info/1035/1521.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-27T09:24:17.877Z",
+   "unit": "计算机科学与人工智能学院"
+  },
+  {
+   "id": "57f33c3aa8360d53",
+   "sourceId": "cs-tzgg",
+   "sourceName": "计算机科学与人工智能学院·通知公告",
+   "school": "4144014880",
+   "title": "关于“2026年度湖南省科学技术奖拟提名项目”的公示",
+   "url": "https://csce.suat-sz.edu.cn/info/1035/1512.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-27T09:24:17.877Z",
+   "unit": "计算机科学与人工智能学院"
+  },
+  {
+   "id": "973389fcabe61da9",
+   "sourceId": "cs-tzgg",
+   "sourceName": "计算机科学与人工智能学院·通知公告",
+   "school": "4144014880",
+   "title": "关于中华预防医学会科学技术奖项目的公示",
+   "url": "https://csce.suat-sz.edu.cn/info/1035/1301.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-27T09:24:17.877Z",
+   "unit": "计算机科学与人工智能学院"
+  },
+  {
+   "id": "75ab333b0846198c",
+   "sourceId": "cs-tzgg",
+   "sourceName": "计算机科学与人工智能学院·通知公告",
+   "school": "4144014880",
+   "title": "2025年深圳理工大学-深圳大学联合培养项目硕士研究生一志愿第二场次拟录取名单公示",
+   "url": "https://csce.suat-sz.edu.cn/info/1035/1291.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-27T09:24:17.877Z",
+   "unit": "计算机科学与人工智能学院"
+  },
+  {
+   "id": "74d7f43bfc9a71d2",
+   "sourceId": "pharm-tzgg",
+   "sourceName": "药学院·通知公告",
+   "school": "4144014880",
+   "title": "深圳理工大学药学院关于2026年度瑞沃德奖学金评选结果的公示",
+   "url": "https://pharm.suat-sz.edu.cn/info/1028/1572.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-27T09:24:17.877Z",
+   "unit": "药学院"
+  },
+  {
+   "id": "492c8c01920a85c0",
+   "sourceId": "pharm-tzgg",
+   "sourceName": "药学院·通知公告",
+   "school": "4144014880",
+   "title": "深圳理工大学药学院关于开展2026年度瑞沃德奖学金评审工作的通知",
+   "url": "https://pharm.suat-sz.edu.cn/info/1028/1569.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2026-04-21",
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-27T09:24:17.877Z",
+   "unit": "药学院"
+  },
+  {
+   "id": "49d67df06a4ef99d",
+   "sourceId": "pharm-tzgg",
+   "sourceName": "药学院·通知公告",
+   "school": "4144014880",
+   "title": "2025年深圳理工大学-深圳大学联合培养项目硕士研究生一志愿第一场次拟录取名单公示（生物技术与工程专业）",
+   "url": "https://pharm.suat-sz.edu.cn/info/1028/1310.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-27T09:24:17.877Z",
+   "unit": "药学院"
+  },
+  {
+   "id": "5c0f457535bf1883",
+   "sourceId": "pharm-tzgg",
+   "sourceName": "药学院·通知公告",
+   "school": "4144014880",
+   "title": "2025年深圳理工大学-南方科技大学联合培养项目硕士研究生（生物与医药专业） 一志愿拟录取名单公示",
+   "url": "https://pharm.suat-sz.edu.cn/info/1028/1309.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-27T09:24:17.877Z",
+   "unit": "药学院"
+  }
+ ]
 }

@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//notice-radar//Campus DDL Calendar//ZH
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:五邑大学 · DDL 日历
+X-WR-CALDESC:五邑大学公开通知截止日期订阅日历（RFC 5545）
+X-WR-TIMEZONE:Asia/Shanghai
+BEGIN:VEVENT
+UID:e60ba87ad836c2e7@notice-radar
+DTSTART;VALUE=DATE:20250516
+DTEND;VALUE=DATE:20250517
+SUMMARY:【截止】应用物理与材料学院关于2025年评选荣誉奖申报材料的公示
+DESCRIPTION:来源：应用物理与材料学院·通知公告\n原文：https://www.wyu.edu.cn/phy/info/2594/11772.htm
+URL:https://www.wyu.edu.cn/phy/info/2594/11772.htm
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:明天截止：应用物理与材料学院关于2025年评选荣誉奖申报材料的公示
+END:VALARM
+END:VEVENT
+END:VCALENDAR

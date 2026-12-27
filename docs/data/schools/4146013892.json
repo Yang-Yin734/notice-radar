@@ -3,15 +3,23 @@
  "name": "三亚学院",
  "province": "海南省",
  "city": "三亚市",
- "generatedAt": "2026-12-27T02:38:27.407Z",
- "total": 0,
- "bySource": [],
+ "generatedAt": "2026-12-27T09:32:31.831Z",
+ "total": 4,
+ "bySource": [
+  {
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "count": 4
+  }
+ ],
  "units": [
   {
    "id": "教务",
    "name": "教务",
-   "sources": [],
-   "count": 0
+   "sources": [
+    "教务·通知公告"
+   ],
+   "count": 4
   }
  ],
  "sourceCatalog": [
@@ -22,6 +30,76 @@
    "unit": "教务"
   }
  ],
- "sourceChecks": {},
- "items": []
+ "sourceChecks": {
+  "jwc-tzgg": {
+   "name": "教务·通知公告",
+   "checkedAt": "2026-12-27T09:27:05.135Z",
+   "lastSuccessAt": "2026-12-27T09:27:05.135Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 28
+  }
+ },
+ "items": [
+  {
+   "id": "40501e51324ff342",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4146013892",
+   "title": "三亚学院2026-2027学年大学外语类教材收费标准公示",
+   "url": "https://jw.sanyau.edu.cn/2026/0826/c1971a458400/page.htm",
+   "date": "2026-08-26",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-27T09:27:05.156Z",
+   "unit": "教务"
+  },
+  {
+   "id": "b92dab511d96f179",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4146013892",
+   "title": "三亚学院2026年度拟申报本科专业、预备案专业公示",
+   "url": "https://jw.sanyau.edu.cn/2026/0824/c1971a458347/page.htm",
+   "date": "2026-08-24",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-27T09:27:05.156Z",
+   "unit": "教务"
+  },
+  {
+   "id": "794cda1ac2f195ca",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4146013892",
+   "title": "三亚学院课程缓考申请表",
+   "url": "https://jw.sanyau.edu.cn/2024/1007/c1978a346540/page.htm",
+   "date": "2024-10-07",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-27T09:27:05.156Z",
+   "unit": "教务"
+  },
+  {
+   "id": "45d0c5f92c9a454a",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4146013892",
+   "title": "三亚学院保留学籍审批表（2023版）",
+   "url": "https://jw.sanyau.edu.cn/2024/0929/c1975a320177/page.htm",
+   "date": "2024-09-29",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-27T09:27:05.156Z",
+   "unit": "教务"
+  }
+ ]
 }

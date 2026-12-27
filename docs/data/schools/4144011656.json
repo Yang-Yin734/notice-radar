@@ -3,25 +3,40 @@
  "name": "广东石油化工学院",
  "province": "广东省",
  "city": "茂名市",
- "generatedAt": "2026-12-27T02:38:27.407Z",
- "total": 0,
- "bySource": [],
+ "generatedAt": "2026-12-27T09:32:31.831Z",
+ "total": 15,
+ "bySource": [
+  {
+   "sourceId": "chem-tzgg",
+   "sourceName": "化学工程学院·通知公告",
+   "count": 7
+  },
+  {
+   "sourceId": "cs-tzgg",
+   "sourceName": "计算机学院·通知公告",
+   "count": 8
+  }
+ ],
  "units": [
+  {
+   "id": "计算机学院",
+   "name": "计算机学院",
+   "sources": [
+    "计算机学院·通知公告"
+   ],
+   "count": 8
+  },
   {
    "id": "化学工程学院",
    "name": "化学工程学院",
-   "sources": [],
-   "count": 0
+   "sources": [
+    "化学工程学院·通知公告"
+   ],
+   "count": 7
   },
   {
    "id": "化学学院",
    "name": "化学学院",
-   "sources": [],
-   "count": 0
-  },
-  {
-   "id": "计算机学院",
-   "name": "计算机学院",
    "sources": [],
    "count": 0
   },
@@ -61,12 +76,263 @@
  "sourceChecks": {
   "jwc-tzgg": {
    "name": "教务·通知公告",
-   "checkedAt": "2026-12-14T04:08:50.297Z",
+   "checkedAt": "2026-12-27T09:22:12.174Z",
    "lastSuccessAt": "2026-12-14T04:08:50.297Z",
+   "outcome": "network",
+   "status": null,
+   "items": 0
+  },
+  "cs-tzgg": {
+   "name": "计算机学院·通知公告",
+   "checkedAt": "2026-12-27T09:22:10.282Z",
+   "lastSuccessAt": "2026-12-27T09:22:10.282Z",
    "outcome": "ok",
    "status": 200,
-   "items": 32
+   "items": 28
+  },
+  "chem-tzgg": {
+   "name": "化学工程学院·通知公告",
+   "checkedAt": "2026-12-27T09:22:10.282Z",
+   "lastSuccessAt": "2026-12-27T09:22:10.282Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 10
+  },
+  "www-tzgg": {
+   "name": "化学学院·通知公告",
+   "checkedAt": "2026-12-27T09:22:10.282Z",
+   "lastSuccessAt": null,
+   "outcome": "network",
+   "status": null,
+   "items": 0
   }
  },
- "items": []
+ "items": [
+  {
+   "id": "f6a3300f64499499",
+   "sourceId": "chem-tzgg",
+   "sourceName": "化学工程学院·通知公告",
+   "school": "4144011656",
+   "title": "关于申请解约的学生名单公示（2026年12月25日更新）",
+   "url": "https://gdupt.edu.cn/hxgc/info/1084/5011.htm",
+   "date": "2026-12-25",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-27T09:22:10.303Z",
+   "unit": "化学工程学院"
+  },
+  {
+   "id": "b5b2bdd811572c8f",
+   "sourceId": "chem-tzgg",
+   "sourceName": "化学工程学院·通知公告",
+   "school": "4144011656",
+   "title": "关于同意王慧等14名教师申报职称的公示",
+   "url": "https://gdupt.edu.cn/hxgc/info/1084/4993.htm",
+   "date": "2026-12-17",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2026-12-19",
+   "tier": "digest",
+   "firstSeenAt": "2026-12-27T09:22:10.303Z",
+   "unit": "化学工程学院"
+  },
+  {
+   "id": "94aca3282ae24c58",
+   "sourceId": "chem-tzgg",
+   "sourceName": "化学工程学院·通知公告",
+   "school": "4144011656",
+   "title": "化学工程学院2026年12月家庭经济困难学生学院动态认定拟获助学生名单公示",
+   "url": "https://gdupt.edu.cn/hxgc/info/1084/4992.htm",
+   "date": "2026-12-15",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-27T09:22:10.303Z",
+   "unit": "化学工程学院"
+  },
+  {
+   "id": "95e006cd43331e1b",
+   "sourceId": "chem-tzgg",
+   "sourceName": "化学工程学院·通知公告",
+   "school": "4144011656",
+   "title": "化学工程学院2026年埃克森美孚助学项目拟推荐学生名单公示",
+   "url": "https://gdupt.edu.cn/hxgc/info/1084/4984.htm",
+   "date": "2026-12-11",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-27T09:22:10.303Z",
+   "unit": "化学工程学院"
+  },
+  {
+   "id": "736f21a14d517c15",
+   "sourceId": "chem-tzgg",
+   "sourceName": "化学工程学院·通知公告",
+   "school": "4144011656",
+   "title": "化学工程学院2026年吴飞鹏奖助学金拟推荐学生名单公示",
+   "url": "https://gdupt.edu.cn/hxgc/info/1084/4975.htm",
+   "date": "2026-11-26",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-27T09:22:10.303Z",
+   "unit": "化学工程学院"
+  },
+  {
+   "id": "1aaf165bae812dec",
+   "sourceId": "chem-tzgg",
+   "sourceName": "化学工程学院·通知公告",
+   "school": "4144011656",
+   "title": "化学工程学院2026年肇英实业有限公司奖学金拟推荐学生名单公示",
+   "url": "https://gdupt.edu.cn/hxgc/info/1084/4974.htm",
+   "date": "2026-11-25",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-27T09:22:10.303Z",
+   "unit": "化学工程学院"
+  },
+  {
+   "id": "0973964594640bfe",
+   "sourceId": "chem-tzgg",
+   "sourceName": "化学工程学院·通知公告",
+   "school": "4144011656",
+   "title": "储能科学与工程新专业实验及实训条件建设项目公示结果",
+   "url": "https://gdupt.edu.cn/hxgc/info/1084/4971.htm",
+   "date": "2026-11-23",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-27T09:22:10.303Z",
+   "unit": "化学工程学院"
+  },
+  {
+   "id": "c19c0dfa745901cd",
+   "sourceId": "cs-tzgg",
+   "sourceName": "计算机学院·通知公告",
+   "school": "4144011656",
+   "title": "计算机学院2025-2026学年研究生评优拟推荐名单公示",
+   "url": "https://www.gdupt.edu.cn/jsjxy/info/1103/4053.htm",
+   "date": "2026-11-16",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-27T09:22:10.303Z",
+   "unit": "计算机学院"
+  },
+  {
+   "id": "625dca51c943a98c",
+   "sourceId": "cs-tzgg",
+   "sourceName": "计算机学院·通知公告",
+   "school": "4144011656",
+   "title": "计算机学院2025-2026学年评优名单公示（第三轮）",
+   "url": "https://www.gdupt.edu.cn/jsjxy/info/1103/4052.htm",
+   "date": "2026-11-09",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-27T09:22:10.303Z",
+   "unit": "计算机学院"
+  },
+  {
+   "id": "19ae5cbc6b7a180d",
+   "sourceId": "cs-tzgg",
+   "sourceName": "计算机学院·通知公告",
+   "school": "4144011656",
+   "title": "计算机学院2025-2026学年评优名单公示（第二轮）",
+   "url": "https://www.gdupt.edu.cn/jsjxy/info/1103/4050.htm",
+   "date": "2026-11-05",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-27T09:22:10.303Z",
+   "unit": "计算机学院"
+  },
+  {
+   "id": "d11cd6279cca0b13",
+   "sourceId": "cs-tzgg",
+   "sourceName": "计算机学院·通知公告",
+   "school": "4144011656",
+   "title": "广东石油化工学院计算机学院2026年下半年入团发展对象公示",
+   "url": "https://www.gdupt.edu.cn/jsjxy/info/1103/4047.htm",
+   "date": "2026-11-03",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-27T09:22:10.303Z",
+   "unit": "计算机学院"
+  },
+  {
+   "id": "f11cdc58705d903b",
+   "sourceId": "cs-tzgg",
+   "sourceName": "计算机学院·通知公告",
+   "school": "4144011656",
+   "title": "广东石油化工学院计算机学院2025-2026学年校院两级优秀学生干部名单公示",
+   "url": "https://www.gdupt.edu.cn/jsjxy/info/1103/4046.htm",
+   "date": "2026-11-03",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-27T09:22:10.303Z",
+   "unit": "计算机学院"
+  },
+  {
+   "id": "357c0c9432910895",
+   "sourceId": "cs-tzgg",
+   "sourceName": "计算机学院·通知公告",
+   "school": "4144011656",
+   "title": "广东石油化工学院计算机学院2026年硕士研究生参加第三批计算机技术专业复试名单（调剂）",
+   "url": "https://www.gdupt.edu.cn/jsjxy/info/1103/3874.htm",
+   "date": "2026-04-21",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-27T09:22:10.303Z",
+   "unit": "计算机学院"
+  },
+  {
+   "id": "b2517293a8ddf768",
+   "sourceId": "cs-tzgg",
+   "sourceName": "计算机学院·通知公告",
+   "school": "4144011656",
+   "title": "广东石油化工学院计算机学院2026年硕士研究生参加第三批人工智能专业复试名单（调剂）",
+   "url": "https://www.gdupt.edu.cn/jsjxy/info/1103/3876.htm",
+   "date": "2026-04-21",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-27T09:22:10.303Z",
+   "unit": "计算机学院"
+  },
+  {
+   "id": "15550df58c00cde4",
+   "sourceId": "cs-tzgg",
+   "sourceName": "计算机学院·通知公告",
+   "school": "4144011656",
+   "title": "广东石油化工学院计算机学院2026年硕士研究生调剂复试名单（人工智能）",
+   "url": "https://www.gdupt.edu.cn/jsjxy/info/1103/3861.htm",
+   "date": "2026-04-08",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-27T09:22:10.303Z",
+   "unit": "计算机学院"
+  }
+ ]
 }

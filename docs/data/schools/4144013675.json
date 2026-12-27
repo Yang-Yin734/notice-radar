@@ -3,15 +3,23 @@
  "name": "北京理工大学珠海学院",
  "province": "广东省",
  "city": "珠海市",
- "generatedAt": "2026-12-27T02:38:27.407Z",
- "total": 0,
- "bySource": [],
+ "generatedAt": "2026-12-27T09:32:31.831Z",
+ "total": 2,
+ "bySource": [
+  {
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "count": 2
+  }
+ ],
  "units": [
   {
    "id": "教务",
    "name": "教务",
-   "sources": [],
-   "count": 0
+   "sources": [
+    "教务·通知公告"
+   ],
+   "count": 2
   }
  ],
  "sourceCatalog": [
@@ -22,6 +30,47 @@
    "unit": "教务"
   }
  ],
- "sourceChecks": {},
- "items": []
+ "sourceChecks": {
+  "jwc-tzgg": {
+   "name": "教务·通知公告",
+   "checkedAt": "2026-12-27T09:23:20.762Z",
+   "lastSuccessAt": "2026-12-27T09:23:20.762Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 6
+  }
+ },
+ "items": [
+  {
+   "id": "1b2b1c97570399eb",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4144013675",
+   "title": "15 12月关于2026级本科生学籍注册的通知",
+   "url": "https://jw.bitzh.edu.cn/tzgg/d9c274cf835b4900bc0a7e8633a18100.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2026-12-31",
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-27T09:23:20.783Z",
+   "unit": "教务"
+  },
+  {
+   "id": "c0e3e1ffbdabee7a",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4144013675",
+   "title": "16 11月关于2026年下半年大学英语四、六级口语考试模拟测试的通知",
+   "url": "https://jw.bitzh.edu.cn/tzgg/b09ea44e63474888b009691909bb14e0.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-27T09:23:20.783Z",
+   "unit": "教务"
+  }
+ ]
 }

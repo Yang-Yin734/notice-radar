@@ -3,31 +3,53 @@
  "name": "五邑大学",
  "province": "广东省",
  "city": "江门市",
- "generatedAt": "2026-12-27T02:38:27.407Z",
- "total": 0,
- "bySource": [],
- "units": [
+ "generatedAt": "2026-12-27T09:32:31.831Z",
+ "total": 20,
+ "bySource": [
   {
-   "id": "教务",
-   "name": "教务",
-   "sources": [],
-   "count": 0
+   "sourceId": "physics-tzgg",
+   "sourceName": "应用物理与材料学院·通知公告",
+   "count": 5
   },
+  {
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "count": 6
+  },
+  {
+   "sourceId": "econ-tzgg",
+   "sourceName": "经济管理学院·通知公告",
+   "count": 9
+  }
+ ],
+ "units": [
   {
    "id": "经济管理学院",
    "name": "经济管理学院",
-   "sources": [],
-   "count": 0
+   "sources": [
+    "经济管理学院·通知公告"
+   ],
+   "count": 9
   },
   {
-   "id": "数学与计算科学学院",
-   "name": "数学与计算科学学院",
-   "sources": [],
-   "count": 0
+   "id": "教务",
+   "name": "教务",
+   "sources": [
+    "教务·通知公告"
+   ],
+   "count": 6
   },
   {
    "id": "应用物理与材料学院",
    "name": "应用物理与材料学院",
+   "sources": [
+    "应用物理与材料学院·通知公告"
+   ],
+   "count": 5
+  },
+  {
+   "id": "数学与计算科学学院",
+   "name": "数学与计算科学学院",
    "sources": [],
    "count": 0
   }
@@ -61,12 +83,338 @@
  "sourceChecks": {
   "jwc-tzgg": {
    "name": "教务·通知公告",
-   "checkedAt": "2026-12-14T04:08:46.558Z",
-   "lastSuccessAt": "2026-12-14T04:08:46.558Z",
+   "checkedAt": "2026-12-27T09:21:53.618Z",
+   "lastSuccessAt": "2026-12-27T09:21:53.618Z",
    "outcome": "ok",
    "status": 200,
    "items": 21
+  },
+  "math-tzgg": {
+   "name": "数学与计算科学学院·通知公告",
+   "checkedAt": "2026-12-27T09:21:52.139Z",
+   "lastSuccessAt": null,
+   "outcome": "network",
+   "status": null,
+   "items": 0
+  },
+  "physics-tzgg": {
+   "name": "应用物理与材料学院·通知公告",
+   "checkedAt": "2026-12-27T09:21:52.139Z",
+   "lastSuccessAt": "2026-12-27T09:21:52.139Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 10
+  },
+  "econ-tzgg": {
+   "name": "经济管理学院·通知公告",
+   "checkedAt": "2026-12-27T09:21:52.139Z",
+   "lastSuccessAt": "2026-12-27T09:21:52.139Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 10
   }
  },
- "items": []
+ "items": [
+  {
+   "id": "5cb75434e7df57ca",
+   "sourceId": "physics-tzgg",
+   "sourceName": "应用物理与材料学院·通知公告",
+   "school": "4144011349",
+   "title": "关于组织参加2027年第十九届“挑战杯”广东大学生课外学术科技作品竞赛五邑大学校赛的通知",
+   "url": "https://www.wyu.edu.cn/phy/info/2594/14352.htm",
+   "date": "2026-09-08",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-27T09:21:52.160Z",
+   "unit": "应用物理与材料学院"
+  },
+  {
+   "id": "28ce1bd9f0489680",
+   "sourceId": "physics-tzgg",
+   "sourceName": "应用物理与材料学院·通知公告",
+   "school": "4144011349",
+   "title": "关于公示应用物理与材料学院2025-2026学年本科生学业奖学金拟获奖名单的通知",
+   "url": "https://www.wyu.edu.cn/phy/info/2594/14252.htm",
+   "date": "2026-09-02",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-27T09:21:52.160Z",
+   "unit": "应用物理与材料学院"
+  },
+  {
+   "id": "38c769598a785161",
+   "sourceId": "physics-tzgg",
+   "sourceName": "应用物理与材料学院·通知公告",
+   "school": "4144011349",
+   "title": "应用物理与材料学院关于2025-2026学年本科学生综合测评结果的公示",
+   "url": "https://www.wyu.edu.cn/phy/info/2594/14232.htm",
+   "date": "2026-08-28",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-27T09:21:52.160Z",
+   "unit": "应用物理与材料学院"
+  },
+  {
+   "id": "0e91685232472c5e",
+   "sourceId": "physics-tzgg",
+   "sourceName": "应用物理与材料学院·通知公告",
+   "school": "4144011349",
+   "title": "应用物理与材料学院关于2025-2026学年本科学生综合测评实施细则的公示",
+   "url": "https://www.wyu.edu.cn/phy/info/2594/13772.htm",
+   "date": "2026-04-27",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-27T09:21:52.160Z",
+   "unit": "应用物理与材料学院"
+  },
+  {
+   "id": "e60ba87ad836c2e7",
+   "sourceId": "physics-tzgg",
+   "sourceName": "应用物理与材料学院·通知公告",
+   "school": "4144011349",
+   "title": "应用物理与材料学院关于2025年评选荣誉奖申报材料的公示",
+   "url": "https://www.wyu.edu.cn/phy/info/2594/11772.htm",
+   "date": "2025-05-12",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2025-05-16",
+   "tier": "digest",
+   "firstSeenAt": "2026-12-27T09:21:52.160Z",
+   "unit": "应用物理与材料学院"
+  },
+  {
+   "id": "7347e2fe1ee4ffa3",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4144011349",
+   "title": "关于整合2023-2025级通识教育课程选课范围和选课指导的说明",
+   "url": "https://www.wyu.edu.cn/jwc/info/1098/14531.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-27T09:21:53.640Z",
+   "unit": "教务"
+  },
+  {
+   "id": "93f7991ae5ff66b3",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4144011349",
+   "title": "关于2026-2027-1学期《大学生心理健康教育(1)》期末考试的通知",
+   "url": "https://www.wyu.edu.cn/jwc/xljk.doc",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-27T09:21:53.640Z",
+   "unit": "教务"
+  },
+  {
+   "id": "e477845e51a5c950",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4144011349",
+   "title": "关于2026-2027-1学期《大学英语》期末无纸化（好策手机端）考试安排的通知",
+   "url": "https://www.wyu.edu.cn/jwc/info/1100/15601.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-27T09:21:53.640Z",
+   "unit": "教务"
+  },
+  {
+   "id": "374380bd36cfff86",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4144011349",
+   "title": "关于2025-2026-2学期开放补考报名的通知",
+   "url": "https://www.wyu.edu.cn/jwc/info/1100/14701.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-27T09:21:53.640Z",
+   "unit": "教务"
+  },
+  {
+   "id": "ac6cdad40755e20c",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4144011349",
+   "title": "关于2025-2026-2学期《大学英语》期末无纸化（好策手机端）考试安排的通知",
+   "url": "https://www.wyu.edu.cn/jwc/info/1100/14581.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-27T09:21:53.640Z",
+   "unit": "教务"
+  },
+  {
+   "id": "6df3f67a08f1122f",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4144011349",
+   "title": "关于2025-2026-2学期《大学生心理健康教育（2)》期末考试的通知",
+   "url": "https://www.wyu.edu.cn/jwc/xljk.doc",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-27T09:21:53.640Z",
+   "unit": "教务"
+  },
+  {
+   "id": "93615154d1275808",
+   "sourceId": "econ-tzgg",
+   "sourceName": "经济管理学院·通知公告",
+   "school": "4144011349",
+   "title": "五邑大学经济管理学院2022-2023第二学期第一批入党积极分子名单公示",
+   "url": "https://www.wyu.edu.cn/jjglxy/info/1106/4010.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-27T09:21:52.160Z",
+   "unit": "经济管理学院"
+  },
+  {
+   "id": "8bacf63927fb10cb",
+   "sourceId": "econ-tzgg",
+   "sourceName": "经济管理学院·通知公告",
+   "school": "4144011349",
+   "title": "五邑大学经济管理学院2022-2023第二学期第一批发展对象名单公示",
+   "url": "https://www.wyu.edu.cn/jjglxy/info/1106/4008.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-27T09:21:52.160Z",
+   "unit": "经济管理学院"
+  },
+  {
+   "id": "29f667fd728899bd",
+   "sourceId": "econ-tzgg",
+   "sourceName": "经济管理学院·通知公告",
+   "school": "4144011349",
+   "title": "五邑大学经济管理学院2022-2023学年第二批入党积极分子名单公示",
+   "url": "https://www.wyu.edu.cn/jjglxy/info/1106/3888.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-27T09:21:52.160Z",
+   "unit": "经济管理学院"
+  },
+  {
+   "id": "972a63703a0ab3db",
+   "sourceId": "econ-tzgg",
+   "sourceName": "经济管理学院·通知公告",
+   "school": "4144011349",
+   "title": "五邑大学经济管理学院2022-2023学年第一学期第二批发展对象名单公示",
+   "url": "https://www.wyu.edu.cn/jjglxy/info/1106/3890.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-27T09:21:52.160Z",
+   "unit": "经济管理学院"
+  },
+  {
+   "id": "23e13b2acf6abb7d",
+   "sourceId": "econ-tzgg",
+   "sourceName": "经济管理学院·通知公告",
+   "school": "4144011349",
+   "title": "五邑大学经济管理学院2022-2023第一学期发展对象名单公示",
+   "url": "https://www.wyu.edu.cn/jjglxy/info/1106/3801.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-27T09:21:52.160Z",
+   "unit": "经济管理学院"
+  },
+  {
+   "id": "54e08a7fe238a83b",
+   "sourceId": "econ-tzgg",
+   "sourceName": "经济管理学院·通知公告",
+   "school": "4144011349",
+   "title": "五邑大学经济管理学院2022-2023第一学期入党积极分子名单公示",
+   "url": "https://www.wyu.edu.cn/jjglxy/info/1106/3800.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-27T09:21:52.160Z",
+   "unit": "经济管理学院"
+  },
+  {
+   "id": "bd959e450252096f",
+   "sourceId": "econ-tzgg",
+   "sourceName": "经济管理学院·通知公告",
+   "school": "4144011349",
+   "title": "2022年9月关于拟中共预备党员公示名单",
+   "url": "https://www.wyu.edu.cn/jjglxy/info/1106/3749.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-27T09:21:52.160Z",
+   "unit": "经济管理学院"
+  },
+  {
+   "id": "6f6df402d38bcf0e",
+   "sourceId": "econ-tzgg",
+   "sourceName": "经济管理学院·通知公告",
+   "school": "4144011349",
+   "title": "2022年9月关于拟中共预备党员转正公示",
+   "url": "https://www.wyu.edu.cn/jjglxy/info/1106/3751.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-27T09:21:52.160Z",
+   "unit": "经济管理学院"
+  },
+  {
+   "id": "665c77365044c96c",
+   "sourceId": "econ-tzgg",
+   "sourceName": "经济管理学院·通知公告",
+   "school": "4144011349",
+   "title": "2022年第三批144人拟发展对象公示名单",
+   "url": "https://www.wyu.edu.cn/jjglxy/info/1106/3618.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-27T09:21:52.160Z",
+   "unit": "经济管理学院"
+  }
+ ]
 }

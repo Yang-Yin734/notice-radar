@@ -1,0 +1,35 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//notice-radar//Campus DDL Calendar//ZH
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:广州城市理工学院 · DDL 日历
+X-WR-CALDESC:广州城市理工学院公开通知截止日期订阅日历（RFC 5545）
+X-WR-TIMEZONE:Asia/Shanghai
+BEGIN:VEVENT
+UID:1dcacaa68134e1e6@notice-radar
+DTSTART;VALUE=DATE:20260325
+DTEND;VALUE=DATE:20260326
+SUMMARY:【截止】关于2025年上半年全国大学英语四、六级考试报名的通知
+DESCRIPTION:来源：机械工程学院/机器人工程学院·通知公告\n原文：https://jx.gcut.edu.cn/2025/0508/c405a192591/page.htm
+URL:https://jx.gcut.edu.cn/2025/0508/c405a192591/page.htm
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:明天截止：关于2025年上半年全国大学英语四、六级考试报名的通知
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:d8dc2ffbc5ccfeba@notice-radar
+DTSTART;VALUE=DATE:20270528
+DTEND;VALUE=DATE:20270529
+SUMMARY:【截止】| 关于开展2027届毕业生毕业资格审...
+DESCRIPTION:来源：教务·通知公告\n原文：https://jwc.gcut.edu.cn/2026/1106/c2278a215747/page.htm
+URL:https://jwc.gcut.edu.cn/2026/1106/c2278a215747/page.htm
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:明天截止：| 关于开展2027届毕业生毕业资格审...
+END:VALARM
+END:VEVENT
+END:VCALENDAR

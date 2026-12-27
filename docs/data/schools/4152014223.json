@@ -3,16 +3,34 @@
  "name": "贵州师范学院",
  "province": "贵州省",
  "city": "贵阳市",
- "generatedAt": "2026-12-27T02:38:27.407Z",
- "total": 6,
+ "generatedAt": "2026-12-27T09:32:31.831Z",
+ "total": 20,
  "bySource": [
   {
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
    "count": 6
+  },
+  {
+   "sourceId": "education-tzgg",
+   "sourceName": "教育科学学院·通知公告",
+   "count": 8
+  },
+  {
+   "sourceId": "marxism-tzgg",
+   "sourceName": "马克思主义学院·通知公告",
+   "count": 6
   }
  ],
  "units": [
+  {
+   "id": "教育科学学院",
+   "name": "教育科学学院",
+   "sources": [
+    "教育科学学院·通知公告"
+   ],
+   "count": 8
+  },
   {
    "id": "教务",
    "name": "教务",
@@ -22,20 +40,16 @@
    "count": 6
   },
   {
-   "id": "化学与材料学院",
-   "name": "化学与材料学院",
-   "sources": [],
-   "count": 0
-  },
-  {
-   "id": "教育科学学院",
-   "name": "教育科学学院",
-   "sources": [],
-   "count": 0
-  },
-  {
    "id": "马克思主义学院",
    "name": "马克思主义学院",
+   "sources": [
+    "马克思主义学院·通知公告"
+   ],
+   "count": 6
+  },
+  {
+   "id": "化学与材料学院",
+   "name": "化学与材料学院",
    "sources": [],
    "count": 0
   },
@@ -93,11 +107,51 @@
  "sourceChecks": {
   "jwc-tzgg": {
    "name": "教务·通知公告",
-   "checkedAt": "2026-12-14T04:11:15.448Z",
+   "checkedAt": "2026-12-27T09:32:14.821Z",
    "lastSuccessAt": "2026-12-14T04:11:15.448Z",
+   "outcome": "network",
+   "status": null,
+   "items": 0
+  },
+  "education-tzgg": {
+   "name": "教育科学学院·通知公告",
+   "checkedAt": "2026-12-27T09:32:13.455Z",
+   "lastSuccessAt": "2026-12-27T09:32:13.455Z",
    "outcome": "ok",
    "status": 200,
-   "items": 29
+   "items": 18
+  },
+  "data-tzgg": {
+   "name": "数学与大数据学院·通知公告",
+   "checkedAt": "2026-12-27T09:32:13.455Z",
+   "lastSuccessAt": null,
+   "outcome": "network",
+   "status": null,
+   "items": 0
+  },
+  "literature-tzgg": {
+   "name": "文学与传媒学院·通知公告",
+   "checkedAt": "2026-12-27T09:32:13.455Z",
+   "lastSuccessAt": "2026-12-27T09:32:13.455Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 6
+  },
+  "chem-tzgg": {
+   "name": "化学与材料学院·通知公告",
+   "checkedAt": "2026-12-27T09:32:13.455Z",
+   "lastSuccessAt": null,
+   "outcome": "network",
+   "status": null,
+   "items": 0
+  },
+  "marxism-tzgg": {
+   "name": "马克思主义学院·通知公告",
+   "checkedAt": "2026-12-27T09:32:13.455Z",
+   "lastSuccessAt": "2026-12-27T09:32:13.455Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 20
   }
  },
  "items": [
@@ -190,6 +244,220 @@
    "tier": "urgent",
    "firstSeenAt": "2026-12-14T04:11:15.460Z",
    "unit": "教务"
+  },
+  {
+   "id": "046e250551ea5c89",
+   "sourceId": "education-tzgg",
+   "sourceName": "教育科学学院·通知公告",
+   "school": "4152014223",
+   "title": "贵州师范学院教育科学学院2026年高层次人才引进面试成绩公告（第二批）",
+   "url": "https://jiaoguanxi.gznc.edu.cn/info/1020/6736.htm",
+   "date": "2026-05-28",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-27T09:32:13.478Z",
+   "unit": "教育科学学院"
+  },
+  {
+   "id": "89220073898fca63",
+   "sourceId": "education-tzgg",
+   "sourceName": "教育科学学院·通知公告",
+   "school": "4152014223",
+   "title": "教育科学学院2026年硕士研究生调剂复试成绩（第三轮）",
+   "url": "https://jiaoguanxi.gznc.edu.cn/info/1020/6507.htm",
+   "date": "2026-04-21",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-27T09:32:13.478Z",
+   "unit": "教育科学学院"
+  },
+  {
+   "id": "43881cfb467e77c2",
+   "sourceId": "education-tzgg",
+   "sourceName": "教育科学学院·通知公告",
+   "school": "4152014223",
+   "title": "贵州师范学院教育科学学院2026年硕士研究生调剂考生进入复试名单（三）",
+   "url": "https://jiaoguanxi.gznc.edu.cn/info/1020/6493.htm",
+   "date": "2026-04-18",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-27T09:32:13.478Z",
+   "unit": "教育科学学院"
+  },
+  {
+   "id": "ee13dfc7ebc17853",
+   "sourceId": "education-tzgg",
+   "sourceName": "教育科学学院·通知公告",
+   "school": "4152014223",
+   "title": "教育科学学院2026年硕士研究生调剂复试成绩（第二轮）",
+   "url": "https://jiaoguanxi.gznc.edu.cn/info/1020/6475.htm",
+   "date": "2026-04-16",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-27T09:32:13.478Z",
+   "unit": "教育科学学院"
+  },
+  {
+   "id": "05827412e4622e48",
+   "sourceId": "education-tzgg",
+   "sourceName": "教育科学学院·通知公告",
+   "school": "4152014223",
+   "title": "贵州师范学院教育科学学院2026年硕士研究生调剂考生进入复试名单（二）",
+   "url": "https://jiaoguanxi.gznc.edu.cn/info/1020/6453.htm",
+   "date": "2026-04-14",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-27T09:32:13.478Z",
+   "unit": "教育科学学院"
+  },
+  {
+   "id": "fa9d8c50d6b590eb",
+   "sourceId": "education-tzgg",
+   "sourceName": "教育科学学院·通知公告",
+   "school": "4152014223",
+   "title": "教育科学学院2026年硕士研究生调剂复试成绩（第一轮）",
+   "url": "https://jiaoguanxi.gznc.edu.cn/info/1020/6443.htm",
+   "date": "2026-04-11",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-27T09:32:13.478Z",
+   "unit": "教育科学学院"
+  },
+  {
+   "id": "b7991c7105c952e5",
+   "sourceId": "education-tzgg",
+   "sourceName": "教育科学学院·通知公告",
+   "school": "4152014223",
+   "title": "贵州师范学院教育科学学院2026年硕士研究生调剂考生进入复试名单（一））",
+   "url": "https://jiaoguanxi.gznc.edu.cn/info/1020/6427.htm",
+   "date": "2026-04-09",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-27T09:32:13.478Z",
+   "unit": "教育科学学院"
+  },
+  {
+   "id": "3cef3f0d203c805c",
+   "sourceId": "education-tzgg",
+   "sourceName": "教育科学学院·通知公告",
+   "school": "4152014223",
+   "title": "教育科学学院2024年转专业（转出）公示",
+   "url": "https://jiaoguanxi.gznc.edu.cn/info/1020/4364.htm",
+   "date": "2024-06-14",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-27T09:32:13.478Z",
+   "unit": "教育科学学院"
+  },
+  {
+   "id": "663554cac62cef64",
+   "sourceId": "marxism-tzgg",
+   "sourceName": "马克思主义学院·通知公告",
+   "school": "4152014223",
+   "title": "2023年下半年全国大学英语四、六级考试笔试和口试的报名通知",
+   "url": "https://mlb.gznc.edu.cn/info/1127/7452.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2027-11-19",
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-27T09:32:13.478Z",
+   "unit": "马克思主义学院"
+  },
+  {
+   "id": "c62d2c46266c3f19",
+   "sourceId": "marxism-tzgg",
+   "sourceName": "马克思主义学院·通知公告",
+   "school": "4152014223",
+   "title": "关于普通高等教育本科毕业生学士学位2023年补授予工作的通知",
+   "url": "https://mlb.gznc.edu.cn/info/1127/7451.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-27T09:32:13.478Z",
+   "unit": "马克思主义学院"
+  },
+  {
+   "id": "04538ec2a409687b",
+   "sourceId": "marxism-tzgg",
+   "sourceName": "马克思主义学院·通知公告",
+   "school": "4152014223",
+   "title": "2023年9月全国计算机等级考试补报名公告",
+   "url": "https://mlb.gznc.edu.cn/info/1127/7450.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2027-09-24",
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-27T09:32:13.478Z",
+   "unit": "马克思主义学院"
+  },
+  {
+   "id": "682c1523040d0293",
+   "sourceId": "marxism-tzgg",
+   "sourceName": "马克思主义学院·通知公告",
+   "school": "4152014223",
+   "title": "关于转发《2023年下半年全国英语等级考试报名公告》的通知",
+   "url": "https://mlb.gznc.edu.cn/info/1127/7449.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2027-07-11",
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-27T09:32:13.478Z",
+   "unit": "马克思主义学院"
+  },
+  {
+   "id": "0ebb2a5431360f56",
+   "sourceId": "marxism-tzgg",
+   "sourceName": "马克思主义学院·通知公告",
+   "school": "4152014223",
+   "title": "2023年9月全国计算机等级考试报名将于6月26日开始",
+   "url": "https://mlb.gznc.edu.cn/info/1127/7448.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2027-09-24",
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-27T09:32:13.478Z",
+   "unit": "马克思主义学院"
+  },
+  {
+   "id": "fcaa542bc0401ef5",
+   "sourceId": "marxism-tzgg",
+   "sourceName": "马克思主义学院·通知公告",
+   "school": "4152014223",
+   "title": "关于组织参加贵州省第七届师范生教学技能竞赛的通知",
+   "url": "https://mlb.gznc.edu.cn/info/1127/7447.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-27T09:32:13.478Z",
+   "unit": "马克思主义学院"
   }
  ]
 }
