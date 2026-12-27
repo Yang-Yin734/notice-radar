@@ -1,0 +1,35 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//notice-radar//Campus DDL Calendar//ZH
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:齐齐哈尔医学院 · DDL 日历
+X-WR-CALDESC:齐齐哈尔医学院公开通知截止日期订阅日历（RFC 5545）
+X-WR-TIMEZONE:Asia/Shanghai
+BEGIN:VEVENT
+UID:b5f4dd085e4db39e@notice-radar
+DTSTART;VALUE=DATE:20241103
+DTEND;VALUE=DATE:20241104
+SUMMARY:【截止】关于药学院2023级本科申请转专业学生综合成绩的公示
+DESCRIPTION:来源：药学院·通知公告\n原文：https://yaoxue.qmu.edu.cn/2024/1105/c7644a203959/page.htm
+URL:https://yaoxue.qmu.edu.cn/2024/1105/c7644a203959/page.htm
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:明天截止：关于药学院2023级本科申请转专业学生综合成绩的公示
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:267c2c169c2d58b1@notice-radar
+DTSTART;VALUE=DATE:20261124
+DTEND;VALUE=DATE:20261125
+SUMMARY:【截止】护理学院2026年专业技术职务初级评审结果公示
+DESCRIPTION:来源：护理学院·通知公告\n原文：https://huli.qmu.edu.cn/2026/1118/c2067a212392/page.htm
+URL:https://huli.qmu.edu.cn/2026/1118/c2067a212392/page.htm
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:明天截止：护理学院2026年专业技术职务初级评审结果公示
+END:VALARM
+END:VEVENT
+END:VCALENDAR

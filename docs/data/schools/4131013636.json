@@ -3,8 +3,8 @@
  "name": "上海外国语大学贤达经济人文学院",
  "province": "上海市",
  "city": "",
- "generatedAt": "2026-12-26T22:54:08.341Z",
- "total": 36,
+ "generatedAt": "2026-12-27T02:38:27.407Z",
+ "total": 46,
  "bySource": [
   {
    "sourceId": "gjjlxy-tzgg",
@@ -30,6 +30,11 @@
    "sourceId": "foreign-tzgg",
    "sourceName": "外语学院·通知公告",
    "count": 6
+  },
+  {
+   "sourceId": "sdct-tzgg",
+   "sourceName": "数字文旅学院·通知公告",
+   "count": 10
   }
  ],
  "units": [
@@ -40,6 +45,14 @@
     "国际交流学院·通知公告"
    ],
    "count": 14
+  },
+  {
+   "id": "数字文旅学院",
+   "name": "数字文旅学院",
+   "sources": [
+    "数字文旅学院·通知公告"
+   ],
+   "count": 10
   },
   {
    "id": "教务",
@@ -72,12 +85,6 @@
     "马克思主义学院·通知公告"
    ],
    "count": 3
-  },
-  {
-   "id": "数字文旅学院",
-   "name": "数字文旅学院",
-   "sources": [],
-   "count": 0
   }
  ],
  "sourceCatalog": [
@@ -121,51 +128,51 @@
  "sourceChecks": {
   "marxism-tzgg": {
    "name": "马克思主义学院·通知公告",
-   "checkedAt": "2026-12-26T18:51:17.250Z",
-   "lastSuccessAt": "2026-12-26T18:51:17.250Z",
+   "checkedAt": "2026-12-27T02:36:36.930Z",
+   "lastSuccessAt": "2026-12-27T02:36:36.930Z",
    "outcome": "ok",
    "status": 200,
    "items": 14
   },
   "gjjlxy-tzgg": {
    "name": "国际交流学院·通知公告",
-   "checkedAt": "2026-12-26T18:51:17.250Z",
-   "lastSuccessAt": "2026-12-26T18:51:17.250Z",
+   "checkedAt": "2026-12-27T02:36:36.930Z",
+   "lastSuccessAt": "2026-12-27T02:36:36.930Z",
    "outcome": "ok",
    "status": 200,
    "items": 14
   },
   "sdct-tzgg": {
    "name": "数字文旅学院·通知公告",
-   "checkedAt": "2026-12-26T18:51:17.250Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-27T02:36:36.930Z",
+   "lastSuccessAt": "2026-12-27T02:36:36.930Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 15
   },
   "sports-tzgg": {
    "name": "音乐与体育健康学院·通知公告",
-   "checkedAt": "2026-12-26T18:51:17.250Z",
-   "lastSuccessAt": "2026-12-26T18:51:17.250Z",
+   "checkedAt": "2026-12-27T02:36:36.930Z",
+   "lastSuccessAt": "2026-12-27T02:36:36.930Z",
    "outcome": "ok",
    "status": 200,
    "items": 15
   },
   "foreign-tzgg": {
    "name": "外语学院·通知公告",
-   "checkedAt": "2026-12-26T18:51:17.250Z",
-   "lastSuccessAt": "2026-12-26T18:51:17.250Z",
+   "checkedAt": "2026-12-27T02:36:36.930Z",
+   "lastSuccessAt": "2026-12-27T02:36:36.930Z",
    "outcome": "ok",
    "status": 200,
    "items": 29
   },
   "jwc-tzgg": {
    "name": "教务·通知公告",
-   "checkedAt": "2026-12-26T18:51:20.412Z",
+   "checkedAt": "2026-12-27T02:36:38.599Z",
    "lastSuccessAt": "2026-12-26T18:51:20.412Z",
-   "outcome": "ok",
-   "status": 200,
-   "items": 12
+   "outcome": "network",
+   "status": null,
+   "items": 0
   }
  },
  "items": [
@@ -395,6 +402,21 @@
    "unit": "音乐与体育健康学院"
   },
   {
+   "id": "119f21f7b53bd3ff",
+   "sourceId": "sdct-tzgg",
+   "sourceName": "数字文旅学院·通知公告",
+   "school": "4131013636",
+   "title": "公示丨数字文旅学院会展经济与管理系主任人选名单",
+   "url": "https://sdct.xdsisu.edu.cn/2026/1019/c192a58777/page.htm",
+   "date": "2026-10-19",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-27T02:36:36.955Z",
+   "unit": "数字文旅学院"
+  },
+  {
    "id": "0dc2dabc77cbce14",
    "sourceId": "gjjlxy-tzgg",
    "sourceName": "国际交流学院·通知公告",
@@ -408,6 +430,21 @@
    "tier": "digest",
    "firstSeenAt": "2026-12-26T18:51:17.266Z",
    "unit": "国际交流学院"
+  },
+  {
+   "id": "1f6584c110209d21",
+   "sourceId": "sdct-tzgg",
+   "sourceName": "数字文旅学院·通知公告",
+   "school": "4131013636",
+   "title": "数字文学院关于 2025-2026 学年 “三奖” 拟推荐名单公示",
+   "url": "https://sdct.xdsisu.edu.cn/2026/0916/c192a58370/page.htm",
+   "date": "2026-09-16",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-27T02:36:36.955Z",
+   "unit": "数字文旅学院"
   },
   {
    "id": "87ad01bd9570d64d",
@@ -453,6 +490,21 @@
    "tier": "digest",
    "firstSeenAt": "2026-12-26T18:51:17.266Z",
    "unit": "音乐与体育健康学院"
+  },
+  {
+   "id": "fbe79a39f561cf98",
+   "sourceId": "sdct-tzgg",
+   "sourceName": "数字文旅学院·通知公告",
+   "school": "4131013636",
+   "title": "公示丨数字文旅学院酒店管理系主任、会展经济与管理系主任名单",
+   "url": "https://sdct.xdsisu.edu.cn/2026/0707/c192a57758/page.htm",
+   "date": "2026-07-07",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-27T02:36:36.955Z",
+   "unit": "数字文旅学院"
   },
   {
    "id": "715c35b1071fd5e7",
@@ -560,6 +612,21 @@
    "unit": "国际交流学院"
   },
   {
+   "id": "19002c7d00d5da5b",
+   "sourceId": "sdct-tzgg",
+   "sourceName": "数字文旅学院·通知公告",
+   "school": "4131013636",
+   "title": "公示丨2026届数字文旅学院市级、校级优秀毕业生",
+   "url": "https://sdct.xdsisu.edu.cn/2026/0416/c192a56003/page.htm",
+   "date": "2026-04-16",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-27T02:36:36.955Z",
+   "unit": "数字文旅学院"
+  },
+  {
    "id": "d1fe4ac4ab90d9ea",
    "sourceId": "foreign-tzgg",
    "sourceName": "外语学院·通知公告",
@@ -573,6 +640,21 @@
    "tier": "urgent",
    "firstSeenAt": "2026-12-26T18:51:17.266Z",
    "unit": "外语学院"
+  },
+  {
+   "id": "7e768e9895d3945a",
+   "sourceId": "sdct-tzgg",
+   "sourceName": "数字文旅学院·通知公告",
+   "school": "4131013636",
+   "title": "数字文旅学院酒店管理系与文化产业管理系系主任聘任公示",
+   "url": "https://sdct.xdsisu.edu.cn/2026/0324/c192a55670/page.htm",
+   "date": "2026-03-24",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-27T02:36:36.955Z",
+   "unit": "数字文旅学院"
   },
   {
    "id": "641c550c970e2335",
@@ -590,6 +672,36 @@
    "unit": "外语学院"
   },
   {
+   "id": "4fb4070a87f14575",
+   "sourceId": "sdct-tzgg",
+   "sourceName": "数字文旅学院·通知公告",
+   "school": "4131013636",
+   "title": "数字文旅学院专业技术职务聘任人员材料清单公示",
+   "url": "https://sdct.xdsisu.edu.cn/2026/0304/c192a55454/page.htm",
+   "date": "2026-03-04",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-27T02:36:36.955Z",
+   "unit": "数字文旅学院"
+  },
+  {
+   "id": "a7be53a7f5b86b5b",
+   "sourceId": "sdct-tzgg",
+   "sourceName": "数字文旅学院·通知公告",
+   "school": "4131013636",
+   "title": "数字文旅学院旅游管理系主任聘任公示",
+   "url": "https://sdct.xdsisu.edu.cn/2026/0208/c192a55385/page.htm",
+   "date": "2026-02-08",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-27T02:36:36.955Z",
+   "unit": "数字文旅学院"
+  },
+  {
    "id": "5e8ec859972d6110",
    "sourceId": "foreign-tzgg",
    "sourceName": "外语学院·通知公告",
@@ -605,6 +717,36 @@
    "unit": "外语学院"
   },
   {
+   "id": "00ef64e131dfa6a3",
+   "sourceId": "sdct-tzgg",
+   "sourceName": "数字文旅学院·通知公告",
+   "school": "4131013636",
+   "title": "数字文旅学院2025年度教职工单项嘉奖拟推荐名单公示",
+   "url": "https://sdct.xdsisu.edu.cn/2026/0108/c192a55215/page.htm",
+   "date": "2026-01-08",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-27T02:36:36.955Z",
+   "unit": "数字文旅学院"
+  },
+  {
+   "id": "e43531b2380e7173",
+   "sourceId": "sdct-tzgg",
+   "sourceName": "数字文旅学院·通知公告",
+   "school": "4131013636",
+   "title": "关于数字文旅学院学位评定分委员会换届的决定",
+   "url": "https://sdct.xdsisu.edu.cn/2025/1217/c192a54988/page.htm",
+   "date": "2025-12-17",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-27T02:36:36.955Z",
+   "unit": "数字文旅学院"
+  },
+  {
    "id": "ec1ded8197246638",
    "sourceId": "gjjlxy-tzgg",
    "sourceName": "国际交流学院·通知公告",
@@ -618,6 +760,21 @@
    "tier": "urgent",
    "firstSeenAt": "2026-12-26T18:51:17.266Z",
    "unit": "国际交流学院"
+  },
+  {
+   "id": "a95ee66a7adc53d6",
+   "sourceId": "sdct-tzgg",
+   "sourceName": "数字文旅学院·通知公告",
+   "school": "4131013636",
+   "title": "2024-2025学年数字文旅学院奖学金名单汇总表",
+   "url": "https://sdct.xdsisu.edu.cn/2025/1210/c192a54918/page.htm",
+   "date": "2025-12-10",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-27T02:36:36.955Z",
+   "unit": "数字文旅学院"
   },
   {
    "id": "9871af2d330470cc",

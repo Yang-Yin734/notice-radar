@@ -3,8 +3,8 @@
  "name": "上海电机学院",
  "province": "上海市",
  "city": "",
- "generatedAt": "2026-12-26T22:54:08.341Z",
- "total": 19,
+ "generatedAt": "2026-12-27T02:38:27.407Z",
+ "total": 23,
  "bySource": [
   {
    "sourceId": "jwc-tzgg",
@@ -15,6 +15,11 @@
    "sourceId": "foreign-tzgg",
    "sourceName": "人文与外国语学院·通知公告",
    "count": 14
+  },
+  {
+   "sourceId": "aero-tzgg",
+   "sourceName": "航空学院·通知公告",
+   "count": 4
   }
  ],
  "units": [
@@ -37,8 +42,10 @@
   {
    "id": "航空学院",
    "name": "航空学院",
-   "sources": [],
-   "count": 0
+   "sources": [
+    "航空学院·通知公告"
+   ],
+   "count": 4
   },
   {
    "id": "商学院",
@@ -88,7 +95,7 @@
  "sourceChecks": {
   "jwc-tzgg": {
    "name": "教务·通知公告",
-   "checkedAt": "2026-12-26T18:51:08.038Z",
+   "checkedAt": "2026-12-27T02:36:14.170Z",
    "lastSuccessAt": "2026-12-14T04:00:36.213Z",
    "outcome": "error",
    "status": null,
@@ -96,35 +103,35 @@
   },
   "foreign-tzgg": {
    "name": "人文与外国语学院·通知公告",
-   "checkedAt": "2026-12-26T18:51:06.233Z",
-   "lastSuccessAt": "2026-12-26T18:51:06.233Z",
+   "checkedAt": "2026-12-27T02:36:12.560Z",
+   "lastSuccessAt": "2026-12-27T02:36:12.560Z",
    "outcome": "ok",
    "status": 200,
    "items": 15
   },
   "sports-tzgg": {
    "name": "体育教学部·通知公告",
-   "checkedAt": "2026-12-26T18:51:06.233Z",
-   "lastSuccessAt": "2026-12-26T18:51:06.233Z",
+   "checkedAt": "2026-12-27T02:36:12.560Z",
+   "lastSuccessAt": "2026-12-27T02:36:12.560Z",
    "outcome": "ok",
    "status": 200,
    "items": 14
   },
   "sem-tzgg": {
    "name": "商学院·通知公告",
-   "checkedAt": "2026-12-26T18:51:06.233Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-27T02:36:12.560Z",
+   "lastSuccessAt": "2026-12-27T02:36:12.560Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 8
   },
   "aero-tzgg": {
    "name": "航空学院·通知公告",
-   "checkedAt": "2026-12-26T18:51:06.233Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-27T02:36:12.560Z",
+   "lastSuccessAt": "2026-12-27T02:36:12.560Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 5
   }
  },
  "items": [
@@ -232,6 +239,66 @@
    "tier": "urgent",
    "firstSeenAt": "2026-12-14T00:17:40.607Z",
    "unit": "教务"
+  },
+  {
+   "id": "a1803771de1ad8a7",
+   "sourceId": "aero-tzgg",
+   "sourceName": "航空学院·通知公告",
+   "school": "4131011458",
+   "title": "关于航空学院2026级飞行器制造卓越工程师班学生拟录取名单的公示",
+   "url": "https://aero.sdju.edu.cn/2026/0908/c8559a154555/page.htm",
+   "date": "2026-09-08",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-27T02:36:12.582Z",
+   "unit": "航空学院"
+  },
+  {
+   "id": "4e9b52ff1989c58f",
+   "sourceId": "aero-tzgg",
+   "sourceName": "航空学院·通知公告",
+   "school": "4131011458",
+   "title": "关于航空学院2025级飞行器制造卓越工程师班学生拟录取名单的公示",
+   "url": "https://aero.sdju.edu.cn/2026/0714/c8559a153103/page.htm",
+   "date": "2026-07-14",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-27T02:36:12.582Z",
+   "unit": "航空学院"
+  },
+  {
+   "id": "ee2e43342f84f4e2",
+   "sourceId": "aero-tzgg",
+   "sourceName": "航空学院·通知公告",
+   "school": "4131011458",
+   "title": "关于航空学院2024级转专业学生综合成绩的公示",
+   "url": "https://aero.sdju.edu.cn/2026/0519/c8559a150792/page.htm",
+   "date": "2026-05-19",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-27T02:36:12.582Z",
+   "unit": "航空学院"
+  },
+  {
+   "id": "18fc97501b34bac7",
+   "sourceId": "aero-tzgg",
+   "sourceName": "航空学院·通知公告",
+   "school": "4131011458",
+   "title": "关于航空学院2025级转专业学生综合成绩的公示",
+   "url": "https://aero.sdju.edu.cn/2026/0519/c8559a150793/page.htm",
+   "date": "2026-05-19",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-27T02:36:12.582Z",
+   "unit": "航空学院"
   },
   {
    "id": "c7e1b19a24433354",

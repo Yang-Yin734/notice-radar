@@ -3,8 +3,8 @@
  "name": "常州工学院",
  "province": "江苏省",
  "city": "常州市",
- "generatedAt": "2026-12-26T22:54:08.341Z",
- "total": 10,
+ "generatedAt": "2026-12-27T02:38:27.407Z",
+ "total": 12,
  "bySource": [
   {
    "sourceId": "aero-tzgg",
@@ -22,6 +22,11 @@
    "count": 2
   },
   {
+   "sourceId": "info-tzgg",
+   "sourceName": "电气信息工程学院·通知公告",
+   "count": 2
+  },
+  {
    "sourceId": "art-tzgg",
    "sourceName": "艺术与设计学院·通知公告",
    "count": 1
@@ -35,6 +40,14 @@
     "教务·通知公告"
    ],
    "count": 5
+  },
+  {
+   "id": "电气信息工程学院",
+   "name": "电气信息工程学院",
+   "sources": [
+    "电气信息工程学院·通知公告"
+   ],
+   "count": 2
   },
   {
    "id": "航空与飞行学院",
@@ -59,12 +72,6 @@
     "艺术与设计学院·通知公告"
    ],
    "count": 1
-  },
-  {
-   "id": "电气信息工程学院",
-   "name": "电气信息工程学院",
-   "sources": [],
-   "count": 0
   },
   {
    "id": "化工与材料学院",
@@ -126,15 +133,15 @@
  "sourceChecks": {
   "jwc-tzgg": {
    "name": "教务·通知公告",
-   "checkedAt": "2026-12-26T18:52:16.794Z",
-   "lastSuccessAt": "2026-12-26T18:52:16.794Z",
+   "checkedAt": "2026-12-27T02:37:43.853Z",
+   "lastSuccessAt": "2026-12-27T02:37:43.853Z",
    "outcome": "ok",
    "status": 200,
    "items": 14
   },
   "chemeng-tzgg": {
    "name": "化工与材料学院·通知公告",
-   "checkedAt": "2026-12-26T18:52:14.280Z",
+   "checkedAt": "2026-12-27T02:37:42.238Z",
    "lastSuccessAt": null,
    "outcome": "network",
    "status": null,
@@ -142,43 +149,43 @@
   },
   "aero-tzgg": {
    "name": "航空与飞行学院·通知公告",
-   "checkedAt": "2026-12-26T18:52:14.280Z",
+   "checkedAt": "2026-12-27T02:37:42.238Z",
    "lastSuccessAt": "2026-12-26T18:52:14.280Z",
+   "outcome": "network",
+   "status": null,
+   "items": 0
+  },
+  "foreign-tzgg": {
+   "name": "外国语学院·通知公告",
+   "checkedAt": "2026-12-27T02:37:42.238Z",
+   "lastSuccessAt": "2026-12-26T18:52:14.280Z",
+   "outcome": "network",
+   "status": null,
+   "items": 0
+  },
+  "art-tzgg": {
+   "name": "艺术与设计学院·通知公告",
+   "checkedAt": "2026-12-27T02:37:42.238Z",
+   "lastSuccessAt": "2026-12-26T18:52:14.280Z",
+   "outcome": "network",
+   "status": null,
+   "items": 0
+  },
+  "transport-tzgg": {
+   "name": "汽车工程学院·通知公告",
+   "checkedAt": "2026-12-27T02:37:42.238Z",
+   "lastSuccessAt": "2026-12-27T02:37:42.238Z",
    "outcome": "ok",
    "status": 200,
    "items": 14
   },
-  "foreign-tzgg": {
-   "name": "外国语学院·通知公告",
-   "checkedAt": "2026-12-26T18:52:14.280Z",
-   "lastSuccessAt": "2026-12-26T18:52:14.280Z",
-   "outcome": "ok",
-   "status": 200,
-   "items": 34
-  },
-  "art-tzgg": {
-   "name": "艺术与设计学院·通知公告",
-   "checkedAt": "2026-12-26T18:52:14.280Z",
-   "lastSuccessAt": "2026-12-26T18:52:14.280Z",
-   "outcome": "ok",
-   "status": 200,
-   "items": 10
-  },
-  "transport-tzgg": {
-   "name": "汽车工程学院·通知公告",
-   "checkedAt": "2026-12-26T18:52:14.280Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
-  },
   "info-tzgg": {
    "name": "电气信息工程学院·通知公告",
-   "checkedAt": "2026-12-26T18:52:14.280Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-27T02:37:42.238Z",
+   "lastSuccessAt": "2026-12-27T02:37:42.238Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 20
   }
  },
  "items": [
@@ -302,6 +309,36 @@
    "tier": "digest",
    "firstSeenAt": "2026-12-26T18:52:14.294Z",
    "unit": "外国语学院"
+  },
+  {
+   "id": "f357c5831b6c5b39",
+   "sourceId": "info-tzgg",
+   "sourceName": "电气信息工程学院·通知公告",
+   "school": "4132011055",
+   "title": "电气信息工程学院2026-2027学年学生转专业选拔考核实施方案",
+   "url": "https://dqxy.czu.cn/2026/1029/c6200a178926/page.htm",
+   "date": "2026-10-29",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-27T02:37:42.261Z",
+   "unit": "电气信息工程学院"
+  },
+  {
+   "id": "e4ef0a8d026103b3",
+   "sourceId": "info-tzgg",
+   "sourceName": "电气信息工程学院·通知公告",
+   "school": "4132011055",
+   "title": "电气信息工程学院2026年国家励志奖学金公示",
+   "url": "https://dqxy.czu.cn/2026/1017/c6200a178406/page.htm",
+   "date": "2026-10-17",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-27T02:37:42.261Z",
+   "unit": "电气信息工程学院"
   },
   {
    "id": "0e6970d73535c126",

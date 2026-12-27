@@ -3,19 +3,27 @@
  "name": "长春师范大学",
  "province": "吉林省",
  "city": "长春市",
- "generatedAt": "2026-12-26T22:54:08.341Z",
- "total": 0,
- "bySource": [],
- "units": [
+ "generatedAt": "2026-12-27T02:38:27.407Z",
+ "total": 1,
+ "bySource": [
   {
-   "id": "化学学院",
-   "name": "化学学院",
-   "sources": [],
-   "count": 0
-  },
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "count": 1
+  }
+ ],
+ "units": [
   {
    "id": "教务",
    "name": "教务",
+   "sources": [
+    "教务·通知公告"
+   ],
+   "count": 1
+  },
+  {
+   "id": "化学学院",
+   "name": "化学学院",
    "sources": [],
    "count": 0
   },
@@ -145,12 +153,28 @@
   },
   "jwc-tzgg": {
    "name": "教务·通知公告",
-   "checkedAt": "2026-12-26T18:47:19.693Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-27T02:31:13.313Z",
+   "lastSuccessAt": "2026-12-27T02:31:13.313Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 9
   }
  },
- "items": []
+ "items": [
+  {
+   "id": "ab73a977c56dbf00",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4122010205",
+   "title": "长春师范大学2026级本科生转专业考核方案（2026-2027学年第一学期）",
+   "url": "https://jiaowu.ccsfu.edu.cn/info/1197/17210.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-27T02:31:13.339Z",
+   "unit": "教务"
+  }
+ ]
 }

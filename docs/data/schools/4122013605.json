@@ -3,15 +3,23 @@
  "name": "长春建筑学院",
  "province": "吉林省",
  "city": "长春市",
- "generatedAt": "2026-12-26T22:54:08.341Z",
- "total": 0,
- "bySource": [],
+ "generatedAt": "2026-12-27T02:38:27.407Z",
+ "total": 4,
+ "bySource": [
+  {
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "count": 4
+  }
+ ],
  "units": [
   {
    "id": "教务",
    "name": "教务",
-   "sources": [],
-   "count": 0
+   "sources": [
+    "教务·通知公告"
+   ],
+   "count": 4
   }
  ],
  "sourceCatalog": [
@@ -25,12 +33,73 @@
  "sourceChecks": {
   "jwc-tzgg": {
    "name": "教务·通知公告",
-   "checkedAt": "2026-12-26T18:48:14.622Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-27T02:32:16.011Z",
+   "lastSuccessAt": "2026-12-27T02:32:16.011Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 14
   }
  },
- "items": []
+ "items": [
+  {
+   "id": "3d5fa787eb98316f",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4122013605",
+   "title": "2027年上半年全国计算机等级考试报名通知",
+   "url": "http://jwc.jladi.com/2026/1221/c436a59814/page.htm",
+   "date": "2026-12-21",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-27T02:32:16.034Z",
+   "unit": "教务"
+  },
+  {
+   "id": "6aabdb7c10fbc36c",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4122013605",
+   "title": "关于对2027届学生毕业论文（设计）进行检测的通知",
+   "url": "http://jwc.jladi.com/2026/1125/c436a59495/page.htm",
+   "date": "2026-11-25",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-27T02:32:16.034Z",
+   "unit": "教务"
+  },
+  {
+   "id": "7e90416b0f6a0228",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4122013605",
+   "title": "关于开展2027届毕业生人文素质选修课及跨专业选修课录入培养方案工作的通知",
+   "url": "http://jwc.jladi.com/2026/1125/c436a59491/page.htm",
+   "date": "2026-11-25",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-27T02:32:16.034Z",
+   "unit": "教务"
+  },
+  {
+   "id": "56676b8385a987b6",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4122013605",
+   "title": "关于开展2027届毕业论文（设计）盲审工作的通知",
+   "url": "http://jwc.jladi.com/2026/1117/c436a59383/page.htm",
+   "date": "2026-11-17",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-27T02:32:16.034Z",
+   "unit": "教务"
+  }
+ ]
 }

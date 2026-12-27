@@ -3,19 +3,53 @@
  "name": "大连海事大学",
  "province": "辽宁省",
  "city": "大连市",
- "generatedAt": "2026-12-26T22:54:08.341Z",
- "total": 0,
- "bySource": [],
- "units": [
+ "generatedAt": "2026-12-27T02:38:27.407Z",
+ "total": 18,
+ "bySource": [
   {
-   "id": "公共管理与人文学院",
-   "name": "公共管理与人文学院",
-   "sources": [],
-   "count": 0
+   "sourceId": "marine-tzgg",
+   "sourceName": "航海学院·通知公告",
+   "count": 6
   },
+  {
+   "sourceId": "env-tzgg",
+   "sourceName": "环境科学与工程学院·通知公告",
+   "count": 6
+  },
+  {
+   "sourceId": "ai-tzgg",
+   "sourceName": "人工智能学院·通知公告",
+   "count": 6
+  }
+ ],
+ "units": [
   {
    "id": "航海学院",
    "name": "航海学院",
+   "sources": [
+    "航海学院·通知公告"
+   ],
+   "count": 6
+  },
+  {
+   "id": "环境科学与工程学院",
+   "name": "环境科学与工程学院",
+   "sources": [
+    "环境科学与工程学院·通知公告"
+   ],
+   "count": 6
+  },
+  {
+   "id": "人工智能学院",
+   "name": "人工智能学院",
+   "sources": [
+    "人工智能学院·通知公告"
+   ],
+   "count": 6
+  },
+  {
+   "id": "公共管理与人文学院",
+   "name": "公共管理与人文学院",
    "sources": [],
    "count": 0
   },
@@ -26,20 +60,8 @@
    "count": 0
   },
   {
-   "id": "环境科学与工程学院",
-   "name": "环境科学与工程学院",
-   "sources": [],
-   "count": 0
-  },
-  {
    "id": "教务",
    "name": "教务",
-   "sources": [],
-   "count": 0
-  },
-  {
-   "id": "人工智能学院",
-   "name": "人工智能学院",
    "sources": [],
    "count": 0
   }
@@ -85,12 +107,324 @@
  "sourceChecks": {
   "jwc-tzgg": {
    "name": "教务·通知公告",
-   "checkedAt": "2026-12-14T03:58:42.365Z",
+   "checkedAt": "2026-12-27T02:26:45.043Z",
+   "lastSuccessAt": null,
+   "outcome": "network",
+   "status": null,
+   "items": 0
+  },
+  "marine-tzgg": {
+   "name": "航海学院·通知公告",
+   "checkedAt": "2026-12-27T02:26:43.297Z",
+   "lastSuccessAt": "2026-12-27T02:26:43.297Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 54
+  },
+  "env-tzgg": {
+   "name": "环境科学与工程学院·通知公告",
+   "checkedAt": "2026-12-27T02:26:43.297Z",
+   "lastSuccessAt": "2026-12-27T02:26:43.297Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 29
+  },
+  "sem-tzgg": {
+   "name": "公共管理与人文学院·通知公告",
+   "checkedAt": "2026-12-27T02:26:43.297Z",
+   "lastSuccessAt": null,
+   "outcome": "network",
+   "status": null,
+   "items": 0
+  },
+  "ai-tzgg": {
+   "name": "人工智能学院·通知公告",
+   "checkedAt": "2026-12-27T02:26:43.297Z",
+   "lastSuccessAt": "2026-12-27T02:26:43.297Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 56
+  },
+  "econ-tzgg": {
+   "name": "航运经济与管理学院·通知公告",
+   "checkedAt": "2026-12-27T02:26:43.297Z",
    "lastSuccessAt": null,
    "outcome": "network",
    "status": null,
    "items": 0
   }
  },
- "items": []
+ "items": [
+  {
+   "id": "2a24dce01f3c9b87",
+   "sourceId": "marine-tzgg",
+   "sourceName": "航海学院·通知公告",
+   "school": "4121010151",
+   "title": "航海学院关于2027年博士研究生招生（第一批）报名及资格审核安排的通知",
+   "url": "https://nvc.dlmu.edu.cn/info/1049/13383.htm",
+   "date": "2026-12-03",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2026-12-14",
+   "tier": "digest",
+   "firstSeenAt": "2026-12-27T02:26:43.322Z",
+   "unit": "航海学院"
+  },
+  {
+   "id": "0b40219c3a7c3ea1",
+   "sourceId": "env-tzgg",
+   "sourceName": "环境科学与工程学院·通知公告",
+   "school": "4121010151",
+   "title": "喜报｜我校学子在第六届全国大学生高电压与等离子体科技创新竞赛中斩获全国一等奖",
+   "url": "https://huangong.dlmu.edu.cn/info/1070/2162.htm",
+   "date": "2026-11-17",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-27T02:26:43.322Z",
+   "unit": "环境科学与工程学院"
+  },
+  {
+   "id": "11ff1868eb0a42cb",
+   "sourceId": "marine-tzgg",
+   "sourceName": "航海学院·通知公告",
+   "school": "4121010151",
+   "title": "航海学院关于公布2027年第四批推免面试考核名单的通知",
+   "url": "https://nvc.dlmu.edu.cn/info/1049/12663.htm",
+   "date": "2026-09-28",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-27T02:26:43.322Z",
+   "unit": "航海学院"
+  },
+  {
+   "id": "4c4f0abfcc69ce6b",
+   "sourceId": "marine-tzgg",
+   "sourceName": "航海学院·通知公告",
+   "school": "4121010151",
+   "title": "航海学院关于公布2027年第三批推免面试考核名单的通知",
+   "url": "https://nvc.dlmu.edu.cn/info/1049/12643.htm",
+   "date": "2026-09-22",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-27T02:26:43.322Z",
+   "unit": "航海学院"
+  },
+  {
+   "id": "100f92ababdb6fce",
+   "sourceId": "marine-tzgg",
+   "sourceName": "航海学院·通知公告",
+   "school": "4121010151",
+   "title": "航海学院关于公布2027年第二批推免面试考核名单的通知",
+   "url": "https://nvc.dlmu.edu.cn/info/1049/12633.htm",
+   "date": "2026-09-22",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-27T02:26:43.322Z",
+   "unit": "航海学院"
+  },
+  {
+   "id": "c0809bef4714dac0",
+   "sourceId": "ai-tzgg",
+   "sourceName": "人工智能学院·通知公告",
+   "school": "4121010151",
+   "title": "人工智能学院关于2027年推免生第一批面试资格审核结果的公示",
+   "url": "https://ai.dlmu.edu.cn/info/1671/4911.htm",
+   "date": "2026-09-22",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-27T02:26:43.322Z",
+   "unit": "人工智能学院"
+  },
+  {
+   "id": "32ebd7f5f43285bf",
+   "sourceId": "marine-tzgg",
+   "sourceName": "航海学院·通知公告",
+   "school": "4121010151",
+   "title": "航海学院关于公布2027年第一批推免面试考核名单的通知",
+   "url": "https://nvc.dlmu.edu.cn/info/1049/12613.htm",
+   "date": "2026-09-21",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-27T02:26:43.322Z",
+   "unit": "航海学院"
+  },
+  {
+   "id": "d9029bf87371c459",
+   "sourceId": "env-tzgg",
+   "sourceName": "环境科学与工程学院·通知公告",
+   "school": "4121010151",
+   "title": "大连海事大学环境科学与工程学院关于2026年推免生预报名通知",
+   "url": "https://huangong.dlmu.edu.cn/info/1068/1922.htm",
+   "date": "2026-09-19",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-27T02:26:43.322Z",
+   "unit": "环境科学与工程学院"
+  },
+  {
+   "id": "4cdfc228e19104fd",
+   "sourceId": "env-tzgg",
+   "sourceName": "环境科学与工程学院·通知公告",
+   "school": "4121010151",
+   "title": "2026年环境科学与工程学院夏令营入营名单（第一批）",
+   "url": "https://huangong.dlmu.edu.cn/info/1068/2072.htm",
+   "date": "2026-07-10",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-27T02:26:43.322Z",
+   "unit": "环境科学与工程学院"
+  },
+  {
+   "id": "b431b4069adfdc77",
+   "sourceId": "marine-tzgg",
+   "sourceName": "航海学院·通知公告",
+   "school": "4121010151",
+   "title": "第二届“韦立杯”航海类专业英语能力大赛英语单词学习挑战赛结果公示",
+   "url": "https://nvc.dlmu.edu.cn/info/1049/11523.htm",
+   "date": "2026-06-04",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-27T02:26:43.322Z",
+   "unit": "航海学院"
+  },
+  {
+   "id": "b255802cf22a5f0b",
+   "sourceId": "env-tzgg",
+   "sourceName": "环境科学与工程学院·通知公告",
+   "school": "4121010151",
+   "title": "关于公示2025年以硕博连读、申请-考核和普通招考（补录）方式招收博士研究生拟录取名单的通知",
+   "url": "https://huangong.dlmu.edu.cn/info/1068/1892.htm",
+   "date": "2026-05-07",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-27T02:26:43.322Z",
+   "unit": "环境科学与工程学院"
+  },
+  {
+   "id": "4c7554ff33be601b",
+   "sourceId": "ai-tzgg",
+   "sourceName": "人工智能学院·通知公告",
+   "school": "4121010151",
+   "title": "关于2026年拟录取博士研究生放弃拟录取资格的公示",
+   "url": "https://ai.dlmu.edu.cn/info/1671/4531.htm",
+   "date": "2026-05-07",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-27T02:26:43.322Z",
+   "unit": "人工智能学院"
+  },
+  {
+   "id": "5d7105d1a7fafce1",
+   "sourceId": "ai-tzgg",
+   "sourceName": "人工智能学院·通知公告",
+   "school": "4121010151",
+   "title": "关于公示2026年以申请-考核和硕博连读方式（第三批）招收博士研究生拟录取名单的通知",
+   "url": "https://ai.dlmu.edu.cn/info/1671/3021.htm",
+   "date": "2026-05-07",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-27T02:26:43.322Z",
+   "unit": "人工智能学院"
+  },
+  {
+   "id": "fc5cc456eae17c55",
+   "sourceId": "env-tzgg",
+   "sourceName": "环境科学与工程学院·通知公告",
+   "school": "4121010151",
+   "title": "关于公示2026年以申请-考核（第一批）方式招收专项计划名额博士研究生拟录取名单的通知",
+   "url": "https://huangong.dlmu.edu.cn/info/1068/2012.htm",
+   "date": "2026-01-19",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-27T02:26:43.322Z",
+   "unit": "环境科学与工程学院"
+  },
+  {
+   "id": "a85c97acaa165304",
+   "sourceId": "env-tzgg",
+   "sourceName": "环境科学与工程学院·通知公告",
+   "school": "4121010151",
+   "title": "关于公示2026年以硕博连读和申请-考核（第一批）方式招收博士研究生拟录取名单的通知",
+   "url": "https://huangong.dlmu.edu.cn/info/1068/2002.htm",
+   "date": "2026-01-16",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-27T02:26:43.322Z",
+   "unit": "环境科学与工程学院"
+  },
+  {
+   "id": "2b649b5750c0ab79",
+   "sourceId": "ai-tzgg",
+   "sourceName": "人工智能学院·通知公告",
+   "school": "4121010151",
+   "title": "专利公示",
+   "url": "https://ai.dlmu.edu.cn/info/1671/3651.htm",
+   "date": "2025-05-16",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-27T02:26:43.322Z",
+   "unit": "人工智能学院"
+  },
+  {
+   "id": "815c7681252f8052",
+   "sourceId": "ai-tzgg",
+   "sourceName": "人工智能学院·通知公告",
+   "school": "4121010151",
+   "title": "关于公示2025年以硕博连读和申请-考核（第二批）方式招收博士研究生拟录取名单的通知",
+   "url": "https://ai.dlmu.edu.cn/info/1671/3061.htm",
+   "date": "2025-03-10",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-27T02:26:43.322Z",
+   "unit": "人工智能学院"
+  },
+  {
+   "id": "d90659ac9c298e83",
+   "sourceId": "ai-tzgg",
+   "sourceName": "人工智能学院·通知公告",
+   "school": "4121010151",
+   "title": "培养方案",
+   "url": "https://ai.dlmu.edu.cn/yjsjy/pyfa.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-27T02:26:43.322Z",
+   "unit": "人工智能学院"
+  }
+ ]
 }
