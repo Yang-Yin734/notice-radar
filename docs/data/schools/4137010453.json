@@ -3,25 +3,40 @@
  "name": "泰山学院",
  "province": "山东省",
  "city": "泰安市",
- "generatedAt": "2026-12-27T16:44:00.047Z",
- "total": 0,
- "bySource": [],
+ "generatedAt": "2026-12-27T21:33:45.054Z",
+ "total": 8,
+ "bySource": [
+  {
+   "sourceId": "history-tzgg",
+   "sourceName": "历史学院·通知公告",
+   "count": 3
+  },
+  {
+   "sourceId": "education-tzgg",
+   "sourceName": "教师教育学院·通知公告",
+   "count": 5
+  }
+ ],
  "units": [
   {
    "id": "教师教育学院",
    "name": "教师教育学院",
-   "sources": [],
-   "count": 0
-  },
-  {
-   "id": "教务",
-   "name": "教务",
-   "sources": [],
-   "count": 0
+   "sources": [
+    "教师教育学院·通知公告"
+   ],
+   "count": 5
   },
   {
    "id": "历史学院",
    "name": "历史学院",
+   "sources": [
+    "历史学院·通知公告"
+   ],
+   "count": 3
+  },
+  {
+   "id": "教务",
+   "name": "教务",
    "sources": [],
    "count": 0
   },
@@ -61,36 +76,157 @@
  "sourceChecks": {
   "jwc-tzgg": {
    "name": "教务·通知公告",
-   "checkedAt": "2026-12-26T06:22:26.846Z",
-   "lastSuccessAt": "2026-12-14T04:04:48.224Z",
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-27T21:26:45.599Z",
+   "lastSuccessAt": "2026-12-27T21:26:45.599Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 15
   },
   "civil-tzgg": {
    "name": "土木与建筑工程学院·通知公告",
-   "checkedAt": "2026-12-26T06:22:25.518Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-27T21:26:41.773Z",
+   "lastSuccessAt": "2026-12-27T21:26:41.773Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 14
   },
   "education-tzgg": {
    "name": "教师教育学院·通知公告",
-   "checkedAt": "2026-12-26T06:22:25.518Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-27T21:26:41.773Z",
+   "lastSuccessAt": "2026-12-27T21:26:41.773Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 14
   },
   "history-tzgg": {
    "name": "历史学院·通知公告",
-   "checkedAt": "2026-12-26T06:22:25.518Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-27T21:26:41.773Z",
+   "lastSuccessAt": "2026-12-27T21:26:41.773Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 14
   }
  },
- "items": []
+ "items": [
+  {
+   "id": "931e589f7fa390de",
+   "sourceId": "history-tzgg",
+   "sourceName": "历史学院·通知公告",
+   "school": "4137010453",
+   "title": "泰山学院历史学院第一届泮问奖学金学术征文启事",
+   "url": "https://history.tsu.edu.cn/2026/1009/c1728a140377/page.htm",
+   "date": "2026-10-09",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-27T21:26:41.798Z",
+   "unit": "历史学院"
+  },
+  {
+   "id": "1c5f795da84fb0f9",
+   "sourceId": "education-tzgg",
+   "sourceName": "教师教育学院·通知公告",
+   "school": "4137010453",
+   "title": "泰山学院教学成果奖：支撑或旁证材料明细表公示",
+   "url": "https://jsjy.tsu.edu.cn/2025/0304/c1299a114859/page.htm",
+   "date": "2025-03-04",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-27T21:26:41.798Z",
+   "unit": "教师教育学院"
+  },
+  {
+   "id": "892a7212db3c73ba",
+   "sourceId": "history-tzgg",
+   "sourceName": "历史学院·通知公告",
+   "school": "4137010453",
+   "title": "泰山学院本科教育教学审核评估自评报告公示",
+   "url": "https://history.tsu.edu.cn/2024/1204/c1728a111730/page.htm",
+   "date": "2024-12-04",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-27T21:26:41.798Z",
+   "unit": "历史学院"
+  },
+  {
+   "id": "3c47d09ddef05a21",
+   "sourceId": "history-tzgg",
+   "sourceName": "历史学院·通知公告",
+   "school": "4137010453",
+   "title": "泰山学院本科教育教学审核评估自评报告公示",
+   "url": "https://history.tsu.edu.cn/2024/1113/c1728a110657/page.htm",
+   "date": "2024-11-13",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-27T21:26:41.798Z",
+   "unit": "历史学院"
+  },
+  {
+   "id": "0298fb805a77e269",
+   "sourceId": "education-tzgg",
+   "sourceName": "教师教育学院·通知公告",
+   "school": "4137010453",
+   "title": "关于2022-2023学年第一学期公选课学习的通知",
+   "url": "https://jsjy.tsu.edu.cn/2022/1107/c1299a78486/page.htm",
+   "date": "2022-11-07",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-27T21:26:41.798Z",
+   "unit": "教师教育学院"
+  },
+  {
+   "id": "3c351574d2c0cfaa",
+   "sourceId": "education-tzgg",
+   "sourceName": "教师教育学院·通知公告",
+   "school": "4137010453",
+   "title": "关于2021-2022-02学期期末大学IT考试的通知",
+   "url": "https://jsjy.tsu.edu.cn/2022/0616/c1299a74659/page.htm",
+   "date": "2022-06-16",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-27T21:26:41.798Z",
+   "unit": "教师教育学院"
+  },
+  {
+   "id": "1707dfd41b9fab2b",
+   "sourceId": "education-tzgg",
+   "sourceName": "教师教育学院·通知公告",
+   "school": "4137010453",
+   "title": "关于涉及线上阅卷课程考试要求的通知",
+   "url": "https://jsjy.tsu.edu.cn/2022/0616/c1299a74661/page.htm",
+   "date": "2022-06-16",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-27T21:26:41.798Z",
+   "unit": "教师教育学院"
+  },
+  {
+   "id": "8dd7afe5a6aae2a3",
+   "sourceId": "education-tzgg",
+   "sourceName": "教师教育学院·通知公告",
+   "school": "4137010453",
+   "title": "关于期末考试如果有申请缓考通知",
+   "url": "https://jsjy.tsu.edu.cn/2022/0616/c1299a74664/page.htm",
+   "date": "2022-06-16",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-27T21:26:41.798Z",
+   "unit": "教师教育学院"
+  }
+ ]
 }

@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//notice-radar//Campus DDL Calendar//ZH
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:济南大学 · DDL 日历
+X-WR-CALDESC:济南大学公开通知截止日期订阅日历（RFC 5545）
+X-WR-TIMEZONE:Asia/Shanghai
+BEGIN:VEVENT
+UID:c33a570b984617ed@notice-radar
+DTSTART;VALUE=DATE:20250319
+DTEND;VALUE=DATE:20250320
+SUMMARY:【截止】2025年暑期德国大学夏令营（短期留学）项目报名通知
+DESCRIPTION:来源：外国语学院·通知公告\n原文：https://wyxy.ujn.edu.cn/info/1022/10892.htm
+URL:https://wyxy.ujn.edu.cn/info/1022/10892.htm
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:明天截止：2025年暑期德国大学夏令营（短期留学）项目报名通知
+END:VALARM
+END:VEVENT
+END:VCALENDAR

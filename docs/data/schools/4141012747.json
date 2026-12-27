@@ -3,13 +3,18 @@
  "name": "郑州工业应用技术学院",
  "province": "河南省",
  "city": "郑州市",
- "generatedAt": "2026-12-27T16:44:00.047Z",
- "total": 15,
+ "generatedAt": "2026-12-27T21:33:45.054Z",
+ "total": 16,
  "bySource": [
   {
    "sourceId": "foreign-tzgg",
    "sourceName": "外国语学院·通知公告",
    "count": 15
+  },
+  {
+   "sourceId": "marxism-tzgg",
+   "sourceName": "马克思主义学院·通知公告",
+   "count": 1
   }
  ],
  "units": [
@@ -22,6 +27,14 @@
    "count": 15
   },
   {
+   "id": "马克思主义学院",
+   "name": "马克思主义学院",
+   "sources": [
+    "马克思主义学院·通知公告"
+   ],
+   "count": 1
+  },
+  {
    "id": "管理学院",
    "name": "管理学院",
    "sources": [],
@@ -30,12 +43,6 @@
   {
    "id": "教务",
    "name": "教务",
-   "sources": [],
-   "count": 0
-  },
-  {
-   "id": "马克思主义学院",
-   "name": "马克思主义学院",
    "sources": [],
    "count": 0
   },
@@ -93,15 +100,15 @@
  "sourceChecks": {
   "foreign-tzgg": {
    "name": "外国语学院·通知公告",
-   "checkedAt": "2026-12-26T22:46:38.505Z",
-   "lastSuccessAt": "2026-12-26T06:27:43.191Z",
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-27T21:32:13.126Z",
+   "lastSuccessAt": "2026-12-27T21:32:13.126Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 18
   },
   "sem-tzgg": {
    "name": "管理学院·通知公告",
-   "checkedAt": "2026-12-26T22:46:38.505Z",
+   "checkedAt": "2026-12-27T21:32:13.126Z",
    "lastSuccessAt": null,
    "outcome": "network",
    "status": null,
@@ -109,7 +116,7 @@
   },
   "sxy-tzgg": {
    "name": "商学院·通知公告",
-   "checkedAt": "2026-12-26T22:46:38.505Z",
+   "checkedAt": "2026-12-27T21:32:13.126Z",
    "lastSuccessAt": null,
    "outcome": "network",
    "status": null,
@@ -117,15 +124,15 @@
   },
   "marxism-tzgg": {
    "name": "马克思主义学院·通知公告",
-   "checkedAt": "2026-12-26T22:46:38.505Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-27T21:32:13.126Z",
+   "lastSuccessAt": "2026-12-27T21:32:13.126Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 7
   },
   "sports-tzgg": {
    "name": "体育学院·通知公告",
-   "checkedAt": "2026-12-26T22:46:38.505Z",
+   "checkedAt": "2026-12-27T21:32:13.126Z",
    "lastSuccessAt": null,
    "outcome": "network",
    "status": null,
@@ -133,7 +140,7 @@
   },
   "jwc-tzgg": {
    "name": "教务·通知公告",
-   "checkedAt": "2026-12-26T22:46:48.706Z",
+   "checkedAt": "2026-12-27T21:32:17.170Z",
    "lastSuccessAt": null,
    "outcome": "network",
    "status": null,
@@ -365,6 +372,21 @@
    "tier": "urgent",
    "firstSeenAt": "2026-12-26T06:27:43.204Z",
    "unit": "外国语学院"
+  },
+  {
+   "id": "8feb78ee2b1d8f0f",
+   "sourceId": "marxism-tzgg",
+   "sourceName": "马克思主义学院·通知公告",
+   "school": "4141012747",
+   "title": "马克思主义学院2026年度高校教师系列专业技术职务申报初审结果公示",
+   "url": "https://szb.zzuit.edu.cn/info/1031/1675.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-27T21:32:13.155Z",
+   "unit": "马克思主义学院"
   }
  ]
 }

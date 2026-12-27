@@ -3,49 +3,92 @@
  "name": "曲阜师范大学",
  "province": "山东省",
  "city": "济宁市",
- "generatedAt": "2026-12-27T16:44:00.047Z",
- "total": 0,
- "bySource": [],
+ "generatedAt": "2026-12-27T21:33:45.054Z",
+ "total": 35,
+ "bySource": [
+  {
+   "sourceId": "econ-tzgg",
+   "sourceName": "经济学院·通知公告",
+   "count": 4
+  },
+  {
+   "sourceId": "math-tzgg",
+   "sourceName": "数学科学学院·通知公告",
+   "count": 7
+  },
+  {
+   "sourceId": "cs-tzgg",
+   "sourceName": "计算机学院·通知公告",
+   "count": 7
+  },
+  {
+   "sourceId": "chem-tzgg",
+   "sourceName": "历史文化学院·通知公告",
+   "count": 6
+  },
+  {
+   "sourceId": "life-tzgg",
+   "sourceName": "生命科学学院·通知公告",
+   "count": 1
+  },
+  {
+   "sourceId": "sem-tzgg",
+   "sourceName": "政治与公共管理学院·通知公告",
+   "count": 10
+  }
+ ],
  "units": [
+  {
+   "id": "政治与公共管理学院",
+   "name": "政治与公共管理学院",
+   "sources": [
+    "政治与公共管理学院·通知公告"
+   ],
+   "count": 10
+  },
   {
    "id": "计算机学院",
    "name": "计算机学院",
-   "sources": [],
-   "count": 0
-  },
-  {
-   "id": "教务",
-   "name": "教务",
-   "sources": [],
-   "count": 0
-  },
-  {
-   "id": "经济学院",
-   "name": "经济学院",
-   "sources": [],
-   "count": 0
-  },
-  {
-   "id": "历史文化学院",
-   "name": "历史文化学院",
-   "sources": [],
-   "count": 0
-  },
-  {
-   "id": "生命科学学院",
-   "name": "生命科学学院",
-   "sources": [],
-   "count": 0
+   "sources": [
+    "计算机学院·通知公告"
+   ],
+   "count": 7
   },
   {
    "id": "数学科学学院",
    "name": "数学科学学院",
-   "sources": [],
-   "count": 0
+   "sources": [
+    "数学科学学院·通知公告"
+   ],
+   "count": 7
   },
   {
-   "id": "政治与公共管理学院",
-   "name": "政治与公共管理学院",
+   "id": "历史文化学院",
+   "name": "历史文化学院",
+   "sources": [
+    "历史文化学院·通知公告"
+   ],
+   "count": 6
+  },
+  {
+   "id": "经济学院",
+   "name": "经济学院",
+   "sources": [
+    "经济学院·通知公告"
+   ],
+   "count": 4
+  },
+  {
+   "id": "生命科学学院",
+   "name": "生命科学学院",
+   "sources": [
+    "生命科学学院·通知公告"
+   ],
+   "count": 1
+  },
+  {
+   "id": "教务",
+   "name": "教务",
    "sources": [],
    "count": 0
   }
@@ -97,60 +140,588 @@
  "sourceChecks": {
   "jwc-tzgg": {
    "name": "教务·通知公告",
-   "checkedAt": "2026-12-26T06:22:02.893Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-27T21:26:10.058Z",
+   "lastSuccessAt": "2026-12-27T21:26:10.058Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 10
   },
   "chem-tzgg": {
    "name": "历史文化学院·通知公告",
-   "checkedAt": "2026-12-26T06:22:01.482Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-27T21:26:07.741Z",
+   "lastSuccessAt": "2026-12-27T21:26:07.741Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 45
   },
   "cs-tzgg": {
    "name": "计算机学院·通知公告",
-   "checkedAt": "2026-12-26T06:22:01.482Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-27T21:26:07.741Z",
+   "lastSuccessAt": "2026-12-27T21:26:07.741Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 12
   },
   "econ-tzgg": {
    "name": "经济学院·通知公告",
-   "checkedAt": "2026-12-26T06:22:01.482Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-27T21:26:07.741Z",
+   "lastSuccessAt": "2026-12-27T21:26:07.741Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 10
   },
   "life-tzgg": {
    "name": "生命科学学院·通知公告",
-   "checkedAt": "2026-12-26T06:22:01.482Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-27T21:26:07.741Z",
+   "lastSuccessAt": "2026-12-27T21:26:07.741Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 8
   },
   "math-tzgg": {
    "name": "数学科学学院·通知公告",
-   "checkedAt": "2026-12-26T06:22:01.482Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-27T21:26:07.741Z",
+   "lastSuccessAt": "2026-12-27T21:26:07.741Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 8
   },
   "sem-tzgg": {
    "name": "政治与公共管理学院·通知公告",
-   "checkedAt": "2026-12-26T06:22:01.482Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-27T21:26:07.741Z",
+   "lastSuccessAt": "2026-12-27T21:26:07.741Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 52
   }
  },
- "items": []
+ "items": [
+  {
+   "id": "e2cee0c2c1581b17",
+   "sourceId": "econ-tzgg",
+   "sourceName": "经济学院·通知公告",
+   "school": "4137010446",
+   "title": "关于举办第十三届全国大学生能源经济学术创意大赛的报名通知",
+   "url": "https://jj.qfnu.edu.cn/info/1097/6620.htm",
+   "date": "2026-11-28",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2026-12-16",
+   "tier": "digest",
+   "firstSeenAt": "2026-12-27T21:26:07.767Z",
+   "unit": "经济学院"
+  },
+  {
+   "id": "6b485ff220edc95c",
+   "sourceId": "math-tzgg",
+   "sourceName": "数学科学学院·通知公告",
+   "school": "4137010446",
+   "title": "数学科学学院博士学位论文答辩",
+   "url": "https://math.qfnu.edu.cn/info/1097/11668.htm",
+   "date": "2026-11-20",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-27T21:26:07.767Z",
+   "unit": "数学科学学院"
+  },
+  {
+   "id": "ce59c1d5df2f7d7c",
+   "sourceId": "math-tzgg",
+   "sourceName": "数学科学学院·通知公告",
+   "school": "4137010446",
+   "title": "2026年秋季学期博士研究生学位论文答辩公告（一）",
+   "url": "https://math.qfnu.edu.cn/info/1097/11643.htm",
+   "date": "2026-11-16",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-27T21:26:07.767Z",
+   "unit": "数学科学学院"
+  },
+  {
+   "id": "b285124ba3c1c6e0",
+   "sourceId": "math-tzgg",
+   "sourceName": "数学科学学院·通知公告",
+   "school": "4137010446",
+   "title": "数学科学学院2027年接收推免生复试方案（含直博生）",
+   "url": "https://math.qfnu.edu.cn/info/1097/11535.htm",
+   "date": "2026-09-22",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-27T21:26:07.767Z",
+   "unit": "数学科学学院"
+  },
+  {
+   "id": "6b27a6c5ebf4ead3",
+   "sourceId": "math-tzgg",
+   "sourceName": "数学科学学院·通知公告",
+   "school": "4137010446",
+   "title": "数学科学学院2026年研究生国家奖学金拟推荐名单公示",
+   "url": "https://math.qfnu.edu.cn/info/1097/11540.htm",
+   "date": "2026-09-21",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-27T21:26:07.767Z",
+   "unit": "数学科学学院"
+  },
+  {
+   "id": "77d80be5fa127344",
+   "sourceId": "cs-tzgg",
+   "sourceName": "计算机学院·通知公告",
+   "school": "4137010446",
+   "title": "计算机学院组织参加学位与研究生教育高质量发展研修班",
+   "url": "https://jsj.qfnu.edu.cn/info/1459/12207.htm",
+   "date": "2026-09-20",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-27T21:26:07.767Z",
+   "unit": "计算机学院"
+  },
+  {
+   "id": "e6cc575382258d64",
+   "sourceId": "econ-tzgg",
+   "sourceName": "经济学院·通知公告",
+   "school": "4137010446",
+   "title": "经济学院2026年研究生国家奖学金评选结果公示",
+   "url": "https://jj.qfnu.edu.cn/info/1097/6480.htm",
+   "date": "2026-09-20",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-27T21:26:07.767Z",
+   "unit": "经济学院"
+  },
+  {
+   "id": "a4340700fcf38587",
+   "sourceId": "chem-tzgg",
+   "sourceName": "历史文化学院·通知公告",
+   "school": "4137010446",
+   "title": "历史文化学院2027年拟推荐免试攻读硕士研究生名单公示",
+   "url": "https://lsxy.qfnu.edu.cn/info/1108/10027.htm",
+   "date": "2026-09-07",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-27T21:26:07.767Z",
+   "unit": "历史文化学院"
+  },
+  {
+   "id": "db0118d04d1b4e4e",
+   "sourceId": "life-tzgg",
+   "sourceName": "生命科学学院·通知公告",
+   "school": "4137010446",
+   "title": "生命科学学院2027年推荐优秀应届本科毕业生免试攻读研究生工作实施细则",
+   "url": "https://sky.qfnu.edu.cn/info/1097/7052.htm",
+   "date": "2026-09-05",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-27T21:26:07.767Z",
+   "unit": "生命科学学院"
+  },
+  {
+   "id": "49090c28942f5de5",
+   "sourceId": "chem-tzgg",
+   "sourceName": "历史文化学院·通知公告",
+   "school": "4137010446",
+   "title": "历史文化学院2027年推荐优秀应届本科毕业生免试攻读研究生工作办法",
+   "url": "https://lsxy.qfnu.edu.cn/info/1108/10023.htm",
+   "date": "2026-09-03",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-27T21:26:07.767Z",
+   "unit": "历史文化学院"
+  },
+  {
+   "id": "8142ed6c027d790d",
+   "sourceId": "econ-tzgg",
+   "sourceName": "经济学院·通知公告",
+   "school": "4137010446",
+   "title": "经济学院2027年推荐优秀应届本科毕业生免试攻读硕士研究生工作细则",
+   "url": "https://jj.qfnu.edu.cn/info/1097/6473.htm",
+   "date": "2026-09-03",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-27T21:26:07.767Z",
+   "unit": "经济学院"
+  },
+  {
+   "id": "e95d956b5616bb01",
+   "sourceId": "math-tzgg",
+   "sourceName": "数学科学学院·通知公告",
+   "school": "4137010446",
+   "title": "数学科学学院2027年推荐优秀应届本科毕业生免试攻读研究生工作细则",
+   "url": "https://math.qfnu.edu.cn/info/1097/11501.htm",
+   "date": "2026-09-02",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-27T21:26:07.767Z",
+   "unit": "数学科学学院"
+  },
+  {
+   "id": "65c29440faa8f3df",
+   "sourceId": "math-tzgg",
+   "sourceName": "数学科学学院·通知公告",
+   "school": "4137010446",
+   "title": "2026年春季学期博士硕士研究生学位论文答辩公告（九）",
+   "url": "https://math.qfnu.edu.cn/info/1097/11421.htm",
+   "date": "2026-05-19",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-27T21:26:07.767Z",
+   "unit": "数学科学学院"
+  },
+  {
+   "id": "699a38e67808cc39",
+   "sourceId": "math-tzgg",
+   "sourceName": "数学科学学院·通知公告",
+   "school": "4137010446",
+   "title": "2026年春季学期博士硕士研究生学位论文答辩公告（八）",
+   "url": "https://math.qfnu.edu.cn/info/1097/11413.htm",
+   "date": "2026-05-14",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-27T21:26:07.767Z",
+   "unit": "数学科学学院"
+  },
+  {
+   "id": "5e7f2578baa450d3",
+   "sourceId": "chem-tzgg",
+   "sourceName": "历史文化学院·通知公告",
+   "school": "4137010446",
+   "title": "历史文化学院2026年招收博士学位研究生工作实施细则",
+   "url": "https://lsxy.qfnu.edu.cn/info/1108/9602.htm",
+   "date": "2026-04-14",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-27T21:26:07.767Z",
+   "unit": "历史文化学院"
+  },
+  {
+   "id": "7c63fa6f671831ff",
+   "sourceId": "chem-tzgg",
+   "sourceName": "历史文化学院·通知公告",
+   "school": "4137010446",
+   "title": "2024级“杏坛学堂”历史学基础学科拔尖人才培养班拟录取名单",
+   "url": "https://lsxy.qfnu.edu.cn/info/1108/9601.htm",
+   "date": "2026-04-13",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-27T21:26:07.767Z",
+   "unit": "历史文化学院"
+  },
+  {
+   "id": "5d2e24ccf406dc32",
+   "sourceId": "econ-tzgg",
+   "sourceName": "经济学院·通知公告",
+   "school": "4137010446",
+   "title": "第十二届全国大学生能源经济学术创意大赛曲阜师范大学校赛获奖名单",
+   "url": "https://jj.qfnu.edu.cn/info/1097/6284.htm",
+   "date": "2026-04-02",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-27T21:26:07.767Z",
+   "unit": "经济学院"
+  },
+  {
+   "id": "a05b4c68e72f2217",
+   "sourceId": "chem-tzgg",
+   "sourceName": "历史文化学院·通知公告",
+   "school": "4137010446",
+   "title": "历史文化学院接收转专业学生名单公示",
+   "url": "https://lsxy.qfnu.edu.cn/info/1108/9253.htm",
+   "date": "2026-01-19",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-27T21:26:07.767Z",
+   "unit": "历史文化学院"
+  },
+  {
+   "id": "696b7f7ae59c3a0e",
+   "sourceId": "chem-tzgg",
+   "sourceName": "历史文化学院·通知公告",
+   "school": "4137010446",
+   "title": "曲阜师范大学历史文化学院2026年推荐优秀应届本科毕业生免试攻读研究生工作办法",
+   "url": "https://lsxy.qfnu.edu.cn/info/1108/8733.htm",
+   "date": "2025-09-05",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-27T21:26:07.767Z",
+   "unit": "历史文化学院"
+  },
+  {
+   "id": "d8fcee34cf7fad20",
+   "sourceId": "cs-tzgg",
+   "sourceName": "计算机学院·通知公告",
+   "school": "4137010446",
+   "title": "2024年计算机科学与技术学位授权点建设年度报告",
+   "url": "https://jsj.qfnu.edu.cn/info/1459/11182.htm",
+   "date": "2025-02-25",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-27T21:26:07.767Z",
+   "unit": "计算机学院"
+  },
+  {
+   "id": "fd3abb4cf77a920a",
+   "sourceId": "cs-tzgg",
+   "sourceName": "计算机学院·通知公告",
+   "school": "4137010446",
+   "title": "2023年计算机科学与技术学位授权点建设年度报告",
+   "url": "https://jsj.qfnu.edu.cn/info/1459/11135.htm",
+   "date": "2025-02-25",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-27T21:26:07.767Z",
+   "unit": "计算机学院"
+  },
+  {
+   "id": "73cd5cf5d2568af2",
+   "sourceId": "cs-tzgg",
+   "sourceName": "计算机学院·通知公告",
+   "school": "4137010446",
+   "title": "2022年计算机科学与技术学位授权点建设年度报告",
+   "url": "https://jsj.qfnu.edu.cn/info/1459/11136.htm",
+   "date": "2025-02-25",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-27T21:26:07.767Z",
+   "unit": "计算机学院"
+  },
+  {
+   "id": "c85f12968eeeffdf",
+   "sourceId": "cs-tzgg",
+   "sourceName": "计算机学院·通知公告",
+   "school": "4137010446",
+   "title": "2021年计算机科学与技术学位授权点建设年度报告",
+   "url": "https://jsj.qfnu.edu.cn/info/1459/11181.htm",
+   "date": "2025-02-25",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-27T21:26:07.767Z",
+   "unit": "计算机学院"
+  },
+  {
+   "id": "2faff219b97cc6dc",
+   "sourceId": "cs-tzgg",
+   "sourceName": "计算机学院·通知公告",
+   "school": "4137010446",
+   "title": "2020年计算机科学与技术学位授权点建设年度报告",
+   "url": "https://jsj.qfnu.edu.cn/info/1459/11179.htm",
+   "date": "2025-02-25",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-27T21:26:07.767Z",
+   "unit": "计算机学院"
+  },
+  {
+   "id": "a861390a75bd256e",
+   "sourceId": "cs-tzgg",
+   "sourceName": "计算机学院·通知公告",
+   "school": "4137010446",
+   "title": "计算机学院2022级计算机技术专业学位研究生专业实践工作方案",
+   "url": "https://jsj.qfnu.edu.cn/info/1415/8086.htm",
+   "date": "2022-11-22",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-27T21:26:07.767Z",
+   "unit": "计算机学院"
+  },
+  {
+   "id": "1aec8fb80b82968e",
+   "sourceId": "sem-tzgg",
+   "sourceName": "政治与公共管理学院·通知公告",
+   "school": "4137010446",
+   "title": "2026年下半年公共管理专业研究生学位论文答辩",
+   "url": "https://zzxy.qfnu.edu.cn/info/1011/6605.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-27T21:26:07.767Z",
+   "unit": "政治与公共管理学院"
+  },
+  {
+   "id": "43bb079c09ac4551",
+   "sourceId": "sem-tzgg",
+   "sourceName": "政治与公共管理学院·通知公告",
+   "school": "4137010446",
+   "title": "2026下半年中国哲学硕士研究生学位论文答辩",
+   "url": "https://zzxy.qfnu.edu.cn/info/1011/6589.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-27T21:26:07.767Z",
+   "unit": "政治与公共管理学院"
+  },
+  {
+   "id": "c38d30cfad70628a",
+   "sourceId": "sem-tzgg",
+   "sourceName": "政治与公共管理学院·通知公告",
+   "school": "4137010446",
+   "title": "2026下半年中国哲学博士研究生学位论文答辩",
+   "url": "https://zzxy.qfnu.edu.cn/info/1011/6588.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-27T21:26:07.767Z",
+   "unit": "政治与公共管理学院"
+  },
+  {
+   "id": "32620388a98fe142",
+   "sourceId": "sem-tzgg",
+   "sourceName": "政治与公共管理学院·通知公告",
+   "school": "4137010446",
+   "title": "政治与公共管理学院2026级研究生“翠鸣奖学金”“黄海奖学金”评选公示",
+   "url": "https://zzxy.qfnu.edu.cn/info/1011/6521.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-27T21:26:07.767Z",
+   "unit": "政治与公共管理学院"
+  },
+  {
+   "id": "f9f1f54f209f9f88",
+   "sourceId": "sem-tzgg",
+   "sourceName": "政治与公共管理学院·通知公告",
+   "school": "4137010446",
+   "title": "政治与公共管理学院2026年评奖评优名单公示",
+   "url": "https://zzxy.qfnu.edu.cn/info/1011/6517.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-27T21:26:07.767Z",
+   "unit": "政治与公共管理学院"
+  },
+  {
+   "id": "4b7cec461aa8cdb0",
+   "sourceId": "sem-tzgg",
+   "sourceName": "政治与公共管理学院·通知公告",
+   "school": "4137010446",
+   "title": "政治与公共管理学院2026年国家奖学金评审结果公示",
+   "url": "https://zzxy.qfnu.edu.cn/info/1011/6515.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2027-09-30",
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-27T21:26:07.767Z",
+   "unit": "政治与公共管理学院"
+  },
+  {
+   "id": "e77bd26f6674492f",
+   "sourceId": "sem-tzgg",
+   "sourceName": "政治与公共管理学院·通知公告",
+   "school": "4137010446",
+   "title": "第三届曲阜师范大学公共管理硕士（MPA）研究生案例大赛成功举办（通讯员：魏毓摄影：研究生会宣传部） 为进一步引导公共管理专业研究生扎根基层治理实践，锤炼问题发现、社会调研与案例建构的综合能力，提升案例文本撰写与现场思辨水平，12月19日至12月20日，我院顺利举行第三届曲阜师范大学公共管理硕士（MPA）专业学位研究生案例大赛，MPA指导教师担任大赛评委，2026级全体MPA研究生踊跃参赛。 12月19日，小组赛第一赛场和第二赛场分别在C605、S328同步举行。20支队伍经抽签两两对阵，依次完成案例",
+   "url": "https://zzxy.qfnu.edu.cn/info/1081/6631.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-27T21:26:07.767Z",
+   "unit": "政治与公共管理学院"
+  },
+  {
+   "id": "c0a4110b324e5695",
+   "sourceId": "sem-tzgg",
+   "sourceName": "政治与公共管理学院·通知公告",
+   "school": "4137010446",
+   "title": "政治与公共管理学院2026年下半年公共管理专业硕士研究生学位论文答辩圆满结束",
+   "url": "https://zzxy.qfnu.edu.cn/info/1081/6613.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-27T21:26:07.767Z",
+   "unit": "政治与公共管理学院"
+  },
+  {
+   "id": "2b0743ddc8ec7848",
+   "sourceId": "sem-tzgg",
+   "sourceName": "政治与公共管理学院·通知公告",
+   "school": "4137010446",
+   "title": "政治与公共管理学院2026年下半年硕士研究生毕业论文答辩顺利举行",
+   "url": "https://zzxy.qfnu.edu.cn/info/1081/6603.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-27T21:26:07.767Z",
+   "unit": "政治与公共管理学院"
+  },
+  {
+   "id": "0c1b6937a0448e35",
+   "sourceId": "sem-tzgg",
+   "sourceName": "政治与公共管理学院·通知公告",
+   "school": "4137010446",
+   "title": "政治与公共管理学院2026年下半年博士研究生毕业论文答辩圆满结束",
+   "url": "https://zzxy.qfnu.edu.cn/info/1081/6602.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-27T21:26:07.767Z",
+   "unit": "政治与公共管理学院"
+  }
+ ]
 }

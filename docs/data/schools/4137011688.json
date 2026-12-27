@@ -3,49 +3,92 @@
  "name": "山东工商学院",
  "province": "山东省",
  "city": "烟台市",
- "generatedAt": "2026-12-27T16:44:00.047Z",
- "total": 0,
- "bySource": [],
+ "generatedAt": "2026-12-27T21:33:45.054Z",
+ "total": 23,
+ "bySource": [
+  {
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "count": 5
+  },
+  {
+   "sourceId": "sem-tzgg",
+   "sourceName": "工商管理学院·通知公告",
+   "count": 5
+  },
+  {
+   "sourceId": "statistics-tzgg",
+   "sourceName": "统计学院·通知公告",
+   "count": 6
+  },
+  {
+   "sourceId": "accounting-tzgg",
+   "sourceName": "会计学院·通知公告",
+   "count": 1
+  },
+  {
+   "sourceId": "gs-tzgg",
+   "sourceName": "国际商学院·通知公告",
+   "count": 4
+  },
+  {
+   "sourceId": "journalism-tzgg",
+   "sourceName": "人文与传播学院·通知公告",
+   "count": 2
+  }
+ ],
  "units": [
+  {
+   "id": "统计学院",
+   "name": "统计学院",
+   "sources": [
+    "统计学院·通知公告"
+   ],
+   "count": 6
+  },
   {
    "id": "工商管理学院",
    "name": "工商管理学院",
-   "sources": [],
-   "count": 0
-  },
-  {
-   "id": "国际商学院",
-   "name": "国际商学院",
-   "sources": [],
-   "count": 0
-  },
-  {
-   "id": "会计学院",
-   "name": "会计学院",
-   "sources": [],
-   "count": 0
+   "sources": [
+    "工商管理学院·通知公告"
+   ],
+   "count": 5
   },
   {
    "id": "教务",
    "name": "教务",
-   "sources": [],
-   "count": 0
+   "sources": [
+    "教务·通知公告"
+   ],
+   "count": 5
   },
   {
-   "id": "经济学院",
-   "name": "经济学院",
-   "sources": [],
-   "count": 0
+   "id": "国际商学院",
+   "name": "国际商学院",
+   "sources": [
+    "国际商学院·通知公告"
+   ],
+   "count": 4
   },
   {
    "id": "人文与传播学院",
    "name": "人文与传播学院",
-   "sources": [],
-   "count": 0
+   "sources": [
+    "人文与传播学院·通知公告"
+   ],
+   "count": 2
   },
   {
-   "id": "统计学院",
-   "name": "统计学院",
+   "id": "会计学院",
+   "name": "会计学院",
+   "sources": [
+    "会计学院·通知公告"
+   ],
+   "count": 1
+  },
+  {
+   "id": "经济学院",
+   "name": "经济学院",
    "sources": [],
    "count": 0
   }
@@ -97,60 +140,407 @@
  "sourceChecks": {
   "jwc-tzgg": {
    "name": "教务·通知公告",
-   "checkedAt": "2026-12-26T22:42:17.139Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-27T21:27:45.673Z",
+   "lastSuccessAt": "2026-12-27T21:27:45.673Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 10
   },
   "statistics-tzgg": {
    "name": "统计学院·通知公告",
-   "checkedAt": "2026-12-26T22:42:16.222Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-27T21:27:40.306Z",
+   "lastSuccessAt": "2026-12-27T21:27:40.306Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 56
   },
   "econ-tzgg": {
    "name": "经济学院·通知公告",
-   "checkedAt": "2026-12-26T22:42:16.222Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-27T21:27:40.306Z",
+   "lastSuccessAt": "2026-12-27T21:27:40.306Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 10
   },
   "sem-tzgg": {
    "name": "工商管理学院·通知公告",
-   "checkedAt": "2026-12-26T22:42:16.222Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-27T21:27:40.306Z",
+   "lastSuccessAt": "2026-12-27T21:27:40.306Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 10
   },
   "gs-tzgg": {
    "name": "国际商学院·通知公告",
-   "checkedAt": "2026-12-26T22:42:16.222Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-27T21:27:40.306Z",
+   "lastSuccessAt": "2026-12-27T21:27:40.306Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 10
   },
   "accounting-tzgg": {
    "name": "会计学院·通知公告",
-   "checkedAt": "2026-12-26T22:42:16.222Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-27T21:27:40.306Z",
+   "lastSuccessAt": "2026-12-27T21:27:40.306Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 10
   },
   "journalism-tzgg": {
    "name": "人文与传播学院·通知公告",
-   "checkedAt": "2026-12-26T22:42:16.222Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-27T21:27:40.306Z",
+   "lastSuccessAt": "2026-12-27T21:27:40.306Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 37
   }
  },
- "items": []
+ "items": [
+  {
+   "id": "48b9c0699c96eede",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4137011688",
+   "title": "关于2026-2027-2学期网上选课有关事项的通知",
+   "url": "https://jwc.sdtbu.edu.cn/info/1887/12232.htm",
+   "date": "2026-12-22",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2026-12-25",
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-27T21:27:45.696Z",
+   "unit": "教务"
+  },
+  {
+   "id": "e79cd299b3830627",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4137011688",
+   "title": "关于2026年12月大学英语四六级考试期间的调课通知",
+   "url": "https://jwc.sdtbu.edu.cn/info/1887/12092.htm",
+   "date": "2026-12-07",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-27T21:27:45.696Z",
+   "unit": "教务"
+  },
+  {
+   "id": "4137011688:35a6880c1977d500",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4137011688",
+   "title": "致2026年下半年全国大学英语四六级考试（笔试）考生的一封信",
+   "url": "https://jwc.sdtbu.edu.cn/info/1887/12072.htm",
+   "date": "2026-12-03",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-27T21:27:45.696Z",
+   "unit": "教务"
+  },
+  {
+   "id": "0ed49412fab2d6c1",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4137011688",
+   "title": "关于做好2026-2027-1学期期末考试安排的通知",
+   "url": "https://jwc.sdtbu.edu.cn/info/1887/12012.htm",
+   "date": "2026-12-03",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-27T21:27:45.696Z",
+   "unit": "教务"
+  },
+  {
+   "id": "c91d9718e45453d1",
+   "sourceId": "sem-tzgg",
+   "sourceName": "工商管理学院·通知公告",
+   "school": "4137011688",
+   "title": "工商管理硕士（MBA）学位论文答辩公告",
+   "url": "https://gsgl.sdtbu.edu.cn/info/1003/10244.htm",
+   "date": "2026-12-03",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-27T21:27:40.332Z",
+   "unit": "工商管理学院"
+  },
+  {
+   "id": "4b862eb58fe1a9a3",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4137011688",
+   "title": "关于普通全日制本科在校生电子可信成绩卡及学籍证明在线申请服务试运行的通知",
+   "url": "https://jwc.sdtbu.edu.cn/info/1887/11842.htm",
+   "date": "2026-11-23",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-27T21:27:45.696Z",
+   "unit": "教务"
+  },
+  {
+   "id": "ad3510706fce1bb9",
+   "sourceId": "statistics-tzgg",
+   "sourceName": "统计学院·通知公告",
+   "school": "4137011688",
+   "title": "转载：对外经济贸易大学统计学院同等学力申请硕士学位指南",
+   "url": "https://tj.sdtbu.edu.cn/info/1558/11074.htm",
+   "date": "2026-11-20",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-27T21:27:40.332Z",
+   "unit": "统计学院"
+  },
+  {
+   "id": "0460a1770a5c5ae2",
+   "sourceId": "accounting-tzgg",
+   "sourceName": "会计学院·通知公告",
+   "school": "4137011688",
+   "title": "山东工商学院会计学专业（ACCA实验班）拟录取名单",
+   "url": "https://kj.sdtbu.edu.cn/info/1370/6518.htm",
+   "date": "2026-09-02",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-27T21:27:40.332Z",
+   "unit": "会计学院"
+  },
+  {
+   "id": "5452d68ebd39ca30",
+   "sourceId": "sem-tzgg",
+   "sourceName": "工商管理学院·通知公告",
+   "school": "4137011688",
+   "title": "山东工商学院工商管理学院2026届校级优秀毕业生拟推荐人选公示",
+   "url": "https://gsgl.sdtbu.edu.cn/info/1003/8004.htm",
+   "date": "2026-05-19",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-27T21:27:40.332Z",
+   "unit": "工商管理学院"
+  },
+  {
+   "id": "856e6ae82901b29b",
+   "sourceId": "sem-tzgg",
+   "sourceName": "工商管理学院·通知公告",
+   "school": "4137011688",
+   "title": "2026年大学生创新创业训练计划工商管理学院校级重点项目推荐名单",
+   "url": "https://gsgl.sdtbu.edu.cn/info/1003/7979.htm",
+   "date": "2026-05-07",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-27T21:27:40.332Z",
+   "unit": "工商管理学院"
+  },
+  {
+   "id": "3f66acf13f02b821",
+   "sourceId": "gs-tzgg",
+   "sourceName": "国际商学院·通知公告",
+   "school": "4137011688",
+   "title": "2026年大学生创新创业训练计划国际商学院校级重点项目推荐名单",
+   "url": "https://gs.sdtbu.edu.cn/info/1006/5826.htm",
+   "date": "2026-05-07",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-27T21:27:40.332Z",
+   "unit": "国际商学院"
+  },
+  {
+   "id": "36242c6ee2f560cc",
+   "sourceId": "journalism-tzgg",
+   "sourceName": "人文与传播学院·通知公告",
+   "school": "4137011688",
+   "title": "关于人文与传播学院2026年大学生创新创业训练计划推荐校赛项目名单的公示",
+   "url": "https://rw.sdtbu.edu.cn/info/2236/7707.htm",
+   "date": "2026-05-07",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-27T21:27:40.332Z",
+   "unit": "人文与传播学院"
+  },
+  {
+   "id": "9007fc970c59489a",
+   "sourceId": "sem-tzgg",
+   "sourceName": "工商管理学院·通知公告",
+   "school": "4137011688",
+   "title": "第十六届全国大学生电子商务“创新、创意及创业 ”挑战赛山东工商学院校赛拟获奖名单公示",
+   "url": "https://gsgl.sdtbu.edu.cn/info/1003/7955.htm",
+   "date": "2026-04-29",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-27T21:27:40.332Z",
+   "unit": "工商管理学院"
+  },
+  {
+   "id": "aa6654028d796968",
+   "sourceId": "statistics-tzgg",
+   "sourceName": "统计学院·通知公告",
+   "school": "4137011688",
+   "title": "统计学院2026年硕士研究生入学考试应用统计、统计学专业复试细则",
+   "url": "https://tj.sdtbu.edu.cn/info/1558/9458.htm",
+   "date": "2026-04-01",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-27T21:27:40.332Z",
+   "unit": "统计学院"
+  },
+  {
+   "id": "04eafec588cd8e6f",
+   "sourceId": "gs-tzgg",
+   "sourceName": "国际商学院·通知公告",
+   "school": "4137011688",
+   "title": "关于2025年国际商学院院级课程思政教学改革研究项目立项的公示",
+   "url": "https://gs.sdtbu.edu.cn/info/1006/5694.htm",
+   "date": "2025-12-08",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-27T21:27:40.332Z",
+   "unit": "国际商学院"
+  },
+  {
+   "id": "e5479fb7c260d9d5",
+   "sourceId": "statistics-tzgg",
+   "sourceName": "统计学院·通知公告",
+   "school": "4137011688",
+   "title": "统计学院2025年国家奖学金、省政府奖学金拟推荐人选公示",
+   "url": "https://tj.sdtbu.edu.cn/info/1558/9048.htm",
+   "date": "2025-09-23",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-27T21:27:40.332Z",
+   "unit": "统计学院"
+  },
+  {
+   "id": "cad42beae596ff19",
+   "sourceId": "gs-tzgg",
+   "sourceName": "国际商学院·通知公告",
+   "school": "4137011688",
+   "title": "2024-2025-2学期国际商学院2024级转专业名单公示",
+   "url": "https://gs.sdtbu.edu.cn/info/1006/5366.htm",
+   "date": "2025-06-06",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-27T21:27:40.332Z",
+   "unit": "国际商学院"
+  },
+  {
+   "id": "56ec0d3f372ad1d5",
+   "sourceId": "sem-tzgg",
+   "sourceName": "工商管理学院·通知公告",
+   "school": "4137011688",
+   "title": "工商管理学院2025年硕士学位论文答辩公告",
+   "url": "https://gsgl.sdtbu.edu.cn/info/1003/7182.htm",
+   "date": "2025-05-21",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-27T21:27:40.332Z",
+   "unit": "工商管理学院"
+  },
+  {
+   "id": "bf0f2603b830bd00",
+   "sourceId": "statistics-tzgg",
+   "sourceName": "统计学院·通知公告",
+   "school": "4137011688",
+   "title": "山东工商学院统计学院2025年研究生招生考试二次调剂考试复试通知",
+   "url": "https://tj.sdtbu.edu.cn/info/1558/8600.htm",
+   "date": "2025-04-11",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-27T21:27:40.332Z",
+   "unit": "统计学院"
+  },
+  {
+   "id": "6282dc882b8ece40",
+   "sourceId": "statistics-tzgg",
+   "sourceName": "统计学院·通知公告",
+   "school": "4137011688",
+   "title": "山东工商学院统计学院2025年研究生招生考试调剂考试复试通知",
+   "url": "https://tj.sdtbu.edu.cn/info/1558/8588.htm",
+   "date": "2025-04-08",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-27T21:27:40.332Z",
+   "unit": "统计学院"
+  },
+  {
+   "id": "cc999103fa9f7561",
+   "sourceId": "gs-tzgg",
+   "sourceName": "国际商学院·通知公告",
+   "school": "4137011688",
+   "title": "关于组织学生参加山东省第五届大学生国家安全知识竞赛的通知",
+   "url": "https://gs.sdtbu.edu.cn/info/1006/5245.htm",
+   "date": "2025-02-22",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-27T21:27:40.332Z",
+   "unit": "国际商学院"
+  },
+  {
+   "id": "bc749c4db1c8a3e3",
+   "sourceId": "statistics-tzgg",
+   "sourceName": "统计学院·通知公告",
+   "school": "4137011688",
+   "title": "统计学院2024年国家、省政府奖学金拟推荐人选公示",
+   "url": "https://tj.sdtbu.edu.cn/info/1558/8121.htm",
+   "date": "2024-10-29",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-27T21:27:40.332Z",
+   "unit": "统计学院"
+  },
+  {
+   "id": "d7a867947c399db3",
+   "sourceId": "journalism-tzgg",
+   "sourceName": "人文与传播学院·通知公告",
+   "school": "4137011688",
+   "title": "山东省教育招生考试院",
+   "url": "https://www.sdzk.cn/",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-27T21:27:40.332Z",
+   "unit": "人文与传播学院"
+  }
+ ]
 }

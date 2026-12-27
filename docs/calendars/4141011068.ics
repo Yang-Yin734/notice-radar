@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//notice-radar//Campus DDL Calendar//ZH
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:郑州工程技术学院 · DDL 日历
+X-WR-CALDESC:郑州工程技术学院公开通知截止日期订阅日历（RFC 5545）
+X-WR-TIMEZONE:Asia/Shanghai
+BEGIN:VEVENT
+UID:76c8b9f2d2ea7d44@notice-radar
+DTSTART;VALUE=DATE:20270226
+DTEND;VALUE=DATE:20270227
+SUMMARY:【截止】关于河南省2027年度高等学校教师资格考试相关工作的通知
+DESCRIPTION:来源：教务·通知公告\n原文：https://jwc.zzut.edu.cn/info/1026/5220.htm
+URL:https://jwc.zzut.edu.cn/info/1026/5220.htm
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:明天截止：关于河南省2027年度高等学校教师资格考试相关工作的通知
+END:VALARM
+END:VEVENT
+END:VCALENDAR

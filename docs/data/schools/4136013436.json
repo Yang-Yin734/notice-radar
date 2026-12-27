@@ -3,15 +3,23 @@
  "name": "江西农业大学南昌商学院",
  "province": "江西省",
  "city": "南昌市",
- "generatedAt": "2026-12-27T16:44:00.047Z",
- "total": 0,
- "bySource": [],
+ "generatedAt": "2026-12-27T21:33:45.054Z",
+ "total": 5,
+ "bySource": [
+  {
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "count": 5
+  }
+ ],
  "units": [
   {
    "id": "教务",
    "name": "教务",
-   "sources": [],
-   "count": 0
+   "sources": [
+    "教务·通知公告"
+   ],
+   "count": 5
   }
  ],
  "sourceCatalog": [
@@ -22,6 +30,92 @@
    "unit": "教务"
   }
  ],
- "sourceChecks": {},
- "items": []
+ "sourceChecks": {
+  "jwc-tzgg": {
+   "name": "教务·通知公告",
+   "checkedAt": "2026-12-27T21:25:15.433Z",
+   "lastSuccessAt": "2026-12-27T21:25:15.433Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 12
+  }
+ },
+ "items": [
+  {
+   "id": "7e97a23b329af8bf",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4136013436",
+   "title": "关于拟同意帅宁琪等 76 名学生转专业的公示",
+   "url": "https://jwc.ncbcjxau.edu.cn/news-show-525507831923253248.html",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-27T21:25:15.456Z",
+   "unit": "教务"
+  },
+  {
+   "id": "bb7fd88c1513d0b9",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4136013436",
+   "title": "关于2026年下半年普通话水平测试报名工作的通知",
+   "url": "https://jwc.ncbcjxau.edu.cn/news-show-516414816571432960.html",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-27T21:25:15.456Z",
+   "unit": "教务"
+  },
+  {
+   "id": "3a3c60fe29093ab9",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4136013436",
+   "title": "关于2026年下半年全国大学英语四、六级考试报名工..",
+   "url": "https://jwc.ncbcjxau.edu.cn/news-show-516414815552217088.html",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2027-09-15",
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-27T21:25:15.456Z",
+   "unit": "教务"
+  },
+  {
+   "id": "233ce158255f8ae4",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4136013436",
+   "title": "2026年9月全国计算机等级考试（NCRE）网上报..",
+   "url": "https://jwc.ncbcjxau.edu.cn/news-show-516414815275393024.html",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-27T21:25:15.456Z",
+   "unit": "教务"
+  },
+  {
+   "id": "0d5c4f7f9cd203f1",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4136013436",
+   "title": "2027年3月全国计算机等级考试（NCR..",
+   "url": "https://jwc.ncbcjxau.edu.cn/news-show-526296015703654400.html",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-27T21:25:15.456Z",
+   "unit": "教务"
+  }
+ ]
 }

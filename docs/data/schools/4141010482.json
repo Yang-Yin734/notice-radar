@@ -3,15 +3,23 @@
  "name": "洛阳师范学院",
  "province": "河南省",
  "city": "洛阳市",
- "generatedAt": "2026-12-27T16:44:00.047Z",
- "total": 0,
- "bySource": [],
+ "generatedAt": "2026-12-27T21:33:45.054Z",
+ "total": 3,
+ "bySource": [
+  {
+   "sourceId": "jwc-tzgg",
+   "sourceName": "校级·通知公告",
+   "count": 3
+  }
+ ],
  "units": [
   {
    "id": "校级",
    "name": "校级",
-   "sources": [],
-   "count": 0
+   "sources": [
+    "校级·通知公告"
+   ],
+   "count": 3
   }
  ],
  "sourceCatalog": [
@@ -25,12 +33,59 @@
  "sourceChecks": {
   "jwc-tzgg": {
    "name": "校级·通知公告",
-   "checkedAt": "2026-12-26T22:45:26.120Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-27T21:30:50.975Z",
+   "lastSuccessAt": "2026-12-27T21:30:50.975Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 50
   }
  },
- "items": []
+ "items": [
+  {
+   "id": "6214f7ac545fc6b5",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "校级·通知公告",
+   "school": "4141010482",
+   "title": "关于做好2027年度高等学校教师资格考试有关事项的通知",
+   "url": "https://www.lynu.edu.cn/news.jsp?urltype=news.NewsContentUrl&wbtreeid=1002&wbnewsid=23750",
+   "date": "2026-12-21",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-27T21:30:50.998Z",
+   "unit": "校级"
+  },
+  {
+   "id": "750bb6ac79813ff7",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "校级·通知公告",
+   "school": "4141010482",
+   "title": "关于开展2027年国际中文教育志愿者报名工作的通知",
+   "url": "https://www.lynu.edu.cn/info/1002/21620.htm",
+   "date": "2026-09-29",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2026-09-29",
+   "tier": "digest",
+   "firstSeenAt": "2026-12-27T21:30:50.998Z",
+   "unit": "校级"
+  },
+  {
+   "id": "38b6a233ed7d87cc",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "校级·通知公告",
+   "school": "4141010482",
+   "title": "洛阳师范学院关于推荐参加第十五届“挑战杯”中国大学生创业计划竞赛东北振兴产业升级专项赛作品名单的公示",
+   "url": "https://www.lynu.edu.cn/info/1002/20850.htm",
+   "date": "2026-08-09",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-27T21:30:50.998Z",
+   "unit": "校级"
+  }
+ ]
 }

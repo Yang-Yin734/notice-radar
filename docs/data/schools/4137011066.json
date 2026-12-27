@@ -3,10 +3,37 @@
  "name": "烟台大学",
  "province": "山东省",
  "city": "烟台市",
- "generatedAt": "2026-12-27T16:44:00.047Z",
- "total": 0,
- "bySource": [],
+ "generatedAt": "2026-12-27T21:33:45.054Z",
+ "total": 9,
+ "bySource": [
+  {
+   "sourceId": "literature-tzgg",
+   "sourceName": "文学与新闻传播学院·通知公告",
+   "count": 7
+  },
+  {
+   "sourceId": "life-tzgg",
+   "sourceName": "生命科学学院·通知公告",
+   "count": 2
+  }
+ ],
  "units": [
+  {
+   "id": "文学与新闻传播学院",
+   "name": "文学与新闻传播学院",
+   "sources": [
+    "文学与新闻传播学院·通知公告"
+   ],
+   "count": 7
+  },
+  {
+   "id": "生命科学学院",
+   "name": "生命科学学院",
+   "sources": [
+    "生命科学学院·通知公告"
+   ],
+   "count": 2
+  },
   {
    "id": "法学院",
    "name": "法学院",
@@ -26,12 +53,6 @@
    "count": 0
   },
   {
-   "id": "生命科学学院",
-   "name": "生命科学学院",
-   "sources": [],
-   "count": 0
-  },
-  {
    "id": "数学与信息科学学院",
    "name": "数学与信息科学学院",
    "sources": [],
@@ -40,12 +61,6 @@
   {
    "id": "外国语学院",
    "name": "外国语学院",
-   "sources": [],
-   "count": 0
-  },
-  {
-   "id": "文学与新闻传播学院",
-   "name": "文学与新闻传播学院",
    "sources": [],
    "count": 0
   }
@@ -97,7 +112,7 @@
  "sourceChecks": {
   "jwc-tzgg": {
    "name": "教务·通知公告",
-   "checkedAt": "2026-12-26T22:42:04.791Z",
+   "checkedAt": "2026-12-27T21:27:18.621Z",
    "lastSuccessAt": null,
    "outcome": "network",
    "status": null,
@@ -105,7 +120,7 @@
   },
   "math-tzgg": {
    "name": "数学与信息科学学院·通知公告",
-   "checkedAt": "2026-12-26T22:42:01.987Z",
+   "checkedAt": "2026-12-27T21:27:15.552Z",
    "lastSuccessAt": null,
    "outcome": "network",
    "status": null,
@@ -113,7 +128,7 @@
   },
   "foreign-tzgg": {
    "name": "外国语学院·通知公告",
-   "checkedAt": "2026-12-26T22:42:01.987Z",
+   "checkedAt": "2026-12-27T21:27:15.552Z",
    "lastSuccessAt": null,
    "outcome": "network",
    "status": null,
@@ -121,23 +136,23 @@
   },
   "life-tzgg": {
    "name": "生命科学学院·通知公告",
-   "checkedAt": "2026-12-26T22:42:01.987Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-27T21:27:15.552Z",
+   "lastSuccessAt": "2026-12-27T21:27:15.552Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 10
   },
   "literature-tzgg": {
    "name": "文学与新闻传播学院·通知公告",
-   "checkedAt": "2026-12-26T22:42:01.987Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-27T21:27:15.552Z",
+   "lastSuccessAt": "2026-12-27T21:27:15.552Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 28
   },
   "law-tzgg": {
    "name": "法学院·通知公告",
-   "checkedAt": "2026-12-26T22:42:01.987Z",
+   "checkedAt": "2026-12-27T21:27:15.552Z",
    "lastSuccessAt": null,
    "outcome": "network",
    "status": null,
@@ -145,12 +160,150 @@
   },
   "cs-tzgg": {
    "name": "计算机与控制工程学院·通知公告",
-   "checkedAt": "2026-12-26T22:42:01.987Z",
+   "checkedAt": "2026-12-27T21:27:15.552Z",
    "lastSuccessAt": null,
    "outcome": "network",
    "status": null,
    "items": 0
   }
  },
- "items": []
+ "items": [
+  {
+   "id": "1e4efe4b83c89b8d",
+   "sourceId": "literature-tzgg",
+   "sourceName": "文学与新闻传播学院·通知公告",
+   "school": "4137011066",
+   "title": "关于开展2026-2027学年第一学期本科生转专业工作的通知",
+   "url": "https://renwen.ytu.edu.cn/info/1032/4754.htm",
+   "date": "2026-08-29",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-27T21:27:15.578Z",
+   "unit": "文学与新闻传播学院"
+  },
+  {
+   "id": "bf84c77572605235",
+   "sourceId": "literature-tzgg",
+   "sourceName": "文学与新闻传播学院·通知公告",
+   "school": "4137011066",
+   "title": "关于开展2026-2027学年第一学期本科生选课的通知",
+   "url": "https://renwen.ytu.edu.cn/info/1032/4753.htm",
+   "date": "2026-08-21",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2026-08-30",
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-27T21:27:15.578Z",
+   "unit": "文学与新闻传播学院"
+  },
+  {
+   "id": "372a84324b69dc66",
+   "sourceId": "life-tzgg",
+   "sourceName": "生命科学学院·通知公告",
+   "school": "4137011066",
+   "title": "烟台大学生命科学学院2026年硕士研究生招生考试复试录取工作方案",
+   "url": "https://lsc.ytu.edu.cn/info/1087/3693.htm",
+   "date": "2026-03-23",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-27T21:27:15.578Z",
+   "unit": "生命科学学院"
+  },
+  {
+   "id": "113b29f976f83ba3",
+   "sourceId": "literature-tzgg",
+   "sourceName": "文学与新闻传播学院·通知公告",
+   "school": "4137011066",
+   "title": "国际中文传播教师证书考试报名通知",
+   "url": "https://renwen.ytu.edu.cn/info/1032/4481.htm",
+   "date": "2025-12-18",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2026-01-11",
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-27T21:27:15.578Z",
+   "unit": "文学与新闻传播学院"
+  },
+  {
+   "id": "9047ed49631f7bc4",
+   "sourceId": "life-tzgg",
+   "sourceName": "生命科学学院·通知公告",
+   "school": "4137011066",
+   "title": "烟台大学生命科学学院2025年硕士研究生招生考试复试录取工作方案",
+   "url": "https://lsc.ytu.edu.cn/info/1087/3468.htm",
+   "date": "2025-03-19",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-27T21:27:15.578Z",
+   "unit": "生命科学学院"
+  },
+  {
+   "id": "528b9f11c661f9d1",
+   "sourceId": "literature-tzgg",
+   "sourceName": "文学与新闻传播学院·通知公告",
+   "school": "4137011066",
+   "title": "文学与新闻传播学院2023年度省级先进班集体推荐集体名单公示",
+   "url": "https://renwen.ytu.edu.cn/info/1032/3694.htm",
+   "date": "2024-03-08",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-27T21:27:15.578Z",
+   "unit": "文学与新闻传播学院"
+  },
+  {
+   "id": "c18616936c5ee207",
+   "sourceId": "literature-tzgg",
+   "sourceName": "文学与新闻传播学院·通知公告",
+   "school": "4137011066",
+   "title": "文学与新闻传播学院2023年度省级优秀学生、学生干部推荐名单公示",
+   "url": "https://renwen.ytu.edu.cn/info/1032/3693.htm",
+   "date": "2024-03-08",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-27T21:27:15.578Z",
+   "unit": "文学与新闻传播学院"
+  },
+  {
+   "id": "feaf50f12d7a3d7e",
+   "sourceId": "literature-tzgg",
+   "sourceName": "文学与新闻传播学院·通知公告",
+   "school": "4137011066",
+   "title": "关于做好2024届优秀毕业生评选工作的通知",
+   "url": "https://renwen.ytu.edu.cn/info/1032/3633.htm",
+   "date": "2023-12-12",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-27T21:27:15.578Z",
+   "unit": "文学与新闻传播学院"
+  },
+  {
+   "id": "11230eb513f382dd",
+   "sourceId": "literature-tzgg",
+   "sourceName": "文学与新闻传播学院·通知公告",
+   "school": "4137011066",
+   "title": "文学与新闻传播学院各委员会及工作小组成员名单公示",
+   "url": "https://renwen.ytu.edu.cn/info/1032/3392.htm",
+   "date": "2023-05-19",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-27T21:27:15.578Z",
+   "unit": "文学与新闻传播学院"
+  }
+ ]
 }

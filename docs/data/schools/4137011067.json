@@ -3,33 +3,62 @@
  "name": "潍坊学院",
  "province": "山东省",
  "city": "潍坊市",
- "generatedAt": "2026-12-27T16:44:00.047Z",
- "total": 0,
- "bySource": [],
+ "generatedAt": "2026-12-27T21:33:45.054Z",
+ "total": 24,
+ "bySource": [
+  {
+   "sourceId": "econ-tzgg",
+   "sourceName": "经济管理学院·通知公告",
+   "count": 4
+  },
+  {
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "count": 4
+  },
+  {
+   "sourceId": "cs-tzgg",
+   "sourceName": "计算机与人工智能学院·通知公告",
+   "count": 5
+  },
+  {
+   "sourceId": "foreign-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "count": 11
+  }
+ ],
  "units": [
+  {
+   "id": "外国语学院",
+   "name": "外国语学院",
+   "sources": [
+    "外国语学院·通知公告"
+   ],
+   "count": 11
+  },
   {
    "id": "计算机与人工智能学院",
    "name": "计算机与人工智能学院",
-   "sources": [],
-   "count": 0
+   "sources": [
+    "计算机与人工智能学院·通知公告"
+   ],
+   "count": 5
   },
   {
    "id": "教务",
    "name": "教务",
-   "sources": [],
-   "count": 0
+   "sources": [
+    "教务·通知公告"
+   ],
+   "count": 4
   },
   {
    "id": "经济管理学院",
    "name": "经济管理学院",
-   "sources": [],
-   "count": 0
-  },
-  {
-   "id": "外国语学院",
-   "name": "外国语学院",
-   "sources": [],
-   "count": 0
+   "sources": [
+    "经济管理学院·通知公告"
+   ],
+   "count": 4
   }
  ],
  "sourceCatalog": [
@@ -61,36 +90,397 @@
  "sourceChecks": {
   "jwc-tzgg": {
    "name": "教务·通知公告",
-   "checkedAt": "2026-12-26T22:42:07.817Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-27T21:27:26.659Z",
+   "lastSuccessAt": "2026-12-27T21:27:26.659Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 23
   },
   "foreign-tzgg": {
    "name": "外国语学院·通知公告",
-   "checkedAt": "2026-12-26T22:42:06.649Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-27T21:27:22.860Z",
+   "lastSuccessAt": "2026-12-27T21:27:22.860Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 16
   },
   "econ-tzgg": {
    "name": "经济管理学院·通知公告",
-   "checkedAt": "2026-12-26T22:42:06.649Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-27T21:27:22.860Z",
+   "lastSuccessAt": "2026-12-27T21:27:22.860Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 6
   },
   "cs-tzgg": {
    "name": "计算机与人工智能学院·通知公告",
-   "checkedAt": "2026-12-26T22:42:06.649Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-27T21:27:22.860Z",
+   "lastSuccessAt": "2026-12-27T21:27:22.860Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 10
   }
  },
- "items": []
+ "items": [
+  {
+   "id": "3c7eff118f89347d",
+   "sourceId": "econ-tzgg",
+   "sourceName": "经济管理学院·通知公告",
+   "school": "4137011067",
+   "title": "经济管理学院2026-2027学年国家助学金初评结果公示表",
+   "url": "https://sem.wfu.edu.cn/2026/1106/c1559a275677/page.htm",
+   "date": "2026-11-09",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-27T21:27:22.886Z",
+   "unit": "经济管理学院"
+  },
+  {
+   "id": "78608a075a94b840",
+   "sourceId": "econ-tzgg",
+   "sourceName": "经济管理学院·通知公告",
+   "school": "4137011067",
+   "title": "经济管理学院2026-2027学年家庭经济困难学生认定结果公示表",
+   "url": "https://sem.wfu.edu.cn/2026/1022/c1559a274295/page.htm",
+   "date": "2026-10-22",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-27T21:27:22.886Z",
+   "unit": "经济管理学院"
+  },
+  {
+   "id": "5d1453cc2d450534",
+   "sourceId": "econ-tzgg",
+   "sourceName": "经济管理学院·通知公告",
+   "school": "4137011067",
+   "title": "经济管理学院2025-2026学年省政府奖学金、励志奖学金初评结果公示",
+   "url": "https://sem.wfu.edu.cn/2026/1021/c1559a274177/page.htm",
+   "date": "2026-10-21",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-27T21:27:22.886Z",
+   "unit": "经济管理学院"
+  },
+  {
+   "id": "d15ab9943320e948",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4137011067",
+   "title": "关于做好2026年下半年全国大学英语四六级考试报名工作的通知",
+   "url": "https://jwc.wfu.edu.cn/2026/0910/c7450a272157/page.htm",
+   "date": "2026-09-10",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-27T21:27:26.683Z",
+   "unit": "教务"
+  },
+  {
+   "id": "f0a7cf9a2d86e690",
+   "sourceId": "cs-tzgg",
+   "sourceName": "计算机与人工智能学院·通知公告",
+   "school": "4137011067",
+   "title": "计算机与人工智能学院2025级学生转专业考核成绩公示",
+   "url": "https://cs.wfu.edu.cn/2026/0903/c5419a271342/page.htm",
+   "date": "2026-09-03",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-27T21:27:22.886Z",
+   "unit": "计算机与人工智能学院"
+  },
+  {
+   "id": "38075d5500798c5b",
+   "sourceId": "cs-tzgg",
+   "sourceName": "计算机与人工智能学院·通知公告",
+   "school": "4137011067",
+   "title": "计算机与人工智能学院2025级学生转专业录取办法",
+   "url": "https://cs.wfu.edu.cn/2026/0817/c5419a271166/page.htm",
+   "date": "2026-08-17",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-27T21:27:22.886Z",
+   "unit": "计算机与人工智能学院"
+  },
+  {
+   "id": "fb22d78a189bdb91",
+   "sourceId": "foreign-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "school": "4137011067",
+   "title": "潍坊学院外国语学院2025级转专业资格公示（2025级商务英语专科）",
+   "url": "https://wyxy.wfu.edu.cn/2026/0812/c299a271060/page.htm",
+   "date": "2026-08-12",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-27T21:27:22.886Z",
+   "unit": "外国语学院"
+  },
+  {
+   "id": "3d6e6b66d1f08fe9",
+   "sourceId": "cs-tzgg",
+   "sourceName": "计算机与人工智能学院·通知公告",
+   "school": "4137011067",
+   "title": "计算机与人工智能学院2025级符合转专业报名资格学生名单",
+   "url": "https://cs.wfu.edu.cn/2026/0806/c5419a271001/page.htm",
+   "date": "2026-08-06",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-27T21:27:22.886Z",
+   "unit": "计算机与人工智能学院"
+  },
+  {
+   "id": "306a02f1f38347ef",
+   "sourceId": "econ-tzgg",
+   "sourceName": "经济管理学院·通知公告",
+   "school": "4137011067",
+   "title": "经济管理学院2025级各专业转专业资格公示",
+   "url": "https://sem.wfu.edu.cn/2026/0804/c1559a270963/page.htm",
+   "date": "2026-08-04",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-27T21:27:22.886Z",
+   "unit": "经济管理学院"
+  },
+  {
+   "id": "8938a33421783bb8",
+   "sourceId": "cs-tzgg",
+   "sourceName": "计算机与人工智能学院·通知公告",
+   "school": "4137011067",
+   "title": "潍坊学院计算机与人工智能学院2025级学生转专业工作方案",
+   "url": "https://cs.wfu.edu.cn/2026/0710/c5419a270449/page.htm",
+   "date": "2026-07-10",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-27T21:27:22.886Z",
+   "unit": "计算机与人工智能学院"
+  },
+  {
+   "id": "79731ef33e97b309",
+   "sourceId": "foreign-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "school": "4137011067",
+   "title": "外国语学院2025级学生转专业工作方案",
+   "url": "https://wyxy.wfu.edu.cn/2026/0721/c299a270669/page.htm",
+   "date": "2026-07-06",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-27T21:27:22.886Z",
+   "unit": "外国语学院"
+  },
+  {
+   "id": "25a054d31c2e7d4e",
+   "sourceId": "foreign-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "school": "4137011067",
+   "title": "外国语学院2026届校级优秀毕业生评选结果公示",
+   "url": "https://wyxy.wfu.edu.cn/2026/0519/c299a266434/page.htm",
+   "date": "2026-05-14",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-27T21:27:22.886Z",
+   "unit": "外国语学院"
+  },
+  {
+   "id": "a3270ad76784bbfc",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4137011067",
+   "title": "关于组织2026年上半年普通话水平测试报名工作的通知",
+   "url": "https://jwc.wfu.edu.cn/2026/0417/c7450a263544/page.htm",
+   "date": "2026-04-17",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-27T21:27:26.683Z",
+   "unit": "教务"
+  },
+  {
+   "id": "bb41ca9dce538c36",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4137011067",
+   "title": "关于2025-2026学年第二学期学生选课学分核对确认的通知",
+   "url": "https://jwc.wfu.edu.cn/2026/0417/c7450a263546/page.htm",
+   "date": "2026-04-17",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-27T21:27:26.683Z",
+   "unit": "教务"
+  },
+  {
+   "id": "9d388737eb189f84",
+   "sourceId": "foreign-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "school": "4137011067",
+   "title": "外国语学院2024-2025学年国家奖学金公示",
+   "url": "https://wyxy.wfu.edu.cn/2025/0925/c299a249289/page.htm",
+   "date": "2025-09-24",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-27T21:27:22.886Z",
+   "unit": "外国语学院"
+  },
+  {
+   "id": "6603d0dff15b459a",
+   "sourceId": "cs-tzgg",
+   "sourceName": "计算机与人工智能学院·通知公告",
+   "school": "4137011067",
+   "title": "计算机工程学院2024级学生转专业录取办法",
+   "url": "https://cs.wfu.edu.cn/2025/0826/c5419a246495/page.htm",
+   "date": "2025-08-26",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-27T21:27:22.886Z",
+   "unit": "计算机与人工智能学院"
+  },
+  {
+   "id": "f119cfcf3e4ac3ee",
+   "sourceId": "foreign-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "school": "4137011067",
+   "title": "外国语学院学生转专业工作方案",
+   "url": "https://wyxy.wfu.edu.cn/2025/0711/c299a245873/page.htm",
+   "date": "2025-07-09",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-27T21:27:22.886Z",
+   "unit": "外国语学院"
+  },
+  {
+   "id": "7a8b3be4b99d6e9d",
+   "sourceId": "foreign-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "school": "4137011067",
+   "title": "关于2025年英语专四、专八考试报名的通知",
+   "url": "https://wyxy.wfu.edu.cn/2024/1120/c299a232525/page.htm",
+   "date": "2024-11-20",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-27T21:27:22.886Z",
+   "unit": "外国语学院"
+  },
+  {
+   "id": "36574e4ab4729c50",
+   "sourceId": "foreign-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "school": "4137011067",
+   "title": "外国语学院学生转专业工作方案",
+   "url": "https://wyxy.wfu.edu.cn/2024/1025/c299a230471/page.htm",
+   "date": "2024-10-25",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-27T21:27:22.886Z",
+   "unit": "外国语学院"
+  },
+  {
+   "id": "22f445950abf44b9",
+   "sourceId": "foreign-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "school": "4137011067",
+   "title": "外国语学院学生转专业工作方案",
+   "url": "https://wyxy.wfu.edu.cn/2024/0603/c299a222733/page.htm",
+   "date": "2024-05-31",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-27T21:27:22.886Z",
+   "unit": "外国语学院"
+  },
+  {
+   "id": "7470f57761d5c8d8",
+   "sourceId": "foreign-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "school": "4137011067",
+   "title": "2024年度英语专业八级考试通知",
+   "url": "https://wyxy.wfu.edu.cn/2024/0412/c299a218239/page.htm",
+   "date": "2024-04-11",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-27T21:27:22.886Z",
+   "unit": "外国语学院"
+  },
+  {
+   "id": "a02e310692485e15",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4137011067",
+   "title": "申请补办毕业证明书准备材料",
+   "url": "https://jwc.wfu.edu.cn/2024/0320/c9581a216900/page.htm",
+   "date": "2024-03-20",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-27T21:27:26.683Z",
+   "unit": "教务"
+  },
+  {
+   "id": "64bc4595c339e471",
+   "sourceId": "foreign-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "school": "4137011067",
+   "title": "潍坊学院第十四届“挑战杯”大学生创业计划竞赛外国语学院推荐项目",
+   "url": "https://wyxy.wfu.edu.cn/2024/0312/c299a216451/page.htm",
+   "date": "2024-03-12",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-27T21:27:22.886Z",
+   "unit": "外国语学院"
+  },
+  {
+   "id": "dd8677bc5bfaeea5",
+   "sourceId": "foreign-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "school": "4137011067",
+   "title": "外国语学院学生转专业工作方案",
+   "url": "https://wyxy.wfu.edu.cn/2023/1127/c299a213000/page.htm",
+   "date": "2023-11-20",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-27T21:27:22.886Z",
+   "unit": "外国语学院"
+  }
+ ]
 }

@@ -1,0 +1,35 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//notice-radar//Campus DDL Calendar//ZH
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:东华理工大学 · DDL 日历
+X-WR-CALDESC:东华理工大学公开通知截止日期订阅日历（RFC 5545）
+X-WR-TIMEZONE:Asia/Shanghai
+BEGIN:VEVENT
+UID:ea50817dcd597ecf@notice-radar
+DTSTART;VALUE=DATE:20270603
+DTEND;VALUE=DATE:20270604
+SUMMARY:【截止】东华理工大学水资源与环境工程学院2026年工程博士“申请-考核”制专项班资格审查合格名单公示
+DESCRIPTION:来源：水资源与环境工程学院·通知公告\n原文：https://shxy.ecut.edu.cn/24/f7/c8712a140535/page.htm
+URL:https://shxy.ecut.edu.cn/24/f7/c8712a140535/page.htm
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:明天截止：东华理工大学水资源与环境工程学院2026年工程博士“申请-考核”制专项班资格审查合格名单公示
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:463ae607556de89b@notice-radar
+DTSTART;VALUE=DATE:20271023
+DTEND;VALUE=DATE:20271024
+SUMMARY:【截止】关于2026-2027学年国家助学金评审推荐人员的公示
+DESCRIPTION:来源：土木与建筑工程学院·通知公告\n原文：https://jzgc.ecut.edu.cn/38/b5/c7166a145589/page.htm
+URL:https://jzgc.ecut.edu.cn/38/b5/c7166a145589/page.htm
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:明天截止：关于2026-2027学年国家助学金评审推荐人员的公示
+END:VALARM
+END:VEVENT
+END:VCALENDAR

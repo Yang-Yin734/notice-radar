@@ -3,39 +3,75 @@
  "name": "山东农业工程学院",
  "province": "山东省",
  "city": "济南市",
- "generatedAt": "2026-12-27T16:44:00.047Z",
- "total": 0,
- "bySource": [],
+ "generatedAt": "2026-12-27T21:33:45.054Z",
+ "total": 14,
+ "bySource": [
+  {
+   "sourceId": "env-tzgg",
+   "sourceName": "资源与环境工程学院·通知公告",
+   "count": 4
+  },
+  {
+   "sourceId": "sem-tzgg",
+   "sourceName": "经济管理学院·通知公告",
+   "count": 3
+  },
+  {
+   "sourceId": "me-tzgg",
+   "sourceName": "机械电子工程学院·通知公告",
+   "count": 2
+  },
+  {
+   "sourceId": "literature-tzgg",
+   "sourceName": "人文学院·通知公告",
+   "count": 4
+  },
+  {
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "count": 1
+  }
+ ],
  "units": [
-  {
-   "id": "机械电子工程学院",
-   "name": "机械电子工程学院",
-   "sources": [],
-   "count": 0
-  },
-  {
-   "id": "教务",
-   "name": "教务",
-   "sources": [],
-   "count": 0
-  },
-  {
-   "id": "经济管理学院",
-   "name": "经济管理学院",
-   "sources": [],
-   "count": 0
-  },
   {
    "id": "人文学院",
    "name": "人文学院",
-   "sources": [],
-   "count": 0
+   "sources": [
+    "人文学院·通知公告"
+   ],
+   "count": 4
   },
   {
    "id": "资源与环境工程学院",
    "name": "资源与环境工程学院",
-   "sources": [],
-   "count": 0
+   "sources": [
+    "资源与环境工程学院·通知公告"
+   ],
+   "count": 4
+  },
+  {
+   "id": "经济管理学院",
+   "name": "经济管理学院",
+   "sources": [
+    "经济管理学院·通知公告"
+   ],
+   "count": 3
+  },
+  {
+   "id": "机械电子工程学院",
+   "name": "机械电子工程学院",
+   "sources": [
+    "机械电子工程学院·通知公告"
+   ],
+   "count": 2
+  },
+  {
+   "id": "教务",
+   "name": "教务",
+   "sources": [
+    "教务·通知公告"
+   ],
+   "count": 1
   }
  ],
  "sourceCatalog": [
@@ -73,44 +109,255 @@
  "sourceChecks": {
   "jwc-tzgg": {
    "name": "教务·通知公告",
-   "checkedAt": "2026-12-26T22:43:40.551Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-27T21:29:18.542Z",
+   "lastSuccessAt": "2026-12-27T21:29:18.542Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 15
   },
   "me-tzgg": {
    "name": "机械电子工程学院·通知公告",
-   "checkedAt": "2026-12-26T22:43:39.925Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-27T21:29:17.406Z",
+   "lastSuccessAt": "2026-12-27T21:29:17.406Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 15
   },
   "sem-tzgg": {
    "name": "经济管理学院·通知公告",
-   "checkedAt": "2026-12-26T22:43:39.925Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-27T21:29:17.406Z",
+   "lastSuccessAt": "2026-12-27T21:29:17.406Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 15
   },
   "literature-tzgg": {
    "name": "人文学院·通知公告",
-   "checkedAt": "2026-12-26T22:43:39.925Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-27T21:29:17.406Z",
+   "lastSuccessAt": "2026-12-27T21:29:17.406Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 15
   },
   "env-tzgg": {
    "name": "资源与环境工程学院·通知公告",
-   "checkedAt": "2026-12-26T22:43:39.925Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-27T21:29:17.406Z",
+   "lastSuccessAt": "2026-12-27T21:29:17.406Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 15
   }
  },
- "items": []
+ "items": [
+  {
+   "id": "08bd3ecca5e1ad31",
+   "sourceId": "env-tzgg",
+   "sourceName": "资源与环境工程学院·通知公告",
+   "school": "4137014439",
+   "title": "申报环境保护工程专业技术职务资格公示",
+   "url": "https://www.sdaeu.edu.cn/hjxy/info/1060/3411.htm",
+   "date": "2026-10-08",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-27T21:29:17.429Z",
+   "unit": "资源与环境工程学院"
+  },
+  {
+   "id": "5e3524b315244324",
+   "sourceId": "env-tzgg",
+   "sourceName": "资源与环境工程学院·通知公告",
+   "school": "4137014439",
+   "title": "资源与环境工程学院专业转出公示",
+   "url": "https://www.sdaeu.edu.cn/hjxy/info/1060/3232.htm",
+   "date": "2026-08-11",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-27T21:29:17.429Z",
+   "unit": "资源与环境工程学院"
+  },
+  {
+   "id": "a95d5b828dee57e3",
+   "sourceId": "sem-tzgg",
+   "sourceName": "经济管理学院·通知公告",
+   "school": "4137014439",
+   "title": "经济管理学院2025级本科生转专业工作方案",
+   "url": "https://www.sdaeu.edu.cn/jgxy/info/1060/8486.htm",
+   "date": "2026-07-17",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-27T21:29:17.429Z",
+   "unit": "经济管理学院"
+  },
+  {
+   "id": "cd3c218fdca8774d",
+   "sourceId": "me-tzgg",
+   "sourceName": "机械电子工程学院·通知公告",
+   "school": "4137014439",
+   "title": "机械电子工程学院2026年度本科学生转专业工作通知",
+   "url": "https://www.sdaeu.edu.cn/jdxy/info/1060/6526.htm",
+   "date": "2026-07-15",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-27T21:29:17.429Z",
+   "unit": "机械电子工程学院"
+  },
+  {
+   "id": "6285f0e2921383d8",
+   "sourceId": "env-tzgg",
+   "sourceName": "资源与环境工程学院·通知公告",
+   "school": "4137014439",
+   "title": "资源与环境工程学院2026年本科学生转专业工作方案",
+   "url": "https://www.sdaeu.edu.cn/hjxy/info/1060/3230.htm",
+   "date": "2026-07-14",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-27T21:29:17.429Z",
+   "unit": "资源与环境工程学院"
+  },
+  {
+   "id": "5d9198d73359147c",
+   "sourceId": "literature-tzgg",
+   "sourceName": "人文学院·通知公告",
+   "school": "4137014439",
+   "title": "人文学院本科转专业实施方案",
+   "url": "https://www.sdaeu.edu.cn/rwxy/info/1060/4384.htm",
+   "date": "2026-07-06",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-27T21:29:17.429Z",
+   "unit": "人文学院"
+  },
+  {
+   "id": "d55afc464f6f61b8",
+   "sourceId": "literature-tzgg",
+   "sourceName": "人文学院·通知公告",
+   "school": "4137014439",
+   "title": "人文学院专科转专业实施方案",
+   "url": "https://www.sdaeu.edu.cn/rwxy/info/1060/4174.htm",
+   "date": "2026-01-25",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-27T21:29:17.429Z",
+   "unit": "人文学院"
+  },
+  {
+   "id": "bb09959ede86095d",
+   "sourceId": "sem-tzgg",
+   "sourceName": "经济管理学院·通知公告",
+   "school": "4137014439",
+   "title": "经济管理学院2025级专科生转专业工作方案",
+   "url": "https://www.sdaeu.edu.cn/jgxy/info/1060/8073.htm",
+   "date": "2026-01-23",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-27T21:29:17.429Z",
+   "unit": "经济管理学院"
+  },
+  {
+   "id": "fbc4e305fdd76fe6",
+   "sourceId": "literature-tzgg",
+   "sourceName": "人文学院·通知公告",
+   "school": "4137014439",
+   "title": "关于山东农业工程学院人文学院校长奖学金公示情况",
+   "url": "https://www.sdaeu.edu.cn/rwxy/info/1060/4079.htm",
+   "date": "2025-10-13",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-27T21:29:17.429Z",
+   "unit": "人文学院"
+  },
+  {
+   "id": "2defbaeda559a64a",
+   "sourceId": "me-tzgg",
+   "sourceName": "机械电子工程学院·通知公告",
+   "school": "4137014439",
+   "title": "机械电子工程学院2025年度本科学生转专业工作通知",
+   "url": "https://www.sdaeu.edu.cn/jdxy/info/1060/5957.htm",
+   "date": "2025-08-26",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-27T21:29:17.429Z",
+   "unit": "机械电子工程学院"
+  },
+  {
+   "id": "39411376529f984e",
+   "sourceId": "env-tzgg",
+   "sourceName": "资源与环境工程学院·通知公告",
+   "school": "4137014439",
+   "title": "关于《日光温室番茄水肥一体化生产技术规程》 等3项地方标准报批稿公开征求意见的公示",
+   "url": "https://www.sdaeu.edu.cn/hjxy/info/1060/2993.htm",
+   "date": "2025-08-19",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-27T21:29:17.429Z",
+   "unit": "资源与环境工程学院"
+  },
+  {
+   "id": "d0262ec840eac4af",
+   "sourceId": "literature-tzgg",
+   "sourceName": "人文学院·通知公告",
+   "school": "4137014439",
+   "title": "人文学院本科转专业实施方案",
+   "url": "https://www.sdaeu.edu.cn/rwxy/info/1060/4060.htm",
+   "date": "2025-07-26",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-27T21:29:17.429Z",
+   "unit": "人文学院"
+  },
+  {
+   "id": "2dc8b8784c7e0dd6",
+   "sourceId": "sem-tzgg",
+   "sourceName": "经济管理学院·通知公告",
+   "school": "4137014439",
+   "title": "经济管理学院2024级本科生转专业工作方案",
+   "url": "https://www.sdaeu.edu.cn/jgxy/info/1060/7488.htm",
+   "date": "2025-07-15",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-27T21:29:17.429Z",
+   "unit": "经济管理学院"
+  },
+  {
+   "id": "2b81651ddfac311d",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4137014439",
+   "title": "“职引未来·就选山东”山东农业工程学院2026届毕业生就业暨2027届毕业生实习春季双选会邀请函",
+   "url": "https://www.sdaeu.edu.cn/info/1027/31521.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-27T21:29:18.565Z",
+   "unit": "教务"
+  }
+ ]
 }

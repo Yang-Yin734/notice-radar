@@ -3,43 +3,79 @@
  "name": "山东中医药大学",
  "province": "山东省",
  "city": "济南市",
- "generatedAt": "2026-12-27T16:44:00.047Z",
- "total": 0,
- "bySource": [],
+ "generatedAt": "2026-12-27T21:33:45.054Z",
+ "total": 31,
+ "bySource": [
+  {
+   "sourceId": "sports-tzgg",
+   "sourceName": "体育教学部·通知公告",
+   "count": 1
+  },
+  {
+   "sourceId": "nursing-tzgg",
+   "sourceName": "护理学院·通知公告",
+   "count": 14
+  },
+  {
+   "sourceId": "acupuncture-tzgg",
+   "sourceName": "针灸推拿学院·通知公告",
+   "count": 9
+  },
+  {
+   "sourceId": "jkxy-tzgg",
+   "sourceName": "健康学院·通知公告",
+   "count": 4
+  },
+  {
+   "sourceId": "foreign-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "count": 3
+  }
+ ],
  "units": [
   {
    "id": "护理学院",
    "name": "护理学院",
-   "sources": [],
-   "count": 0
-  },
-  {
-   "id": "健康学院",
-   "name": "健康学院",
-   "sources": [],
-   "count": 0
-  },
-  {
-   "id": "教务",
-   "name": "教务",
-   "sources": [],
-   "count": 0
-  },
-  {
-   "id": "体育教学部",
-   "name": "体育教学部",
-   "sources": [],
-   "count": 0
-  },
-  {
-   "id": "外国语学院",
-   "name": "外国语学院",
-   "sources": [],
-   "count": 0
+   "sources": [
+    "护理学院·通知公告"
+   ],
+   "count": 14
   },
   {
    "id": "针灸推拿学院",
    "name": "针灸推拿学院",
+   "sources": [
+    "针灸推拿学院·通知公告"
+   ],
+   "count": 9
+  },
+  {
+   "id": "健康学院",
+   "name": "健康学院",
+   "sources": [
+    "健康学院·通知公告"
+   ],
+   "count": 4
+  },
+  {
+   "id": "外国语学院",
+   "name": "外国语学院",
+   "sources": [
+    "外国语学院·通知公告"
+   ],
+   "count": 3
+  },
+  {
+   "id": "体育教学部",
+   "name": "体育教学部",
+   "sources": [
+    "体育教学部·通知公告"
+   ],
+   "count": 1
+  },
+  {
+   "id": "教务",
+   "name": "教务",
    "sources": [],
    "count": 0
   }
@@ -85,52 +121,519 @@
  "sourceChecks": {
   "jwc-tzgg": {
    "name": "教务·通知公告",
-   "checkedAt": "2026-12-26T06:21:57.337Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-27T21:26:01.181Z",
+   "lastSuccessAt": "2026-12-27T21:26:01.181Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 15
   },
   "sports-tzgg": {
    "name": "体育教学部·通知公告",
-   "checkedAt": "2026-12-26T06:21:55.129Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-27T21:25:57.866Z",
+   "lastSuccessAt": "2026-12-27T21:25:57.866Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 20
   },
   "acupuncture-tzgg": {
    "name": "针灸推拿学院·通知公告",
-   "checkedAt": "2026-12-26T06:21:55.129Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-27T21:25:57.866Z",
+   "lastSuccessAt": "2026-12-27T21:25:57.866Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 26
   },
   "nursing-tzgg": {
    "name": "护理学院·通知公告",
-   "checkedAt": "2026-12-26T06:21:55.129Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-27T21:25:57.866Z",
+   "lastSuccessAt": "2026-12-27T21:25:57.866Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 25
   },
   "jkxy-tzgg": {
    "name": "健康学院·通知公告",
-   "checkedAt": "2026-12-26T06:21:55.129Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-27T21:25:57.866Z",
+   "lastSuccessAt": "2026-12-27T21:25:57.866Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 8
   },
   "foreign-tzgg": {
    "name": "外国语学院·通知公告",
-   "checkedAt": "2026-12-26T06:21:55.129Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-27T21:25:57.866Z",
+   "lastSuccessAt": "2026-12-27T21:25:57.866Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 8
   }
  },
- "items": []
+ "items": [
+  {
+   "id": "6ce5f4500083423c",
+   "sourceId": "sports-tzgg",
+   "sourceName": "体育教学部·通知公告",
+   "school": "4137010441",
+   "title": "关于长清校区2025级学生体育课素质考试期间西田径场封闭的通知",
+   "url": "https://tiyu.sdutcm.edu.cn/info/1130/1815.htm",
+   "date": "2026-10-27",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-27T21:25:57.893Z",
+   "unit": "体育教学部"
+  },
+  {
+   "id": "e6801d98b2b9f0eb",
+   "sourceId": "nursing-tzgg",
+   "sourceName": "护理学院·通知公告",
+   "school": "4137010441",
+   "title": "护理学院2027年拟推荐优秀应届本科毕业生免试攻读硕士学位研究生名单",
+   "url": "https://hulix.sdutcm.edu.cn/info/1031/3766.htm",
+   "date": "2026-09-06",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-27T21:25:57.893Z",
+   "unit": "护理学院"
+  },
+  {
+   "id": "59dac215747c3b76",
+   "sourceId": "acupuncture-tzgg",
+   "sourceName": "针灸推拿学院·通知公告",
+   "school": "4137010441",
+   "title": "关于针灸推拿学院2022级（本科）学生历年综合测评成绩的公示",
+   "url": "https://zjtn.sdutcm.edu.cn/info/1175/3113.htm",
+   "date": "2026-09-04",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-27T21:25:57.893Z",
+   "unit": "针灸推拿学院"
+  },
+  {
+   "id": "2f8512bcf2bf2196",
+   "sourceId": "acupuncture-tzgg",
+   "sourceName": "针灸推拿学院·通知公告",
+   "school": "4137010441",
+   "title": "针灸推拿学院2026年拟推荐优秀应届毕业生免试攻读硕士学位研究生名单",
+   "url": "https://zjtn.sdutcm.edu.cn/info/1175/3112.htm",
+   "date": "2026-09-04",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-27T21:25:57.893Z",
+   "unit": "针灸推拿学院"
+  },
+  {
+   "id": "c23e01dea48a6456",
+   "sourceId": "nursing-tzgg",
+   "sourceName": "护理学院·通知公告",
+   "school": "4137010441",
+   "title": "关于山东中医药大学护理学院2027年优秀应届本科毕业生免试攻读研究生推荐工作实施细则的公示",
+   "url": "https://hulix.sdutcm.edu.cn/info/1031/3764.htm",
+   "date": "2026-09-03",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-27T21:25:57.893Z",
+   "unit": "护理学院"
+  },
+  {
+   "id": "1deaa417af5a2966",
+   "sourceId": "nursing-tzgg",
+   "sourceName": "护理学院·通知公告",
+   "school": "4137010441",
+   "title": "山东中医药大学护理学院关于调整推免生遴选工作领导小组的通知",
+   "url": "https://hulix.sdutcm.edu.cn/info/1031/3763.htm",
+   "date": "2026-09-03",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-27T21:25:57.893Z",
+   "unit": "护理学院"
+  },
+  {
+   "id": "a3c86a623faa7dd3",
+   "sourceId": "nursing-tzgg",
+   "sourceName": "护理学院·通知公告",
+   "school": "4137010441",
+   "title": "关于护理学院2023级护理学专业学生历年综合测评成绩及外语水平考核成绩的公示",
+   "url": "https://hulix.sdutcm.edu.cn/info/1031/3765.htm",
+   "date": "2026-09-03",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-27T21:25:57.893Z",
+   "unit": "护理学院"
+  },
+  {
+   "id": "1511ab8be5cc7889",
+   "sourceId": "nursing-tzgg",
+   "sourceName": "护理学院·通知公告",
+   "school": "4137010441",
+   "title": "2025级普通全日制本科生转出名单公示",
+   "url": "https://hulix.sdutcm.edu.cn/info/1031/3684.htm",
+   "date": "2026-04-27",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-27T21:25:57.893Z",
+   "unit": "护理学院"
+  },
+  {
+   "id": "8ab7686e46fc62ee",
+   "sourceId": "acupuncture-tzgg",
+   "sourceName": "针灸推拿学院·通知公告",
+   "school": "4137010441",
+   "title": "针灸推拿学院2025年引才计划（师资博士后）博士后1岗位拟聘用人员公示名单",
+   "url": "https://zjtn.sdutcm.edu.cn/info/1175/2923.htm",
+   "date": "2025-12-25",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-27T21:25:57.893Z",
+   "unit": "针灸推拿学院"
+  },
+  {
+   "id": "895e7330bc1e09c2",
+   "sourceId": "acupuncture-tzgg",
+   "sourceName": "针灸推拿学院·通知公告",
+   "school": "4137010441",
+   "title": "针灸推拿学院2025年引才计划（师资博士后）进入考察、体检范围人员名单",
+   "url": "https://zjtn.sdutcm.edu.cn/info/1175/2918.htm",
+   "date": "2025-11-20",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-27T21:25:57.893Z",
+   "unit": "针灸推拿学院"
+  },
+  {
+   "id": "00a3231384c7d236",
+   "sourceId": "nursing-tzgg",
+   "sourceName": "护理学院·通知公告",
+   "school": "4137010441",
+   "title": "护理学院2026年拟推荐优秀应届本科毕业生免试攻读硕士学位研究生名单",
+   "url": "https://hulix.sdutcm.edu.cn/info/1031/3532.htm",
+   "date": "2025-09-06",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-27T21:25:57.893Z",
+   "unit": "护理学院"
+  },
+  {
+   "id": "2fae3bb2680f739e",
+   "sourceId": "nursing-tzgg",
+   "sourceName": "护理学院·通知公告",
+   "school": "4137010441",
+   "title": "山东中医药大学护理学院关于调整推免生遴选工作领导小组的通知",
+   "url": "https://hulix.sdutcm.edu.cn/info/1031/3530.htm",
+   "date": "2025-09-04",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-27T21:25:57.893Z",
+   "unit": "护理学院"
+  },
+  {
+   "id": "31f134e061878a8f",
+   "sourceId": "nursing-tzgg",
+   "sourceName": "护理学院·通知公告",
+   "school": "4137010441",
+   "title": "关于山东中医药大学护理学院2026年优秀应届本科毕业生免试攻读研究生推荐工作实施细则的公示",
+   "url": "https://hulix.sdutcm.edu.cn/info/1031/3529.htm",
+   "date": "2025-09-04",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-27T21:25:57.893Z",
+   "unit": "护理学院"
+  },
+  {
+   "id": "d8f8635f582b4bd5",
+   "sourceId": "nursing-tzgg",
+   "sourceName": "护理学院·通知公告",
+   "school": "4137010441",
+   "title": "关于护理学院2022级护理学专业学生外语四六级成绩的公示",
+   "url": "https://hulix.sdutcm.edu.cn/info/1031/3528.htm",
+   "date": "2025-09-04",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-27T21:25:57.893Z",
+   "unit": "护理学院"
+  },
+  {
+   "id": "3b839137f2632a1a",
+   "sourceId": "nursing-tzgg",
+   "sourceName": "护理学院·通知公告",
+   "school": "4137010441",
+   "title": "关于护理学院2022级护理学专业学生历年综合测评成绩的公示",
+   "url": "https://hulix.sdutcm.edu.cn/info/1031/3527.htm",
+   "date": "2025-09-02",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-27T21:25:57.893Z",
+   "unit": "护理学院"
+  },
+  {
+   "id": "f13e1d87cc207831",
+   "sourceId": "nursing-tzgg",
+   "sourceName": "护理学院·通知公告",
+   "school": "4137010441",
+   "title": "2024级普通全日制本科生转出名单公示",
+   "url": "https://hulix.sdutcm.edu.cn/info/1031/3418.htm",
+   "date": "2025-05-16",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-27T21:25:57.893Z",
+   "unit": "护理学院"
+  },
+  {
+   "id": "c9232c2351acc586",
+   "sourceId": "acupuncture-tzgg",
+   "sourceName": "针灸推拿学院·通知公告",
+   "school": "4137010441",
+   "title": "针灸推拿学院2023-2024学年本科生国家奖学金名单公示",
+   "url": "https://zjtn.sdutcm.edu.cn/info/1175/2720.htm",
+   "date": "2024-09-23",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-27T21:25:57.893Z",
+   "unit": "针灸推拿学院"
+  },
+  {
+   "id": "60929009b521e8b4",
+   "sourceId": "acupuncture-tzgg",
+   "sourceName": "针灸推拿学院·通知公告",
+   "school": "4137010441",
+   "title": "针灸推拿学院2024年拟推荐优秀应届毕业生免试攻读硕士学位研究生名单",
+   "url": "https://zjtn.sdutcm.edu.cn/info/1175/2716.htm",
+   "date": "2024-09-11",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-27T21:25:57.893Z",
+   "unit": "针灸推拿学院"
+  },
+  {
+   "id": "3fa5d47fff93ccb8",
+   "sourceId": "nursing-tzgg",
+   "sourceName": "护理学院·通知公告",
+   "school": "4137010441",
+   "title": "护理学院2025年拟推荐优秀应届本科毕业生免试攻读硕士学位研究生名单",
+   "url": "https://hulix.sdutcm.edu.cn/info/1031/3147.htm",
+   "date": "2024-09-11",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-27T21:25:57.893Z",
+   "unit": "护理学院"
+  },
+  {
+   "id": "9c8f7d0ff5fb8635",
+   "sourceId": "acupuncture-tzgg",
+   "sourceName": "针灸推拿学院·通知公告",
+   "school": "4137010441",
+   "title": "关于针灸推拿学院2020级（本科）学生历年综合测评成绩的公示",
+   "url": "https://zjtn.sdutcm.edu.cn/info/1175/2714.htm",
+   "date": "2024-09-09",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-27T21:25:57.893Z",
+   "unit": "针灸推拿学院"
+  },
+  {
+   "id": "8ae7f032735765fe",
+   "sourceId": "nursing-tzgg",
+   "sourceName": "护理学院·通知公告",
+   "school": "4137010441",
+   "title": "护理学院2021级护理学本科专业三年综合测评总成绩汇总表公示",
+   "url": "https://hulix.sdutcm.edu.cn/info/1031/3146.htm",
+   "date": "2024-09-09",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-27T21:25:57.893Z",
+   "unit": "护理学院"
+  },
+  {
+   "id": "189da2380d6a4e91",
+   "sourceId": "nursing-tzgg",
+   "sourceName": "护理学院·通知公告",
+   "school": "4137010441",
+   "title": "山东中医药大学护理学院推免遴选工作实施细则",
+   "url": "https://hulix.sdutcm.edu.cn/info/1031/3145.htm",
+   "date": "2024-09-06",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-27T21:25:57.893Z",
+   "unit": "护理学院"
+  },
+  {
+   "id": "89f20567781d73aa",
+   "sourceId": "acupuncture-tzgg",
+   "sourceName": "针灸推拿学院·通知公告",
+   "school": "4137010441",
+   "title": "针灸推拿学院博士生导师年度审核结果公示",
+   "url": "https://zjtn.sdutcm.edu.cn/info/1175/1534.htm",
+   "date": "2020-10-18",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2020-10-20",
+   "tier": "digest",
+   "firstSeenAt": "2026-12-27T21:25:57.893Z",
+   "unit": "针灸推拿学院"
+  },
+  {
+   "id": "fb71a790c335972a",
+   "sourceId": "acupuncture-tzgg",
+   "sourceName": "针灸推拿学院·通知公告",
+   "school": "4137010441",
+   "title": "2020-07-142020年山东省高校毕业生“三支一扶”计划招募公告",
+   "url": "https://zjtn.sdutcm.edu.cn/info/1175/1381.htm",
+   "date": "2020-07-14",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-27T21:25:57.893Z",
+   "unit": "针灸推拿学院"
+  },
+  {
+   "id": "80b26b28dfe93c44",
+   "sourceId": "jkxy-tzgg",
+   "sourceName": "健康学院·通知公告",
+   "school": "4137010441",
+   "title": "健康学院2027年优秀应届本科毕业生免试攻读研究生初选名单公示",
+   "url": "https://jkxy.sdutcm.edu.cn/info/1258/2223.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-27T21:25:57.893Z",
+   "unit": "健康学院"
+  },
+  {
+   "id": "b2d96ac6ca515420",
+   "sourceId": "jkxy-tzgg",
+   "sourceName": "健康学院·通知公告",
+   "school": "4137010441",
+   "title": "健康学院关于2022级（本科）和2023级（本科）相关班级学生历年综合测评成绩的公示",
+   "url": "https://jkxy.sdutcm.edu.cn/info/1258/2222.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-27T21:25:57.893Z",
+   "unit": "健康学院"
+  },
+  {
+   "id": "129ae0cc8e4ba174",
+   "sourceId": "jkxy-tzgg",
+   "sourceName": "健康学院·通知公告",
+   "school": "4137010441",
+   "title": "健康学院关于调整推免生遴选工作领导小组的通知",
+   "url": "https://jkxy.sdutcm.edu.cn/info/1258/2220.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-27T21:25:57.893Z",
+   "unit": "健康学院"
+  },
+  {
+   "id": "deb909788f0a90c4",
+   "sourceId": "jkxy-tzgg",
+   "sourceName": "健康学院·通知公告",
+   "school": "4137010441",
+   "title": "山东中医药大学健康学院2025级全日制本科生转专业申请名单公示",
+   "url": "https://jkxy.sdutcm.edu.cn/info/1258/2094.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-27T21:25:57.893Z",
+   "unit": "健康学院"
+  },
+  {
+   "id": "934ae0f5a31b8e8b",
+   "sourceId": "foreign-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "school": "4137010441",
+   "title": "外国语学院2027年推免学生名单公示",
+   "url": "https://wgyxy.sdutcm.edu.cn/info/1253/2773.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-27T21:25:57.893Z",
+   "unit": "外国语学院"
+  },
+  {
+   "id": "5cc02c84a336ff46",
+   "sourceId": "foreign-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "school": "4137010441",
+   "title": "外国语学院2025级普通全日制本科生转出名单公示",
+   "url": "https://wgyxy.sdutcm.edu.cn/info/1253/2691.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-27T21:25:57.893Z",
+   "unit": "外国语学院"
+  },
+  {
+   "id": "0c2a469d7251f697",
+   "sourceId": "foreign-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "school": "4137010441",
+   "title": "2025年年终各项荣誉结果公示",
+   "url": "https://wgyxy.sdutcm.edu.cn/info/1253/2651.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-27T21:25:57.893Z",
+   "unit": "外国语学院"
+  }
+ ]
 }

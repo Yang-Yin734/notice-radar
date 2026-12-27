@@ -3,31 +3,53 @@
  "name": "临沂大学",
  "province": "山东省",
  "city": "临沂市",
- "generatedAt": "2026-12-27T16:44:00.047Z",
- "total": 0,
- "bySource": [],
+ "generatedAt": "2026-12-27T21:33:45.054Z",
+ "total": 9,
+ "bySource": [
+  {
+   "sourceId": "math-tzgg",
+   "sourceName": "数学学院·通知公告",
+   "count": 1
+  },
+  {
+   "sourceId": "me-tzgg",
+   "sourceName": "机械与车辆工程学院·通知公告",
+   "count": 4
+  },
+  {
+   "sourceId": "life-tzgg",
+   "sourceName": "生命科学学院·通知公告",
+   "count": 4
+  }
+ ],
  "units": [
   {
    "id": "机械与车辆工程学院",
    "name": "机械与车辆工程学院",
-   "sources": [],
-   "count": 0
-  },
-  {
-   "id": "教务",
-   "name": "教务",
-   "sources": [],
-   "count": 0
+   "sources": [
+    "机械与车辆工程学院·通知公告"
+   ],
+   "count": 4
   },
   {
    "id": "生命科学学院",
    "name": "生命科学学院",
-   "sources": [],
-   "count": 0
+   "sources": [
+    "生命科学学院·通知公告"
+   ],
+   "count": 4
   },
   {
    "id": "数学学院",
    "name": "数学学院",
+   "sources": [
+    "数学学院·通知公告"
+   ],
+   "count": 1
+  },
+  {
+   "id": "教务",
+   "name": "教务",
    "sources": [],
    "count": 0
   }
@@ -61,36 +83,172 @@
  "sourceChecks": {
   "jwc-tzgg": {
    "name": "教务·通知公告",
-   "checkedAt": "2026-12-26T06:22:15.178Z",
-   "lastSuccessAt": "2026-12-14T04:04:45.583Z",
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-27T21:26:32.184Z",
+   "lastSuccessAt": "2026-12-27T21:26:32.184Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 12
   },
   "me-tzgg": {
    "name": "机械与车辆工程学院·通知公告",
-   "checkedAt": "2026-12-26T06:22:14.088Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-27T21:26:28.539Z",
+   "lastSuccessAt": "2026-12-27T21:26:28.539Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 15
   },
   "life-tzgg": {
    "name": "生命科学学院·通知公告",
-   "checkedAt": "2026-12-26T06:22:14.088Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-27T21:26:28.539Z",
+   "lastSuccessAt": "2026-12-27T21:26:28.539Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 5
   },
   "math-tzgg": {
    "name": "数学学院·通知公告",
-   "checkedAt": "2026-12-26T06:22:14.088Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-27T21:26:28.539Z",
+   "lastSuccessAt": "2026-12-27T21:26:28.539Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 29
   }
  },
- "items": []
+ "items": [
+  {
+   "id": "30178e489d2610f2",
+   "sourceId": "math-tzgg",
+   "sourceName": "数学学院·通知公告",
+   "school": "4137010452",
+   "title": "我院顺利举行第三十一期入党积极分子培训班结业考试",
+   "url": "https://maths.lyu.edu.cn/2026/1204/c1947a269386/page.htm",
+   "date": "2026-12-04",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-27T21:26:28.562Z",
+   "unit": "数学学院"
+  },
+  {
+   "id": "5b75d5238d1f9060",
+   "sourceId": "me-tzgg",
+   "sourceName": "机械与车辆工程学院·通知公告",
+   "school": "4137010452",
+   "title": "2025 级机械专业硕士研究生学位论文开题答辩公告",
+   "url": "https://jxxy.lyu.edu.cn/2026/1130/c14129a268633/page.htm",
+   "date": "2026-11-28",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-27T21:26:28.562Z",
+   "unit": "机械与车辆工程学院"
+  },
+  {
+   "id": "8ff37a591dbc3a64",
+   "sourceId": "me-tzgg",
+   "sourceName": "机械与车辆工程学院·通知公告",
+   "school": "4137010452",
+   "title": "2025级机械专业硕士研究生学位论文开题答辩公告",
+   "url": "https://jxxy.lyu.edu.cn/2026/1124/c14129a267978/page.htm",
+   "date": "2026-11-24",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-27T21:26:28.562Z",
+   "unit": "机械与车辆工程学院"
+  },
+  {
+   "id": "27ff5e11cb6b2ce0",
+   "sourceId": "me-tzgg",
+   "sourceName": "机械与车辆工程学院·通知公告",
+   "school": "4137010452",
+   "title": "2025 级机械专业硕士研究生学位论文开题答辩公告",
+   "url": "https://jxxy.lyu.edu.cn/2026/1118/c14129a267828/page.htm",
+   "date": "2026-11-18",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-27T21:26:28.562Z",
+   "unit": "机械与车辆工程学院"
+  },
+  {
+   "id": "f193aeaddb85f2e1",
+   "sourceId": "me-tzgg",
+   "sourceName": "机械与车辆工程学院·通知公告",
+   "school": "4137010452",
+   "title": "2025 级机械专业硕士研究生学位论文开题答辩公告",
+   "url": "https://jxxy.lyu.edu.cn/2026/1109/c14129a267359/page.htm",
+   "date": "2026-11-09",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-27T21:26:28.562Z",
+   "unit": "机械与车辆工程学院"
+  },
+  {
+   "id": "85ce4ba8f9eab643",
+   "sourceId": "life-tzgg",
+   "sourceName": "生命科学学院·通知公告",
+   "school": "4137010452",
+   "title": "临沂大学生物与医药硕士学位授权点2025年度建设报告",
+   "url": "https://smkx.lyu.edu.cn/2025/1126/c12174a253470/page.htm",
+   "date": "2025-11-26",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-27T21:26:28.562Z",
+   "unit": "生命科学学院"
+  },
+  {
+   "id": "dcf20f9e2f1cda69",
+   "sourceId": "life-tzgg",
+   "sourceName": "生命科学学院·通知公告",
+   "school": "4137010452",
+   "title": "临沂大学生物与医药硕士学位授权点2024年度建设报告",
+   "url": "https://smkx.lyu.edu.cn/2025/1126/c12174a253466/page.htm",
+   "date": "2025-11-26",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-27T21:26:28.562Z",
+   "unit": "生命科学学院"
+  },
+  {
+   "id": "a773164c78f42b2a",
+   "sourceId": "life-tzgg",
+   "sourceName": "生命科学学院·通知公告",
+   "school": "4137010452",
+   "title": "临沂大学生物与医药硕士学位授权点2023年度建设报告",
+   "url": "https://smkx.lyu.edu.cn/2025/1126/c12174a253465/page.htm",
+   "date": "2025-11-26",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-27T21:26:28.562Z",
+   "unit": "生命科学学院"
+  },
+  {
+   "id": "eaca8d7a69d3fc00",
+   "sourceId": "life-tzgg",
+   "sourceName": "生命科学学院·通知公告",
+   "school": "4137010452",
+   "title": "临沂大学生物与医药硕士学位授权点2022年度建设报告",
+   "url": "https://smkx.lyu.edu.cn/2025/1126/c12174a253464/page.htm",
+   "date": "2025-11-26",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-27T21:26:28.562Z",
+   "unit": "生命科学学院"
+  }
+ ]
 }

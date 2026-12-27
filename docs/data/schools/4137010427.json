@@ -3,10 +3,24 @@
  "name": "济南大学",
  "province": "山东省",
  "city": "济南市",
- "generatedAt": "2026-12-27T16:44:00.047Z",
- "total": 0,
- "bySource": [],
+ "generatedAt": "2026-12-27T21:33:45.054Z",
+ "total": 3,
+ "bySource": [
+  {
+   "sourceId": "foreign-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "count": 3
+  }
+ ],
  "units": [
+  {
+   "id": "外国语学院",
+   "name": "外国语学院",
+   "sources": [
+    "外国语学院·通知公告"
+   ],
+   "count": 3
+  },
   {
    "id": "机械工程学院",
    "name": "机械工程学院",
@@ -22,12 +36,6 @@
   {
    "id": "数学科学学院",
    "name": "数学科学学院",
-   "sources": [],
-   "count": 0
-  },
-  {
-   "id": "外国语学院",
-   "name": "外国语学院",
    "sources": [],
    "count": 0
   },
@@ -73,7 +81,7 @@
  "sourceChecks": {
   "jwc-tzgg": {
    "name": "教务·通知公告",
-   "checkedAt": "2026-12-26T06:21:32.558Z",
+   "checkedAt": "2026-12-27T21:25:29.383Z",
    "lastSuccessAt": null,
    "outcome": "network",
    "status": null,
@@ -81,7 +89,7 @@
   },
   "auto-electrical-tzgg": {
    "name": "自动化与电气工程学院·通知公告",
-   "checkedAt": "2026-12-26T06:21:31.428Z",
+   "checkedAt": "2026-12-27T21:25:28.259Z",
    "lastSuccessAt": null,
    "outcome": "network",
    "status": null,
@@ -89,7 +97,7 @@
   },
   "math-tzgg": {
    "name": "数学科学学院·通知公告",
-   "checkedAt": "2026-12-26T06:21:31.428Z",
+   "checkedAt": "2026-12-27T21:25:28.259Z",
    "lastSuccessAt": null,
    "outcome": "network",
    "status": null,
@@ -97,20 +105,67 @@
   },
   "foreign-tzgg": {
    "name": "外国语学院·通知公告",
-   "checkedAt": "2026-12-26T06:21:31.428Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-27T21:25:28.259Z",
+   "lastSuccessAt": "2026-12-27T21:25:28.259Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 11
   },
   "me-tzgg": {
    "name": "机械工程学院·通知公告",
-   "checkedAt": "2026-12-26T06:21:31.428Z",
+   "checkedAt": "2026-12-27T21:25:28.259Z",
    "lastSuccessAt": null,
    "outcome": "network",
    "status": null,
    "items": 0
   }
  },
- "items": []
+ "items": [
+  {
+   "id": "2a8477f8edbb1d90",
+   "sourceId": "foreign-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "school": "4137010427",
+   "title": "外国语学院2026年秋季学期家庭经济困难学生认定公示名单",
+   "url": "https://wyxy.ujn.edu.cn/info/1022/13432.htm",
+   "date": "2026-10-23",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-27T21:25:28.283Z",
+   "unit": "外国语学院"
+  },
+  {
+   "id": "dcebf1a3d33ec116",
+   "sourceId": "foreign-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "school": "4137010427",
+   "title": "外国语学院2025-2026学年国家励志奖学金、省政府励志奖学金、新疆西藏和青海海北籍少数民族大学生省政府励志奖学金名单公示",
+   "url": "https://wyxy.ujn.edu.cn/info/1022/13422.htm",
+   "date": "2026-10-23",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-27T21:25:28.283Z",
+   "unit": "外国语学院"
+  },
+  {
+   "id": "c33a570b984617ed",
+   "sourceId": "foreign-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "school": "4137010427",
+   "title": "2025年暑期德国大学夏令营（短期留学）项目报名通知",
+   "url": "https://wyxy.ujn.edu.cn/info/1022/10892.htm",
+   "date": "2025-03-19",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2025-03-19",
+   "tier": "digest",
+   "firstSeenAt": "2026-12-27T21:25:28.283Z",
+   "unit": "外国语学院"
+  }
+ ]
 }

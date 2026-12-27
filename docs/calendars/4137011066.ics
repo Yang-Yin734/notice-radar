@@ -1,0 +1,35 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//notice-radar//Campus DDL Calendar//ZH
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:烟台大学 · DDL 日历
+X-WR-CALDESC:烟台大学公开通知截止日期订阅日历（RFC 5545）
+X-WR-TIMEZONE:Asia/Shanghai
+BEGIN:VEVENT
+UID:113b29f976f83ba3@notice-radar
+DTSTART;VALUE=DATE:20260111
+DTEND;VALUE=DATE:20260112
+SUMMARY:【截止】国际中文传播教师证书考试报名通知
+DESCRIPTION:来源：文学与新闻传播学院·通知公告\n原文：https://renwen.ytu.edu.cn/info/1032/4481.htm
+URL:https://renwen.ytu.edu.cn/info/1032/4481.htm
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:明天截止：国际中文传播教师证书考试报名通知
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:bf84c77572605235@notice-radar
+DTSTART;VALUE=DATE:20260830
+DTEND;VALUE=DATE:20260831
+SUMMARY:【截止】关于开展2026-2027学年第一学期本科生选课的通知
+DESCRIPTION:来源：文学与新闻传播学院·通知公告\n原文：https://renwen.ytu.edu.cn/info/1032/4753.htm
+URL:https://renwen.ytu.edu.cn/info/1032/4753.htm
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:明天截止：关于开展2026-2027学年第一学期本科生选课的通知
+END:VALARM
+END:VEVENT
+END:VCALENDAR

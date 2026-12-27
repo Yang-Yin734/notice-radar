@@ -3,10 +3,76 @@
  "name": "河南工业大学",
  "province": "河南省",
  "city": "郑州市",
- "generatedAt": "2026-12-27T16:44:00.047Z",
- "total": 0,
- "bySource": [],
+ "generatedAt": "2026-12-27T21:33:45.054Z",
+ "total": 33,
+ "bySource": [
+  {
+   "sourceId": "electrical-tzgg",
+   "sourceName": "电气工程学院·通知公告",
+   "count": 12
+  },
+  {
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "count": 3
+  },
+  {
+   "sourceId": "env-tzgg",
+   "sourceName": "环境工程学院·通知公告",
+   "count": 10
+  },
+  {
+   "sourceId": "math-tzgg",
+   "sourceName": "数学与统计学院·通知公告",
+   "count": 4
+  },
+  {
+   "sourceId": "law-tzgg",
+   "sourceName": "法学院·通知公告",
+   "count": 4
+  }
+ ],
  "units": [
+  {
+   "id": "电气工程学院",
+   "name": "电气工程学院",
+   "sources": [
+    "电气工程学院·通知公告"
+   ],
+   "count": 12
+  },
+  {
+   "id": "环境工程学院",
+   "name": "环境工程学院",
+   "sources": [
+    "环境工程学院·通知公告"
+   ],
+   "count": 10
+  },
+  {
+   "id": "法学院",
+   "name": "法学院",
+   "sources": [
+    "法学院·通知公告"
+   ],
+   "count": 4
+  },
+  {
+   "id": "数学与统计学院",
+   "name": "数学与统计学院",
+   "sources": [
+    "数学与统计学院·通知公告"
+   ],
+   "count": 4
+  },
+  {
+   "id": "教务",
+   "name": "教务",
+   "sources": [
+    "教务·通知公告"
+   ],
+   "count": 3
+  },
   {
    "id": "材料科学与工程学院",
    "name": "材料科学与工程学院",
@@ -14,38 +80,8 @@
    "count": 0
   },
   {
-   "id": "电气工程学院",
-   "name": "电气工程学院",
-   "sources": [],
-   "count": 0
-  },
-  {
-   "id": "法学院",
-   "name": "法学院",
-   "sources": [],
-   "count": 0
-  },
-  {
    "id": "管理学院",
    "name": "管理学院",
-   "sources": [],
-   "count": 0
-  },
-  {
-   "id": "环境工程学院",
-   "name": "环境工程学院",
-   "sources": [],
-   "count": 0
-  },
-  {
-   "id": "教务",
-   "name": "教务",
-   "sources": [],
-   "count": 0
-  },
-  {
-   "id": "数学与统计学院",
-   "name": "数学与统计学院",
    "sources": [],
    "count": 0
   }
@@ -97,7 +133,7 @@
  "sourceChecks": {
   "sem-tzgg": {
    "name": "管理学院·通知公告",
-   "checkedAt": "2026-12-26T22:44:25.331Z",
+   "checkedAt": "2026-12-27T21:29:38.766Z",
    "lastSuccessAt": null,
    "outcome": "network",
    "status": null,
@@ -105,23 +141,23 @@
   },
   "env-tzgg": {
    "name": "环境工程学院·通知公告",
-   "checkedAt": "2026-12-26T22:44:25.331Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-27T21:29:38.766Z",
+   "lastSuccessAt": "2026-12-27T21:29:38.766Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 15
   },
   "electrical-tzgg": {
    "name": "电气工程学院·通知公告",
-   "checkedAt": "2026-12-26T22:44:25.331Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-27T21:29:38.766Z",
+   "lastSuccessAt": "2026-12-27T21:29:38.766Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 12
   },
   "materials-tzgg": {
    "name": "材料科学与工程学院·通知公告",
-   "checkedAt": "2026-12-26T22:44:25.331Z",
+   "checkedAt": "2026-12-27T21:29:38.766Z",
    "lastSuccessAt": null,
    "outcome": "network",
    "status": null,
@@ -129,28 +165,528 @@
   },
   "law-tzgg": {
    "name": "法学院·通知公告",
-   "checkedAt": "2026-12-26T22:44:25.331Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-27T21:29:38.766Z",
+   "lastSuccessAt": "2026-12-27T21:29:38.766Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 22
   },
   "math-tzgg": {
    "name": "数学与统计学院·通知公告",
-   "checkedAt": "2026-12-26T22:44:25.331Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-27T21:29:38.766Z",
+   "lastSuccessAt": "2026-12-27T21:29:38.766Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 16
   },
   "jwc-tzgg": {
    "name": "教务·通知公告",
-   "checkedAt": "2026-12-26T22:44:26.507Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-27T21:29:40.537Z",
+   "lastSuccessAt": "2026-12-27T21:29:40.537Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 18
   }
  },
- "items": []
+ "items": [
+  {
+   "id": "66057a9cfb702773",
+   "sourceId": "electrical-tzgg",
+   "sourceName": "电气工程学院·通知公告",
+   "school": "4141010463",
+   "title": "电气工程学院2026-2027学年第二学期教材选用结果公示",
+   "url": "https://cee.haut.edu.cn/content.jsp?urltype=news.NewsContentUrl&wbtreeid=1009&wbnewsid=14931",
+   "date": "2026-12-24",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-27T21:29:38.796Z",
+   "unit": "电气工程学院"
+  },
+  {
+   "id": "08805fc8651eb2fb",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4141010463",
+   "title": "巡察整改情况公示",
+   "url": "https://jwc.haut.edu.cn/content.jsp?urltype=news.NewsContentUrl&wbtreeid=1114&wbnewsid=16091",
+   "date": "2026-12-21",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-27T21:29:40.561Z",
+   "unit": "教务"
+  },
+  {
+   "id": "d5482012089c2993",
+   "sourceId": "env-tzgg",
+   "sourceName": "环境工程学院·通知公告",
+   "school": "4141010463",
+   "title": "关于印发《环境工程学院推荐优秀应届本科毕业生免试攻读硕士学位研究生工作执行方案》的通知",
+   "url": "https://hjgc.haut.edu.cn/info/1152/18470.htm",
+   "date": "2026-12-21",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-27T21:29:38.796Z",
+   "unit": "环境工程学院"
+  },
+  {
+   "id": "0ff8795f6cbc39dc",
+   "sourceId": "electrical-tzgg",
+   "sourceName": "电气工程学院·通知公告",
+   "school": "4141010463",
+   "title": "电气工程学院推荐优秀应届本科毕业生免试攻读硕士学位研究生工作执行方案",
+   "url": "https://cee.haut.edu.cn/info/1009/14911.htm",
+   "date": "2026-12-21",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-27T21:29:38.796Z",
+   "unit": "电气工程学院"
+  },
+  {
+   "id": "7326d969cd47fd91",
+   "sourceId": "env-tzgg",
+   "sourceName": "环境工程学院·通知公告",
+   "school": "4141010463",
+   "title": "环境工程学院关于2026年度本科生教学工作量的公示",
+   "url": "https://hjgc.haut.edu.cn/info/1152/18400.htm",
+   "date": "2026-12-11",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-27T21:29:38.796Z",
+   "unit": "环境工程学院"
+  },
+  {
+   "id": "788508e873b8e67a",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4141010463",
+   "title": "关于2026年12月全国大学英语四、六级考试有关事宜的通知",
+   "url": "https://jwc.haut.edu.cn/content.jsp?urltype=news.NewsContentUrl&wbtreeid=1114&wbnewsid=16051",
+   "date": "2026-12-09",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-27T21:29:40.561Z",
+   "unit": "教务"
+  },
+  {
+   "id": "13b68ef49be7f23f",
+   "sourceId": "env-tzgg",
+   "sourceName": "环境工程学院·通知公告",
+   "school": "4141010463",
+   "title": "环境工程学院2026年“环小青”创新创业奖学金名单公示",
+   "url": "https://hjgc.haut.edu.cn/info/1152/18240.htm",
+   "date": "2026-12-04",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-27T21:29:38.796Z",
+   "unit": "环境工程学院"
+  },
+  {
+   "id": "1fb902ce981788bc",
+   "sourceId": "electrical-tzgg",
+   "sourceName": "电气工程学院·通知公告",
+   "school": "4141010463",
+   "title": "关于朱鹏程、李智同学拟退学处理的公示",
+   "url": "https://cee.haut.edu.cn/info/1009/14651.htm",
+   "date": "2026-11-18",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-27T21:29:38.796Z",
+   "unit": "电气工程学院"
+  },
+  {
+   "id": "39611e80f4441999",
+   "sourceId": "electrical-tzgg",
+   "sourceName": "电气工程学院·通知公告",
+   "school": "4141010463",
+   "title": "电气工程学院关于2026年河南省优秀学士学位论文遴选推荐情况的公示",
+   "url": "https://cee.haut.edu.cn/content.jsp?urltype=news.NewsContentUrl&wbtreeid=1009&wbnewsid=14471",
+   "date": "2026-10-26",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-27T21:29:38.796Z",
+   "unit": "电气工程学院"
+  },
+  {
+   "id": "98945235b5e62447",
+   "sourceId": "math-tzgg",
+   "sourceName": "数学与统计学院·通知公告",
+   "school": "4141010463",
+   "title": "数学与应用数学河南省一流本科专业建设点成员名单公示",
+   "url": "https://sxytj.haut.edu.cn/info/1721/16581.htm",
+   "date": "2026-10-22",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-27T21:29:38.796Z",
+   "unit": "数学与统计学院"
+  },
+  {
+   "id": "e4f7495d8836e4c4",
+   "sourceId": "env-tzgg",
+   "sourceName": "环境工程学院·通知公告",
+   "school": "4141010463",
+   "title": "环境工程学院2026年高校助学贷款名单公示",
+   "url": "https://hjgc.haut.edu.cn/info/1152/17460.htm",
+   "date": "2026-10-19",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-27T21:29:38.796Z",
+   "unit": "环境工程学院"
+  },
+  {
+   "id": "c8429eec08bba817",
+   "sourceId": "math-tzgg",
+   "sourceName": "数学与统计学院·通知公告",
+   "school": "4141010463",
+   "title": "河南工业大学数学与统计学院2026年农村贫困大学生初审名单公示",
+   "url": "https://sxytj.haut.edu.cn/info/1721/16381.htm",
+   "date": "2026-10-08",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-27T21:29:38.796Z",
+   "unit": "数学与统计学院"
+  },
+  {
+   "id": "935a176349189d26",
+   "sourceId": "math-tzgg",
+   "sourceName": "数学与统计学院·通知公告",
+   "school": "4141010463",
+   "title": "河南工业大学数学与统计学院2026年校级学生奖学金初审名单公示",
+   "url": "https://sxytj.haut.edu.cn/info/1721/16371.htm",
+   "date": "2026-10-08",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-27T21:29:38.796Z",
+   "unit": "数学与统计学院"
+  },
+  {
+   "id": "22e43b70c189da2c",
+   "sourceId": "math-tzgg",
+   "sourceName": "数学与统计学院·通知公告",
+   "school": "4141010463",
+   "title": "数学与统计学院2027年硕士研究生入学考试大纲",
+   "url": "https://sxytj.haut.edu.cn/info/1721/16351.htm",
+   "date": "2026-10-02",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-27T21:29:38.796Z",
+   "unit": "数学与统计学院"
+  },
+  {
+   "id": "34cae80dbca5c455",
+   "sourceId": "env-tzgg",
+   "sourceName": "环境工程学院·通知公告",
+   "school": "4141010463",
+   "title": "关于2025年度“环小青”创新实验班实践创新训练项目结项名单的公示",
+   "url": "https://hjgc.haut.edu.cn/info/1152/17290.htm",
+   "date": "2026-09-30",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-27T21:29:38.796Z",
+   "unit": "环境工程学院"
+  },
+  {
+   "id": "144741a6538a1975",
+   "sourceId": "electrical-tzgg",
+   "sourceName": "电气工程学院·通知公告",
+   "school": "4141010463",
+   "title": "电气工程学院2027年推荐免试硕士研究生复试成绩公示",
+   "url": "https://cee.haut.edu.cn/info/1009/14271.htm",
+   "date": "2026-09-29",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-27T21:29:38.796Z",
+   "unit": "电气工程学院"
+  },
+  {
+   "id": "d9b49959287673dd",
+   "sourceId": "env-tzgg",
+   "sourceName": "环境工程学院·通知公告",
+   "school": "4141010463",
+   "title": "环境工程学院2026-2027学年农村贫困大学生助学金名单公示",
+   "url": "https://hjgc.haut.edu.cn/info/1152/17190.htm",
+   "date": "2026-09-28",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-27T21:29:38.796Z",
+   "unit": "环境工程学院"
+  },
+  {
+   "id": "b211a7f9ae53147c",
+   "sourceId": "env-tzgg",
+   "sourceName": "环境工程学院·通知公告",
+   "school": "4141010463",
+   "title": "环境工程学院2026年校级奖学金名单公示",
+   "url": "https://hjgc.haut.edu.cn/info/1152/17180.htm",
+   "date": "2026-09-28",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-27T21:29:38.796Z",
+   "unit": "环境工程学院"
+  },
+  {
+   "id": "a2d8f355b274a34e",
+   "sourceId": "env-tzgg",
+   "sourceName": "环境工程学院·通知公告",
+   "school": "4141010463",
+   "title": "环境工程学院2026年本科生国家奖助学金初审名单公示",
+   "url": "https://hjgc.haut.edu.cn/info/1152/17170.htm",
+   "date": "2026-09-28",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-27T21:29:38.796Z",
+   "unit": "环境工程学院"
+  },
+  {
+   "id": "6088eca5fa4f80ea",
+   "sourceId": "env-tzgg",
+   "sourceName": "环境工程学院·通知公告",
+   "school": "4141010463",
+   "title": "环境工程学院2026年研究生国家奖助学金初审名单公示",
+   "url": "https://hjgc.haut.edu.cn/info/1152/17160.htm",
+   "date": "2026-09-28",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-27T21:29:38.796Z",
+   "unit": "环境工程学院"
+  },
+  {
+   "id": "8197d023dbe8ed07",
+   "sourceId": "env-tzgg",
+   "sourceName": "环境工程学院·通知公告",
+   "school": "4141010463",
+   "title": "环境工程学院申报第五届校长质量奖人员信息及申报资料公示",
+   "url": "https://hjgc.haut.edu.cn/info/1152/17200.htm",
+   "date": "2026-09-24",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2026-09-26",
+   "tier": "digest",
+   "firstSeenAt": "2026-12-27T21:29:38.796Z",
+   "unit": "环境工程学院"
+  },
+  {
+   "id": "aa64d37500c901cf",
+   "sourceId": "electrical-tzgg",
+   "sourceName": "电气工程学院·通知公告",
+   "school": "4141010463",
+   "title": "电气工程学院第五届校长教学质量奖评选推荐结果公示",
+   "url": "https://cee.haut.edu.cn/info/1009/14231.htm",
+   "date": "2026-09-23",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-27T21:29:38.796Z",
+   "unit": "电气工程学院"
+  },
+  {
+   "id": "1d9adb4a7985c42f",
+   "sourceId": "electrical-tzgg",
+   "sourceName": "电气工程学院·通知公告",
+   "school": "4141010463",
+   "title": "电气工程学院2025级普通全日制本科生转专业拟接收名单公示",
+   "url": "https://cee.haut.edu.cn/info/1009/14061.htm",
+   "date": "2026-09-04",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-27T21:29:38.796Z",
+   "unit": "电气工程学院"
+  },
+  {
+   "id": "401670f6cb4a7c0b",
+   "sourceId": "electrical-tzgg",
+   "sourceName": "电气工程学院·通知公告",
+   "school": "4141010463",
+   "title": "电气工程学院关于2027届优秀本科毕业生免试攻读硕士研究生拟推荐名单的公示",
+   "url": "https://cee.haut.edu.cn/info/1009/14011.htm",
+   "date": "2026-09-01",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-27T21:29:38.796Z",
+   "unit": "电气工程学院"
+  },
+  {
+   "id": "dc2a089ddb3ad053",
+   "sourceId": "electrical-tzgg",
+   "sourceName": "电气工程学院·通知公告",
+   "school": "4141010463",
+   "title": "电气工程学院关于2027届优秀应届本科毕业生免试攻读硕士研究生预推荐名单的公示",
+   "url": "https://cee.haut.edu.cn/info/1009/14001.htm",
+   "date": "2026-08-27",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-27T21:29:38.796Z",
+   "unit": "电气工程学院"
+  },
+  {
+   "id": "ca38d5dee72b875a",
+   "sourceId": "electrical-tzgg",
+   "sourceName": "电气工程学院·通知公告",
+   "school": "4141010463",
+   "title": "电气工程学院2025-2026学年教师教学质量评价结果公示",
+   "url": "https://cee.haut.edu.cn/info/1009/13991.htm",
+   "date": "2026-08-26",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-27T21:29:38.796Z",
+   "unit": "电气工程学院"
+  },
+  {
+   "id": "9bc43709126f6ae0",
+   "sourceId": "electrical-tzgg",
+   "sourceName": "电气工程学院·通知公告",
+   "school": "4141010463",
+   "title": "电气工程学院2025-2026学年学生评教结果公示",
+   "url": "https://cee.haut.edu.cn/info/1009/13901.htm",
+   "date": "2026-07-16",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2026-07-20",
+   "tier": "digest",
+   "firstSeenAt": "2026-12-27T21:29:38.796Z",
+   "unit": "电气工程学院"
+  },
+  {
+   "id": "17975672bcc23384",
+   "sourceId": "electrical-tzgg",
+   "sourceName": "电气工程学院·通知公告",
+   "school": "4141010463",
+   "title": "电气工程学院2026年职业技能等级认定评审（第二批）公示",
+   "url": "https://cee.haut.edu.cn/info/1009/13891.htm",
+   "date": "2026-07-13",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2026-07-17",
+   "tier": "digest",
+   "firstSeenAt": "2026-12-27T21:29:38.796Z",
+   "unit": "电气工程学院"
+  },
+  {
+   "id": "c9d54141cea3fd93",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4141010463",
+   "title": "河工大政教〔2024〕47号-《河南工业大学本科学生转专业管理办...",
+   "url": "https://jwc.haut.edu.cn/content.jsp?urltype=news.NewsContentUrl&wbtreeid=1113&wbnewsid=9881",
+   "date": "2025-03-25",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-27T21:29:40.561Z",
+   "unit": "教务"
+  },
+  {
+   "id": "871972f2ba95b8c3",
+   "sourceId": "law-tzgg",
+   "sourceName": "法学院·通知公告",
+   "school": "4141010463",
+   "title": "法学院职称评审推荐结果公示",
+   "url": "https://law.haut.edu.cn/info/1003/20071.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2026-12-24",
+   "tier": "digest",
+   "firstSeenAt": "2026-12-27T21:29:38.796Z",
+   "unit": "法学院"
+  },
+  {
+   "id": "4cd8436049c1a9f9",
+   "sourceId": "law-tzgg",
+   "sourceName": "法学院·通知公告",
+   "school": "4141010463",
+   "title": "法学院2027年硕士研究生入学考试大纲",
+   "url": "https://law.haut.edu.cn/info/1003/19061.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-27T21:29:38.796Z",
+   "unit": "法学院"
+  },
+  {
+   "id": "f18568faa14008dd",
+   "sourceId": "law-tzgg",
+   "sourceName": "法学院·通知公告",
+   "school": "4141010463",
+   "title": "法学院关于专业技术岗位聘任拟推荐人选的公示",
+   "url": "https://law.haut.edu.cn/info/1003/19051.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-27T21:29:38.796Z",
+   "unit": "法学院"
+  },
+  {
+   "id": "ff25b58f260729f7",
+   "sourceId": "law-tzgg",
+   "sourceName": "法学院·通知公告",
+   "school": "4141010463",
+   "title": "法学院第五届校长教学质量奖评选推荐结果公示",
+   "url": "https://law.haut.edu.cn/info/1003/18991.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-27T21:29:38.796Z",
+   "unit": "法学院"
+  }
+ ]
 }

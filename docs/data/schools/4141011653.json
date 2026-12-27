@@ -3,8 +3,8 @@
  "name": "南阳理工学院",
  "province": "河南省",
  "city": "南阳市",
- "generatedAt": "2026-12-27T16:44:00.047Z",
- "total": 39,
+ "generatedAt": "2026-12-27T21:33:45.054Z",
+ "total": 45,
  "bySource": [
   {
    "sourceId": "jwc-tzgg",
@@ -30,6 +30,11 @@
    "sourceId": "civil-tzgg",
    "sourceName": "土木工程学院·通知公告",
    "count": 3
+  },
+  {
+   "sourceId": "sports-tzgg",
+   "sourceName": "体育教学部·通知公告",
+   "count": 6
   }
  ],
  "units": [
@@ -58,6 +63,14 @@
    "count": 8
   },
   {
+   "id": "体育教学部",
+   "name": "体育教学部",
+   "sources": [
+    "体育教学部·通知公告"
+   ],
+   "count": 6
+  },
+  {
    "id": "建筑学院",
    "name": "建筑学院",
    "sources": [
@@ -76,12 +89,6 @@
   {
    "id": "马克思主义学院",
    "name": "马克思主义学院",
-   "sources": [],
-   "count": 0
-  },
-  {
-   "id": "体育教学部",
-   "name": "体育教学部",
    "sources": [],
    "count": 0
   }
@@ -133,59 +140,59 @@
  "sourceChecks": {
   "sports-tzgg": {
    "name": "体育教学部·通知公告",
-   "checkedAt": "2026-12-26T22:46:09.245Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-27T21:31:36.435Z",
+   "lastSuccessAt": "2026-12-27T21:31:36.435Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 17
   },
   "civil-tzgg": {
    "name": "土木工程学院·通知公告",
-   "checkedAt": "2026-12-26T22:46:09.245Z",
-   "lastSuccessAt": "2026-12-26T06:27:11.077Z",
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-27T21:31:36.435Z",
+   "lastSuccessAt": "2026-12-27T21:31:36.435Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 17
   },
   "arch-tzgg": {
    "name": "建筑学院·通知公告",
-   "checkedAt": "2026-12-26T22:46:09.245Z",
-   "lastSuccessAt": "2026-12-26T06:27:11.077Z",
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-27T21:31:36.435Z",
+   "lastSuccessAt": "2026-12-27T21:31:36.435Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 27
   },
   "znzzxy-tzgg": {
    "name": "智能制造学院·通知公告",
-   "checkedAt": "2026-12-26T22:46:09.245Z",
-   "lastSuccessAt": "2026-12-26T06:27:11.077Z",
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-27T21:31:36.435Z",
+   "lastSuccessAt": "2026-12-27T21:31:36.435Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 26
   },
   "info-tzgg": {
    "name": "信息工程学院·通知公告",
-   "checkedAt": "2026-12-26T22:46:09.245Z",
-   "lastSuccessAt": "2026-12-26T06:27:11.077Z",
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-27T21:31:36.435Z",
+   "lastSuccessAt": "2026-12-27T21:31:36.435Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 20
   },
   "marxism-tzgg": {
    "name": "马克思主义学院·通知公告",
-   "checkedAt": "2026-12-26T22:46:09.245Z",
-   "lastSuccessAt": "2026-12-26T06:27:11.077Z",
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-27T21:31:36.435Z",
+   "lastSuccessAt": "2026-12-27T21:31:36.435Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 17
   },
   "jwc-tzgg": {
    "name": "教务·通知公告",
-   "checkedAt": "2026-12-26T22:46:10.229Z",
-   "lastSuccessAt": "2026-12-26T06:27:13.388Z",
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-27T21:31:38.046Z",
+   "lastSuccessAt": "2026-12-27T21:31:38.046Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 15
   }
  },
  "items": [
@@ -477,6 +484,21 @@
    "unit": "智能制造学院"
   },
   {
+   "id": "b44295af61af697b",
+   "sourceId": "sports-tzgg",
+   "sourceName": "体育教学部·通知公告",
+   "school": "4141011653",
+   "title": "体育教学部推荐2026年度优秀教师和优秀教育工作者公示",
+   "url": "https://tyb.nyist.edu.cn/info/1076/6659.htm",
+   "date": "2026-06-12",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-27T21:31:36.463Z",
+   "unit": "体育教学部"
+  },
+  {
    "id": "7b67de15e9e73eb0",
    "sourceId": "znzzxy-tzgg",
    "sourceName": "智能制造学院·通知公告",
@@ -565,6 +587,21 @@
    "tier": "digest",
    "firstSeenAt": "2026-12-26T06:27:11.091Z",
    "unit": "智能制造学院"
+  },
+  {
+   "id": "58c97fb3d6bf62da",
+   "sourceId": "sports-tzgg",
+   "sourceName": "体育教学部·通知公告",
+   "school": "4141011653",
+   "title": "体育教学部2025年度师德考核结果公示",
+   "url": "https://tyb.nyist.edu.cn/info/1076/6579.htm",
+   "date": "2026-03-16",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-27T21:31:36.463Z",
+   "unit": "体育教学部"
   },
   {
    "id": "8cd3206a04eb5cf4",
@@ -775,6 +812,66 @@
    "tier": "digest",
    "firstSeenAt": "2026-12-26T06:27:11.091Z",
    "unit": "智能制造学院"
+  },
+  {
+   "id": "466b9005757cad3e",
+   "sourceId": "sports-tzgg",
+   "sourceName": "体育教学部·通知公告",
+   "school": "4141011653",
+   "title": "体育教学部推荐2024年度优秀教师和优秀教育工作者公示",
+   "url": "https://tyb.nyist.edu.cn/info/1076/5119.htm",
+   "date": "2024-06-26",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-27T21:31:36.463Z",
+   "unit": "体育教学部"
+  },
+  {
+   "id": "ca96b6af7453c98b",
+   "sourceId": "sports-tzgg",
+   "sourceName": "体育教学部·通知公告",
+   "school": "4141011653",
+   "title": "体育教学部2023年度科级干部和教职工考核结果公示",
+   "url": "https://tyb.nyist.edu.cn/info/1076/4919.htm",
+   "date": "2024-03-27",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-27T21:31:36.463Z",
+   "unit": "体育教学部"
+  },
+  {
+   "id": "57513612a6bb39c4",
+   "sourceId": "sports-tzgg",
+   "sourceName": "体育教学部·通知公告",
+   "school": "4141011653",
+   "title": "体育教学部党总支2023年度民主评议党员结果公示",
+   "url": "https://tyb.nyist.edu.cn/info/1076/4909.htm",
+   "date": "2024-03-26",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-27T21:31:36.463Z",
+   "unit": "体育教学部"
+  },
+  {
+   "id": "af48e971c34652fe",
+   "sourceId": "sports-tzgg",
+   "sourceName": "体育教学部·通知公告",
+   "school": "4141011653",
+   "title": "体育教学部2023年度师德考核结果公示",
+   "url": "https://tyb.nyist.edu.cn/info/1076/4899.htm",
+   "date": "2024-03-13",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-27T21:31:36.463Z",
+   "unit": "体育教学部"
   }
  ]
 }

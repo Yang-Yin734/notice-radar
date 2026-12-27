@@ -3,31 +3,53 @@
  "name": "郑州科技学院",
  "province": "河南省",
  "city": "郑州市",
- "generatedAt": "2026-12-27T16:44:00.047Z",
- "total": 0,
- "bySource": [],
- "units": [
+ "generatedAt": "2026-12-27T21:33:45.054Z",
+ "total": 20,
+ "bySource": [
   {
-   "id": "机械工程学院",
-   "name": "机械工程学院",
-   "sources": [],
-   "count": 0
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "count": 9
   },
+  {
+   "sourceId": "me-tzgg",
+   "sourceName": "机械工程学院·通知公告",
+   "count": 7
+  },
+  {
+   "sourceId": "art-tzgg",
+   "sourceName": "艺术学院·通知公告",
+   "count": 4
+  }
+ ],
+ "units": [
   {
    "id": "教务",
    "name": "教务",
-   "sources": [],
-   "count": 0
+   "sources": [
+    "教务·通知公告"
+   ],
+   "count": 9
   },
   {
-   "id": "马克思主义学院",
-   "name": "马克思主义学院",
-   "sources": [],
-   "count": 0
+   "id": "机械工程学院",
+   "name": "机械工程学院",
+   "sources": [
+    "机械工程学院·通知公告"
+   ],
+   "count": 7
   },
   {
    "id": "艺术学院",
    "name": "艺术学院",
+   "sources": [
+    "艺术学院·通知公告"
+   ],
+   "count": 4
+  },
+  {
+   "id": "马克思主义学院",
+   "name": "马克思主义学院",
    "sources": [],
    "count": 0
   }
@@ -61,36 +83,339 @@
  "sourceChecks": {
   "marxism-tzgg": {
    "name": "马克思主义学院·通知公告",
-   "checkedAt": "2026-12-26T22:46:14.928Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-27T21:31:44.760Z",
+   "lastSuccessAt": "2026-12-27T21:31:44.760Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 27
   },
   "me-tzgg": {
    "name": "机械工程学院·通知公告",
-   "checkedAt": "2026-12-26T22:46:14.928Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-27T21:31:44.760Z",
+   "lastSuccessAt": "2026-12-27T21:31:44.760Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 10
   },
   "art-tzgg": {
    "name": "艺术学院·通知公告",
-   "checkedAt": "2026-12-26T22:46:14.928Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-27T21:31:44.760Z",
+   "lastSuccessAt": "2026-12-27T21:31:44.760Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 10
   },
   "jwc-tzgg": {
    "name": "教务·通知公告",
-   "checkedAt": "2026-12-26T22:46:16.128Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-27T21:31:49.700Z",
+   "lastSuccessAt": "2026-12-27T21:31:49.700Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 24
   }
  },
- "items": []
+ "items": [
+  {
+   "id": "4f234f48bda27937",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4141012746",
+   "title": "郑州科技学院关于2026年下半年学士学位拟授予人员名单的公示",
+   "url": "https://jwc.zit.edu.cn/info/1112/7792.htm",
+   "date": "2026-11-11",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-27T21:31:49.724Z",
+   "unit": "教务"
+  },
+  {
+   "id": "dc308174dca2e7b6",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4141012746",
+   "title": "郑州科技学院关于2027年新增学士学位授予专业资格审核自评结果的公示",
+   "url": "https://jwc.zit.edu.cn/info/1112/7791.htm",
+   "date": "2026-11-10",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-27T21:31:49.724Z",
+   "unit": "教务"
+  },
+  {
+   "id": "3e59aa70d6f73527",
+   "sourceId": "me-tzgg",
+   "sourceName": "机械工程学院·通知公告",
+   "school": "4141012746",
+   "title": "机械工程学院关于2026年中高级职称评审任职资格审核结果公示",
+   "url": "https://jxgcxy.zit.edu.cn/info/1038/4862.htm",
+   "date": "2026-11-06",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-27T21:31:44.787Z",
+   "unit": "机械工程学院"
+  },
+  {
+   "id": "432107221a8964c8",
+   "sourceId": "me-tzgg",
+   "sourceName": "机械工程学院·通知公告",
+   "school": "4141012746",
+   "title": "机械工程学院在2026年“挑战杯”河南省大学生创业计划竞赛再创佳绩",
+   "url": "https://jxgcxy.zit.edu.cn/info/1074/4668.htm",
+   "date": "2026-09-16",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-27T21:31:44.787Z",
+   "unit": "机械工程学院"
+  },
+  {
+   "id": "934324e17c38fd97",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4141012746",
+   "title": "郑州科技学院关于2026年上半年学士学位拟授予人员名单的公示",
+   "url": "https://jwc.zit.edu.cn/info/1112/7756.htm",
+   "date": "2026-06-05",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-27T21:31:49.724Z",
+   "unit": "教务"
+  },
+  {
+   "id": "d507a3968cf35245",
+   "sourceId": "me-tzgg",
+   "sourceName": "机械工程学院·通知公告",
+   "school": "4141012746",
+   "title": "郑州科技学院机械工程学院第四届主席团候选人公示",
+   "url": "https://jxgcxy.zit.edu.cn/info/1038/4412.htm",
+   "date": "2026-05-19",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-27T21:31:44.787Z",
+   "unit": "机械工程学院"
+  },
+  {
+   "id": "4bc0364c1747f68c",
+   "sourceId": "me-tzgg",
+   "sourceName": "机械工程学院·通知公告",
+   "school": "4141012746",
+   "title": "机械工程学院关于2026年度河南省社科联调研课题申报结果的公示",
+   "url": "https://jxgcxy.zit.edu.cn/info/1038/4209.htm",
+   "date": "2026-03-30",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2026-04-01",
+   "tier": "digest",
+   "firstSeenAt": "2026-12-27T21:31:44.787Z",
+   "unit": "机械工程学院"
+  },
+  {
+   "id": "0959f6f8fb487ae7",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4141012746",
+   "title": "关于新增学士学位授予专业资格审核自评结果的公示",
+   "url": "https://jwc.zit.edu.cn/info/1112/7701.htm",
+   "date": "2026-01-08",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-27T21:31:49.724Z",
+   "unit": "教务"
+  },
+  {
+   "id": "c92d2d982a862634",
+   "sourceId": "me-tzgg",
+   "sourceName": "机械工程学院·通知公告",
+   "school": "4141012746",
+   "title": "机械工程学院关于2025年度中、高级职称业绩审核通过人员排序的公示",
+   "url": "https://jxgcxy.zit.edu.cn/info/1038/4138.htm",
+   "date": "2025-12-15",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-27T21:31:44.787Z",
+   "unit": "机械工程学院"
+  },
+  {
+   "id": "49e3e0e6c071f67d",
+   "sourceId": "me-tzgg",
+   "sourceName": "机械工程学院·通知公告",
+   "school": "4141012746",
+   "title": "机械工程学院关于2026年度大学生创新训练项目评审结果的公示",
+   "url": "https://jxgcxy.zit.edu.cn/info/1038/4111.htm",
+   "date": "2025-12-04",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-27T21:31:44.787Z",
+   "unit": "机械工程学院"
+  },
+  {
+   "id": "78a271b420143016",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4141012746",
+   "title": "关于新增学士学位授权专业的公示",
+   "url": "https://jwc.zit.edu.cn/info/1112/7679.htm",
+   "date": "2025-11-28",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-27T21:31:49.724Z",
+   "unit": "教务"
+  },
+  {
+   "id": "0fddaa20ed8aba68",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4141012746",
+   "title": "郑州科技学院关于印发学士学位授予工作实施细则的通知",
+   "url": "https://jwc.zit.edu.cn/info/1112/7672.htm",
+   "date": "2025-11-28",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-27T21:31:49.724Z",
+   "unit": "教务"
+  },
+  {
+   "id": "8328f036d8a5f890",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4141012746",
+   "title": "教务通知2025-90号：关于做好2025年下半年全国计算机等级考试（NCRE）郑州科技学院考点考前模拟的通知",
+   "url": "https://jwc.zit.edu.cn/info/1112/7634.htm",
+   "date": "2025-09-04",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-27T21:31:49.724Z",
+   "unit": "教务"
+  },
+  {
+   "id": "f24887756052f22e",
+   "sourceId": "art-tzgg",
+   "sourceName": "艺术学院·通知公告",
+   "school": "4141012746",
+   "title": "【通知】郑州科技学院艺术学院关于2025届院级优秀毕业生评选工作的通知",
+   "url": "https://ysxy.zit.edu.cn/info/1046/1430.htm",
+   "date": "2025-02-25",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-27T21:31:44.787Z",
+   "unit": "艺术学院"
+  },
+  {
+   "id": "41e048d2dbeb2133",
+   "sourceId": "me-tzgg",
+   "sourceName": "机械工程学院·通知公告",
+   "school": "4141012746",
+   "title": "数控创新知识竞赛开始报名啦！",
+   "url": "https://jxgcxy.zit.edu.cn/info/1038/3263.htm",
+   "date": "2024-11-19",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2024-11-24",
+   "tier": "digest",
+   "firstSeenAt": "2026-12-27T21:31:44.787Z",
+   "unit": "机械工程学院"
+  },
+  {
+   "id": "8765f69b50c30f3d",
+   "sourceId": "art-tzgg",
+   "sourceName": "艺术学院·通知公告",
+   "school": "4141012746",
+   "title": "郑州科技学院艺术学院毕业设计作品展预约通道",
+   "url": "https://ysxy.zit.edu.cn/info/1046/1434.htm",
+   "date": "2024-05-27",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-27T21:31:44.787Z",
+   "unit": "艺术学院"
+  },
+  {
+   "id": "45e0a4d9dd8e5f41",
+   "sourceId": "art-tzgg",
+   "sourceName": "艺术学院·通知公告",
+   "school": "4141012746",
+   "title": "ART·媒 ‖ 艺术学院举办 2024届本科毕业设计展",
+   "url": "https://ysxy.zit.edu.cn/info/1046/1435.htm",
+   "date": "2024-05-27",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-27T21:31:44.787Z",
+   "unit": "艺术学院"
+  },
+  {
+   "id": "72761921f761e29a",
+   "sourceId": "art-tzgg",
+   "sourceName": "艺术学院·通知公告",
+   "school": "4141012746",
+   "title": "ART·媒 ‖ 艺术学院2024年河南省普通大中专学校优秀应届毕业生拟推荐名单公示",
+   "url": "https://ysxy.zit.edu.cn/info/1046/1438.htm",
+   "date": "2024-04-16",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-27T21:31:44.787Z",
+   "unit": "艺术学院"
+  },
+  {
+   "id": "f6b18315f4f60287",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4141012746",
+   "title": "郑科院教〔2023〕6 号：郑州科技学院关于印发全日制本科生毕业设计（论文）二次答辩实施细则的通知",
+   "url": "http://10.100.100.101/NoticeContent.aspx?id=33819",
+   "date": "2023-04-23",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-27T21:31:49.724Z",
+   "unit": "教务"
+  },
+  {
+   "id": "e8b2b5dad2f8bdac",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4141012746",
+   "title": "郑科院教〔2023〕4 号：郑州科技学院关于印发全日制本科生毕业设计（论文）工作规程的通知",
+   "url": "http://10.100.100.101/NoticeContent.aspx?id=33818",
+   "date": "2023-04-23",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-27T21:31:49.724Z",
+   "unit": "教务"
+  }
+ ]
 }

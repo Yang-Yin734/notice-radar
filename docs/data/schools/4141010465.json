@@ -3,27 +3,49 @@
  "name": "中原工学院",
  "province": "河南省",
  "city": "郑州市",
- "generatedAt": "2026-12-27T16:44:00.047Z",
- "total": 0,
- "bySource": [],
+ "generatedAt": "2026-12-27T21:33:45.054Z",
+ "total": 20,
+ "bySource": [
+  {
+   "sourceId": "law-tzgg",
+   "sourceName": "法学院·通知公告",
+   "count": 11
+  },
+  {
+   "sourceId": "cs-tzgg",
+   "sourceName": "计算机学院·通知公告",
+   "count": 8
+  },
+  {
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "count": 1
+  }
+ ],
  "units": [
   {
    "id": "法学院",
    "name": "法学院",
-   "sources": [],
-   "count": 0
+   "sources": [
+    "法学院·通知公告"
+   ],
+   "count": 11
   },
   {
    "id": "计算机学院",
    "name": "计算机学院",
-   "sources": [],
-   "count": 0
+   "sources": [
+    "计算机学院·通知公告"
+   ],
+   "count": 8
   },
   {
    "id": "教务",
    "name": "教务",
-   "sources": [],
-   "count": 0
+   "sources": [
+    "教务·通知公告"
+   ],
+   "count": 1
   },
   {
    "id": "经济管理学院",
@@ -73,23 +95,23 @@
  "sourceChecks": {
   "jwc-tzgg": {
    "name": "教务·通知公告",
-   "checkedAt": "2026-12-26T22:44:31.784Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-27T21:29:51.065Z",
+   "lastSuccessAt": "2026-12-27T21:29:51.065Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 16
   },
   "law-tzgg": {
    "name": "法学院·通知公告",
-   "checkedAt": "2026-12-26T22:44:29.491Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-27T21:29:48.630Z",
+   "lastSuccessAt": "2026-12-27T21:29:48.630Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 18
   },
   "sem-tzgg": {
    "name": "经济管理学院·通知公告",
-   "checkedAt": "2026-12-26T22:44:29.491Z",
+   "checkedAt": "2026-12-27T21:29:48.630Z",
    "lastSuccessAt": null,
    "outcome": "network",
    "status": null,
@@ -97,20 +119,321 @@
   },
   "cs-tzgg": {
    "name": "计算机学院·通知公告",
-   "checkedAt": "2026-12-26T22:44:29.491Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-27T21:29:48.630Z",
+   "lastSuccessAt": "2026-12-27T21:29:48.630Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 8
   },
   "foreign-tzgg": {
    "name": "外国语学院·通知公告",
-   "checkedAt": "2026-12-26T22:44:29.491Z",
+   "checkedAt": "2026-12-27T21:29:48.630Z",
    "lastSuccessAt": null,
    "outcome": "network",
    "status": null,
    "items": 0
   }
  },
- "items": []
+ "items": [
+  {
+   "id": "17c16e2c40b0e9bc",
+   "sourceId": "law-tzgg",
+   "sourceName": "法学院·通知公告",
+   "school": "4141010465",
+   "title": "2025-2026学年法学院（知识产权学院）拟推荐硕士研究生五好学生、优秀学生干部及先进班集体名单公示",
+   "url": "https://fxy.zut.edu.cn/info/1773/47182.htm",
+   "date": "2026-11-11",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-27T21:29:48.657Z",
+   "unit": "法学院"
+  },
+  {
+   "id": "b37e2d62fc1879d5",
+   "sourceId": "law-tzgg",
+   "sourceName": "法学院·通知公告",
+   "school": "4141010465",
+   "title": "法学院（知识产权学院）本科生2025-2026学年校级先进班集体、五好学生、优秀学生干部拟推荐名单公示",
+   "url": "https://fxy.zut.edu.cn/info/1773/46872.htm",
+   "date": "2026-10-26",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-27T21:29:48.657Z",
+   "unit": "法学院"
+  },
+  {
+   "id": "abc4f52457364601",
+   "sourceId": "law-tzgg",
+   "sourceName": "法学院·通知公告",
+   "school": "4141010465",
+   "title": "法学院（知识产权学院）2026年度校设奖学金评审结果的公示",
+   "url": "https://fxy.zut.edu.cn/info/1773/46832.htm",
+   "date": "2026-10-12",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-27T21:29:48.657Z",
+   "unit": "法学院"
+  },
+  {
+   "id": "b7bdff43bbf4daf2",
+   "sourceId": "law-tzgg",
+   "sourceName": "法学院·通知公告",
+   "school": "4141010465",
+   "title": "2027年度中原工学院研究生教育改革与质量提升工程项目公示",
+   "url": "https://fxy.zut.edu.cn/info/1773/46622.htm",
+   "date": "2026-09-28",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-27T21:29:48.657Z",
+   "unit": "法学院"
+  },
+  {
+   "id": "2ebbbc207a9b3934",
+   "sourceId": "law-tzgg",
+   "sourceName": "法学院·通知公告",
+   "school": "4141010465",
+   "title": "2026年法学院（知识产权学院）研究生奖学金名单公示",
+   "url": "https://fxy.zut.edu.cn/info/1773/46522.htm",
+   "date": "2026-09-15",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-27T21:29:48.657Z",
+   "unit": "法学院"
+  },
+  {
+   "id": "9c4a62e4c770fdda",
+   "sourceId": "law-tzgg",
+   "sourceName": "法学院·通知公告",
+   "school": "4141010465",
+   "title": "法学院（知识产权学院）2026-2027学年国家助学金学生名单公示",
+   "url": "https://fxy.zut.edu.cn/info/1773/46462.htm",
+   "date": "2026-09-14",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-27T21:29:48.657Z",
+   "unit": "法学院"
+  },
+  {
+   "id": "6b85a8da2161581e",
+   "sourceId": "law-tzgg",
+   "sourceName": "法学院·通知公告",
+   "school": "4141010465",
+   "title": "法学院（知识产权学院）2026年度国家励志奖学金评审结果的公示",
+   "url": "https://fxy.zut.edu.cn/info/1773/46452.htm",
+   "date": "2026-09-14",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-27T21:29:48.657Z",
+   "unit": "法学院"
+  },
+  {
+   "id": "97ff45a66f1ab5d6",
+   "sourceId": "law-tzgg",
+   "sourceName": "法学院·通知公告",
+   "school": "4141010465",
+   "title": "法学院（知识产权学院）关于2026年高校国家助学贷款名单公示",
+   "url": "https://fxy.zut.edu.cn/info/1773/46442.htm",
+   "date": "2026-09-14",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-27T21:29:48.657Z",
+   "unit": "法学院"
+  },
+  {
+   "id": "0bb1e95121fc112a",
+   "sourceId": "law-tzgg",
+   "sourceName": "法学院·通知公告",
+   "school": "4141010465",
+   "title": "法学院知识产权学院2026年国家奖学金认定结果公示",
+   "url": "https://fxy.zut.edu.cn/info/1773/46432.htm",
+   "date": "2026-09-14",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-27T21:29:48.657Z",
+   "unit": "法学院"
+  },
+  {
+   "id": "5b9ff0bc2fb113c2",
+   "sourceId": "law-tzgg",
+   "sourceName": "法学院·通知公告",
+   "school": "4141010465",
+   "title": "关于法学院（知识产权学院）2026年家庭经济困难学生认定结果的公示",
+   "url": "https://fxy.zut.edu.cn/info/1773/46682.htm",
+   "date": "2026-09-10",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-27T21:29:48.657Z",
+   "unit": "法学院"
+  },
+  {
+   "id": "02a23efe0bbb65ae",
+   "sourceId": "cs-tzgg",
+   "sourceName": "计算机学院·通知公告",
+   "school": "4141010465",
+   "title": "计算机学院2025年度研究生导师立德树人职责履行情况考核结果公示",
+   "url": "https://cs.zut.edu.cn/info/1025/7265.htm",
+   "date": "2026-01-21",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-27T21:29:48.657Z",
+   "unit": "计算机学院"
+  },
+  {
+   "id": "d47c5a60df7cdd3d",
+   "sourceId": "cs-tzgg",
+   "sourceName": "计算机学院·通知公告",
+   "school": "4141010465",
+   "title": "计算机学院2026年春季学期普通本科生转专业工作的通知",
+   "url": "https://cs.zut.edu.cn/info/1025/7235.htm",
+   "date": "2026-01-16",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-27T21:29:48.657Z",
+   "unit": "计算机学院"
+  },
+  {
+   "id": "cca8b8289874706e",
+   "sourceId": "cs-tzgg",
+   "sourceName": "计算机学院·通知公告",
+   "school": "4141010465",
+   "title": "计算机学院2025年教职工师德考核和年度考核结果公示",
+   "url": "https://cs.zut.edu.cn/info/1025/7225.htm",
+   "date": "2026-01-14",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-27T21:29:48.657Z",
+   "unit": "计算机学院"
+  },
+  {
+   "id": "550143a1f8a47dde",
+   "sourceId": "cs-tzgg",
+   "sourceName": "计算机学院·通知公告",
+   "school": "4141010465",
+   "title": "计算机学院2025年职称推荐评审排序结果公示",
+   "url": "https://cs.zut.edu.cn/info/1025/6605.htm",
+   "date": "2025-12-05",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-27T21:29:48.657Z",
+   "unit": "计算机学院"
+  },
+  {
+   "id": "e84f2e55a6a81402",
+   "sourceId": "cs-tzgg",
+   "sourceName": "计算机学院·通知公告",
+   "school": "4141010465",
+   "title": "计算机学院党委2025年度校师德标兵评选结果公示",
+   "url": "https://cs.zut.edu.cn/info/1025/6565.htm",
+   "date": "2025-11-26",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-27T21:29:48.657Z",
+   "unit": "计算机学院"
+  },
+  {
+   "id": "9bdc0bfc4327354b",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4141010465",
+   "title": "关于做好2025届本科毕业论文（设计）检测工作的通知",
+   "url": "https://jwc.zut.edu.cn/content.jsp?urltype=news.NewsContentUrl&wbtreeid=1072&wbnewsid=3814",
+   "date": "2025-04-16",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-27T21:29:51.094Z",
+   "unit": "教务"
+  },
+  {
+   "id": "99947bb752e9d74f",
+   "sourceId": "law-tzgg",
+   "sourceName": "法学院·通知公告",
+   "school": "4141010465",
+   "title": "关于推荐2025年河南省普通高等学校优秀学生赴海外研习交流的公示",
+   "url": "https://fxy.zut.edu.cn/info/1773/36692.htm",
+   "date": "2025-03-24",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-27T21:29:48.657Z",
+   "unit": "法学院"
+  },
+  {
+   "id": "b8ef614b1d9f06ee",
+   "sourceId": "cs-tzgg",
+   "sourceName": "计算机学院·通知公告",
+   "school": "4141010465",
+   "title": "计算机学院2025年春季学期普通本科生转专业工作实施方案",
+   "url": "https://cs.zut.edu.cn/info/1025/5125.htm",
+   "date": "2025-01-09",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-27T21:29:48.657Z",
+   "unit": "计算机学院"
+  },
+  {
+   "id": "6764ccf8233ecadf",
+   "sourceId": "cs-tzgg",
+   "sourceName": "计算机学院·通知公告",
+   "school": "4141010465",
+   "title": "计算机学院2023年度教职工师德考核和年度考核结果公示",
+   "url": "https://cs.zut.edu.cn/info/1025/3747.htm",
+   "date": "2024-06-25",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-27T21:29:48.657Z",
+   "unit": "计算机学院"
+  },
+  {
+   "id": "05b90a1785e37d0b",
+   "sourceId": "cs-tzgg",
+   "sourceName": "计算机学院·通知公告",
+   "school": "4141010465",
+   "title": "关于计算机学院党委会换届选举候选人预备人选的公示",
+   "url": "https://cs.zut.edu.cn/info/1025/3664.htm",
+   "date": "2024-05-16",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-27T21:29:48.657Z",
+   "unit": "计算机学院"
+  }
+ ]
 }

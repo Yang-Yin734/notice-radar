@@ -1,0 +1,35 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//notice-radar//Campus DDL Calendar//ZH
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:齐鲁师范学院 · DDL 日历
+X-WR-CALDESC:齐鲁师范学院公开通知截止日期订阅日历（RFC 5545）
+X-WR-TIMEZONE:Asia/Shanghai
+BEGIN:VEVENT
+UID:2d4b2749c35348f6@notice-radar
+DTSTART;VALUE=DATE:20261018
+DTEND;VALUE=DATE:20261019
+SUMMARY:【截止】关于做好2026年下半年高等学校教师岗前培训考试暨教师资格笔试工作的通知
+DESCRIPTION:来源：体育学院·通知公告\n原文：https://tyxyn.qlnu.edu.cn/info/1120/6583.htm
+URL:https://tyxyn.qlnu.edu.cn/info/1120/6583.htm
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:明天截止：关于做好2026年下半年高等学校教师岗前培训考试暨教师资格笔试工作的通知
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:4221a728549c8829@notice-radar
+DTSTART;VALUE=DATE:20261031
+DTEND;VALUE=DATE:20261101
+SUMMARY:【截止】2027山东研考网上报名信息审核10月26日开始！注意事项来啦！
+DESCRIPTION:来源：体育学院·通知公告\n原文：https://tyxyn.qlnu.edu.cn/info/1120/6743.htm
+URL:https://tyxyn.qlnu.edu.cn/info/1120/6743.htm
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:明天截止：2027山东研考网上报名信息审核10月26日开始！注意事项来啦！
+END:VALARM
+END:VEVENT
+END:VCALENDAR
