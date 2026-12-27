@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//notice-radar//Campus DDL Calendar//ZH
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:太原工业学院 · DDL 日历
+X-WR-CALDESC:太原工业学院公开通知截止日期订阅日历（RFC 5545）
+X-WR-TIMEZONE:Asia/Shanghai
+BEGIN:VEVENT
+UID:ff02507d6d83a8a3@notice-radar
+DTSTART;VALUE=DATE:20261223
+DTEND;VALUE=DATE:20261224
+SUMMARY:【截止】关于组织太原工业学院2027年全国大学生英语竞赛（NECCS）报名的通知2026-12-23
+DESCRIPTION:来源：教务·通知公告\n原文：https://jwc.tit.edu.cn/info/1106/8368.htm
+URL:https://jwc.tit.edu.cn/info/1106/8368.htm
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:明天截止：关于组织太原工业学院2027年全国大学生英语竞赛（NECCS）报名的通知2026-12-23
+END:VALARM
+END:VEVENT
+END:VCALENDAR

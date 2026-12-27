@@ -3,8 +3,8 @@
  "name": "锦州医科大学",
  "province": "辽宁省",
  "city": "锦州市",
- "generatedAt": "2026-12-27T09:32:31.831Z",
- "total": 14,
+ "generatedAt": "2026-12-27T16:44:00.047Z",
+ "total": 16,
  "bySource": [
   {
    "sourceId": "jwc-tzgg",
@@ -20,6 +20,11 @@
    "sourceId": "jzmu2h-tzgg",
    "sourceName": "口腔医学院·通知公告",
    "count": 3
+  },
+  {
+   "sourceId": "pharm-tzgg",
+   "sourceName": "药学院·通知公告",
+   "count": 2
   },
   {
    "sourceId": "food-tzgg",
@@ -61,6 +66,14 @@
    "count": 2
   },
   {
+   "id": "药学院",
+   "name": "药学院",
+   "sources": [
+    "药学院·通知公告"
+   ],
+   "count": 2
+  },
+  {
    "id": "护理学院",
    "name": "护理学院",
    "sources": [],
@@ -69,12 +82,6 @@
   {
    "id": "基础医学院",
    "name": "基础医学院",
-   "sources": [],
-   "count": 0
-  },
-  {
-   "id": "药学院",
-   "name": "药学院",
    "sources": [],
    "count": 0
   }
@@ -126,7 +133,7 @@
  "sourceChecks": {
   "jwc-tzgg": {
    "name": "教务·通知公告",
-   "checkedAt": "2026-12-27T02:27:13.616Z",
+   "checkedAt": "2026-12-27T16:40:44.988Z",
    "lastSuccessAt": "2026-12-13T23:31:40.927Z",
    "outcome": "network",
    "status": null,
@@ -134,31 +141,31 @@
   },
   "med-tzgg": {
    "name": "智能医学学院·通知公告",
-   "checkedAt": "2026-12-27T02:27:12.620Z",
-   "lastSuccessAt": "2026-12-27T02:27:12.620Z",
+   "checkedAt": "2026-12-27T16:40:43.685Z",
+   "lastSuccessAt": "2026-12-27T16:40:43.685Z",
    "outcome": "ok",
    "status": 200,
    "items": 27
   },
   "pharm-tzgg": {
    "name": "药学院·通知公告",
-   "checkedAt": "2026-12-27T02:27:12.620Z",
-   "lastSuccessAt": null,
+   "checkedAt": "2026-12-27T16:40:43.685Z",
+   "lastSuccessAt": "2026-12-27T16:40:43.685Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 37
+  },
+  "jzmu2h-tzgg": {
+   "name": "口腔医学院·通知公告",
+   "checkedAt": "2026-12-27T16:40:43.685Z",
+   "lastSuccessAt": "2026-12-27T02:27:12.620Z",
    "outcome": "network",
    "status": null,
    "items": 0
   },
-  "jzmu2h-tzgg": {
-   "name": "口腔医学院·通知公告",
-   "checkedAt": "2026-12-27T02:27:12.620Z",
-   "lastSuccessAt": "2026-12-27T02:27:12.620Z",
-   "outcome": "ok",
-   "status": 200,
-   "items": 15
-  },
   "nursing-tzgg": {
    "name": "护理学院·通知公告",
-   "checkedAt": "2026-12-27T02:27:12.620Z",
+   "checkedAt": "2026-12-27T16:40:43.685Z",
    "lastSuccessAt": null,
    "outcome": "network",
    "status": null,
@@ -166,16 +173,16 @@
   },
   "jcxy-tzgg": {
    "name": "基础医学院·通知公告",
-   "checkedAt": "2026-12-27T02:27:12.620Z",
-   "lastSuccessAt": "2026-12-27T02:27:12.620Z",
+   "checkedAt": "2026-12-27T16:40:43.685Z",
+   "lastSuccessAt": "2026-12-27T16:40:43.685Z",
    "outcome": "ok",
    "status": 200,
    "items": 15
   },
   "food-tzgg": {
    "name": "食品与健康学院·通知公告",
-   "checkedAt": "2026-12-27T02:27:12.620Z",
-   "lastSuccessAt": "2026-12-27T02:27:12.620Z",
+   "checkedAt": "2026-12-27T16:40:43.685Z",
+   "lastSuccessAt": "2026-12-27T16:40:43.685Z",
    "outcome": "ok",
    "status": 200,
    "items": 15
@@ -303,6 +310,21 @@
    "unit": "口腔医学院"
   },
   {
+   "id": "c665037f5f0a7cf3",
+   "sourceId": "pharm-tzgg",
+   "sourceName": "药学院·通知公告",
+   "school": "4121010160",
+   "title": "药物临床试验研究与管理微专业人才培养方案",
+   "url": "https://yxy.jzmu.edu.cn/info/1073/2679.htm",
+   "date": "2025-08-01",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-27T16:40:43.709Z",
+   "unit": "药学院"
+  },
+  {
    "id": "12c02d3534517970",
    "sourceId": "med-tzgg",
    "sourceName": "智能医学学院·通知公告",
@@ -316,6 +338,21 @@
    "tier": "digest",
    "firstSeenAt": "2026-12-27T02:27:12.645Z",
    "unit": "智能医学学院"
+  },
+  {
+   "id": "903fe23006f312e8",
+   "sourceId": "pharm-tzgg",
+   "sourceName": "药学院·通知公告",
+   "school": "4121010160",
+   "title": "药学院2024年度青年教师教学竞赛实施方案",
+   "url": "https://yxy.jzmu.edu.cn/info/1073/2460.htm",
+   "date": "2024-11-20",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-27T16:40:43.709Z",
+   "unit": "药学院"
   },
   {
    "id": "d6f981ff489a886b",

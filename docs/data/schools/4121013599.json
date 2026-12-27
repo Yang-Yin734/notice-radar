@@ -3,9 +3,24 @@
  "name": "大连艺术学院",
  "province": "辽宁省",
  "city": "大连市",
- "generatedAt": "2026-12-27T09:32:31.831Z",
- "total": 5,
+ "generatedAt": "2026-12-27T16:44:00.047Z",
+ "total": 24,
  "bySource": [
+  {
+   "sourceId": "cyy-tzgg",
+   "sourceName": "创新创业学院·通知公告",
+   "count": 8
+  },
+  {
+   "sourceId": "education-tzgg",
+   "sourceName": "素质教育学院·通知公告",
+   "count": 2
+  },
+  {
+   "sourceId": "fzxy-tzgg",
+   "sourceName": "服装学院·通知公告",
+   "count": 9
+  },
   {
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
@@ -13,6 +28,22 @@
   }
  ],
  "units": [
+  {
+   "id": "服装学院",
+   "name": "服装学院",
+   "sources": [
+    "服装学院·通知公告"
+   ],
+   "count": 9
+  },
+  {
+   "id": "创新创业学院",
+   "name": "创新创业学院",
+   "sources": [
+    "创新创业学院·通知公告"
+   ],
+   "count": 8
+  },
   {
    "id": "教务",
    "name": "教务",
@@ -22,22 +53,12 @@
    "count": 5
   },
   {
-   "id": "创新创业学院",
-   "name": "创新创业学院",
-   "sources": [],
-   "count": 0
-  },
-  {
-   "id": "服装学院",
-   "name": "服装学院",
-   "sources": [],
-   "count": 0
-  },
-  {
    "id": "素质教育学院",
    "name": "素质教育学院",
-   "sources": [],
-   "count": 0
+   "sources": [
+    "素质教育学院·通知公告"
+   ],
+   "count": 2
   },
   {
    "id": "文化艺术管理学院",
@@ -81,46 +102,332 @@
  "sourceChecks": {
   "jwc-tzgg": {
    "name": "教务·通知公告",
-   "checkedAt": "2026-12-27T02:29:22.446Z",
-   "lastSuccessAt": "2026-12-26T18:45:45.461Z",
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-27T16:41:43.791Z",
+   "lastSuccessAt": "2026-12-27T16:41:43.791Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 19
   },
   "cyy-tzgg": {
    "name": "创新创业学院·通知公告",
-   "checkedAt": "2026-12-27T02:29:12.093Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-27T16:41:41.897Z",
+   "lastSuccessAt": "2026-12-27T16:41:41.897Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 25
   },
   "sem-tzgg": {
    "name": "文化艺术管理学院·通知公告",
-   "checkedAt": "2026-12-27T02:29:12.093Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-27T16:41:41.897Z",
+   "lastSuccessAt": "2026-12-27T16:41:41.897Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 5
   },
   "education-tzgg": {
    "name": "素质教育学院·通知公告",
-   "checkedAt": "2026-12-27T02:29:12.093Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-27T16:41:41.897Z",
+   "lastSuccessAt": "2026-12-27T16:41:41.897Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 5
   },
   "fzxy-tzgg": {
    "name": "服装学院·通知公告",
-   "checkedAt": "2026-12-27T02:29:12.093Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-27T16:41:41.897Z",
+   "lastSuccessAt": "2026-12-27T16:41:41.897Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 25
   }
  },
  "items": [
+  {
+   "id": "2bd995c487923bf5",
+   "sourceId": "cyy-tzgg",
+   "sourceName": "创新创业学院·通知公告",
+   "school": "4121013599",
+   "title": "关于举办第九届全国大学生创新体验竞赛大连艺术学院校赛的通知",
+   "url": "https://cyy.dac.edu.cn/detail/1487_60072e0b2d5c108a5c84020c589f5003.html",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-27T16:41:41.922Z",
+   "unit": "创新创业学院"
+  },
+  {
+   "id": "b1a8a737db5b8839",
+   "sourceId": "cyy-tzgg",
+   "sourceName": "创新创业学院·通知公告",
+   "school": "4121013599",
+   "title": "关于大连艺术学院 2024-2025 学年创新创业奖学金评审结果的公示",
+   "url": "https://cyy.dac.edu.cn/detail/1487_0f3280bd1e039e78ad227acf86475f29.html",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-27T16:41:41.922Z",
+   "unit": "创新创业学院"
+  },
+  {
+   "id": "2165a7574fb804b5",
+   "sourceId": "cyy-tzgg",
+   "sourceName": "创新创业学院·通知公告",
+   "school": "4121013599",
+   "title": "关于推荐 2025 年辽宁省创新创业教育建设项目名单的公示",
+   "url": "https://cyy.dac.edu.cn/detail/1487_d0482277bc5c8da96d01fefbd7476f73.html",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-27T16:41:41.922Z",
+   "unit": "创新创业学院"
+  },
+  {
+   "id": "0ee64dce8fa6c005",
+   "sourceId": "cyy-tzgg",
+   "sourceName": "创新创业学院·通知公告",
+   "school": "4121013599",
+   "title": "关于 2024 年大连艺术学院大学生创新创业训练计划项目立项结果的公示",
+   "url": "https://cyy.dac.edu.cn/detail/1487_8a91599b431cc21407b79d164668f3ab.html",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-27T16:41:41.922Z",
+   "unit": "创新创业学院"
+  },
+  {
+   "id": "d490f35cb7353a21",
+   "sourceId": "cyy-tzgg",
+   "sourceName": "创新创业学院·通知公告",
+   "school": "4121013599",
+   "title": "关于公布大连艺术学院 2024 年“挑战杯”大学生创业计划竞赛校赛推荐项目的通知",
+   "url": "https://cyy.dac.edu.cn/detail/1487_8eedddd3ae637ff56f394a7e6c014cc1.html",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-27T16:41:41.922Z",
+   "unit": "创新创业学院"
+  },
+  {
+   "id": "d1bcff838428ac71",
+   "sourceId": "cyy-tzgg",
+   "sourceName": "创新创业学院·通知公告",
+   "school": "4121013599",
+   "title": "关于2024 年大连艺术学院大学生创新创业训练计划项目立项结果的公示",
+   "url": "https://cyy.dac.edu.cn/detail/1487_53ee3253b68c7a83cf383340619a07d8.html",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-27T16:41:41.922Z",
+   "unit": "创新创业学院"
+  },
+  {
+   "id": "389bac224e299665",
+   "sourceId": "cyy-tzgg",
+   "sourceName": "创新创业学院·通知公告",
+   "school": "4121013599",
+   "title": "关于中国国际大学生创新大赛（2024）校赛获奖项目公示",
+   "url": "https://cyy.dac.edu.cn/detail/1487_94d16cf6a3f0e12be4db66f35017ed39.html",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-27T16:41:41.922Z",
+   "unit": "创新创业学院"
+  },
+  {
+   "id": "6a67bf548f470eff",
+   "sourceId": "cyy-tzgg",
+   "sourceName": "创新创业学院·通知公告",
+   "school": "4121013599",
+   "title": "关于表彰大连艺术学院2022-2023学年创新创业奖学金获奖学生的决定",
+   "url": "https://cyy.dac.edu.cn/detail/1487_730b6d0bfdea71e87612ebea3436c7b9.html",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-27T16:41:41.922Z",
+   "unit": "创新创业学院"
+  },
+  {
+   "id": "6253d210cbb33aba",
+   "sourceId": "education-tzgg",
+   "sourceName": "素质教育学院·通知公告",
+   "school": "4121013599",
+   "title": "关于公布2025年度高校基本科研项目立项名单的通知",
+   "url": "https://szb.dac.edu.cn/detail/2242_6f1da1b127848541647ba19933461d66.html",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-27T16:41:41.922Z",
+   "unit": "素质教育学院"
+  },
+  {
+   "id": "b6db4eccf2f4d21d",
+   "sourceId": "education-tzgg",
+   "sourceName": "素质教育学院·通知公告",
+   "school": "4121013599",
+   "title": "关于公布辽宁省民办教育协会教育科学研究2025年度立项课题名单的通知",
+   "url": "https://szb.dac.edu.cn/detail/2242_2c7cca2ee56a9fdd04eee114b079460a.html",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-27T16:41:41.922Z",
+   "unit": "素质教育学院"
+  },
+  {
+   "id": "e919e5e23a4cdd9a",
+   "sourceId": "fzxy-tzgg",
+   "sourceName": "服装学院·通知公告",
+   "school": "4121013599",
+   "title": "“织界”主题毕业设计展演预热",
+   "url": "https://fzxy.dac.edu.cn/detail/2361_b0520dbff599a6787b313175cb1c6a34.html",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-27T16:41:41.922Z",
+   "unit": "服装学院"
+  },
+  {
+   "id": "1e9171203b31f6f5",
+   "sourceId": "fzxy-tzgg",
+   "sourceName": "服装学院·通知公告",
+   "school": "4121013599",
+   "title": "2024年辽宁省高等院校教师金课大赛拟推荐名单公示",
+   "url": "https://fzxy.dac.edu.cn/detail/2361_f647381333c4fac323c5dbe710c23ada.html",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-27T16:41:41.922Z",
+   "unit": "服装学院"
+  },
+  {
+   "id": "4bd9b4b0b7a7d2c3",
+   "sourceId": "fzxy-tzgg",
+   "sourceName": "服装学院·通知公告",
+   "school": "4121013599",
+   "title": "关于 2024 年下半年全国大学英语四、六级考试报名的通知",
+   "url": "https://fzxy.dac.edu.cn/detail/2361_97d35d42d0c66e6b051019bcd7df6fc3.html",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2024-09-16",
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-27T16:41:41.922Z",
+   "unit": "服装学院"
+  },
+  {
+   "id": "53aec10ccc822a81",
+   "sourceId": "fzxy-tzgg",
+   "sourceName": "服装学院·通知公告",
+   "school": "4121013599",
+   "title": "征集2025届毕业设计主题的通知",
+   "url": "https://fzxy.dac.edu.cn/detail/2361_ea367cc24c204171dbc0b0df809477d4.html",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-27T16:41:41.922Z",
+   "unit": "服装学院"
+  },
+  {
+   "id": "9d0528f9aaffaa19",
+   "sourceId": "fzxy-tzgg",
+   "sourceName": "服装学院·通知公告",
+   "school": "4121013599",
+   "title": "关于公布辽宁省教育科学“十四五”规划 2024 年度课题立项名单的通知",
+   "url": "https://fzxy.dac.edu.cn/detail/2361_1ae81344d07fe275dac1559c6da46af1.html",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-27T16:41:41.922Z",
+   "unit": "服装学院"
+  },
+  {
+   "id": "5ef907b12c97bde9",
+   "sourceId": "fzxy-tzgg",
+   "sourceName": "服装学院·通知公告",
+   "school": "4121013599",
+   "title": "关于中国艺术职业教育学会科学研究项目拟推荐项目的公示",
+   "url": "https://fzxy.dac.edu.cn/detail/2361_1e8b0390e46164c3efb9f9b21d58c7e0.html",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-27T16:41:41.922Z",
+   "unit": "服装学院"
+  },
+  {
+   "id": "2411ad909513ab56",
+   "sourceId": "fzxy-tzgg",
+   "sourceName": "服装学院·通知公告",
+   "school": "4121013599",
+   "title": "大连艺术学院“两优一先”拟表彰对象的公示服装学院学生党支部及师生均获得奖项",
+   "url": "https://fzxy.dac.edu.cn/detail/2361_1964df5702928d1889bc8e45b4363241.html",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-27T16:41:41.922Z",
+   "unit": "服装学院"
+  },
+  {
+   "id": "49600e6ba67df426",
+   "sourceId": "fzxy-tzgg",
+   "sourceName": "服装学院·通知公告",
+   "school": "4121013599",
+   "title": "关于推荐第五批“兴辽英才计划” 申报人员名单的公示",
+   "url": "https://fzxy.dac.edu.cn/detail/2361_c31a99cf097edc332ba5fbca4da3681b.html",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-27T16:41:41.922Z",
+   "unit": "服装学院"
+  },
+  {
+   "id": "df210e66b10cd914",
+   "sourceId": "fzxy-tzgg",
+   "sourceName": "服装学院·通知公告",
+   "school": "4121013599",
+   "title": "大创中期路演通知",
+   "url": "https://fzxy.dac.edu.cn/detail/2361_1086f508667a2d3187b14619aa3d9f31.html",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-27T16:41:41.922Z",
+   "unit": "服装学院"
+  },
   {
    "id": "d8f95bc263c43206",
    "sourceId": "jwc-tzgg",

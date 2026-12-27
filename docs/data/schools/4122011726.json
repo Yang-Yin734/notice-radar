@@ -3,13 +3,13 @@
  "name": "长春大学",
  "province": "吉林省",
  "city": "长春市",
- "generatedAt": "2026-12-27T09:32:31.831Z",
- "total": 31,
+ "generatedAt": "2026-12-27T16:44:00.047Z",
+ "total": 34,
  "bySource": [
   {
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
-   "count": 5
+   "count": 8
   },
   {
    "sourceId": "sem-tzgg",
@@ -55,7 +55,7 @@
    "sources": [
     "教务·通知公告"
    ],
-   "count": 5
+   "count": 8
   },
   {
    "id": "机械与车辆工程学院",
@@ -121,23 +121,23 @@
  "sourceChecks": {
   "jwc-tzgg": {
    "name": "教务·通知公告",
-   "checkedAt": "2026-12-27T02:31:53.598Z",
-   "lastSuccessAt": "2026-12-14T03:59:41.389Z",
+   "checkedAt": "2026-12-27T16:43:59.554Z",
+   "lastSuccessAt": "2026-12-27T16:43:59.554Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 10
+  },
+  "sem-tzgg": {
+   "name": "管理学院·通知公告",
+   "checkedAt": "2026-12-27T16:43:50.088Z",
+   "lastSuccessAt": "2026-12-27T02:31:52.356Z",
    "outcome": "network",
    "status": null,
    "items": 0
   },
-  "sem-tzgg": {
-   "name": "管理学院·通知公告",
-   "checkedAt": "2026-12-27T02:31:52.356Z",
-   "lastSuccessAt": "2026-12-27T02:31:52.356Z",
-   "outcome": "ok",
-   "status": 200,
-   "items": 18
-  },
   "cs-tzgg": {
    "name": "计算机科学技术学院、网络安全学院·通知公告",
-   "checkedAt": "2026-12-27T02:31:52.356Z",
+   "checkedAt": "2026-12-27T16:43:50.088Z",
    "lastSuccessAt": null,
    "outcome": "network",
    "status": null,
@@ -145,30 +145,60 @@
   },
   "ee-tzgg": {
    "name": "电子信息工程学院·通知公告",
-   "checkedAt": "2026-12-27T02:31:52.356Z",
+   "checkedAt": "2026-12-27T16:43:50.088Z",
    "lastSuccessAt": "2026-12-27T02:31:52.356Z",
-   "outcome": "ok",
-   "status": 200,
-   "items": 10
+   "outcome": "network",
+   "status": null,
+   "items": 0
   },
   "foreign-tzgg": {
    "name": "外国语学院·通知公告",
-   "checkedAt": "2026-12-27T02:31:52.356Z",
+   "checkedAt": "2026-12-27T16:43:50.088Z",
    "lastSuccessAt": "2026-12-27T02:31:52.356Z",
-   "outcome": "ok",
-   "status": 200,
-   "items": 8
+   "outcome": "network",
+   "status": null,
+   "items": 0
   },
   "me-tzgg": {
    "name": "机械与车辆工程学院·通知公告",
-   "checkedAt": "2026-12-27T02:31:52.356Z",
+   "checkedAt": "2026-12-27T16:43:50.088Z",
    "lastSuccessAt": "2026-12-27T02:31:52.356Z",
-   "outcome": "ok",
-   "status": 200,
-   "items": 23
+   "outcome": "network",
+   "status": null,
+   "items": 0
   }
  },
  "items": [
+  {
+   "id": "4630d8753b801faa",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4122011726",
+   "title": "2027年各专业转专业预科课及接收人数",
+   "url": "https://jwc.ccu.edu.cn/info/1062/14426.htm",
+   "date": "2026-12-23",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-27T16:43:59.578Z",
+   "unit": "教务"
+  },
+  {
+   "id": "cc25a34bc4d6a856",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4122011726",
+   "title": "关于2027年本科学生转专业工作有关事宜的通知",
+   "url": "https://jwc.ccu.edu.cn/info/1062/14416.htm",
+   "date": "2026-12-23",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-27T16:43:59.578Z",
+   "unit": "教务"
+  },
   {
    "id": "aaabecee22c5c2e5",
    "sourceId": "jwc-tzgg",
@@ -396,6 +426,21 @@
    "tier": "urgent",
    "firstSeenAt": "2026-12-27T02:31:52.381Z",
    "unit": "管理学院"
+  },
+  {
+   "id": "94f908285f0e5627",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4122011726",
+   "title": "2027年转专业各学院联系方式",
+   "url": "https://jwc.ccu.edu.cn/info/1062/14446.htm",
+   "date": "2025-12-18",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-27T16:43:59.578Z",
+   "unit": "教务"
   },
   {
    "id": "2d4620e4ec63802b",

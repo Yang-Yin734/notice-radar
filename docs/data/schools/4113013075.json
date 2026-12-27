@@ -3,15 +3,23 @@
  "name": "河北美术学院",
  "province": "河北省",
  "city": "石家庄市",
- "generatedAt": "2026-12-27T09:32:31.831Z",
- "total": 0,
- "bySource": [],
+ "generatedAt": "2026-12-27T16:44:00.047Z",
+ "total": 5,
+ "bySource": [
+  {
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "count": 5
+  }
+ ],
  "units": [
   {
    "id": "教务",
    "name": "教务",
-   "sources": [],
-   "count": 0
+   "sources": [
+    "教务·通知公告"
+   ],
+   "count": 5
   }
  ],
  "sourceCatalog": [
@@ -22,6 +30,91 @@
    "unit": "教务"
   }
  ],
- "sourceChecks": {},
- "items": []
+ "sourceChecks": {
+  "jwc-tzgg": {
+   "name": "教务·通知公告",
+   "checkedAt": "2026-12-27T16:36:07.248Z",
+   "lastSuccessAt": "2026-12-27T16:36:07.248Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 7
+  }
+ },
+ "items": [
+  {
+   "id": "507febce3092a910",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4113013075",
+   "title": "河北美术学院2026级拟转专业学生名单公示",
+   "url": "http://njwc.hbafa.edu.cn/info/1016/1988.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-27T16:36:07.274Z",
+   "unit": "教务"
+  },
+  {
+   "id": "bdfd920895171e0d",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4113013075",
+   "title": "河北美术学院学生退学情况公示",
+   "url": "http://njwc.hbafa.edu.cn/info/1016/1979.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-27T16:36:07.274Z",
+   "unit": "教务"
+  },
+  {
+   "id": "52cbafef15c9a313",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4113013075",
+   "title": "关于2026年度本科专业设置与调整的公示",
+   "url": "http://njwc.hbafa.edu.cn/info/1016/1952.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-27T16:36:07.274Z",
+   "unit": "教务"
+  },
+  {
+   "id": "cdbef3a93e728234",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4113013075",
+   "title": "关于省级一流本科课程推荐结果的公示",
+   "url": "http://njwc.hbafa.edu.cn/info/1016/1871.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-27T16:36:07.274Z",
+   "unit": "教务"
+  },
+  {
+   "id": "a48a532680c16d50",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4113013075",
+   "title": "河北美术学院2025级拟转专业学生名单公示",
+   "url": "http://njwc.hbafa.edu.cn/info/1016/1812.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-27T16:36:07.274Z",
+   "unit": "教务"
+  }
+ ]
 }

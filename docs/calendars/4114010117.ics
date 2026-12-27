@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//notice-radar//Campus DDL Calendar//ZH
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:长治医学院 · DDL 日历
+X-WR-CALDESC:长治医学院公开通知截止日期订阅日历（RFC 5545）
+X-WR-TIMEZONE:Asia/Shanghai
+BEGIN:VEVENT
+UID:ded2f903f83094b5@notice-radar
+DTSTART;VALUE=DATE:20260918
+DTEND;VALUE=DATE:20260919
+SUMMARY:【截止】关于2026年12月份全国大学英语四六级考试报名通知
+DESCRIPTION:来源：教务·通知公告\n原文：https://jwc.czmc.edu.cn/info/1441/32251.htm
+URL:https://jwc.czmc.edu.cn/info/1441/32251.htm
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:明天截止：关于2026年12月份全国大学英语四六级考试报名通知
+END:VALARM
+END:VEVENT
+END:VCALENDAR

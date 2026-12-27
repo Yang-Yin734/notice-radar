@@ -3,33 +3,62 @@
  "name": "晋中健康学院",
  "province": "山西省",
  "city": "晋中市",
- "generatedAt": "2026-12-27T09:32:31.831Z",
- "total": 0,
- "bySource": [],
+ "generatedAt": "2026-12-27T16:44:00.047Z",
+ "total": 11,
+ "bySource": [
+  {
+   "sourceId": "med-tzgg",
+   "sourceName": "医学技术学院·通知公告",
+   "count": 2
+  },
+  {
+   "sourceId": "kyxy-tzgg",
+   "sourceName": "康养学院·通知公告",
+   "count": 4
+  },
+  {
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "count": 4
+  },
+  {
+   "sourceId": "marxism-tzgg",
+   "sourceName": "马克思主义学院·通知公告",
+   "count": 1
+  }
+ ],
  "units": [
   {
    "id": "教务",
    "name": "教务",
-   "sources": [],
-   "count": 0
+   "sources": [
+    "教务·通知公告"
+   ],
+   "count": 4
   },
   {
    "id": "康养学院",
    "name": "康养学院",
-   "sources": [],
-   "count": 0
-  },
-  {
-   "id": "马克思主义学院",
-   "name": "马克思主义学院",
-   "sources": [],
-   "count": 0
+   "sources": [
+    "康养学院·通知公告"
+   ],
+   "count": 4
   },
   {
    "id": "医学技术学院",
    "name": "医学技术学院",
-   "sources": [],
-   "count": 0
+   "sources": [
+    "医学技术学院·通知公告"
+   ],
+   "count": 2
+  },
+  {
+   "id": "马克思主义学院",
+   "name": "马克思主义学院",
+   "sources": [
+    "马克思主义学院·通知公告"
+   ],
+   "count": 1
   }
  ],
  "sourceCatalog": [
@@ -58,6 +87,205 @@
    "unit": "马克思主义学院"
   }
  ],
- "sourceChecks": {},
- "items": []
+ "sourceChecks": {
+  "med-tzgg": {
+   "name": "医学技术学院·通知公告",
+   "checkedAt": "2026-12-27T16:38:34.948Z",
+   "lastSuccessAt": "2026-12-27T16:38:34.948Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 16
+  },
+  "kyxy-tzgg": {
+   "name": "康养学院·通知公告",
+   "checkedAt": "2026-12-27T16:38:34.948Z",
+   "lastSuccessAt": "2026-12-27T16:38:34.948Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 26
+  },
+  "marxism-tzgg": {
+   "name": "马克思主义学院·通知公告",
+   "checkedAt": "2026-12-27T16:38:34.948Z",
+   "lastSuccessAt": "2026-12-27T16:38:34.948Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 6
+  },
+  "jwc-tzgg": {
+   "name": "教务·通知公告",
+   "checkedAt": "2026-12-27T16:38:37.537Z",
+   "lastSuccessAt": "2026-12-27T16:38:37.537Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 5
+  }
+ },
+ "items": [
+  {
+   "id": "da39834d5daafe5d",
+   "sourceId": "med-tzgg",
+   "sourceName": "医学技术学院·通知公告",
+   "school": "4114013598",
+   "title": "关于做好2026-2027学年第一学期期末考试工作的通知",
+   "url": "https://yjxy.jzjkxy.com/detail/tzgg/767535.html",
+   "date": "2026-12-22",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-27T16:38:34.971Z",
+   "unit": "医学技术学院"
+  },
+  {
+   "id": "dd1d9b245ad965ca",
+   "sourceId": "kyxy-tzgg",
+   "sourceName": "康养学院·通知公告",
+   "school": "4114013598",
+   "title": "康复专业知识竞赛决赛晋级名单公示",
+   "url": "https://kyxy.jzjkxy.com/detail/tzgg/765742.html",
+   "date": "2026-12-15",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-27T16:38:34.971Z",
+   "unit": "康养学院"
+  },
+  {
+   "id": "6169945e0b4f1633",
+   "sourceId": "kyxy-tzgg",
+   "sourceName": "康养学院·通知公告",
+   "school": "4114013598",
+   "title": "康复专业知识竞赛初赛成绩公告",
+   "url": "https://kyxy.jzjkxy.com/detail/tzgg/764987.html",
+   "date": "2026-12-11",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-27T16:38:34.971Z",
+   "unit": "康养学院"
+  },
+  {
+   "id": "c5faa1880a77891f",
+   "sourceId": "kyxy-tzgg",
+   "sourceName": "康养学院·通知公告",
+   "school": "4114013598",
+   "title": "关于举办2026年康复专业知识竞赛的通知",
+   "url": "https://kyxy.jzjkxy.com/detail/tzgg/394270.html",
+   "date": "2026-11-16",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-27T16:38:34.971Z",
+   "unit": "康养学院"
+  },
+  {
+   "id": "7f245ff8b95e0d85",
+   "sourceId": "med-tzgg",
+   "sourceName": "医学技术学院·通知公告",
+   "school": "4114013598",
+   "title": "2026年大学英语四级摸底考试合格人员名单",
+   "url": "https://yjxy.jzjkxy.com/detail/tzgg/388309.html",
+   "date": "2026-09-14",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-27T16:38:34.971Z",
+   "unit": "医学技术学院"
+  },
+  {
+   "id": "97cbafdbecc393e6",
+   "sourceId": "kyxy-tzgg",
+   "sourceName": "康养学院·通知公告",
+   "school": "4114013598",
+   "title": "康养学院2026年青年教师教学竞赛实施方案",
+   "url": "https://kyxy.jzjkxy.com/detail/tzgg/381968.html",
+   "date": "2026-06-02",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-27T16:38:34.971Z",
+   "unit": "康养学院"
+  },
+  {
+   "id": "1a72255ca688b182",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4114013598",
+   "title": "05·122026 关于印发《晋中健康学院学籍、学历管理制度》的通知",
+   "url": "https://jwc.jzjkxy.com/detail/xjgltz/379338.html",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-27T16:38:37.563Z",
+   "unit": "教务"
+  },
+  {
+   "id": "67fcb1f68045b207",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4114013598",
+   "title": "04·072026 关于2025级本、专科生转专业名单的通知",
+   "url": "https://jwc.jzjkxy.com/detail/xjgltz/374963.html",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-27T16:38:37.563Z",
+   "unit": "教务"
+  },
+  {
+   "id": "5717ce4a37b89464",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4114013598",
+   "title": "03·112026 关于开展2025级本、专科生转专业工作的通知",
+   "url": "https://jwc.jzjkxy.com/detail/xjgltz/371260.html",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-27T16:38:37.563Z",
+   "unit": "教务"
+  },
+  {
+   "id": "bba19a97ea3ed8a8",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4114013598",
+   "title": "11·282025 关于《晋中健康学院学生转专业管理办法》的通知",
+   "url": "https://jwc.jzjkxy.com/detail/xjgltz/364123.html",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-27T16:38:37.563Z",
+   "unit": "教务"
+  },
+  {
+   "id": "062819b6a1f827f8",
+   "sourceId": "marxism-tzgg",
+   "sourceName": "马克思主义学院·通知公告",
+   "school": "4114013598",
+   "title": "关于做好2026-2027学年第一学期期末考试工作的通知",
+   "url": "https://mks.jzjkxy.com/detail/tzgg/768319.html",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-27T16:38:34.971Z",
+   "unit": "马克思主义学院"
+  }
+ ]
 }
