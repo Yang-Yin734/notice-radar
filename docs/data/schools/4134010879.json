@@ -3,33 +3,62 @@
  "name": "安徽科技学院",
  "province": "安徽省",
  "city": "滁州市",
- "generatedAt": "2026-12-28T09:52:36.922Z",
- "total": 0,
- "bySource": [],
+ "generatedAt": "2026-12-28T20:55:56.722Z",
+ "total": 23,
+ "bySource": [
+  {
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "count": 9
+  },
+  {
+   "sourceId": "sem-tzgg",
+   "sourceName": "管理学院·通知公告",
+   "count": 4
+  },
+  {
+   "sourceId": "chem-tzgg",
+   "sourceName": "化学与材料工程学院·通知公告",
+   "count": 8
+  },
+  {
+   "sourceId": "foreign-tzgg",
+   "sourceName": "人文与外国语学院·通知公告",
+   "count": 2
+  }
+ ],
  "units": [
   {
-   "id": "管理学院",
-   "name": "管理学院",
-   "sources": [],
-   "count": 0
+   "id": "教务",
+   "name": "教务",
+   "sources": [
+    "教务·通知公告"
+   ],
+   "count": 9
   },
   {
    "id": "化学与材料工程学院",
    "name": "化学与材料工程学院",
-   "sources": [],
-   "count": 0
+   "sources": [
+    "化学与材料工程学院·通知公告"
+   ],
+   "count": 8
   },
   {
-   "id": "教务",
-   "name": "教务",
-   "sources": [],
-   "count": 0
+   "id": "管理学院",
+   "name": "管理学院",
+   "sources": [
+    "管理学院·通知公告"
+   ],
+   "count": 4
   },
   {
    "id": "人文与外国语学院",
    "name": "人文与外国语学院",
-   "sources": [],
-   "count": 0
+   "sources": [
+    "人文与外国语学院·通知公告"
+   ],
+   "count": 2
   }
  ],
  "sourceCatalog": [
@@ -58,6 +87,390 @@
    "unit": "人文与外国语学院"
   }
  ],
- "sourceChecks": {},
- "items": []
+ "sourceChecks": {
+  "sem-tzgg": {
+   "name": "管理学院·通知公告",
+   "checkedAt": "2026-12-28T20:46:21.554Z",
+   "lastSuccessAt": "2026-12-28T20:46:21.554Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 32
+  },
+  "chem-tzgg": {
+   "name": "化学与材料工程学院·通知公告",
+   "checkedAt": "2026-12-28T20:46:21.554Z",
+   "lastSuccessAt": "2026-12-28T20:46:21.554Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 13
+  },
+  "foreign-tzgg": {
+   "name": "人文与外国语学院·通知公告",
+   "checkedAt": "2026-12-28T20:46:21.554Z",
+   "lastSuccessAt": "2026-12-28T20:46:21.554Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 18
+  },
+  "jwc-tzgg": {
+   "name": "教务·通知公告",
+   "checkedAt": "2026-12-28T20:46:23.815Z",
+   "lastSuccessAt": "2026-12-28T20:46:23.815Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 20
+  }
+ },
+ "items": [
+  {
+   "id": "1a8f267729e06665",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4134010879",
+   "title": "教务处关于做好2026-2027学年第一学期转专业工作的通知",
+   "url": "https://www.ahstu.edu.cn/jwc/info/1887/13050.htm",
+   "date": "2026-12-02",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T20:46:23.841Z",
+   "unit": "教务"
+  },
+  {
+   "id": "ad356797db417958",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4134010879",
+   "title": "关于开展2026-2027学年第一学期实验室安全教育线上课程学习与考试的通知",
+   "url": "https://www.ahstu.edu.cn/jwc/info/1887/12970.htm",
+   "date": "2026-11-12",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T20:46:23.841Z",
+   "unit": "教务"
+  },
+  {
+   "id": "271e9fb0b89fcde9",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4134010879",
+   "title": "安徽科技工程大学2026年安徽省本科师范院校教师智慧教学大赛校赛结果公示",
+   "url": "https://www.ahstu.edu.cn/jwc/info/1887/12650.htm",
+   "date": "2026-09-21",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T20:46:23.841Z",
+   "unit": "教务"
+  },
+  {
+   "id": "9ae53eec3ffb3722",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4134010879",
+   "title": "教务处关于开展2026年微专业招生报名工作的通知",
+   "url": "https://www.ahstu.edu.cn/jwc/info/1887/12610.htm",
+   "date": "2026-09-04",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T20:46:23.841Z",
+   "unit": "教务"
+  },
+  {
+   "id": "ce07bf78d4fcc589",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4134010879",
+   "title": "安徽科技工程大学关于2026年度拟新增申报、预申报及撤销本科专业的公示",
+   "url": "https://www.ahstu.edu.cn/jwc/info/1887/12560.htm",
+   "date": "2026-08-18",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2026-08-21",
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T20:46:23.841Z",
+   "unit": "教务"
+  },
+  {
+   "id": "25c647d0ebcb5ebe",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4134010879",
+   "title": "关于2026年教师数字素养提升实践活动拟推荐项目的公示",
+   "url": "https://www.ahstu.edu.cn/jwc/info/1887/12550.htm",
+   "date": "2026-08-16",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T20:46:23.841Z",
+   "unit": "教务"
+  },
+  {
+   "id": "28548b1a79b837de",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4134010879",
+   "title": "关于第八届中华经典诵写讲大赛校园选拔赛结果的公示",
+   "url": "https://www.ahstu.edu.cn/jwc/info/1887/12480.htm",
+   "date": "2026-07-03",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T20:46:23.841Z",
+   "unit": "教务"
+  },
+  {
+   "id": "c3adc39794d57480",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4134010879",
+   "title": "公示",
+   "url": "https://www.ahstu.edu.cn/jwc/info/1887/12470.htm",
+   "date": "2026-06-26",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T20:46:23.841Z",
+   "unit": "教务"
+  },
+  {
+   "id": "9dd54caffa7afd39",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4134010879",
+   "title": "教务处关于公布授予2026届4985名学生学士学位的通知",
+   "url": "https://www.ahstu.edu.cn/jwc/info/1887/12440.htm",
+   "date": "2026-06-17",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T20:46:23.841Z",
+   "unit": "教务"
+  },
+  {
+   "id": "3a9b42a98009fc44",
+   "sourceId": "sem-tzgg",
+   "sourceName": "管理学院·通知公告",
+   "school": "4134010879",
+   "title": "管理学院2025年教学助理面试成绩公示",
+   "url": "https://www.ahstu.edu.cn/glxy/info/1048/13175.htm",
+   "date": "2025-08-07",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T20:46:21.582Z",
+   "unit": "管理学院"
+  },
+  {
+   "id": "d1503b15daf13784",
+   "sourceId": "sem-tzgg",
+   "sourceName": "管理学院·通知公告",
+   "school": "4134010879",
+   "title": "研函﹝2025﹞10号——关于做好2025年上半年研究生学位论文预答辩和形式规范检测的通知",
+   "url": "https://www.ahstu.edu.cn/glxy/info/1048/12874.htm",
+   "date": "2025-03-24",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T20:46:21.582Z",
+   "unit": "管理学院"
+  },
+  {
+   "id": "e065832f7daacd84",
+   "sourceId": "sem-tzgg",
+   "sourceName": "管理学院·通知公告",
+   "school": "4134010879",
+   "title": "管理学院2023级农业管理领域研究生学位论文开题报告会安排",
+   "url": "https://www.ahstu.edu.cn/glxy/info/1048/12141.htm",
+   "date": "2024-08-23",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T20:46:21.582Z",
+   "unit": "管理学院"
+  },
+  {
+   "id": "485d1e4df0fdc955",
+   "sourceId": "sem-tzgg",
+   "sourceName": "管理学院·通知公告",
+   "school": "4134010879",
+   "title": "关于2023年安徽科技学院大学生安徽省大学生物流设计大赛校赛选拔获奖公示",
+   "url": "https://www.ahstu.edu.cn/glxy/info/1048/11513.htm",
+   "date": "2023-12-14",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T20:46:21.582Z",
+   "unit": "管理学院"
+  },
+  {
+   "id": "d56609f0164da86d",
+   "sourceId": "chem-tzgg",
+   "sourceName": "化学与材料工程学院·通知公告",
+   "school": "4134010879",
+   "title": "关于2026年下半年党费收缴情况的公示",
+   "url": "https://www.ahstu.edu.cn/hxxy/info/1042/15773.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T20:46:21.582Z",
+   "unit": "化学与材料工程学院"
+  },
+  {
+   "id": "3120584f66136611",
+   "sourceId": "chem-tzgg",
+   "sourceName": "化学与材料工程学院·通知公告",
+   "school": "4134010879",
+   "title": "化学与材料工程学院 2026-2027学年第一学期教材征选情况公示",
+   "url": "https://www.ahstu.edu.cn/hxxy/info/1042/13823.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T20:46:21.582Z",
+   "unit": "化学与材料工程学院"
+  },
+  {
+   "id": "fe1bda49351b77f2",
+   "sourceId": "chem-tzgg",
+   "sourceName": "化学与材料工程学院·通知公告",
+   "school": "4134010879",
+   "title": "化学与材料工程学院2025-2026学年第二学期教材选用公示",
+   "url": "https://www.ahstu.edu.cn/hxxy/info/1042/12483.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2027-01-21",
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T20:46:21.582Z",
+   "unit": "化学与材料工程学院"
+  },
+  {
+   "id": "d529b4468b5830f1",
+   "sourceId": "chem-tzgg",
+   "sourceName": "化学与材料工程学院·通知公告",
+   "school": "4134010879",
+   "title": "关于2025年第四季度党费收缴情况的公示",
+   "url": "https://www.ahstu.edu.cn/hxxy/info/1042/12093.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T20:46:21.582Z",
+   "unit": "化学与材料工程学院"
+  },
+  {
+   "id": "4780c2afbdff2dd6",
+   "sourceId": "chem-tzgg",
+   "sourceName": "化学与材料工程学院·通知公告",
+   "school": "4134010879",
+   "title": "化学与材料工程学院2024—2025学年本科生国家励志奖学金评审工作结果公示",
+   "url": "https://www.ahstu.edu.cn/hxxy/info/1042/11393.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2027-10-09",
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T20:46:21.582Z",
+   "unit": "化学与材料工程学院"
+  },
+  {
+   "id": "750ef65fc90a0dcd",
+   "sourceId": "chem-tzgg",
+   "sourceName": "化学与材料工程学院·通知公告",
+   "school": "4134010879",
+   "title": "化学与材料工程学院2025-2026学年国家助学金评审工作结果公示",
+   "url": "https://www.ahstu.edu.cn/hxxy/info/1042/11383.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2027-10-09",
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T20:46:21.582Z",
+   "unit": "化学与材料工程学院"
+  },
+  {
+   "id": "8f1f773a564bd37a",
+   "sourceId": "chem-tzgg",
+   "sourceName": "化学与材料工程学院·通知公告",
+   "school": "4134010879",
+   "title": "2025—2026学年化学与材料工程学院家庭经济困难学生认定工作结果公示",
+   "url": "https://www.ahstu.edu.cn/hxxy/info/1042/11293.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2027-09-24",
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T20:46:21.582Z",
+   "unit": "化学与材料工程学院"
+  },
+  {
+   "id": "03c94563d2c1939d",
+   "sourceId": "chem-tzgg",
+   "sourceName": "化学与材料工程学院·通知公告",
+   "school": "4134010879",
+   "title": "化学与材料工程学院党委各党支部2025年7-9月党费交纳情况公示",
+   "url": "https://www.ahstu.edu.cn/hxxy/info/1042/11263.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T20:46:21.582Z",
+   "unit": "化学与材料工程学院"
+  },
+  {
+   "id": "cdf73b4a15ae1525",
+   "sourceId": "foreign-tzgg",
+   "sourceName": "人文与外国语学院·通知公告",
+   "school": "4134010879",
+   "title": "关于选拔安徽科技工程大学人文与外国语学院师范生教学技能竞赛实验班学员的通知",
+   "url": "https://www.ahstu.edu.cn/wyxy/info/1042/13303.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T20:46:21.582Z",
+   "unit": "人文与外国语学院"
+  },
+  {
+   "id": "f59bfe51e6aad839",
+   "sourceId": "foreign-tzgg",
+   "sourceName": "人文与外国语学院·通知公告",
+   "school": "4134010879",
+   "title": "“2025年全国大学生英语竞赛”初赛获奖名单",
+   "url": "https://www.ahstu.edu.cn/wyxy/info/1042/10977.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T20:46:21.582Z",
+   "unit": "人文与外国语学院"
+  }
+ ]
 }

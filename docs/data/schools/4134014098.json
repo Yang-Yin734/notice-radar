@@ -3,9 +3,24 @@
  "name": "合肥师范学院",
  "province": "安徽省",
  "city": "合肥市",
- "generatedAt": "2026-12-28T09:52:36.922Z",
- "total": 2,
+ "generatedAt": "2026-12-28T20:55:56.722Z",
+ "total": 22,
  "bySource": [
+  {
+   "sourceId": "sports-tzgg",
+   "sourceName": "体育科学学院·通知公告",
+   "count": 12
+  },
+  {
+   "sourceId": "chem-tzgg",
+   "sourceName": "化学与制药工程学院·通知公告",
+   "count": 5
+  },
+  {
+   "sourceId": "physics-tzgg",
+   "sourceName": "物理与材料工程学院·通知公告",
+   "count": 3
+  },
   {
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
@@ -14,30 +29,36 @@
  ],
  "units": [
   {
+   "id": "体育科学学院",
+   "name": "体育科学学院",
+   "sources": [
+    "体育科学学院·通知公告"
+   ],
+   "count": 12
+  },
+  {
+   "id": "化学与制药工程学院",
+   "name": "化学与制药工程学院",
+   "sources": [
+    "化学与制药工程学院·通知公告"
+   ],
+   "count": 5
+  },
+  {
+   "id": "物理与材料工程学院",
+   "name": "物理与材料工程学院",
+   "sources": [
+    "物理与材料工程学院·通知公告"
+   ],
+   "count": 3
+  },
+  {
    "id": "教务",
    "name": "教务",
    "sources": [
     "教务·通知公告"
    ],
    "count": 2
-  },
-  {
-   "id": "化学与制药工程学院",
-   "name": "化学与制药工程学院",
-   "sources": [],
-   "count": 0
-  },
-  {
-   "id": "体育科学学院",
-   "name": "体育科学学院",
-   "sources": [],
-   "count": 0
-  },
-  {
-   "id": "物理与材料工程学院",
-   "name": "物理与材料工程学院",
-   "sources": [],
-   "count": 0
   }
  ],
  "sourceCatalog": [
@@ -69,14 +90,248 @@
  "sourceChecks": {
   "jwc-tzgg": {
    "name": "教务·通知公告",
-   "checkedAt": "2026-12-14T04:03:14.435Z",
-   "lastSuccessAt": "2026-12-14T04:03:14.435Z",
+   "checkedAt": "2026-12-28T20:46:53.100Z",
+   "lastSuccessAt": "2026-12-28T20:46:53.100Z",
    "outcome": "ok",
    "status": 200,
    "items": 15
+  },
+  "sports-tzgg": {
+   "name": "体育科学学院·通知公告",
+   "checkedAt": "2026-12-28T20:46:51.270Z",
+   "lastSuccessAt": "2026-12-28T20:46:51.270Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 15
+  },
+  "chem-tzgg": {
+   "name": "化学与制药工程学院·通知公告",
+   "checkedAt": "2026-12-28T20:46:51.270Z",
+   "lastSuccessAt": "2026-12-28T20:46:51.270Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 48
+  },
+  "physics-tzgg": {
+   "name": "物理与材料工程学院·通知公告",
+   "checkedAt": "2026-12-28T20:46:51.270Z",
+   "lastSuccessAt": "2026-12-28T20:46:51.270Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 40
   }
  },
  "items": [
+  {
+   "id": "3f135a2f19e6ae5d",
+   "sourceId": "sports-tzgg",
+   "sourceName": "体育科学学院·通知公告",
+   "school": "4134014098",
+   "title": "体育科学学院2026级学生转专业工作总体方案",
+   "url": "https://tykxxy.hfnu.edu.cn/info/1601/32826.htm",
+   "date": "2026-12-17",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T20:46:51.298Z",
+   "unit": "体育科学学院"
+  },
+  {
+   "id": "4fe44bdb01dd3b2f",
+   "sourceId": "chem-tzgg",
+   "sourceName": "化学与制药工程学院·通知公告",
+   "school": "4134014098",
+   "title": "化学与制药工程学院2026级新生转专业考核方案",
+   "url": "https://hxyhgxy.hfnu.edu.cn/info/1652/39751.htm",
+   "date": "2026-12-17",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T20:46:51.298Z",
+   "unit": "化学与制药工程学院"
+  },
+  {
+   "id": "aa0e6adee2dcb18a",
+   "sourceId": "physics-tzgg",
+   "sourceName": "物理与材料工程学院·通知公告",
+   "school": "4134014098",
+   "title": "物理与材料工程学院转专业考核实施方案",
+   "url": "https://wlycl.hfnu.edu.cn/info/1050/18751.htm",
+   "date": "2026-12-16",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T20:46:51.298Z",
+   "unit": "物理与材料工程学院"
+  },
+  {
+   "id": "f852f0666afd384e",
+   "sourceId": "chem-tzgg",
+   "sourceName": "化学与制药工程学院·通知公告",
+   "school": "4134014098",
+   "title": "合肥师范学院2026年职业技能等级认定成绩公示",
+   "url": "https://hxyhgxy.hfnu.edu.cn/info/1652/39091.htm",
+   "date": "2026-11-09",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T20:46:51.298Z",
+   "unit": "化学与制药工程学院"
+  },
+  {
+   "id": "83c98dee44d388f4",
+   "sourceId": "sports-tzgg",
+   "sourceName": "体育科学学院·通知公告",
+   "school": "4134014098",
+   "title": "体育科学学院2026-2027学年国家助学金公示",
+   "url": "https://tykxxy.hfnu.edu.cn/info/1601/31616.htm",
+   "date": "2026-10-10",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T20:46:51.298Z",
+   "unit": "体育科学学院"
+  },
+  {
+   "id": "4fb5304e228d895f",
+   "sourceId": "sports-tzgg",
+   "sourceName": "体育科学学院·通知公告",
+   "school": "4134014098",
+   "title": "体育科学学院2026年国家励志奖学金公示",
+   "url": "https://tykxxy.hfnu.edu.cn/info/1601/31606.htm",
+   "date": "2026-10-10",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T20:46:51.298Z",
+   "unit": "体育科学学院"
+  },
+  {
+   "id": "2c74c766dabaf813",
+   "sourceId": "sports-tzgg",
+   "sourceName": "体育科学学院·通知公告",
+   "school": "4134014098",
+   "title": "体育科学学院2026年研究生学业奖学金公示",
+   "url": "https://tykxxy.hfnu.edu.cn/info/1601/31456.htm",
+   "date": "2026-09-24",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T20:46:51.298Z",
+   "unit": "体育科学学院"
+  },
+  {
+   "id": "0df0e848beb17461",
+   "sourceId": "sports-tzgg",
+   "sourceName": "体育科学学院·通知公告",
+   "school": "4134014098",
+   "title": "体育科学学院2026年研究生国家奖学金公示",
+   "url": "https://tykxxy.hfnu.edu.cn/info/1601/31446.htm",
+   "date": "2026-09-24",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T20:46:51.298Z",
+   "unit": "体育科学学院"
+  },
+  {
+   "id": "ff8776ab12f75b52",
+   "sourceId": "sports-tzgg",
+   "sourceName": "体育科学学院·通知公告",
+   "school": "4134014098",
+   "title": "体育科学学院2026年国家奖学金公示",
+   "url": "https://tykxxy.hfnu.edu.cn/info/1601/31436.htm",
+   "date": "2026-09-22",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T20:46:51.298Z",
+   "unit": "体育科学学院"
+  },
+  {
+   "id": "7aa36d1b732d7cf4",
+   "sourceId": "sports-tzgg",
+   "sourceName": "体育科学学院·通知公告",
+   "school": "4134014098",
+   "title": "体育科学学院2026-2027学年家庭经济困难学生名单公示",
+   "url": "https://tykxxy.hfnu.edu.cn/info/1601/31426.htm",
+   "date": "2026-09-18",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T20:46:51.298Z",
+   "unit": "体育科学学院"
+  },
+  {
+   "id": "60f0d386887cb64e",
+   "sourceId": "sports-tzgg",
+   "sourceName": "体育科学学院·通知公告",
+   "school": "4134014098",
+   "title": "公示",
+   "url": "https://tykxxy.hfnu.edu.cn/info/1601/30146.htm",
+   "date": "2026-04-22",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T20:46:51.298Z",
+   "unit": "体育科学学院"
+  },
+  {
+   "id": "164002ed0c739ca5",
+   "sourceId": "sports-tzgg",
+   "sourceName": "体育科学学院·通知公告",
+   "school": "4134014098",
+   "title": "体育科学学院2026年硕士研究生全日制招生考试录取结果（调剂）",
+   "url": "https://tykxxy.hfnu.edu.cn/info/1601/30006.htm",
+   "date": "2026-04-16",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T20:46:51.298Z",
+   "unit": "体育科学学院"
+  },
+  {
+   "id": "521ea3b685bf660b",
+   "sourceId": "physics-tzgg",
+   "sourceName": "物理与材料工程学院·通知公告",
+   "school": "4134014098",
+   "title": "合肥师范学院物理与材料工程学院2026年硕士研究生招生第二轮调剂进入复试名单",
+   "url": "https://wlycl.hfnu.edu.cn/info/1050/15821.htm",
+   "date": "2026-04-11",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T20:46:51.298Z",
+   "unit": "物理与材料工程学院"
+  },
+  {
+   "id": "6315c2eff473f34d",
+   "sourceId": "chem-tzgg",
+   "sourceName": "化学与制药工程学院·通知公告",
+   "school": "4134014098",
+   "title": "化学与制药工程学院2026年硕士研究生招生第一轮调剂复试名单",
+   "url": "https://hxyhgxy.hfnu.edu.cn/info/1652/37001.htm",
+   "date": "2026-04-08",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T20:46:51.298Z",
+   "unit": "化学与制药工程学院"
+  },
   {
    "id": "ec3767100c1390bd",
    "sourceId": "jwc-tzgg",
@@ -93,6 +348,21 @@
    "unit": "教务"
   },
   {
+   "id": "6e17e0655df6b656",
+   "sourceId": "chem-tzgg",
+   "sourceName": "化学与制药工程学院·通知公告",
+   "school": "4134014098",
+   "title": "合肥师范学院2025年第二批职业技能等级认定成绩公示",
+   "url": "https://hxyhgxy.hfnu.edu.cn/info/1652/36531.htm",
+   "date": "2025-12-16",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T20:46:51.298Z",
+   "unit": "化学与制药工程学院"
+  },
+  {
    "id": "8f74f6973f5ffb16",
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
@@ -107,6 +377,82 @@
    "tier": "urgent",
    "firstSeenAt": "2026-12-14T04:03:14.445Z",
    "unit": "教务"
+  },
+  {
+   "id": "02bb7c5720dbe62f",
+   "sourceId": "sports-tzgg",
+   "sourceName": "体育科学学院·通知公告",
+   "school": "4134014098",
+   "title": "公示",
+   "url": "https://tykxxy.hfnu.edu.cn/info/1601/28636.htm",
+   "date": "2025-11-10",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T20:46:51.298Z",
+   "unit": "体育科学学院"
+  },
+  {
+   "id": "b81443b64d342596",
+   "sourceId": "chem-tzgg",
+   "sourceName": "化学与制药工程学院·通知公告",
+   "school": "4134014098",
+   "title": "关于举办第五届安徽省普通高等学校大学生化学竞赛校内选拔赛的通知",
+   "url": "https://hxyhgxy.hfnu.edu.cn/info/1652/35001.htm",
+   "date": "2025-05-15",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T20:46:51.298Z",
+   "unit": "化学与制药工程学院"
+  },
+  {
+   "id": "c0773e71b957ca8d",
+   "sourceId": "sports-tzgg",
+   "sourceName": "体育科学学院·通知公告",
+   "school": "4134014098",
+   "title": "公示",
+   "url": "https://tykxxy.hfnu.edu.cn/info/1601/26576.htm",
+   "date": "2025-04-27",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T20:46:51.298Z",
+   "unit": "体育科学学院"
+  },
+  {
+   "id": "4ed8fbf88d4457c4",
+   "sourceId": "sports-tzgg",
+   "sourceName": "体育科学学院·通知公告",
+   "school": "4134014098",
+   "title": "体育科学学院2025年硕士研究生全日制招生考试录取结果（调剂）",
+   "url": "https://tykxxy.hfnu.edu.cn/info/1601/26146.htm",
+   "date": "2025-04-11",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T20:46:51.298Z",
+   "unit": "体育科学学院"
+  },
+  {
+   "id": "c35468f5f986c859",
+   "sourceId": "physics-tzgg",
+   "sourceName": "物理与材料工程学院·通知公告",
+   "school": "4134014098",
+   "title": "2025年物理与材料工程学院硕士研究生入学考试复试实施细则",
+   "url": "https://wlycl.hfnu.edu.cn/info/1050/13661.htm",
+   "date": "2025-03-26",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2025-03-28",
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T20:46:51.298Z",
+   "unit": "物理与材料工程学院"
   }
  ]
 }

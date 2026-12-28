@@ -3,15 +3,23 @@
  "name": "厦门华厦学院",
  "province": "福建省",
  "city": "厦门市",
- "generatedAt": "2026-12-28T09:52:36.922Z",
- "total": 0,
- "bySource": [],
+ "generatedAt": "2026-12-28T20:55:56.722Z",
+ "total": 7,
+ "bySource": [
+  {
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "count": 7
+  }
+ ],
  "units": [
   {
    "id": "教务",
    "name": "教务",
-   "sources": [],
-   "count": 0
+   "sources": [
+    "教务·通知公告"
+   ],
+   "count": 7
   }
  ],
  "sourceCatalog": [
@@ -25,12 +33,122 @@
  "sourceChecks": {
   "jwc-tzgg": {
    "name": "教务·通知公告",
-   "checkedAt": "2026-12-14T04:03:51.606Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-28T20:48:28.879Z",
+   "lastSuccessAt": "2026-12-28T20:48:28.879Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 30
   }
  },
- "items": []
+ "items": [
+  {
+   "id": "01d90823f2092ff2",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4135012709",
+   "title": "我校关于做好2027届毕业生毕业资格预审工作的通知",
+   "url": "https://jwc.hxxy.edu.cn/info/1011/5187.htm",
+   "date": "2026-09-17",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2026-09-24",
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T20:48:28.907Z",
+   "unit": "教务"
+  },
+  {
+   "id": "a68ff023e9c07dc7",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4135012709",
+   "title": "我校关于公布2026届优秀毕业论文（设计）评选结果的通知",
+   "url": "https://jwc.hxxy.edu.cn/info/1011/5112.htm",
+   "date": "2026-05-28",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T20:48:28.907Z",
+   "unit": "教务"
+  },
+  {
+   "id": "1aea5e1e5f0fdbc7",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4135012709",
+   "title": "我校关于开展2026年微专业招生报名工作的通知",
+   "url": "https://jwc.hxxy.edu.cn/info/1011/5101.htm",
+   "date": "2026-05-12",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2026-05-22",
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T20:48:28.907Z",
+   "unit": "教务"
+  },
+  {
+   "id": "8cead47104bfd1de",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4135012709",
+   "title": "我校关于开展2026届本科毕业生相关工作的通知",
+   "url": "https://jwc.hxxy.edu.cn/info/1011/5062.htm",
+   "date": "2026-03-03",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T20:48:28.907Z",
+   "unit": "教务"
+  },
+  {
+   "id": "0d1c0ba31ecb25dd",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4135012709",
+   "title": "我校关于开展2025年秋季学期微专业招生报名工作的通知",
+   "url": "https://jwc.hxxy.edu.cn/info/1011/4948.htm",
+   "date": "2025-09-19",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2025-09-25",
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T20:48:28.907Z",
+   "unit": "教务"
+  },
+  {
+   "id": "4cc7f66854cb60ee",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4135012709",
+   "title": "关于做好2026届毕业生毕业资格预审工作的通知",
+   "url": "https://jwc.hxxy.edu.cn/info/1011/4944.htm",
+   "date": "2025-09-19",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2025-09-25",
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T20:48:28.907Z",
+   "unit": "教务"
+  },
+  {
+   "id": "c027fed651d674bb",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4135012709",
+   "title": "我校关于公布2025届优秀毕业论文（设计）评选结果的通知",
+   "url": "https://jwc.hxxy.edu.cn/info/1011/4855.htm",
+   "date": "2025-05-23",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T20:48:28.907Z",
+   "unit": "教务"
+  }
+ ]
 }

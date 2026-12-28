@@ -3,15 +3,23 @@
  "name": "赣南医科大学",
  "province": "江西省",
  "city": "赣州市",
- "generatedAt": "2026-12-28T09:52:36.922Z",
- "total": 0,
- "bySource": [],
+ "generatedAt": "2026-12-28T20:55:56.722Z",
+ "total": 6,
+ "bySource": [
+  {
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "count": 6
+  }
+ ],
  "units": [
   {
    "id": "教务",
    "name": "教务",
-   "sources": [],
-   "count": 0
+   "sources": [
+    "教务·通知公告"
+   ],
+   "count": 6
   }
  ],
  "sourceCatalog": [
@@ -25,12 +33,103 @@
  "sourceChecks": {
   "jwc-tzgg": {
    "name": "教务·通知公告",
-   "checkedAt": "2026-12-27T21:22:58.553Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-28T20:49:44.984Z",
+   "lastSuccessAt": "2026-12-28T20:49:44.984Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 19
   }
  },
- "items": []
+ "items": [
+  {
+   "id": "ee7c069de51d64ac",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4136010413",
+   "title": "关于我校第十五届“挑战杯”大学生创业计划竞赛推报国赛作品名单的公示",
+   "url": "https://www.gmu.edu.cn/info/1612/44928.htm",
+   "date": "2026-06-17",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T20:49:45.012Z",
+   "unit": "教务"
+  },
+  {
+   "id": "de23bceb48e67464",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4136010413",
+   "title": "赣南医科大学学生体质提升专项行动实施方案（公示稿）",
+   "url": "https://www.gmu.edu.cn/info/1612/37088.htm",
+   "date": "2026-03-05",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T20:49:45.012Z",
+   "unit": "教务"
+  },
+  {
+   "id": "5b19f508b198387d",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4136010413",
+   "title": "关于全省教育系统先进单位推荐对象的公示",
+   "url": "https://www.gmu.edu.cn/info/1612/37108.htm",
+   "date": "2025-08-05",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T20:49:45.012Z",
+   "unit": "教务"
+  },
+  {
+   "id": "4e27eef201ed0db1",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4136010413",
+   "title": "关于推荐第十九届“挑战杯”全国大学生课外学术科技作品竞赛“人工智能+”专项赛江西赛区比赛作品的公示",
+   "url": "https://www.gmu.edu.cn/info/1612/37118.htm",
+   "date": "2025-07-14",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T20:49:45.012Z",
+   "unit": "教务"
+  },
+  {
+   "id": "e1530e8cabe8df09",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4136010413",
+   "title": "关于推荐第十九届“挑战杯”全国大学生课外学术科技作品竞赛国赛参赛作品的公示",
+   "url": "https://www.gmu.edu.cn/info/1612/37128.htm",
+   "date": "2025-06-15",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T20:49:45.012Z",
+   "unit": "教务"
+  },
+  {
+   "id": "d51df14a849046f7",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4136010413",
+   "title": "关于推荐第十九届“挑战杯”全国大学生课外学术科技作品竞赛江西赛区比赛作品的公示",
+   "url": "https://www.gmu.edu.cn/info/1612/37138.htm",
+   "date": "2025-04-10",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T20:49:45.012Z",
+   "unit": "教务"
+  }
+ ]
 }

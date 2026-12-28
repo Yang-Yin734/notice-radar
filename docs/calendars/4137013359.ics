@@ -7,6 +7,19 @@ X-WR-CALNAME:烟台理工学院 · DDL 日历
 X-WR-CALDESC:烟台理工学院公开通知截止日期订阅日历（RFC 5545）
 X-WR-TIMEZONE:Asia/Shanghai
 BEGIN:VEVENT
+UID:2b8514b118b337e4@notice-radar
+DTSTART;VALUE=DATE:20250314
+DTEND;VALUE=DATE:20250315
+SUMMARY:【截止】关于联合申报2025年度山东省科学技术奖项目的公示
+DESCRIPTION:来源：人工智能学院·通知公告\n原文：https://ai.yitsd.edu.cn/info/1006/2592.htm
+URL:https://ai.yitsd.edu.cn/info/1006/2592.htm
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:明天截止：关于联合申报2025年度山东省科学技术奖项目的公示
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:96f195400c0a39e2@notice-radar
 DTSTART;VALUE=DATE:20260821
 DTEND;VALUE=DATE:20260822

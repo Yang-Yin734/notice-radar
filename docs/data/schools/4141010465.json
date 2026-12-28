@@ -3,13 +3,18 @@
  "name": "中原工学院",
  "province": "河南省",
  "city": "郑州市",
- "generatedAt": "2026-12-28T09:52:36.922Z",
- "total": 20,
+ "generatedAt": "2026-12-28T20:55:56.722Z",
+ "total": 38,
  "bySource": [
   {
    "sourceId": "law-tzgg",
    "sourceName": "法学院·通知公告",
    "count": 11
+  },
+  {
+   "sourceId": "sem-tzgg",
+   "sourceName": "经济管理学院·通知公告",
+   "count": 6
   },
   {
    "sourceId": "cs-tzgg",
@@ -20,9 +25,22 @@
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
    "count": 1
+  },
+  {
+   "sourceId": "foreign-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "count": 12
   }
  ],
  "units": [
+  {
+   "id": "外国语学院",
+   "name": "外国语学院",
+   "sources": [
+    "外国语学院·通知公告"
+   ],
+   "count": 12
+  },
   {
    "id": "法学院",
    "name": "法学院",
@@ -40,24 +58,20 @@
    "count": 8
   },
   {
+   "id": "经济管理学院",
+   "name": "经济管理学院",
+   "sources": [
+    "经济管理学院·通知公告"
+   ],
+   "count": 6
+  },
+  {
    "id": "教务",
    "name": "教务",
    "sources": [
     "教务·通知公告"
    ],
    "count": 1
-  },
-  {
-   "id": "经济管理学院",
-   "name": "经济管理学院",
-   "sources": [],
-   "count": 0
-  },
-  {
-   "id": "外国语学院",
-   "name": "外国语学院",
-   "sources": [],
-   "count": 0
   }
  ],
  "sourceCatalog": [
@@ -95,43 +109,43 @@
  "sourceChecks": {
   "jwc-tzgg": {
    "name": "教务·通知公告",
-   "checkedAt": "2026-12-27T21:29:51.065Z",
-   "lastSuccessAt": "2026-12-27T21:29:51.065Z",
+   "checkedAt": "2026-12-28T20:54:57.275Z",
+   "lastSuccessAt": "2026-12-28T20:54:57.275Z",
    "outcome": "ok",
    "status": 200,
    "items": 16
   },
   "law-tzgg": {
    "name": "法学院·通知公告",
-   "checkedAt": "2026-12-27T21:29:48.630Z",
-   "lastSuccessAt": "2026-12-27T21:29:48.630Z",
+   "checkedAt": "2026-12-28T20:54:55.894Z",
+   "lastSuccessAt": "2026-12-28T20:54:55.894Z",
    "outcome": "ok",
    "status": 200,
    "items": 18
   },
   "sem-tzgg": {
    "name": "经济管理学院·通知公告",
-   "checkedAt": "2026-12-27T21:29:48.630Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-28T20:54:55.894Z",
+   "lastSuccessAt": "2026-12-28T20:54:55.894Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 10
   },
   "cs-tzgg": {
    "name": "计算机学院·通知公告",
-   "checkedAt": "2026-12-27T21:29:48.630Z",
-   "lastSuccessAt": "2026-12-27T21:29:48.630Z",
+   "checkedAt": "2026-12-28T20:54:55.894Z",
+   "lastSuccessAt": "2026-12-28T20:54:55.894Z",
    "outcome": "ok",
    "status": 200,
    "items": 8
   },
   "foreign-tzgg": {
    "name": "外国语学院·通知公告",
-   "checkedAt": "2026-12-27T21:29:48.630Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-28T20:54:55.894Z",
+   "lastSuccessAt": "2026-12-28T20:54:55.894Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 16
   }
  },
  "items": [
@@ -149,6 +163,36 @@
    "tier": "digest",
    "firstSeenAt": "2026-12-27T21:29:48.657Z",
    "unit": "法学院"
+  },
+  {
+   "id": "7cf1b7565c1a17cd",
+   "sourceId": "sem-tzgg",
+   "sourceName": "经济管理学院·通知公告",
+   "school": "4141010465",
+   "title": "2026年MBA教育中心2025级硕士研究生校五好学生、优秀班干部评选结果公示",
+   "url": "https://sem.zut.edu.cn/info/1226/7719.htm",
+   "date": "2026-11-09",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T20:54:55.926Z",
+   "unit": "经济管理学院"
+  },
+  {
+   "id": "73c19186e7a743eb",
+   "sourceId": "sem-tzgg",
+   "sourceName": "经济管理学院·通知公告",
+   "school": "4141010465",
+   "title": "经济管理学院MBA2025级硕士研究生奖助学金评选结果公示",
+   "url": "https://sem.zut.edu.cn/info/1226/7629.htm",
+   "date": "2026-10-30",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T20:54:55.926Z",
+   "unit": "经济管理学院"
   },
   {
    "id": "b37e2d62fc1879d5",
@@ -284,6 +328,66 @@
    "tier": "digest",
    "firstSeenAt": "2026-12-27T21:29:48.657Z",
    "unit": "法学院"
+  },
+  {
+   "id": "7b0b419fe53fbf39",
+   "sourceId": "sem-tzgg",
+   "sourceName": "经济管理学院·通知公告",
+   "school": "4141010465",
+   "title": "经济管理学院硕士研究生复试综合成绩公示（学术型硕士调剂）",
+   "url": "https://sem.zut.edu.cn/info/1226/6489.htm",
+   "date": "2026-05-07",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T20:54:55.926Z",
+   "unit": "经济管理学院"
+  },
+  {
+   "id": "c78b17301c5bd022",
+   "sourceId": "sem-tzgg",
+   "sourceName": "经济管理学院·通知公告",
+   "school": "4141010465",
+   "title": "经济管理学院硕士研究生复试综合成绩公示（金融硕士调剂）公示",
+   "url": "https://sem.zut.edu.cn/info/1226/6459.htm",
+   "date": "2026-04-29",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T20:54:55.926Z",
+   "unit": "经济管理学院"
+  },
+  {
+   "id": "5b689313951ff89b",
+   "sourceId": "sem-tzgg",
+   "sourceName": "经济管理学院·通知公告",
+   "school": "4141010465",
+   "title": "经济管理学院硕士研究生复试综合成绩公示（会计硕士调剂）",
+   "url": "https://sem.zut.edu.cn/info/1226/6429.htm",
+   "date": "2026-04-27",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T20:54:55.926Z",
+   "unit": "经济管理学院"
+  },
+  {
+   "id": "9c85193e05f0484d",
+   "sourceId": "sem-tzgg",
+   "sourceName": "经济管理学院·通知公告",
+   "school": "4141010465",
+   "title": "2026年MBA2024级优秀毕业生名单公示",
+   "url": "https://sem.zut.edu.cn/info/1226/6369.htm",
+   "date": "2026-04-20",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T20:54:55.926Z",
+   "unit": "经济管理学院"
   },
   {
    "id": "02a23efe0bbb65ae",
@@ -434,6 +538,187 @@
    "tier": "digest",
    "firstSeenAt": "2026-12-27T21:29:48.657Z",
    "unit": "计算机学院"
+  },
+  {
+   "id": "e14fd8a0164c7194",
+   "sourceId": "foreign-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "school": "4141010465",
+   "title": "外国语学院2026年申报高一级职称人员推荐排序结果公示",
+   "url": "https://wgy.zut.edu.cn/info/1012/14074.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T20:54:55.926Z",
+   "unit": "外国语学院"
+  },
+  {
+   "id": "8dea9cb84dc3811e",
+   "sourceId": "foreign-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "school": "4141010465",
+   "title": "外国语学院2026年申报高一级职称人员评审条件审查结果的公示",
+   "url": "https://wgy.zut.edu.cn/info/1012/13914.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T20:54:55.926Z",
+   "unit": "外国语学院"
+  },
+  {
+   "id": "9ccb579ecb63517d",
+   "sourceId": "foreign-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "school": "4141010465",
+   "title": "外国语学院关于2027年度中原工学院研究生教育改革与质量提升工程项目推荐结果的公示",
+   "url": "https://wgy.zut.edu.cn/info/1012/13224.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T20:54:55.926Z",
+   "unit": "外国语学院"
+  },
+  {
+   "id": "44b63be10cf38d74",
+   "sourceId": "foreign-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "school": "4141010465",
+   "title": "关于2026年河南省哲学社会科学规划项目申报排序结果的公示",
+   "url": "https://wgy.zut.edu.cn/info/1012/13924.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2027-08-25",
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T20:54:55.926Z",
+   "unit": "外国语学院"
+  },
+  {
+   "id": "6505e4ae5d49f962",
+   "sourceId": "foreign-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "school": "4141010465",
+   "title": "外国语学院关于2027年度河南省研究生教育改革与质量提升工程项目-案例项目推荐结果的公示",
+   "url": "https://wgy.zut.edu.cn/info/1012/12724.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T20:54:55.926Z",
+   "unit": "外国语学院"
+  },
+  {
+   "id": "55545a1d825046dc",
+   "sourceId": "foreign-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "school": "4141010465",
+   "title": "外国语学院关于“两优一先”初步推荐名单的公示",
+   "url": "https://wgy.zut.edu.cn/info/1012/12494.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T20:54:55.926Z",
+   "unit": "外国语学院"
+  },
+  {
+   "id": "893de29bd2624120",
+   "sourceId": "foreign-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "school": "4141010465",
+   "title": "关于2026年硕士研究生指导教师招生资格学院认定结果的公示",
+   "url": "https://wgy.zut.edu.cn/info/1012/11864.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T20:54:55.926Z",
+   "unit": "外国语学院"
+  },
+  {
+   "id": "ba9ad993256edc87",
+   "sourceId": "foreign-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "school": "4141010465",
+   "title": "外国语学院关于2025年教职工师德考核和年度考核初步考核结果的公示",
+   "url": "https://wgy.zut.edu.cn/info/1012/11614.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T20:54:55.926Z",
+   "unit": "外国语学院"
+  },
+  {
+   "id": "ad8a08a45fa56122",
+   "sourceId": "foreign-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "school": "4141010465",
+   "title": "中原工学院外国语学院普通本科生转专业工作方案",
+   "url": "https://wgy.zut.edu.cn/info/1012/8404.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T20:54:55.926Z",
+   "unit": "外国语学院"
+  },
+  {
+   "id": "e083febd76f374a9",
+   "sourceId": "foreign-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "school": "4141010465",
+   "title": "关于外国语学院申报2025年度师德师风建设先进单位的公示",
+   "url": "https://wgy.zut.edu.cn/info/1012/11554.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T20:54:55.926Z",
+   "unit": "外国语学院"
+  },
+  {
+   "id": "8ea53859257fe30f",
+   "sourceId": "foreign-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "school": "4141010465",
+   "title": "外国语学院2025年度校内履职绩效及年增量绩效奖发放情况公示",
+   "url": "https://wgy.zut.edu.cn/info/1012/11544.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T20:54:55.926Z",
+   "unit": "外国语学院"
+  },
+  {
+   "id": "886f6518d6d6263d",
+   "sourceId": "foreign-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "school": "4141010465",
+   "title": "外国语学院2025年申报高一级职称人员推荐排序结果公示",
+   "url": "https://wgy.zut.edu.cn/info/1012/11294.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T20:54:55.926Z",
+   "unit": "外国语学院"
   }
  ]
 }

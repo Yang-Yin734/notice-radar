@@ -3,15 +3,23 @@
  "name": "浙江外国语学院",
  "province": "浙江省",
  "city": "杭州市",
- "generatedAt": "2026-12-28T09:52:36.922Z",
- "total": 0,
- "bySource": [],
+ "generatedAt": "2026-12-28T20:55:56.722Z",
+ "total": 6,
+ "bySource": [
+  {
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "count": 6
+  }
+ ],
  "units": [
   {
    "id": "教务",
    "name": "教务",
-   "sources": [],
-   "count": 0
+   "sources": [
+    "教务·通知公告"
+   ],
+   "count": 6
   }
  ],
  "sourceCatalog": [
@@ -25,12 +33,106 @@
  "sourceChecks": {
   "jwc-tzgg": {
    "name": "教务·通知公告",
-   "checkedAt": "2026-12-26T18:56:12.549Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-28T20:44:09.479Z",
+   "lastSuccessAt": "2026-12-28T20:44:09.479Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 27
   }
  },
- "items": []
+ "items": [
+  {
+   "id": "4d08b0bd75f4fb20",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4133014275",
+   "title": "关于开展学士学位授予专业上报和专业自查工作的通知",
+   "url": "https://jwc.zisu.edu.cn/info/1232/7641.htm",
+   "date": "2024-11-05",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T20:44:09.504Z",
+   "unit": "教务"
+  },
+  {
+   "id": "36b9f67c0eb66ccb",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4133014275",
+   "title": "关于转发《浙江省2024年上半年中小学教师资格考试（笔试）报名公告》的通知",
+   "url": "https://jwc.zisu.edu.cn/info/1203/6948.htm",
+   "date": "2024-01-04",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2024-01-17",
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T20:44:09.504Z",
+   "unit": "教务"
+  },
+  {
+   "id": "5d85281c7ee71eae",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4133014275",
+   "title": "2022-2023第二学期重修办理的通知",
+   "url": "https://jwc.zisu.edu.cn/info/1232/6191.htm",
+   "date": "2023-03-22",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T20:44:09.504Z",
+   "unit": "教务"
+  },
+  {
+   "id": "93fe6cbba39793c5",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4133014275",
+   "title": "关于2022-2023第二学期MOOC选课通知",
+   "url": "https://jwc.zisu.edu.cn/info/1232/6188.htm",
+   "date": "2023-03-22",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2023-03-23",
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T20:44:09.504Z",
+   "unit": "教务"
+  },
+  {
+   "id": "04e245ab586dd6ab",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4133014275",
+   "title": "2022-2023学年第二学期校级公选课开课通知",
+   "url": "https://jwc.zisu.edu.cn/info/1232/6165.htm",
+   "date": "2023-03-13",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T20:44:09.504Z",
+   "unit": "教务"
+  },
+  {
+   "id": "04db6c4123fcebc3",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4133014275",
+   "title": "2022-2023学年第二学期校级公选课选课通知",
+   "url": "https://jwc.zisu.edu.cn/info/1232/6142.htm",
+   "date": "2023-03-08",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2023-03-09",
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T20:44:09.504Z",
+   "unit": "教务"
+  }
+ ]
 }

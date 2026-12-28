@@ -3,9 +3,19 @@
  "name": "河南工业大学",
  "province": "河南省",
  "city": "郑州市",
- "generatedAt": "2026-12-28T09:52:36.922Z",
- "total": 33,
+ "generatedAt": "2026-12-28T20:55:56.722Z",
+ "total": 58,
  "bySource": [
+  {
+   "sourceId": "env-tzgg",
+   "sourceName": "环境工程学院·通知公告",
+   "count": 11
+  },
+  {
+   "sourceId": "materials-tzgg",
+   "sourceName": "材料科学与工程学院·通知公告",
+   "count": 7
+  },
   {
    "sourceId": "electrical-tzgg",
    "sourceName": "电气工程学院·通知公告",
@@ -17,9 +27,9 @@
    "count": 3
   },
   {
-   "sourceId": "env-tzgg",
-   "sourceName": "环境工程学院·通知公告",
-   "count": 10
+   "sourceId": "sem-tzgg",
+   "sourceName": "管理学院·通知公告",
+   "count": 16
   },
   {
    "sourceId": "math-tzgg",
@@ -29,10 +39,18 @@
   {
    "sourceId": "law-tzgg",
    "sourceName": "法学院·通知公告",
-   "count": 4
+   "count": 5
   }
  ],
  "units": [
+  {
+   "id": "管理学院",
+   "name": "管理学院",
+   "sources": [
+    "管理学院·通知公告"
+   ],
+   "count": 16
+  },
   {
    "id": "电气工程学院",
    "name": "电气工程学院",
@@ -47,7 +65,15 @@
    "sources": [
     "环境工程学院·通知公告"
    ],
-   "count": 10
+   "count": 11
+  },
+  {
+   "id": "材料科学与工程学院",
+   "name": "材料科学与工程学院",
+   "sources": [
+    "材料科学与工程学院·通知公告"
+   ],
+   "count": 7
   },
   {
    "id": "法学院",
@@ -55,7 +81,7 @@
    "sources": [
     "法学院·通知公告"
    ],
-   "count": 4
+   "count": 5
   },
   {
    "id": "数学与统计学院",
@@ -72,18 +98,6 @@
     "教务·通知公告"
    ],
    "count": 3
-  },
-  {
-   "id": "材料科学与工程学院",
-   "name": "材料科学与工程学院",
-   "sources": [],
-   "count": 0
-  },
-  {
-   "id": "管理学院",
-   "name": "管理学院",
-   "sources": [],
-   "count": 0
   }
  ],
  "sourceCatalog": [
@@ -133,62 +147,92 @@
  "sourceChecks": {
   "sem-tzgg": {
    "name": "管理学院·通知公告",
-   "checkedAt": "2026-12-27T21:29:38.766Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-28T20:54:49.432Z",
+   "lastSuccessAt": "2026-12-28T20:54:49.432Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 32
   },
   "env-tzgg": {
    "name": "环境工程学院·通知公告",
-   "checkedAt": "2026-12-27T21:29:38.766Z",
-   "lastSuccessAt": "2026-12-27T21:29:38.766Z",
+   "checkedAt": "2026-12-28T20:54:49.432Z",
+   "lastSuccessAt": "2026-12-28T20:54:49.432Z",
    "outcome": "ok",
    "status": 200,
    "items": 15
   },
   "electrical-tzgg": {
    "name": "电气工程学院·通知公告",
-   "checkedAt": "2026-12-27T21:29:38.766Z",
-   "lastSuccessAt": "2026-12-27T21:29:38.766Z",
+   "checkedAt": "2026-12-28T20:54:49.432Z",
+   "lastSuccessAt": "2026-12-28T20:54:49.432Z",
    "outcome": "ok",
    "status": 200,
    "items": 12
   },
   "materials-tzgg": {
    "name": "材料科学与工程学院·通知公告",
-   "checkedAt": "2026-12-27T21:29:38.766Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-28T20:54:49.432Z",
+   "lastSuccessAt": "2026-12-28T20:54:49.432Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 10
   },
   "law-tzgg": {
    "name": "法学院·通知公告",
-   "checkedAt": "2026-12-27T21:29:38.766Z",
-   "lastSuccessAt": "2026-12-27T21:29:38.766Z",
+   "checkedAt": "2026-12-28T20:54:49.432Z",
+   "lastSuccessAt": "2026-12-28T20:54:49.432Z",
    "outcome": "ok",
    "status": 200,
    "items": 22
   },
   "math-tzgg": {
    "name": "数学与统计学院·通知公告",
-   "checkedAt": "2026-12-27T21:29:38.766Z",
-   "lastSuccessAt": "2026-12-27T21:29:38.766Z",
+   "checkedAt": "2026-12-28T20:54:49.432Z",
+   "lastSuccessAt": "2026-12-28T20:54:49.432Z",
    "outcome": "ok",
    "status": 200,
    "items": 16
   },
   "jwc-tzgg": {
    "name": "教务·通知公告",
-   "checkedAt": "2026-12-27T21:29:40.537Z",
-   "lastSuccessAt": "2026-12-27T21:29:40.537Z",
+   "checkedAt": "2026-12-28T20:54:50.619Z",
+   "lastSuccessAt": "2026-12-28T20:54:50.619Z",
    "outcome": "ok",
    "status": 200,
    "items": 18
   }
  },
  "items": [
+  {
+   "id": "2528a8ae5f5d3e08",
+   "sourceId": "env-tzgg",
+   "sourceName": "环境工程学院·通知公告",
+   "school": "4141010463",
+   "title": "环境工程学院关于2026-2027学年第二学期教材选用的公示",
+   "url": "https://hjgc.haut.edu.cn/info/1152/18520.htm",
+   "date": "2026-12-25",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T20:54:49.463Z",
+   "unit": "环境工程学院"
+  },
+  {
+   "id": "cd7a2c40bace27d4",
+   "sourceId": "materials-tzgg",
+   "sourceName": "材料科学与工程学院·通知公告",
+   "school": "4141010463",
+   "title": "材料科学与工程学院推荐优秀应届本科毕业生免试攻读硕士学位研究生工作执行方案",
+   "url": "https://mse.haut.edu.cn/info/1063/17056.htm",
+   "date": "2026-12-24",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T20:54:49.463Z",
+   "unit": "材料科学与工程学院"
+  },
   {
    "id": "66057a9cfb702773",
    "sourceId": "electrical-tzgg",
@@ -250,6 +294,21 @@
    "unit": "电气工程学院"
   },
   {
+   "id": "b685ac8719c42625",
+   "sourceId": "sem-tzgg",
+   "sourceName": "管理学院·通知公告",
+   "school": "4141010463",
+   "title": "管理学院2026年度“优秀班主任”拟推荐名单公示",
+   "url": "https://glxy.haut.edu.cn/info/1089/24128.htm",
+   "date": "2026-12-16",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T20:54:49.463Z",
+   "unit": "管理学院"
+  },
+  {
    "id": "7326d969cd47fd91",
    "sourceId": "env-tzgg",
    "sourceName": "环境工程学院·通知公告",
@@ -295,6 +354,21 @@
    "unit": "环境工程学院"
   },
   {
+   "id": "49a1ead55fabe7d0",
+   "sourceId": "sem-tzgg",
+   "sourceName": "管理学院·通知公告",
+   "school": "4141010463",
+   "title": "关于2026年度河南省本科高校智慧课程校级遴选推荐名单的公示",
+   "url": "https://glxy.haut.edu.cn/info/1089/23618.htm",
+   "date": "2026-11-25",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T20:54:49.463Z",
+   "unit": "管理学院"
+  },
+  {
    "id": "1fb902ce981788bc",
    "sourceId": "electrical-tzgg",
    "sourceName": "电气工程学院·通知公告",
@@ -308,6 +382,21 @@
    "tier": "digest",
    "firstSeenAt": "2026-12-27T21:29:38.796Z",
    "unit": "电气工程学院"
+  },
+  {
+   "id": "c440db080abd255a",
+   "sourceId": "sem-tzgg",
+   "sourceName": "管理学院·通知公告",
+   "school": "4141010463",
+   "title": "管理学院关于推荐参评河南省优秀学士学位论文校级遴选名单的公示",
+   "url": "https://glxy.haut.edu.cn/info/1089/22998.htm",
+   "date": "2026-10-26",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T20:54:49.463Z",
+   "unit": "管理学院"
   },
   {
    "id": "39611e80f4441999",
@@ -340,6 +429,21 @@
    "unit": "数学与统计学院"
   },
   {
+   "id": "c2e67eec7b0e5cd9",
+   "sourceId": "materials-tzgg",
+   "sourceName": "材料科学与工程学院·通知公告",
+   "school": "4141010463",
+   "title": "材料科学与工程学院2017年工程教育认证工作主要参与人员名单公示",
+   "url": "https://mse.haut.edu.cn/info/1063/16486.htm",
+   "date": "2026-10-21",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T20:54:49.463Z",
+   "unit": "材料科学与工程学院"
+  },
+  {
    "id": "e4f7495d8836e4c4",
    "sourceId": "env-tzgg",
    "sourceName": "环境工程学院·通知公告",
@@ -353,6 +457,111 @@
    "tier": "digest",
    "firstSeenAt": "2026-12-27T21:29:38.796Z",
    "unit": "环境工程学院"
+  },
+  {
+   "id": "bc68adbb0ea68db3",
+   "sourceId": "materials-tzgg",
+   "sourceName": "材料科学与工程学院·通知公告",
+   "school": "4141010463",
+   "title": "材料科学与工程学院2026年农村贫困大学生助学金初审名单的公示",
+   "url": "https://mse.haut.edu.cn/info/1063/16366.htm",
+   "date": "2026-10-16",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T20:54:49.463Z",
+   "unit": "材料科学与工程学院"
+  },
+  {
+   "id": "795a9ec54364c951",
+   "sourceId": "sem-tzgg",
+   "sourceName": "管理学院·通知公告",
+   "school": "4141010463",
+   "title": "管理学院2026-2027学年筑梦助学金初审名单公示",
+   "url": "https://glxy.haut.edu.cn/info/1089/22858.htm",
+   "date": "2026-10-15",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T20:54:49.463Z",
+   "unit": "管理学院"
+  },
+  {
+   "id": "6c2f50fb716b900a",
+   "sourceId": "materials-tzgg",
+   "sourceName": "材料科学与工程学院·通知公告",
+   "school": "4141010463",
+   "title": "材料科学与工程学院校级优秀学生奖学金初审名单的公示",
+   "url": "https://mse.haut.edu.cn/info/1063/16306.htm",
+   "date": "2026-10-13",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T20:54:49.463Z",
+   "unit": "材料科学与工程学院"
+  },
+  {
+   "id": "4e5d607486827fe6",
+   "sourceId": "sem-tzgg",
+   "sourceName": "管理学院·通知公告",
+   "school": "4141010463",
+   "title": "管理学院2026年度拟资助案例开发项目公示",
+   "url": "https://glxy.haut.edu.cn/info/1089/22798.htm",
+   "date": "2026-10-10",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T20:54:49.463Z",
+   "unit": "管理学院"
+  },
+  {
+   "id": "fd22b5d511d502d9",
+   "sourceId": "sem-tzgg",
+   "sourceName": "管理学院·通知公告",
+   "school": "4141010463",
+   "title": "管理学院2027年研究生入学《管理学》考试大纲",
+   "url": "https://glxy.haut.edu.cn/info/1089/21838.htm",
+   "date": "2026-10-09",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T20:54:49.463Z",
+   "unit": "管理学院"
+  },
+  {
+   "id": "076e24c7a2693635",
+   "sourceId": "sem-tzgg",
+   "sourceName": "管理学院·通知公告",
+   "school": "4141010463",
+   "title": "工商管理学、管理科学与工程学科组关于专业技术岗位聘任拟推荐人选公示结果的报告",
+   "url": "https://glxy.haut.edu.cn/info/1089/21818.htm",
+   "date": "2026-10-08",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T20:54:49.463Z",
+   "unit": "管理学院"
+  },
+  {
+   "id": "c2a3826178d516fd",
+   "sourceId": "materials-tzgg",
+   "sourceName": "材料科学与工程学院·通知公告",
+   "school": "4141010463",
+   "title": "2027年材料科学与工程学院硕士研究生招生自命题科目考试大纲",
+   "url": "https://mse.haut.edu.cn/info/1063/16266.htm",
+   "date": "2026-10-08",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T20:54:49.463Z",
+   "unit": "材料科学与工程学院"
   },
   {
    "id": "c8429eec08bba817",
@@ -400,6 +609,21 @@
    "unit": "数学与统计学院"
   },
   {
+   "id": "892e6f8581bf9ff6",
+   "sourceId": "materials-tzgg",
+   "sourceName": "材料科学与工程学院·通知公告",
+   "school": "4141010463",
+   "title": "关于2026年院级智慧课程拟立项建设结果的公示",
+   "url": "https://mse.haut.edu.cn/info/1063/16276.htm",
+   "date": "2026-09-30",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T20:54:49.463Z",
+   "unit": "材料科学与工程学院"
+  },
+  {
    "id": "34cae80dbca5c455",
    "sourceId": "env-tzgg",
    "sourceName": "环境工程学院·通知公告",
@@ -415,6 +639,36 @@
    "unit": "环境工程学院"
   },
   {
+   "id": "486ac9595844619f",
+   "sourceId": "sem-tzgg",
+   "sourceName": "管理学院·通知公告",
+   "school": "4141010463",
+   "title": "河南工业大学管理学院2026-2027 学年农村贫困大学生助学金初审名单公示",
+   "url": "https://glxy.haut.edu.cn/info/1089/21768.htm",
+   "date": "2026-09-29",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T20:54:49.463Z",
+   "unit": "管理学院"
+  },
+  {
+   "id": "d05cd718136922db",
+   "sourceId": "sem-tzgg",
+   "sourceName": "管理学院·通知公告",
+   "school": "4141010463",
+   "title": "河南工业大学管理学院 2026-2027 学年金龙鱼助学金初审名单公示",
+   "url": "https://glxy.haut.edu.cn/info/1089/21758.htm",
+   "date": "2026-09-29",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T20:54:49.463Z",
+   "unit": "管理学院"
+  },
+  {
    "id": "144741a6538a1975",
    "sourceId": "electrical-tzgg",
    "sourceName": "电气工程学院·通知公告",
@@ -428,6 +682,66 @@
    "tier": "digest",
    "firstSeenAt": "2026-12-27T21:29:38.796Z",
    "unit": "电气工程学院"
+  },
+  {
+   "id": "505fe4ba552e840d",
+   "sourceId": "sem-tzgg",
+   "sourceName": "管理学院·通知公告",
+   "school": "4141010463",
+   "title": "河南工业大学管理学院2026年优秀学生奖学金初审名单公示",
+   "url": "https://glxy.haut.edu.cn/info/1089/21778.htm",
+   "date": "2026-09-28",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T20:54:49.463Z",
+   "unit": "管理学院"
+  },
+  {
+   "id": "dfb3b4f920e2324b",
+   "sourceId": "sem-tzgg",
+   "sourceName": "管理学院·通知公告",
+   "school": "4141010463",
+   "title": "河南工业大学管理学院2026年国家奖助学金初审名单公示",
+   "url": "https://glxy.haut.edu.cn/info/1089/21788.htm",
+   "date": "2026-09-28",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T20:54:49.463Z",
+   "unit": "管理学院"
+  },
+  {
+   "id": "6d3da098a1d3a537",
+   "sourceId": "sem-tzgg",
+   "sourceName": "管理学院·通知公告",
+   "school": "4141010463",
+   "title": "管理学院2026年硕士研究生国家奖助学金初审名单",
+   "url": "https://glxy.haut.edu.cn/info/1089/21728.htm",
+   "date": "2026-09-28",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T20:54:49.463Z",
+   "unit": "管理学院"
+  },
+  {
+   "id": "78404334329a7bdf",
+   "sourceId": "materials-tzgg",
+   "sourceName": "材料科学与工程学院·通知公告",
+   "school": "4141010463",
+   "title": "材料科学与工程学院2026年国家奖助学金初审名单公示",
+   "url": "https://mse.haut.edu.cn/info/1063/16246.htm",
+   "date": "2026-09-28",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T20:54:49.463Z",
+   "unit": "材料科学与工程学院"
   },
   {
    "id": "d9b49959287673dd",
@@ -490,6 +804,21 @@
    "unit": "环境工程学院"
   },
   {
+   "id": "896b27a02d40a39b",
+   "sourceId": "sem-tzgg",
+   "sourceName": "管理学院·通知公告",
+   "school": "4141010463",
+   "title": "管理学院关于推荐第五届校长教学质量奖候选人相关业绩情况的公示",
+   "url": "https://glxy.haut.edu.cn/info/1089/21678.htm",
+   "date": "2026-09-24",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T20:54:49.463Z",
+   "unit": "管理学院"
+  },
+  {
    "id": "8197d023dbe8ed07",
    "sourceId": "env-tzgg",
    "sourceName": "环境工程学院·通知公告",
@@ -506,6 +835,36 @@
    "unit": "环境工程学院"
   },
   {
+   "id": "6d9e18503d1d9865",
+   "sourceId": "sem-tzgg",
+   "sourceName": "管理学院·通知公告",
+   "school": "4141010463",
+   "title": "河南工业大学管理学院2027推免生复试成绩公示",
+   "url": "https://glxy.haut.edu.cn/info/1089/21648.htm",
+   "date": "2026-09-23",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T20:54:49.463Z",
+   "unit": "管理学院"
+  },
+  {
+   "id": "797493f1615c2399",
+   "sourceId": "sem-tzgg",
+   "sourceName": "管理学院·通知公告",
+   "school": "4141010463",
+   "title": "管理学院2026年国家奖助学金年级评议小组",
+   "url": "https://glxy.haut.edu.cn/info/1089/21798.htm",
+   "date": "2026-09-23",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T20:54:49.463Z",
+   "unit": "管理学院"
+  },
+  {
    "id": "aa64d37500c901cf",
    "sourceId": "electrical-tzgg",
    "sourceName": "电气工程学院·通知公告",
@@ -519,6 +878,21 @@
    "tier": "digest",
    "firstSeenAt": "2026-12-27T21:29:38.796Z",
    "unit": "电气工程学院"
+  },
+  {
+   "id": "f7f71fdd705ee7a1",
+   "sourceId": "sem-tzgg",
+   "sourceName": "管理学院·通知公告",
+   "school": "4141010463",
+   "title": "管理学院2027年接收推免生复试名单及复试安排",
+   "url": "https://glxy.haut.edu.cn/info/1089/21588.htm",
+   "date": "2026-09-22",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T20:54:49.463Z",
+   "unit": "管理学院"
   },
   {
    "id": "1d9adb4a7985c42f",
@@ -626,6 +1000,21 @@
    "tier": "digest",
    "firstSeenAt": "2026-12-27T21:29:40.561Z",
    "unit": "教务"
+  },
+  {
+   "id": "e1f30b71d213eb42",
+   "sourceId": "law-tzgg",
+   "sourceName": "法学院·通知公告",
+   "school": "4141010463",
+   "title": "法学院关于2026-2027学年第二学期教材选用的公示",
+   "url": "https://law.haut.edu.cn/info/1003/20121.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T20:54:49.463Z",
+   "unit": "法学院"
   },
   {
    "id": "871972f2ba95b8c3",

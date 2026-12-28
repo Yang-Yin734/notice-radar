@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//notice-radar//Campus DDL Calendar//ZH
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:安徽中医药大学 · DDL 日历
+X-WR-CALDESC:安徽中医药大学公开通知截止日期订阅日历（RFC 5545）
+X-WR-TIMEZONE:Asia/Shanghai
+BEGIN:VEVENT
+UID:ddf611192b448037@notice-radar
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20261226
+SUMMARY:【截止】关于做好我校2027年3月全国计算机等级考试（NCRE）报名工作的通知
+DESCRIPTION:来源：教务·通知公告\n原文：https://jwc.ahtcm.edu.cn/info/1281/27541.htm
+URL:https://jwc.ahtcm.edu.cn/info/1281/27541.htm
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:明天截止：关于做好我校2027年3月全国计算机等级考试（NCRE）报名工作的通知
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -3,12 +3,17 @@
  "name": "齐鲁师范学院",
  "province": "山东省",
  "city": "济南市",
- "generatedAt": "2026-12-28T09:52:36.922Z",
- "total": 17,
+ "generatedAt": "2026-12-28T20:55:56.722Z",
+ "total": 23,
  "bySource": [
   {
    "sourceId": "chemeng-tzgg",
    "sourceName": "化学与化工学院·通知公告",
+   "count": 2
+  },
+  {
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
    "count": 2
   },
   {
@@ -25,6 +30,16 @@
    "sourceId": "sports-tzgg",
    "sourceName": "体育学院·通知公告",
    "count": 4
+  },
+  {
+   "sourceId": "geo-tzgg",
+   "sourceName": "地理与旅游学院·通知公告",
+   "count": 1
+  },
+  {
+   "sourceId": "education-tzgg",
+   "sourceName": "教师教育学院·通知公告",
+   "count": 3
   }
  ],
  "units": [
@@ -45,6 +60,14 @@
    "count": 4
   },
   {
+   "id": "教师教育学院",
+   "name": "教师教育学院",
+   "sources": [
+    "教师教育学院·通知公告"
+   ],
+   "count": 3
+  },
+  {
    "id": "化学与化工学院",
    "name": "化学与化工学院",
    "sources": [
@@ -53,30 +76,28 @@
    "count": 2
   },
   {
+   "id": "教务",
+   "name": "教务",
+   "sources": [
+    "教务·通知公告"
+   ],
+   "count": 2
+  },
+  {
+   "id": "地理与旅游学院",
+   "name": "地理与旅游学院",
+   "sources": [
+    "地理与旅游学院·通知公告"
+   ],
+   "count": 1
+  },
+  {
    "id": "数学学院",
    "name": "数学学院",
    "sources": [
     "数学学院·通知公告"
    ],
    "count": 1
-  },
-  {
-   "id": "地理与旅游学院",
-   "name": "地理与旅游学院",
-   "sources": [],
-   "count": 0
-  },
-  {
-   "id": "教师教育学院",
-   "name": "教师教育学院",
-   "sources": [],
-   "count": 0
-  },
-  {
-   "id": "教务",
-   "name": "教务",
-   "sources": [],
-   "count": 0
   }
  ],
  "sourceCatalog": [
@@ -126,56 +147,56 @@
  "sourceChecks": {
   "jwc-tzgg": {
    "name": "教务·通知公告",
-   "checkedAt": "2026-12-27T21:29:00.358Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-28T20:54:18.631Z",
+   "lastSuccessAt": "2026-12-28T20:54:18.631Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 17
   },
   "sports-tzgg": {
    "name": "体育学院·通知公告",
-   "checkedAt": "2026-12-27T21:28:59.134Z",
-   "lastSuccessAt": "2026-12-27T21:28:59.134Z",
+   "checkedAt": "2026-12-28T20:54:16.707Z",
+   "lastSuccessAt": "2026-12-28T20:54:16.707Z",
    "outcome": "ok",
    "status": 200,
    "items": 26
   },
   "math-tzgg": {
    "name": "数学学院·通知公告",
-   "checkedAt": "2026-12-27T21:28:59.134Z",
-   "lastSuccessAt": "2026-12-27T21:28:59.134Z",
+   "checkedAt": "2026-12-28T20:54:16.707Z",
+   "lastSuccessAt": "2026-12-28T20:54:16.707Z",
    "outcome": "ok",
    "status": 200,
    "items": 10
   },
   "geo-tzgg": {
    "name": "地理与旅游学院·通知公告",
-   "checkedAt": "2026-12-27T21:28:59.134Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-28T20:54:16.707Z",
+   "lastSuccessAt": "2026-12-28T20:54:16.707Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 15
   },
   "education-tzgg": {
    "name": "教师教育学院·通知公告",
-   "checkedAt": "2026-12-27T21:28:59.134Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-28T20:54:16.707Z",
+   "lastSuccessAt": "2026-12-28T20:54:16.707Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 10
   },
   "foreign-tzgg": {
    "name": "外国语学院·通知公告",
-   "checkedAt": "2026-12-27T21:28:59.134Z",
-   "lastSuccessAt": "2026-12-27T21:28:59.134Z",
+   "checkedAt": "2026-12-28T20:54:16.707Z",
+   "lastSuccessAt": "2026-12-28T20:54:16.707Z",
    "outcome": "ok",
    "status": 200,
    "items": 62
   },
   "chemeng-tzgg": {
    "name": "化学与化工学院·通知公告",
-   "checkedAt": "2026-12-27T21:28:59.134Z",
-   "lastSuccessAt": "2026-12-27T21:28:59.134Z",
+   "checkedAt": "2026-12-28T20:54:16.707Z",
+   "lastSuccessAt": "2026-12-28T20:54:16.707Z",
    "outcome": "ok",
    "status": 200,
    "items": 10
@@ -196,6 +217,21 @@
    "tier": "urgent",
    "firstSeenAt": "2026-12-27T21:28:59.160Z",
    "unit": "化学与化工学院"
+  },
+  {
+   "id": "994ef26f5850f103",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4137014276",
+   "title": "2026-2027学年第一学期专科学生转专业考核实施方案",
+   "url": "https://jwc1.qlnu.edu.cn/info/1321/2051.htm",
+   "date": "2026-12-18",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T20:54:18.659Z",
+   "unit": "教务"
   },
   {
    "id": "26af569c6d871b4b",
@@ -303,6 +339,21 @@
    "tier": "urgent",
    "firstSeenAt": "2026-12-27T21:28:59.160Z",
    "unit": "体育学院"
+  },
+  {
+   "id": "561d053d6304c7ec",
+   "sourceId": "geo-tzgg",
+   "sourceName": "地理与旅游学院·通知公告",
+   "school": "4137014276",
+   "title": "地理与旅游学院举办2026届毕业生毕业典礼暨学位授予仪式",
+   "url": "https://dlly.qlnu.edu.cn/info/1114/15521.htm",
+   "date": "2026-06-27",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T20:54:16.736Z",
+   "unit": "地理与旅游学院"
   },
   {
    "id": "492ed1fd12154fad",
@@ -423,6 +474,66 @@
    "tier": "urgent",
    "firstSeenAt": "2026-12-27T21:28:59.160Z",
    "unit": "外国语学院"
+  },
+  {
+   "id": "eef5c1e11c5b7870",
+   "sourceId": "education-tzgg",
+   "sourceName": "教师教育学院·通知公告",
+   "school": "4137014276",
+   "title": "齐鲁师范学院关于山东省职业教育教学改革研究项目申报评审的公示",
+   "url": "https://jsjyxyn.qlnu.edu.cn/info/1381/2365.htm",
+   "date": "2024-09-27",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T20:54:16.736Z",
+   "unit": "教师教育学院"
+  },
+  {
+   "id": "803c0c791154a1c5",
+   "sourceId": "education-tzgg",
+   "sourceName": "教师教育学院·通知公告",
+   "school": "4137014276",
+   "title": "关于齐鲁师范学院2024年专业特色学院、现代产业学院申报的公示",
+   "url": "https://jsjyxyn.qlnu.edu.cn/info/1381/2375.htm",
+   "date": "2024-09-23",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T20:54:16.736Z",
+   "unit": "教师教育学院"
+  },
+  {
+   "id": "892ecc1cc2255763",
+   "sourceId": "education-tzgg",
+   "sourceName": "教师教育学院·通知公告",
+   "school": "4137014276",
+   "title": "关于2024年智慧课程建设立项情况的公示",
+   "url": "https://jsjyxyn.qlnu.edu.cn/info/1381/2385.htm",
+   "date": "2024-09-03",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T20:54:16.736Z",
+   "unit": "教师教育学院"
+  },
+  {
+   "id": "d4d0d4d8b6e257ae",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4137014276",
+   "title": "毕业论文流程图",
+   "url": "https://jwc1.qlnu.edu.cn/bszn.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T20:54:18.659Z",
+   "unit": "教务"
   },
   {
    "id": "183e8c366a646248",

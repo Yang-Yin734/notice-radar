@@ -3,10 +3,37 @@
  "name": "鲁东大学",
  "province": "山东省",
  "city": "烟台市",
- "generatedAt": "2026-12-28T09:52:36.922Z",
- "total": 0,
- "bySource": [],
+ "generatedAt": "2026-12-28T20:55:56.722Z",
+ "total": 6,
+ "bySource": [
+  {
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "count": 5
+  },
+  {
+   "sourceId": "sem-tzgg",
+   "sourceName": "商学院·通知公告",
+   "count": 1
+  }
+ ],
  "units": [
+  {
+   "id": "教务",
+   "name": "教务",
+   "sources": [
+    "教务·通知公告"
+   ],
+   "count": 5
+  },
+  {
+   "id": "商学院",
+   "name": "商学院",
+   "sources": [
+    "商学院·通知公告"
+   ],
+   "count": 1
+  },
   {
    "id": "化学与材料科学学院",
    "name": "化学与材料科学学院",
@@ -14,20 +41,8 @@
    "count": 0
   },
   {
-   "id": "教务",
-   "name": "教务",
-   "sources": [],
-   "count": 0
-  },
-  {
    "id": "教育学院",
    "name": "教育学院",
-   "sources": [],
-   "count": 0
-  },
-  {
-   "id": "商学院",
-   "name": "商学院",
    "sources": [],
    "count": 0
   }
@@ -61,36 +76,128 @@
  "sourceChecks": {
   "jwc-tzgg": {
    "name": "教务·通知公告",
-   "checkedAt": "2026-12-27T21:26:26.100Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-28T20:52:22.791Z",
+   "lastSuccessAt": "2026-12-28T20:52:22.791Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 12
   },
   "chem-tzgg": {
    "name": "化学与材料科学学院·通知公告",
-   "checkedAt": "2026-12-27T21:26:24.988Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-28T20:52:20.937Z",
+   "lastSuccessAt": "2026-12-28T20:52:20.937Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 18
   },
   "sem-tzgg": {
    "name": "商学院·通知公告",
-   "checkedAt": "2026-12-27T21:26:24.988Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-28T20:52:20.937Z",
+   "lastSuccessAt": "2026-12-28T20:52:20.937Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 6
   },
   "education-tzgg": {
    "name": "教育学院·通知公告",
-   "checkedAt": "2026-12-27T21:26:24.988Z",
-   "lastSuccessAt": "2026-12-27T21:26:24.988Z",
+   "checkedAt": "2026-12-28T20:52:20.937Z",
+   "lastSuccessAt": "2026-12-28T20:52:20.937Z",
    "outcome": "ok",
    "status": 200,
    "items": 33
   }
  },
- "items": []
+ "items": [
+  {
+   "id": "ea446a24b2d6c38e",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4137010451",
+   "title": "鲁大教字〔2026〕152号关于做好2026-2027学年第二学期学生网上选课工作的通知",
+   "url": "https://jwc.ldu.edu.cn/info/1005/3442.htm",
+   "date": "2026-12-28",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2027-01-12",
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T20:52:22.822Z",
+   "unit": "教务"
+  },
+  {
+   "id": "1899bcdecc61b827",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4137010451",
+   "title": "鲁大教字〔2026〕151号关于做好2026-2027学年第一学期期末考试监考安排工作的通知",
+   "url": "https://jwc.ldu.edu.cn/info/1005/3441.htm",
+   "date": "2026-12-25",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T20:52:22.822Z",
+   "unit": "教务"
+  },
+  {
+   "id": "3572ef9fb4616c63",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4137010451",
+   "title": "鲁大教字〔2026〕148号关于做好2026-2027学年第一学期期末考试工作的通知",
+   "url": "https://jwc.ldu.edu.cn/info/1005/3430.htm",
+   "date": "2026-12-15",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T20:52:22.822Z",
+   "unit": "教务"
+  },
+  {
+   "id": "63e1134a5f72c8c9",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4137010451",
+   "title": "鲁大教字〔2026〕143号关于做好2026年下半年全国大学英语四六级考试工作的通知",
+   "url": "https://jwc.ldu.edu.cn/info/1005/3413.htm",
+   "date": "2026-11-24",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T20:52:22.822Z",
+   "unit": "教务"
+  },
+  {
+   "id": "7de286c9be2c5d3d",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4137010451",
+   "title": "鲁大教字〔2026〕142号关于做好2026届毕业生学籍登记表存档工作的通知",
+   "url": "https://jwc.ldu.edu.cn/info/1005/3412.htm",
+   "date": "2026-11-24",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T20:52:22.822Z",
+   "unit": "教务"
+  },
+  {
+   "id": "e2233627f896e890",
+   "sourceId": "sem-tzgg",
+   "sourceName": "商学院·通知公告",
+   "school": "4137010451",
+   "title": "鲁大教字〔2025〕102号关于做好2025级新生学籍信息自查工作的通知",
+   "url": "https://sxy.ldu.edu.cn/info/1014/1008.htm",
+   "date": "2026-06-05",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T20:52:20.967Z",
+   "unit": "商学院"
+  }
+ ]
 }

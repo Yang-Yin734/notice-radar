@@ -3,8 +3,8 @@
  "name": "烟台大学",
  "province": "山东省",
  "city": "烟台市",
- "generatedAt": "2026-12-28T09:52:36.922Z",
- "total": 9,
+ "generatedAt": "2026-12-28T20:55:56.722Z",
+ "total": 36,
  "bySource": [
   {
    "sourceId": "literature-tzgg",
@@ -12,12 +12,56 @@
    "count": 7
   },
   {
+   "sourceId": "math-tzgg",
+   "sourceName": "数学与信息科学学院·通知公告",
+   "count": 5
+  },
+  {
+   "sourceId": "foreign-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "count": 7
+  },
+  {
    "sourceId": "life-tzgg",
    "sourceName": "生命科学学院·通知公告",
    "count": 2
+  },
+  {
+   "sourceId": "cs-tzgg",
+   "sourceName": "计算机与控制工程学院·通知公告",
+   "count": 8
+  },
+  {
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "count": 7
   }
  ],
  "units": [
+  {
+   "id": "计算机与控制工程学院",
+   "name": "计算机与控制工程学院",
+   "sources": [
+    "计算机与控制工程学院·通知公告"
+   ],
+   "count": 8
+  },
+  {
+   "id": "教务",
+   "name": "教务",
+   "sources": [
+    "教务·通知公告"
+   ],
+   "count": 7
+  },
+  {
+   "id": "外国语学院",
+   "name": "外国语学院",
+   "sources": [
+    "外国语学院·通知公告"
+   ],
+   "count": 7
+  },
   {
    "id": "文学与新闻传播学院",
    "name": "文学与新闻传播学院",
@@ -25,6 +69,14 @@
     "文学与新闻传播学院·通知公告"
    ],
    "count": 7
+  },
+  {
+   "id": "数学与信息科学学院",
+   "name": "数学与信息科学学院",
+   "sources": [
+    "数学与信息科学学院·通知公告"
+   ],
+   "count": 5
   },
   {
    "id": "生命科学学院",
@@ -37,30 +89,6 @@
   {
    "id": "法学院",
    "name": "法学院",
-   "sources": [],
-   "count": 0
-  },
-  {
-   "id": "计算机与控制工程学院",
-   "name": "计算机与控制工程学院",
-   "sources": [],
-   "count": 0
-  },
-  {
-   "id": "教务",
-   "name": "教务",
-   "sources": [],
-   "count": 0
-  },
-  {
-   "id": "数学与信息科学学院",
-   "name": "数学与信息科学学院",
-   "sources": [],
-   "count": 0
-  },
-  {
-   "id": "外国语学院",
-   "name": "外国语学院",
    "sources": [],
    "count": 0
   }
@@ -112,59 +140,59 @@
  "sourceChecks": {
   "jwc-tzgg": {
    "name": "教务·通知公告",
-   "checkedAt": "2026-12-27T21:27:18.621Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-28T20:52:54.262Z",
+   "lastSuccessAt": "2026-12-28T20:52:54.262Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 10
   },
   "math-tzgg": {
    "name": "数学与信息科学学院·通知公告",
-   "checkedAt": "2026-12-27T21:27:15.552Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-28T20:52:51.692Z",
+   "lastSuccessAt": "2026-12-28T20:52:51.692Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 23
   },
   "foreign-tzgg": {
    "name": "外国语学院·通知公告",
-   "checkedAt": "2026-12-27T21:27:15.552Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-28T20:52:51.692Z",
+   "lastSuccessAt": "2026-12-28T20:52:51.692Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 14
   },
   "life-tzgg": {
    "name": "生命科学学院·通知公告",
-   "checkedAt": "2026-12-27T21:27:15.552Z",
-   "lastSuccessAt": "2026-12-27T21:27:15.552Z",
+   "checkedAt": "2026-12-28T20:52:51.692Z",
+   "lastSuccessAt": "2026-12-28T20:52:51.692Z",
    "outcome": "ok",
    "status": 200,
    "items": 10
   },
   "literature-tzgg": {
    "name": "文学与新闻传播学院·通知公告",
-   "checkedAt": "2026-12-27T21:27:15.552Z",
-   "lastSuccessAt": "2026-12-27T21:27:15.552Z",
+   "checkedAt": "2026-12-28T20:52:51.692Z",
+   "lastSuccessAt": "2026-12-28T20:52:51.692Z",
    "outcome": "ok",
    "status": 200,
    "items": 28
   },
   "law-tzgg": {
    "name": "法学院·通知公告",
-   "checkedAt": "2026-12-27T21:27:15.552Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-28T20:52:51.692Z",
+   "lastSuccessAt": "2026-12-28T20:52:51.692Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 10
   },
   "cs-tzgg": {
    "name": "计算机与控制工程学院·通知公告",
-   "checkedAt": "2026-12-27T21:27:15.552Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-28T20:52:51.692Z",
+   "lastSuccessAt": "2026-12-28T20:52:51.692Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 51
   }
  },
  "items": [
@@ -200,6 +228,96 @@
    "unit": "文学与新闻传播学院"
   },
   {
+   "id": "1edc8f9937702844",
+   "sourceId": "math-tzgg",
+   "sourceName": "数学与信息科学学院·通知公告",
+   "school": "4137011066",
+   "title": "2026年数学院博士研究生招生成绩公示-硕博连读",
+   "url": "https://math.ytu.edu.cn/info/1047/4456.htm",
+   "date": "2026-05-09",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T20:52:51.722Z",
+   "unit": "数学与信息科学学院"
+  },
+  {
+   "id": "a20bbfb3a321154a",
+   "sourceId": "math-tzgg",
+   "sourceName": "数学与信息科学学院·通知公告",
+   "school": "4137011066",
+   "title": "2026年数学院博士研究生招生成绩公示-定向",
+   "url": "https://math.ytu.edu.cn/info/1047/4455.htm",
+   "date": "2026-05-09",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T20:52:51.722Z",
+   "unit": "数学与信息科学学院"
+  },
+  {
+   "id": "cab0447a2ed90f9d",
+   "sourceId": "math-tzgg",
+   "sourceName": "数学与信息科学学院·通知公告",
+   "school": "4137011066",
+   "title": "2026年数学院博士研究生招生成绩公示-非定向",
+   "url": "https://math.ytu.edu.cn/info/1047/4454.htm",
+   "date": "2026-05-09",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T20:52:51.722Z",
+   "unit": "数学与信息科学学院"
+  },
+  {
+   "id": "5555f536226c2d9e",
+   "sourceId": "math-tzgg",
+   "sourceName": "数学与信息科学学院·通知公告",
+   "school": "4137011066",
+   "title": "数学与信息科学学院2026年全日制学术学位博士研究生招生考试综合考核工作安排",
+   "url": "https://math.ytu.edu.cn/info/1047/4437.htm",
+   "date": "2026-04-29",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T20:52:51.722Z",
+   "unit": "数学与信息科学学院"
+  },
+  {
+   "id": "c720f63daa4de9e6",
+   "sourceId": "math-tzgg",
+   "sourceName": "数学与信息科学学院·通知公告",
+   "school": "4137011066",
+   "title": "烟台大学数学与信息科学学院2026年硕士研究生招生考试复试录取工作方案",
+   "url": "https://math.ytu.edu.cn/info/1047/4392.htm",
+   "date": "2026-03-24",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T20:52:51.722Z",
+   "unit": "数学与信息科学学院"
+  },
+  {
+   "id": "fa154c4eacfbe223",
+   "sourceId": "foreign-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "school": "4137011066",
+   "title": "烟台大学外国语学院2026年硕士研究生招生考试一志愿考生复试工作通知",
+   "url": "https://sofl.ytu.edu.cn/info/1032/4373.htm",
+   "date": "2026-03-24",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T20:52:51.722Z",
+   "unit": "外国语学院"
+  },
+  {
    "id": "372a84324b69dc66",
    "sourceId": "life-tzgg",
    "sourceName": "生命科学学院·通知公告",
@@ -231,6 +349,51 @@
    "unit": "文学与新闻传播学院"
   },
   {
+   "id": "2e54efde6295bda5",
+   "sourceId": "foreign-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "school": "4137011066",
+   "title": "英语笔译专业硕士研究生学位论文答辩公告",
+   "url": "https://sofl.ytu.edu.cn/info/1032/4327.htm",
+   "date": "2025-12-05",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T20:52:51.722Z",
+   "unit": "外国语学院"
+  },
+  {
+   "id": "f806923495a510e0",
+   "sourceId": "foreign-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "school": "4137011066",
+   "title": "烟台大学外国语学院硕士学位论文答辩公告",
+   "url": "https://sofl.ytu.edu.cn/info/1032/4248.htm",
+   "date": "2025-05-22",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T20:52:51.722Z",
+   "unit": "外国语学院"
+  },
+  {
+   "id": "0e5054283030ca8a",
+   "sourceId": "cs-tzgg",
+   "sourceName": "计算机与控制工程学院·通知公告",
+   "school": "4137011066",
+   "title": "2025年计算机与控制工程学院第一批（一志愿）研究生入学考试复试安排",
+   "url": "https://computer.ytu.edu.cn/info/1027/5231.htm",
+   "date": "2025-03-19",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T20:52:51.722Z",
+   "unit": "计算机与控制工程学院"
+  },
+  {
    "id": "9047ed49631f7bc4",
    "sourceId": "life-tzgg",
    "sourceName": "生命科学学院·通知公告",
@@ -244,6 +407,36 @@
    "tier": "urgent",
    "firstSeenAt": "2026-12-27T21:27:15.578Z",
    "unit": "生命科学学院"
+  },
+  {
+   "id": "adeee80af3249b3f",
+   "sourceId": "foreign-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "school": "4137011066",
+   "title": "烟台大学外国语学院考点TOPIK考试入校要求",
+   "url": "https://sofl.ytu.edu.cn/info/1032/4044.htm",
+   "date": "2024-07-10",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T20:52:51.722Z",
+   "unit": "外国语学院"
+  },
+  {
+   "id": "6d413b54c56e57d8",
+   "sourceId": "cs-tzgg",
+   "sourceName": "计算机与控制工程学院·通知公告",
+   "school": "4137011066",
+   "title": "2024届硕士研究生毕业答辩",
+   "url": "https://computer.ytu.edu.cn/info/1027/4982.htm",
+   "date": "2024-05-22",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T20:52:51.722Z",
+   "unit": "计算机与控制工程学院"
   },
   {
    "id": "528b9f11c661f9d1",
@@ -276,6 +469,21 @@
    "unit": "文学与新闻传播学院"
   },
   {
+   "id": "1b0b15ae01807e70",
+   "sourceId": "cs-tzgg",
+   "sourceName": "计算机与控制工程学院·通知公告",
+   "school": "4137011066",
+   "title": "计算机与控制工程学院省级优秀学生、优秀学生干部和先进班集体推荐名单公示",
+   "url": "https://computer.ytu.edu.cn/info/1027/4943.htm",
+   "date": "2024-03-07",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T20:52:51.722Z",
+   "unit": "计算机与控制工程学院"
+  },
+  {
    "id": "feaf50f12d7a3d7e",
    "sourceId": "literature-tzgg",
    "sourceName": "文学与新闻传播学院·通知公告",
@@ -291,6 +499,21 @@
    "unit": "文学与新闻传播学院"
   },
   {
+   "id": "8c5f9612a45bc9a8",
+   "sourceId": "cs-tzgg",
+   "sourceName": "计算机与控制工程学院·通知公告",
+   "school": "4137011066",
+   "title": "计控学院2023届毕业生寄语",
+   "url": "https://computer.ytu.edu.cn/info/1027/4803.htm",
+   "date": "2023-06-16",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T20:52:51.722Z",
+   "unit": "计算机与控制工程学院"
+  },
+  {
    "id": "11230eb513f382dd",
    "sourceId": "literature-tzgg",
    "sourceName": "文学与新闻传播学院·通知公告",
@@ -304,6 +527,225 @@
    "tier": "digest",
    "firstSeenAt": "2026-12-27T21:27:15.578Z",
    "unit": "文学与新闻传播学院"
+  },
+  {
+   "id": "16ab084ebe6bfbde",
+   "sourceId": "foreign-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "school": "4137011066",
+   "title": "第28届“21世纪杯”全国英语演讲比赛报名通知",
+   "url": "https://sofl.ytu.edu.cn/info/1032/3834.htm",
+   "date": "2023-03-24",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T20:52:51.722Z",
+   "unit": "外国语学院"
+  },
+  {
+   "id": "59997adcbf7bfb82",
+   "sourceId": "foreign-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "school": "4137011066",
+   "title": "外国语学院专业学位研究生实习管理办法（试行）",
+   "url": "https://sofl.ytu.edu.cn/info/1032/3801.htm",
+   "date": "2023-03-08",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T20:52:51.722Z",
+   "unit": "外国语学院"
+  },
+  {
+   "id": "62821e6ccb37b237",
+   "sourceId": "foreign-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "school": "4137011066",
+   "title": "关于举办2023“CATTI杯”全国翻译大赛校选赛报名的通知",
+   "url": "https://sofl.ytu.edu.cn/info/1032/3782.htm",
+   "date": "2023-02-04",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2022-12-20",
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T20:52:51.722Z",
+   "unit": "外国语学院"
+  },
+  {
+   "id": "c8e09d4d25a1c5ae",
+   "sourceId": "cs-tzgg",
+   "sourceName": "计算机与控制工程学院·通知公告",
+   "school": "4137011066",
+   "title": "关于全国计算机等级考试工作变更通知",
+   "url": "https://computer.ytu.edu.cn/info/1027/4399.htm",
+   "date": "2021-12-31",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T20:52:51.722Z",
+   "unit": "计算机与控制工程学院"
+  },
+  {
+   "id": "5dea23d76fc7088b",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4137011066",
+   "title": "关于2021年下半年在校生普通话水平测试报名的通知",
+   "url": "https://jwc.ytu.edu.cn/info/1197/2771.htm",
+   "date": "2021-11-18",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2021-11-23",
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T20:52:54.291Z",
+   "unit": "教务"
+  },
+  {
+   "id": "6fc5033f98a94362",
+   "sourceId": "cs-tzgg",
+   "sourceName": "计算机与控制工程学院·通知公告",
+   "school": "4137011066",
+   "title": "2021年9月全国计算机等级考试成绩和证书查询已经开通，同时开通直邮申请服务",
+   "url": "https://computer.ytu.edu.cn/info/1027/4380.htm",
+   "date": "2021-11-10",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2021-11-10",
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T20:52:51.722Z",
+   "unit": "计算机与控制工程学院"
+  },
+  {
+   "id": "4f79cf8abc7946e1",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4137011066",
+   "title": "关于2021年上半年在校生普通话水平测试报名的通知",
+   "url": "https://jwc.ytu.edu.cn/info/1197/2772.htm",
+   "date": "2021-05-27",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2021-05-31",
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T20:52:54.291Z",
+   "unit": "教务"
+  },
+  {
+   "id": "c0b3573c963f59fe",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4137011066",
+   "title": "关于2020年下半年在校生普通话水平测试报名的通知",
+   "url": "https://jwc.ytu.edu.cn/info/1197/2773.htm",
+   "date": "2020-10-30",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2020-11-04",
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T20:52:54.291Z",
+   "unit": "教务"
+  },
+  {
+   "id": "9ad77e2d1f819e15",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4137011066",
+   "title": "关于2019年下半年在校生普通话水平测试报名的通知",
+   "url": "https://jwc.ytu.edu.cn/info/1197/2774.htm",
+   "date": "2019-12-02",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2019-12-08",
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T20:52:54.291Z",
+   "unit": "教务"
+  },
+  {
+   "id": "b3db4347ec3790e6",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4137011066",
+   "title": "关于组织2019年教师普通话水平测试报名的通知",
+   "url": "https://jwc.ytu.edu.cn/info/1197/2775.htm",
+   "date": "2019-10-24",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2019-11-01",
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T20:52:54.291Z",
+   "unit": "教务"
+  },
+  {
+   "id": "4917f8f872b7dd5e",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4137011066",
+   "title": "关于2019年上半年在校生普通话水平测试报名的通知",
+   "url": "https://jwc.ytu.edu.cn/info/1197/2776.htm",
+   "date": "2019-04-17",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2019-04-22",
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T20:52:54.291Z",
+   "unit": "教务"
+  },
+  {
+   "id": "76a02aea3c8a6a9d",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4137011066",
+   "title": "关于组织2018年教师普通话水平测试报名的通知",
+   "url": "https://jwc.ytu.edu.cn/info/1197/2777.htm",
+   "date": "2018-10-29",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2018-11-01",
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T20:52:54.291Z",
+   "unit": "教务"
+  },
+  {
+   "id": "4137011066:c884d8c603904748",
+   "sourceId": "cs-tzgg",
+   "sourceName": "计算机与控制工程学院·通知公告",
+   "school": "4137011066",
+   "title": "培养方案",
+   "url": "https://computer.ytu.edu.cn/rcpy/pyfan.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T20:52:51.722Z",
+   "unit": "计算机与控制工程学院"
+  },
+  {
+   "id": "7d5ba36efb083d95",
+   "sourceId": "cs-tzgg",
+   "sourceName": "计算机与控制工程学院·通知公告",
+   "school": "4137011066",
+   "title": "学生竞赛",
+   "url": "https://computer.ytu.edu.cn/rcpy/xsjs.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T20:52:51.722Z",
+   "unit": "计算机与控制工程学院"
   }
  ]
 }

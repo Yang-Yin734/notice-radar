@@ -1,0 +1,35 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//notice-radar//Campus DDL Calendar//ZH
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:厦门理工学院 · DDL 日历
+X-WR-CALDESC:厦门理工学院公开通知截止日期订阅日历（RFC 5545）
+X-WR-TIMEZONE:Asia/Shanghai
+BEGIN:VEVENT
+UID:2ea4dc184d30a71d@notice-radar
+DTSTART;VALUE=DATE:20250917
+DTEND;VALUE=DATE:20250918
+SUMMARY:【截止】→ 关于2025-2026学年“四史”公共必修课选课通知
+DESCRIPTION:来源：马克思主义学院·通知公告\n原文：https://mks.xmut.edu.cn/info/1016/3475.htm
+URL:https://mks.xmut.edu.cn/info/1016/3475.htm
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:明天截止：→ 关于2025-2026学年“四史”公共必修课选课通知
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:52fa28819d1f9a06@notice-radar
+DTSTART;VALUE=DATE:20261025
+DTEND;VALUE=DATE:20261026
+SUMMARY:【截止】→ 关于2026-2027学年“四史”公共必修课选课通知
+DESCRIPTION:来源：马克思主义学院·通知公告\n原文：https://mks.xmut.edu.cn/info/1016/3700.htm
+URL:https://mks.xmut.edu.cn/info/1016/3700.htm
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:明天截止：→ 关于2026-2027学年“四史”公共必修课选课通知
+END:VALARM
+END:VEVENT
+END:VCALENDAR

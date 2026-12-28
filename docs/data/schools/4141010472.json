@@ -3,15 +3,23 @@
  "name": "河南医药大学",
  "province": "河南省",
  "city": "新乡市",
- "generatedAt": "2026-12-28T09:52:36.922Z",
- "total": 0,
- "bySource": [],
+ "generatedAt": "2026-12-28T20:55:56.722Z",
+ "total": 1,
+ "bySource": [
+  {
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "count": 1
+  }
+ ],
  "units": [
   {
    "id": "教务",
    "name": "教务",
-   "sources": [],
-   "count": 0
+   "sources": [
+    "教务·通知公告"
+   ],
+   "count": 1
   }
  ],
  "sourceCatalog": [
@@ -25,12 +33,28 @@
  "sourceChecks": {
   "jwc-tzgg": {
    "name": "教务·通知公告",
-   "checkedAt": "2026-12-27T21:30:17.055Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-28T20:55:11.286Z",
+   "lastSuccessAt": "2026-12-28T20:55:11.286Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 37
   }
  },
- "items": []
+ "items": [
+  {
+   "id": "a0c4c4c48be41400",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4141010472",
+   "title": "关于2027年度高等学校教师资格考试有关事项通知",
+   "url": "https://www.xxmu.edu.cn/content.jsp?urltype=news.NewsContentUrl&wbtreeid=1697&wbnewsid=28023",
+   "date": "2026-12-23",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T20:55:11.314Z",
+   "unit": "教务"
+  }
+ ]
 }

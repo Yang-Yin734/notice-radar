@@ -3,10 +3,76 @@
  "name": "福建医科大学",
  "province": "福建省",
  "city": "福州市",
- "generatedAt": "2026-12-28T09:52:36.922Z",
- "total": 0,
- "bySource": [],
+ "generatedAt": "2026-12-28T20:55:56.722Z",
+ "total": 28,
+ "bySource": [
+  {
+   "sourceId": "sem-tzgg",
+   "sourceName": "卫生管理学院·通知公告",
+   "count": 6
+  },
+  {
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "count": 2
+  },
+  {
+   "sourceId": "art-tzgg",
+   "sourceName": "文理艺术学院·通知公告",
+   "count": 7
+  },
+  {
+   "sourceId": "yxxy-tzgg",
+   "sourceName": "医学影像学院·通知公告",
+   "count": 12
+  },
+  {
+   "sourceId": "marxism-tzgg",
+   "sourceName": "马克思主义学院·通知公告",
+   "count": 1
+  }
+ ],
  "units": [
+  {
+   "id": "医学影像学院",
+   "name": "医学影像学院",
+   "sources": [
+    "医学影像学院·通知公告"
+   ],
+   "count": 12
+  },
+  {
+   "id": "文理艺术学院",
+   "name": "文理艺术学院",
+   "sources": [
+    "文理艺术学院·通知公告"
+   ],
+   "count": 7
+  },
+  {
+   "id": "卫生管理学院",
+   "name": "卫生管理学院",
+   "sources": [
+    "卫生管理学院·通知公告"
+   ],
+   "count": 6
+  },
+  {
+   "id": "教务",
+   "name": "教务",
+   "sources": [
+    "教务·通知公告"
+   ],
+   "count": 2
+  },
+  {
+   "id": "马克思主义学院",
+   "name": "马克思主义学院",
+   "sources": [
+    "马克思主义学院·通知公告"
+   ],
+   "count": 1
+  },
   {
    "id": "基础医学院",
    "name": "基础医学院",
@@ -16,36 +82,6 @@
   {
    "id": "健康学院",
    "name": "健康学院",
-   "sources": [],
-   "count": 0
-  },
-  {
-   "id": "教务",
-   "name": "教务",
-   "sources": [],
-   "count": 0
-  },
-  {
-   "id": "马克思主义学院",
-   "name": "马克思主义学院",
-   "sources": [],
-   "count": 0
-  },
-  {
-   "id": "卫生管理学院",
-   "name": "卫生管理学院",
-   "sources": [],
-   "count": 0
-  },
-  {
-   "id": "文理艺术学院",
-   "name": "文理艺术学院",
-   "sources": [],
-   "count": 0
-  },
-  {
-   "id": "医学影像学院",
-   "name": "医学影像学院",
    "sources": [],
    "count": 0
   }
@@ -97,12 +133,484 @@
  "sourceChecks": {
   "jwc-tzgg": {
    "name": "教务·通知公告",
-   "checkedAt": "2026-12-14T04:03:22.317Z",
+   "checkedAt": "2026-12-28T20:47:17.610Z",
+   "lastSuccessAt": "2026-12-28T20:47:17.610Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 15
+  },
+  "art-tzgg": {
+   "name": "文理艺术学院·通知公告",
+   "checkedAt": "2026-12-28T20:47:14.449Z",
+   "lastSuccessAt": "2026-12-28T20:47:14.449Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 15
+  },
+  "jkxy-tzgg": {
+   "name": "健康学院·通知公告",
+   "checkedAt": "2026-12-28T20:47:14.449Z",
+   "lastSuccessAt": "2026-12-28T20:47:14.449Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 22
+  },
+  "med-tzgg": {
+   "name": "基础医学院·通知公告",
+   "checkedAt": "2026-12-28T20:47:14.449Z",
    "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
+   "outcome": "empty",
+   "status": 200,
    "items": 0
+  },
+  "yxxy-tzgg": {
+   "name": "医学影像学院·通知公告",
+   "checkedAt": "2026-12-28T20:47:14.449Z",
+   "lastSuccessAt": "2026-12-28T20:47:14.449Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 14
+  },
+  "sem-tzgg": {
+   "name": "卫生管理学院·通知公告",
+   "checkedAt": "2026-12-28T20:47:14.449Z",
+   "lastSuccessAt": "2026-12-28T20:47:14.449Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 14
+  },
+  "marxism-tzgg": {
+   "name": "马克思主义学院·通知公告",
+   "checkedAt": "2026-12-28T20:47:14.449Z",
+   "lastSuccessAt": "2026-12-28T20:47:14.449Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 15
   }
  },
- "items": []
+ "items": [
+  {
+   "id": "ae0faccc8ec6ce48",
+   "sourceId": "sem-tzgg",
+   "sourceName": "卫生管理学院·通知公告",
+   "school": "4135010392",
+   "title": "卫生管理学院关于自编教材《Doctor-Patient Communication Skills》（医患沟通技巧）拟出版情况的公示",
+   "url": "https://wsgl.fjmu.edu.cn/2026/1221/c7985a223706/page.htm",
+   "date": "2026-12-21",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T20:47:14.477Z",
+   "unit": "卫生管理学院"
+  },
+  {
+   "id": "0c842946c5467a55",
+   "sourceId": "sem-tzgg",
+   "sourceName": "卫生管理学院·通知公告",
+   "school": "4135010392",
+   "title": "卫生管理学院2026年校级优秀硕士学位论文推荐名单的公示",
+   "url": "https://wsgl.fjmu.edu.cn/2026/1221/c7985a223639/page.htm",
+   "date": "2026-12-21",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T20:47:14.477Z",
+   "unit": "卫生管理学院"
+  },
+  {
+   "id": "574c908f1e2f10c1",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4135010392",
+   "title": "关于做好2026-2027学年第1学期2024级五年制临床医学专业《口腔科学》期末考试工作的通知",
+   "url": "https://jwc.fjmu.edu.cn/2026/1217/c2237a223604/page.htm",
+   "date": "2026-12-17",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T20:47:17.636Z",
+   "unit": "教务"
+  },
+  {
+   "id": "09ea99cde042e2a0",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4135010392",
+   "title": "关于开展2026-2027学年第二学期公共选修课网上选课工作的通知",
+   "url": "https://eone.fjmu.edu.cn/web/livecloud/content/detail/index.pagex?token=7j%2F7FwEUsBKM5Zq4U2M6DrJgAU32rzbcxwhSGp4iut2dusQXXl%2FvSYSve8bH9vX1FWkrFONsMKbVT%2FPA90voOcjU2dZ8XBmB86O6oc%2F9ZIPUe4VE1SAz3CthcBDAtXYrP%2BD9bwbz%2F0oNDNP1aiS%2BkGKWK6hnmN0jEIY1wJNmZCw%3D",
+   "date": "2026-12-09",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T20:47:17.636Z",
+   "unit": "教务"
+  },
+  {
+   "id": "6c3ee8df2038f7c7",
+   "sourceId": "art-tzgg",
+   "sourceName": "文理艺术学院·通知公告",
+   "school": "4135010392",
+   "title": "文理艺术学院关于2026-2027学年第二学期教材征订的公示",
+   "url": "https://sas.fjmu.edu.cn/2026/1210/c6427a223278/page.htm",
+   "date": "2026-12-09",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T20:47:14.477Z",
+   "unit": "文理艺术学院"
+  },
+  {
+   "id": "4bb5172f5d7eb575",
+   "sourceId": "art-tzgg",
+   "sourceName": "文理艺术学院·通知公告",
+   "school": "4135010392",
+   "title": "文理艺术学院关于2027年下半年高等学历继续教育课程选用教材的公示",
+   "url": "https://sas.fjmu.edu.cn/2026/1210/c6427a223277/page.htm",
+   "date": "2026-12-09",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T20:47:14.477Z",
+   "unit": "文理艺术学院"
+  },
+  {
+   "id": "331b2d22119dd11f",
+   "sourceId": "sem-tzgg",
+   "sourceName": "卫生管理学院·通知公告",
+   "school": "4135010392",
+   "title": "卫生管理学院关于2026-2027学年第二学期本科、 研究生、来华留学生课程教材选用情况的公示",
+   "url": "https://wsgl.fjmu.edu.cn/2026/1204/c7985a222627/page.htm",
+   "date": "2026-12-04",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T20:47:14.477Z",
+   "unit": "卫生管理学院"
+  },
+  {
+   "id": "5803221a0bee9816",
+   "sourceId": "sem-tzgg",
+   "sourceName": "卫生管理学院·通知公告",
+   "school": "4135010392",
+   "title": "卫生管理学院关于拟推荐参加校2026年研究生指导教师绿色通道遴选名单（第四批次）的公示",
+   "url": "https://wsgl.fjmu.edu.cn/2026/1204/c7985a222624/page.htm",
+   "date": "2026-12-04",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T20:47:14.477Z",
+   "unit": "卫生管理学院"
+  },
+  {
+   "id": "1b2fde9cec935789",
+   "sourceId": "yxxy-tzgg",
+   "sourceName": "医学影像学院·通知公告",
+   "school": "4135010392",
+   "title": "医学影像学院关于2026-2027学年第二学期本科教材选用情况的公示",
+   "url": "https://yxxy.fjmu.edu.cn/2026/1203/c8092a222599/page.htm",
+   "date": "2026-12-03",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T20:47:14.477Z",
+   "unit": "医学影像学院"
+  },
+  {
+   "id": "b42fb835f7e31ac0",
+   "sourceId": "sem-tzgg",
+   "sourceName": "卫生管理学院·通知公告",
+   "school": "4135010392",
+   "title": "关于印发《卫生管理学院本科毕业生专业实习点分配办法（2026年修订）》的通知",
+   "url": "https://wsgl.fjmu.edu.cn/2026/1203/c7985a222598/page.htm",
+   "date": "2026-12-03",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T20:47:14.477Z",
+   "unit": "卫生管理学院"
+  },
+  {
+   "id": "68145e5ae8f28ee2",
+   "sourceId": "sem-tzgg",
+   "sourceName": "卫生管理学院·通知公告",
+   "school": "4135010392",
+   "title": "关于印发《卫生管理学院毕业实习自选实习单位实施细则（2026年修订）》的通知",
+   "url": "https://wsgl.fjmu.edu.cn/2026/1203/c7985a222597/page.htm",
+   "date": "2026-12-03",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T20:47:14.477Z",
+   "unit": "卫生管理学院"
+  },
+  {
+   "id": "9fcbfcfa56b92dd9",
+   "sourceId": "marxism-tzgg",
+   "sourceName": "马克思主义学院·通知公告",
+   "school": "4135010392",
+   "title": "马克思主义学院关于 2026-2027-2 教材征订情况的公示",
+   "url": "https://fymy.fjmu.edu.cn/2026/1203/c3691a222605/page.htm",
+   "date": "2026-12-03",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T20:47:14.477Z",
+   "unit": "马克思主义学院"
+  },
+  {
+   "id": "73dc73598a4b0312",
+   "sourceId": "yxxy-tzgg",
+   "sourceName": "医学影像学院·通知公告",
+   "school": "4135010392",
+   "title": "医学影像学院关于2026-2027学年第二学期研究生教材选用情况公示",
+   "url": "https://yxxy.fjmu.edu.cn/2026/1202/c8092a222495/page.htm",
+   "date": "2026-12-02",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T20:47:14.477Z",
+   "unit": "医学影像学院"
+  },
+  {
+   "id": "0e8ca5485b66cf18",
+   "sourceId": "yxxy-tzgg",
+   "sourceName": "医学影像学院·通知公告",
+   "school": "4135010392",
+   "title": "医学影像学院2026-2027年度辅导员助理名单公示",
+   "url": "https://yxxy.fjmu.edu.cn/2026/1126/c8092a222133/page.htm",
+   "date": "2026-11-26",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T20:47:14.477Z",
+   "unit": "医学影像学院"
+  },
+  {
+   "id": "d8fbe25475d6ddee",
+   "sourceId": "art-tzgg",
+   "sourceName": "文理艺术学院·通知公告",
+   "school": "4135010392",
+   "title": "关于同意郑海波老师申请参加 《医用物理学（第三版）》教材编写的公示",
+   "url": "https://sas.fjmu.edu.cn/2026/1119/c6427a221781/page.htm",
+   "date": "2026-11-19",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T20:47:14.477Z",
+   "unit": "文理艺术学院"
+  },
+  {
+   "id": "1271021d3e3bf49b",
+   "sourceId": "art-tzgg",
+   "sourceName": "文理艺术学院·通知公告",
+   "school": "4135010392",
+   "title": "关于同意何尾莲、郑鹭亮两位老师申请参加全国高等医药教育 “十五五”规划教材（第二批）编写的公示",
+   "url": "https://sas.fjmu.edu.cn/2026/1119/c6427a221780/page.htm",
+   "date": "2026-11-19",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T20:47:14.477Z",
+   "unit": "文理艺术学院"
+  },
+  {
+   "id": "a92e5754a6f26560",
+   "sourceId": "art-tzgg",
+   "sourceName": "文理艺术学院·通知公告",
+   "school": "4135010392",
+   "title": "2026年第九届全国高校学生跨文化能力大赛“讲述中国传播中国”短视频赛 （福建赛区选拔赛）本科组获奖名单公示",
+   "url": "https://sas.fjmu.edu.cn/2026/1029/c6427a220935/page.htm",
+   "date": "2026-10-29",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T20:47:14.477Z",
+   "unit": "文理艺术学院"
+  },
+  {
+   "id": "82776cd93ccfc470",
+   "sourceId": "art-tzgg",
+   "sourceName": "文理艺术学院·通知公告",
+   "school": "4135010392",
+   "title": "2026年第九届全国高校学生跨文化能力大赛 （福建赛区选拔赛）现场赛本科组获奖名单公示",
+   "url": "https://sas.fjmu.edu.cn/2026/1028/c6427a220877/page.htm",
+   "date": "2026-10-28",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T20:47:14.477Z",
+   "unit": "文理艺术学院"
+  },
+  {
+   "id": "89450e56828afd41",
+   "sourceId": "yxxy-tzgg",
+   "sourceName": "医学影像学院·通知公告",
+   "school": "4135010392",
+   "title": "医学影像学院关于2027年上半年高等学历继续教育教材选用的公示",
+   "url": "https://yxxy.fjmu.edu.cn/2026/1022/c8092a220742/page.htm",
+   "date": "2026-10-22",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T20:47:14.477Z",
+   "unit": "医学影像学院"
+  },
+  {
+   "id": "e32f2156989dadbe",
+   "sourceId": "yxxy-tzgg",
+   "sourceName": "医学影像学院·通知公告",
+   "school": "4135010392",
+   "title": "关于2026年院级教育教学研究项目（含课程思政项目）立项结果的公示",
+   "url": "https://yxxy.fjmu.edu.cn/2026/0924/c8092a219976/page.htm",
+   "date": "2026-09-24",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T20:47:14.477Z",
+   "unit": "医学影像学院"
+  },
+  {
+   "id": "058a1855dc80a639",
+   "sourceId": "yxxy-tzgg",
+   "sourceName": "医学影像学院·通知公告",
+   "school": "4135010392",
+   "title": "医学影像学院关于举办2026年青年教师教学基本功竞赛的通知",
+   "url": "https://yxxy.fjmu.edu.cn/2026/0917/c8092a219665/page.htm",
+   "date": "2026-09-17",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T20:47:14.477Z",
+   "unit": "医学影像学院"
+  },
+  {
+   "id": "eb38bc698a6ba412",
+   "sourceId": "yxxy-tzgg",
+   "sourceName": "医学影像学院·通知公告",
+   "school": "4135010392",
+   "title": "医学影像学院关于2027届优秀本科毕业生免试攻读硕士学位研究生确定人选名单的公示",
+   "url": "https://yxxy.fjmu.edu.cn/2026/0907/c8092a219368/page.htm",
+   "date": "2026-09-07",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T20:47:14.477Z",
+   "unit": "医学影像学院"
+  },
+  {
+   "id": "a88be7aacc58bfbb",
+   "sourceId": "yxxy-tzgg",
+   "sourceName": "医学影像学院·通知公告",
+   "school": "4135010392",
+   "title": "医学影像学院关于2027届普通本科生符合学校优秀本科毕业生免试攻读硕士学位研究生条件名单的公示",
+   "url": "https://yxxy.fjmu.edu.cn/2026/0831/c8092a218884/page.htm",
+   "date": "2026-08-31",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T20:47:14.477Z",
+   "unit": "医学影像学院"
+  },
+  {
+   "id": "06337ee3dba732d4",
+   "sourceId": "yxxy-tzgg",
+   "sourceName": "医学影像学院·通知公告",
+   "school": "4135010392",
+   "title": "关于2023级智能医学工程专业杨美艳申请免试攻读硕士研究生专利答辩结果的公示",
+   "url": "https://yxxy.fjmu.edu.cn/2026/0818/c8092a218712/page.htm",
+   "date": "2026-08-18",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2026-08-24",
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T20:47:14.477Z",
+   "unit": "医学影像学院"
+  },
+  {
+   "id": "15f5940962c19a9b",
+   "sourceId": "yxxy-tzgg",
+   "sourceName": "医学影像学院·通知公告",
+   "school": "4135010392",
+   "title": "医学影像学院关于2026年本科生申请转专业学生名单的公示",
+   "url": "https://yxxy.fjmu.edu.cn/2026/0805/c8092a218644/page.htm",
+   "date": "2026-08-05",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2026-08-11",
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T20:47:14.477Z",
+   "unit": "医学影像学院"
+  },
+  {
+   "id": "b45e43f4d34bb1a5",
+   "sourceId": "yxxy-tzgg",
+   "sourceName": "医学影像学院·通知公告",
+   "school": "4135010392",
+   "title": "关于陈华俊副教授申报《医学影像解剖学》教材副主编的公示",
+   "url": "https://yxxy.fjmu.edu.cn/2026/0725/c8092a218529/page.htm",
+   "date": "2026-07-25",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2026-07-29",
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T20:47:14.477Z",
+   "unit": "医学影像学院"
+  },
+  {
+   "id": "da93be6a253064ed",
+   "sourceId": "yxxy-tzgg",
+   "sourceName": "医学影像学院·通知公告",
+   "school": "4135010392",
+   "title": "医学影像学院关于2026 年校“晶特尔慈善基金会优秀青年科技工作者”推荐人选的公示",
+   "url": "https://yxxy.fjmu.edu.cn/2026/0723/c8092a218506/page.htm",
+   "date": "2026-07-23",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T20:47:14.477Z",
+   "unit": "医学影像学院"
+  },
+  {
+   "id": "05de42f4ad5f1aa3",
+   "sourceId": "art-tzgg",
+   "sourceName": "文理艺术学院·通知公告",
+   "school": "4135010392",
+   "title": "文理艺术学院关于拟推荐申报2026年校级本科教育教学研究项目的公示",
+   "url": "https://sas.fjmu.edu.cn/2026/0617/c6427a217804/page.htm",
+   "date": "2026-06-17",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T20:47:14.477Z",
+   "unit": "文理艺术学院"
+  }
+ ]
 }

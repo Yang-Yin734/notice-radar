@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//notice-radar//Campus DDL Calendar//ZH
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:宁德师范学院 · DDL 日历
+X-WR-CALDESC:宁德师范学院公开通知截止日期订阅日历（RFC 5545）
+X-WR-TIMEZONE:Asia/Shanghai
+BEGIN:VEVENT
+UID:1eb71051859e9127@notice-radar
+DTSTART;VALUE=DATE:20270909
+DTEND;VALUE=DATE:20270910
+SUMMARY:【截止】关于2026年下半年全国大学英语考试报名的通知
+DESCRIPTION:来源：教务·通知公告\n原文：https://jwc.ndnu.edu.cn/info/1064/2004.htm
+URL:https://jwc.ndnu.edu.cn/info/1064/2004.htm
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:明天截止：关于2026年下半年全国大学英语考试报名的通知
+END:VALARM
+END:VEVENT
+END:VCALENDAR

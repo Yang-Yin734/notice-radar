@@ -1,0 +1,35 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//notice-radar//Campus DDL Calendar//ZH
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:温州商学院 · DDL 日历
+X-WR-CALDESC:温州商学院公开通知截止日期订阅日历（RFC 5545）
+X-WR-TIMEZONE:Asia/Shanghai
+BEGIN:VEVENT
+UID:6c31b83e09b40576@notice-radar
+DTSTART;VALUE=DATE:20261222
+DTEND;VALUE=DATE:20261223
+SUMMARY:【截止】第29届“外研社·国才杯”全国大学生英语辩论赛校园赛报名的通知
+DESCRIPTION:来源：教务·通知公告\n原文：https://jw.wzbc.edu.cn/Art/Art_188/Art_188_142209.aspx
+URL:https://jw.wzbc.edu.cn/Art/Art_188/Art_188_142209.aspx
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:明天截止：第29届“外研社·国才杯”全国大学生英语辩论赛校园赛报名的通知
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:66c571f06d15c733@notice-radar
+DTSTART;VALUE=DATE:20270316
+DTEND;VALUE=DATE:20270317
+SUMMARY:【截止】2027年全国大学生英语竞赛报名通知
+DESCRIPTION:来源：教务·通知公告\n原文：https://jw.wzbc.edu.cn/Art/Art_188/Art_188_142268.aspx
+URL:https://jw.wzbc.edu.cn/Art/Art_188/Art_188_142268.aspx
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:明天截止：2027年全国大学生英语竞赛报名通知
+END:VALARM
+END:VEVENT
+END:VCALENDAR

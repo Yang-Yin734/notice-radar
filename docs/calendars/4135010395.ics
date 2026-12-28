@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//notice-radar//Campus DDL Calendar//ZH
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:闽江学院 · DDL 日历
+X-WR-CALDESC:闽江学院公开通知截止日期订阅日历（RFC 5545）
+X-WR-TIMEZONE:Asia/Shanghai
+BEGIN:VEVENT
+UID:b026faa5724243d2@notice-radar
+DTSTART;VALUE=DATE:20261120
+DTEND;VALUE=DATE:20261121
+SUMMARY:【截止】关于开展闽江大学电子信息专业硕士学位点（控制工程方向）2026年第二批硕士研究生导师任职资格认定工作的通知
+DESCRIPTION:来源：物理与电子信息工程学院·通知公告\n原文：https://wdxy.mju.edu.cn/2026/1110/c5321a226542/page.htm
+URL:https://wdxy.mju.edu.cn/2026/1110/c5321a226542/page.htm
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:明天截止：关于开展闽江大学电子信息专业硕士学位点（控制工程方向）2026年第二批硕士研究生导师任职资格认定工作的通知
+END:VALARM
+END:VEVENT
+END:VCALENDAR

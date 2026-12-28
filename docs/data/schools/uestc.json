@@ -3,9 +3,14 @@
  "name": "电子科技大学",
  "province": "四川省",
  "city": "成都市",
- "generatedAt": "2026-12-28T09:52:36.922Z",
- "total": 135,
+ "generatedAt": "2026-12-28T20:55:56.722Z",
+ "total": 137,
  "bySource": [
+  {
+   "sourceId": "news-notice",
+   "sourceName": "新闻网·公告",
+   "count": 30
+  },
   {
    "sourceId": "news-academic",
    "sourceName": "新闻网·学术",
@@ -14,12 +19,7 @@
   {
    "sourceId": "jwc-important",
    "sourceName": "教务处·重要公告",
-   "count": 22
-  },
-  {
-   "sourceId": "news-notice",
-   "sourceName": "新闻网·公告",
-   "count": 29
+   "count": 23
   },
   {
    "sourceId": "math-jwgg",
@@ -50,7 +50,7 @@
     "教务处·重要公告",
     "教务处·学生事务公告"
    ],
-   "count": 47
+   "count": 48
   },
   {
    "id": "数学科学学院",
@@ -65,10 +65,10 @@
    "id": "新闻网",
    "name": "新闻网",
    "sources": [
-    "新闻网·学术",
-    "新闻网·公告"
+    "新闻网·公告",
+    "新闻网·学术"
    ],
-   "count": 38
+   "count": 39
   },
   {
    "id": "信息与通信工程学院",
@@ -366,41 +366,41 @@
  "sourceChecks": {
   "jwc-important": {
    "name": "教务处·重要公告",
-   "checkedAt": "2026-12-28T09:40:35.630Z",
-   "lastSuccessAt": "2026-12-28T01:34:20.679Z",
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-28T20:43:49.363Z",
+   "lastSuccessAt": "2026-12-28T20:43:49.363Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 30
   },
   "jwc-student": {
    "name": "教务处·学生事务公告",
-   "checkedAt": "2026-12-28T09:40:35.630Z",
-   "lastSuccessAt": "2026-12-28T01:34:20.679Z",
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-28T20:43:49.363Z",
+   "lastSuccessAt": "2026-12-28T20:43:49.363Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 15
   },
   "news-notice": {
    "name": "新闻网·公告",
-   "checkedAt": "2026-12-28T09:40:35.630Z",
-   "lastSuccessAt": "2026-12-28T01:34:20.679Z",
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-28T20:43:49.363Z",
+   "lastSuccessAt": "2026-12-28T20:43:49.363Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 4
   },
   "news-academic": {
    "name": "新闻网·学术",
-   "checkedAt": "2026-12-28T09:40:35.630Z",
-   "lastSuccessAt": "2026-12-28T01:34:20.679Z",
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-28T20:43:49.363Z",
+   "lastSuccessAt": "2026-12-28T20:43:49.363Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 4
   },
   "gr-notice": {
    "name": "研究生院·通知",
-   "checkedAt": "2026-12-28T09:40:35.630Z",
+   "checkedAt": "2026-12-28T20:43:56.472Z",
    "lastSuccessAt": "2026-12-14T03:55:34.228Z",
-   "outcome": "network",
+   "outcome": "error",
    "status": null,
    "items": 0
   },
@@ -431,6 +431,23 @@
  },
  "items": [
   {
+   "id": "ccaebaf9be95ea8c",
+   "sourceId": "news-notice",
+   "sourceName": "新闻网·公告",
+   "school": "uestc",
+   "title": "成电讲坛 | AI+非对称金融风险管理研究",
+   "url": "https://news.uestc.edu.cn/info/1015/46985.htm",
+   "date": "2026-12-28",
+   "tag": "学术",
+   "category": null,
+   "alsoIn": [
+    "新闻网·学术"
+   ],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T20:43:49.395Z",
+   "unit": "新闻网"
+  },
+  {
    "id": "6b70f0890862e055",
    "sourceId": "news-academic",
    "sourceName": "新闻网·学术",
@@ -444,6 +461,21 @@
    "tier": "digest",
    "firstSeenAt": "2026-12-28T01:34:20.705Z",
    "unit": "新闻网"
+  },
+  {
+   "id": "6f0f80db3361b8e5",
+   "sourceId": "jwc-important",
+   "sourceName": "教务处·重要公告",
+   "school": "uestc",
+   "title": "电子科技大学2027年春季学期微专业招生简章",
+   "url": "https://www.jwc.uestc.edu.cn/info/1128/24655.htm",
+   "date": "2026-12-25",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T20:43:49.395Z",
+   "unit": "教务处"
   },
   {
    "id": "38b8c8bd79114288",

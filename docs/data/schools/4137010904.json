@@ -3,13 +3,28 @@
  "name": "枣庄学院",
  "province": "山东省",
  "city": "枣庄市",
- "generatedAt": "2026-12-28T09:52:36.922Z",
- "total": 15,
+ "generatedAt": "2026-12-28T20:55:56.722Z",
+ "total": 29,
  "bySource": [
+  {
+   "sourceId": "sports-tzgg",
+   "sourceName": "体育学院·通知公告",
+   "count": 7
+  },
+  {
+   "sourceId": "econ-tzgg",
+   "sourceName": "经济与管理学院·通知公告",
+   "count": 1
+  },
+  {
+   "sourceId": "env-tzgg",
+   "sourceName": "旅游与资源环境学院·通知公告",
+   "count": 5
+  },
   {
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
-   "count": 15
+   "count": 16
   }
  ],
  "units": [
@@ -19,25 +34,31 @@
    "sources": [
     "教务·通知公告"
    ],
-   "count": 15
-  },
-  {
-   "id": "经济与管理学院",
-   "name": "经济与管理学院",
-   "sources": [],
-   "count": 0
-  },
-  {
-   "id": "旅游与资源环境学院",
-   "name": "旅游与资源环境学院",
-   "sources": [],
-   "count": 0
+   "count": 16
   },
   {
    "id": "体育学院",
    "name": "体育学院",
-   "sources": [],
-   "count": 0
+   "sources": [
+    "体育学院·通知公告"
+   ],
+   "count": 7
+  },
+  {
+   "id": "旅游与资源环境学院",
+   "name": "旅游与资源环境学院",
+   "sources": [
+    "旅游与资源环境学院·通知公告"
+   ],
+   "count": 5
+  },
+  {
+   "id": "经济与管理学院",
+   "name": "经济与管理学院",
+   "sources": [
+    "经济与管理学院·通知公告"
+   ],
+   "count": 1
   }
  ],
  "sourceCatalog": [
@@ -69,38 +90,248 @@
  "sourceChecks": {
   "jwc-tzgg": {
    "name": "教务·通知公告",
-   "checkedAt": "2026-12-27T21:27:09.641Z",
-   "lastSuccessAt": "2026-12-27T21:27:09.641Z",
+   "checkedAt": "2026-12-28T20:52:45.055Z",
+   "lastSuccessAt": "2026-12-28T20:52:45.055Z",
    "outcome": "ok",
    "status": 200,
    "items": 46
   },
   "econ-tzgg": {
    "name": "经济与管理学院·通知公告",
-   "checkedAt": "2026-12-27T21:27:07.920Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-28T20:52:43.672Z",
+   "lastSuccessAt": "2026-12-28T20:52:43.672Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 53
   },
   "env-tzgg": {
    "name": "旅游与资源环境学院·通知公告",
-   "checkedAt": "2026-12-27T21:27:07.920Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-28T20:52:43.672Z",
+   "lastSuccessAt": "2026-12-28T20:52:43.672Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 43
   },
   "sports-tzgg": {
    "name": "体育学院·通知公告",
-   "checkedAt": "2026-12-27T21:27:07.920Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-28T20:52:43.672Z",
+   "lastSuccessAt": "2026-12-28T20:52:43.672Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 58
   }
  },
  "items": [
+  {
+   "id": "2524084eb39ed1bb",
+   "sourceId": "sports-tzgg",
+   "sourceName": "体育学院·通知公告",
+   "school": "4137010904",
+   "title": "枣庄学院2026年大学生乒乓球比赛竞赛规程",
+   "url": "https://ty.uzz.edu.cn/info/1013/5412.htm",
+   "date": "2026-11-17",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T20:52:43.702Z",
+   "unit": "体育学院"
+  },
+  {
+   "id": "2963f4b91993ca5e",
+   "sourceId": "econ-tzgg",
+   "sourceName": "经济与管理学院·通知公告",
+   "school": "4137010904",
+   "title": "关于组织开展庆祝中国共产党成立105周年党史知识竞赛的通知",
+   "url": "https://www.uzz.edu.cn/content.jsp?urltype=news.NewsContentUrl&wbtreeid=1027&wbnewsid=26779",
+   "date": "2026-06-23",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T20:52:43.702Z",
+   "unit": "经济与管理学院"
+  },
+  {
+   "id": "b284528209bae139",
+   "sourceId": "sports-tzgg",
+   "sourceName": "体育学院·通知公告",
+   "school": "4137010904",
+   "title": "枣庄学院2026年运动会竞赛规程",
+   "url": "https://ty.uzz.edu.cn/info/1013/5113.htm",
+   "date": "2026-04-01",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T20:52:43.702Z",
+   "unit": "体育学院"
+  },
+  {
+   "id": "6125f01005f36c12",
+   "sourceId": "env-tzgg",
+   "sourceName": "旅游与资源环境学院·通知公告",
+   "school": "4137010904",
+   "title": "旅游与资源环境学院2025级普通全日制学生转专业工作方案",
+   "url": "https://lyzy.uzz.edu.cn/info/1013/3822.htm",
+   "date": "2026-01-27",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T20:52:43.702Z",
+   "unit": "旅游与资源环境学院"
+  },
+  {
+   "id": "2e271c9e47f3f9b1",
+   "sourceId": "sports-tzgg",
+   "sourceName": "体育学院·通知公告",
+   "school": "4137010904",
+   "title": "关于做好2025级普通全日制学生转专业的通知",
+   "url": "https://ty.uzz.edu.cn/info/1013/5082.htm",
+   "date": "2026-01-27",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T20:52:43.702Z",
+   "unit": "体育学院"
+  },
+  {
+   "id": "abf9981f5dee4a21",
+   "sourceId": "sports-tzgg",
+   "sourceName": "体育学院·通知公告",
+   "school": "4137010904",
+   "title": "枣庄学院2025年大学生排球比赛竞赛规程",
+   "url": "https://ty.uzz.edu.cn/info/1013/4485.htm",
+   "date": "2025-04-17",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T20:52:43.702Z",
+   "unit": "体育学院"
+  },
+  {
+   "id": "da45ec2744574b47",
+   "sourceId": "sports-tzgg",
+   "sourceName": "体育学院·通知公告",
+   "school": "4137010904",
+   "title": "枣庄学院2025年运动会竞赛规程",
+   "url": "https://ty.uzz.edu.cn/info/1013/4459.htm",
+   "date": "2025-04-08",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T20:52:43.702Z",
+   "unit": "体育学院"
+  },
+  {
+   "id": "0bf96711d9bcbe9c",
+   "sourceId": "sports-tzgg",
+   "sourceName": "体育学院·通知公告",
+   "school": "4137010904",
+   "title": "体育学院2024级普通全日制学生转专业工作方案",
+   "url": "https://ty.uzz.edu.cn/info/1013/4424.htm",
+   "date": "2025-02-20",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T20:52:43.702Z",
+   "unit": "体育学院"
+  },
+  {
+   "id": "3b7d4a725f0a1da4",
+   "sourceId": "env-tzgg",
+   "sourceName": "旅游与资源环境学院·通知公告",
+   "school": "4137010904",
+   "title": "旅游与资源环境学院2024级普通全日制学生转专业工作方案",
+   "url": "https://lyzy.uzz.edu.cn/info/1013/2883.htm",
+   "date": "2025-02-12",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T20:52:43.702Z",
+   "unit": "旅游与资源环境学院"
+  },
+  {
+   "id": "800812336aa5bb80",
+   "sourceId": "env-tzgg",
+   "sourceName": "旅游与资源环境学院·通知公告",
+   "school": "4137010904",
+   "title": "旅游与资源环境学院2025届专升本校荐生推荐名单",
+   "url": "https://lyzy.uzz.edu.cn/info/1013/1011.htm",
+   "date": "2024-12-23",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T20:52:43.702Z",
+   "unit": "旅游与资源环境学院"
+  },
+  {
+   "id": "31f2dae38d18101f",
+   "sourceId": "env-tzgg",
+   "sourceName": "旅游与资源环境学院·通知公告",
+   "school": "4137010904",
+   "title": "2024年3月全国计算机等级考试报考事项公告",
+   "url": "https://lyzy.uzz.edu.cn/info/1013/1009.htm",
+   "date": "2024-01-05",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T20:52:43.702Z",
+   "unit": "旅游与资源环境学院"
+  },
+  {
+   "id": "dee21c7e5bdf89dd",
+   "sourceId": "env-tzgg",
+   "sourceName": "旅游与资源环境学院·通知公告",
+   "school": "4137010904",
+   "title": "旅游与资源环境学院地理科学师范类认证专业团队成员公示",
+   "url": "https://lyzy.uzz.edu.cn/info/1013/1001.htm",
+   "date": "2023-11-07",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T20:52:43.702Z",
+   "unit": "旅游与资源环境学院"
+  },
+  {
+   "id": "fd5c293f219b1704",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4137010904",
+   "title": "关于2026-2027学年度第二学期通识教育选修课选课的通知",
+   "url": "https://jwc.uzz.edu.cn/info/1152/2889.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T20:52:45.083Z",
+   "unit": "教务"
+  },
+  {
+   "id": "5d5a955e84c8217d",
+   "sourceId": "sports-tzgg",
+   "sourceName": "体育学院·通知公告",
+   "school": "4137010904",
+   "title": "毕业论文",
+   "url": "https://ty.uzz.edu.cn/zlxz/bylw.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T20:52:43.702Z",
+   "unit": "体育学院"
+  },
   {
    "id": "433200f63708e44e",
    "sourceId": "jwc-tzgg",

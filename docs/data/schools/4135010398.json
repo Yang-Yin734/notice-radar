@@ -3,39 +3,75 @@
  "name": "宁德师范学院",
  "province": "福建省",
  "city": "宁德市",
- "generatedAt": "2026-12-28T09:52:36.922Z",
- "total": 0,
- "bySource": [],
- "units": [
+ "generatedAt": "2026-12-28T20:55:56.722Z",
+ "total": 30,
+ "bySource": [
   {
-   "id": "教务",
-   "name": "教务",
-   "sources": [],
-   "count": 0
+   "sourceId": "sem-tzgg",
+   "sourceName": "旅游管理学院·通知公告",
+   "count": 8
   },
+  {
+   "sourceId": "ocean-tzgg",
+   "sourceName": "宁德海洋渔业振兴学院·通知公告",
+   "count": 8
+  },
+  {
+   "sourceId": "life-tzgg",
+   "sourceName": "生物科学与工程学院·通知公告",
+   "count": 6
+  },
+  {
+   "sourceId": "med-tzgg",
+   "sourceName": "医学院·通知公告",
+   "count": 3
+  },
+  {
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "count": 5
+  }
+ ],
+ "units": [
   {
    "id": "旅游管理学院",
    "name": "旅游管理学院",
-   "sources": [],
-   "count": 0
+   "sources": [
+    "旅游管理学院·通知公告"
+   ],
+   "count": 8
   },
   {
    "id": "宁德海洋渔业振兴学院",
    "name": "宁德海洋渔业振兴学院",
-   "sources": [],
-   "count": 0
+   "sources": [
+    "宁德海洋渔业振兴学院·通知公告"
+   ],
+   "count": 8
   },
   {
    "id": "生物科学与工程学院",
    "name": "生物科学与工程学院",
-   "sources": [],
-   "count": 0
+   "sources": [
+    "生物科学与工程学院·通知公告"
+   ],
+   "count": 6
+  },
+  {
+   "id": "教务",
+   "name": "教务",
+   "sources": [
+    "教务·通知公告"
+   ],
+   "count": 5
   },
   {
    "id": "医学院",
    "name": "医学院",
-   "sources": [],
-   "count": 0
+   "sources": [
+    "医学院·通知公告"
+   ],
+   "count": 3
   }
  ],
  "sourceCatalog": [
@@ -73,12 +109,496 @@
  "sourceChecks": {
   "jwc-tzgg": {
    "name": "教务·通知公告",
-   "checkedAt": "2026-12-14T04:03:25.538Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-28T20:47:42.015Z",
+   "lastSuccessAt": "2026-12-28T20:47:42.015Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 10
+  },
+  "sem-tzgg": {
+   "name": "旅游管理学院·通知公告",
+   "checkedAt": "2026-12-28T20:47:40.011Z",
+   "lastSuccessAt": "2026-12-28T20:47:40.011Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 45
+  },
+  "med-tzgg": {
+   "name": "医学院·通知公告",
+   "checkedAt": "2026-12-28T20:47:40.011Z",
+   "lastSuccessAt": "2026-12-28T20:47:40.011Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 10
+  },
+  "ocean-tzgg": {
+   "name": "宁德海洋渔业振兴学院·通知公告",
+   "checkedAt": "2026-12-28T20:47:40.011Z",
+   "lastSuccessAt": "2026-12-28T20:47:40.011Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 46
+  },
+  "life-tzgg": {
+   "name": "生物科学与工程学院·通知公告",
+   "checkedAt": "2026-12-28T20:47:40.011Z",
+   "lastSuccessAt": "2026-12-28T20:47:40.011Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 26
   }
  },
- "items": []
+ "items": [
+  {
+   "id": "fe9dccbc7085325e",
+   "sourceId": "sem-tzgg",
+   "sourceName": "旅游管理学院·通知公告",
+   "school": "4135010398",
+   "title": "旅游管理学院关于2025-2026学年校级奖学金的公示",
+   "url": "https://lyx.ndnu.edu.cn/info/1187/1751.htm",
+   "date": "2026-11-26",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T20:47:40.041Z",
+   "unit": "旅游管理学院"
+  },
+  {
+   "id": "f853482facaad19f",
+   "sourceId": "sem-tzgg",
+   "sourceName": "旅游管理学院·通知公告",
+   "school": "4135010398",
+   "title": "旅游管理学院2026级本科生转专业工作方案",
+   "url": "https://lyx.ndnu.edu.cn/info/1187/1709.htm",
+   "date": "2026-11-25",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T20:47:40.041Z",
+   "unit": "旅游管理学院"
+  },
+  {
+   "id": "603c61bef74fde17",
+   "sourceId": "ocean-tzgg",
+   "sourceName": "宁德海洋渔业振兴学院·通知公告",
+   "school": "4135010398",
+   "title": "海洋学院本科生转专业工作实施细则",
+   "url": "https://hyxy.ndnu.edu.cn/info/1028/2297.htm",
+   "date": "2026-11-17",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T20:47:40.041Z",
+   "unit": "宁德海洋渔业振兴学院"
+  },
+  {
+   "id": "66fce0b9978388e6",
+   "sourceId": "ocean-tzgg",
+   "sourceName": "宁德海洋渔业振兴学院·通知公告",
+   "school": "4135010398",
+   "title": "海洋学院 2026级转专业工作方案",
+   "url": "https://hyxy.ndnu.edu.cn/info/1028/2296.htm",
+   "date": "2026-11-17",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T20:47:40.041Z",
+   "unit": "宁德海洋渔业振兴学院"
+  },
+  {
+   "id": "5c1b9c210078f8ce",
+   "sourceId": "life-tzgg",
+   "sourceName": "生物科学与工程学院·通知公告",
+   "school": "4135010398",
+   "title": "宁德师范学院2027年硕士研究生招生考试自命题科目考试大纲",
+   "url": "https://swx.ndnu.edu.cn/info/1107/6135.htm",
+   "date": "2026-09-24",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T20:47:40.041Z",
+   "unit": "生物科学与工程学院"
+  },
+  {
+   "id": "b956e63f125d9f4a",
+   "sourceId": "sem-tzgg",
+   "sourceName": "旅游管理学院·通知公告",
+   "school": "4135010398",
+   "title": "关于2026届毕业生求职补助推荐公示",
+   "url": "https://lyx.ndnu.edu.cn/info/1187/1594.htm",
+   "date": "2026-05-18",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T20:47:40.041Z",
+   "unit": "旅游管理学院"
+  },
+  {
+   "id": "37920968fb2e6e06",
+   "sourceId": "sem-tzgg",
+   "sourceName": "旅游管理学院·通知公告",
+   "school": "4135010398",
+   "title": "旅游管理学院2026届优秀毕业生推荐公示",
+   "url": "https://lyx.ndnu.edu.cn/info/1187/1581.htm",
+   "date": "2026-05-08",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T20:47:40.041Z",
+   "unit": "旅游管理学院"
+  },
+  {
+   "id": "474a6c3ef5366d81",
+   "sourceId": "med-tzgg",
+   "sourceName": "医学院·通知公告",
+   "school": "4135010398",
+   "title": "宁德师范学院医学院2026年硕士研究生招生调剂第一批复试结果及拟录取名单公示",
+   "url": "https://yxy.ndnu.edu.cn/info/1201/3183.htm",
+   "date": "2026-04-14",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T20:47:40.041Z",
+   "unit": "医学院"
+  },
+  {
+   "id": "bcfd0f560fb419b3",
+   "sourceId": "life-tzgg",
+   "sourceName": "生物科学与工程学院·通知公告",
+   "school": "4135010398",
+   "title": "宁德师范学院生物科学与工程学院2026年硕士研究生招生第三批调剂复试结果及拟录取名单公示",
+   "url": "https://swx.ndnu.edu.cn/info/1107/5638.htm",
+   "date": "2026-04-14",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T20:47:40.041Z",
+   "unit": "生物科学与工程学院"
+  },
+  {
+   "id": "40307a65b5686a15",
+   "sourceId": "life-tzgg",
+   "sourceName": "生物科学与工程学院·通知公告",
+   "school": "4135010398",
+   "title": "宁德师范学院生物科学与工程学院2026年硕士研究生招生第三批调剂复试名单公布",
+   "url": "https://swx.ndnu.edu.cn/info/1107/5630.htm",
+   "date": "2026-04-13",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T20:47:40.041Z",
+   "unit": "生物科学与工程学院"
+  },
+  {
+   "id": "1fdb987f317c37eb",
+   "sourceId": "ocean-tzgg",
+   "sourceName": "宁德海洋渔业振兴学院·通知公告",
+   "school": "4135010398",
+   "title": "宁德师范学院海洋学院2026年硕士研究生招生考试调剂复试结果（第一批）",
+   "url": "https://hyxy.ndnu.edu.cn/info/1028/2061.htm",
+   "date": "2026-04-10",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T20:47:40.041Z",
+   "unit": "宁德海洋渔业振兴学院"
+  },
+  {
+   "id": "f5b83c055e7347c2",
+   "sourceId": "life-tzgg",
+   "sourceName": "生物科学与工程学院·通知公告",
+   "school": "4135010398",
+   "title": "宁德师范学院生物科学与工程学院2026年硕士研究生招生第一批调剂复试结果及拟录取名单公示",
+   "url": "https://swx.ndnu.edu.cn/info/1107/5617.htm",
+   "date": "2026-04-10",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T20:47:40.041Z",
+   "unit": "生物科学与工程学院"
+  },
+  {
+   "id": "1b896b8608b7ab2b",
+   "sourceId": "med-tzgg",
+   "sourceName": "医学院·通知公告",
+   "school": "4135010398",
+   "title": "宁德师范学院医学院2026年硕士研究生招生第一批调剂复试名单公布",
+   "url": "https://yxy.ndnu.edu.cn/info/1201/3172.htm",
+   "date": "2026-04-08",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T20:47:40.041Z",
+   "unit": "医学院"
+  },
+  {
+   "id": "b5cf4318da3862c3",
+   "sourceId": "ocean-tzgg",
+   "sourceName": "宁德海洋渔业振兴学院·通知公告",
+   "school": "4135010398",
+   "title": "宁德师范学院海洋学院2026年硕士研究生招生第一批调剂复试名单",
+   "url": "https://hyxy.ndnu.edu.cn/info/1028/2057.htm",
+   "date": "2026-04-08",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T20:47:40.041Z",
+   "unit": "宁德海洋渔业振兴学院"
+  },
+  {
+   "id": "3d433e2b6d002801",
+   "sourceId": "life-tzgg",
+   "sourceName": "生物科学与工程学院·通知公告",
+   "school": "4135010398",
+   "title": "宁德师范学院生物科学与工程学院2026年硕士研究生招生第一批调剂复试名单公布",
+   "url": "https://swx.ndnu.edu.cn/info/1107/5603.htm",
+   "date": "2026-04-08",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T20:47:40.041Z",
+   "unit": "生物科学与工程学院"
+  },
+  {
+   "id": "39c099594d4f4f1c",
+   "sourceId": "med-tzgg",
+   "sourceName": "医学院·通知公告",
+   "school": "4135010398",
+   "title": "宁德师范学院医学院2026年硕士研究生招生第一志愿复试结果及拟录取名单公示",
+   "url": "https://yxy.ndnu.edu.cn/info/1201/3169.htm",
+   "date": "2026-04-03",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T20:47:40.041Z",
+   "unit": "医学院"
+  },
+  {
+   "id": "189575b4503d3fa9",
+   "sourceId": "ocean-tzgg",
+   "sourceName": "宁德海洋渔业振兴学院·通知公告",
+   "school": "4135010398",
+   "title": "宁德师范学院海洋学院2026年硕士研究生招生考试第一志愿复试结果",
+   "url": "https://hyxy.ndnu.edu.cn/info/1028/2034.htm",
+   "date": "2026-04-02",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T20:47:40.041Z",
+   "unit": "宁德海洋渔业振兴学院"
+  },
+  {
+   "id": "b40eee8740f8ffd3",
+   "sourceId": "sem-tzgg",
+   "sourceName": "旅游管理学院·通知公告",
+   "school": "4135010398",
+   "title": "关于2025年度校级“十佳大学生”等荣誉拟推荐公示",
+   "url": "https://lyx.ndnu.edu.cn/info/1187/1543.htm",
+   "date": "2026-03-14",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T20:47:40.041Z",
+   "unit": "旅游管理学院"
+  },
+  {
+   "id": "10b0e6a5667eb9e9",
+   "sourceId": "ocean-tzgg",
+   "sourceName": "宁德海洋渔业振兴学院·通知公告",
+   "school": "4135010398",
+   "title": "海洋学院推荐福建省青年科技人员育成项目名单公示",
+   "url": "https://hyxy.ndnu.edu.cn/info/1028/2006.htm",
+   "date": "2026-02-08",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T20:47:40.041Z",
+   "unit": "宁德海洋渔业振兴学院"
+  },
+  {
+   "id": "97290e6de86763fd",
+   "sourceId": "ocean-tzgg",
+   "sourceName": "宁德海洋渔业振兴学院·通知公告",
+   "school": "4135010398",
+   "title": "海洋学院2025级转专业符合转出条件学生名单公示",
+   "url": "https://hyxy.ndnu.edu.cn/info/1028/1994.htm",
+   "date": "2026-01-18",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T20:47:40.041Z",
+   "unit": "宁德海洋渔业振兴学院"
+  },
+  {
+   "id": "1b16838d8d7e75fa",
+   "sourceId": "ocean-tzgg",
+   "sourceName": "宁德海洋渔业振兴学院·通知公告",
+   "school": "4135010398",
+   "title": "海洋学院 2025级转专业工作方案",
+   "url": "https://hyxy.ndnu.edu.cn/info/1028/1906.htm",
+   "date": "2025-12-03",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T20:47:40.041Z",
+   "unit": "宁德海洋渔业振兴学院"
+  },
+  {
+   "id": "4cc3598156e7e2f3",
+   "sourceId": "sem-tzgg",
+   "sourceName": "旅游管理学院·通知公告",
+   "school": "4135010398",
+   "title": "宁德师范学院旅游管理学院本科生转专业实施细则",
+   "url": "https://lyx.ndnu.edu.cn/info/1187/1462.htm",
+   "date": "2025-12-01",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T20:47:40.041Z",
+   "unit": "旅游管理学院"
+  },
+  {
+   "id": "72c606d23269dff2",
+   "sourceId": "sem-tzgg",
+   "sourceName": "旅游管理学院·通知公告",
+   "school": "4135010398",
+   "title": "旅游管理学院2025级本科生转专业工作方案",
+   "url": "https://lyx.ndnu.edu.cn/info/1187/1461.htm",
+   "date": "2025-12-01",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T20:47:40.041Z",
+   "unit": "旅游管理学院"
+  },
+  {
+   "id": "5ea09be96e69562e",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4135010398",
+   "title": "关于2026级本科生转专业相关事宜的通知",
+   "url": "https://jwc.ndnu.edu.cn/info/1064/2129.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T20:47:42.042Z",
+   "unit": "教务"
+  },
+  {
+   "id": "9e1b2595a994143e",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4135010398",
+   "title": "2026年下半年全国大学英语四、六级考试笔试考前温馨提示",
+   "url": "https://jwc.ndnu.edu.cn/info/1064/2089.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T20:47:42.042Z",
+   "unit": "教务"
+  },
+  {
+   "id": "1eb71051859e9127",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4135010398",
+   "title": "关于2026年下半年全国大学英语考试报名的通知",
+   "url": "https://jwc.ndnu.edu.cn/info/1064/2004.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2027-09-09",
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T20:47:42.042Z",
+   "unit": "教务"
+  },
+  {
+   "id": "4371ad3eb5bbbb41",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4135010398",
+   "title": "宁德师范学院关于授予邱于晴等2735位本科毕业生学士学位的决议（宁师院〔2026〕38号）",
+   "url": "https://jwc.ndnu.edu.cn/info/1064/1978.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T20:47:42.042Z",
+   "unit": "教务"
+  },
+  {
+   "id": "1a7d4532c8333d7c",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4135010398",
+   "title": "2026年上半年全国大学英语四、六级考试笔试考前温馨提示",
+   "url": "https://jwc.ndnu.edu.cn/info/1064/1969.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T20:47:42.042Z",
+   "unit": "教务"
+  },
+  {
+   "id": "9e61070ca276cb9e",
+   "sourceId": "sem-tzgg",
+   "sourceName": "旅游管理学院·通知公告",
+   "school": "4135010398",
+   "title": "培养方案",
+   "url": "https://lyx.ndnu.edu.cn/jyjx/pyfa.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T20:47:40.041Z",
+   "unit": "旅游管理学院"
+  },
+  {
+   "id": "d9f0ad980147dfe7",
+   "sourceId": "life-tzgg",
+   "sourceName": "生物科学与工程学院·通知公告",
+   "school": "4135010398",
+   "title": "学位简介",
+   "url": "https://swx.ndnu.edu.cn/yjsjy/xwjj.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T20:47:40.041Z",
+   "unit": "生物科学与工程学院"
+  }
+ ]
 }

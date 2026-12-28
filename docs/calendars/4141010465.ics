@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//notice-radar//Campus DDL Calendar//ZH
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:中原工学院 · DDL 日历
+X-WR-CALDESC:中原工学院公开通知截止日期订阅日历（RFC 5545）
+X-WR-TIMEZONE:Asia/Shanghai
+BEGIN:VEVENT
+UID:44b63be10cf38d74@notice-radar
+DTSTART;VALUE=DATE:20270825
+DTEND;VALUE=DATE:20270826
+SUMMARY:【截止】关于2026年河南省哲学社会科学规划项目申报排序结果的公示
+DESCRIPTION:来源：外国语学院·通知公告\n原文：https://wgy.zut.edu.cn/info/1012/13924.htm
+URL:https://wgy.zut.edu.cn/info/1012/13924.htm
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:明天截止：关于2026年河南省哲学社会科学规划项目申报排序结果的公示
+END:VALARM
+END:VEVENT
+END:VCALENDAR

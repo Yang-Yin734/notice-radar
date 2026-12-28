@@ -3,13 +3,33 @@
  "name": "江西科技师范大学",
  "province": "江西省",
  "city": "南昌市",
- "generatedAt": "2026-12-28T09:52:36.922Z",
- "total": 17,
+ "generatedAt": "2026-12-28T20:55:56.722Z",
+ "total": 32,
  "bySource": [
+  {
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "count": 4
+  },
+  {
+   "sourceId": "law-tzgg",
+   "sourceName": "经济管理与法学院·通知公告",
+   "count": 1
+  },
   {
    "sourceId": "math-tzgg",
    "sourceName": "数学科学学院·通知公告",
    "count": 8
+  },
+  {
+   "sourceId": "civil-tzgg",
+   "sourceName": "土木工程学院·通知公告",
+   "count": 3
+  },
+  {
+   "sourceId": "marxism-tzgg",
+   "sourceName": "马克思主义学院·通知公告",
+   "count": 7
   },
   {
    "sourceId": "chem-tzgg",
@@ -35,28 +55,36 @@
    "count": 8
   },
   {
-   "id": "教务",
-   "name": "教务",
-   "sources": [],
-   "count": 0
-  },
-  {
-   "id": "经济管理与法学院",
-   "name": "经济管理与法学院",
-   "sources": [],
-   "count": 0
-  },
-  {
    "id": "马克思主义学院",
    "name": "马克思主义学院",
-   "sources": [],
-   "count": 0
+   "sources": [
+    "马克思主义学院·通知公告"
+   ],
+   "count": 7
+  },
+  {
+   "id": "教务",
+   "name": "教务",
+   "sources": [
+    "教务·通知公告"
+   ],
+   "count": 4
   },
   {
    "id": "土木工程学院",
    "name": "土木工程学院",
-   "sources": [],
-   "count": 0
+   "sources": [
+    "土木工程学院·通知公告"
+   ],
+   "count": 3
+  },
+  {
+   "id": "经济管理与法学院",
+   "name": "经济管理与法学院",
+   "sources": [
+    "经济管理与法学院·通知公告"
+   ],
+   "count": 1
   }
  ],
  "sourceCatalog": [
@@ -100,54 +128,130 @@
  "sourceChecks": {
   "civil-tzgg": {
    "name": "土木工程学院·通知公告",
-   "checkedAt": "2026-12-27T21:23:27.150Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-28T20:50:04.260Z",
+   "lastSuccessAt": "2026-12-28T20:50:04.260Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 15
   },
   "marxism-tzgg": {
    "name": "马克思主义学院·通知公告",
-   "checkedAt": "2026-12-27T21:23:27.150Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-28T20:50:04.260Z",
+   "lastSuccessAt": "2026-12-28T20:50:04.260Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 10
   },
   "math-tzgg": {
    "name": "数学科学学院·通知公告",
-   "checkedAt": "2026-12-27T21:23:27.150Z",
-   "lastSuccessAt": "2026-12-27T21:23:27.150Z",
+   "checkedAt": "2026-12-28T20:50:04.260Z",
+   "lastSuccessAt": "2026-12-28T20:50:04.260Z",
    "outcome": "ok",
    "status": 200,
    "items": 33
   },
   "chem-tzgg": {
    "name": "旅游与历史文化学院·通知公告",
-   "checkedAt": "2026-12-27T21:23:27.150Z",
-   "lastSuccessAt": "2026-12-27T21:23:27.150Z",
+   "checkedAt": "2026-12-28T20:50:04.260Z",
+   "lastSuccessAt": "2026-12-28T20:50:04.260Z",
    "outcome": "ok",
    "status": 200,
    "items": 10
   },
   "law-tzgg": {
    "name": "经济管理与法学院·通知公告",
-   "checkedAt": "2026-12-27T21:23:27.150Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-28T20:50:04.260Z",
+   "lastSuccessAt": "2026-12-28T20:50:04.260Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 18
   },
   "jwc-tzgg": {
    "name": "教务·通知公告",
-   "checkedAt": "2026-12-27T21:23:30.859Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-28T20:50:07.905Z",
+   "lastSuccessAt": "2026-12-28T20:50:07.905Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 10
   }
  },
  "items": [
+  {
+   "id": "2eb9cfaf4d20616e",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4136011318",
+   "title": "关于2026年江西科技师范大学申请增设学士学位授权专业的公示",
+   "url": "https://jwc.jxstnu.edu.cn/info/1020/24881.htm",
+   "date": "2026-12-17",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T20:50:07.933Z",
+   "unit": "教务"
+  },
+  {
+   "id": "fae68a1d4cedd449",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4136011318",
+   "title": "关于公选课（跨校课程）选课及学分认定与转换的通知（2026-2027学年第二学期）",
+   "url": "https://jwc.jxstnu.edu.cn/info/1020/24851.htm",
+   "date": "2026-12-16",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T20:50:07.933Z",
+   "unit": "教务"
+  },
+  {
+   "id": "14cb955d309c5d72",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4136011318",
+   "title": "关于2026年自编教材出版资助立项评审结果的公示",
+   "url": "https://jwc.jxstnu.edu.cn/info/1020/24831.htm",
+   "date": "2026-12-11",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2026-12-17",
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T20:50:07.933Z",
+   "unit": "教务"
+  },
+  {
+   "id": "b134c64a08a8604c",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4136011318",
+   "title": "关于开展2026届本科优秀毕业论文（设计）评选活动的通知",
+   "url": "https://jwc.jxstnu.edu.cn/info/1020/24791.htm",
+   "date": "2026-12-07",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T20:50:07.933Z",
+   "unit": "教务"
+  },
+  {
+   "id": "483c23e5fa9765e2",
+   "sourceId": "law-tzgg",
+   "sourceName": "经济管理与法学院·通知公告",
+   "school": "4136011318",
+   "title": "经济管理与法学院举办2027届公务员全真模拟考试",
+   "url": "https://jfxy.jxstnu.edu.cn/info/1036/44732.htm",
+   "date": "2026-10-20",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T20:50:04.291Z",
+   "unit": "经济管理与法学院"
+  },
   {
    "id": "2b52ad5ea99ab494",
    "sourceId": "math-tzgg",
@@ -267,6 +371,156 @@
    "tier": "digest",
    "firstSeenAt": "2026-12-27T21:23:27.174Z",
    "unit": "数学科学学院"
+  },
+  {
+   "id": "4d68f2d91421cbda",
+   "sourceId": "civil-tzgg",
+   "sourceName": "土木工程学院·通知公告",
+   "school": "4136011318",
+   "title": "土木工程学院2025年全国硕士研究生复试名单",
+   "url": "https://tmgc.jxstnu.edu.cn/info/1012/14665.htm",
+   "date": "2025-04-09",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T20:50:04.291Z",
+   "unit": "土木工程学院"
+  },
+  {
+   "id": "bd597d541c4f9678",
+   "sourceId": "civil-tzgg",
+   "sourceName": "土木工程学院·通知公告",
+   "school": "4136011318",
+   "title": "2024-10-142025年硕士研究生招生专业考试大纲（土木水利专硕）",
+   "url": "https://tmgc.jxstnu.edu.cn/info/1012/2354.htm",
+   "date": "2024-10-14",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T20:50:04.291Z",
+   "unit": "土木工程学院"
+  },
+  {
+   "id": "3f8e78cca46988e8",
+   "sourceId": "civil-tzgg",
+   "sourceName": "土木工程学院·通知公告",
+   "school": "4136011318",
+   "title": "土木工程学院2024年全国硕士研究生第一批调剂复试名单",
+   "url": "https://tmgc.jxstnu.edu.cn/info/1012/2336.htm",
+   "date": "2024-04-10",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T20:50:04.291Z",
+   "unit": "土木工程学院"
+  },
+  {
+   "id": "463040ee5dfafcf6",
+   "sourceId": "marxism-tzgg",
+   "sourceName": "马克思主义学院·通知公告",
+   "school": "4136011318",
+   "title": "2027年马克思主义学院硕士研究生招生考试科目及考试大纲",
+   "url": "https://marx.jxstnu.edu.cn/info/1103/32300.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T20:50:04.291Z",
+   "unit": "马克思主义学院"
+  },
+  {
+   "id": "dd01c5a781facda2",
+   "sourceId": "marxism-tzgg",
+   "sourceName": "马克思主义学院·通知公告",
+   "school": "4136011318",
+   "title": "马克思主义学院关于2026-2027学年第一学期教材征订情况公示",
+   "url": "https://marx.jxstnu.edu.cn/info/1103/31580.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T20:50:04.291Z",
+   "unit": "马克思主义学院"
+  },
+  {
+   "id": "5a80070d9dcf8594",
+   "sourceId": "marxism-tzgg",
+   "sourceName": "马克思主义学院·通知公告",
+   "school": "4136011318",
+   "title": "马克思主义学院2025级转专业考试工作通知",
+   "url": "https://marx.jxstnu.edu.cn/info/1103/30520.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T20:50:04.291Z",
+   "unit": "马克思主义学院"
+  },
+  {
+   "id": "360428de011c01cc",
+   "sourceId": "marxism-tzgg",
+   "sourceName": "马克思主义学院·通知公告",
+   "school": "4136011318",
+   "title": "马克思主义学院 2026 年全国硕士研究生复试成绩（调剂）",
+   "url": "https://marx.jxstnu.edu.cn/info/1103/30200.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T20:50:04.291Z",
+   "unit": "马克思主义学院"
+  },
+  {
+   "id": "a4f81d362c88682e",
+   "sourceId": "marxism-tzgg",
+   "sourceName": "马克思主义学院·通知公告",
+   "school": "4136011318",
+   "title": "马克思主义学院 2026 年硕士研究生调剂复试名单公示",
+   "url": "https://marx.jxstnu.edu.cn/info/1103/30180.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T20:50:04.291Z",
+   "unit": "马克思主义学院"
+  },
+  {
+   "id": "60b06942bd00123a",
+   "sourceId": "marxism-tzgg",
+   "sourceName": "马克思主义学院·通知公告",
+   "school": "4136011318",
+   "title": "马克思主义学院2026年全国硕士研究生复试成绩公示（第二批）",
+   "url": "https://marx.jxstnu.edu.cn/info/1103/30150.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T20:50:04.291Z",
+   "unit": "马克思主义学院"
+  },
+  {
+   "id": "c9059341baa8c898",
+   "sourceId": "marxism-tzgg",
+   "sourceName": "马克思主义学院·通知公告",
+   "school": "4136011318",
+   "title": "江西科技师范大学马克思主义学院2026年全国硕士研究生一志愿复试名单（第二批）",
+   "url": "https://marx.jxstnu.edu.cn/info/1103/30110.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T20:50:04.291Z",
+   "unit": "马克思主义学院"
   },
   {
    "id": "5836710eebdae8d2",
