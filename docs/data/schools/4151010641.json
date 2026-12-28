@@ -3,33 +3,62 @@
  "name": "宜宾学院",
  "province": "四川省",
  "city": "宜宾市",
- "generatedAt": "2026-12-28T01:46:32.723Z",
- "total": 0,
- "bySource": [],
+ "generatedAt": "2026-12-28T09:52:36.922Z",
+ "total": 6,
+ "bySource": [
+  {
+   "sourceId": "art-tzgg",
+   "sourceName": "艺术设计学院·通知公告",
+   "count": 3
+  },
+  {
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "count": 1
+  },
+  {
+   "sourceId": "sem-tzgg",
+   "sourceName": "质量管理与检验检测学部·通知公告",
+   "count": 1
+  },
+  {
+   "sourceId": "literature-tzgg",
+   "sourceName": "文学与新闻传媒学院·通知公告",
+   "count": 1
+  }
+ ],
  "units": [
+  {
+   "id": "艺术设计学院",
+   "name": "艺术设计学院",
+   "sources": [
+    "艺术设计学院·通知公告"
+   ],
+   "count": 3
+  },
   {
    "id": "教务",
    "name": "教务",
-   "sources": [],
-   "count": 0
+   "sources": [
+    "教务·通知公告"
+   ],
+   "count": 1
   },
   {
    "id": "文学与新闻传媒学院",
    "name": "文学与新闻传媒学院",
-   "sources": [],
-   "count": 0
-  },
-  {
-   "id": "艺术设计学院",
-   "name": "艺术设计学院",
-   "sources": [],
-   "count": 0
+   "sources": [
+    "文学与新闻传媒学院·通知公告"
+   ],
+   "count": 1
   },
   {
    "id": "质量管理与检验检测学部",
    "name": "质量管理与检验检测学部",
-   "sources": [],
-   "count": 0
+   "sources": [
+    "质量管理与检验检测学部·通知公告"
+   ],
+   "count": 1
   }
  ],
  "sourceCatalog": [
@@ -61,36 +90,127 @@
  "sourceChecks": {
   "jwc-tzgg": {
    "name": "教务·通知公告",
-   "checkedAt": "2026-12-27T09:29:32.366Z",
-   "lastSuccessAt": "2026-12-14T04:10:36.259Z",
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-28T09:49:05.394Z",
+   "lastSuccessAt": "2026-12-28T09:49:05.394Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 24
   },
   "art-tzgg": {
    "name": "艺术设计学院·通知公告",
-   "checkedAt": "2026-12-27T09:29:31.130Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-28T09:49:00.853Z",
+   "lastSuccessAt": "2026-12-28T09:49:00.853Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 10
   },
   "sem-tzgg": {
    "name": "质量管理与检验检测学部·通知公告",
-   "checkedAt": "2026-12-27T09:29:31.130Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-28T09:49:00.853Z",
+   "lastSuccessAt": "2026-12-28T09:49:00.853Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 12
   },
   "literature-tzgg": {
    "name": "文学与新闻传媒学院·通知公告",
-   "checkedAt": "2026-12-27T09:29:31.130Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-28T09:49:00.853Z",
+   "lastSuccessAt": "2026-12-28T09:49:00.853Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 16
   }
  },
- "items": []
+ "items": [
+  {
+   "id": "6bba356bd4d699e6",
+   "sourceId": "art-tzgg",
+   "sourceName": "艺术设计学院·通知公告",
+   "school": "4151010641",
+   "title": "艺术设计学院2026年秋期转专业工作方案",
+   "url": "https://ycxb.yibinu.edu.cn/info/1401/14045.htm",
+   "date": "2026-12-07",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T09:49:00.878Z",
+   "unit": "艺术设计学院"
+  },
+  {
+   "id": "571b1ceb99383fd9",
+   "sourceId": "art-tzgg",
+   "sourceName": "艺术设计学院·通知公告",
+   "school": "4151010641",
+   "title": "艺术设计学院2026年春季转专业工作方案",
+   "url": "https://ycxb.yibinu.edu.cn/info/1401/9225.htm",
+   "date": "2026-05-08",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T09:49:00.878Z",
+   "unit": "艺术设计学院"
+  },
+  {
+   "id": "4aedcbb712b25363",
+   "sourceId": "art-tzgg",
+   "sourceName": "艺术设计学院·通知公告",
+   "school": "4151010641",
+   "title": "2026华韵奖·全国高校数字创新设计大赛组织参赛报名通知",
+   "url": "https://ycxb.yibinu.edu.cn/info/1401/4065.htm",
+   "date": "2026-03-30",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T09:49:00.878Z",
+   "unit": "艺术设计学院"
+  },
+  {
+   "id": "f25bd80f74d1c47b",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4151010641",
+   "title": "关于2024年上半年大学英语四、六级考生信息核对及网上报名通知",
+   "url": "https://jwc.yibinu.edu.cn/info/1101/3985.htm",
+   "date": "2024-03-12",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T09:49:05.419Z",
+   "unit": "教务"
+  },
+  {
+   "id": "d9f139c941fdc5ca",
+   "sourceId": "sem-tzgg",
+   "sourceName": "质量管理与检验检测学部·通知公告",
+   "school": "4151010641",
+   "title": "质量管理与检验检测学部本科学生转专业实施细则（2026-2027学年第一学期）",
+   "url": "https://zj.yibinu.edu.cn/info/1059/18373.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T09:49:00.878Z",
+   "unit": "质量管理与检验检测学部"
+  },
+  {
+   "id": "4ea1cc00faac8171",
+   "sourceId": "literature-tzgg",
+   "sourceName": "文学与新闻传媒学院·通知公告",
+   "school": "4151010641",
+   "title": "一站式社区聚力护航｜文新学院开展毕业生就业心理调适座谈会",
+   "url": "https://wxxb.yibinu.edu.cn/info/1104/22831.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T09:49:00.878Z",
+   "unit": "文学与新闻传媒学院"
+  }
+ ]
 }

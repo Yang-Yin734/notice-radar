@@ -1,0 +1,35 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//notice-radar//Campus DDL Calendar//ZH
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:成都大学 · DDL 日历
+X-WR-CALDESC:成都大学公开通知截止日期订阅日历（RFC 5545）
+X-WR-TIMEZONE:Asia/Shanghai
+BEGIN:VEVENT
+UID:4b64e41153d52698@notice-radar
+DTSTART;VALUE=DATE:20260708
+DTEND;VALUE=DATE:20260709
+SUMMARY:【截止】文新学院2026年研究生导师招生资格审核结果公示
+DESCRIPTION:来源：文学与新闻传播学院·通知公告\n原文：https://wenxin.cdu.edu.cn/info/1044/11492.htm
+URL:https://wenxin.cdu.edu.cn/info/1044/11492.htm
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:明天截止：文新学院2026年研究生导师招生资格审核结果公示
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fb8c95738f071eef@notice-radar
+DTSTART;VALUE=DATE:20261026
+DTEND;VALUE=DATE:20261027
+SUMMARY:【截止】基础医学院护理学院关于开展2025-2026学年度校级奖学金评审工作的通知
+DESCRIPTION:来源：基础医学院·通知公告\n原文：https://yhxy.cdu.edu.cn/info/1018/9491.htm
+URL:https://yhxy.cdu.edu.cn/info/1018/9491.htm
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:明天截止：基础医学院护理学院关于开展2025-2026学年度校级奖学金评审工作的通知
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -3,13 +3,43 @@
  "name": "贵州财经大学",
  "province": "贵州省",
  "city": "贵阳市",
- "generatedAt": "2026-12-28T01:46:32.723Z",
- "total": 34,
+ "generatedAt": "2026-12-28T09:52:36.922Z",
+ "total": 73,
  "bySource": [
+  {
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "count": 5
+  },
   {
    "sourceId": "econ-tzgg",
    "sourceName": "经济学院·通知公告",
    "count": 34
+  },
+  {
+   "sourceId": "accounting-tzgg",
+   "sourceName": "会计学院·通知公告",
+   "count": 9
+  },
+  {
+   "sourceId": "data-tzgg",
+   "sourceName": "大数据统计学院·通知公告",
+   "count": 8
+  },
+  {
+   "sourceId": "law-tzgg",
+   "sourceName": "法学院·通知公告",
+   "count": 4
+  },
+  {
+   "sourceId": "marxism-tzgg",
+   "sourceName": "马克思主义学院·通知公告",
+   "count": 5
+  },
+  {
+   "sourceId": "literature-tzgg",
+   "sourceName": "文学院·通知公告",
+   "count": 8
   }
  ],
  "units": [
@@ -22,40 +52,52 @@
    "count": 34
   },
   {
-   "id": "大数据统计学院",
-   "name": "大数据统计学院",
-   "sources": [],
-   "count": 0
-  },
-  {
-   "id": "法学院",
-   "name": "法学院",
-   "sources": [],
-   "count": 0
-  },
-  {
    "id": "会计学院",
    "name": "会计学院",
-   "sources": [],
-   "count": 0
+   "sources": [
+    "会计学院·通知公告"
+   ],
+   "count": 9
   },
   {
-   "id": "教务",
-   "name": "教务",
-   "sources": [],
-   "count": 0
-  },
-  {
-   "id": "马克思主义学院",
-   "name": "马克思主义学院",
-   "sources": [],
-   "count": 0
+   "id": "大数据统计学院",
+   "name": "大数据统计学院",
+   "sources": [
+    "大数据统计学院·通知公告"
+   ],
+   "count": 8
   },
   {
    "id": "文学院",
    "name": "文学院",
-   "sources": [],
-   "count": 0
+   "sources": [
+    "文学院·通知公告"
+   ],
+   "count": 8
+  },
+  {
+   "id": "教务",
+   "name": "教务",
+   "sources": [
+    "教务·通知公告"
+   ],
+   "count": 5
+  },
+  {
+   "id": "马克思主义学院",
+   "name": "马克思主义学院",
+   "sources": [
+    "马克思主义学院·通知公告"
+   ],
+   "count": 5
+  },
+  {
+   "id": "法学院",
+   "name": "法学院",
+   "sources": [
+    "法学院·通知公告"
+   ],
+   "count": 4
   }
  ],
  "sourceCatalog": [
@@ -105,62 +147,78 @@
  "sourceChecks": {
   "jwc-tzgg": {
    "name": "教务·通知公告",
-   "checkedAt": "2026-12-27T09:31:25.307Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-28T09:50:22.755Z",
+   "lastSuccessAt": "2026-12-28T09:50:22.755Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 9
   },
   "econ-tzgg": {
    "name": "经济学院·通知公告",
-   "checkedAt": "2026-12-27T09:31:23.946Z",
-   "lastSuccessAt": "2026-12-27T09:31:23.946Z",
+   "checkedAt": "2026-12-28T09:50:20.331Z",
+   "lastSuccessAt": "2026-12-28T09:50:20.331Z",
    "outcome": "ok",
    "status": 200,
    "items": 57
   },
   "accounting-tzgg": {
    "name": "会计学院·通知公告",
-   "checkedAt": "2026-12-27T09:31:23.946Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-28T09:50:20.331Z",
+   "lastSuccessAt": "2026-12-28T09:50:20.331Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 10
   },
   "marxism-tzgg": {
    "name": "马克思主义学院·通知公告",
-   "checkedAt": "2026-12-27T09:31:23.946Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-28T09:50:20.331Z",
+   "lastSuccessAt": "2026-12-28T09:50:20.331Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 41
   },
   "law-tzgg": {
    "name": "法学院·通知公告",
-   "checkedAt": "2026-12-27T09:31:23.946Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-28T09:50:20.331Z",
+   "lastSuccessAt": "2026-12-28T09:50:20.331Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 9
   },
   "data-tzgg": {
    "name": "大数据统计学院·通知公告",
-   "checkedAt": "2026-12-27T09:31:23.946Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-28T09:50:20.331Z",
+   "lastSuccessAt": "2026-12-28T09:50:20.331Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 43
   },
   "literature-tzgg": {
    "name": "文学院·通知公告",
-   "checkedAt": "2026-12-27T09:31:23.946Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-28T09:50:20.331Z",
+   "lastSuccessAt": "2026-12-28T09:50:20.331Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 10
   }
  },
  "items": [
+  {
+   "id": "3fbd4e781afded27",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4152010671",
+   "title": "关于2027年上半年全国计算机等级考试报名的通知",
+   "url": "https://jwc.gufe.edu.cn/info/1049/2012.htm",
+   "date": "2026-12-17",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2027-03-29",
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T09:50:22.781Z",
+   "unit": "教务"
+  },
   {
    "id": "6e02d54d982cb40a",
    "sourceId": "econ-tzgg",
@@ -175,6 +233,51 @@
    "tier": "urgent",
    "firstSeenAt": "2026-12-27T09:31:23.967Z",
    "unit": "经济学院"
+  },
+  {
+   "id": "a2fc2a3325d4707c",
+   "sourceId": "accounting-tzgg",
+   "sourceName": "会计学院·通知公告",
+   "school": "4152010671",
+   "title": "会计学院2026年12月会计学专业博士研究生学位论文预答辩通知",
+   "url": "https://kjxy.gufe.edu.cn/info/1038/3601.htm",
+   "date": "2026-12-11",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T09:50:20.362Z",
+   "unit": "会计学院"
+  },
+  {
+   "id": "17ae700ee646d694",
+   "sourceId": "accounting-tzgg",
+   "sourceName": "会计学院·通知公告",
+   "school": "4152010671",
+   "title": "贵州财经大学会计学院2026年度筑梦奖学金初评名单公示",
+   "url": "https://kjxy.gufe.edu.cn/info/1038/3598.htm",
+   "date": "2026-12-11",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T09:50:20.362Z",
+   "unit": "会计学院"
+  },
+  {
+   "id": "cf460e065d4725a2",
+   "sourceId": "data-tzgg",
+   "sourceName": "大数据统计学院·通知公告",
+   "school": "4152010671",
+   "title": "数学与统计学院、大数据统计学院2026年筑梦奖学金候选人名单公示",
+   "url": "https://cbds.gufe.edu.cn/info/1003/4991.htm",
+   "date": "2026-12-09",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T09:50:20.362Z",
+   "unit": "大数据统计学院"
   },
   {
    "id": "559fcfcf2d472e58",
@@ -192,6 +295,66 @@
    "unit": "经济学院"
   },
   {
+   "id": "4eccf90e80ccce88",
+   "sourceId": "accounting-tzgg",
+   "sourceName": "会计学院·通知公告",
+   "school": "4152010671",
+   "title": "会计学院2026年“舟洋助学金”名单公示",
+   "url": "https://kjxy.gufe.edu.cn/info/1038/3573.htm",
+   "date": "2026-12-08",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T09:50:20.362Z",
+   "unit": "会计学院"
+  },
+  {
+   "id": "3f50f491bb8cc9d8",
+   "sourceId": "data-tzgg",
+   "sourceName": "大数据统计学院·通知公告",
+   "school": "4152010671",
+   "title": "数学与统计学院、大数据统计学院2025-2026学年校级奖学金拟获奖名单公示",
+   "url": "https://cbds.gufe.edu.cn/info/1003/4973.htm",
+   "date": "2026-12-08",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T09:50:20.362Z",
+   "unit": "大数据统计学院"
+  },
+  {
+   "id": "d17de76a3ad96bba",
+   "sourceId": "data-tzgg",
+   "sourceName": "大数据统计学院·通知公告",
+   "school": "4152010671",
+   "title": "数学与统计学院、大数据统计学院 2025-2026年度洪银兴奖学金“奋进奖”“创新奖”推荐名单公示",
+   "url": "https://cbds.gufe.edu.cn/info/1003/4972.htm",
+   "date": "2026-12-08",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T09:50:20.362Z",
+   "unit": "大数据统计学院"
+  },
+  {
+   "id": "4fe0b5ac3c8ca83a",
+   "sourceId": "data-tzgg",
+   "sourceName": "大数据统计学院·通知公告",
+   "school": "4152010671",
+   "title": "数学与统计学院、大数据统计学院2026年舟洋助学金候选人名单公示",
+   "url": "https://cbds.gufe.edu.cn/info/1003/4971.htm",
+   "date": "2026-12-08",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T09:50:20.362Z",
+   "unit": "大数据统计学院"
+  },
+  {
    "id": "20a7ec094601b0a8",
    "sourceId": "econ-tzgg",
    "sourceName": "经济学院·通知公告",
@@ -207,6 +370,21 @@
    "unit": "经济学院"
   },
   {
+   "id": "66ae7f17c02df0de",
+   "sourceId": "accounting-tzgg",
+   "sourceName": "会计学院·通知公告",
+   "school": "4152010671",
+   "title": "会计学院2025-2026学年洪银兴奖学金“奋进奖”“创新奖”初审名单公示",
+   "url": "https://kjxy.gufe.edu.cn/info/1038/3551.htm",
+   "date": "2026-12-04",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T09:50:20.362Z",
+   "unit": "会计学院"
+  },
+  {
    "id": "d108aa0e3372944a",
    "sourceId": "econ-tzgg",
    "sourceName": "经济学院·通知公告",
@@ -220,6 +398,21 @@
    "tier": "digest",
    "firstSeenAt": "2026-12-27T09:31:23.967Z",
    "unit": "经济学院"
+  },
+  {
+   "id": "06ecb95833c2db92",
+   "sourceId": "accounting-tzgg",
+   "sourceName": "会计学院·通知公告",
+   "school": "4152010671",
+   "title": "会计学院2025-2026学年优秀学生奖学金、单项奖学金推荐名单公示",
+   "url": "https://kjxy.gufe.edu.cn/info/1038/3542.htm",
+   "date": "2026-12-03",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T09:50:20.362Z",
+   "unit": "会计学院"
   },
   {
    "id": "5a3d33d46e1f73ae",
@@ -267,6 +460,36 @@
    "unit": "经济学院"
   },
   {
+   "id": "4514b9dd2f6e4225",
+   "sourceId": "accounting-tzgg",
+   "sourceName": "会计学院·通知公告",
+   "school": "4152010671",
+   "title": "会计学院2025-2026学年困难学生学费减免名单公示",
+   "url": "https://kjxy.gufe.edu.cn/info/1038/3378.htm",
+   "date": "2026-11-05",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T09:50:20.362Z",
+   "unit": "会计学院"
+  },
+  {
+   "id": "44eaa1469ffa50fd",
+   "sourceId": "data-tzgg",
+   "sourceName": "大数据统计学院·通知公告",
+   "school": "4152010671",
+   "title": "数学与统计学院、大数据统计学院2025-2026学年困难学生学费减免候选名单公示",
+   "url": "https://cbds.gufe.edu.cn/info/1003/4855.htm",
+   "date": "2026-11-03",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T09:50:20.362Z",
+   "unit": "大数据统计学院"
+  },
+  {
    "id": "80a2ede04f3ef449",
    "sourceId": "econ-tzgg",
    "sourceName": "经济学院·通知公告",
@@ -295,6 +518,21 @@
    "tier": "digest",
    "firstSeenAt": "2026-12-27T09:31:23.967Z",
    "unit": "经济学院"
+  },
+  {
+   "id": "ae6332a1d94f4d1b",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4152010671",
+   "title": "关于贵州财经大学全国学校美育名师工作室拟推荐名单公示",
+   "url": "https://jwc.gufe.edu.cn/info/1049/1932.htm",
+   "date": "2026-10-31",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T09:50:22.781Z",
+   "unit": "教务"
   },
   {
    "id": "820e3ed2fc08e18f",
@@ -357,6 +595,66 @@
    "unit": "经济学院"
   },
   {
+   "id": "bdb44b7bf9ac31c5",
+   "sourceId": "accounting-tzgg",
+   "sourceName": "会计学院·通知公告",
+   "school": "4152010671",
+   "title": "贵州财经大学会计学院2026-2027学年国家助学金初评名单公示",
+   "url": "https://kjxy.gufe.edu.cn/info/1038/3269.htm",
+   "date": "2026-10-13",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T09:50:20.362Z",
+   "unit": "会计学院"
+  },
+  {
+   "id": "d53794a865c0b435",
+   "sourceId": "accounting-tzgg",
+   "sourceName": "会计学院·通知公告",
+   "school": "4152010671",
+   "title": "贵州财经大学会计学院2025-2026学年国家励志奖学金初评名单公示",
+   "url": "https://kjxy.gufe.edu.cn/info/1038/3268.htm",
+   "date": "2026-10-13",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T09:50:20.362Z",
+   "unit": "会计学院"
+  },
+  {
+   "id": "3d6a50f7b000ebac",
+   "sourceId": "data-tzgg",
+   "sourceName": "大数据统计学院·通知公告",
+   "school": "4152010671",
+   "title": "数学与统计学院、大数据统计学院2026-2027学年国家助学金学生名单公示",
+   "url": "https://cbds.gufe.edu.cn/info/1003/4704.htm",
+   "date": "2026-10-13",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T09:50:20.362Z",
+   "unit": "大数据统计学院"
+  },
+  {
+   "id": "7b438edc5a646d55",
+   "sourceId": "data-tzgg",
+   "sourceName": "大数据统计学院·通知公告",
+   "school": "4152010671",
+   "title": "数学与统计学院、大数据统计学院2025-2026学年国家励志奖学金推荐学生名单公示",
+   "url": "https://cbds.gufe.edu.cn/info/1003/4703.htm",
+   "date": "2026-10-13",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T09:50:20.362Z",
+   "unit": "大数据统计学院"
+  },
+  {
    "id": "8efcb3d526ff625d",
    "sourceId": "econ-tzgg",
    "sourceName": "经济学院·通知公告",
@@ -372,6 +670,37 @@
    "unit": "经济学院"
   },
   {
+   "id": "f99e428803e8a943",
+   "sourceId": "accounting-tzgg",
+   "sourceName": "会计学院·通知公告",
+   "school": "4152010671",
+   "title": "会计学院2026级家庭经济困难新生寒衣补助补充名单公示",
+   "url": "https://kjxy.gufe.edu.cn/info/1038/2646.htm",
+   "date": "2026-09-29",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T09:50:20.362Z",
+   "unit": "会计学院"
+  },
+  {
+   "id": "31739e8c6e4c4e7f",
+   "sourceId": "data-tzgg",
+   "sourceName": "大数据统计学院·通知公告",
+   "school": "4152010671",
+   "title": "“正大杯”第十七届全国大学生市场调查与分析大赛报名通知",
+   "url": "https://cbds.gufe.edu.cn/info/1003/4684.htm",
+   "date": "2026-09-28",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2026-10-31",
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T09:50:20.362Z",
+   "unit": "大数据统计学院"
+  },
+  {
    "id": "e87b865233a27056",
    "sourceId": "econ-tzgg",
    "sourceName": "经济学院·通知公告",
@@ -385,6 +714,36 @@
    "tier": "digest",
    "firstSeenAt": "2026-12-27T09:31:23.967Z",
    "unit": "经济学院"
+  },
+  {
+   "id": "f88a73c46b34952f",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4152010671",
+   "title": "关于贵州财经大学2026年度暑期夏令营成绩名单的公示",
+   "url": "https://jwc.gufe.edu.cn/info/1049/1560.htm",
+   "date": "2026-09-08",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T09:50:22.781Z",
+   "unit": "教务"
+  },
+  {
+   "id": "712079f3cda5cecc",
+   "sourceId": "law-tzgg",
+   "sourceName": "法学院·通知公告",
+   "school": "4152010671",
+   "title": "法学院2025-2026学年本科生国家奖学金推荐名单公示",
+   "url": "https://fxy.gufe.edu.cn/info/1041/2975.htm",
+   "date": "2026-09-08",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T09:50:20.362Z",
+   "unit": "法学院"
   },
   {
    "id": "2ce99dcfa08348a5",
@@ -447,6 +806,21 @@
    "unit": "经济学院"
   },
   {
+   "id": "4143175420c35bb8",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4152010671",
+   "title": "关于2026年暑期学籍管理日常事务办理安排的通知",
+   "url": "https://jwc.gufe.edu.cn/info/1049/1536.htm",
+   "date": "2026-07-07",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T09:50:22.781Z",
+   "unit": "教务"
+  },
+  {
    "id": "b56c9123a7174527",
    "sourceId": "econ-tzgg",
    "sourceName": "经济学院·通知公告",
@@ -460,6 +834,36 @@
    "tier": "digest",
    "firstSeenAt": "2026-12-27T09:31:23.967Z",
    "unit": "经济学院"
+  },
+  {
+   "id": "91faf5d7d1348402",
+   "sourceId": "law-tzgg",
+   "sourceName": "法学院·通知公告",
+   "school": "4152010671",
+   "title": "2026年贵州财经大学法学院“西部计划”志愿者招募工作面试成绩及进入体检环节名单公示",
+   "url": "https://fxy.gufe.edu.cn/info/1041/2872.htm",
+   "date": "2026-05-20",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T09:50:20.362Z",
+   "unit": "法学院"
+  },
+  {
+   "id": "2e605ad76dc9c61a",
+   "sourceId": "law-tzgg",
+   "sourceName": "法学院·通知公告",
+   "school": "4152010671",
+   "title": "2026年贵州财经大学“西部计划”志愿者招募工作进入面试名单公示",
+   "url": "https://fxy.gufe.edu.cn/info/1041/2871.htm",
+   "date": "2026-05-18",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T09:50:20.362Z",
+   "unit": "法学院"
   },
   {
    "id": "117198d2454d2c23",
@@ -535,6 +939,21 @@
    "tier": "urgent",
    "firstSeenAt": "2026-12-27T09:31:23.967Z",
    "unit": "经济学院"
+  },
+  {
+   "id": "621609bb86191d97",
+   "sourceId": "law-tzgg",
+   "sourceName": "法学院·通知公告",
+   "school": "4152010671",
+   "title": "贵州财经大学法学院2026年硕士研究生调剂考生复试名单公告",
+   "url": "https://fxy.gufe.edu.cn/info/1041/2830.htm",
+   "date": "2026-04-08",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T09:50:20.362Z",
+   "unit": "法学院"
   },
   {
    "id": "4514f5e7e1e92daf",
@@ -670,6 +1089,217 @@
    "tier": "digest",
    "firstSeenAt": "2026-12-27T09:31:23.967Z",
    "unit": "经济学院"
+  },
+  {
+   "id": "baeff0469cf267cf",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4152010671",
+   "title": "关于2026年3月全国计算机等级考试报名的通知",
+   "url": "https://jwc.gufe.edu.cn/info/1049/1545.htm",
+   "date": "2025-12-23",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T09:50:22.781Z",
+   "unit": "教务"
+  },
+  {
+   "id": "7c872b2b82368f77",
+   "sourceId": "marxism-tzgg",
+   "sourceName": "马克思主义学院·通知公告",
+   "school": "4152010671",
+   "title": "深入学习贯彻习近平文化思想暨第三届全国乡村文化学术研讨会会议通知及征文获奖名单公示",
+   "url": "https://maks.gufe.edu.cn/info/1056/2009.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T09:50:20.362Z",
+   "unit": "马克思主义学院"
+  },
+  {
+   "id": "f4028fa9635df2be",
+   "sourceId": "marxism-tzgg",
+   "sourceName": "马克思主义学院·通知公告",
+   "school": "4152010671",
+   "title": "马克思主义学院2026年硕士研究生招生考试一志愿复试名单",
+   "url": "https://maks.gufe.edu.cn/info/1056/2011.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T09:50:20.362Z",
+   "unit": "马克思主义学院"
+  },
+  {
+   "id": "e86a63eacbccee22",
+   "sourceId": "marxism-tzgg",
+   "sourceName": "马克思主义学院·通知公告",
+   "school": "4152010671",
+   "title": "贵州财经大学马克思主义学院2026年硕士研究生招生考试一志愿考生复试工作办法",
+   "url": "https://maks.gufe.edu.cn/info/1056/2012.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T09:50:20.362Z",
+   "unit": "马克思主义学院"
+  },
+  {
+   "id": "6b86a8704e1ce97e",
+   "sourceId": "marxism-tzgg",
+   "sourceName": "马克思主义学院·通知公告",
+   "school": "4152010671",
+   "title": "“庆祝马克思主义理论学科设立20周年暨第二届全国财经类高校马克思主义理论学科研究生学术研讨会”获奖名单公示",
+   "url": "https://maks.gufe.edu.cn/info/1056/2017.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T09:50:20.362Z",
+   "unit": "马克思主义学院"
+  },
+  {
+   "id": "c85c4d0c5b8490ac",
+   "sourceId": "marxism-tzgg",
+   "sourceName": "马克思主义学院·通知公告",
+   "school": "4152010671",
+   "title": "贵州财经大学马克思主义学院2025年学术夏令营活动报名通知",
+   "url": "https://maks.gufe.edu.cn/info/1056/2020.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2025-06-20",
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T09:50:20.362Z",
+   "unit": "马克思主义学院"
+  },
+  {
+   "id": "67d2e15316ced754",
+   "sourceId": "literature-tzgg",
+   "sourceName": "文学院·通知公告",
+   "school": "4152010671",
+   "title": "关于公布2026年第十四届全国大学生数字媒体科技作品及创意竞赛贵州财经大学校赛获奖名单的通知",
+   "url": "https://wxy.gufe.edu.cn/info/1042/5481.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T09:50:20.362Z",
+   "unit": "文学院"
+  },
+  {
+   "id": "13c09e0696bfa689",
+   "sourceId": "literature-tzgg",
+   "sourceName": "文学院·通知公告",
+   "school": "4152010671",
+   "title": "文学院2025-2026学年特别困难学生学费减免情况公示",
+   "url": "https://wxy.gufe.edu.cn/info/1042/5399.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T09:50:20.362Z",
+   "unit": "文学院"
+  },
+  {
+   "id": "61a5f2ddff311e1e",
+   "sourceId": "literature-tzgg",
+   "sourceName": "文学院·通知公告",
+   "school": "4152010671",
+   "title": "文学院2026-2027学年国家助学金名单公示",
+   "url": "https://wxy.gufe.edu.cn/info/1042/5299.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T09:50:20.362Z",
+   "unit": "文学院"
+  },
+  {
+   "id": "2bc1b3d0d970e2f7",
+   "sourceId": "literature-tzgg",
+   "sourceName": "文学院·通知公告",
+   "school": "4152010671",
+   "title": "文学院2025-2026学年国家励志奖学金名单公示",
+   "url": "https://wxy.gufe.edu.cn/info/1042/5242.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T09:50:20.362Z",
+   "unit": "文学院"
+  },
+  {
+   "id": "c199a3ce23c7c933",
+   "sourceId": "literature-tzgg",
+   "sourceName": "文学院·通知公告",
+   "school": "4152010671",
+   "title": "文学院2026-2027学年家庭经济困难学生认定公示",
+   "url": "https://wxy.gufe.edu.cn/info/1042/5067.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T09:50:20.362Z",
+   "unit": "文学院"
+  },
+  {
+   "id": "256ff090cd058a31",
+   "sourceId": "literature-tzgg",
+   "sourceName": "文学院·通知公告",
+   "school": "4152010671",
+   "title": "关于公布2026年第18届全国大学生广告艺术大赛贵州财经大学校赛获奖名单的通知",
+   "url": "https://wxy.gufe.edu.cn/info/1042/4961.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T09:50:20.362Z",
+   "unit": "文学院"
+  },
+  {
+   "id": "fb65e20e50fa3c30",
+   "sourceId": "literature-tzgg",
+   "sourceName": "文学院·通知公告",
+   "school": "4152010671",
+   "title": "贵州省2026年度定向部分省属高校选调优秀毕业生（黔西南州职位）拟选调对象公示",
+   "url": "https://wxy.gufe.edu.cn/info/1042/4481.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T09:50:20.362Z",
+   "unit": "文学院"
+  },
+  {
+   "id": "5c23368e904ce940",
+   "sourceId": "literature-tzgg",
+   "sourceName": "文学院·通知公告",
+   "school": "4152010671",
+   "title": "文学院2026年省属普通高校毕业生基层就业学费补偿国家助学贷款代偿名单公示",
+   "url": "https://wxy.gufe.edu.cn/info/1042/4227.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T09:50:20.362Z",
+   "unit": "文学院"
   }
  ]
 }

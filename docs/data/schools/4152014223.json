@@ -3,8 +3,8 @@
  "name": "贵州师范学院",
  "province": "贵州省",
  "city": "贵阳市",
- "generatedAt": "2026-12-28T01:46:32.723Z",
- "total": 20,
+ "generatedAt": "2026-12-28T09:52:36.922Z",
+ "total": 34,
  "bySource": [
   {
    "sourceId": "jwc-tzgg",
@@ -17,12 +17,30 @@
    "count": 8
   },
   {
+   "sourceId": "data-tzgg",
+   "sourceName": "数学与大数据学院·通知公告",
+   "count": 3
+  },
+  {
+   "sourceId": "chem-tzgg",
+   "sourceName": "化学与材料学院·通知公告",
+   "count": 11
+  },
+  {
    "sourceId": "marxism-tzgg",
    "sourceName": "马克思主义学院·通知公告",
    "count": 6
   }
  ],
  "units": [
+  {
+   "id": "化学与材料学院",
+   "name": "化学与材料学院",
+   "sources": [
+    "化学与材料学院·通知公告"
+   ],
+   "count": 11
+  },
   {
    "id": "教育科学学院",
    "name": "教育科学学院",
@@ -48,16 +66,12 @@
    "count": 6
   },
   {
-   "id": "化学与材料学院",
-   "name": "化学与材料学院",
-   "sources": [],
-   "count": 0
-  },
-  {
    "id": "数学与大数据学院",
    "name": "数学与大数据学院",
-   "sources": [],
-   "count": 0
+   "sources": [
+    "数学与大数据学院·通知公告"
+   ],
+   "count": 3
   },
   {
    "id": "文学与传媒学院",
@@ -107,7 +121,7 @@
  "sourceChecks": {
   "jwc-tzgg": {
    "name": "教务·通知公告",
-   "checkedAt": "2026-12-27T09:32:14.821Z",
+   "checkedAt": "2026-12-28T09:51:06.892Z",
    "lastSuccessAt": "2026-12-14T04:11:15.448Z",
    "outcome": "network",
    "status": null,
@@ -115,43 +129,43 @@
   },
   "education-tzgg": {
    "name": "教育科学学院·通知公告",
-   "checkedAt": "2026-12-27T09:32:13.455Z",
-   "lastSuccessAt": "2026-12-27T09:32:13.455Z",
+   "checkedAt": "2026-12-28T09:51:06.002Z",
+   "lastSuccessAt": "2026-12-28T09:51:06.002Z",
    "outcome": "ok",
    "status": 200,
    "items": 18
   },
   "data-tzgg": {
    "name": "数学与大数据学院·通知公告",
-   "checkedAt": "2026-12-27T09:32:13.455Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-28T09:51:06.002Z",
+   "lastSuccessAt": "2026-12-28T09:51:06.002Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 8
   },
   "literature-tzgg": {
    "name": "文学与传媒学院·通知公告",
-   "checkedAt": "2026-12-27T09:32:13.455Z",
-   "lastSuccessAt": "2026-12-27T09:32:13.455Z",
+   "checkedAt": "2026-12-28T09:51:06.002Z",
+   "lastSuccessAt": "2026-12-28T09:51:06.002Z",
    "outcome": "ok",
    "status": 200,
    "items": 6
   },
   "chem-tzgg": {
    "name": "化学与材料学院·通知公告",
-   "checkedAt": "2026-12-27T09:32:13.455Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
-  },
-  "marxism-tzgg": {
-   "name": "马克思主义学院·通知公告",
-   "checkedAt": "2026-12-27T09:32:13.455Z",
-   "lastSuccessAt": "2026-12-27T09:32:13.455Z",
+   "checkedAt": "2026-12-28T09:51:06.002Z",
+   "lastSuccessAt": "2026-12-28T09:51:06.002Z",
    "outcome": "ok",
    "status": 200,
    "items": 20
+  },
+  "marxism-tzgg": {
+   "name": "马克思主义学院·通知公告",
+   "checkedAt": "2026-12-28T09:51:06.002Z",
+   "lastSuccessAt": "2026-12-27T09:32:13.455Z",
+   "outcome": "network",
+   "status": null,
+   "items": 0
   }
  },
  "items": [
@@ -364,6 +378,216 @@
    "tier": "digest",
    "firstSeenAt": "2026-12-27T09:32:13.478Z",
    "unit": "教育科学学院"
+  },
+  {
+   "id": "adac37c8c197061e",
+   "sourceId": "data-tzgg",
+   "sourceName": "数学与大数据学院·通知公告",
+   "school": "4152014223",
+   "title": "关于举办贵州师范学院数学与大数据学院第一届程序设计竞赛的通知",
+   "url": "https://mcs.gznc.edu.cn/info/1092/13459.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T09:51:06.034Z",
+   "unit": "数学与大数据学院"
+  },
+  {
+   "id": "93942a8f9c386ec5",
+   "sourceId": "data-tzgg",
+   "sourceName": "数学与大数据学院·通知公告",
+   "school": "4152014223",
+   "title": "数学与大数据学院2026年硕士研究生复试成绩（调剂第一轮）",
+   "url": "https://mcs.gznc.edu.cn/info/1092/12847.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T09:51:06.034Z",
+   "unit": "数学与大数据学院"
+  },
+  {
+   "id": "aebdb5ff426c5ef4",
+   "sourceId": "data-tzgg",
+   "sourceName": "数学与大数据学院·通知公告",
+   "school": "4152014223",
+   "title": "贵州师范学院数学与大数据学院2026年硕士研究生调剂考生进入复试名单（第一轮）",
+   "url": "https://mcs.gznc.edu.cn/info/1092/12836.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T09:51:06.034Z",
+   "unit": "数学与大数据学院"
+  },
+  {
+   "id": "b0fe571de61be229",
+   "sourceId": "chem-tzgg",
+   "sourceName": "化学与材料学院·通知公告",
+   "school": "4152014223",
+   "title": "贵州师范学院化学与材料学院2026年高层次人才引进公告（第三批面试成绩）",
+   "url": "https://hxycl.gznc.edu.cn/info/2088/9227.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T09:51:06.034Z",
+   "unit": "化学与材料学院"
+  },
+  {
+   "id": "e4ee02eccc3b9f7e",
+   "sourceId": "chem-tzgg",
+   "sourceName": "化学与材料学院·通知公告",
+   "school": "4152014223",
+   "title": "贵州师范学院化学与材料学院2026年高层次人才引进公告（第二批面试成绩）",
+   "url": "https://hxycl.gznc.edu.cn/info/2088/9226.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T09:51:06.034Z",
+   "unit": "化学与材料学院"
+  },
+  {
+   "id": "b3729b0bedfc1279",
+   "sourceId": "chem-tzgg",
+   "sourceName": "化学与材料学院·通知公告",
+   "school": "4152014223",
+   "title": "贵州师范学院化学与材料学院2026年高层次人才引进公告（第一批面试成绩）",
+   "url": "https://hxycl.gznc.edu.cn/info/2088/8932.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T09:51:06.034Z",
+   "unit": "化学与材料学院"
+  },
+  {
+   "id": "7482c443bfb0b7d0",
+   "sourceId": "chem-tzgg",
+   "sourceName": "化学与材料学院·通知公告",
+   "school": "4152014223",
+   "title": "贵州师范学院化学与材料学院2026年硕士研究生复试成绩（调剂第二轮）",
+   "url": "https://hxycl.gznc.edu.cn/info/2088/8872.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T09:51:06.034Z",
+   "unit": "化学与材料学院"
+  },
+  {
+   "id": "10e5e25fec5a92cc",
+   "sourceId": "chem-tzgg",
+   "sourceName": "化学与材料学院·通知公告",
+   "school": "4152014223",
+   "title": "贵州师范学院化学与材料学院2026年硕士研究生调剂考生进入复试名单（第二轮）",
+   "url": "https://hxycl.gznc.edu.cn/info/2088/8862.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T09:51:06.034Z",
+   "unit": "化学与材料学院"
+  },
+  {
+   "id": "3f039994c66c4720",
+   "sourceId": "chem-tzgg",
+   "sourceName": "化学与材料学院·通知公告",
+   "school": "4152014223",
+   "title": "贵州师范学院化学与材料学院2026年硕士研究生复试成绩（调剂第一轮）",
+   "url": "https://hxycl.gznc.edu.cn/info/2088/8853.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T09:51:06.034Z",
+   "unit": "化学与材料学院"
+  },
+  {
+   "id": "7d6b244b5771bc91",
+   "sourceId": "chem-tzgg",
+   "sourceName": "化学与材料学院·通知公告",
+   "school": "4152014223",
+   "title": "贵州师范学院化学与材料学院2026年硕士研究生调剂考生进入复试名单（第一轮）",
+   "url": "https://hxycl.gznc.edu.cn/info/2088/8842.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T09:51:06.034Z",
+   "unit": "化学与材料学院"
+  },
+  {
+   "id": "04e6628433a8a148",
+   "sourceId": "chem-tzgg",
+   "sourceName": "化学与材料学院·通知公告",
+   "school": "4152014223",
+   "title": "贵州师范学院化学与材料学院2026年硕士研究生复试成绩（一志愿考生）",
+   "url": "https://hxycl.gznc.edu.cn/info/2088/8822.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T09:51:06.034Z",
+   "unit": "化学与材料学院"
+  },
+  {
+   "id": "9e84fd7cb4701de5",
+   "sourceId": "chem-tzgg",
+   "sourceName": "化学与材料学院·通知公告",
+   "school": "4152014223",
+   "title": "贵州师范学院2026年全国硕士研究生招生考试第一志愿进入复试人员名单",
+   "url": "https://hxycl.gznc.edu.cn/info/2088/8812.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T09:51:06.034Z",
+   "unit": "化学与材料学院"
+  },
+  {
+   "id": "8b0a3adfd8c5c55a",
+   "sourceId": "chem-tzgg",
+   "sourceName": "化学与材料学院·通知公告",
+   "school": "4152014223",
+   "title": "贵州师范学院化学与材料学院2025年硕士研究生调剂复试成绩（第二轮）",
+   "url": "https://hxycl.gznc.edu.cn/info/2088/7822.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T09:51:06.034Z",
+   "unit": "化学与材料学院"
+  },
+  {
+   "id": "13748da77a555f58",
+   "sourceId": "chem-tzgg",
+   "sourceName": "化学与材料学院·通知公告",
+   "school": "4152014223",
+   "title": "贵州师范学院化学与材料学院2025年硕士研究生调剂复试成绩（第一轮）",
+   "url": "https://hxycl.gznc.edu.cn/info/2088/7796.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T09:51:06.034Z",
+   "unit": "化学与材料学院"
   },
   {
    "id": "663554cac62cef64",

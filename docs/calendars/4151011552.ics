@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//notice-radar//Campus DDL Calendar//ZH
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:四川旅游学院 · DDL 日历
+X-WR-CALDESC:四川旅游学院公开通知截止日期订阅日历（RFC 5545）
+X-WR-TIMEZONE:Asia/Shanghai
+BEGIN:VEVENT
+UID:dd8ddd155f84d772@notice-radar
+DTSTART;VALUE=DATE:20241022
+DTEND;VALUE=DATE:20241023
+SUMMARY:【截止】关于2024-2025学年第一学期往届生通识选修课补修报名的通知
+DESCRIPTION:来源：教务·通知公告\n原文：https://www.sctu.edu.cn/jwc/info/1194/2301.htm
+URL:https://www.sctu.edu.cn/jwc/info/1194/2301.htm
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:明天截止：关于2024-2025学年第一学期往届生通识选修课补修报名的通知
+END:VALARM
+END:VEVENT
+END:VCALENDAR

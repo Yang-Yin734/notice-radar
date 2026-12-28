@@ -3,15 +3,23 @@
  "name": "成都东软学院",
  "province": "四川省",
  "city": "成都市",
- "generatedAt": "2026-12-28T01:46:32.723Z",
- "total": 0,
- "bySource": [],
+ "generatedAt": "2026-12-28T09:52:36.922Z",
+ "total": 4,
+ "bySource": [
+  {
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "count": 4
+  }
+ ],
  "units": [
   {
    "id": "教务",
    "name": "教务",
-   "sources": [],
-   "count": 0
+   "sources": [
+    "教务·通知公告"
+   ],
+   "count": 4
   }
  ],
  "sourceCatalog": [
@@ -25,12 +33,75 @@
  "sourceChecks": {
   "jwc-tzgg": {
    "name": "教务·通知公告",
-   "checkedAt": "2026-12-27T09:30:24.861Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-28T09:49:33.188Z",
+   "lastSuccessAt": "2026-12-28T09:49:33.188Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 9
   }
  },
- "items": []
+ "items": [
+  {
+   "id": "b32175fc0d5fffa8",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4151012636",
+   "title": "关于2024—2026年高等教育人才培养质量和教学改革项目结题验收结果的公示2026-12-28",
+   "url": "https://dean.nsu.edu.cn/2026/274D207D-F0D3-4374-B388-8ED1EF8F9231.html",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T09:49:33.215Z",
+   "unit": "教务"
+  },
+  {
+   "id": "1a87a6c22172a9fc",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4151012636",
+   "title": "关于开展2027年辅修专业报名工作的通知2026-12-17",
+   "url": "https://dean.nsu.edu.cn/2026/E146729B-E64D-4316-B321-420AA88CB44F.html",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2026-12-17",
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T09:49:33.215Z",
+   "unit": "教务"
+  },
+  {
+   "id": "8a6531e41cee7509",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4151012636",
+   "title": "成都东软学院关于2026年产学合作协同育人项目结题名单的公示2026-12-16",
+   "url": "https://dean.nsu.edu.cn/2026/532AEC5E-7C28-4206-B0E5-03F10F543164.html",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T09:49:33.215Z",
+   "unit": "教务"
+  },
+  {
+   "id": "86bdb25f04a9aec1",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4151012636",
+   "title": "关于2027年春季学期结业生返校重修缴费报名的通知2026-12-16",
+   "url": "https://dean.nsu.edu.cn/2026/954D09B6-6628-4D42-AEAA-17E54688761C.html",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2026-12-16",
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T09:49:33.215Z",
+   "unit": "教务"
+  }
+ ]
 }

@@ -3,8 +3,8 @@
  "name": "广州城市理工学院",
  "province": "广东省",
  "city": "广州市",
- "generatedAt": "2026-12-28T01:46:32.723Z",
- "total": 65,
+ "generatedAt": "2026-12-28T09:52:36.922Z",
+ "total": 78,
  "bySource": [
   {
    "sourceId": "marxism-tzgg",
@@ -30,6 +30,11 @@
    "sourceId": "me-tzgg",
    "sourceName": "机械工程学院/机器人工程学院·通知公告",
    "count": 12
+  },
+  {
+   "sourceId": "arch-tzgg",
+   "sourceName": "建筑学院·通知公告",
+   "count": 13
   }
  ],
  "units": [
@@ -48,6 +53,14 @@
     "马克思主义学院·通知公告"
    ],
    "count": 17
+  },
+  {
+   "id": "建筑学院",
+   "name": "建筑学院",
+   "sources": [
+    "建筑学院·通知公告"
+   ],
+   "count": 13
   },
   {
    "id": "土木工程学院",
@@ -72,12 +85,6 @@
     "教务·通知公告"
    ],
    "count": 2
-  },
-  {
-   "id": "建筑学院",
-   "name": "建筑学院",
-   "sources": [],
-   "count": 0
   }
  ],
  "sourceCatalog": [
@@ -121,48 +128,48 @@
  "sourceChecks": {
   "marxism-tzgg": {
    "name": "马克思主义学院·通知公告",
-   "checkedAt": "2026-12-27T09:22:27.603Z",
-   "lastSuccessAt": "2026-12-27T09:22:27.603Z",
+   "checkedAt": "2026-12-28T09:42:28.761Z",
+   "lastSuccessAt": "2026-12-28T09:42:28.761Z",
    "outcome": "ok",
    "status": 200,
    "items": 25
   },
   "sem-tzgg": {
    "name": "管理学院·通知公告",
-   "checkedAt": "2026-12-27T09:22:27.603Z",
-   "lastSuccessAt": "2026-12-27T09:22:27.603Z",
+   "checkedAt": "2026-12-28T09:42:28.761Z",
+   "lastSuccessAt": "2026-12-28T09:42:28.761Z",
    "outcome": "ok",
    "status": 200,
    "items": 37
   },
   "civil-tzgg": {
    "name": "土木工程学院·通知公告",
-   "checkedAt": "2026-12-27T09:22:27.603Z",
-   "lastSuccessAt": "2026-12-27T09:22:27.603Z",
+   "checkedAt": "2026-12-28T09:42:28.761Z",
+   "lastSuccessAt": "2026-12-28T09:42:28.761Z",
    "outcome": "ok",
    "status": 200,
    "items": 13
   },
   "arch-tzgg": {
    "name": "建筑学院·通知公告",
-   "checkedAt": "2026-12-27T09:22:27.603Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-28T09:42:28.761Z",
+   "lastSuccessAt": "2026-12-28T09:42:28.761Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 13
   },
   "me-tzgg": {
    "name": "机械工程学院/机器人工程学院·通知公告",
-   "checkedAt": "2026-12-27T09:22:27.603Z",
-   "lastSuccessAt": "2026-12-27T09:22:27.603Z",
+   "checkedAt": "2026-12-28T09:42:28.761Z",
+   "lastSuccessAt": "2026-12-28T09:42:28.761Z",
    "outcome": "ok",
    "status": 200,
    "items": 14
   },
   "jwc-tzgg": {
    "name": "教务·通知公告",
-   "checkedAt": "2026-12-27T09:22:29.964Z",
-   "lastSuccessAt": "2026-12-27T09:22:29.964Z",
+   "checkedAt": "2026-12-28T09:42:30.750Z",
+   "lastSuccessAt": "2026-12-28T09:42:30.750Z",
    "outcome": "ok",
    "status": 200,
    "items": 9
@@ -191,7 +198,7 @@
    "school": "4144012617",
    "title": "管理学院2026年下半年（学生第七党支部）预备党员转正公示",
    "url": "https://gl.gcut.edu.cn/2026/1225/c3574a217021/page.htm",
-   "date": "2026-12-16",
+   "date": "2026-12-23",
    "tag": null,
    "category": null,
    "alsoIn": [],
@@ -396,6 +403,21 @@
    "unit": "机械工程学院/机器人工程学院"
   },
   {
+   "id": "43ed5b8a83fcccb5",
+   "sourceId": "arch-tzgg",
+   "sourceName": "建筑学院·通知公告",
+   "school": "4144012617",
+   "title": "建筑学院2026-2027学年第一学期教材选用公示",
+   "url": "https://jz.gcut.edu.cn/2026/0707/c1032a212696/page.htm",
+   "date": "2026-07-06",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T09:42:28.790Z",
+   "unit": "建筑学院"
+  },
+  {
    "id": "9487d5a3ddb80a8d",
    "sourceId": "marxism-tzgg",
    "sourceName": "马克思主义学院·通知公告",
@@ -576,6 +598,21 @@
    "unit": "机械工程学院/机器人工程学院"
   },
   {
+   "id": "bf5eae6874946dc5",
+   "sourceId": "arch-tzgg",
+   "sourceName": "建筑学院·通知公告",
+   "school": "4144012617",
+   "title": "建筑学院2025-2026学年第二学期教材选用公示",
+   "url": "https://jz.gcut.edu.cn/2025/1231/c1032a203119/page.htm",
+   "date": "2025-12-31",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T09:42:28.790Z",
+   "unit": "建筑学院"
+  },
+  {
    "id": "6eef4c9da14163eb",
    "sourceId": "marxism-tzgg",
    "sourceName": "马克思主义学院·通知公告",
@@ -709,6 +746,21 @@
    "tier": "digest",
    "firstSeenAt": "2026-12-27T09:22:27.630Z",
    "unit": "土木工程学院"
+  },
+  {
+   "id": "1dc1bb910e3f21fd",
+   "sourceId": "arch-tzgg",
+   "sourceName": "建筑学院·通知公告",
+   "school": "4144012617",
+   "title": "建筑学院2025-2026学年第一学期教材选用公示",
+   "url": "https://jz.gcut.edu.cn/2025/0704/c1032a198407/page.htm",
+   "date": "2025-07-02",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T09:42:28.790Z",
+   "unit": "建筑学院"
   },
   {
    "id": "e7571c2d9dff55dd",
@@ -952,6 +1004,36 @@
    "unit": "马克思主义学院"
   },
   {
+   "id": "716bc9beb68f0fcc",
+   "sourceId": "arch-tzgg",
+   "sourceName": "建筑学院·通知公告",
+   "school": "4144012617",
+   "title": "风景园林专业2024级本科人才培养方案",
+   "url": "https://jz.gcut.edu.cn/2025/0307/c1032a182633/page.htm",
+   "date": "2025-03-07",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T09:42:28.790Z",
+   "unit": "建筑学院"
+  },
+  {
+   "id": "0086ea3899043468",
+   "sourceId": "arch-tzgg",
+   "sourceName": "建筑学院·通知公告",
+   "school": "4144012617",
+   "title": "建筑学专业2024级本科人才培养方案",
+   "url": "https://jz.gcut.edu.cn/2025/0307/c1032a182632/page.htm",
+   "date": "2025-03-07",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T09:42:28.790Z",
+   "unit": "建筑学院"
+  },
+  {
    "id": "c4e60d7502b652d2",
    "sourceId": "marxism-tzgg",
    "sourceName": "马克思主义学院·通知公告",
@@ -980,6 +1062,21 @@
    "tier": "digest",
    "firstSeenAt": "2026-12-27T09:22:27.630Z",
    "unit": "马克思主义学院"
+  },
+  {
+   "id": "ed865f9d7ad48fd1",
+   "sourceId": "arch-tzgg",
+   "sourceName": "建筑学院·通知公告",
+   "school": "4144012617",
+   "title": "建筑学院2024-2025学年第二学期教材选用公示",
+   "url": "https://jz.gcut.edu.cn/2024/1206/c1032a180548/page.htm",
+   "date": "2024-12-06",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T09:42:28.790Z",
+   "unit": "建筑学院"
   },
   {
    "id": "52c297e319e7f124",
@@ -1027,6 +1124,21 @@
    "unit": "马克思主义学院"
   },
   {
+   "id": "d4d31b423918c47e",
+   "sourceId": "arch-tzgg",
+   "sourceName": "建筑学院·通知公告",
+   "school": "4144012617",
+   "title": "建筑学院2024-2025学年第一学期教材选用公示",
+   "url": "https://jz.gcut.edu.cn/2024/0628/c1032a176420/page.htm",
+   "date": "2024-06-28",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T09:42:28.790Z",
+   "unit": "建筑学院"
+  },
+  {
    "id": "91de5a7264b3713b",
    "sourceId": "marxism-tzgg",
    "sourceName": "马克思主义学院·通知公告",
@@ -1042,6 +1154,51 @@
    "unit": "马克思主义学院"
   },
   {
+   "id": "e90a8a1706b9b6fb",
+   "sourceId": "arch-tzgg",
+   "sourceName": "建筑学院·通知公告",
+   "school": "4144012617",
+   "title": "建筑学专业2023级专升本人才培养方案",
+   "url": "https://jz.gcut.edu.cn/2024/0304/c1032a160977/page.htm",
+   "date": "2024-03-04",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T09:42:28.790Z",
+   "unit": "建筑学院"
+  },
+  {
+   "id": "3dba1d705d094f27",
+   "sourceId": "arch-tzgg",
+   "sourceName": "建筑学院·通知公告",
+   "school": "4144012617",
+   "title": "风景园林学专业2023级本科人才培养方案",
+   "url": "https://jz.gcut.edu.cn/2024/0304/c1032a160976/page.htm",
+   "date": "2024-03-04",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T09:42:28.790Z",
+   "unit": "建筑学院"
+  },
+  {
+   "id": "747577677d24b4b8",
+   "sourceId": "arch-tzgg",
+   "sourceName": "建筑学院·通知公告",
+   "school": "4144012617",
+   "title": "建筑学专业2023级本科人才培养方案",
+   "url": "https://jz.gcut.edu.cn/2024/0304/c1032a160975/page.htm",
+   "date": "2024-03-04",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T09:42:28.790Z",
+   "unit": "建筑学院"
+  },
+  {
    "id": "ab937ab21cc16f41",
    "sourceId": "marxism-tzgg",
    "sourceName": "马克思主义学院·通知公告",
@@ -1055,6 +1212,21 @@
    "tier": "digest",
    "firstSeenAt": "2026-12-27T09:22:27.630Z",
    "unit": "马克思主义学院"
+  },
+  {
+   "id": "0c9d2b6468d23895",
+   "sourceId": "arch-tzgg",
+   "sourceName": "建筑学院·通知公告",
+   "school": "4144012617",
+   "title": "建筑学院2023-2024学年第二学期教材选用公示",
+   "url": "https://jz.gcut.edu.cn/2023/1219/c1032a157637/page.htm",
+   "date": "2023-12-19",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T09:42:28.790Z",
+   "unit": "建筑学院"
   },
   {
    "id": "6cc557d8d571a7d6",
@@ -1085,6 +1257,36 @@
    "tier": "digest",
    "firstSeenAt": "2026-12-27T09:22:27.630Z",
    "unit": "马克思主义学院"
+  },
+  {
+   "id": "2484bed1d4fdbc8b",
+   "sourceId": "arch-tzgg",
+   "sourceName": "建筑学院·通知公告",
+   "school": "4144012617",
+   "title": "建筑学院2023-2024学年第一学期教材选用公示",
+   "url": "https://jz.gcut.edu.cn/2023/0630/c1032a153948/page.htm",
+   "date": "2023-06-30",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T09:42:28.790Z",
+   "unit": "建筑学院"
+  },
+  {
+   "id": "970e1938cde69e82",
+   "sourceId": "arch-tzgg",
+   "sourceName": "建筑学院·通知公告",
+   "school": "4144012617",
+   "title": "建筑学院建筑学专业2022级专升本专业人才培养方案",
+   "url": "https://jz.gcut.edu.cn/2023/0324/c1032a146890/page.htm",
+   "date": "2023-03-24",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T09:42:28.790Z",
+   "unit": "建筑学院"
   },
   {
    "id": "ab8295168b3d20c6",

@@ -3,33 +3,62 @@
  "name": "广州华商学院",
  "province": "广东省",
  "city": "广州市",
- "generatedAt": "2026-12-28T01:46:32.723Z",
- "total": 0,
- "bySource": [],
+ "generatedAt": "2026-12-28T09:52:36.922Z",
+ "total": 19,
+ "bySource": [
+  {
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "count": 7
+  },
+  {
+   "sourceId": "finance-tzgg",
+   "sourceName": "数字金融学院·通知公告",
+   "count": 7
+  },
+  {
+   "sourceId": "marxism-tzgg",
+   "sourceName": "马克思主义学院·通知公告",
+   "count": 1
+  },
+  {
+   "sourceId": "jjmy-tzgg",
+   "sourceName": "数字经贸学院·通知公告",
+   "count": 4
+  }
+ ],
  "units": [
   {
    "id": "教务",
    "name": "教务",
-   "sources": [],
-   "count": 0
-  },
-  {
-   "id": "马克思主义学院",
-   "name": "马克思主义学院",
-   "sources": [],
-   "count": 0
+   "sources": [
+    "教务·通知公告"
+   ],
+   "count": 7
   },
   {
    "id": "数字金融学院",
    "name": "数字金融学院",
-   "sources": [],
-   "count": 0
+   "sources": [
+    "数字金融学院·通知公告"
+   ],
+   "count": 7
   },
   {
    "id": "数字经贸学院",
    "name": "数字经贸学院",
-   "sources": [],
-   "count": 0
+   "sources": [
+    "数字经贸学院·通知公告"
+   ],
+   "count": 4
+  },
+  {
+   "id": "马克思主义学院",
+   "name": "马克思主义学院",
+   "sources": [
+    "马克思主义学院·通知公告"
+   ],
+   "count": 1
   }
  ],
  "sourceCatalog": [
@@ -61,36 +90,322 @@
  "sourceChecks": {
   "jwc-tzgg": {
    "name": "教务·通知公告",
-   "checkedAt": "2026-12-27T09:22:50.148Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-28T09:42:43.120Z",
+   "lastSuccessAt": "2026-12-28T09:42:43.120Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 12
   },
   "marxism-tzgg": {
    "name": "马克思主义学院·通知公告",
-   "checkedAt": "2026-12-27T09:22:48.666Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-28T09:42:41.086Z",
+   "lastSuccessAt": "2026-12-28T09:42:41.086Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 6
   },
   "finance-tzgg": {
    "name": "数字金融学院·通知公告",
-   "checkedAt": "2026-12-27T09:22:48.666Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-28T09:42:41.086Z",
+   "lastSuccessAt": "2026-12-28T09:42:41.086Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 12
   },
   "jjmy-tzgg": {
    "name": "数字经贸学院·通知公告",
-   "checkedAt": "2026-12-27T09:22:48.666Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-28T09:42:41.086Z",
+   "lastSuccessAt": "2026-12-28T09:42:41.086Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 10
   }
  },
- "items": []
+ "items": [
+  {
+   "id": "8da82c5a0c25fceb",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4144012621",
+   "title": "2026-2027学年第一学期放假前学籍异动办理安排通知",
+   "url": "https://jwc.gzhs.edu.cn/info/1970/7726.htm",
+   "date": "2026-12-10",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T09:42:43.144Z",
+   "unit": "教务"
+  },
+  {
+   "id": "482ef6f2e9172afa",
+   "sourceId": "finance-tzgg",
+   "sourceName": "数字金融学院·通知公告",
+   "school": "4144012621",
+   "title": "数字金融学院2026-2027学年第二学期可接收转专业学生人数",
+   "url": "https://jjx.gzhs.edu.cn/info/2020/4230.htm",
+   "date": "2026-11-30",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T09:42:41.111Z",
+   "unit": "数字金融学院"
+  },
+  {
+   "id": "e572361b55dec8b6",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4144012621",
+   "title": "广州华商学院教务处关于开展2026-2027学年第二学期转专业工作的通知",
+   "url": "https://jwc.gzhs.edu.cn/info/1970/7721.htm",
+   "date": "2026-11-29",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T09:42:43.144Z",
+   "unit": "教务"
+  },
+  {
+   "id": "f5ce9851911ff2db",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4144012621",
+   "title": "关于组织2026年新生学信网核查本科学籍信息的通知",
+   "url": "https://mp.weixin.qq.com/s/EHeN3OcF9szDrATtOWq4tg",
+   "date": "2026-10-09",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T09:42:43.144Z",
+   "unit": "教务"
+  },
+  {
+   "id": "54c78e46d6019b53",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4144012621",
+   "title": "广州华商学院教务处关于公布2026年9月毕业换证考试申请学生名单的通知",
+   "url": "https://jwc.gzhs.edu.cn/info/1970/7194.htm",
+   "date": "2026-09-18",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T09:42:43.144Z",
+   "unit": "教务"
+  },
+  {
+   "id": "38b3651d66182027",
+   "sourceId": "finance-tzgg",
+   "sourceName": "数字金融学院·通知公告",
+   "school": "4144012621",
+   "title": "数字金融学院关于2026年9月普通高等教育本科毕业生学士学位授予的决定",
+   "url": "https://jjx.gzhs.edu.cn/info/2020/4132.htm",
+   "date": "2026-09-16",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T09:42:41.111Z",
+   "unit": "数字金融学院"
+  },
+  {
+   "id": "ce413cbd29ec90be",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4144012621",
+   "title": "2026-2027-1学期关于同意72同学转专业的公示",
+   "url": "https://jwc.gzhs.edu.cn/info/1970/7198.htm",
+   "date": "2026-07-21",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T09:42:43.144Z",
+   "unit": "教务"
+  },
+  {
+   "id": "b599a8ee3b2c7a26",
+   "sourceId": "finance-tzgg",
+   "sourceName": "数字金融学院·通知公告",
+   "school": "4144012621",
+   "title": "数字金融学院关于2026年6月普通高等教育本科毕业生学士学位授予的决定",
+   "url": "https://jjx.gzhs.edu.cn/info/2020/4089.htm",
+   "date": "2026-06-05",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T09:42:41.111Z",
+   "unit": "数字金融学院"
+  },
+  {
+   "id": "5ede84caae04865d",
+   "sourceId": "finance-tzgg",
+   "sourceName": "数字金融学院·通知公告",
+   "school": "4144012621",
+   "title": "数字金融学院学生转专业实施细则",
+   "url": "https://jjx.gzhs.edu.cn/info/2020/4085.htm",
+   "date": "2026-06-01",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T09:42:41.111Z",
+   "unit": "数字金融学院"
+  },
+  {
+   "id": "8a6afc292fbcd9b6",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4144012621",
+   "title": "2026年三二分段专升本转段考试《专业能力考核》成绩公示的通知",
+   "url": "https://jwc.gzhs.edu.cn/info/1970/7199.htm",
+   "date": "2026-04-20",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T09:42:43.144Z",
+   "unit": "教务"
+  },
+  {
+   "id": "cbb40bab0f2c08e1",
+   "sourceId": "marxism-tzgg",
+   "sourceName": "马克思主义学院·通知公告",
+   "school": "4144012621",
+   "title": "关于2026年度教师教学基本功比赛结果的公示",
+   "url": "https://mks.gzhs.edu.cn/info/1022/2979.htm",
+   "date": "2026-04-14",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T09:42:41.111Z",
+   "unit": "马克思主义学院"
+  },
+  {
+   "id": "7e2ccbecad331a08",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4144012621",
+   "title": "2025-2026-2学期关于同意等8位退役复学学生转专业的公示",
+   "url": "https://jwc.gzhs.edu.cn/info/1970/7200.htm",
+   "date": "2026-04-01",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T09:42:43.144Z",
+   "unit": "教务"
+  },
+  {
+   "id": "c4e9d79a07c8130f",
+   "sourceId": "finance-tzgg",
+   "sourceName": "数字金融学院·通知公告",
+   "school": "4144012621",
+   "title": "数字金融学院 2025－2026 学年第二学期拟录取转专业学生名单公示",
+   "url": "https://jjx.gzhs.edu.cn/info/2020/4002.htm",
+   "date": "2026-03-12",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T09:42:41.111Z",
+   "unit": "数字金融学院"
+  },
+  {
+   "id": "c35ce271c2a8a53c",
+   "sourceId": "finance-tzgg",
+   "sourceName": "数字金融学院·通知公告",
+   "school": "4144012621",
+   "title": "数字金融学院学生转专业管理细则",
+   "url": "https://jjx.gzhs.edu.cn/info/2020/3971.htm",
+   "date": "2025-11-28",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T09:42:41.111Z",
+   "unit": "数字金融学院"
+  },
+  {
+   "id": "2b3b8a96bd9a3818",
+   "sourceId": "finance-tzgg",
+   "sourceName": "数字金融学院·通知公告",
+   "school": "4144012621",
+   "title": "关于广州华商学院2025年家庭经济困难大学新生资助名单的公示",
+   "url": "https://jjx.gzhs.edu.cn/info/2020/3948.htm",
+   "date": "2025-11-20",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T09:42:41.111Z",
+   "unit": "数字金融学院"
+  },
+  {
+   "id": "e34ba806d938fad9",
+   "sourceId": "jjmy-tzgg",
+   "sourceName": "数字经贸学院·通知公告",
+   "school": "4144012621",
+   "title": "数字经贸学院2026-2027学年第二学期拟录取转专业学生名单公示",
+   "url": "https://jjmy.gzhs.edu.cn/info/1129/3709.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T09:42:41.111Z",
+   "unit": "数字经贸学院"
+  },
+  {
+   "id": "437010e46c09868e",
+   "sourceId": "jjmy-tzgg",
+   "sourceName": "数字经贸学院·通知公告",
+   "school": "4144012621",
+   "title": "关于成立教师发展委员会分会及公示分会成员的通知",
+   "url": "https://jjmy.gzhs.edu.cn/info/1129/3687.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T09:42:41.111Z",
+   "unit": "数字经贸学院"
+  },
+  {
+   "id": "fb99d99862964055",
+   "sourceId": "jjmy-tzgg",
+   "sourceName": "数字经贸学院·通知公告",
+   "school": "4144012621",
+   "title": "数字经贸学院学生转专业实施细则",
+   "url": "https://jjmy.gzhs.edu.cn/info/1129/3686.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T09:42:41.111Z",
+   "unit": "数字经贸学院"
+  },
+  {
+   "id": "9acd7b185f63686e",
+   "sourceId": "jjmy-tzgg",
+   "sourceName": "数字经贸学院·通知公告",
+   "school": "4144012621",
+   "title": "公告|数字经贸学院关于2026年9月普通高等教育本科毕业生学士学位授予的决定",
+   "url": "https://jjmy.gzhs.edu.cn/info/1129/3615.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T09:42:41.111Z",
+   "unit": "数字经贸学院"
+  }
+ ]
 }

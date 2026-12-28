@@ -3,15 +3,23 @@
  "name": "广州理工学院",
  "province": "广东省",
  "city": "广州市",
- "generatedAt": "2026-12-28T01:46:32.723Z",
- "total": 0,
- "bySource": [],
+ "generatedAt": "2026-12-28T09:52:36.922Z",
+ "total": 1,
+ "bySource": [
+  {
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "count": 1
+  }
+ ],
  "units": [
   {
    "id": "教务",
    "name": "教务",
-   "sources": [],
-   "count": 0
+   "sources": [
+    "教务·通知公告"
+   ],
+   "count": 1
   }
  ],
  "sourceCatalog": [
@@ -25,12 +33,28 @@
  "sourceChecks": {
   "jwc-tzgg": {
    "name": "教务·通知公告",
-   "checkedAt": "2026-12-27T09:23:07.133Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-28T09:43:02.472Z",
+   "lastSuccessAt": "2026-12-28T09:43:02.472Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 19
   }
  },
- "items": []
+ "items": [
+  {
+   "id": "073e033e930ba382",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4144012668",
+   "title": "我校召开2026年新增学士学位授予专业评...",
+   "url": "https://jwc.gzist.edu.cn/info/2019/3746.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T09:43:02.496Z",
+   "unit": "教务"
+  }
+ ]
 }

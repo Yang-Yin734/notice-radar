@@ -3,9 +3,14 @@
  "name": "肇庆学院",
  "province": "广东省",
  "city": "肇庆市",
- "generatedAt": "2026-12-28T01:46:32.723Z",
- "total": 25,
+ "generatedAt": "2026-12-28T09:52:36.922Z",
+ "total": 32,
  "bySource": [
+  {
+   "sourceId": "chem-tzgg",
+   "sourceName": "外国语言文化学院·通知公告",
+   "count": 7
+  },
   {
    "sourceId": "chem2-tzgg",
    "sourceName": "环境与化学工程学院·通知公告",
@@ -40,6 +45,14 @@
    "count": 9
   },
   {
+   "id": "外国语言文化学院",
+   "name": "外国语言文化学院",
+   "sources": [
+    "外国语言文化学院·通知公告"
+   ],
+   "count": 7
+  },
+  {
    "id": "计算机科学与软件学院",
    "name": "计算机科学与软件学院",
    "sources": [
@@ -50,12 +63,6 @@
   {
    "id": "教务",
    "name": "教务",
-   "sources": [],
-   "count": 0
-  },
-  {
-   "id": "外国语言文化学院",
-   "name": "外国语言文化学院",
    "sources": [],
    "count": 0
   }
@@ -95,46 +102,76 @@
  "sourceChecks": {
   "jwc-tzgg": {
    "name": "教务·通知公告",
-   "checkedAt": "2026-12-27T09:20:56.219Z",
-   "lastSuccessAt": "2026-12-27T09:20:56.219Z",
+   "checkedAt": "2026-12-28T09:41:03.446Z",
+   "lastSuccessAt": "2026-12-28T09:41:03.446Z",
    "outcome": "ok",
    "status": 200,
    "items": 9
   },
   "chem-tzgg": {
    "name": "外国语言文化学院·通知公告",
-   "checkedAt": "2026-12-27T09:20:54.183Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-28T09:41:01.853Z",
+   "lastSuccessAt": "2026-12-28T09:41:01.853Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 17
   },
   "education-tzgg": {
    "name": "教育科学学院·通知公告",
-   "checkedAt": "2026-12-27T09:20:54.183Z",
-   "lastSuccessAt": "2026-12-27T09:20:54.183Z",
+   "checkedAt": "2026-12-28T09:41:01.853Z",
+   "lastSuccessAt": "2026-12-28T09:41:01.853Z",
    "outcome": "ok",
    "status": 200,
    "items": 23
   },
   "chem2-tzgg": {
    "name": "环境与化学工程学院·通知公告",
-   "checkedAt": "2026-12-27T09:20:54.183Z",
-   "lastSuccessAt": "2026-12-27T09:20:54.183Z",
+   "checkedAt": "2026-12-28T09:41:01.853Z",
+   "lastSuccessAt": "2026-12-28T09:41:01.853Z",
    "outcome": "ok",
    "status": 200,
    "items": 66
   },
   "cs-tzgg": {
    "name": "计算机科学与软件学院·通知公告",
-   "checkedAt": "2026-12-27T09:20:54.183Z",
-   "lastSuccessAt": "2026-12-27T09:20:54.183Z",
+   "checkedAt": "2026-12-28T09:41:01.853Z",
+   "lastSuccessAt": "2026-12-28T09:41:01.853Z",
    "outcome": "ok",
    "status": 200,
    "items": 20
   }
  },
  "items": [
+  {
+   "id": "e1f0b86a439311cc",
+   "sourceId": "chem-tzgg",
+   "sourceName": "外国语言文化学院·通知公告",
+   "school": "4144010580",
+   "title": "关于外国语言文化学院2026年12月辅修学士学位授予资格审核结果的公示",
+   "url": "https://wyxy.zqu.edu.cn/info/1079/12495.htm",
+   "date": "2026-12-17",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T09:41:01.878Z",
+   "unit": "外国语言文化学院"
+  },
+  {
+   "id": "05791301497a9b7d",
+   "sourceId": "chem-tzgg",
+   "sourceName": "外国语言文化学院·通知公告",
+   "school": "4144010580",
+   "title": "关于2026年日语专业八级统测考试的通知",
+   "url": "https://wyxy.zqu.edu.cn/info/1079/12415.htm",
+   "date": "2026-12-09",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T09:41:01.878Z",
+   "unit": "外国语言文化学院"
+  },
   {
    "id": "40814ebaba38cf11",
    "sourceId": "chem2-tzgg",
@@ -227,6 +264,21 @@
    "unit": "教育科学学院"
   },
   {
+   "id": "0246ff9f4218e1f3",
+   "sourceId": "chem-tzgg",
+   "sourceName": "外国语言文化学院·通知公告",
+   "school": "4144010580",
+   "title": "关于我院2026届毕业生2026年7月第二次毕业和学位授予审核结果的公示",
+   "url": "https://wyxy.zqu.edu.cn/info/1079/10345.htm",
+   "date": "2026-07-17",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T09:41:01.878Z",
+   "unit": "外国语言文化学院"
+  },
+  {
    "id": "5655d02c45671b51",
    "sourceId": "education-tzgg",
    "sourceName": "教育科学学院·通知公告",
@@ -300,6 +352,66 @@
    "tier": "urgent",
    "firstSeenAt": "2026-12-27T09:20:54.205Z",
    "unit": "计算机科学与软件学院"
+  },
+  {
+   "id": "770d0835ec7600ab",
+   "sourceId": "chem-tzgg",
+   "sourceName": "外国语言文化学院·通知公告",
+   "school": "4144010580",
+   "title": "2026年外国语言文化学院转专业考试（笔试）安排",
+   "url": "https://wyxy.zqu.edu.cn/info/1079/9355.htm",
+   "date": "2026-04-10",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T09:41:01.878Z",
+   "unit": "外国语言文化学院"
+  },
+  {
+   "id": "b20446881dd84766",
+   "sourceId": "chem-tzgg",
+   "sourceName": "外国语言文化学院·通知公告",
+   "school": "4144010580",
+   "title": "外国语言文化学院2026年调剂第二批次区域国别学硕士研究生成绩公示",
+   "url": "https://wyxy.zqu.edu.cn/info/1079/9295.htm",
+   "date": "2026-04-10",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T09:41:01.878Z",
+   "unit": "外国语言文化学院"
+  },
+  {
+   "id": "976bbbd5159281ef",
+   "sourceId": "chem-tzgg",
+   "sourceName": "外国语言文化学院·通知公告",
+   "school": "4144010580",
+   "title": "外国语言文化学院2026年调剂第一批次区域国别学硕士研究生成绩公示",
+   "url": "https://wyxy.zqu.edu.cn/info/1079/9285.htm",
+   "date": "2026-04-10",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T09:41:01.878Z",
+   "unit": "外国语言文化学院"
+  },
+  {
+   "id": "0c5ef237d01de3ed",
+   "sourceId": "chem-tzgg",
+   "sourceName": "外国语言文化学院·通知公告",
+   "school": "4144010580",
+   "title": "外国语言文化学院2026年区域国别学硕士研究生一志愿复试成绩公示",
+   "url": "https://wyxy.zqu.edu.cn/info/1079/9095.htm",
+   "date": "2026-03-27",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T09:41:01.878Z",
+   "unit": "外国语言文化学院"
   },
   {
    "id": "b95c16d22c917bf3",

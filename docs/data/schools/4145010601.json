@@ -3,15 +3,23 @@
  "name": "桂林医科大学",
  "province": "广西壮族自治区",
  "city": "桂林市",
- "generatedAt": "2026-12-28T01:46:32.723Z",
- "total": 0,
- "bySource": [],
+ "generatedAt": "2026-12-28T09:52:36.922Z",
+ "total": 2,
+ "bySource": [
+  {
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "count": 2
+  }
+ ],
  "units": [
   {
    "id": "教务",
    "name": "教务",
-   "sources": [],
-   "count": 0
+   "sources": [
+    "教务·通知公告"
+   ],
+   "count": 2
   }
  ],
  "sourceCatalog": [
@@ -25,12 +33,43 @@
  "sourceChecks": {
   "jwc-tzgg": {
    "name": "教务·通知公告",
-   "checkedAt": "2026-12-27T09:24:56.736Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-28T09:44:14.439Z",
+   "lastSuccessAt": "2026-12-28T09:44:14.439Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 50
   }
  },
- "items": []
+ "items": [
+  {
+   "id": "da74557789e3d61e",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4145010601",
+   "title": "关于召开2027届毕业生第一次就业工作推进会的通知",
+   "url": "https://www.glmc.edu.cn/jwc/info/1058/64959.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T09:44:14.463Z",
+   "unit": "教务"
+  },
+  {
+   "id": "fd01531c08417cc8",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4145010601",
+   "title": "学校开展临床医学专业学位博士研究生实践教学专项检查",
+   "url": "https://www.glmc.edu.cn/jwc/info/1060/64958.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T09:44:14.463Z",
+   "unit": "教务"
+  }
+ ]
 }

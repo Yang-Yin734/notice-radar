@@ -3,16 +3,55 @@
  "name": "中国民用航空飞行学院",
  "province": "四川省",
  "city": "德阳市",
- "generatedAt": "2026-12-28T01:46:32.723Z",
- "total": 3,
+ "generatedAt": "2026-12-28T09:52:36.922Z",
+ "total": 19,
  "bySource": [
+  {
+   "sourceId": "sem-tzgg",
+   "sourceName": "空中交通管理学院·通知公告",
+   "count": 6
+  },
+  {
+   "sourceId": "foreign-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "count": 4
+  },
   {
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
    "count": 3
+  },
+  {
+   "sourceId": "econ-tzgg",
+   "sourceName": "经济与管理学院·通知公告",
+   "count": 6
   }
  ],
  "units": [
+  {
+   "id": "经济与管理学院",
+   "name": "经济与管理学院",
+   "sources": [
+    "经济与管理学院·通知公告"
+   ],
+   "count": 6
+  },
+  {
+   "id": "空中交通管理学院",
+   "name": "空中交通管理学院",
+   "sources": [
+    "空中交通管理学院·通知公告"
+   ],
+   "count": 6
+  },
+  {
+   "id": "外国语学院",
+   "name": "外国语学院",
+   "sources": [
+    "外国语学院·通知公告"
+   ],
+   "count": 4
+  },
   {
    "id": "教务",
    "name": "教务",
@@ -20,24 +59,6 @@
     "教务·通知公告"
    ],
    "count": 3
-  },
-  {
-   "id": "经济与管理学院",
-   "name": "经济与管理学院",
-   "sources": [],
-   "count": 0
-  },
-  {
-   "id": "空中交通管理学院",
-   "name": "空中交通管理学院",
-   "sources": [],
-   "count": 0
-  },
-  {
-   "id": "外国语学院",
-   "name": "外国语学院",
-   "sources": [],
-   "count": 0
   }
  ],
  "sourceCatalog": [
@@ -69,38 +90,144 @@
  "sourceChecks": {
   "jwc-tzgg": {
    "name": "教务·通知公告",
-   "checkedAt": "2026-12-27T09:29:11.462Z",
+   "checkedAt": "2026-12-28T09:48:43.647Z",
    "lastSuccessAt": "2026-12-27T09:29:11.462Z",
-   "outcome": "ok",
-   "status": 200,
-   "items": 15
+   "outcome": "network",
+   "status": null,
+   "items": 0
   },
   "foreign-tzgg": {
    "name": "外国语学院·通知公告",
-   "checkedAt": "2026-12-27T09:29:06.902Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-28T09:48:31.255Z",
+   "lastSuccessAt": "2026-12-28T09:48:31.255Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 50
   },
   "econ-tzgg": {
    "name": "经济与管理学院·通知公告",
-   "checkedAt": "2026-12-27T09:29:06.902Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-28T09:48:31.255Z",
+   "lastSuccessAt": "2026-12-28T09:48:31.255Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 46
   },
   "sem-tzgg": {
    "name": "空中交通管理学院·通知公告",
-   "checkedAt": "2026-12-27T09:29:06.902Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-28T09:48:31.255Z",
+   "lastSuccessAt": "2026-12-28T09:48:31.255Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 51
   }
  },
  "items": [
+  {
+   "id": "84f8c97065016964",
+   "sourceId": "sem-tzgg",
+   "sourceName": "空中交通管理学院·通知公告",
+   "school": "4151010624",
+   "title": "空中交通管理学院 2025届研究生学位论文答辩（第一组）",
+   "url": "https://kgxy.cafuc.edu.cn/info/1045/2172.htm",
+   "date": "2026-11-27",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T09:48:31.283Z",
+   "unit": "空中交通管理学院"
+  },
+  {
+   "id": "758557dd7c4f7ad7",
+   "sourceId": "sem-tzgg",
+   "sourceName": "空中交通管理学院·通知公告",
+   "school": "4151010624",
+   "title": "空中交通管理学院2026届研究生学位论文答辩（第一组）",
+   "url": "https://kgxy.cafuc.edu.cn/info/1045/2417.htm",
+   "date": "2026-11-23",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T09:48:31.283Z",
+   "unit": "空中交通管理学院"
+  },
+  {
+   "id": "a9fe11d76a4524ef",
+   "sourceId": "foreign-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "school": "4151010624",
+   "title": "【通知公告】细化流程强规范精准赋能提质量——外国语学院召开2023级本科生毕业论文指导培训会",
+   "url": "https://sfl.cafuc.edu.cn/info/1013/1770.htm",
+   "date": "2026-11-19",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T09:48:31.283Z",
+   "unit": "外国语学院"
+  },
+  {
+   "id": "b311f94f03eb0d72",
+   "sourceId": "sem-tzgg",
+   "sourceName": "空中交通管理学院·通知公告",
+   "school": "4151010624",
+   "title": "空中交通管理学院2025年优秀大学生暑期夏令营活动报名通知",
+   "url": "https://kgxy.cafuc.edu.cn/info/1045/2110.htm",
+   "date": "2026-06-19",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2026-07-04",
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T09:48:31.283Z",
+   "unit": "空中交通管理学院"
+  },
+  {
+   "id": "e663ef196f3724dd",
+   "sourceId": "foreign-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "school": "4151010624",
+   "title": "【通知公告】外国语学院召开英语专业、翻译专业本科人才培养方案专家评审会",
+   "url": "https://sfl.cafuc.edu.cn/info/1013/1701.htm",
+   "date": "2026-06-16",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T09:48:31.283Z",
+   "unit": "外国语学院"
+  },
+  {
+   "id": "d692b8cebb118300",
+   "sourceId": "sem-tzgg",
+   "sourceName": "空中交通管理学院·通知公告",
+   "school": "4151010624",
+   "title": "非上海生源毕业生落户申请专利公示",
+   "url": "https://kgxy.cafuc.edu.cn/info/1045/2065.htm",
+   "date": "2026-06-05",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T09:48:31.283Z",
+   "unit": "空中交通管理学院"
+  },
+  {
+   "id": "c80ed84f48f16eb2",
+   "sourceId": "sem-tzgg",
+   "sourceName": "空中交通管理学院·通知公告",
+   "school": "4151010624",
+   "title": "空中交通管理学院2026届研究生毕业论文答辩安排情况",
+   "url": "https://kgxy.cafuc.edu.cn/info/1045/2326.htm",
+   "date": "2026-05-25",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T09:48:31.283Z",
+   "unit": "空中交通管理学院"
+  },
   {
    "id": "6913a8955b9f5e0c",
    "sourceId": "jwc-tzgg",
@@ -115,6 +242,36 @@
    "tier": "urgent",
    "firstSeenAt": "2026-12-14T00:26:07.922Z",
    "unit": "教务"
+  },
+  {
+   "id": "67be9c4c9c4d0597",
+   "sourceId": "sem-tzgg",
+   "sourceName": "空中交通管理学院·通知公告",
+   "school": "4151010624",
+   "title": "空中交通管理学院2025届研究生毕业论文答辩安排情况",
+   "url": "https://kgxy.cafuc.edu.cn/info/1045/2063.htm",
+   "date": "2026-05-23",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T09:48:31.283Z",
+   "unit": "空中交通管理学院"
+  },
+  {
+   "id": "1eb82c312d14d6da",
+   "sourceId": "econ-tzgg",
+   "sourceName": "经济与管理学院·通知公告",
+   "school": "4151010624",
+   "title": "中国民用航空飞行学院2026年硕士学位论文答辩安排表",
+   "url": "https://jgxy.cafuc.edu.cn/info/1021/1763.htm",
+   "date": "2026-05-18",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T09:48:31.283Z",
+   "unit": "经济与管理学院"
   },
   {
    "id": "1d03be0ced74b360",
@@ -145,6 +302,111 @@
    "tier": "urgent",
    "firstSeenAt": "2026-12-14T00:26:07.922Z",
    "unit": "教务"
+  },
+  {
+   "id": "bad62304a589579c",
+   "sourceId": "econ-tzgg",
+   "sourceName": "经济与管理学院·通知公告",
+   "school": "4151010624",
+   "title": "关于成都市哲学社会科学研究中心“成都低空经济高质量发展研究中心”2025年度课题立项名单的公示",
+   "url": "https://jgxy.cafuc.edu.cn/info/1021/1567.htm",
+   "date": "2025-12-03",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T09:48:31.283Z",
+   "unit": "经济与管理学院"
+  },
+  {
+   "id": "ef901b9a89d25f4f",
+   "sourceId": "foreign-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "school": "4151010624",
+   "title": "【通知公告】外国语学院英语专业 2021 级本科毕业论文第二次答辩安排通知",
+   "url": "https://sfl.cafuc.edu.cn/info/1013/1547.htm",
+   "date": "2025-06-10",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T09:48:31.283Z",
+   "unit": "外国语学院"
+  },
+  {
+   "id": "e73858dd3042ec25",
+   "sourceId": "foreign-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "school": "4151010624",
+   "title": "【通知公告】外国语学院英语专业2021级本科毕业论文第一次答辩安排通知",
+   "url": "https://sfl.cafuc.edu.cn/info/1013/1545.htm",
+   "date": "2025-06-02",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T09:48:31.283Z",
+   "unit": "外国语学院"
+  },
+  {
+   "id": "2a94586c729713f5",
+   "sourceId": "econ-tzgg",
+   "sourceName": "经济与管理学院·通知公告",
+   "school": "4151010624",
+   "title": "中国民用航空飞行学院硕士学位论文答辩安排表",
+   "url": "https://jgxy.cafuc.edu.cn/info/1021/1421.htm",
+   "date": "2025-05-20",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T09:48:31.283Z",
+   "unit": "经济与管理学院"
+  },
+  {
+   "id": "2e81d3428be91b5c",
+   "sourceId": "econ-tzgg",
+   "sourceName": "经济与管理学院·通知公告",
+   "school": "4151010624",
+   "title": "中国民用航空飞行学院2025届硕士学位申请资格审核表",
+   "url": "https://jgxy.cafuc.edu.cn/info/1021/1420.htm",
+   "date": "2025-05-20",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T09:48:31.283Z",
+   "unit": "经济与管理学院"
+  },
+  {
+   "id": "cf1933c30b2abb0c",
+   "sourceId": "econ-tzgg",
+   "sourceName": "经济与管理学院·通知公告",
+   "school": "4151010624",
+   "title": "中国民用航空飞行学院2025届拟申请硕士学位研究生信息统计表",
+   "url": "https://jgxy.cafuc.edu.cn/info/1021/1419.htm",
+   "date": "2025-05-20",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T09:48:31.283Z",
+   "unit": "经济与管理学院"
+  },
+  {
+   "id": "b2f370ed6bd20780",
+   "sourceId": "econ-tzgg",
+   "sourceName": "经济与管理学院·通知公告",
+   "school": "4151010624",
+   "title": "学科竞赛",
+   "url": "https://jgxy.cafuc.edu.cn/xsgz/xkjs.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T09:48:31.283Z",
+   "unit": "经济与管理学院"
   }
  ]
 }

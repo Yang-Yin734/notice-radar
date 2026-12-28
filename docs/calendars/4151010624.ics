@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//notice-radar//Campus DDL Calendar//ZH
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:中国民用航空飞行学院 · DDL 日历
+X-WR-CALDESC:中国民用航空飞行学院公开通知截止日期订阅日历（RFC 5545）
+X-WR-TIMEZONE:Asia/Shanghai
+BEGIN:VEVENT
+UID:b311f94f03eb0d72@notice-radar
+DTSTART;VALUE=DATE:20260704
+DTEND;VALUE=DATE:20260705
+SUMMARY:【截止】空中交通管理学院2025年优秀大学生暑期夏令营活动报名通知
+DESCRIPTION:来源：空中交通管理学院·通知公告\n原文：https://kgxy.cafuc.edu.cn/info/1045/2110.htm
+URL:https://kgxy.cafuc.edu.cn/info/1045/2110.htm
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:明天截止：空中交通管理学院2025年优秀大学生暑期夏令营活动报名通知
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -3,43 +3,79 @@
  "name": "广东金融学院",
  "province": "广东省",
  "city": "广州市",
- "generatedAt": "2026-12-28T01:46:32.723Z",
- "total": 0,
- "bySource": [],
+ "generatedAt": "2026-12-28T09:52:36.922Z",
+ "total": 29,
+ "bySource": [
+  {
+   "sourceId": "math-tzgg",
+   "sourceName": "金融数学与统计学院·通知公告",
+   "count": 7
+  },
+  {
+   "sourceId": "cjcm-tzgg",
+   "sourceName": "财经与新媒体学院·通知公告",
+   "count": 5
+  },
+  {
+   "sourceId": "cs-tzgg",
+   "sourceName": "计算机学院·通知公告",
+   "count": 13
+  },
+  {
+   "sourceId": "chem-tzgg",
+   "sourceName": "外国语言与文化学院·通知公告",
+   "count": 3
+  },
+  {
+   "sourceId": "law-tzgg",
+   "sourceName": "法学院·通知公告",
+   "count": 1
+  }
+ ],
  "units": [
-  {
-   "id": "财经与新媒体学院",
-   "name": "财经与新媒体学院",
-   "sources": [],
-   "count": 0
-  },
-  {
-   "id": "法学院",
-   "name": "法学院",
-   "sources": [],
-   "count": 0
-  },
   {
    "id": "计算机学院",
    "name": "计算机学院",
-   "sources": [],
-   "count": 0
-  },
-  {
-   "id": "教务",
-   "name": "教务",
-   "sources": [],
-   "count": 0
+   "sources": [
+    "计算机学院·通知公告"
+   ],
+   "count": 13
   },
   {
    "id": "金融数学与统计学院",
    "name": "金融数学与统计学院",
-   "sources": [],
-   "count": 0
+   "sources": [
+    "金融数学与统计学院·通知公告"
+   ],
+   "count": 7
+  },
+  {
+   "id": "财经与新媒体学院",
+   "name": "财经与新媒体学院",
+   "sources": [
+    "财经与新媒体学院·通知公告"
+   ],
+   "count": 5
   },
   {
    "id": "外国语言与文化学院",
    "name": "外国语言与文化学院",
+   "sources": [
+    "外国语言与文化学院·通知公告"
+   ],
+   "count": 3
+  },
+  {
+   "id": "法学院",
+   "name": "法学院",
+   "sources": [
+    "法学院·通知公告"
+   ],
+   "count": 1
+  },
+  {
+   "id": "教务",
+   "name": "教务",
    "sources": [],
    "count": 0
   }
@@ -85,52 +121,492 @@
  "sourceChecks": {
   "jwc-tzgg": {
    "name": "教务·通知公告",
-   "checkedAt": "2026-12-27T09:22:05.584Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-28T09:42:13.531Z",
+   "lastSuccessAt": "2026-12-28T09:42:13.531Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 15
   },
   "cs-tzgg": {
    "name": "计算机学院·通知公告",
-   "checkedAt": "2026-12-27T09:22:01.746Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-28T09:42:10.565Z",
+   "lastSuccessAt": "2026-12-28T09:42:10.565Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 25
   },
   "chem-tzgg": {
    "name": "外国语言与文化学院·通知公告",
-   "checkedAt": "2026-12-27T09:22:01.746Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-28T09:42:10.565Z",
+   "lastSuccessAt": "2026-12-28T09:42:10.565Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 15
   },
   "math-tzgg": {
    "name": "金融数学与统计学院·通知公告",
-   "checkedAt": "2026-12-27T09:22:01.746Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-28T09:42:10.565Z",
+   "lastSuccessAt": "2026-12-28T09:42:10.565Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 30
   },
   "law-tzgg": {
    "name": "法学院·通知公告",
-   "checkedAt": "2026-12-27T09:22:01.746Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-28T09:42:10.565Z",
+   "lastSuccessAt": "2026-12-28T09:42:10.565Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 44
   },
   "cjcm-tzgg": {
    "name": "财经与新媒体学院·通知公告",
-   "checkedAt": "2026-12-27T09:22:01.746Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-28T09:42:10.565Z",
+   "lastSuccessAt": "2026-12-28T09:42:10.565Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 15
   }
  },
- "items": []
+ "items": [
+  {
+   "id": "97863f14e8b9e3fb",
+   "sourceId": "math-tzgg",
+   "sourceName": "金融数学与统计学院·通知公告",
+   "school": "4144011540",
+   "title": "2026-12-022027年参军入伍（男性）网上登记报名启动！",
+   "url": "https://mp.weixin.qq.com/s/6VPWg-CbqvXEHqctGjj4_w",
+   "date": "2026-12-02",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2027-10-31",
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T09:42:10.594Z",
+   "unit": "金融数学与统计学院"
+  },
+  {
+   "id": "c3168f9f79c61366",
+   "sourceId": "cjcm-tzgg",
+   "sourceName": "财经与新媒体学院·通知公告",
+   "school": "4144011540",
+   "title": "广东金融学院第三期“数字营销”微专业录取名单公布",
+   "url": "https://cjcm.gduf.edu.cn/info/1062/2761.htm",
+   "date": "2026-11-03",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T09:42:10.594Z",
+   "unit": "财经与新媒体学院"
+  },
+  {
+   "id": "7cf828b586b5034f",
+   "sourceId": "math-tzgg",
+   "sourceName": "金融数学与统计学院·通知公告",
+   "school": "4144011540",
+   "title": "广东省2027年全国硕士研究生招生考试网上预报名开始",
+   "url": "https://mp.weixin.qq.com/s/G94qmu4K-nNokfQ4DWEtDA",
+   "date": "2026-10-08",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2026-10-12",
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T09:42:10.594Z",
+   "unit": "金融数学与统计学院"
+  },
+  {
+   "id": "c4326ff07a67c7d9",
+   "sourceId": "cs-tzgg",
+   "sourceName": "计算机学院·通知公告",
+   "school": "4144011540",
+   "title": "计算机学院2025级计算机科学与技术专业辅修拟录取名单公示",
+   "url": "https://xxgc.gduf.edu.cn/info/1117/3901.htm",
+   "date": "2026-09-29",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T09:42:10.594Z",
+   "unit": "计算机学院"
+  },
+  {
+   "id": "36952898cbbfb982",
+   "sourceId": "cs-tzgg",
+   "sourceName": "计算机学院·通知公告",
+   "school": "4144011540",
+   "title": "广东金融学院2026级计算机科学与技术专业拔尖班拟录取名单公示",
+   "url": "https://xxgc.gduf.edu.cn/info/1117/3898.htm",
+   "date": "2026-09-20",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T09:42:10.594Z",
+   "unit": "计算机学院"
+  },
+  {
+   "id": "26e83183c00e9008",
+   "sourceId": "math-tzgg",
+   "sourceName": "金融数学与统计学院·通知公告",
+   "school": "4144011540",
+   "title": "关于2024级赴西南财经大学交流学习学生预选名单的公示",
+   "url": "https://jrsx.gduf.edu.cn/info/1045/3583.htm",
+   "date": "2026-06-01",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T09:42:10.594Z",
+   "unit": "金融数学与统计学院"
+  },
+  {
+   "id": "582d3f2101b1b65e",
+   "sourceId": "math-tzgg",
+   "sourceName": "金融数学与统计学院·通知公告",
+   "school": "4144011540",
+   "title": "开始报名！青春赋能百千万勇担重任助振兴",
+   "url": "https://mp.weixin.qq.com/s/bt7jjJxnRJJi4xLAUtBn4A",
+   "date": "2026-05-23",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T09:42:10.594Z",
+   "unit": "金融数学与统计学院"
+  },
+  {
+   "id": "c428626a0f0d4418",
+   "sourceId": "math-tzgg",
+   "sourceName": "金融数学与统计学院·通知公告",
+   "school": "4144011540",
+   "title": "2026-05-202026年全国大学生数学建模竞赛开始报名啦！",
+   "url": "https://mp.weixin.qq.com/s/r95G-plf3XlGrUlO8G-fqA",
+   "date": "2026-05-20",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2026-05-19",
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T09:42:10.594Z",
+   "unit": "金融数学与统计学院"
+  },
+  {
+   "id": "ba8e43b7282da84c",
+   "sourceId": "math-tzgg",
+   "sourceName": "金融数学与统计学院·通知公告",
+   "school": "4144011540",
+   "title": "2026-05-142026年春季学期金融数学与统计学院党委发展党员第三次公示（确定发展对象的公示）",
+   "url": "https://mp.weixin.qq.com/s/wI5FkwBYt3D5SVBWknCdeQ",
+   "date": "2026-05-14",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T09:42:10.594Z",
+   "unit": "金融数学与统计学院"
+  },
+  {
+   "id": "8c9e6d4e74118932",
+   "sourceId": "cjcm-tzgg",
+   "sourceName": "财经与新媒体学院·通知公告",
+   "school": "4144011540",
+   "title": "广东金融学院大学生竞赛管理和奖励办法核心要点",
+   "url": "https://mp.weixin.qq.com/s/omzwFHiHmQp2MJ1SGTyAWw",
+   "date": "2026-05-12",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T09:42:10.594Z",
+   "unit": "财经与新媒体学院"
+  },
+  {
+   "id": "b9157e658411e392",
+   "sourceId": "cjcm-tzgg",
+   "sourceName": "财经与新媒体学院·通知公告",
+   "school": "4144011540",
+   "title": "“优秀学生骨干”拟推荐名单公示",
+   "url": "https://mp.weixin.qq.com/s/a6Al3oLpZfqaJS-CiexHvA",
+   "date": "2026-05-07",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T09:42:10.594Z",
+   "unit": "财经与新媒体学院"
+  },
+  {
+   "id": "ef3818d604e3125a",
+   "sourceId": "chem-tzgg",
+   "sourceName": "外国语言与文化学院·通知公告",
+   "school": "4144011540",
+   "title": "外国语言与文化学院2025级转专业拟录取名单公示",
+   "url": "https://wyx.gduf.edu.cn/info/1068/3403.htm",
+   "date": "2026-04-22",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T09:42:10.594Z",
+   "unit": "外国语言与文化学院"
+  },
+  {
+   "id": "986bd719e39cae03",
+   "sourceId": "cs-tzgg",
+   "sourceName": "计算机学院·通知公告",
+   "school": "4144011540",
+   "title": "计算机学院2025级转专业拟录取名单公示",
+   "url": "https://xxgc.gduf.edu.cn/info/1117/3790.htm",
+   "date": "2026-04-21",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T09:42:10.594Z",
+   "unit": "计算机学院"
+  },
+  {
+   "id": "07814d3f236f2fbd",
+   "sourceId": "math-tzgg",
+   "sourceName": "金融数学与统计学院·通知公告",
+   "school": "4144011540",
+   "title": "金融数学与统计学院2026年转专业拟同意转入学生名单公示",
+   "url": "https://jrsx.gduf.edu.cn/info/1045/3537.htm",
+   "date": "2026-04-21",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T09:42:10.594Z",
+   "unit": "金融数学与统计学院"
+  },
+  {
+   "id": "f2a0b905c9f25c11",
+   "sourceId": "cjcm-tzgg",
+   "sourceName": "财经与新媒体学院·通知公告",
+   "school": "4144011540",
+   "title": "数字媒体艺术专业2026本科毕业设计答辩暨作品展",
+   "url": "https://cjcm.gduf.edu.cn/info/1062/2694.htm",
+   "date": "2026-04-21",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T09:42:10.594Z",
+   "unit": "财经与新媒体学院"
+  },
+  {
+   "id": "a43b1d3f7b773e60",
+   "sourceId": "cjcm-tzgg",
+   "sourceName": "财经与新媒体学院·通知公告",
+   "school": "4144011540",
+   "title": "知识竞赛 | 健康出题，趣味竞答",
+   "url": "https://mp.weixin.qq.com/s/Uvh47Xwf_9koSAbAMYhbvw",
+   "date": "2026-03-31",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T09:42:10.594Z",
+   "unit": "财经与新媒体学院"
+  },
+  {
+   "id": "8da8b658982fb445",
+   "sourceId": "chem-tzgg",
+   "sourceName": "外国语言与文化学院·通知公告",
+   "school": "4144011540",
+   "title": "关于2025年度翻译硕士研究生师生互选结果的公示",
+   "url": "https://wyx.gduf.edu.cn/info/1068/3199.htm",
+   "date": "2025-09-23",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T09:42:10.594Z",
+   "unit": "外国语言与文化学院"
+  },
+  {
+   "id": "1fcd3418210089f4",
+   "sourceId": "chem-tzgg",
+   "sourceName": "外国语言与文化学院·通知公告",
+   "school": "4144011540",
+   "title": "外国语言与文化学院申报2025年研究生教育教学成果奖培育项目的公示",
+   "url": "https://wyx.gduf.edu.cn/info/1068/3110.htm",
+   "date": "2025-06-25",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T09:42:10.594Z",
+   "unit": "外国语言与文化学院"
+  },
+  {
+   "id": "5c07c62a1108b393",
+   "sourceId": "cs-tzgg",
+   "sourceName": "计算机学院·通知公告",
+   "school": "4144011540",
+   "title": "互联网金融与信息工程学院2024级学生转专业拟同意转入名单公示",
+   "url": "https://xxgc.gduf.edu.cn/info/1117/3637.htm",
+   "date": "2025-04-27",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T09:42:10.594Z",
+   "unit": "计算机学院"
+  },
+  {
+   "id": "a1b1d722cb5b537f",
+   "sourceId": "cs-tzgg",
+   "sourceName": "计算机学院·通知公告",
+   "school": "4144011540",
+   "title": "互联网学院2024级全日制本科生转专业名单及考试时间公示",
+   "url": "https://xxgc.gduf.edu.cn/info/1117/3636.htm",
+   "date": "2025-04-23",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T09:42:10.594Z",
+   "unit": "计算机学院"
+  },
+  {
+   "id": "77ee8fafd693ea3b",
+   "sourceId": "cs-tzgg",
+   "sourceName": "计算机学院·通知公告",
+   "school": "4144011540",
+   "title": "互联网金融与信息工程学院同意转出学生名单",
+   "url": "https://xxgc.gduf.edu.cn/info/1117/3619.htm",
+   "date": "2025-04-18",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T09:42:10.594Z",
+   "unit": "计算机学院"
+  },
+  {
+   "id": "2b66f3d7f3d73759",
+   "sourceId": "law-tzgg",
+   "sourceName": "法学院·通知公告",
+   "school": "4144011540",
+   "title": "法学院2024年度校级质量工程建设项目推荐公示2024-10-15",
+   "url": "https://flx.gduf.edu.cn/info/1140/2603.htm",
+   "date": "2024-10-15",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T09:42:10.594Z",
+   "unit": "法学院"
+  },
+  {
+   "id": "c8d0e585567f6783",
+   "sourceId": "cs-tzgg",
+   "sourceName": "计算机学院·通知公告",
+   "school": "4144011540",
+   "title": "互联网金融与信息工程学院2023级学生转专业拟录取名单公示",
+   "url": "https://xxgc.gduf.edu.cn/info/1117/3327.htm",
+   "date": "2024-04-25",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T09:42:10.594Z",
+   "unit": "计算机学院"
+  },
+  {
+   "id": "3e155a59a915610d",
+   "sourceId": "cs-tzgg",
+   "sourceName": "计算机学院·通知公告",
+   "school": "4144011540",
+   "title": "互联网学院2023级全日制本科生转专业名单及考试时间公示",
+   "url": "https://xxgc.gduf.edu.cn/info/1117/3325.htm",
+   "date": "2024-04-17",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T09:42:10.594Z",
+   "unit": "计算机学院"
+  },
+  {
+   "id": "1fea2bf6c48a6ee7",
+   "sourceId": "cs-tzgg",
+   "sourceName": "计算机学院·通知公告",
+   "school": "4144011540",
+   "title": "学代会｜互联网学院学生组织新任干部名单，请查收！",
+   "url": "https://xxgc.gduf.edu.cn/info/1117/3247.htm",
+   "date": "2023-11-05",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T09:42:10.594Z",
+   "unit": "计算机学院"
+  },
+  {
+   "id": "595d54740b2f4d8f",
+   "sourceId": "cs-tzgg",
+   "sourceName": "计算机学院·通知公告",
+   "school": "4144011540",
+   "title": "互联网金融与信息工程学院2023届境内外考研升学名单",
+   "url": "https://xxgc.gduf.edu.cn/info/1117/3176.htm",
+   "date": "2023-06-19",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T09:42:10.594Z",
+   "unit": "计算机学院"
+  },
+  {
+   "id": "336f60cd50d766df",
+   "sourceId": "cs-tzgg",
+   "sourceName": "计算机学院·通知公告",
+   "school": "4144011540",
+   "title": "互联网学院转专业申请拟录取名单公示",
+   "url": "https://xxgc.gduf.edu.cn/info/1117/3118.htm",
+   "date": "2023-05-23",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T09:42:10.594Z",
+   "unit": "计算机学院"
+  },
+  {
+   "id": "9645ca8003b8daec",
+   "sourceId": "cs-tzgg",
+   "sourceName": "计算机学院·通知公告",
+   "school": "4144011540",
+   "title": "2023-05-112022级全日制本科生转专业考试方案",
+   "url": "https://xxgc.gduf.edu.cn/info/1117/3110.htm",
+   "date": "2023-05-11",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T09:42:10.594Z",
+   "unit": "计算机学院"
+  },
+  {
+   "id": "38dd721ad21e8b6b",
+   "sourceId": "cs-tzgg",
+   "sourceName": "计算机学院·通知公告",
+   "school": "4144011540",
+   "title": "广东金融学院关于做好2019年度职称评审预报名工作的通知",
+   "url": "https://xxgc.gduf.edu.cn/info/1117/2278.htm",
+   "date": "2019-09-01",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2019-09-17",
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T09:42:10.594Z",
+   "unit": "计算机学院"
+  }
+ ]
 }

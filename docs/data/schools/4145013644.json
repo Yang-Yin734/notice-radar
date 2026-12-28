@@ -3,15 +3,23 @@
  "name": "桂林信息科技学院",
  "province": "广西壮族自治区",
  "city": "桂林市",
- "generatedAt": "2026-12-28T01:46:32.723Z",
- "total": 0,
- "bySource": [],
+ "generatedAt": "2026-12-28T09:52:36.922Z",
+ "total": 2,
+ "bySource": [
+  {
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "count": 2
+  }
+ ],
  "units": [
   {
    "id": "教务",
    "name": "教务",
-   "sources": [],
-   "count": 0
+   "sources": [
+    "教务·通知公告"
+   ],
+   "count": 2
   }
  ],
  "sourceCatalog": [
@@ -25,12 +33,43 @@
  "sourceChecks": {
   "jwc-tzgg": {
    "name": "教务·通知公告",
-   "checkedAt": "2026-12-27T09:26:07.401Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-28T09:45:50.468Z",
+   "lastSuccessAt": "2026-12-28T09:45:50.468Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 7
   }
  },
- "items": []
+ "items": [
+  {
+   "id": "bc25c4c1fc2ad186",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4145013644",
+   "title": "关于遴选2026/2027年度匈牙利互换奖学金 (学位生) 项目留学候选人的通知",
+   "url": "https://www.guit.edu.cn/info/1311/32616.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T09:45:50.492Z",
+   "unit": "教务"
+  },
+  {
+   "id": "8fd404973c82fdb3",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4145013644",
+   "title": "关于申请攻读马来西亚公立大学硕士学位的通知",
+   "url": "https://www.guit.edu.cn/info/1311/27977.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T09:45:50.492Z",
+   "unit": "教务"
+  }
+ ]
 }
