@@ -3,9 +3,14 @@
  "name": "上海师范大学",
  "province": "上海市",
  "city": "",
- "generatedAt": "2026-12-27T21:33:45.054Z",
- "total": 58,
+ "generatedAt": "2026-12-28T01:46:32.723Z",
+ "total": 70,
  "bySource": [
+  {
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "count": 12
+  },
   {
    "sourceId": "education-tzgg",
    "sourceName": "学前教育学院·通知公告",
@@ -55,6 +60,14 @@
    "count": 12
   },
   {
+   "id": "教务",
+   "name": "教务",
+   "sources": [
+    "教务·通知公告"
+   ],
+   "count": 12
+  },
+  {
    "id": "学前教育学院",
    "name": "学前教育学院",
    "sources": [
@@ -85,12 +98,6 @@
     "外国语学院·通知公告"
    ],
    "count": 6
-  },
-  {
-   "id": "教务",
-   "name": "教务",
-   "sources": [],
-   "count": 0
   }
  ],
  "sourceCatalog": [
@@ -140,31 +147,31 @@
  "sourceChecks": {
   "jwc-tzgg": {
    "name": "教务·通知公告",
-   "checkedAt": "2026-12-27T02:35:49.599Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-28T01:45:39.679Z",
+   "lastSuccessAt": "2026-12-28T01:45:39.679Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 48
   },
   "education-tzgg": {
    "name": "学前教育学院·通知公告",
-   "checkedAt": "2026-12-27T02:35:48.737Z",
-   "lastSuccessAt": "2026-12-26T18:50:43.621Z",
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-28T01:45:36.810Z",
+   "lastSuccessAt": "2026-12-28T01:45:36.810Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 15
   },
   "arch-tzgg": {
    "name": "建筑工程学院·通知公告",
-   "checkedAt": "2026-12-27T02:35:48.737Z",
-   "lastSuccessAt": "2026-12-26T18:50:43.621Z",
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-28T01:45:36.810Z",
+   "lastSuccessAt": "2026-12-28T01:45:36.810Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 14
   },
   "info-tzgg": {
    "name": "信息与机电工程学院·通知公告",
-   "checkedAt": "2026-12-27T02:35:48.737Z",
+   "checkedAt": "2026-12-28T01:45:36.810Z",
    "lastSuccessAt": "2026-12-26T18:50:43.621Z",
    "outcome": "network",
    "status": null,
@@ -172,23 +179,23 @@
   },
   "life-tzgg": {
    "name": "生命科学学院·通知公告",
-   "checkedAt": "2026-12-27T02:35:48.737Z",
-   "lastSuccessAt": "2026-12-26T18:50:43.621Z",
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-28T01:45:36.810Z",
+   "lastSuccessAt": "2026-12-28T01:45:36.810Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 14
   },
   "sem-tzgg": {
    "name": "商学院·通知公告",
-   "checkedAt": "2026-12-27T02:35:48.737Z",
-   "lastSuccessAt": "2026-12-26T18:50:43.621Z",
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-28T01:45:36.810Z",
+   "lastSuccessAt": "2026-12-28T01:45:36.810Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 15
   },
   "foreign-tzgg": {
    "name": "外国语学院·通知公告",
-   "checkedAt": "2026-12-27T02:35:48.737Z",
+   "checkedAt": "2026-12-28T01:45:36.810Z",
    "lastSuccessAt": "2026-12-26T18:50:43.621Z",
    "outcome": "network",
    "status": null,
@@ -196,6 +203,52 @@
   }
  },
  "items": [
+  {
+   "id": "84ef05093a140e6d",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4131010270",
+   "title": "【学生】2026-2027学年第一学期期末考试（含补/缓考）安排",
+   "url": "https://jwc.shnu.edu.cn/2f/fa/c17118a864250/page.htm",
+   "date": "2026-12-24",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T01:45:39.704Z",
+   "unit": "教务"
+  },
+  {
+   "id": "35528a0a47d33c17",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4131010270",
+   "title": "【教师】2026-2027学年第一学期期末考试工作通知",
+   "url": "https://jwc.shnu.edu.cn/2f/f9/c17119a864249/page.htm",
+   "date": "2026-12-24",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T01:45:39.704Z",
+   "unit": "教务"
+  },
+  {
+   "id": "b936999a1886cf24",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4131010270",
+   "title": "2027年国家普通话水平测试（免费测）补报名通知",
+   "url": "https://jwc.shnu.edu.cn/2f/98/c17118a864152/page.htm",
+   "date": "2026-12-22",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2026-12-25",
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T01:45:39.704Z",
+   "unit": "教务"
+  },
   {
    "id": "2a2317255e33d2eb",
    "sourceId": "education-tzgg",
@@ -210,6 +263,66 @@
    "tier": "urgent",
    "firstSeenAt": "2026-12-26T18:50:43.636Z",
    "unit": "学前教育学院"
+  },
+  {
+   "id": "cf62cc6ab6637039",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4131010270",
+   "title": "2026-2027学年第二学期选课须知",
+   "url": "https://jwc.shnu.edu.cn/2d/88/c17118a863624/page.htm",
+   "date": "2026-12-11",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T01:45:39.704Z",
+   "unit": "教务"
+  },
+  {
+   "id": "c06cd2b5ea827d78",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4131010270",
+   "title": "2026-2027学年第二学期选课指导方案",
+   "url": "https://jwc.shnu.edu.cn/2d/87/c17118a863623/page.htm",
+   "date": "2026-12-11",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T01:45:39.704Z",
+   "unit": "教务"
+  },
+  {
+   "id": "bd7b1248c94f9334",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4131010270",
+   "title": "上海师范大学优秀创新成果认定为毕业论文的管理办法（试行）（2026年12月修订）",
+   "url": "https://jwc.shnu.edu.cn/2d/34/c17119a863540/page.htm",
+   "date": "2026-12-10",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T01:45:39.704Z",
+   "unit": "教务"
+  },
+  {
+   "id": "def7b5873c1da816",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4131010270",
+   "title": "上海师范大学本科毕业论文（设计）工作管理办法（2026年6月修订）",
+   "url": "https://jwc.shnu.edu.cn/2d/33/c17119a863539/page.htm",
+   "date": "2026-12-10",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T01:45:39.704Z",
+   "unit": "教务"
   },
   {
    "id": "718df65d2e6cab25",
@@ -257,6 +370,67 @@
    "unit": "外国语学院"
   },
   {
+   "id": "dc9a55bf09033cee",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4131010270",
+   "title": "【竞赛】第十七届全国大学生电子商务“创新、创意及创业”上海师范大学校内选拔赛报名通知",
+   "url": "https://jwc.shnu.edu.cn/25/bb/c17118a861627/page.htm",
+   "date": "2026-11-24",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2027-01-20",
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T01:45:39.704Z",
+   "unit": "教务"
+  },
+  {
+   "id": "4961494a003af990",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4131010270",
+   "title": "【毕设】关于2027届本科毕业生优秀创新成果认定为毕业论文的通知",
+   "url": "https://jwc.shnu.edu.cn/24/0c/c17118a861196/page.htm",
+   "date": "2026-11-17",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T01:45:39.704Z",
+   "unit": "教务"
+  },
+  {
+   "id": "6b3b9729cfffa956",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4131010270",
+   "title": "【竞赛】关于举办第13届“广联达杯”BIM毕业设计创新大赛校园赛的通知",
+   "url": "https://jwc.shnu.edu.cn/21/d0/c17118a860624/page.htm",
+   "date": "2026-11-09",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T01:45:39.704Z",
+   "unit": "教务"
+  },
+  {
+   "id": "02f6317dda2a1f65",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4131010270",
+   "title": "【双创】关于2023级、2024级和2025级本科生创新实践（实践）课程成绩认定的通知",
+   "url": "https://jwc.shnu.edu.cn/1d/eb/c17118a859627/page.htm",
+   "date": "2026-10-26",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T01:45:39.704Z",
+   "unit": "教务"
+  },
+  {
    "id": "19e0674377452d3f",
    "sourceId": "education-tzgg",
    "sourceName": "学前教育学院·通知公告",
@@ -271,6 +445,21 @@
    "tier": "urgent",
    "firstSeenAt": "2026-12-26T18:50:43.636Z",
    "unit": "学前教育学院"
+  },
+  {
+   "id": "916c123e42682068",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4131010270",
+   "title": "【毕设】关于做好2027届本科毕业生毕业论文（设计）工作的通知",
+   "url": "https://jwc.shnu.edu.cn/14/d3/c17118a857299/page.htm",
+   "date": "2026-10-08",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T01:45:39.704Z",
+   "unit": "教务"
   },
   {
    "id": "cb9a4d379ee926d4",

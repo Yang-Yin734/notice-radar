@@ -3,51 +3,101 @@
  "name": "沈阳工业大学",
  "province": "辽宁省",
  "city": "沈阳市",
- "generatedAt": "2026-12-27T21:33:45.054Z",
- "total": 0,
- "bySource": [],
+ "generatedAt": "2026-12-28T01:46:32.723Z",
+ "total": 26,
+ "bySource": [
+  {
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "count": 1
+  },
+  {
+   "sourceId": "sem-tzgg",
+   "sourceName": "管理学院·通知公告",
+   "count": 4
+  },
+  {
+   "sourceId": "chem-tzgg",
+   "sourceName": "环境与化学工程学院·通知公告",
+   "count": 2
+  },
+  {
+   "sourceId": "electrical-tzgg",
+   "sourceName": "电气工程学院·通知公告",
+   "count": 4
+  },
+  {
+   "sourceId": "materials-tzgg",
+   "sourceName": "材料科学与工程学院·通知公告",
+   "count": 7
+  },
+  {
+   "sourceId": "econ-tzgg",
+   "sourceName": "经济学院·通知公告",
+   "count": 3
+  },
+  {
+   "sourceId": "me-tzgg",
+   "sourceName": "机械工程学院·通知公告",
+   "count": 5
+  }
+ ],
  "units": [
   {
    "id": "材料科学与工程学院",
    "name": "材料科学与工程学院",
-   "sources": [],
-   "count": 0
-  },
-  {
-   "id": "电气工程学院",
-   "name": "电气工程学院",
-   "sources": [],
-   "count": 0
-  },
-  {
-   "id": "管理学院",
-   "name": "管理学院",
-   "sources": [],
-   "count": 0
-  },
-  {
-   "id": "环境与化学工程学院",
-   "name": "环境与化学工程学院",
-   "sources": [],
-   "count": 0
+   "sources": [
+    "材料科学与工程学院·通知公告"
+   ],
+   "count": 7
   },
   {
    "id": "机械工程学院",
    "name": "机械工程学院",
-   "sources": [],
-   "count": 0
+   "sources": [
+    "机械工程学院·通知公告"
+   ],
+   "count": 5
   },
   {
-   "id": "教务",
-   "name": "教务",
-   "sources": [],
-   "count": 0
+   "id": "电气工程学院",
+   "name": "电气工程学院",
+   "sources": [
+    "电气工程学院·通知公告"
+   ],
+   "count": 4
+  },
+  {
+   "id": "管理学院",
+   "name": "管理学院",
+   "sources": [
+    "管理学院·通知公告"
+   ],
+   "count": 4
   },
   {
    "id": "经济学院",
    "name": "经济学院",
-   "sources": [],
-   "count": 0
+   "sources": [
+    "经济学院·通知公告"
+   ],
+   "count": 3
+  },
+  {
+   "id": "环境与化学工程学院",
+   "name": "环境与化学工程学院",
+   "sources": [
+    "环境与化学工程学院·通知公告"
+   ],
+   "count": 2
+  },
+  {
+   "id": "教务",
+   "name": "教务",
+   "sources": [
+    "教务·通知公告"
+   ],
+   "count": 1
   }
  ],
  "sourceCatalog": [
@@ -97,60 +147,457 @@
  "sourceChecks": {
   "jwc-tzgg": {
    "name": "教务·通知公告",
-   "checkedAt": "2026-12-27T16:40:01.862Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-28T01:38:50.106Z",
+   "lastSuccessAt": "2026-12-28T01:38:50.106Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 10
   },
   "chem-tzgg": {
    "name": "环境与化学工程学院·通知公告",
-   "checkedAt": "2026-12-27T16:40:00.692Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-28T01:38:48.917Z",
+   "lastSuccessAt": "2026-12-28T01:38:48.917Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 23
   },
   "electrical-tzgg": {
    "name": "电气工程学院·通知公告",
-   "checkedAt": "2026-12-27T16:40:00.692Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-28T01:38:48.917Z",
+   "lastSuccessAt": "2026-12-28T01:38:48.917Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 43
   },
   "sem-tzgg": {
    "name": "管理学院·通知公告",
-   "checkedAt": "2026-12-27T16:40:00.692Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-28T01:38:48.917Z",
+   "lastSuccessAt": "2026-12-28T01:38:48.917Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 10
   },
   "materials-tzgg": {
    "name": "材料科学与工程学院·通知公告",
-   "checkedAt": "2026-12-27T16:40:00.692Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-28T01:38:48.917Z",
+   "lastSuccessAt": "2026-12-28T01:38:48.917Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 16
   },
   "econ-tzgg": {
    "name": "经济学院·通知公告",
-   "checkedAt": "2026-12-27T16:40:00.692Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-28T01:38:48.917Z",
+   "lastSuccessAt": "2026-12-28T01:38:48.917Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 12
   },
   "me-tzgg": {
    "name": "机械工程学院·通知公告",
-   "checkedAt": "2026-12-27T16:40:00.692Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-28T01:38:48.917Z",
+   "lastSuccessAt": "2026-12-28T01:38:48.917Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 10
   }
  },
- "items": []
+ "items": [
+  {
+   "id": "b5283fd637b154fd",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4121010142",
+   "title": "沈阳工业大学2027届辽宁省普通高等学校优秀毕业生及校优秀毕业生表扬对象公示",
+   "url": "https://www.sut.edu.cn/nwfw.htm",
+   "date": "2026-12-24",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T01:38:50.127Z",
+   "unit": "教务"
+  },
+  {
+   "id": "5f0bb4f37c0087aa",
+   "sourceId": "sem-tzgg",
+   "sourceName": "管理学院·通知公告",
+   "school": "4121010142",
+   "title": "【管理·科创先锋】第十七届“正大杯”全国大学生市场调查与分析大赛参赛报名通知",
+   "url": "https://glxy.sut.edu.cn/info/1701/11462.htm",
+   "date": "2026-10-12",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2026-11-15",
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T01:38:48.940Z",
+   "unit": "管理学院"
+  },
+  {
+   "id": "76c2765da3227309",
+   "sourceId": "sem-tzgg",
+   "sourceName": "管理学院·通知公告",
+   "school": "4121010142",
+   "title": "关于管理学院拟推荐免试攻读研究生名单的公示",
+   "url": "https://glxy.sut.edu.cn/info/1701/5912.htm",
+   "date": "2026-09-11",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T01:38:48.940Z",
+   "unit": "管理学院"
+  },
+  {
+   "id": "36c180c0b6e07e24",
+   "sourceId": "sem-tzgg",
+   "sourceName": "管理学院·通知公告",
+   "school": "4121010142",
+   "title": "管理学院学业优秀学生转专业实施细则",
+   "url": "https://glxy.sut.edu.cn/info/1701/5842.htm",
+   "date": "2026-09-09",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T01:38:48.940Z",
+   "unit": "管理学院"
+  },
+  {
+   "id": "a864666cf8ae868f",
+   "sourceId": "sem-tzgg",
+   "sourceName": "管理学院·通知公告",
+   "school": "4121010142",
+   "title": "管理学院2025级学业优秀学生转专业工作方案",
+   "url": "https://glxy.sut.edu.cn/info/1701/11142.htm",
+   "date": "2026-09-08",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T01:38:48.940Z",
+   "unit": "管理学院"
+  },
+  {
+   "id": "b4a2d7f4b4663c17",
+   "sourceId": "chem-tzgg",
+   "sourceName": "环境与化学工程学院·通知公告",
+   "school": "4121010142",
+   "title": "环化学院2025级本科生转专业实施方案",
+   "url": "https://hjyhxgc.sut.edu.cn/info/1026/5063.htm",
+   "date": "2026-09-07",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T01:38:48.940Z",
+   "unit": "环境与化学工程学院"
+  },
+  {
+   "id": "f566ff6679026098",
+   "sourceId": "chem-tzgg",
+   "sourceName": "环境与化学工程学院·通知公告",
+   "school": "4121010142",
+   "title": "关于“第十九届全国大学生节能减排社会实践与科技竞赛沈阳工业大学校内选拔赛”获奖名单的通知",
+   "url": "https://hjyhxgc.sut.edu.cn/info/1026/4923.htm",
+   "date": "2026-05-14",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T01:38:48.940Z",
+   "unit": "环境与化学工程学院"
+  },
+  {
+   "id": "4121010142:ff5ad5e6ff68bd27",
+   "sourceId": "electrical-tzgg",
+   "sourceName": "电气工程学院·通知公告",
+   "school": "4121010142",
+   "title": "公示公告",
+   "url": "https://dqxy.sut.edu.cn/index/gsgg.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T01:38:48.940Z",
+   "unit": "电气工程学院"
+  },
+  {
+   "id": "4f64fa30cc41a291",
+   "sourceId": "electrical-tzgg",
+   "sourceName": "电气工程学院·通知公告",
+   "school": "4121010142",
+   "title": "电气工程学院2025级学业优秀学生转专业实施细则",
+   "url": "https://dqxy.sut.edu.cn/info/1019/15731.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T01:38:48.940Z",
+   "unit": "电气工程学院"
+  },
+  {
+   "id": "5aace8ef74fce6ff",
+   "sourceId": "electrical-tzgg",
+   "sourceName": "电气工程学院·通知公告",
+   "school": "4121010142",
+   "title": "教育部工程研究中心2025年年度报告公示",
+   "url": "https://dqxy.sut.edu.cn/info/1019/15401.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T01:38:48.940Z",
+   "unit": "电气工程学院"
+  },
+  {
+   "id": "7cf466b0fea3ef1b",
+   "sourceId": "electrical-tzgg",
+   "sourceName": "电气工程学院·通知公告",
+   "school": "4121010142",
+   "title": "特种电机与高压电器教育部重点实验室2025年度开放课题拟资助结果公示",
+   "url": "https://dqxy.sut.edu.cn/info/1019/14381.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T01:38:48.940Z",
+   "unit": "电气工程学院"
+  },
+  {
+   "id": "430c4e65923b8a95",
+   "sourceId": "materials-tzgg",
+   "sourceName": "材料科学与工程学院·通知公告",
+   "school": "4121010142",
+   "title": "材料科学与工程学院关于2025级学业优秀学生转专业考核通知",
+   "url": "https://clxy.sut.edu.cn/content.jsp?urltype=news.NewsContentUrl&wbtreeid=1143&wbnewsid=7776",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T01:38:48.940Z",
+   "unit": "材料科学与工程学院"
+  },
+  {
+   "id": "bd901da78511a0b4",
+   "sourceId": "materials-tzgg",
+   "sourceName": "材料科学与工程学院·通知公告",
+   "school": "4121010142",
+   "title": "材料科学与工程学院2025级学生转专业工作实施方案",
+   "url": "https://clxy.sut.edu.cn/content.jsp?urltype=news.NewsContentUrl&wbtreeid=1143&wbnewsid=7756",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2027-09-10",
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T01:38:48.940Z",
+   "unit": "材料科学与工程学院"
+  },
+  {
+   "id": "b668cb292868352b",
+   "sourceId": "materials-tzgg",
+   "sourceName": "材料科学与工程学院·通知公告",
+   "school": "4121010142",
+   "title": "材料科学与工程学院关于2024级学业优秀学生转专业考核通知",
+   "url": "https://clxy.sut.edu.cn/content.jsp?urltype=news.NewsContentUrl&wbtreeid=1143&wbnewsid=7226",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2027-09-16",
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T01:38:48.940Z",
+   "unit": "材料科学与工程学院"
+  },
+  {
+   "id": "00ae9b943d8ae1a6",
+   "sourceId": "materials-tzgg",
+   "sourceName": "材料科学与工程学院·通知公告",
+   "school": "4121010142",
+   "title": "关于材料科学与工程学院2020级和2021级专业学位硕士研究生调整专业领域的名单公示",
+   "url": "https://clxy.sut.edu.cn/content.jsp?urltype=news.NewsContentUrl&wbtreeid=1143&wbnewsid=2973",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2027-07-03",
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T01:38:48.940Z",
+   "unit": "材料科学与工程学院"
+  },
+  {
+   "id": "9adf7ebbb136f5a2",
+   "sourceId": "materials-tzgg",
+   "sourceName": "材料科学与工程学院·通知公告",
+   "school": "4121010142",
+   "title": "关于毕业设计有以下几项通知",
+   "url": "https://clxy.sut.edu.cn/content.jsp?urltype=news.NewsContentUrl&wbtreeid=1143&wbnewsid=2594",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T01:38:48.940Z",
+   "unit": "材料科学与工程学院"
+  },
+  {
+   "id": "f758a982b751cbf2",
+   "sourceId": "materials-tzgg",
+   "sourceName": "材料科学与工程学院·通知公告",
+   "school": "4121010142",
+   "title": "关于学校2021届本科毕业设计安排的相关事宜安排",
+   "url": "https://clxy.sut.edu.cn/content.jsp?urltype=news.NewsContentUrl&wbtreeid=1143&wbnewsid=2593",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T01:38:48.940Z",
+   "unit": "材料科学与工程学院"
+  },
+  {
+   "id": "e2454a3249e2f75c",
+   "sourceId": "materials-tzgg",
+   "sourceName": "材料科学与工程学院·通知公告",
+   "school": "4121010142",
+   "title": "2020届本科毕业设计答辩材料",
+   "url": "https://clxy.sut.edu.cn/content.jsp?urltype=news.NewsContentUrl&wbtreeid=1143&wbnewsid=2326",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T01:38:48.940Z",
+   "unit": "材料科学与工程学院"
+  },
+  {
+   "id": "e3252d126c8a35c2",
+   "sourceId": "econ-tzgg",
+   "sourceName": "经济学院·通知公告",
+   "school": "4121010142",
+   "title": "沈阳工业大学经济学院本科生转专业实施细则",
+   "url": "https://jjxy.sut.edu.cn/info/1092/4639.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T01:38:48.940Z",
+   "unit": "经济学院"
+  },
+  {
+   "id": "d90d1debef7865bc",
+   "sourceId": "econ-tzgg",
+   "sourceName": "经济学院·通知公告",
+   "school": "4121010142",
+   "title": "经济学院优秀学生转专业面试通知",
+   "url": "https://jjxy.sut.edu.cn/info/1092/3409.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T01:38:48.940Z",
+   "unit": "经济学院"
+  },
+  {
+   "id": "e8314f6a34569c5e",
+   "sourceId": "econ-tzgg",
+   "sourceName": "经济学院·通知公告",
+   "school": "4121010142",
+   "title": "经济学院2022级研究生导师名单",
+   "url": "https://jjxy.sut.edu.cn/info/1092/2700.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T01:38:48.940Z",
+   "unit": "经济学院"
+  },
+  {
+   "id": "837bfab15e55c7c8",
+   "sourceId": "me-tzgg",
+   "sourceName": "机械工程学院·通知公告",
+   "school": "4121010142",
+   "title": "机械工程学院2025级学业优秀学生转专业实施细则",
+   "url": "https://mtc.sut.edu.cn/info/1010/24961.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T01:38:48.940Z",
+   "unit": "机械工程学院"
+  },
+  {
+   "id": "73d99084e86a3bc6",
+   "sourceId": "me-tzgg",
+   "sourceName": "机械工程学院·通知公告",
+   "school": "4121010142",
+   "title": "关于2026 年中国大学生机械工程创新创意大赛 —— 工业协作机器人及数字孪生技术创新应用赛-校级选拔赛报名通知",
+   "url": "https://mtc.sut.edu.cn/info/1010/24461.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2026-04-28",
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T01:38:48.940Z",
+   "unit": "机械工程学院"
+  },
+  {
+   "id": "9ace5a4b2d1e70a2",
+   "sourceId": "me-tzgg",
+   "sourceName": "机械工程学院·通知公告",
+   "school": "4121010142",
+   "title": "关于开展2025年本专科生国家（政府）奖学金评审工作的通知",
+   "url": "https://mtc.sut.edu.cn/info/1010/23221.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2027-09-26",
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T01:38:48.940Z",
+   "unit": "机械工程学院"
+  },
+  {
+   "id": "2fb06fbd650e9a86",
+   "sourceId": "me-tzgg",
+   "sourceName": "机械工程学院·通知公告",
+   "school": "4121010142",
+   "title": "机械工程学院本科生转专业实施细则",
+   "url": "https://mtc.sut.edu.cn/info/1010/23201.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T01:38:48.940Z",
+   "unit": "机械工程学院"
+  },
+  {
+   "id": "6ccaf5c03d147e4f",
+   "sourceId": "me-tzgg",
+   "sourceName": "机械工程学院·通知公告",
+   "school": "4121010142",
+   "title": "关于2025年度辽宁省教育厅高校基本科研项目拟推荐申报结果的公示（第一批）",
+   "url": "https://mtc.sut.edu.cn/info/1010/21521.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T01:38:48.940Z",
+   "unit": "机械工程学院"
+  }
+ ]
 }

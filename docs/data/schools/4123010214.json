@@ -3,43 +3,79 @@
  "name": "哈尔滨理工大学",
  "province": "黑龙江省",
  "city": "哈尔滨市",
- "generatedAt": "2026-12-27T21:33:45.054Z",
- "total": 0,
- "bySource": [],
- "units": [
+ "generatedAt": "2026-12-28T01:46:32.723Z",
+ "total": 25,
+ "bySource": [
   {
-   "id": "材料科学与化学工程学院",
-   "name": "材料科学与化学工程学院",
-   "sources": [],
-   "count": 0
+   "sourceId": "econ-tzgg",
+   "sourceName": "经济与管理学院·通知公告",
+   "count": 5
   },
+  {
+   "sourceId": "chem-tzgg",
+   "sourceName": "材料科学与化学工程学院·通知公告",
+   "count": 6
+  },
+  {
+   "sourceId": "rc-tzgg",
+   "sourceName": "荣成学院·通知公告",
+   "count": 2
+  },
+  {
+   "sourceId": "jwc-tzgg",
+   "sourceName": "校级·通知公告",
+   "count": 5
+  },
+  {
+   "sourceId": "ee-tzgg",
+   "sourceName": "电气与电子工程学院·通知公告",
+   "count": 7
+  }
+ ],
+ "units": [
   {
    "id": "电气与电子工程学院",
    "name": "电气与电子工程学院",
-   "sources": [],
-   "count": 0
+   "sources": [
+    "电气与电子工程学院·通知公告"
+   ],
+   "count": 7
   },
   {
-   "id": "建筑工程学院",
-   "name": "建筑工程学院",
-   "sources": [],
-   "count": 0
+   "id": "材料科学与化学工程学院",
+   "name": "材料科学与化学工程学院",
+   "sources": [
+    "材料科学与化学工程学院·通知公告"
+   ],
+   "count": 6
   },
   {
    "id": "经济与管理学院",
    "name": "经济与管理学院",
-   "sources": [],
-   "count": 0
-  },
-  {
-   "id": "荣成学院",
-   "name": "荣成学院",
-   "sources": [],
-   "count": 0
+   "sources": [
+    "经济与管理学院·通知公告"
+   ],
+   "count": 5
   },
   {
    "id": "校级",
    "name": "校级",
+   "sources": [
+    "校级·通知公告"
+   ],
+   "count": 5
+  },
+  {
+   "id": "荣成学院",
+   "name": "荣成学院",
+   "sources": [
+    "荣成学院·通知公告"
+   ],
+   "count": 2
+  },
+  {
+   "id": "建筑工程学院",
+   "name": "建筑工程学院",
    "sources": [],
    "count": 0
   }
@@ -85,52 +121,430 @@
  "sourceChecks": {
   "ee-tzgg": {
    "name": "电气与电子工程学院·通知公告",
-   "checkedAt": "2026-12-27T02:32:23.584Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-28T01:42:58.688Z",
+   "lastSuccessAt": "2026-12-28T01:42:58.688Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 14
   },
   "econ-tzgg": {
    "name": "经济与管理学院·通知公告",
-   "checkedAt": "2026-12-27T02:32:23.584Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-28T01:42:58.688Z",
+   "lastSuccessAt": "2026-12-28T01:42:58.688Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 12
   },
   "rc-tzgg": {
    "name": "荣成学院·通知公告",
-   "checkedAt": "2026-12-27T02:32:23.584Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-28T01:42:58.688Z",
+   "lastSuccessAt": "2026-12-28T01:42:58.688Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 10
   },
   "chem-tzgg": {
    "name": "材料科学与化学工程学院·通知公告",
-   "checkedAt": "2026-12-27T02:32:23.584Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-28T01:42:58.688Z",
+   "lastSuccessAt": "2026-12-28T01:42:58.688Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 14
   },
   "arch-tzgg": {
    "name": "建筑工程学院·通知公告",
-   "checkedAt": "2026-12-27T02:32:23.584Z",
+   "checkedAt": "2026-12-28T01:42:58.688Z",
    "lastSuccessAt": null,
-   "outcome": "network",
+   "outcome": "error",
    "status": null,
    "items": 0
   },
   "jwc-tzgg": {
    "name": "校级·通知公告",
-   "checkedAt": "2026-12-27T02:32:25.053Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-28T01:42:59.904Z",
+   "lastSuccessAt": "2026-12-28T01:42:59.904Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 20
   }
  },
- "items": []
+ "items": [
+  {
+   "id": "d892ee3f77dd09ef",
+   "sourceId": "econ-tzgg",
+   "sourceName": "经济与管理学院·通知公告",
+   "school": "4123010214",
+   "title": "关于推荐我院学生许诗妍赴韩国国立全南大学交换学习的公示",
+   "url": "https://sem.hrbust.edu.cn/info/1056/3208.htm",
+   "date": "2026-12-11",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T01:42:58.714Z",
+   "unit": "经济与管理学院"
+  },
+  {
+   "id": "e37194857b28e045",
+   "sourceId": "econ-tzgg",
+   "sourceName": "经济与管理学院·通知公告",
+   "school": "4123010214",
+   "title": "经济与管理学院2027年研究生导师招生资格审核初审通过名单公示",
+   "url": "https://sem.hrbust.edu.cn/info/1056/3189.htm",
+   "date": "2026-11-17",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T01:42:58.714Z",
+   "unit": "经济与管理学院"
+  },
+  {
+   "id": "fca504e0a2f23a82",
+   "sourceId": "chem-tzgg",
+   "sourceName": "材料科学与化学工程学院·通知公告",
+   "school": "4123010214",
+   "title": "材料科学与化学工程学院2027年博士生导师招生资格审核初审通过名单公示",
+   "url": "https://clxy.hrbust.edu.cn/2026/1116/c1555a109710/page.htm",
+   "date": "2026-11-16",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T01:42:58.714Z",
+   "unit": "材料科学与化学工程学院"
+  },
+  {
+   "id": "062bce9e7e7b6c86",
+   "sourceId": "chem-tzgg",
+   "sourceName": "材料科学与化学工程学院·通知公告",
+   "school": "4123010214",
+   "title": "材料科学与化学工程学院2027年硕士生导师招生资格审核初审通过名单公示",
+   "url": "https://clxy.hrbust.edu.cn/2026/1116/c1555a109709/page.htm",
+   "date": "2026-11-16",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T01:42:58.714Z",
+   "unit": "材料科学与化学工程学院"
+  },
+  {
+   "id": "678c9c415c144a7f",
+   "sourceId": "econ-tzgg",
+   "sourceName": "经济与管理学院·通知公告",
+   "school": "4123010214",
+   "title": "经济与管理学院研究性学习与学科竞赛学分绩点认定规则公示",
+   "url": "https://sem.hrbust.edu.cn/info/1056/3129.htm",
+   "date": "2026-10-30",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T01:42:58.714Z",
+   "unit": "经济与管理学院"
+  },
+  {
+   "id": "2c73edcc23e8b5b6",
+   "sourceId": "chem-tzgg",
+   "sourceName": "材料科学与化学工程学院·通知公告",
+   "school": "4123010214",
+   "title": "材化学院推荐免试研究生学分绩点及推免资格认定细则",
+   "url": "https://clxy.hrbust.edu.cn/2026/1027/c1555a109349/page.htm",
+   "date": "2026-10-27",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T01:42:58.714Z",
+   "unit": "材料科学与化学工程学院"
+  },
+  {
+   "id": "d58408a2e1921ab8",
+   "sourceId": "rc-tzgg",
+   "sourceName": "荣成学院·通知公告",
+   "school": "4123010214",
+   "title": "【出国留学】2027年春季学期哈尔滨理工大学荣成学院赴韩国留学名单公示",
+   "url": "https://rc.hrbust.edu.cn/info/1071/15207.htm",
+   "date": "2026-10-14",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T01:42:58.714Z",
+   "unit": "荣成学院"
+  },
+  {
+   "id": "69c99b382036d9bb",
+   "sourceId": "econ-tzgg",
+   "sourceName": "经济与管理学院·通知公告",
+   "school": "4123010214",
+   "title": "哈尔滨理工大学经济与管理学院2027年接收推免研究生复试面试考核考生名单",
+   "url": "https://sem.hrbust.edu.cn/info/1056/3124.htm",
+   "date": "2026-09-30",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T01:42:58.714Z",
+   "unit": "经济与管理学院"
+  },
+  {
+   "id": "275934d7ca761950",
+   "sourceId": "econ-tzgg",
+   "sourceName": "经济与管理学院·通知公告",
+   "school": "4123010214",
+   "title": "哈尔滨理工大学经济与管理学院2027年接收推免研究生复试面试考核考生名单",
+   "url": "https://sem.hrbust.edu.cn/info/1056/3119.htm",
+   "date": "2026-09-22",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T01:42:58.714Z",
+   "unit": "经济与管理学院"
+  },
+  {
+   "id": "469581df6f57b3fc",
+   "sourceId": "rc-tzgg",
+   "sourceName": "荣成学院·通知公告",
+   "school": "4123010214",
+   "title": "【项目动态】新西兰坎特伯雷大学“AI时代全球胜任力”短期访学项目报名通知",
+   "url": "https://rc.hrbust.edu.cn/info/1071/15075.htm",
+   "date": "2026-09-18",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2026-10-15",
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T01:42:58.714Z",
+   "unit": "荣成学院"
+  },
+  {
+   "id": "dcca9c969cc15c69",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "校级·通知公告",
+   "school": "4123010214",
+   "title": "关于拟推荐第十五届“挑战杯”中国大学生创业计划竞赛东北振兴产业升级专项赛参赛作品的公示",
+   "url": "https://www.hrbust.edu.cn/info/1403/30082.htm",
+   "date": "2026-08-17",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T01:42:59.925Z",
+   "unit": "校级"
+  },
+  {
+   "id": "628cc9bb3fbebf5f",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "校级·通知公告",
+   "school": "4123010214",
+   "title": "关于第十五届“挑战杯”中国大学生创业计划竞赛入围国赛项目名单的公示",
+   "url": "https://www.hrbust.edu.cn/info/1403/29769.htm",
+   "date": "2026-06-22",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T01:42:59.925Z",
+   "unit": "校级"
+  },
+  {
+   "id": "e8ca0991e6d3ebec",
+   "sourceId": "chem-tzgg",
+   "sourceName": "材料科学与化学工程学院·通知公告",
+   "school": "4123010214",
+   "title": "哈尔滨理工大学材料科学与化学工程学院2026年博士研究生复试成绩公示（第三批次）",
+   "url": "https://clxy.hrbust.edu.cn/2026/0609/c1555a105061/page.htm",
+   "date": "2026-06-09",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2026-06-13",
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T01:42:58.714Z",
+   "unit": "材料科学与化学工程学院"
+  },
+  {
+   "id": "ef94629a3a3e1fa4",
+   "sourceId": "chem-tzgg",
+   "sourceName": "材料科学与化学工程学院·通知公告",
+   "school": "4123010214",
+   "title": "材化学院2026春转专业拟录取名单公示",
+   "url": "https://clxy.hrbust.edu.cn/2026/0527/c1555a104938/page.htm",
+   "date": "2026-05-27",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T01:42:58.714Z",
+   "unit": "材料科学与化学工程学院"
+  },
+  {
+   "id": "fff2027c9ddcaa17",
+   "sourceId": "chem-tzgg",
+   "sourceName": "材料科学与化学工程学院·通知公告",
+   "school": "4123010214",
+   "title": "材化学院金属材料与工程专业2026春转专业二志愿考核名单及安排公示",
+   "url": "https://clxy.hrbust.edu.cn/2026/0520/c1555a104841/page.htm",
+   "date": "2026-05-20",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T01:42:58.714Z",
+   "unit": "材料科学与化学工程学院"
+  },
+  {
+   "id": "afe398a1b2761a1a",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "校级·通知公告",
+   "school": "4123010214",
+   "title": "关于拟推荐第十五届“挑战杯”黑龙江省大学生创业计划竞赛参赛项目的公示",
+   "url": "https://www.hrbust.edu.cn/info/1403/29271.htm",
+   "date": "2026-04-23",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T01:42:59.925Z",
+   "unit": "校级"
+  },
+  {
+   "id": "b55de5b2c1bf08bd",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "校级·通知公告",
+   "school": "4123010214",
+   "title": "关于拟推荐第十九届“挑战杯”竞赛“人工智能+”应用赛参赛作品的公示",
+   "url": "https://www.hrbust.edu.cn/info/1403/27570.htm",
+   "date": "2025-07-11",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T01:42:59.925Z",
+   "unit": "校级"
+  },
+  {
+   "id": "3c81be3be08ff0c0",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "校级·通知公告",
+   "school": "4123010214",
+   "title": "关于第十九届“挑战杯”全国大学生课外学术科技作品竞赛入围国赛项目名单的公示",
+   "url": "https://www.hrbust.edu.cn/info/1403/27563.htm",
+   "date": "2025-06-19",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T01:42:59.925Z",
+   "unit": "校级"
+  },
+  {
+   "id": "9908fe0c2685f814",
+   "sourceId": "ee-tzgg",
+   "sourceName": "电气与电子工程学院·通知公告",
+   "school": "4123010214",
+   "title": "电气学院2025年接收推免研究生（含直博生）复试办法",
+   "url": "https://ee.hrbust.edu.cn/2024/0929/c1065a94953/page.htm",
+   "date": "2024-09-29",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T01:42:58.714Z",
+   "unit": "电气与电子工程学院"
+  },
+  {
+   "id": "9bd0915e91b8e915",
+   "sourceId": "ee-tzgg",
+   "sourceName": "电气与电子工程学院·通知公告",
+   "school": "4123010214",
+   "title": "电气与电子工程学院2024年博士研究生考核成绩公示",
+   "url": "https://ee.hrbust.edu.cn/2024/0330/c1065a92350/page.htm",
+   "date": "2024-03-30",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T01:42:58.714Z",
+   "unit": "电气与电子工程学院"
+  },
+  {
+   "id": "4e0f57b7c762893b",
+   "sourceId": "ee-tzgg",
+   "sourceName": "电气与电子工程学院·通知公告",
+   "school": "4123010214",
+   "title": "关于电气与电子工程学院2024届研究生学位论文格式审查的通知",
+   "url": "https://ee.hrbust.edu.cn/2023/1219/c1065a91177/page.htm",
+   "date": "2023-12-08",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T01:42:58.714Z",
+   "unit": "电气与电子工程学院"
+  },
+  {
+   "id": "cb8291d9888cd42c",
+   "sourceId": "ee-tzgg",
+   "sourceName": "电气与电子工程学院·通知公告",
+   "school": "4123010214",
+   "title": "电气学院2024届研究生学位授予第一批工作的通知",
+   "url": "https://ee.hrbust.edu.cn/2023/1214/c1065a91279/page.htm",
+   "date": "2023-12-05",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T01:42:58.714Z",
+   "unit": "电气与电子工程学院"
+  },
+  {
+   "id": "d38d6b91768e9ed8",
+   "sourceId": "ee-tzgg",
+   "sourceName": "电气与电子工程学院·通知公告",
+   "school": "4123010214",
+   "title": "电气学院2024年研究生导师招生资格审核初审通过名单公示",
+   "url": "https://ee.hrbust.edu.cn/2023/1107/c1065a90474/page.htm",
+   "date": "2023-11-06",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T01:42:58.714Z",
+   "unit": "电气与电子工程学院"
+  },
+  {
+   "id": "75a9b9719338a24a",
+   "sourceId": "ee-tzgg",
+   "sourceName": "电气与电子工程学院·通知公告",
+   "school": "4123010214",
+   "title": "2023年电气学院遴选导师公示",
+   "url": "https://ee.hrbust.edu.cn/2023/0602/c1065a87688/page.htm",
+   "date": "2023-06-01",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T01:42:58.714Z",
+   "unit": "电气与电子工程学院"
+  },
+  {
+   "id": "02d6a36a535cc88b",
+   "sourceId": "ee-tzgg",
+   "sourceName": "电气与电子工程学院·通知公告",
+   "school": "4123010214",
+   "title": "电气与电子工程学院2023年硕博连读、申请-考核考生成绩",
+   "url": "https://ee.hrbust.edu.cn/2023/0403/c1065a85283/page.htm",
+   "date": "2023-04-03",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T01:42:58.714Z",
+   "unit": "电气与电子工程学院"
+  }
+ ]
 }

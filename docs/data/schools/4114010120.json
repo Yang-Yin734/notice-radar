@@ -3,15 +3,23 @@
  "name": "山西大同大学",
  "province": "山西省",
  "city": "大同市",
- "generatedAt": "2026-12-27T21:33:45.054Z",
- "total": 0,
- "bySource": [],
+ "generatedAt": "2026-12-28T01:46:32.723Z",
+ "total": 1,
+ "bySource": [
+  {
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "count": 1
+  }
+ ],
  "units": [
   {
    "id": "教务",
    "name": "教务",
-   "sources": [],
-   "count": 0
+   "sources": [
+    "教务·通知公告"
+   ],
+   "count": 1
   }
  ],
  "sourceCatalog": [
@@ -25,12 +33,28 @@
  "sourceChecks": {
   "jwc-tzgg": {
    "name": "教务·通知公告",
-   "checkedAt": "2026-12-27T16:36:52.617Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-28T01:36:29.095Z",
+   "lastSuccessAt": "2026-12-28T01:36:29.095Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 8
   }
  },
- "items": []
+ "items": [
+  {
+   "id": "13aa7b99560dfeb3",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4114010120",
+   "title": "关于 2027 届本科毕业生论文（设计）选题的通知",
+   "url": "http://jwc.sxdtdx.edu.cn/news-show-4301.html",
+   "date": "2026-11-17",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T01:36:29.117Z",
+   "unit": "教务"
+  }
+ ]
 }

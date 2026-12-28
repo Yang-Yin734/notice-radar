@@ -3,15 +3,23 @@
  "name": "河北工程技术学院",
  "province": "河北省",
  "city": "石家庄市",
- "generatedAt": "2026-12-27T21:33:45.054Z",
- "total": 0,
- "bySource": [],
+ "generatedAt": "2026-12-28T01:46:32.723Z",
+ "total": 3,
+ "bySource": [
+  {
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "count": 3
+  }
+ ],
  "units": [
   {
    "id": "教务",
    "name": "教务",
-   "sources": [],
-   "count": 0
+   "sources": [
+    "教务·通知公告"
+   ],
+   "count": 3
   }
  ],
  "sourceCatalog": [
@@ -25,12 +33,59 @@
  "sourceChecks": {
   "jwc-tzgg": {
    "name": "教务·通知公告",
-   "checkedAt": "2026-12-27T16:36:01.357Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-28T01:35:32.015Z",
+   "lastSuccessAt": "2026-12-28T01:35:32.015Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 10
   }
  },
- "items": []
+ "items": [
+  {
+   "id": "f77dd65d04900c3f",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4113012796",
+   "title": "2026年度产教融合“揭榜挂帅”项目评审结果（第一批）公示",
+   "url": "https://www.hebuet.edu.cn/info/1045/76883.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2027-10-13",
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T01:35:32.035Z",
+   "unit": "教务"
+  },
+  {
+   "id": "4216921305e113d6",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4113012796",
+   "title": "河北工程技术学院关于推荐第三批省级一流课程的公示",
+   "url": "https://www.hebuet.edu.cn/info/1045/73993.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T01:35:32.035Z",
+   "unit": "教务"
+  },
+  {
+   "id": "ec60db96eeb1d3cd",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4113012796",
+   "title": "2025年高等教育(本科)河北省教学成果奖励推荐结果公示",
+   "url": "https://www.hebuet.edu.cn/info/1045/67813.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T01:35:32.035Z",
+   "unit": "教务"
+  }
+ ]
 }

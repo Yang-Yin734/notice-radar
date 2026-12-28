@@ -3,15 +3,23 @@
  "name": "上海对外经贸大学",
  "province": "上海市",
  "city": "",
- "generatedAt": "2026-12-27T21:33:45.054Z",
- "total": 0,
- "bySource": [],
+ "generatedAt": "2026-12-28T01:46:32.723Z",
+ "total": 7,
+ "bySource": [
+  {
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "count": 7
+  }
+ ],
  "units": [
   {
    "id": "教务",
    "name": "教务",
-   "sources": [],
-   "count": 0
+   "sources": [
+    "教务·通知公告"
+   ],
+   "count": 7
   }
  ],
  "sourceCatalog": [
@@ -25,12 +33,120 @@
  "sourceChecks": {
   "jwc-tzgg": {
    "name": "教务·通知公告",
-   "checkedAt": "2026-12-27T02:35:51.271Z",
-   "lastSuccessAt": "2026-12-14T04:00:32.561Z",
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-28T01:45:42.573Z",
+   "lastSuccessAt": "2026-12-28T01:45:42.573Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 14
   }
  },
- "items": []
+ "items": [
+  {
+   "id": "710596e7f427c473",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4131010273",
+   "title": "关于2026-2027学年第二学期课程的选课通知",
+   "url": "https://jwc.suibe.edu.cn/2026/1218/c18759a205598/page.htm",
+   "date": "2026-12-18",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T01:45:42.596Z",
+   "unit": "教务"
+  },
+  {
+   "id": "695798c15a95dfbe",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4131010273",
+   "title": "关于2026-2027学年第一学期期末考试安排的通知",
+   "url": "https://jwc.suibe.edu.cn/2026/1214/c18759a205333/page.htm",
+   "date": "2026-12-14",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T01:45:42.596Z",
+   "unit": "教务"
+  },
+  {
+   "id": "933c8e31daf2d7cf",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4131010273",
+   "title": "关于2026-2027学年第二学期体育选课的通知",
+   "url": "https://jwc.suibe.edu.cn/2026/1210/c18759a205190/page.htm",
+   "date": "2026-12-10",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2026-12-15",
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T01:45:42.596Z",
+   "unit": "教务"
+  },
+  {
+   "id": "826e8f8f734bb56e",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4131010273",
+   "title": "2026年上海市高等学校信息技术水平考试考前提示",
+   "url": "https://jwc.suibe.edu.cn/2026/1123/c18759a204496/page.htm",
+   "date": "2026-11-23",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T01:45:42.596Z",
+   "unit": "教务"
+  },
+  {
+   "id": "11f3778842063c7d",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4131010273",
+   "title": "关于2026-2027学年第一学期 《（选）习近平外交思想》课程选课的通知",
+   "url": "https://jwc.suibe.edu.cn/2026/1109/c18759a203945/page.htm",
+   "date": "2026-11-09",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2026-11-10",
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T01:45:42.596Z",
+   "unit": "教务"
+  },
+  {
+   "id": "c1b5935e6556c8ad",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4131010273",
+   "title": "关于2026-2027学年第一学期本科课程期中考试的通知",
+   "url": "https://jwc.suibe.edu.cn/2026/1029/c18759a203574/page.htm",
+   "date": "2026-10-29",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T01:45:42.596Z",
+   "unit": "教务"
+  },
+  {
+   "id": "84c6c1bf69ad14c2",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4131010273",
+   "title": "关于2026年上海市高等学校信息技术水平考试模拟考试的通知",
+   "url": "https://jwc.suibe.edu.cn/2026/1020/c18759a203340/page.htm",
+   "date": "2026-10-20",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T01:45:42.596Z",
+   "unit": "教务"
+  }
+ ]
 }

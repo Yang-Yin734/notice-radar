@@ -3,31 +3,53 @@
  "name": "山西传媒学院",
  "province": "山西省",
  "city": "太原市",
- "generatedAt": "2026-12-27T21:33:45.054Z",
- "total": 0,
- "bySource": [],
- "units": [
+ "generatedAt": "2026-12-28T01:46:32.723Z",
+ "total": 7,
+ "bySource": [
   {
-   "id": "教务",
-   "name": "教务",
-   "sources": [],
-   "count": 0
+   "sourceId": "literature-tzgg",
+   "sourceName": "人文学院·通知公告",
+   "count": 3
   },
+  {
+   "sourceId": "journalism-tzgg",
+   "sourceName": "新闻传播学院·通知公告",
+   "count": 2
+  },
+  {
+   "sourceId": "art-tzgg",
+   "sourceName": "艺术设计学院·通知公告",
+   "count": 2
+  }
+ ],
+ "units": [
   {
    "id": "人文学院",
    "name": "人文学院",
-   "sources": [],
-   "count": 0
+   "sources": [
+    "人文学院·通知公告"
+   ],
+   "count": 3
   },
   {
    "id": "新闻传播学院",
    "name": "新闻传播学院",
-   "sources": [],
-   "count": 0
+   "sources": [
+    "新闻传播学院·通知公告"
+   ],
+   "count": 2
   },
   {
    "id": "艺术设计学院",
    "name": "艺术设计学院",
+   "sources": [
+    "艺术设计学院·通知公告"
+   ],
+   "count": 2
+  },
+  {
+   "id": "教务",
+   "name": "教务",
    "sources": [],
    "count": 0
   }
@@ -61,36 +83,142 @@
  "sourceChecks": {
   "jwc-tzgg": {
    "name": "教务·通知公告",
-   "checkedAt": "2026-12-27T16:38:50.299Z",
-   "lastSuccessAt": "2026-12-14T03:58:19.623Z",
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-28T01:37:41.727Z",
+   "lastSuccessAt": "2026-12-28T01:37:41.727Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 18
   },
   "literature-tzgg": {
    "name": "人文学院·通知公告",
-   "checkedAt": "2026-12-27T16:38:46.552Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-28T01:37:40.362Z",
+   "lastSuccessAt": "2026-12-28T01:37:40.362Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 23
   },
   "art-tzgg": {
    "name": "艺术设计学院·通知公告",
-   "checkedAt": "2026-12-27T16:38:46.552Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-28T01:37:40.362Z",
+   "lastSuccessAt": "2026-12-28T01:37:40.362Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 15
   },
   "journalism-tzgg": {
    "name": "新闻传播学院·通知公告",
-   "checkedAt": "2026-12-27T16:38:46.552Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-28T01:37:40.362Z",
+   "lastSuccessAt": "2026-12-28T01:37:40.362Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 21
   }
  },
- "items": []
+ "items": [
+  {
+   "id": "46a6c912308d55a8",
+   "sourceId": "literature-tzgg",
+   "sourceName": "人文学院·通知公告",
+   "school": "4114014434",
+   "title": "山西传媒学院第一届人文知识竞赛获奖通知",
+   "url": "https://jcb.cusx.edu.cn/info/1025/1637.htm",
+   "date": "2025-10-28",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T01:37:40.383Z",
+   "unit": "人文学院"
+  },
+  {
+   "id": "6edcf31ec8dc8464",
+   "sourceId": "journalism-tzgg",
+   "sourceName": "新闻传播学院·通知公告",
+   "school": "4114014434",
+   "title": "新闻传播学院2021-2022学年第一学期优秀学生奖学金名单公示",
+   "url": "https://xwcbxy.cusx.edu.cn/info/1043/1474.htm",
+   "date": "2022-04-15",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T01:37:40.383Z",
+   "unit": "新闻传播学院"
+  },
+  {
+   "id": "f1d0941a3aa6c517",
+   "sourceId": "literature-tzgg",
+   "sourceName": "人文学院·通知公告",
+   "school": "4114014434",
+   "title": "我校“品鉴红色经典汲取成长力量”有奖征文活动获奖名单公布",
+   "url": "https://jcb.cusx.edu.cn/info/1025/1462.htm",
+   "date": "2022-03-08",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T01:37:40.383Z",
+   "unit": "人文学院"
+  },
+  {
+   "id": "7f48a82a4a90c18f",
+   "sourceId": "art-tzgg",
+   "sourceName": "艺术设计学院·通知公告",
+   "school": "4114014434",
+   "title": "2021年艺术设计学院日常教学支出项目询价结果公示",
+   "url": "https://yssjxy.cusx.edu.cn/info/1054/1985.htm",
+   "date": "2021-12-16",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T01:37:40.383Z",
+   "unit": "艺术设计学院"
+  },
+  {
+   "id": "c35bd8afed3949aa",
+   "sourceId": "art-tzgg",
+   "sourceName": "艺术设计学院·通知公告",
+   "school": "4114014434",
+   "title": "2021年艺术设计学院过道亮化改造项目询价结果公示",
+   "url": "https://yssjxy.cusx.edu.cn/info/1054/1984.htm",
+   "date": "2021-12-16",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T01:37:40.383Z",
+   "unit": "艺术设计学院"
+  },
+  {
+   "id": "69e39243fcfc20de",
+   "sourceId": "journalism-tzgg",
+   "sourceName": "新闻传播学院·通知公告",
+   "school": "4114014434",
+   "title": "2021年新闻传播学院全媒体出镜报道工作室建设项目询价结果公示",
+   "url": "https://xwcbxy.cusx.edu.cn/info/1043/1442.htm",
+   "date": "2021-12-14",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T01:37:40.383Z",
+   "unit": "新闻传播学院"
+  },
+  {
+   "id": "70b25cb6be67a628",
+   "sourceId": "literature-tzgg",
+   "sourceName": "人文学院·通知公告",
+   "school": "4114014434",
+   "title": "成绩荣誉",
+   "url": "https://jcb.cusx.edu.cn/cjry.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T01:37:40.383Z",
+   "unit": "人文学院"
+  }
+ ]
 }

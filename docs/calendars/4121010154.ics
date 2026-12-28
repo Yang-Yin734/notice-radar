@@ -1,0 +1,35 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//notice-radar//Campus DDL Calendar//ZH
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:辽宁工业大学 · DDL 日历
+X-WR-CALDESC:辽宁工业大学公开通知截止日期订阅日历（RFC 5545）
+X-WR-TIMEZONE:Asia/Shanghai
+BEGIN:VEVENT
+UID:11e1c417d21b0907@notice-radar
+DTSTART;VALUE=DATE:20250525
+DTEND;VALUE=DATE:20250526
+SUMMARY:【截止】关于2025年上半年全国大学英语四、六级考试报名的通知
+DESCRIPTION:来源：教务·通知公告\n原文：https://jwc.lnut.edu.cn/info/10586/185441.htm
+URL:https://jwc.lnut.edu.cn/info/10586/185441.htm
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:明天截止：关于2025年上半年全国大学英语四、六级考试报名的通知
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:4121010154f07fb63506475185@notice-radar
+DTSTART;VALUE=DATE:20260916
+DTEND;VALUE=DATE:20260917
+SUMMARY:【截止】关于2026年下半年全国大学英语四、六级考试报名的通知
+DESCRIPTION:来源：教务·通知公告\n原文：https://jwc.lnut.edu.cn/info/10586/185622.htm
+URL:https://jwc.lnut.edu.cn/info/10586/185622.htm
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:明天截止：关于2026年下半年全国大学英语四、六级考试报名的通知
+END:VALARM
+END:VEVENT
+END:VCALENDAR

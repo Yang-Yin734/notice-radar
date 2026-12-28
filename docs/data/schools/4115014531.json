@@ -3,16 +3,57 @@
  "name": "内蒙古艺术学院",
  "province": "内蒙古自治区",
  "city": "呼和浩特市",
- "generatedAt": "2026-12-27T21:33:45.054Z",
- "total": 5,
+ "generatedAt": "2026-12-28T01:46:32.723Z",
+ "total": 30,
  "bySource": [
+  {
+   "sourceId": "ysxy-tzgg",
+   "sourceName": "戏剧影视学院·通知公告",
+   "count": 4
+  },
   {
    "sourceId": "yk-tzgg",
    "sourceName": "艺术与科技学院·通知公告",
    "count": 5
+  },
+  {
+   "sourceId": "education-tzgg",
+   "sourceName": "通识教育学院·通知公告",
+   "count": 2
+  },
+  {
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "count": 5
+  },
+  {
+   "sourceId": "music-tzgg",
+   "sourceName": "音乐学院·通知公告",
+   "count": 10
+  },
+  {
+   "sourceId": "art-tzgg",
+   "sourceName": "设计学院·通知公告",
+   "count": 4
   }
  ],
  "units": [
+  {
+   "id": "音乐学院",
+   "name": "音乐学院",
+   "sources": [
+    "音乐学院·通知公告"
+   ],
+   "count": 10
+  },
+  {
+   "id": "教务",
+   "name": "教务",
+   "sources": [
+    "教务·通知公告"
+   ],
+   "count": 5
+  },
   {
    "id": "艺术与科技学院",
    "name": "艺术与科技学院",
@@ -22,38 +63,32 @@
    "count": 5
   },
   {
-   "id": "教务",
-   "name": "教务",
-   "sources": [],
-   "count": 0
-  },
-  {
-   "id": "马克思主义学院",
-   "name": "马克思主义学院",
-   "sources": [],
-   "count": 0
-  },
-  {
    "id": "设计学院",
    "name": "设计学院",
-   "sources": [],
-   "count": 0
-  },
-  {
-   "id": "通识教育学院",
-   "name": "通识教育学院",
-   "sources": [],
-   "count": 0
+   "sources": [
+    "设计学院·通知公告"
+   ],
+   "count": 4
   },
   {
    "id": "戏剧影视学院",
    "name": "戏剧影视学院",
-   "sources": [],
-   "count": 0
+   "sources": [
+    "戏剧影视学院·通知公告"
+   ],
+   "count": 4
   },
   {
-   "id": "音乐学院",
-   "name": "音乐学院",
+   "id": "通识教育学院",
+   "name": "通识教育学院",
+   "sources": [
+    "通识教育学院·通知公告"
+   ],
+   "count": 2
+  },
+  {
+   "id": "马克思主义学院",
+   "name": "马克思主义学院",
    "sources": [],
    "count": 0
   }
@@ -105,62 +140,77 @@
  "sourceChecks": {
   "art-tzgg": {
    "name": "设计学院·通知公告",
-   "checkedAt": "2026-12-27T16:39:30.590Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-28T01:38:15.523Z",
+   "lastSuccessAt": "2026-12-28T01:38:15.523Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 15
   },
   "music-tzgg": {
    "name": "音乐学院·通知公告",
-   "checkedAt": "2026-12-27T16:39:30.590Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-28T01:38:15.523Z",
+   "lastSuccessAt": "2026-12-28T01:38:15.523Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 14
   },
   "education-tzgg": {
    "name": "通识教育学院·通知公告",
-   "checkedAt": "2026-12-27T16:39:30.590Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-28T01:38:15.523Z",
+   "lastSuccessAt": "2026-12-28T01:38:15.523Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 15
   },
   "yk-tzgg": {
    "name": "艺术与科技学院·通知公告",
-   "checkedAt": "2026-12-27T16:39:30.590Z",
-   "lastSuccessAt": "2026-12-27T16:39:30.590Z",
+   "checkedAt": "2026-12-28T01:38:15.523Z",
+   "lastSuccessAt": "2026-12-28T01:38:15.523Z",
    "outcome": "ok",
    "status": 200,
    "items": 10
   },
   "marxism-tzgg": {
    "name": "马克思主义学院·通知公告",
-   "checkedAt": "2026-12-27T16:39:30.590Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-28T01:38:15.523Z",
+   "lastSuccessAt": "2026-12-28T01:38:15.523Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 9
   },
   "ysxy-tzgg": {
    "name": "戏剧影视学院·通知公告",
-   "checkedAt": "2026-12-27T16:39:30.590Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-28T01:38:15.523Z",
+   "lastSuccessAt": "2026-12-28T01:38:15.523Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 5
   },
   "jwc-tzgg": {
    "name": "教务·通知公告",
-   "checkedAt": "2026-12-27T16:39:31.828Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-28T01:38:19.971Z",
+   "lastSuccessAt": "2026-12-28T01:38:19.971Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 14
   }
  },
  "items": [
+  {
+   "id": "012ee951692ef009",
+   "sourceId": "ysxy-tzgg",
+   "sourceName": "戏剧影视学院·通知公告",
+   "school": "4115014531",
+   "title": "【讲座预热】解锁论文写作新思路！我院2027届毕业论文指导讲座即将开讲",
+   "url": "https://mp.weixin.qq.com/s/X0J_xpj6IY0lXtFq4GEdQA",
+   "date": "2026-09-18",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T01:38:15.546Z",
+   "unit": "戏剧影视学院"
+  },
   {
    "id": "426b93d992eb2ac1",
    "sourceId": "yk-tzgg",
@@ -192,6 +242,66 @@
    "unit": "艺术与科技学院"
   },
   {
+   "id": "2459acd92e74f22e",
+   "sourceId": "education-tzgg",
+   "sourceName": "通识教育学院·通知公告",
+   "school": "4115014531",
+   "title": "关于内蒙古艺术学院2026届毕业生《国家学生体质健康标准》优良等次拟获证名单的公示",
+   "url": "https://szgg.imac.edu.cn/html-szgg/tztg/20260622/40915.shtml",
+   "date": "2026-06-22",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T01:38:15.546Z",
+   "unit": "通识教育学院"
+  },
+  {
+   "id": "ee71d3e09b7c644e",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4115014531",
+   "title": "关于同意李嘉祺同学转学（转入）的公示",
+   "url": "https://jwc.imac.edu.cn/html-jwc/tzgg/20260618/40875.shtml",
+   "date": "2026-06-18",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T01:38:19.993Z",
+   "unit": "教务"
+  },
+  {
+   "id": "995ba6a37436b6b1",
+   "sourceId": "education-tzgg",
+   "sourceName": "通识教育学院·通知公告",
+   "school": "4115014531",
+   "title": "2026年内蒙古艺术学院学生羽毛球团体赛竞赛规程",
+   "url": "https://szgg.imac.edu.cn/html-szgg/tztg/20260326/39345.shtml",
+   "date": "2026-03-26",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T01:38:15.546Z",
+   "unit": "通识教育学院"
+  },
+  {
+   "id": "a5c827c9f5828028",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4115014531",
+   "title": "2026年上半年大学英语四六级考试报名通知",
+   "url": "https://jwc.imac.edu.cn/html-jwc/tzgg/20260309/38959.shtml",
+   "date": "2026-03-09",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T01:38:19.993Z",
+   "unit": "教务"
+  },
+  {
    "id": "6880e82881daf8a8",
    "sourceId": "yk-tzgg",
    "sourceName": "艺术与科技学院·通知公告",
@@ -205,6 +315,81 @@
    "tier": "digest",
    "firstSeenAt": "2026-12-27T16:39:30.612Z",
    "unit": "艺术与科技学院"
+  },
+  {
+   "id": "50efa74ab0233fcd",
+   "sourceId": "ysxy-tzgg",
+   "sourceName": "戏剧影视学院·通知公告",
+   "school": "4115014531",
+   "title": "戏剧影视学院师德师风举报渠道设置公示",
+   "url": "https://ysxy.imac.edu.cn/html-ysxy/xwdt/20251103/37370.shtml",
+   "date": "2025-11-03",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T01:38:15.546Z",
+   "unit": "戏剧影视学院"
+  },
+  {
+   "id": "342891f86f68e38f",
+   "sourceId": "music-tzgg",
+   "sourceName": "音乐学院·通知公告",
+   "school": "4115014531",
+   "title": "音乐学院师德师风问题举报渠道公示",
+   "url": "https://yyxy.imac.edu.cn/html-yyxy/tzgg/20251031/37336.shtml",
+   "date": "2025-10-31",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T01:38:15.546Z",
+   "unit": "音乐学院"
+  },
+  {
+   "id": "b2765e351be8f9ee",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4115014531",
+   "title": "关于做好2026届本科毕业生毕业论文（设计）工作安排的通知",
+   "url": "https://jwc.imac.edu.cn/html-jwc/tzgg/20251013/38956.shtml",
+   "date": "2025-10-13",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T01:38:19.993Z",
+   "unit": "教务"
+  },
+  {
+   "id": "2a7ac248d3742a65",
+   "sourceId": "music-tzgg",
+   "sourceName": "音乐学院·通知公告",
+   "school": "4115014531",
+   "title": "关于内蒙古艺术学院音乐学院 2025年秋季学期微专业报名的通知",
+   "url": "https://mp.weixin.qq.com/s/Lf8omiLUFJDnCwSwmp0zYQ",
+   "date": "2025-09-26",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T01:38:15.546Z",
+   "unit": "音乐学院"
+  },
+  {
+   "id": "784b0a0897965773",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4115014531",
+   "title": "关注 | 关于内蒙古艺术学院音乐学院 2025年秋季学期微专业报名的通知",
+   "url": "https://mp.weixin.qq.com/s/97R6BmUVPwyKdeYj-Ogl9Q",
+   "date": "2025-09-25",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T01:38:19.993Z",
+   "unit": "教务"
   },
   {
    "id": "c220a5752eba11b2",
@@ -222,6 +407,21 @@
    "unit": "艺术与科技学院"
   },
   {
+   "id": "73c662a41a6e9eec",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4115014531",
+   "title": "关于 2025 年本科生转专业（方向）的通知",
+   "url": "https://jwc.imac.edu.cn/html-jwc/tzgg/20250407/33964.shtml",
+   "date": "2025-04-07",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T01:38:19.993Z",
+   "unit": "教务"
+  },
+  {
    "id": "1f14a2868e8a770b",
    "sourceId": "yk-tzgg",
    "sourceName": "艺术与科技学院·通知公告",
@@ -235,6 +435,216 @@
    "tier": "urgent",
    "firstSeenAt": "2026-12-27T16:39:30.612Z",
    "unit": "艺术与科技学院"
+  },
+  {
+   "id": "0f3dbc42bc8b569c",
+   "sourceId": "art-tzgg",
+   "sourceName": "设计学院·通知公告",
+   "school": "4115014531",
+   "title": "设计学院接收2024年推荐免试攻读硕士学位研究生复试实施细则",
+   "url": "https://sjxy.imac.edu.cn/html-sjxy/tzgg/20231005/25719.shtml",
+   "date": "2023-10-05",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T01:38:15.546Z",
+   "unit": "设计学院"
+  },
+  {
+   "id": "a3c763ac88fa17a4",
+   "sourceId": "art-tzgg",
+   "sourceName": "设计学院·通知公告",
+   "school": "4115014531",
+   "title": "设计学院2023届本科生、研究生毕业作品展暨毕业生就业洽谈会即将开幕",
+   "url": "https://sjxy.imac.edu.cn/html-sjxy/tzgg/20230524/21890.shtml",
+   "date": "2023-05-24",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T01:38:15.546Z",
+   "unit": "设计学院"
+  },
+  {
+   "id": "40f106141b023050",
+   "sourceId": "ysxy-tzgg",
+   "sourceName": "戏剧影视学院·通知公告",
+   "school": "4115014531",
+   "title": "直播预告 | 内蒙古艺术学院表演专业毕业大戏《你好，老舍》直播",
+   "url": "https://b.xiumi.us/board/v5/3V9H2/452856561",
+   "date": "2023-05-23",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T01:38:15.546Z",
+   "unit": "戏剧影视学院"
+  },
+  {
+   "id": "a112a914ab3fe87a",
+   "sourceId": "ysxy-tzgg",
+   "sourceName": "戏剧影视学院·通知公告",
+   "school": "4115014531",
+   "title": "关注｜2019级表演（戏剧影视表演）专业毕业展演剧目《你好，老舍》即将上演",
+   "url": "https://mp.weixin.qq.com/s/oWfjbSrqKLyo6XEWZ-EGeg",
+   "date": "2023-05-20",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T01:38:15.546Z",
+   "unit": "戏剧影视学院"
+  },
+  {
+   "id": "a5c228809fd88646",
+   "sourceId": "music-tzgg",
+   "sourceName": "音乐学院·通知公告",
+   "school": "4115014531",
+   "title": "内蒙古艺术学院音乐学院2021年硕士研究生入学成绩公示——音乐（专业学位）",
+   "url": "https://yyxy.imac.edu.cn/html-yyxy/sszs/20210330/13552.shtml",
+   "date": "2021-03-30",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T01:38:15.546Z",
+   "unit": "音乐学院"
+  },
+  {
+   "id": "8af15788c88821f2",
+   "sourceId": "music-tzgg",
+   "sourceName": "音乐学院·通知公告",
+   "school": "4115014531",
+   "title": "内蒙古艺术学院音乐学院2021年硕士研究生入学成绩公示——音乐与舞蹈学",
+   "url": "https://yyxy.imac.edu.cn/html-yyxy/sszs/20210330/13551.shtml",
+   "date": "2021-03-30",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T01:38:15.546Z",
+   "unit": "音乐学院"
+  },
+  {
+   "id": "9a3cfd37dcc854f4",
+   "sourceId": "music-tzgg",
+   "sourceName": "音乐学院·通知公告",
+   "school": "4115014531",
+   "title": "内蒙古艺术学院音乐学院接收2021年推荐免试攻读硕士学位研究生复试成绩公示",
+   "url": "https://yyxy.imac.edu.cn/html-yyxy/sszs/20201019/12152.shtml",
+   "date": "2020-10-19",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T01:38:15.546Z",
+   "unit": "音乐学院"
+  },
+  {
+   "id": "a241a8a82090063b",
+   "sourceId": "art-tzgg",
+   "sourceName": "设计学院·通知公告",
+   "school": "4115014531",
+   "title": "内蒙古艺术学院设计学院接收2021年推荐免试攻读硕士学位研究生复试成绩",
+   "url": "https://sjxy.imac.edu.cn/html-sjxy/xyxw/20201016/12140.shtml",
+   "date": "2020-10-16",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T01:38:15.546Z",
+   "unit": "设计学院"
+  },
+  {
+   "id": "64717011a1bc1d41",
+   "sourceId": "art-tzgg",
+   "sourceName": "设计学院·通知公告",
+   "school": "4115014531",
+   "title": "内蒙古艺术学院设计学院接收2021年推荐免试攻读硕士学位研究生复试工作方案",
+   "url": "https://sjxy.imac.edu.cn/html-sjxy/xyxw/20201014/12118.shtml",
+   "date": "2020-10-14",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T01:38:15.546Z",
+   "unit": "设计学院"
+  },
+  {
+   "id": "fef2146c46fd151a",
+   "sourceId": "music-tzgg",
+   "sourceName": "音乐学院·通知公告",
+   "school": "4115014531",
+   "title": "音乐学院接收2021年推荐免试攻读硕士学位研究生复试方案",
+   "url": "https://yyxy.imac.edu.cn/html-yyxy/sszs/20201013/12116.shtml",
+   "date": "2020-10-13",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T01:38:15.546Z",
+   "unit": "音乐学院"
+  },
+  {
+   "id": "54ded19143f4e614",
+   "sourceId": "music-tzgg",
+   "sourceName": "音乐学院·通知公告",
+   "school": "4115014531",
+   "title": "内蒙古艺术学院音乐学院2020年硕士研究生入学成绩公示音乐（专业学位）01声乐演唱",
+   "url": "https://yyxy.imac.edu.cn/html-yyxy/sszs/20200528/11428.shtml",
+   "date": "2020-05-28",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T01:38:15.546Z",
+   "unit": "音乐学院"
+  },
+  {
+   "id": "1bb129b4c9fbe87f",
+   "sourceId": "music-tzgg",
+   "sourceName": "音乐学院·通知公告",
+   "school": "4115014531",
+   "title": "内蒙古艺术学院音乐学院2020年硕士研究生入学成绩公示音乐（专业学位）03作曲与指挥",
+   "url": "https://yyxy.imac.edu.cn/html-yyxy/sszs/20200525/11403.shtml",
+   "date": "2020-05-25",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T01:38:15.546Z",
+   "unit": "音乐学院"
+  },
+  {
+   "id": "c8c2c47e9e39bc28",
+   "sourceId": "music-tzgg",
+   "sourceName": "音乐学院·通知公告",
+   "school": "4115014531",
+   "title": "内蒙古艺术学院音乐学院2020年硕士研究生入学成绩公示音乐（专业学位）04蒙古族音乐的表演与传承",
+   "url": "https://yyxy.imac.edu.cn/html-yyxy/sszs/20200522/11383.shtml",
+   "date": "2020-05-22",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T01:38:15.546Z",
+   "unit": "音乐学院"
+  },
+  {
+   "id": "059b0b4f70df45f8",
+   "sourceId": "music-tzgg",
+   "sourceName": "音乐学院·通知公告",
+   "school": "4115014531",
+   "title": "内蒙古艺术学院音乐学院2020年硕士研究生入学成绩公示音乐（专业学位）02器乐演奏",
+   "url": "https://yyxy.imac.edu.cn/html-yyxy/sszs/20200522/11378.shtml",
+   "date": "2020-05-22",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T01:38:15.546Z",
+   "unit": "音乐学院"
   }
  ]
 }

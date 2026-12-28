@@ -3,8 +3,8 @@
  "name": "吉林外国语大学",
  "province": "吉林省",
  "city": "长春市",
- "generatedAt": "2026-12-27T21:33:45.054Z",
- "total": 21,
+ "generatedAt": "2026-12-28T01:46:32.723Z",
+ "total": 26,
  "bySource": [
   {
    "sourceId": "gsti-tzgg",
@@ -14,6 +14,11 @@
   {
    "sourceId": "yyxy-tzgg",
    "sourceName": "英语学院·通知公告",
+   "count": 5
+  },
+  {
+   "sourceId": "art-tzgg",
+   "sourceName": "国际艺术学院·通知公告",
    "count": 5
   },
   {
@@ -50,6 +55,14 @@
    "count": 6
   },
   {
+   "id": "国际艺术学院",
+   "name": "国际艺术学院",
+   "sources": [
+    "国际艺术学院·通知公告"
+   ],
+   "count": 5
+  },
+  {
    "id": "英语学院",
    "name": "英语学院",
    "sources": [
@@ -72,12 +85,6 @@
     "高级翻译学院·通知公告"
    ],
    "count": 1
-  },
-  {
-   "id": "国际艺术学院",
-   "name": "国际艺术学院",
-   "sources": [],
-   "count": 0
   }
  ],
  "sourceCatalog": [
@@ -121,51 +128,51 @@
  "sourceChecks": {
   "art-tzgg": {
    "name": "国际艺术学院·通知公告",
-   "checkedAt": "2026-12-27T16:43:13.691Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-28T01:42:14.575Z",
+   "lastSuccessAt": "2026-12-28T01:42:14.575Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 14
   },
   "gsti-tzgg": {
    "name": "高级翻译学院·通知公告",
-   "checkedAt": "2026-12-27T16:43:13.691Z",
-   "lastSuccessAt": "2026-12-26T18:47:31.979Z",
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-28T01:42:14.575Z",
+   "lastSuccessAt": "2026-12-28T01:42:14.575Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 10
   },
   "yyxy-tzgg": {
    "name": "英语学院·通知公告",
-   "checkedAt": "2026-12-27T16:43:13.691Z",
-   "lastSuccessAt": "2026-12-26T18:47:31.979Z",
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-28T01:42:14.575Z",
+   "lastSuccessAt": "2026-12-28T01:42:14.575Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 13
   },
   "dfyxy-tzgg": {
    "name": "东方语学院·通知公告",
-   "checkedAt": "2026-12-27T16:43:13.691Z",
-   "lastSuccessAt": "2026-12-26T18:47:31.979Z",
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-28T01:42:14.575Z",
+   "lastSuccessAt": "2026-12-28T01:42:14.575Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 14
   },
   "xfy-tzgg": {
    "name": "西方语学院·通知公告",
-   "checkedAt": "2026-12-27T16:43:13.691Z",
-   "lastSuccessAt": "2026-12-26T18:47:31.979Z",
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-28T01:42:14.575Z",
+   "lastSuccessAt": "2026-12-28T01:42:14.575Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 13
   },
   "jwc-tzgg": {
    "name": "教务·通知公告",
-   "checkedAt": "2026-12-27T16:43:14.903Z",
-   "lastSuccessAt": "2026-12-26T18:47:35.325Z",
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-28T01:42:16.523Z",
+   "lastSuccessAt": "2026-12-28T01:42:16.523Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 8
   }
  },
  "items": [
@@ -198,6 +205,21 @@
    "tier": "digest",
    "firstSeenAt": "2026-12-26T18:47:31.994Z",
    "unit": "英语学院"
+  },
+  {
+   "id": "43f415f368b6f7e3",
+   "sourceId": "art-tzgg",
+   "sourceName": "国际艺术学院·通知公告",
+   "school": "4122010964",
+   "title": "国际艺术学院2027年硕士研究生招生专业目录及考试科目（含参考书目）",
+   "url": "https://gjys.jisu.edu.cn/info/1003/1635.htm",
+   "date": "2026-10-23",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T01:42:14.599Z",
+   "unit": "国际艺术学院"
   },
   {
    "id": "9f756014a179b0f5",
@@ -442,6 +464,21 @@
    "unit": "西方语学院"
   },
   {
+   "id": "8aa9184ca235115d",
+   "sourceId": "art-tzgg",
+   "sourceName": "国际艺术学院·通知公告",
+   "school": "4122010964",
+   "title": "国际艺术学院2025届本科毕业论文指导手册",
+   "url": "https://gjys.jisu.edu.cn/info/1020/1395.htm",
+   "date": "2025-03-04",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T01:42:14.599Z",
+   "unit": "国际艺术学院"
+  },
+  {
    "id": "b0630a5bc933c553",
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
@@ -457,6 +494,36 @@
    "unit": "教务"
   },
   {
+   "id": "47eae662090d5367",
+   "sourceId": "art-tzgg",
+   "sourceName": "国际艺术学院·通知公告",
+   "school": "4122010964",
+   "title": "学籍异动常用表格下载",
+   "url": "https://gjys.jisu.edu.cn/info/1020/1161.htm",
+   "date": "2023-11-16",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T01:42:14.599Z",
+   "unit": "国际艺术学院"
+  },
+  {
+   "id": "4d19daa888ebd802",
+   "sourceId": "art-tzgg",
+   "sourceName": "国际艺术学院·通知公告",
+   "school": "4122010964",
+   "title": "国际艺术学院2024届本科毕业论文指导手册",
+   "url": "https://gjys.jisu.edu.cn/info/1020/1146.htm",
+   "date": "2023-10-13",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T01:42:14.599Z",
+   "unit": "国际艺术学院"
+  },
+  {
    "id": "fff68a137ae85a53",
    "sourceId": "xfy-tzgg",
    "sourceName": "西方语学院·通知公告",
@@ -470,6 +537,21 @@
    "tier": "digest",
    "firstSeenAt": "2026-12-26T18:47:31.994Z",
    "unit": "西方语学院"
+  },
+  {
+   "id": "e312be1e8dd539a3",
+   "sourceId": "art-tzgg",
+   "sourceName": "国际艺术学院·通知公告",
+   "school": "4122010964",
+   "title": "国际艺术学院本科毕业论文格式样例（重新修订20221230）",
+   "url": "https://gjys.jisu.edu.cn/info/1020/1098.htm",
+   "date": "2022-12-30",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T01:42:14.599Z",
+   "unit": "国际艺术学院"
   },
   {
    "id": "c43565eb3c228bec",

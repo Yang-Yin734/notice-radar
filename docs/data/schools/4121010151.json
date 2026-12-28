@@ -3,8 +3,8 @@
  "name": "大连海事大学",
  "province": "辽宁省",
  "city": "大连市",
- "generatedAt": "2026-12-27T21:33:45.054Z",
- "total": 18,
+ "generatedAt": "2026-12-28T01:46:32.723Z",
+ "total": 26,
  "bySource": [
   {
    "sourceId": "marine-tzgg",
@@ -17,9 +17,24 @@
    "count": 6
   },
   {
+   "sourceId": "sem-tzgg",
+   "sourceName": "公共管理与人文学院·通知公告",
+   "count": 4
+  },
+  {
    "sourceId": "ai-tzgg",
    "sourceName": "人工智能学院·通知公告",
    "count": 6
+  },
+  {
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "count": 1
+  },
+  {
+   "sourceId": "econ-tzgg",
+   "sourceName": "航运经济与管理学院·通知公告",
+   "count": 3
   }
  ],
  "units": [
@@ -50,20 +65,26 @@
   {
    "id": "公共管理与人文学院",
    "name": "公共管理与人文学院",
-   "sources": [],
-   "count": 0
+   "sources": [
+    "公共管理与人文学院·通知公告"
+   ],
+   "count": 4
   },
   {
    "id": "航运经济与管理学院",
    "name": "航运经济与管理学院",
-   "sources": [],
-   "count": 0
+   "sources": [
+    "航运经济与管理学院·通知公告"
+   ],
+   "count": 3
   },
   {
    "id": "教务",
    "name": "教务",
-   "sources": [],
-   "count": 0
+   "sources": [
+    "教务·通知公告"
+   ],
+   "count": 1
   }
  ],
  "sourceCatalog": [
@@ -107,51 +128,51 @@
  "sourceChecks": {
   "jwc-tzgg": {
    "name": "教务·通知公告",
-   "checkedAt": "2026-12-27T16:40:23.626Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-28T01:39:18.315Z",
+   "lastSuccessAt": "2026-12-28T01:39:18.315Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 9
   },
   "marine-tzgg": {
    "name": "航海学院·通知公告",
-   "checkedAt": "2026-12-27T16:40:22.171Z",
-   "lastSuccessAt": "2026-12-27T02:26:43.297Z",
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-28T01:39:16.730Z",
+   "lastSuccessAt": "2026-12-28T01:39:16.730Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 54
   },
   "env-tzgg": {
    "name": "环境科学与工程学院·通知公告",
-   "checkedAt": "2026-12-27T16:40:22.171Z",
-   "lastSuccessAt": "2026-12-27T02:26:43.297Z",
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-28T01:39:16.730Z",
+   "lastSuccessAt": "2026-12-28T01:39:16.730Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 29
   },
   "sem-tzgg": {
    "name": "公共管理与人文学院·通知公告",
-   "checkedAt": "2026-12-27T16:40:22.171Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-28T01:39:16.730Z",
+   "lastSuccessAt": "2026-12-28T01:39:16.730Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 19
   },
   "ai-tzgg": {
    "name": "人工智能学院·通知公告",
-   "checkedAt": "2026-12-27T16:40:22.171Z",
-   "lastSuccessAt": "2026-12-27T02:26:43.297Z",
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-28T01:39:16.730Z",
+   "lastSuccessAt": "2026-12-28T01:39:16.730Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 56
   },
   "econ-tzgg": {
    "name": "航运经济与管理学院·通知公告",
-   "checkedAt": "2026-12-27T16:40:22.171Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-28T01:39:16.730Z",
+   "lastSuccessAt": "2026-12-28T01:39:16.730Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 10
   }
  },
  "items": [
@@ -185,6 +206,21 @@
    "tier": "digest",
    "firstSeenAt": "2026-12-27T02:26:43.322Z",
    "unit": "环境科学与工程学院"
+  },
+  {
+   "id": "6b4220041326edfb",
+   "sourceId": "sem-tzgg",
+   "sourceName": "公共管理与人文学院·通知公告",
+   "school": "4121010151",
+   "title": "大连海事大学2027年公共管理硕士（MPA）专业学位研究生招生简介",
+   "url": "https://hums.dlmu.edu.cn/info/1086/8812.htm",
+   "date": "2026-10-09",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T01:39:16.754Z",
+   "unit": "公共管理与人文学院"
   },
   {
    "id": "11ff1868eb0a42cb",
@@ -292,6 +328,21 @@
    "unit": "环境科学与工程学院"
   },
   {
+   "id": "474b7257cfe60aa8",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4121010151",
+   "title": "教务处举办2026届校企合作班毕业生航海职业引领交流会",
+   "url": "https://jwc.dlmu.edu.cn/info/1076/6993.htm",
+   "date": "2026-06-08",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T01:39:18.337Z",
+   "unit": "教务"
+  },
+  {
    "id": "b431b4069adfdc77",
    "sourceId": "marine-tzgg",
    "sourceName": "航海学院·通知公告",
@@ -382,6 +433,21 @@
    "unit": "环境科学与工程学院"
   },
   {
+   "id": "0e08afbddeb1b135",
+   "sourceId": "sem-tzgg",
+   "sourceName": "公共管理与人文学院·通知公告",
+   "school": "4121010151",
+   "title": "大连海事大学2026年公共管理硕士（MPA）专业学位研究生招生简介",
+   "url": "https://hums.dlmu.edu.cn/info/1086/6652.htm",
+   "date": "2025-10-09",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T01:39:16.754Z",
+   "unit": "公共管理与人文学院"
+  },
+  {
    "id": "2b649b5750c0ab79",
    "sourceId": "ai-tzgg",
    "sourceName": "人工智能学院·通知公告",
@@ -410,6 +476,81 @@
    "tier": "digest",
    "firstSeenAt": "2026-12-27T02:26:43.322Z",
    "unit": "人工智能学院"
+  },
+  {
+   "id": "a3ab66d8255043d1",
+   "sourceId": "sem-tzgg",
+   "sourceName": "公共管理与人文学院·通知公告",
+   "school": "4121010151",
+   "title": "大连海事大学2025年公共管理硕士（MPA）专业学位研究生招生简介",
+   "url": "https://hums.dlmu.edu.cn/info/1086/5022.htm",
+   "date": "2024-10-21",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T01:39:16.754Z",
+   "unit": "公共管理与人文学院"
+  },
+  {
+   "id": "74839f8e5dd3e7cb",
+   "sourceId": "sem-tzgg",
+   "sourceName": "公共管理与人文学院·通知公告",
+   "school": "4121010151",
+   "title": "大连海事大学2022年公共管理硕士（MPA）专业学位研究生招生简章",
+   "url": "https://hums.dlmu.edu.cn/info/1086/1185.htm",
+   "date": "2021-10-20",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T01:39:16.754Z",
+   "unit": "公共管理与人文学院"
+  },
+  {
+   "id": "70fc469a1281930c",
+   "sourceId": "econ-tzgg",
+   "sourceName": "航运经济与管理学院·通知公告",
+   "school": "4121010151",
+   "title": "航运经济与管理学院2027年推免复试名单（三）",
+   "url": "https://hg.dlmu.edu.cn/info/1104/11088.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T01:39:16.754Z",
+   "unit": "航运经济与管理学院"
+  },
+  {
+   "id": "af3dc88ef89cf4ef",
+   "sourceId": "econ-tzgg",
+   "sourceName": "航运经济与管理学院·通知公告",
+   "school": "4121010151",
+   "title": "航运经济与管理学院2027年推免复试名单（二）",
+   "url": "https://hg.dlmu.edu.cn/info/1104/11078.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T01:39:16.754Z",
+   "unit": "航运经济与管理学院"
+  },
+  {
+   "id": "9ce2e5b3e181c998",
+   "sourceId": "econ-tzgg",
+   "sourceName": "航运经济与管理学院·通知公告",
+   "school": "4121010151",
+   "title": "航运经济与管理学院2027年推免复试名单（一）",
+   "url": "https://hg.dlmu.edu.cn/info/1104/11068.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T01:39:16.754Z",
+   "unit": "航运经济与管理学院"
   },
   {
    "id": "d90659ac9c298e83",

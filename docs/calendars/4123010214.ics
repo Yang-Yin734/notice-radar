@@ -1,0 +1,35 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//notice-radar//Campus DDL Calendar//ZH
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:哈尔滨理工大学 · DDL 日历
+X-WR-CALDESC:哈尔滨理工大学公开通知截止日期订阅日历（RFC 5545）
+X-WR-TIMEZONE:Asia/Shanghai
+BEGIN:VEVENT
+UID:e8ca0991e6d3ebec@notice-radar
+DTSTART;VALUE=DATE:20260613
+DTEND;VALUE=DATE:20260614
+SUMMARY:【截止】哈尔滨理工大学材料科学与化学工程学院2026年博士研究生复试成绩公示（第三批次）
+DESCRIPTION:来源：材料科学与化学工程学院·通知公告\n原文：https://clxy.hrbust.edu.cn/2026/0609/c1555a105061/page.htm
+URL:https://clxy.hrbust.edu.cn/2026/0609/c1555a105061/page.htm
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:明天截止：哈尔滨理工大学材料科学与化学工程学院2026年博士研究生复试成绩公示（第三批次）
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:469581df6f57b3fc@notice-radar
+DTSTART;VALUE=DATE:20261015
+DTEND;VALUE=DATE:20261016
+SUMMARY:【截止】【项目动态】新西兰坎特伯雷大学“AI时代全球胜任力”短期访学项目报名通知
+DESCRIPTION:来源：荣成学院·通知公告\n原文：https://rc.hrbust.edu.cn/info/1071/15075.htm
+URL:https://rc.hrbust.edu.cn/info/1071/15075.htm
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:明天截止：【项目动态】新西兰坎特伯雷大学“AI时代全球胜任力”短期访学项目报名通知
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -3,8 +3,8 @@
  "name": "锦州医科大学",
  "province": "辽宁省",
  "city": "锦州市",
- "generatedAt": "2026-12-27T21:33:45.054Z",
- "total": 16,
+ "generatedAt": "2026-12-28T01:46:32.723Z",
+ "total": 19,
  "bySource": [
   {
    "sourceId": "jwc-tzgg",
@@ -15,6 +15,11 @@
    "sourceId": "med-tzgg",
    "sourceName": "智能医学学院·通知公告",
    "count": 6
+  },
+  {
+   "sourceId": "nursing-tzgg",
+   "sourceName": "护理学院·通知公告",
+   "count": 3
   },
   {
    "sourceId": "jzmu2h-tzgg",
@@ -40,6 +45,14 @@
     "智能医学学院·通知公告"
    ],
    "count": 6
+  },
+  {
+   "id": "护理学院",
+   "name": "护理学院",
+   "sources": [
+    "护理学院·通知公告"
+   ],
+   "count": 3
   },
   {
    "id": "口腔医学院",
@@ -72,12 +85,6 @@
     "药学院·通知公告"
    ],
    "count": 2
-  },
-  {
-   "id": "护理学院",
-   "name": "护理学院",
-   "sources": [],
-   "count": 0
   },
   {
    "id": "基础医学院",
@@ -133,56 +140,56 @@
  "sourceChecks": {
   "jwc-tzgg": {
    "name": "教务·通知公告",
-   "checkedAt": "2026-12-27T16:40:44.988Z",
-   "lastSuccessAt": "2026-12-13T23:31:40.927Z",
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-28T01:39:55.325Z",
+   "lastSuccessAt": "2026-12-28T01:39:55.325Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 10
   },
   "med-tzgg": {
    "name": "智能医学学院·通知公告",
-   "checkedAt": "2026-12-27T16:40:43.685Z",
-   "lastSuccessAt": "2026-12-27T16:40:43.685Z",
+   "checkedAt": "2026-12-28T01:39:53.976Z",
+   "lastSuccessAt": "2026-12-28T01:39:53.976Z",
    "outcome": "ok",
    "status": 200,
    "items": 27
   },
   "pharm-tzgg": {
    "name": "药学院·通知公告",
-   "checkedAt": "2026-12-27T16:40:43.685Z",
-   "lastSuccessAt": "2026-12-27T16:40:43.685Z",
+   "checkedAt": "2026-12-28T01:39:53.976Z",
+   "lastSuccessAt": "2026-12-28T01:39:53.976Z",
    "outcome": "ok",
    "status": 200,
    "items": 37
   },
   "jzmu2h-tzgg": {
    "name": "口腔医学院·通知公告",
-   "checkedAt": "2026-12-27T16:40:43.685Z",
-   "lastSuccessAt": "2026-12-27T02:27:12.620Z",
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-28T01:39:53.976Z",
+   "lastSuccessAt": "2026-12-28T01:39:53.976Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 15
   },
   "nursing-tzgg": {
    "name": "护理学院·通知公告",
-   "checkedAt": "2026-12-27T16:40:43.685Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-28T01:39:53.976Z",
+   "lastSuccessAt": "2026-12-28T01:39:53.976Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 15
   },
   "jcxy-tzgg": {
    "name": "基础医学院·通知公告",
-   "checkedAt": "2026-12-27T16:40:43.685Z",
-   "lastSuccessAt": "2026-12-27T16:40:43.685Z",
+   "checkedAt": "2026-12-28T01:39:53.976Z",
+   "lastSuccessAt": "2026-12-28T01:39:53.976Z",
    "outcome": "ok",
    "status": 200,
    "items": 15
   },
   "food-tzgg": {
    "name": "食品与健康学院·通知公告",
-   "checkedAt": "2026-12-27T16:40:43.685Z",
-   "lastSuccessAt": "2026-12-27T16:40:43.685Z",
+   "checkedAt": "2026-12-28T01:39:53.976Z",
+   "lastSuccessAt": "2026-12-28T01:39:53.976Z",
    "outcome": "ok",
    "status": 200,
    "items": 15
@@ -233,6 +240,36 @@
    "tier": "digest",
    "firstSeenAt": "2026-12-27T02:27:12.645Z",
    "unit": "智能医学学院"
+  },
+  {
+   "id": "907907b7152d99a5",
+   "sourceId": "nursing-tzgg",
+   "sourceName": "护理学院·通知公告",
+   "school": "4121010160",
+   "title": "明晰开题规范，夯实科研根基—— 护理学院举办本科毕业论文开题报告撰写指导培训会",
+   "url": "https://hlxy.jzmu.edu.cn/info/1076/3481.htm",
+   "date": "2026-10-22",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T01:39:54.002Z",
+   "unit": "护理学院"
+  },
+  {
+   "id": "e8c4bb8b89f09da5",
+   "sourceId": "nursing-tzgg",
+   "sourceName": "护理学院·通知公告",
+   "school": "4121010160",
+   "title": "护耀青春，拨穗启航——护理学院2026届毕业典礼暨学位授予仪式",
+   "url": "https://hlxy.jzmu.edu.cn/info/1076/3462.htm",
+   "date": "2026-06-25",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T01:39:54.002Z",
+   "unit": "护理学院"
   },
   {
    "id": "161776d758a35a46",
@@ -338,6 +375,21 @@
    "tier": "digest",
    "firstSeenAt": "2026-12-27T02:27:12.645Z",
    "unit": "智能医学学院"
+  },
+  {
+   "id": "f276e85cc120f874",
+   "sourceId": "nursing-tzgg",
+   "sourceName": "护理学院·通知公告",
+   "school": "4121010160",
+   "title": "护理学院明确论文署名单位的指导意见",
+   "url": "https://hlxy.jzmu.edu.cn/info/1150/3140.htm",
+   "date": "2025-01-06",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T01:39:54.002Z",
+   "unit": "护理学院"
   },
   {
    "id": "903fe23006f312e8",

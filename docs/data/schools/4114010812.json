@@ -3,15 +3,23 @@
  "name": "吕梁学院",
  "province": "山西省",
  "city": "吕梁市",
- "generatedAt": "2026-12-27T21:33:45.054Z",
- "total": 0,
- "bySource": [],
+ "generatedAt": "2026-12-28T01:46:32.723Z",
+ "total": 3,
+ "bySource": [
+  {
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "count": 3
+  }
+ ],
  "units": [
   {
    "id": "教务",
    "name": "教务",
-   "sources": [],
-   "count": 0
+   "sources": [
+    "教务·通知公告"
+   ],
+   "count": 3
   }
  ],
  "sourceCatalog": [
@@ -25,12 +33,58 @@
  "sourceChecks": {
   "jwc-tzgg": {
    "name": "教务·通知公告",
-   "checkedAt": "2026-12-27T16:37:05.948Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-28T01:36:40.274Z",
+   "lastSuccessAt": "2026-12-28T01:36:40.274Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 8
   }
  },
- "items": []
+ "items": [
+  {
+   "id": "eacb038c2c38aeb4",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4114010812",
+   "title": "关于做好2026-2027学年第2学期交口基地实训选课工作安排",
+   "url": "https://jwc.llu.edu.cn/info/1875/16165.htm",
+   "date": "2026-12-18",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T01:36:40.295Z",
+   "unit": "教务"
+  },
+  {
+   "id": "fd30221b2164a905",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4114010812",
+   "title": "关于做好2027届本科毕业论文（设计）工作的通知",
+   "url": "https://jwc.llu.edu.cn/info/1875/16155.htm",
+   "date": "2026-12-18",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T01:36:40.295Z",
+   "unit": "教务"
+  },
+  {
+   "id": "09e619ac77c30aae",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4114010812",
+   "title": "关于做好2027年全国硕士研究生招生考试考生服务保障工作的温馨提示",
+   "url": "https://jwc.llu.edu.cn/info/1875/16145.htm",
+   "date": "2026-12-18",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T01:36:40.295Z",
+   "unit": "教务"
+  }
+ ]
 }

@@ -3,13 +3,13 @@
  "name": "东北石油大学",
  "province": "黑龙江省",
  "city": "大庆市",
- "generatedAt": "2026-12-27T21:33:45.054Z",
- "total": 54,
+ "generatedAt": "2026-12-28T01:46:32.723Z",
+ "total": 72,
  "bySource": [
   {
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
-   "count": 11
+   "count": 12
   },
   {
    "sourceId": "info-tzgg",
@@ -24,7 +24,7 @@
   {
    "sourceId": "materials-tzgg",
    "sourceName": "新能源与材料学院·通知公告",
-   "count": 7
+   "count": 12
   },
   {
    "sourceId": "me-tzgg",
@@ -35,6 +35,11 @@
    "sourceId": "physics-tzgg",
    "sourceName": "物理与电子工程学院·通知公告",
    "count": 15
+  },
+  {
+   "sourceId": "chemeng-tzgg",
+   "sourceName": "化学化工学院·通知公告",
+   "count": 12
   }
  ],
  "units": [
@@ -47,10 +52,10 @@
    "count": 15
   },
   {
-   "id": "数学与统计学院",
-   "name": "数学与统计学院",
+   "id": "化学化工学院",
+   "name": "化学化工学院",
    "sources": [
-    "数学与统计学院·通知公告"
+    "化学化工学院·通知公告"
    ],
    "count": 12
   },
@@ -60,7 +65,23 @@
    "sources": [
     "教务·通知公告"
    ],
-   "count": 11
+   "count": 12
+  },
+  {
+   "id": "数学与统计学院",
+   "name": "数学与统计学院",
+   "sources": [
+    "数学与统计学院·通知公告"
+   ],
+   "count": 12
+  },
+  {
+   "id": "新能源与材料学院",
+   "name": "新能源与材料学院",
+   "sources": [
+    "新能源与材料学院·通知公告"
+   ],
+   "count": 12
   },
   {
    "id": "机械科学与工程学院",
@@ -71,26 +92,12 @@
    "count": 7
   },
   {
-   "id": "新能源与材料学院",
-   "name": "新能源与材料学院",
-   "sources": [
-    "新能源与材料学院·通知公告"
-   ],
-   "count": 7
-  },
-  {
    "id": "电气信息工程学院",
    "name": "电气信息工程学院",
    "sources": [
     "电气信息工程学院·通知公告"
    ],
    "count": 2
-  },
-  {
-   "id": "化学化工学院",
-   "name": "化学化工学院",
-   "sources": [],
-   "count": 0
   }
  ],
  "sourceCatalog": [
@@ -140,62 +147,78 @@
  "sourceChecks": {
   "jwc-tzgg": {
    "name": "教务·通知公告",
-   "checkedAt": "2026-12-27T02:33:09.439Z",
-   "lastSuccessAt": "2026-12-27T02:33:09.439Z",
+   "checkedAt": "2026-12-28T01:43:13.299Z",
+   "lastSuccessAt": "2026-12-28T01:43:13.299Z",
    "outcome": "ok",
    "status": 200,
    "items": 15
   },
   "math-tzgg": {
    "name": "数学与统计学院·通知公告",
-   "checkedAt": "2026-12-27T02:33:06.972Z",
-   "lastSuccessAt": "2026-12-27T02:33:06.972Z",
+   "checkedAt": "2026-12-28T01:43:10.894Z",
+   "lastSuccessAt": "2026-12-28T01:43:10.894Z",
    "outcome": "ok",
    "status": 200,
    "items": 27
   },
   "chemeng-tzgg": {
    "name": "化学化工学院·通知公告",
-   "checkedAt": "2026-12-27T02:33:06.972Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-28T01:43:10.894Z",
+   "lastSuccessAt": "2026-12-28T01:43:10.894Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 27
   },
   "me-tzgg": {
    "name": "机械科学与工程学院·通知公告",
-   "checkedAt": "2026-12-27T02:33:06.972Z",
-   "lastSuccessAt": "2026-12-27T02:33:06.972Z",
+   "checkedAt": "2026-12-28T01:43:10.894Z",
+   "lastSuccessAt": "2026-12-28T01:43:10.894Z",
    "outcome": "ok",
    "status": 200,
    "items": 26
   },
   "materials-tzgg": {
    "name": "新能源与材料学院·通知公告",
-   "checkedAt": "2026-12-27T02:33:06.972Z",
-   "lastSuccessAt": "2026-12-27T02:33:06.972Z",
+   "checkedAt": "2026-12-28T01:43:10.894Z",
+   "lastSuccessAt": "2026-12-28T01:43:10.894Z",
    "outcome": "ok",
    "status": 200,
    "items": 59
   },
   "physics-tzgg": {
    "name": "物理与电子工程学院·通知公告",
-   "checkedAt": "2026-12-27T02:33:06.972Z",
-   "lastSuccessAt": "2026-12-27T02:33:06.972Z",
+   "checkedAt": "2026-12-28T01:43:10.894Z",
+   "lastSuccessAt": "2026-12-28T01:43:10.894Z",
    "outcome": "ok",
    "status": 200,
    "items": 26
   },
   "info-tzgg": {
    "name": "电气信息工程学院·通知公告",
-   "checkedAt": "2026-12-27T02:33:06.972Z",
-   "lastSuccessAt": "2026-12-27T02:33:06.972Z",
+   "checkedAt": "2026-12-28T01:43:10.894Z",
+   "lastSuccessAt": "2026-12-28T01:43:10.894Z",
    "outcome": "ok",
    "status": 200,
    "items": 25
   }
  },
  "items": [
+  {
+   "id": "875fa385fb09424b",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4123010220",
+   "title": "关于2026-2027学年第二学期通识教育选修课（公选课）网上选课的通知",
+   "url": "https://jwc.nepu.edu.cn/info/1167/16312.htm",
+   "date": "2026-12-28",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2027-05-09",
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T01:43:13.322Z",
+   "unit": "教务"
+  },
   {
    "id": "16a9aa4713a3919e",
    "sourceId": "jwc-tzgg",
@@ -301,6 +324,21 @@
    "tier": "digest",
    "firstSeenAt": "2026-12-27T02:33:06.997Z",
    "unit": "物理与电子工程学院"
+  },
+  {
+   "id": "c3a81e25ca343c4a",
+   "sourceId": "chemeng-tzgg",
+   "sourceName": "化学化工学院·通知公告",
+   "school": "4123010220",
+   "title": "化学化工学院二零二七年春季学期本科生拟选用教材公示",
+   "url": "https://hgxy.nepu.edu.cn/info/1103/6322.htm",
+   "date": "2026-12-15",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T01:43:10.920Z",
+   "unit": "化学化工学院"
   },
   {
    "id": "8fbe4176d268b086",
@@ -439,6 +477,51 @@
    "unit": "教务"
   },
   {
+   "id": "a4c101f14980daf5",
+   "sourceId": "chemeng-tzgg",
+   "sourceName": "化学化工学院·通知公告",
+   "school": "4123010220",
+   "title": "东北石油大学2027年硕士研究生招生考试初试自命题科目考试大纲―物理化学",
+   "url": "https://hgxy.nepu.edu.cn/info/1103/6232.htm",
+   "date": "2026-10-12",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T01:43:10.920Z",
+   "unit": "化学化工学院"
+  },
+  {
+   "id": "384259a7dc7c7e6f",
+   "sourceId": "chemeng-tzgg",
+   "sourceName": "化学化工学院·通知公告",
+   "school": "4123010220",
+   "title": "东北石油大学2027年硕士研究生招生考试初试自命题科目考试大纲―化工原理",
+   "url": "https://hgxy.nepu.edu.cn/info/1103/6212.htm",
+   "date": "2026-10-12",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T01:43:10.920Z",
+   "unit": "化学化工学院"
+  },
+  {
+   "id": "d1543cfde207cfcd",
+   "sourceId": "chemeng-tzgg",
+   "sourceName": "化学化工学院·通知公告",
+   "school": "4123010220",
+   "title": "东北石油大学2027年全国硕士研究生招生考试初试自命题科目考试大纲―化学综合",
+   "url": "https://hgxy.nepu.edu.cn/info/1103/6202.htm",
+   "date": "2026-10-12",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T01:43:10.920Z",
+   "unit": "化学化工学院"
+  },
+  {
    "id": "65ac0266b1018009",
    "sourceId": "math-tzgg",
    "sourceName": "数学与统计学院·通知公告",
@@ -574,6 +657,21 @@
    "unit": "机械科学与工程学院"
   },
   {
+   "id": "59914a89adb97060",
+   "sourceId": "chemeng-tzgg",
+   "sourceName": "化学化工学院·通知公告",
+   "school": "4123010220",
+   "title": "二零二六年秋季学期本科生拟选用教材公示",
+   "url": "https://hgxy.nepu.edu.cn/info/1103/5562.htm",
+   "date": "2026-07-03",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T01:43:10.920Z",
+   "unit": "化学化工学院"
+  },
+  {
    "id": "fd2b7bbc2178b5d2",
    "sourceId": "materials-tzgg",
    "sourceName": "新能源与材料学院·通知公告",
@@ -689,7 +787,9 @@
    "date": "2026-05-20",
    "tag": null,
    "category": null,
-   "alsoIn": [],
+   "alsoIn": [
+    "化学化工学院·通知公告"
+   ],
    "tier": "urgent",
    "firstSeenAt": "2026-12-27T02:33:06.997Z",
    "unit": "新能源与材料学院"
@@ -725,6 +825,96 @@
    "unit": "教务"
   },
   {
+   "id": "bc25e2d28c74c283",
+   "sourceId": "chemeng-tzgg",
+   "sourceName": "化学化工学院·通知公告",
+   "school": "4123010220",
+   "title": "东北石油大学化学化工学院2026年硕士研究生第五轮次调剂复试成绩公示",
+   "url": "https://hgxy.nepu.edu.cn/info/1103/5342.htm",
+   "date": "2026-04-17",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T01:43:10.920Z",
+   "unit": "化学化工学院"
+  },
+  {
+   "id": "6ac7a88b19a6d993",
+   "sourceId": "chemeng-tzgg",
+   "sourceName": "化学化工学院·通知公告",
+   "school": "4123010220",
+   "title": "东北石油大学化学化工学院2026年硕士研究生招生第五批次调剂复试名单",
+   "url": "https://hgxy.nepu.edu.cn/info/1103/5332.htm",
+   "date": "2026-04-17",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T01:43:10.920Z",
+   "unit": "化学化工学院"
+  },
+  {
+   "id": "5ad95379a301318e",
+   "sourceId": "chemeng-tzgg",
+   "sourceName": "化学化工学院·通知公告",
+   "school": "4123010220",
+   "title": "东北石油大学化学化工学院2026年硕士研究生第四轮次调剂复试成绩公示",
+   "url": "https://hgxy.nepu.edu.cn/info/1103/5302.htm",
+   "date": "2026-04-15",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T01:43:10.920Z",
+   "unit": "化学化工学院"
+  },
+  {
+   "id": "44ac3b5b1a4e5454",
+   "sourceId": "chemeng-tzgg",
+   "sourceName": "化学化工学院·通知公告",
+   "school": "4123010220",
+   "title": "东北石油大学化学化工学院2026年硕士研究生招生第四批次调剂复试名单",
+   "url": "https://hgxy.nepu.edu.cn/info/1103/5292.htm",
+   "date": "2026-04-14",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T01:43:10.920Z",
+   "unit": "化学化工学院"
+  },
+  {
+   "id": "8aa9ee0bb4a790ae",
+   "sourceId": "chemeng-tzgg",
+   "sourceName": "化学化工学院·通知公告",
+   "school": "4123010220",
+   "title": "东北石油大学化学化工学院2026年硕士研究生第三轮次调剂复试成绩公示",
+   "url": "https://hgxy.nepu.edu.cn/info/1103/5282.htm",
+   "date": "2026-04-12",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T01:43:10.920Z",
+   "unit": "化学化工学院"
+  },
+  {
+   "id": "0a6fbc666d7cbd8d",
+   "sourceId": "chemeng-tzgg",
+   "sourceName": "化学化工学院·通知公告",
+   "school": "4123010220",
+   "title": "东北石油大学化学化工学院2026年硕士研究生第三批次调剂复试名单",
+   "url": "https://hgxy.nepu.edu.cn/info/1103/5272.htm",
+   "date": "2026-04-11",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T01:43:10.920Z",
+   "unit": "化学化工学院"
+  },
+  {
    "id": "b93cddc5aca2310b",
    "sourceId": "me-tzgg",
    "sourceName": "机械科学与工程学院·通知公告",
@@ -738,6 +928,21 @@
    "tier": "digest",
    "firstSeenAt": "2026-12-27T02:33:06.997Z",
    "unit": "机械科学与工程学院"
+  },
+  {
+   "id": "dc6447a601d71c43",
+   "sourceId": "chemeng-tzgg",
+   "sourceName": "化学化工学院·通知公告",
+   "school": "4123010220",
+   "title": "东北石油大学化学化工学院2026年硕士研究生第二轮次调剂复试成绩公示",
+   "url": "https://hgxy.nepu.edu.cn/info/1103/5262.htm",
+   "date": "2026-04-09",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T01:43:10.920Z",
+   "unit": "化学化工学院"
   },
   {
    "id": "5eeae81ed04e3b31",
@@ -981,6 +1186,66 @@
    "unit": "物理与电子工程学院"
   },
   {
+   "id": "4d03c3f67e1fc4b1",
+   "sourceId": "materials-tzgg",
+   "sourceName": "新能源与材料学院·通知公告",
+   "school": "4123010220",
+   "title": "东北石油大学2026年硕士研究生招生考试初试自命题科目考试大纲—化工原理",
+   "url": "https://xnyyclxy.nepu.edu.cn/info/1062/4322.htm",
+   "date": "2025-10-15",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T01:43:10.920Z",
+   "unit": "新能源与材料学院"
+  },
+  {
+   "id": "ba00af53db6260d2",
+   "sourceId": "materials-tzgg",
+   "sourceName": "新能源与材料学院·通知公告",
+   "school": "4123010220",
+   "title": "东北石油大学2026年硕士研究生招生考试初试自命题科目考试大纲—化学综合",
+   "url": "https://xnyyclxy.nepu.edu.cn/info/1062/4312.htm",
+   "date": "2025-10-15",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T01:43:10.920Z",
+   "unit": "新能源与材料学院"
+  },
+  {
+   "id": "55541fd6e6ad3c15",
+   "sourceId": "materials-tzgg",
+   "sourceName": "新能源与材料学院·通知公告",
+   "school": "4123010220",
+   "title": "东北石油大学2026年硕士研究生招生考试初试自命题科目考试大纲—物理化学",
+   "url": "https://xnyyclxy.nepu.edu.cn/info/1062/4302.htm",
+   "date": "2025-10-15",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T01:43:10.920Z",
+   "unit": "新能源与材料学院"
+  },
+  {
+   "id": "13f914f76e3cad5f",
+   "sourceId": "materials-tzgg",
+   "sourceName": "新能源与材料学院·通知公告",
+   "school": "4123010220",
+   "title": "东北石油大学2026年硕士研究生招生考试自命题科目考试大纲—工程热力学",
+   "url": "https://xnyyclxy.nepu.edu.cn/info/1062/4292.htm",
+   "date": "2025-10-13",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T01:43:10.920Z",
+   "unit": "新能源与材料学院"
+  },
+  {
    "id": "c6281c2da0067f7f",
    "sourceId": "physics-tzgg",
    "sourceName": "物理与电子工程学院·通知公告",
@@ -1009,6 +1274,22 @@
    "tier": "urgent",
    "firstSeenAt": "2026-12-27T02:33:06.997Z",
    "unit": "物理与电子工程学院"
+  },
+  {
+   "id": "82379d25f8c626d7",
+   "sourceId": "materials-tzgg",
+   "sourceName": "新能源与材料学院·通知公告",
+   "school": "4123010220",
+   "title": "新能源与材料学院关于2025年秋季学期本科生教学选用教材的公示",
+   "url": "https://xnyyclxy.nepu.edu.cn/info/1062/4132.htm",
+   "date": "2025-06-25",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2025-06-30",
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T01:43:10.920Z",
+   "unit": "新能源与材料学院"
   }
  ]
 }
