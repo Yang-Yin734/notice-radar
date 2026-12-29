@@ -1,0 +1,35 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//notice-radar//Campus DDL Calendar//ZH
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:天津外国语大学 · DDL 日历
+X-WR-CALDESC:天津外国语大学公开通知截止日期订阅日历（RFC 5545）
+X-WR-TIMEZONE:Asia/Shanghai
+BEGIN:VEVENT
+UID:a486001a14fa2647@notice-radar
+DTSTART;VALUE=DATE:20261209
+DTEND;VALUE=DATE:20261210
+SUMMARY:【截止】全国大学生电子商务“创新、创意及创业”挑战赛报名通知v
+DESCRIPTION:来源：求索荣誉学院·通知公告\n原文：https://mp.weixin.qq.com/s/fW354C7cKLnLXgU5tXozfQ
+URL:https://mp.weixin.qq.com/s/fW354C7cKLnLXgU5tXozfQ
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:明天截止：全国大学生电子商务“创新、创意及创业”挑战赛报名通知v
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:33893fcc2e28f45f@notice-radar
+DTSTART;VALUE=DATE:20270808
+DTEND;VALUE=DATE:20270809
+SUMMARY:【截止】求索荣誉学院2026年招生报名通知
+DESCRIPTION:来源：求索荣誉学院·通知公告\n原文：https://mp.weixin.qq.com/s/oy_i4LsfV4XI8sEJtQDceA
+URL:https://mp.weixin.qq.com/s/oy_i4LsfV4XI8sEJtQDceA
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:明天截止：求索荣誉学院2026年招生报名通知
+END:VALARM
+END:VEVENT
+END:VCALENDAR

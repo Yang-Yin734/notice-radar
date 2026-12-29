@@ -3,16 +3,60 @@
  "name": "北京农学院",
  "province": "北京市",
  "city": "",
- "generatedAt": "2026-12-29T12:29:54.926Z",
- "total": 3,
+ "generatedAt": "2026-12-29T20:36:28.244Z",
+ "total": 22,
  "bySource": [
+  {
+   "sourceId": "engineering-tzgg",
+   "sourceName": "智能科学与工程学院·通知公告",
+   "count": 10
+  },
+  {
+   "sourceId": "med-tzgg",
+   "sourceName": "动物科学技术学院·通知公告",
+   "count": 3
+  },
+  {
+   "sourceId": "forestry-tzgg",
+   "sourceName": "园林学院·通知公告",
+   "count": 4
+  },
   {
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
    "count": 3
+  },
+  {
+   "sourceId": "wfxy-tzgg",
+   "sourceName": "文法与城乡发展学院·通知公告",
+   "count": 2
   }
  ],
  "units": [
+  {
+   "id": "智能科学与工程学院",
+   "name": "智能科学与工程学院",
+   "sources": [
+    "智能科学与工程学院·通知公告"
+   ],
+   "count": 10
+  },
+  {
+   "id": "园林学院",
+   "name": "园林学院",
+   "sources": [
+    "园林学院·通知公告"
+   ],
+   "count": 4
+  },
+  {
+   "id": "动物科学技术学院",
+   "name": "动物科学技术学院",
+   "sources": [
+    "动物科学技术学院·通知公告"
+   ],
+   "count": 3
+  },
   {
    "id": "教务",
    "name": "教务",
@@ -22,28 +66,12 @@
    "count": 3
   },
   {
-   "id": "动物科学技术学院",
-   "name": "动物科学技术学院",
-   "sources": [],
-   "count": 0
-  },
-  {
    "id": "文法与城乡发展学院",
    "name": "文法与城乡发展学院",
-   "sources": [],
-   "count": 0
-  },
-  {
-   "id": "园林学院",
-   "name": "园林学院",
-   "sources": [],
-   "count": 0
-  },
-  {
-   "id": "智能科学与工程学院",
-   "name": "智能科学与工程学院",
-   "sources": [],
-   "count": 0
+   "sources": [
+    "文法与城乡发展学院·通知公告"
+   ],
+   "count": 2
   }
  ],
  "sourceCatalog": [
@@ -81,14 +109,239 @@
  "sourceChecks": {
   "jwc-tzgg": {
    "name": "教务·通知公告",
-   "checkedAt": "2026-12-28T11:22:58.555Z",
-   "lastSuccessAt": "2026-12-28T11:22:58.555Z",
+   "checkedAt": "2026-12-29T20:27:06.044Z",
+   "lastSuccessAt": "2026-12-29T20:27:06.044Z",
    "outcome": "ok",
    "status": 200,
    "items": 15
+  },
+  "med-tzgg": {
+   "name": "动物科学技术学院·通知公告",
+   "checkedAt": "2026-12-29T20:27:02.069Z",
+   "lastSuccessAt": "2026-12-29T20:27:02.069Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 40
+  },
+  "forestry-tzgg": {
+   "name": "园林学院·通知公告",
+   "checkedAt": "2026-12-29T20:27:02.069Z",
+   "lastSuccessAt": "2026-12-29T20:27:02.069Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 49
+  },
+  "engineering-tzgg": {
+   "name": "智能科学与工程学院·通知公告",
+   "checkedAt": "2026-12-29T20:27:02.069Z",
+   "lastSuccessAt": "2026-12-29T20:27:02.069Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 54
+  },
+  "wfxy-tzgg": {
+   "name": "文法与城乡发展学院·通知公告",
+   "checkedAt": "2026-12-29T20:27:02.069Z",
+   "lastSuccessAt": "2026-12-29T20:27:02.069Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 12
   }
  },
  "items": [
+  {
+   "id": "ef9304c7b040f42a",
+   "sourceId": "engineering-tzgg",
+   "sourceName": "智能科学与工程学院·通知公告",
+   "school": "4111010020",
+   "title": "喜报！智能学院一项目入选北京市自然科学基金青年项目拟资助名单",
+   "url": "https://jsjxy.bua.edu.cn/info/1086/3739.htm",
+   "date": "2026-12-14",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-29T20:27:02.119Z",
+   "unit": "智能科学与工程学院"
+  },
+  {
+   "id": "96fb8892ea2ed4b7",
+   "sourceId": "med-tzgg",
+   "sourceName": "动物科学技术学院·通知公告",
+   "school": "4111010020",
+   "title": "动物科学技术学院关于开展2025—2026学年企业奖学金评选工作的通知",
+   "url": "https://dkxy.bua.edu.cn/info/1159/11843.htm",
+   "date": "2026-12-10",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "attachments": [
+    {
+     "name": "附件1：北京农学院动物科学技术学院企业奖学金申请表.docx",
+     "url": "https://dkxy.bua.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1470908563&wbfileid=18172028"
+    },
+    {
+     "name": "附件2：企业奖学金申请人员信息统计.xlsx",
+     "url": "https://dkxy.bua.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1470908563&wbfileid=18172027"
+    }
+   ],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-29T20:27:02.119Z",
+   "unit": "动物科学技术学院"
+  },
+  {
+   "id": "f8aab70132f98471",
+   "sourceId": "med-tzgg",
+   "sourceName": "动物科学技术学院·通知公告",
+   "school": "4111010020",
+   "title": "动物科学技术学院/动物医学院2026年冬季硕士研究生学位论文答辩通告",
+   "url": "https://dkxy.bua.edu.cn/info/1159/11792.htm",
+   "date": "2026-11-17",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-29T20:27:02.119Z",
+   "unit": "动物科学技术学院"
+  },
+  {
+   "id": "785dd5b819357745",
+   "sourceId": "forestry-tzgg",
+   "sourceName": "园林学院·通知公告",
+   "school": "4111010020",
+   "title": "2025-2026学年园林学院国家助学金、国家励志奖学金评选名单公示",
+   "url": "https://ylxy.bua.edu.cn/info/1094/3742.htm",
+   "date": "2026-11-10",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "attachments": [
+    {
+     "name": "2025-2026学年园林学院国家助学金、国家励志奖学金评选名单公示.xlsx",
+     "url": "https://ylxy.bua.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1517066136&wbfileid=18164226"
+    }
+   ],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-29T20:27:02.119Z",
+   "unit": "园林学院"
+  },
+  {
+   "id": "d1acaf2e1b5e4844",
+   "sourceId": "forestry-tzgg",
+   "sourceName": "园林学院·通知公告",
+   "school": "4111010020",
+   "title": "园林学院2025-2026年度三好学生评选公示",
+   "url": "https://ylxy.bua.edu.cn/info/1094/3733.htm",
+   "date": "2026-11-09",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-29T20:27:02.119Z",
+   "unit": "园林学院"
+  },
+  {
+   "id": "9e27d5c7cb474559",
+   "sourceId": "forestry-tzgg",
+   "sourceName": "园林学院·通知公告",
+   "school": "4111010020",
+   "title": "园林学院“青海省2027年度选调应届优秀大学毕业生” 推荐人员公示",
+   "url": "https://ylxy.bua.edu.cn/info/1094/3741.htm",
+   "date": "2026-11-09",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-29T20:27:02.119Z",
+   "unit": "园林学院"
+  },
+  {
+   "id": "e0e55b3be90779f7",
+   "sourceId": "forestry-tzgg",
+   "sourceName": "园林学院·通知公告",
+   "school": "4111010020",
+   "title": "关于园林学院拟确定2026年下半年党员发展对象的公示",
+   "url": "https://ylxy.bua.edu.cn/info/1094/3711.htm",
+   "date": "2026-10-28",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-29T20:27:02.119Z",
+   "unit": "园林学院"
+  },
+  {
+   "id": "6eac8e19b395c8ac",
+   "sourceId": "med-tzgg",
+   "sourceName": "动物科学技术学院·通知公告",
+   "school": "4111010020",
+   "title": "动物科学技术学院2026级新生班主任、班级助理选聘结果公示",
+   "url": "https://dkxy.bua.edu.cn/info/1159/11642.htm",
+   "date": "2026-07-22",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "attachments": [
+    {
+     "name": "2026级新生班主任、班级助理名单公示.pdf",
+     "url": "https://dkxy.bua.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1470908563&wbfileid=18127902"
+    }
+   ],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-29T20:27:02.119Z",
+   "unit": "动物科学技术学院"
+  },
+  {
+   "id": "576d00f60a8002c4",
+   "sourceId": "engineering-tzgg",
+   "sourceName": "智能科学与工程学院·通知公告",
+   "school": "4111010020",
+   "title": "智能科学与工程学院2025年冬季硕士研究生学位论文答辩通告",
+   "url": "https://jsjxy.bua.edu.cn/info/1131/3408.htm",
+   "date": "2025-11-27",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-29T20:27:02.119Z",
+   "unit": "智能科学与工程学院"
+  },
+  {
+   "id": "999d1dc4f6c297f8",
+   "sourceId": "engineering-tzgg",
+   "sourceName": "智能科学与工程学院·通知公告",
+   "school": "4111010020",
+   "title": "北京农学院2025级农业机器人微专业录取学生名单公示",
+   "url": "https://jsjxy.bua.edu.cn/info/1131/3326.htm",
+   "date": "2025-09-19",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-29T20:27:02.119Z",
+   "unit": "智能科学与工程学院"
+  },
+  {
+   "id": "6b6e7d345c0200ed",
+   "sourceId": "engineering-tzgg",
+   "sourceName": "智能科学与工程学院·通知公告",
+   "school": "4111010020",
+   "title": "2025年北京农学院第一届大学生AI数智素养创新大赛获奖名单公示",
+   "url": "https://jsjxy.bua.edu.cn/info/1131/3264.htm",
+   "date": "2025-07-15",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "attachments": [
+    {
+     "name": "2025年北京农学院第一届大学生AI数智素养创新大赛获奖名单2025.07.14.xlsx",
+     "url": "https://jsjxy.bua.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1469054211&wbfileid=16012107"
+    }
+   ],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-29T20:27:02.119Z",
+   "unit": "智能科学与工程学院"
+  },
   {
    "id": "411244501730cab0",
    "sourceId": "jwc-tzgg",
@@ -133,6 +386,126 @@
    "tier": "digest",
    "firstSeenAt": "2026-12-28T11:22:58.561Z",
    "unit": "教务"
+  },
+  {
+   "id": "75d59af9a784db0c",
+   "sourceId": "engineering-tzgg",
+   "sourceName": "智能科学与工程学院·通知公告",
+   "school": "4111010020",
+   "title": "毕业生情况",
+   "url": "https://jsjxy.bua.edu.cn/zsjy/bysqk.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-29T20:27:02.119Z",
+   "unit": "智能科学与工程学院"
+  },
+  {
+   "id": "41cf0d8961ae41dd",
+   "sourceId": "engineering-tzgg",
+   "sourceName": "智能科学与工程学院·通知公告",
+   "school": "4111010020",
+   "title": "智能学院召开2025届毕业生就业工作推进会",
+   "url": "https://jsjxy.bua.edu.cn/info/1125/3217.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-29T20:27:02.119Z",
+   "unit": "智能科学与工程学院"
+  },
+  {
+   "id": "e1b1ac5395ad4ca1",
+   "sourceId": "engineering-tzgg",
+   "sourceName": "智能科学与工程学院·通知公告",
+   "school": "4111010020",
+   "title": "智能榜样｜优秀毕业生孙祖泉：物联织就绿林梦，少年不负北农恩",
+   "url": "https://jsjxy.bua.edu.cn/info/1125/3631.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-29T20:27:02.119Z",
+   "unit": "智能科学与工程学院"
+  },
+  {
+   "id": "ff37e2f4a4bb3651",
+   "sourceId": "engineering-tzgg",
+   "sourceName": "智能科学与工程学院·通知公告",
+   "school": "4111010020",
+   "title": "智能榜样｜优秀毕业生吕方正：以稳心笃行守初心以恒久坚持赴韶华",
+   "url": "https://jsjxy.bua.edu.cn/info/1125/3628.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-29T20:27:02.119Z",
+   "unit": "智能科学与工程学院"
+  },
+  {
+   "id": "82b941fca86712be",
+   "sourceId": "engineering-tzgg",
+   "sourceName": "智能科学与工程学院·通知公告",
+   "school": "4111010020",
+   "title": "智能榜样｜优秀毕业生朱思宇：勤学不辍，厚积致远",
+   "url": "https://jsjxy.bua.edu.cn/info/1125/3622.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-29T20:27:02.119Z",
+   "unit": "智能科学与工程学院"
+  },
+  {
+   "id": "9ff0425d6bb39bd6",
+   "sourceId": "engineering-tzgg",
+   "sourceName": "智能科学与工程学院·通知公告",
+   "school": "4111010020",
+   "title": "智能榜样｜优秀毕业生宋沛泽：以志愿为笔，书写青春画卷",
+   "url": "https://jsjxy.bua.edu.cn/info/1125/3619.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-29T20:27:02.119Z",
+   "unit": "智能科学与工程学院"
+  },
+  {
+   "id": "ca95696811b4cae2",
+   "sourceId": "wfxy-tzgg",
+   "sourceName": "文法与城乡发展学院·通知公告",
+   "school": "4111010020",
+   "title": "关于“《北京市基本农田保护条例》后评估”项目绩效支出情况的公示",
+   "url": "https://wfxy.bua.edu.cn/info/1068/1112.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-29T20:27:02.119Z",
+   "unit": "文法与城乡发展学院"
+  },
+  {
+   "id": "58d98c407d4a6c4f",
+   "sourceId": "wfxy-tzgg",
+   "sourceName": "文法与城乡发展学院·通知公告",
+   "school": "4111010020",
+   "title": "关于“农村社会事业发展评价”项目绩效支出情况的公示",
+   "url": "https://wfxy.bua.edu.cn/info/1068/1113.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-29T20:27:02.119Z",
+   "unit": "文法与城乡发展学院"
   }
  ]
 }

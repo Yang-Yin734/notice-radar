@@ -3,16 +3,52 @@
  "name": "河北北方学院",
  "province": "河北省",
  "city": "张家口市",
- "generatedAt": "2026-12-29T12:29:54.926Z",
- "total": 8,
+ "generatedAt": "2026-12-29T20:36:28.244Z",
+ "total": 46,
  "bySource": [
   {
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
    "count": 8
+  },
+  {
+   "sourceId": "zy-tzgg",
+   "sourceName": "中医学院·通知公告",
+   "count": 6
+  },
+  {
+   "sourceId": "foreign-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "count": 8
+  },
+  {
+   "sourceId": "med-tzgg",
+   "sourceName": "第一临床医学院·通知公告",
+   "count": 15
+  },
+  {
+   "sourceId": "yxjy-tzgg",
+   "sourceName": "医学检验学院·通知公告",
+   "count": 9
   }
  ],
  "units": [
+  {
+   "id": "第一临床医学院",
+   "name": "第一临床医学院",
+   "sources": [
+    "第一临床医学院·通知公告"
+   ],
+   "count": 15
+  },
+  {
+   "id": "医学检验学院",
+   "name": "医学检验学院",
+   "sources": [
+    "医学检验学院·通知公告"
+   ],
+   "count": 9
+  },
   {
    "id": "教务",
    "name": "教务",
@@ -22,28 +58,20 @@
    "count": 8
   },
   {
-   "id": "第一临床医学院",
-   "name": "第一临床医学院",
-   "sources": [],
-   "count": 0
-  },
-  {
    "id": "外国语学院",
    "name": "外国语学院",
-   "sources": [],
-   "count": 0
-  },
-  {
-   "id": "医学检验学院",
-   "name": "医学检验学院",
-   "sources": [],
-   "count": 0
+   "sources": [
+    "外国语学院·通知公告"
+   ],
+   "count": 8
   },
   {
    "id": "中医学院",
    "name": "中医学院",
-   "sources": [],
-   "count": 0
+   "sources": [
+    "中医学院·通知公告"
+   ],
+   "count": 6
   }
  ],
  "sourceCatalog": [
@@ -81,11 +109,43 @@
  "sourceChecks": {
   "jwc-tzgg": {
    "name": "教务·通知公告",
-   "checkedAt": "2026-12-27T16:34:15.856Z",
-   "lastSuccessAt": "2026-12-14T03:57:16.231Z",
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-29T20:32:39.723Z",
+   "lastSuccessAt": "2026-12-29T20:32:39.723Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 20
+  },
+  "med-tzgg": {
+   "name": "第一临床医学院·通知公告",
+   "checkedAt": "2026-12-29T20:32:37.794Z",
+   "lastSuccessAt": "2026-12-29T20:32:37.794Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 85
+  },
+  "zy-tzgg": {
+   "name": "中医学院·通知公告",
+   "checkedAt": "2026-12-29T20:32:37.794Z",
+   "lastSuccessAt": "2026-12-29T20:32:37.794Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 10
+  },
+  "foreign-tzgg": {
+   "name": "外国语学院·通知公告",
+   "checkedAt": "2026-12-29T20:32:37.794Z",
+   "lastSuccessAt": "2026-12-29T20:32:37.794Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 12
+  },
+  "yxjy-tzgg": {
+   "name": "医学检验学院·通知公告",
+   "checkedAt": "2026-12-29T20:32:37.794Z",
+   "lastSuccessAt": "2026-12-29T20:32:37.794Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 19
   }
  },
  "items": [
@@ -135,6 +195,21 @@
    "unit": "教务"
   },
   {
+   "id": "4816cee8423837d7",
+   "sourceId": "zy-tzgg",
+   "sourceName": "中医学院·通知公告",
+   "school": "4113010092",
+   "title": "关于拟确定曾甜等16名同志为党的发展对象的公示",
+   "url": "https://zy.hebeinu.edu.cn/index.php?s=/Show/index/cid/47/id/1335.html",
+   "date": "2026-11-12",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-29T20:32:37.851Z",
+   "unit": "中医学院"
+  },
+  {
    "id": "92d6d484302e0524",
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
@@ -182,6 +257,51 @@
    "unit": "教务"
   },
   {
+   "id": "194235d4dca38543",
+   "sourceId": "zy-tzgg",
+   "sourceName": "中医学院·通知公告",
+   "school": "4113010092",
+   "title": "关于拟确定关旭等45名同志为入党积极分子的公示",
+   "url": "https://zy.hebeinu.edu.cn/index.php?s=/Show/index/cid/47/id/1317.html",
+   "date": "2026-10-08",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-29T20:32:37.851Z",
+   "unit": "中医学院"
+  },
+  {
+   "id": "3f106166bc2ff425",
+   "sourceId": "foreign-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "school": "4113010092",
+   "title": "外国语学院关于2026年国家助学金评选名单的公示",
+   "url": "https://wgy.hebeinu.edu.cn/index.php?s=/Show/index/cid/46/id/693.html",
+   "date": "2026-09-21",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-29T20:32:37.851Z",
+   "unit": "外国语学院"
+  },
+  {
+   "id": "60e6afc53fc69471",
+   "sourceId": "foreign-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "school": "4113010092",
+   "title": "外国语学院2025-2026学年国家奖学金初选情况公示",
+   "url": "https://wgy.hebeinu.edu.cn/index.php?s=/Show/index/cid/46/id/686.html",
+   "date": "2026-09-15",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-29T20:32:37.851Z",
+   "unit": "外国语学院"
+  },
+  {
    "id": "b6bcb8f8f7d968c2",
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
@@ -197,6 +317,21 @@
    "unit": "教务"
   },
   {
+   "id": "4ce91120cf077a15",
+   "sourceId": "zy-tzgg",
+   "sourceName": "中医学院·通知公告",
+   "school": "4113010092",
+   "title": "中医学院关于2026-2027学年家庭经济困难认定名单的公示",
+   "url": "https://zy.hebeinu.edu.cn/index.php?s=/Show/index/cid/47/id/1306.html",
+   "date": "2026-09-09",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-29T20:32:37.851Z",
+   "unit": "中医学院"
+  },
+  {
    "id": "9ccabbdec3f17ecb",
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
@@ -210,6 +345,513 @@
    "tier": "urgent",
    "firstSeenAt": "2026-12-13T17:20:52.384Z",
    "unit": "教务"
+  },
+  {
+   "id": "ea7553718a1690da",
+   "sourceId": "med-tzgg",
+   "sourceName": "第一临床医学院·通知公告",
+   "school": "4113010092",
+   "title": "河北北方学院第一临床医学院2026年预推荐优秀应届本科毕业生免试攻读研究生名单",
+   "url": "https://dylcyxy.hebeinu.edu.cn/web/article/2099326494028914689.html",
+   "date": "2026-09-05",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-29T20:32:37.851Z",
+   "unit": "第一临床医学院"
+  },
+  {
+   "id": "a61e62fbbba0ee38",
+   "sourceId": "foreign-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "school": "4113010092",
+   "title": "2026年外国语学院拟推荐优秀应届毕业生免试攻读研究生汇总表公示",
+   "url": "https://wgy.hebeinu.edu.cn/index.php?s=/Show/index/cid/46/id/651.html",
+   "date": "2026-09-04",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-29T20:32:37.851Z",
+   "unit": "外国语学院"
+  },
+  {
+   "id": "80b0b242cc650ba4",
+   "sourceId": "med-tzgg",
+   "sourceName": "第一临床医学院·通知公告",
+   "school": "4113010092",
+   "title": "第一临床医学院医学部2026年优秀教师公示",
+   "url": "https://dylcyxy.hebeinu.edu.cn/web/article/2095045289494241282.html",
+   "date": "2026-09-02",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-29T20:32:37.851Z",
+   "unit": "第一临床医学院"
+  },
+  {
+   "id": "a508b880d97f256b",
+   "sourceId": "foreign-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "school": "4113010092",
+   "title": "河北北方学院外国语学院推荐优秀应届本科毕业生免试攻读研究生工作实施细则",
+   "url": "https://wgy.hebeinu.edu.cn/index.php?s=/Show/index/cid/46/id/650.html",
+   "date": "2026-09-01",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-29T20:32:37.851Z",
+   "unit": "外国语学院"
+  },
+  {
+   "id": "ef8e821e1a7d7893",
+   "sourceId": "zy-tzgg",
+   "sourceName": "中医学院·通知公告",
+   "school": "4113010092",
+   "title": "中医学院关于2026年“优秀教师”及实验系列“优秀教育工作者”评选结果的公示",
+   "url": "https://zy.hebeinu.edu.cn/index.php?s=/Show/index/cid/47/id/1288.html",
+   "date": "2026-08-31",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-29T20:32:37.851Z",
+   "unit": "中医学院"
+  },
+  {
+   "id": "daff9ae05dc6294d",
+   "sourceId": "zy-tzgg",
+   "sourceName": "中医学院·通知公告",
+   "school": "4113010092",
+   "title": "中医学院2026年职称评审推荐情况公示",
+   "url": "https://zy.hebeinu.edu.cn/index.php?s=/Show/index/cid/47/id/1285.html",
+   "date": "2026-08-26",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-29T20:32:37.851Z",
+   "unit": "中医学院"
+  },
+  {
+   "id": "2636826ef0ba9c15",
+   "sourceId": "foreign-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "school": "4113010092",
+   "title": "外国语学院2026年上半年-发展对象公示（学生）",
+   "url": "https://wgy.hebeinu.edu.cn/index.php?s=/Show/index/cid/46/id/620.html",
+   "date": "2026-05-21",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-29T20:32:37.851Z",
+   "unit": "外国语学院"
+  },
+  {
+   "id": "428036b7290703a6",
+   "sourceId": "zy-tzgg",
+   "sourceName": "中医学院·通知公告",
+   "school": "4113010092",
+   "title": "关于确定杨玉言等13名同志为党员发展对象情况公示",
+   "url": "https://zy.hebeinu.edu.cn/index.php?s=/Show/index/cid/47/id/1262.html",
+   "date": "2026-05-20",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-29T20:32:37.851Z",
+   "unit": "中医学院"
+  },
+  {
+   "id": "352131ea9409e78c",
+   "sourceId": "foreign-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "school": "4113010092",
+   "title": "2026年“用外语讲好中国故事” 短视频初赛结果公示",
+   "url": "https://wgy.hebeinu.edu.cn/index.php?s=/Show/index/cid/46/id/618.html",
+   "date": "2026-05-20",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-29T20:32:37.851Z",
+   "unit": "外国语学院"
+  },
+  {
+   "id": "1d7866910303916d",
+   "sourceId": "med-tzgg",
+   "sourceName": "第一临床医学院·通知公告",
+   "school": "4113010092",
+   "title": "河北北方学院2026年硕士研究生招生临床医学调剂考生拟录取名单",
+   "url": "https://dylcyxy.hebeinu.edu.cn/web/article/2058935070159069186.html",
+   "date": "2026-04-29",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "attachments": [
+    {
+     "name": "河北北方学院2026年硕士研究生招生临床医学调剂考生拟录取名单.pdf",
+     "url": "https://dylcyxy.hebeinu.edu.cn/upload/file/20260429/1777452488925398.pdf"
+    }
+   ],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-29T20:32:37.851Z",
+   "unit": "第一临床医学院"
+  },
+  {
+   "id": "11852703d270b9af",
+   "sourceId": "foreign-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "school": "4113010092",
+   "title": "学科教学（英语）2026年硕士研究生招生第三轮调剂考生复试成绩及拟录取名单",
+   "url": "https://wgy.hebeinu.edu.cn/index.php?s=/Show/index/cid/46/id/604.html",
+   "date": "2026-04-15",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-29T20:32:37.851Z",
+   "unit": "外国语学院"
+  },
+  {
+   "id": "2d64606140f0d430",
+   "sourceId": "foreign-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "school": "4113010092",
+   "title": "学科教学（英语）2026年硕士研究生招生第三轮调剂复试考生名单",
+   "url": "https://wgy.hebeinu.edu.cn/index.php?s=/Show/index/cid/46/id/603.html",
+   "date": "2026-04-13",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-29T20:32:37.851Z",
+   "unit": "外国语学院"
+  },
+  {
+   "id": "2a504d60dd42ac1f",
+   "sourceId": "med-tzgg",
+   "sourceName": "第一临床医学院·通知公告",
+   "school": "4113010092",
+   "title": "河北北方学院2026届医学类毕业生冬季双选会圆满举办",
+   "url": "https://dylcyxy.hebeinu.edu.cn/web/article/2058935070029045761.html",
+   "date": "2025-12-22",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-29T20:32:37.851Z",
+   "unit": "第一临床医学院"
+  },
+  {
+   "id": "c795ef4785861d61",
+   "sourceId": "med-tzgg",
+   "sourceName": "第一临床医学院·通知公告",
+   "school": "4113010092",
+   "title": "第一临床医学院2025年教学工作表彰名单公示",
+   "url": "https://dylcyxy.hebeinu.edu.cn/web/article/2058935069961936898.html",
+   "date": "2025-12-18",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-29T20:32:37.851Z",
+   "unit": "第一临床医学院"
+  },
+  {
+   "id": "54b8a59288d54e25",
+   "sourceId": "med-tzgg",
+   "sourceName": "第一临床医学院·通知公告",
+   "school": "4113010092",
+   "title": "河北北方学院2025届医学类毕业生冬季双选会圆满举办",
+   "url": "https://dylcyxy.hebeinu.edu.cn/web/article/2058935069253099521.html",
+   "date": "2024-12-25",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-29T20:32:37.851Z",
+   "unit": "第一临床医学院"
+  },
+  {
+   "id": "901df1bb9cc17286",
+   "sourceId": "med-tzgg",
+   "sourceName": "第一临床医学院·通知公告",
+   "school": "4113010092",
+   "title": "河北北方学院2025届医学类毕业生冬季就业双选会邀请函",
+   "url": "https://dylcyxy.hebeinu.edu.cn/web/article/2058935069253099522.html",
+   "date": "2024-11-26",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "attachments": [
+    {
+     "name": "2025届医学类毕业生冬季就业双选会参会回执.docx",
+     "url": "https://mp.weixin.qq.com/s?__biz=MzIzNjM1MjAzMg==&mid=2247514041&idx=1&sn=a5e33abbe45f8174fa4193d8cc33b487&chksm=e96314abe69bb08276750d02e0150bea74413ffcbf409f91b2d777dfaf2c53db195d9a5ce2a8&scene=126&sessionid=1743557204&subscene=91&clicktime=1743557379&enterid=1743557379&key=daf9bdc5abc4e8d0729e50590dfdad3fa64f0fcb893bcdbfff005446c417ac1fe2ccd2c94815d9dcb0524403ebd0c3e9b05499bd146008b74cda1b08910aaddaaec871f2463a554e06d1b9fa369fdf606cc41b51b00072ec24cf23012021e8791625abd27a563ef34ea6dacb469cd2596058258c63241783066164d02830e66e&ascene=0&uin=ODkyMTA3NTYy&devicetype=Windows+10+x64&version=63090c33&lang=zh_CN&countrycode=CN&exportkey=n_ChQIAhIQKaCG5rVCJgHNsDSwjAuR%2FxLmAQIE97dBBAEAAAAAAIQYBzmJ7oUAAAAOpnltbLcz9gKNyK89dVj06lS9wQ2UfPwMjLVBSWPuavMHWheczKIkWQbdIjF%2FKokgl%2BeDFjBN4CuopGpG6DM2mt1Pg3Rc12qdG%2BRRqCEXIQOCjBI44F3LWvCStS3wsuYxXW%2BeuuDG2Yh3l6g83UVgtRUM2d1pCE5tXwNG0k3N4deo5NJU97JTNnAcj4ril6llRYqBe55K8ljJBim13mJW2xErzys%2B%2FU6zg2QKssA47jvLN8S03yRucrgLZb7E3FscZbqOxxQ3LUwPskByRpMk&acctmode=0&pass_ticket=4r3KaA%2FXPWrZu4zf2AH80JqaRC9zkgALbCXKqgxbGdgPFHLntY1ETpJT3Ri4Hl9w&wx_header=1&fasttmpl_type=0&fasttmpl_fullversion=7670126-zh_CN-zip&fasttmpl_flag=1"
+    }
+   ],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-29T20:32:37.851Z",
+   "unit": "第一临床医学院"
+  },
+  {
+   "id": "a61957830609e676",
+   "sourceId": "med-tzgg",
+   "sourceName": "第一临床医学院·通知公告",
+   "school": "4113010092",
+   "title": "第一临床医学院2021年毕业生专业分布",
+   "url": "https://dylcyxy.hebeinu.edu.cn/web/article/2058935068737200130.html",
+   "date": "2020-10-15",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-29T20:32:37.851Z",
+   "unit": "第一临床医学院"
+  },
+  {
+   "id": "20392c634843ef62",
+   "sourceId": "med-tzgg",
+   "sourceName": "第一临床医学院·通知公告",
+   "school": "4113010092",
+   "title": "第一临床医学院2020年毕业生专业分布",
+   "url": "https://dylcyxy.hebeinu.edu.cn/web/article/2058935068607176707.html",
+   "date": "2019-10-18",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-29T20:32:37.851Z",
+   "unit": "第一临床医学院"
+  },
+  {
+   "id": "2d6622f33f189d58",
+   "sourceId": "med-tzgg",
+   "sourceName": "第一临床医学院·通知公告",
+   "school": "4113010092",
+   "title": "毕业生团员鉴定表",
+   "url": "https://dylcyxy.hebeinu.edu.cn/web/article/2058935067193696257.html",
+   "date": "2019-08-29",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-29T20:32:37.851Z",
+   "unit": "第一临床医学院"
+  },
+  {
+   "id": "c7232f99004151a7",
+   "sourceId": "med-tzgg",
+   "sourceName": "第一临床医学院·通知公告",
+   "school": "4113010092",
+   "title": "河北北方学院学生缓考审批表",
+   "url": "https://dylcyxy.hebeinu.edu.cn/web/article/2058935065687941123.html",
+   "date": "2019-08-28",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-29T20:32:37.851Z",
+   "unit": "第一临床医学院"
+  },
+  {
+   "id": "42806184e4bb427f",
+   "sourceId": "med-tzgg",
+   "sourceName": "第一临床医学院·通知公告",
+   "school": "4113010092",
+   "title": "河北北方学院学生成绩变更审批表",
+   "url": "https://dylcyxy.hebeinu.edu.cn/web/article/2058935065687941122.html",
+   "date": "2018-10-28",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-29T20:32:37.851Z",
+   "unit": "第一临床医学院"
+  },
+  {
+   "id": "d144af309d62c879",
+   "sourceId": "med-tzgg",
+   "sourceName": "第一临床医学院·通知公告",
+   "school": "4113010092",
+   "title": "考试安排",
+   "url": "https://dylcyxy.hebeinu.edu.cn/web/class/2058934811685109762-1.html",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-29T20:32:37.851Z",
+   "unit": "第一临床医学院"
+  },
+  {
+   "id": "3fa7802215f689f1",
+   "sourceId": "med-tzgg",
+   "sourceName": "第一临床医学院·通知公告",
+   "school": "4113010092",
+   "title": "成绩查询",
+   "url": "https://jw.hebeinu.edu.cn",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-29T20:32:37.851Z",
+   "unit": "第一临床医学院"
+  },
+  {
+   "id": "f04ff72806b121b3",
+   "sourceId": "med-tzgg",
+   "sourceName": "第一临床医学院·通知公告",
+   "school": "4113010092",
+   "title": "学位授予",
+   "url": "https://dylcyxy.hebeinu.edu.cn/web/class/2058934812591079426-1.html",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-29T20:32:37.851Z",
+   "unit": "第一临床医学院"
+  },
+  {
+   "id": "aa7086225daafe66",
+   "sourceId": "yxjy-tzgg",
+   "sourceName": "医学检验学院·通知公告",
+   "school": "4113010092",
+   "title": "医学检验学院关于推荐教学管理先进集体和先进个人的公示",
+   "url": "https://yxjy.hebeinu.edu.cn/web/article/2117797476775358466.html",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-29T20:32:37.851Z",
+   "unit": "医学检验学院"
+  },
+  {
+   "id": "27fbf725d3774b24",
+   "sourceId": "yxjy-tzgg",
+   "sourceName": "医学检验学院·通知公告",
+   "school": "4113010092",
+   "title": "河北北方学院教材参编人员审核公示备案表",
+   "url": "https://yxjy.hebeinu.edu.cn/web/article/2114891426891882497.html",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-29T20:32:37.851Z",
+   "unit": "医学检验学院"
+  },
+  {
+   "id": "cb6ea0e9a080c1f7",
+   "sourceId": "yxjy-tzgg",
+   "sourceName": "医学检验学院·通知公告",
+   "school": "4113010092",
+   "title": "医学检验学院2025-2026学年第二学期教学质量评价优秀公示",
+   "url": "https://yxjy.hebeinu.edu.cn/web/article/2101844419382140929.html",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-29T20:32:37.851Z",
+   "unit": "医学检验学院"
+  },
+  {
+   "id": "9763b6f2423fff2d",
+   "sourceId": "yxjy-tzgg",
+   "sourceName": "医学检验学院·通知公告",
+   "school": "4113010092",
+   "title": "医学检验学院关于2026年国家奖学金、国家励志奖学金、国家助学金、校级优秀学生奖学金及校级先进班集体推荐名单的公示",
+   "url": "https://yxjy.hebeinu.edu.cn/web/article/2100898879223947265.html",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-29T20:32:37.851Z",
+   "unit": "医学检验学院"
+  },
+  {
+   "id": "783e3476094cf170",
+   "sourceId": "yxjy-tzgg",
+   "sourceName": "医学检验学院·通知公告",
+   "school": "4113010092",
+   "title": "医学检验学院关于2026-2027学年家庭经济困难认定学生名单的公示",
+   "url": "https://yxjy.hebeinu.edu.cn/web/article/2098303178300252162.html",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-29T20:32:37.851Z",
+   "unit": "医学检验学院"
+  },
+  {
+   "id": "c141a6bc29aaa690",
+   "sourceId": "yxjy-tzgg",
+   "sourceName": "医学检验学院·通知公告",
+   "school": "4113010092",
+   "title": "医学检验学院2027届优秀本科毕业生免试攻读研究生预推荐人选公示",
+   "url": "https://yxjy.hebeinu.edu.cn/web/article/2096914877215465473.html",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-29T20:32:37.851Z",
+   "unit": "医学检验学院"
+  },
+  {
+   "id": "55765a68d91389cd",
+   "sourceId": "yxjy-tzgg",
+   "sourceName": "医学检验学院·通知公告",
+   "school": "4113010092",
+   "title": "河北北方学院医学检验学院第六届医学检验技术形态学竞赛获奖名单",
+   "url": "https://yxjy.hebeinu.edu.cn/web/article/2061962101729796099.html",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-29T20:32:37.851Z",
+   "unit": "医学检验学院"
+  },
+  {
+   "id": "5fb7fd9ba5186f78",
+   "sourceId": "yxjy-tzgg",
+   "sourceName": "医学检验学院·通知公告",
+   "school": "4113010092",
+   "title": "医学检验学院召开2025版人才培养方案专家论证会",
+   "url": "https://yxjy.hebeinu.edu.cn/web/article/2061962098030419969.html",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-29T20:32:37.851Z",
+   "unit": "医学检验学院"
+  },
+  {
+   "id": "305aa64332974534",
+   "sourceId": "yxjy-tzgg",
+   "sourceName": "医学检验学院·通知公告",
+   "school": "4113010092",
+   "title": "我校医学检验技术专业教师在全国高等院校“人卫杯”医学检验青年教师说课与视频公开课竞赛中喜获佳绩",
+   "url": "https://yxjy.hebeinu.edu.cn/web/article/2061962097900396547.html",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-29T20:32:37.851Z",
+   "unit": "医学检验学院"
   }
  ]
 }

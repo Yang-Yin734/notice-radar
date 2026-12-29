@@ -3,18 +3,38 @@
  "name": "郑州大学",
  "province": "河南省",
  "city": "郑州市",
- "generatedAt": "2026-12-29T12:29:54.926Z",
- "total": 171,
+ "generatedAt": "2026-12-29T20:36:28.244Z",
+ "total": 225,
  "bySource": [
   {
-   "sourceId": "news",
-   "sourceName": "新闻网·综合",
-   "count": 36
+   "sourceId": "lifesci-tzgg",
+   "sourceName": "生命科学学院·通知公告",
+   "count": 11
+  },
+  {
+   "sourceId": "rsc-tzgg",
+   "sourceName": "人事部·通知公告",
+   "count": 21
+  },
+  {
+   "sourceId": "newlaw-tzgg",
+   "sourceName": "法学院·通知公告",
+   "count": 6
   },
   {
    "sourceId": "jwc-xwkd",
    "sourceName": "教务部·新闻快递",
+   "count": 26
+  },
+  {
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务部·通知公告",
    "count": 25
+  },
+  {
+   "sourceId": "news",
+   "sourceName": "新闻网·综合",
+   "count": 36
   },
   {
    "sourceId": "gs-xw",
@@ -22,9 +42,9 @@
    "count": 35
   },
   {
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务部·通知公告",
-   "count": 24
+   "sourceId": "hxx-tzgg",
+   "sourceName": "化学学院·通知公告",
+   "count": 7
   },
   {
    "sourceId": "sthj-notices",
@@ -32,14 +52,24 @@
    "count": 7
   },
   {
-   "sourceId": "rsc-tzgg",
-   "sourceName": "人事部·通知公告",
-   "count": 18
-  },
-  {
    "sourceId": "gs-gg",
    "sourceName": "研究生院·公告",
    "count": 26
+  },
+  {
+   "sourceId": "math-tzgg",
+   "sourceName": "数学与统计学院·通知公告",
+   "count": 12
+  },
+  {
+   "sourceId": "csai-tzgg",
+   "sourceName": "计算机与人工智能学院·通知公告",
+   "count": 4
+  },
+  {
+   "sourceId": "wuli-tzgg",
+   "sourceName": "物理学院·通知公告",
+   "count": 9
   }
  ],
  "units": [
@@ -59,7 +89,7 @@
     "教务部·新闻快递",
     "教务部·通知公告"
    ],
-   "count": 49
+   "count": 51
   },
   {
    "id": "新闻网",
@@ -75,7 +105,39 @@
    "sources": [
     "人事部·通知公告"
    ],
-   "count": 18
+   "count": 21
+  },
+  {
+   "id": "数学与统计学院",
+   "name": "数学与统计学院",
+   "sources": [
+    "数学与统计学院·通知公告"
+   ],
+   "count": 12
+  },
+  {
+   "id": "生命科学学院",
+   "name": "生命科学学院",
+   "sources": [
+    "生命科学学院·通知公告"
+   ],
+   "count": 11
+  },
+  {
+   "id": "物理学院",
+   "name": "物理学院",
+   "sources": [
+    "物理学院·通知公告"
+   ],
+   "count": 9
+  },
+  {
+   "id": "化学学院",
+   "name": "化学学院",
+   "sources": [
+    "化学学院·通知公告"
+   ],
+   "count": 7
   },
   {
    "id": "生态与环境学院",
@@ -88,38 +150,18 @@
   {
    "id": "法学院",
    "name": "法学院",
-   "sources": [],
-   "count": 0
-  },
-  {
-   "id": "化学学院",
-   "name": "化学学院",
-   "sources": [],
-   "count": 0
+   "sources": [
+    "法学院·通知公告"
+   ],
+   "count": 6
   },
   {
    "id": "计算机与人工智能学院",
    "name": "计算机与人工智能学院",
-   "sources": [],
-   "count": 0
-  },
-  {
-   "id": "生命科学学院",
-   "name": "生命科学学院",
-   "sources": [],
-   "count": 0
-  },
-  {
-   "id": "数学与统计学院",
-   "name": "数学与统计学院",
-   "sources": [],
-   "count": 0
-  },
-  {
-   "id": "物理学院",
-   "name": "物理学院",
-   "sources": [],
-   "count": 0
+   "sources": [
+    "计算机与人工智能学院·通知公告"
+   ],
+   "count": 4
   }
  ],
  "sourceCatalog": [
@@ -205,23 +247,23 @@
  "sourceChecks": {
   "jwc-tzgg": {
    "name": "教务部·通知公告",
-   "checkedAt": "2026-12-14T04:25:26.421Z",
-   "lastSuccessAt": "2026-12-13T16:08:25.404Z",
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-29T20:25:50.952Z",
+   "lastSuccessAt": "2026-12-29T20:25:50.952Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 15
   },
   "jwc-xwkd": {
    "name": "教务部·新闻快递",
-   "checkedAt": "2026-12-14T04:25:26.421Z",
-   "lastSuccessAt": "2026-12-13T16:08:25.404Z",
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-29T20:25:50.952Z",
+   "lastSuccessAt": "2026-12-29T20:25:50.952Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 15
   },
   "gs-gg": {
    "name": "研究生院·公告",
-   "checkedAt": "2026-12-14T04:25:26.421Z",
+   "checkedAt": "2026-12-29T20:25:50.952Z",
    "lastSuccessAt": "2026-12-10T20:14:27.011Z",
    "outcome": "network",
    "status": null,
@@ -229,7 +271,7 @@
   },
   "gs-xw": {
    "name": "研究生院·新闻",
-   "checkedAt": "2026-12-14T04:25:26.421Z",
+   "checkedAt": "2026-12-29T20:25:50.952Z",
    "lastSuccessAt": "2026-12-10T20:14:27.011Z",
    "outcome": "network",
    "status": null,
@@ -237,15 +279,15 @@
   },
   "rsc-tzgg": {
    "name": "人事部·通知公告",
-   "checkedAt": "2026-12-14T04:25:26.421Z",
-   "lastSuccessAt": "2026-12-13T16:08:25.404Z",
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-29T20:25:50.952Z",
+   "lastSuccessAt": "2026-12-29T20:25:50.952Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 14
   },
   "news": {
    "name": "新闻网·综合",
-   "checkedAt": "2026-12-14T04:25:26.421Z",
+   "checkedAt": "2026-12-29T20:25:50.952Z",
    "lastSuccessAt": "2026-12-10T20:14:27.011Z",
    "outcome": "network",
    "status": null,
@@ -253,62 +295,227 @@
   },
   "sthj-notices": {
    "name": "生态与环境学院·通知公告",
-   "checkedAt": "2026-12-14T04:25:26.421Z",
-   "lastSuccessAt": "2026-12-13T16:08:25.404Z",
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-29T20:25:50.952Z",
+   "lastSuccessAt": "2026-12-29T20:25:50.952Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 10
   },
   "csai-tzgg": {
    "name": "计算机与人工智能学院·通知公告",
-   "checkedAt": "2026-12-14T04:25:09.205Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-29T20:25:37.459Z",
+   "lastSuccessAt": "2026-12-29T20:25:37.459Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 10
   },
   "math-tzgg": {
    "name": "数学与统计学院·通知公告",
-   "checkedAt": "2026-12-14T04:25:09.205Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-29T20:25:37.459Z",
+   "lastSuccessAt": "2026-12-29T20:25:37.459Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 16
   },
   "hxx-tzgg": {
    "name": "化学学院·通知公告",
-   "checkedAt": "2026-12-14T04:25:09.205Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-29T20:25:37.459Z",
+   "lastSuccessAt": "2026-12-29T20:25:37.459Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 8
   },
   "wuli-tzgg": {
    "name": "物理学院·通知公告",
-   "checkedAt": "2026-12-14T04:25:09.205Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-29T20:25:37.459Z",
+   "lastSuccessAt": "2026-12-29T20:25:37.459Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 14
   },
   "newlaw-tzgg": {
    "name": "法学院·通知公告",
-   "checkedAt": "2026-12-14T04:25:09.205Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-29T20:25:37.459Z",
+   "lastSuccessAt": "2026-12-29T20:25:37.459Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 10
   },
   "lifesci-tzgg": {
    "name": "生命科学学院·通知公告",
-   "checkedAt": "2026-12-14T04:25:09.205Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-29T20:25:37.459Z",
+   "lastSuccessAt": "2026-12-29T20:25:37.459Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 15
   }
  },
  "items": [
+  {
+   "id": "27c1be3a31af970e",
+   "sourceId": "lifesci-tzgg",
+   "sourceName": "生命科学学院·通知公告",
+   "school": "zzu",
+   "title": "关于2026年我院“求是”计划人员聘期考核结果的公示",
+   "url": "https://www5.zzu.edu.cn/lifesci/info/1180/5290.htm",
+   "date": "2026-12-28",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-29T20:25:37.511Z",
+   "unit": "生命科学学院"
+  },
+  {
+   "id": "4fcf36111919fc63",
+   "sourceId": "rsc-tzgg",
+   "sourceName": "人事部·通知公告",
+   "school": "zzu",
+   "title": "关于教师岗位“1+X”聘期考核工作的通知",
+   "url": "https://www.zzu.edu.cn/tzcontent.jsp?urltype=news.NewsContentUrl&wbtreeid=1481&wbnewsid=89721",
+   "date": "2026-12-21",
+   "tag": null,
+   "category": "人事",
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-29T20:25:51.015Z",
+   "unit": "人事部"
+  },
+  {
+   "id": "617038095e36c481",
+   "sourceId": "rsc-tzgg",
+   "sourceName": "人事部·通知公告",
+   "school": "zzu",
+   "title": "关于做好2027年度高等学校教师资格考试有关事项的通知",
+   "url": "https://www.zzu.edu.cn/tzcontent.jsp?urltype=news.NewsContentUrl&wbtreeid=1481&wbnewsid=89728",
+   "date": "2026-12-21",
+   "tag": null,
+   "category": "人事",
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-29T20:25:51.015Z",
+   "unit": "人事部"
+  },
+  {
+   "id": "fc49d7f21dd2712b",
+   "sourceId": "newlaw-tzgg",
+   "sourceName": "法学院·通知公告",
+   "school": "zzu",
+   "title": "关于开展2026年度郑州大学“国基奖学金”评选活动的通知",
+   "url": "https://www5.zzu.edu.cn/newlaw/info/1022/7682.htm",
+   "date": "2026-12-21",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-29T20:25:37.511Z",
+   "unit": "法学院"
+  },
+  {
+   "id": "73b059fd6c44d97e",
+   "sourceId": "jwc-xwkd",
+   "sourceName": "教务部·新闻快递",
+   "school": "zzu",
+   "title": "王海杰带队赴大连理工大学调研交流",
+   "url": "https://www5.zzu.edu.cn/jwc/info/1124/5498.htm",
+   "date": "2026-12-18",
+   "tag": null,
+   "category": "教务",
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-29T20:25:51.015Z",
+   "unit": "教务部"
+  },
+  {
+   "id": "dd3e54a3d29aad87",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务部·通知公告",
+   "school": "zzu",
+   "title": "郑州大学学位评定委员会公告20261214",
+   "url": "https://www5.zzu.edu.cn/jwc/xmb/nry.jsp?urltype=news.NewsContentUrl&wbtreeid=1125&wbnewsid=5497",
+   "date": "2026-12-17",
+   "tag": null,
+   "category": "教务",
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-29T20:25:51.015Z",
+   "unit": "教务部"
+  },
+  {
+   "id": "1b6716ff006112e8",
+   "sourceId": "rsc-tzgg",
+   "sourceName": "人事部·通知公告",
+   "school": "zzu",
+   "title": "关于增补博士后合作导师的通知",
+   "url": "https://www.zzu.edu.cn/tzcontent.jsp?urltype=news.NewsContentUrl&wbtreeid=1481&wbnewsid=89696",
+   "date": "2026-12-17",
+   "tag": null,
+   "category": "人事",
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-29T20:25:51.015Z",
+   "unit": "人事部"
+  },
+  {
+   "id": "c1deb06ad0222bd5",
+   "sourceId": "newlaw-tzgg",
+   "sourceName": "法学院·通知公告",
+   "school": "zzu",
+   "title": "关于开展2026年度郑州大学“炜衡奖学金”评选活动的通知",
+   "url": "https://www5.zzu.edu.cn/newlaw/info/1022/7681.htm",
+   "date": "2026-12-17",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-29T20:25:37.511Z",
+   "unit": "法学院"
+  },
+  {
+   "id": "5365919433673d35",
+   "sourceId": "newlaw-tzgg",
+   "sourceName": "法学院·通知公告",
+   "school": "zzu",
+   "title": "关于开展2026年度郑州大学“省产权交易中心奖学金”评选活动的通知",
+   "url": "https://www5.zzu.edu.cn/newlaw/info/1022/7680.htm",
+   "date": "2026-12-17",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-29T20:25:37.511Z",
+   "unit": "法学院"
+  },
+  {
+   "id": "aa026f1482536477",
+   "sourceId": "newlaw-tzgg",
+   "sourceName": "法学院·通知公告",
+   "school": "zzu",
+   "title": "关于开展2026年度郑州大学“德禾未来精英奖学金”评选活动的通知",
+   "url": "https://www5.zzu.edu.cn/newlaw/info/1022/7679.htm",
+   "date": "2026-12-17",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-29T20:25:37.511Z",
+   "unit": "法学院"
+  },
+  {
+   "id": "fdc1d8fdd5ee731e",
+   "sourceId": "lifesci-tzgg",
+   "sourceName": "生命科学学院·通知公告",
+   "school": "zzu",
+   "title": "郑州大学第四届“天健培英”生物学拔尖实验班公示名单",
+   "url": "https://www5.zzu.edu.cn/lifesci/info/1180/5274.htm",
+   "date": "2026-12-15",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-29T20:25:37.511Z",
+   "unit": "生命科学学院"
+  },
   {
    "id": "9eedef4e878a9ae9",
    "sourceId": "news",
@@ -550,6 +757,21 @@
    "unit": "教务部"
   },
   {
+   "id": "c88e28bfe3ef9291",
+   "sourceId": "hxx-tzgg",
+   "sourceName": "化学学院·通知公告",
+   "school": "zzu",
+   "title": "关于郑州大学化学学院2026年“求是”计划人员聘期考核结果（第4批补充）公示的通知",
+   "url": "https://www7.zzu.edu.cn/hxx/info/1062/5966.htm",
+   "date": "2026-12-02",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-29T20:25:37.511Z",
+   "unit": "化学学院"
+  },
+  {
    "id": "0f48fff0bdc845b4",
    "sourceId": "sthj-notices",
    "sourceName": "生态与环境学院·通知公告",
@@ -758,6 +980,21 @@
    "tier": "digest",
    "firstSeenAt": "2026-11-23T16:34:41.298Z",
    "unit": "人事部"
+  },
+  {
+   "id": "b04e7cb585abdbf6",
+   "sourceId": "math-tzgg",
+   "sourceName": "数学与统计学院·通知公告",
+   "school": "zzu",
+   "title": "郑州大学数学与统计学院2026年“求是”计划人员聘期考核结果公示",
+   "url": "https://www5.zzu.edu.cn/math/nry.jsp?urltype=news.NewsContentUrl&wbtreeid=1168&wbnewsid=5465",
+   "date": "2026-11-18",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-29T20:25:37.511Z",
+   "unit": "数学与统计学院"
   },
   {
    "id": "3ad2aeb89ce0dc04",
@@ -1165,6 +1402,21 @@
    "unit": "教务部"
   },
   {
+   "id": "d1f39b1966580bd6",
+   "sourceId": "lifesci-tzgg",
+   "sourceName": "生命科学学院·通知公告",
+   "school": "zzu",
+   "title": "关于2026年我院“求是”计划人员聘期考核结果的公示",
+   "url": "https://www5.zzu.edu.cn/lifesci/info/1180/5237.htm",
+   "date": "2026-11-05",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-29T20:25:37.511Z",
+   "unit": "生命科学学院"
+  },
+  {
    "id": "fbe07c47855f8584",
    "sourceId": "news",
    "sourceName": "新闻网·综合",
@@ -1414,6 +1666,27 @@
    "unit": "研究生院"
   },
   {
+   "id": "754f77f1d7616ebd",
+   "sourceId": "math-tzgg",
+   "sourceName": "数学与统计学院·通知公告",
+   "school": "zzu",
+   "title": "数学与统计学院关于推荐2025-2026学年郑州大学十佳研究生、研究生优秀成果奖人选的公示",
+   "url": "https://www5.zzu.edu.cn/math/info/1168/5438.htm",
+   "date": "2026-10-26",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "attachments": [
+    {
+     "name": "十佳研究生、研究生优秀成果奖学术成果登记表.pdf",
+     "url": "https://www5.zzu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1327549495&wbfileid=18192692"
+    }
+   ],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-29T20:25:37.511Z",
+   "unit": "数学与统计学院"
+  },
+  {
    "id": "e8c15cfc196ef4da",
    "sourceId": "jwc-tzgg",
    "sourceName": "教务部·通知公告",
@@ -1485,6 +1758,72 @@
    "unit": "新闻网"
   },
   {
+   "id": "87e9131fff7a2efc",
+   "sourceId": "csai-tzgg",
+   "sourceName": "计算机与人工智能学院·通知公告",
+   "school": "zzu",
+   "title": "2025-2026学年计算机与人工智能学院十佳研究生、研究生优秀成果奖公示",
+   "url": "https://www7.zzu.edu.cn/csai/info/1147/4275.htm",
+   "date": "2026-10-23",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "attachments": [
+    {
+     "name": "2025-2026学年计算机与人工智能学院十佳成果奖公示.pdf",
+     "url": "https://www7.zzu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1816313820&wbfileid=18221209"
+    }
+   ],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-29T20:25:37.511Z",
+   "unit": "计算机与人工智能学院"
+  },
+  {
+   "id": "3999b4608f41c8f9",
+   "sourceId": "newlaw-tzgg",
+   "sourceName": "法学院·通知公告",
+   "school": "zzu",
+   "title": "法学院2025-2026学年研究生先进集体和先进个人拟推荐结果公示",
+   "url": "https://www5.zzu.edu.cn/newlaw/info/1022/7597.htm",
+   "date": "2026-10-23",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-29T20:25:37.511Z",
+   "unit": "法学院"
+  },
+  {
+   "id": "6d88117ead618eb8",
+   "sourceId": "lifesci-tzgg",
+   "sourceName": "生命科学学院·通知公告",
+   "school": "zzu",
+   "title": "智能生物技术与生命健康微专业招生宣讲会即将开启！",
+   "url": "https://www5.zzu.edu.cn/lifesci/info/1180/5231.htm",
+   "date": "2026-10-23",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-29T20:25:37.511Z",
+   "unit": "生命科学学院"
+  },
+  {
+   "id": "9dc0f1f4741fd62d",
+   "sourceId": "lifesci-tzgg",
+   "sourceName": "生命科学学院·通知公告",
+   "school": "zzu",
+   "title": "生命科学学院2026年“研究生优秀成果奖”、“十佳研究生”评选结果排序公示",
+   "url": "https://www5.zzu.edu.cn/lifesci/info/1180/5230.htm",
+   "date": "2026-10-23",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-29T20:25:37.511Z",
+   "unit": "生命科学学院"
+  },
+  {
    "id": "8e347df85ff8d99e",
    "sourceId": "news",
    "sourceName": "新闻网·综合",
@@ -1525,6 +1864,21 @@
    "alsoIn": [],
    "firstSeenAt": "2026-10-23T00:49:47.624Z",
    "unit": "新闻网"
+  },
+  {
+   "id": "85007e9785156c2e",
+   "sourceId": "hxx-tzgg",
+   "sourceName": "化学学院·通知公告",
+   "school": "zzu",
+   "title": "化学学院2025-2026学年研究生先进集体和先进个人评选公示",
+   "url": "https://www7.zzu.edu.cn/hxx/info/1062/5945.htm",
+   "date": "2026-10-21",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-29T20:25:37.511Z",
+   "unit": "化学学院"
   },
   {
    "id": "c52affea96bd0f7b",
@@ -1612,6 +1966,46 @@
    "unit": "新闻网"
   },
   {
+   "id": "98ae2537edda5091",
+   "sourceId": "csai-tzgg",
+   "sourceName": "计算机与人工智能学院·通知公告",
+   "school": "zzu",
+   "title": "关于郑州大学“易盛奖学金”评选的通知",
+   "url": "https://www7.zzu.edu.cn/csai/info/1147/4262.htm",
+   "date": "2026-10-19",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "attachments": [
+    {
+     "name": "2026年郑州大学易盛奖学金申请表.doc",
+     "url": "https://www7.zzu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1816313820&wbfileid=18220879"
+    },
+    {
+     "name": "2026年易盛奖学金学生信息汇总表.xlsx",
+     "url": "https://www7.zzu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1816313820&wbfileid=18220880"
+    }
+   ],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-29T20:25:37.511Z",
+   "unit": "计算机与人工智能学院"
+  },
+  {
+   "id": "4185d33f09e8a676",
+   "sourceId": "math-tzgg",
+   "sourceName": "数学与统计学院·通知公告",
+   "school": "zzu",
+   "title": "郑州大学数学与统计学院2026年“求是”计划人员聘期考核结果公示",
+   "url": "https://www5.zzu.edu.cn/math/nry.jsp?urltype=news.NewsContentUrl&wbtreeid=1168&wbnewsid=5436",
+   "date": "2026-10-19",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-29T20:25:37.511Z",
+   "unit": "数学与统计学院"
+  },
+  {
    "id": "f46e76295b6efd97",
    "sourceId": "rsc-tzgg",
    "sourceName": "人事部·通知公告",
@@ -1680,6 +2074,21 @@
    "alsoIn": [],
    "firstSeenAt": "2026-10-21T10:57:47.397Z",
    "unit": "研究生院"
+  },
+  {
+   "id": "4e0a76c26f4fa37b",
+   "sourceId": "hxx-tzgg",
+   "sourceName": "化学学院·通知公告",
+   "school": "zzu",
+   "title": "关于郑州大学化学学院2026年“求是”计划人员聘期考核、聘期中期考核结果（第4批）公示的通知",
+   "url": "https://www7.zzu.edu.cn/hxx/info/1062/5942.htm",
+   "date": "2026-10-10",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-29T20:25:37.511Z",
+   "unit": "化学学院"
   },
   {
    "id": "5278544b6e915ba5",
@@ -1778,6 +2187,21 @@
    "unit": "教务部"
   },
   {
+   "id": "d3dd241a07f90a88",
+   "sourceId": "newlaw-tzgg",
+   "sourceName": "法学院·通知公告",
+   "school": "zzu",
+   "title": "郑州大学法学院2027年接收推免研究生复试结果公示",
+   "url": "https://www5.zzu.edu.cn/newlaw/info/1022/7571.htm",
+   "date": "2026-09-24",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-29T20:25:37.511Z",
+   "unit": "法学院"
+  },
+  {
    "id": "fa7f38729f56589c",
    "sourceId": "jwc-xwkd",
    "sourceName": "教务部·新闻快递",
@@ -1846,6 +2270,36 @@
    "unit": "教务部"
   },
   {
+   "id": "b0b60f1929c71877",
+   "sourceId": "lifesci-tzgg",
+   "sourceName": "生命科学学院·通知公告",
+   "school": "zzu",
+   "title": "郑州大学生命科学学院2027年研究生推免复试录取工作方案",
+   "url": "https://www5.zzu.edu.cn/lifesci/info/1180/5196.htm",
+   "date": "2026-09-17",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-29T20:25:37.511Z",
+   "unit": "生命科学学院"
+  },
+  {
+   "id": "7e78265ad586ae56",
+   "sourceId": "lifesci-tzgg",
+   "sourceName": "生命科学学院·通知公告",
+   "school": "zzu",
+   "title": "关于2026年我院“求是”计划人员聘期考核结果的公示",
+   "url": "https://www5.zzu.edu.cn/lifesci/info/1180/5195.htm",
+   "date": "2026-09-17",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-29T20:25:37.511Z",
+   "unit": "生命科学学院"
+  },
+  {
    "id": "1b7cc2a6b83556b9",
    "sourceId": "jwc-xwkd",
    "sourceName": "教务部·新闻快递",
@@ -1860,6 +2314,27 @@
    "unit": "教务部"
   },
   {
+   "id": "8b0d18e2161cc4b0",
+   "sourceId": "csai-tzgg",
+   "sourceName": "计算机与人工智能学院·通知公告",
+   "school": "zzu",
+   "title": "计算机与人工智能学院2026年研究生国家奖学金评选公示",
+   "url": "https://www7.zzu.edu.cn/csai/info/1147/4105.htm",
+   "date": "2026-09-15",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "attachments": [
+    {
+     "name": "计算机与人工智能学院研究生国家奖学金评选公示.pdf",
+     "url": "https://www7.zzu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1816313820&wbfileid=18208114"
+    }
+   ],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-29T20:25:37.511Z",
+   "unit": "计算机与人工智能学院"
+  },
+  {
    "id": "f07fb63506475185",
    "sourceId": "jwc-tzgg",
    "sourceName": "教务部·通知公告",
@@ -1872,6 +2347,88 @@
    "firstSeenAt": "2026-10-04T07:00:04.166Z",
    "deadline": "2026-09-18",
    "unit": "教务部"
+  },
+  {
+   "id": "0cc111ba759b992f",
+   "sourceId": "math-tzgg",
+   "sourceName": "数学与统计学院·通知公告",
+   "school": "zzu",
+   "title": "郑州大学数学与统计学院关于2027年推免生预报名相关工作安排",
+   "url": "https://www5.zzu.edu.cn/math/info/1168/5409.htm",
+   "date": "2026-09-14",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2026-09-19",
+   "attachments": [
+    {
+     "name": "附件3 郑州大学研究生复试考生政审表(1).doc",
+     "url": "https://www5.zzu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1327549495&wbfileid=18185880"
+    },
+    {
+     "name": "附件1 2027年郑州大学推免预报名申请表.doc",
+     "url": "https://www5.zzu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1327549495&wbfileid=18185882"
+    },
+    {
+     "name": "附件2-郑州大学申请直接攻读博士学位研究生专家推荐书(1).docx",
+     "url": "https://www5.zzu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1327549495&wbfileid=18185881"
+    }
+   ],
+   "actionUrl": "https://www5.zzu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1327549495&wbfileid=18185882",
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-29T20:25:37.511Z",
+   "unit": "数学与统计学院"
+  },
+  {
+   "id": "384f840dfebc7a16",
+   "sourceId": "math-tzgg",
+   "sourceName": "数学与统计学院·通知公告",
+   "school": "zzu",
+   "title": "数学与统计学院2026年研究生国家奖学金候选人名单公示",
+   "url": "https://www5.zzu.edu.cn/math/info/1168/5408.htm",
+   "date": "2026-09-14",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "attachments": [
+    {
+     "name": "公示-2026年研究生国家奖学金初审汇总表（博士、硕士）.xls",
+     "url": "https://www5.zzu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1327549495&wbfileid=18185877"
+    }
+   ],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-29T20:25:37.511Z",
+   "unit": "数学与统计学院"
+  },
+  {
+   "id": "226ce9330a49b977",
+   "sourceId": "hxx-tzgg",
+   "sourceName": "化学学院·通知公告",
+   "school": "zzu",
+   "title": "2026年化学学院研究生国家奖学金推荐人选公示",
+   "url": "https://www7.zzu.edu.cn/hxx/info/1062/5936.htm",
+   "date": "2026-09-14",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-29T20:25:37.511Z",
+   "unit": "化学学院"
+  },
+  {
+   "id": "5477e0e861f112f6",
+   "sourceId": "lifesci-tzgg",
+   "sourceName": "生命科学学院·通知公告",
+   "school": "zzu",
+   "title": "郑州大学生命科学学院2027级推荐免试研究生（含直博生）预报名通知",
+   "url": "https://www5.zzu.edu.cn/lifesci/info/1180/5190.htm",
+   "date": "2026-09-14",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-29T20:25:37.511Z",
+   "unit": "生命科学学院"
   },
   {
    "id": "b450008b070fee67",
@@ -1899,6 +2456,66 @@
    "alsoIn": [],
    "firstSeenAt": "2026-10-04T07:00:04.166Z",
    "unit": "教务部"
+  },
+  {
+   "id": "8c73ab8ead57e690",
+   "sourceId": "csai-tzgg",
+   "sourceName": "计算机与人工智能学院·通知公告",
+   "school": "zzu",
+   "title": "关于推荐2027届优秀应届本科毕业生免试攻读硕士学位研究生拟推荐名单",
+   "url": "https://www7.zzu.edu.cn/csai/info/1147/4104.htm",
+   "date": "2026-09-13",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-29T20:25:37.511Z",
+   "unit": "计算机与人工智能学院"
+  },
+  {
+   "id": "3b81d091a8aa1b2d",
+   "sourceId": "math-tzgg",
+   "sourceName": "数学与统计学院·通知公告",
+   "school": "zzu",
+   "title": "数学与统计学院2026-2027学年第1学期普通本科生转专业考核通知",
+   "url": "https://www5.zzu.edu.cn/math/info/1168/5407.htm",
+   "date": "2026-09-11",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-29T20:25:37.511Z",
+   "unit": "数学与统计学院"
+  },
+  {
+   "id": "39c16b9ecfb6ab91",
+   "sourceId": "lifesci-tzgg",
+   "sourceName": "生命科学学院·通知公告",
+   "school": "zzu",
+   "title": "生命科学学院2026年申报研究生国家奖学金评审结果排序公示",
+   "url": "https://www5.zzu.edu.cn/lifesci/info/1180/5161.htm",
+   "date": "2026-09-11",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-29T20:25:37.511Z",
+   "unit": "生命科学学院"
+  },
+  {
+   "id": "8591e39ba5c3d961",
+   "sourceId": "lifesci-tzgg",
+   "sourceName": "生命科学学院·通知公告",
+   "school": "zzu",
+   "title": "关于生命科学学院转专业面试通知",
+   "url": "https://www5.zzu.edu.cn/lifesci/info/1180/5160.htm",
+   "date": "2026-09-11",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-29T20:25:37.511Z",
+   "unit": "生命科学学院"
   },
   {
    "id": "01b85bc90bc5c137",
@@ -1930,6 +2547,33 @@
    "firstSeenAt": "2026-10-21T10:57:47.397Z",
    "deadline": "2026-09-17",
    "unit": "研究生院"
+  },
+  {
+   "id": "726b5483e75ba92b",
+   "sourceId": "math-tzgg",
+   "sourceName": "数学与统计学院·通知公告",
+   "school": "zzu",
+   "title": "关于组织我校学生参加2026年第十八届全国大学生数学竞赛的报名通知",
+   "url": "https://www5.zzu.edu.cn/math/info/1168/5406.htm",
+   "date": "2026-09-10",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2026-09-17",
+   "attachments": [
+    {
+     "name": "附件2：报名缴费-第十八届全国大学生数学竞赛报名缴费方式.pdf",
+     "url": "https://www5.zzu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1327549495&wbfileid=18183648"
+    },
+    {
+     "name": "附件1：河南省参加第十八届全国大学生数学竞赛的通知.pdf",
+     "url": "https://www5.zzu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1327549495&wbfileid=18183649"
+    }
+   ],
+   "actionUrl": "https://www5.zzu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1327549495&wbfileid=18183648",
+   "tier": "digest",
+   "firstSeenAt": "2026-12-29T20:25:37.511Z",
+   "unit": "数学与统计学院"
   },
   {
    "id": "a61efde8c3e38e09",
@@ -2075,6 +2719,31 @@
    "unit": "研究生院"
   },
   {
+   "id": "79ea16e6b2fb4bc6",
+   "sourceId": "math-tzgg",
+   "sourceName": "数学与统计学院·通知公告",
+   "school": "zzu",
+   "title": "郑州大学数学与统计学院关于2026-2027学年第一学期转专业工作的通知",
+   "url": "https://www5.zzu.edu.cn/math/info/1168/5382.htm",
+   "date": "2026-08-18",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "attachments": [
+    {
+     "name": "2026-2027-1签字盖章版数学与应用数学转专业方案.pdf",
+     "url": "https://www5.zzu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1327549495&wbfileid=18180910"
+    },
+    {
+     "name": "2026-2027-1签字盖章版统计学转专业方案.pdf",
+     "url": "https://www5.zzu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1327549495&wbfileid=18180911"
+    }
+   ],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-29T20:25:37.511Z",
+   "unit": "数学与统计学院"
+  },
+  {
    "id": "c4469aa3b19321b1",
    "sourceId": "gs-gg",
    "sourceName": "研究生院·公告",
@@ -2201,6 +2870,21 @@
    "unit": "教务部"
   },
   {
+   "id": "2630a040f76ee131",
+   "sourceId": "lifesci-tzgg",
+   "sourceName": "生命科学学院·通知公告",
+   "school": "zzu",
+   "title": "关于2026年国家教学成果奖拟推荐成果的公示",
+   "url": "https://www5.zzu.edu.cn/lifesci/info/1180/5137.htm",
+   "date": "2026-07-02",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-29T20:25:37.511Z",
+   "unit": "生命科学学院"
+  },
+  {
    "id": "6e3f3d3948c881c2",
    "sourceId": "gs-gg",
    "sourceName": "研究生院·公告",
@@ -2227,6 +2911,36 @@
    "alsoIn": [],
    "firstSeenAt": "2026-10-21T10:57:47.397Z",
    "unit": "研究生院"
+  },
+  {
+   "id": "c2c38fb4f4ddb191",
+   "sourceId": "hxx-tzgg",
+   "sourceName": "化学学院·通知公告",
+   "school": "zzu",
+   "title": "2026年郑州大学化学学院暑期夏令营录取营员公示",
+   "url": "https://www7.zzu.edu.cn/hxx/info/1062/5918.htm",
+   "date": "2026-07-01",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-29T20:25:37.511Z",
+   "unit": "化学学院"
+  },
+  {
+   "id": "15b067b15fa537af",
+   "sourceId": "math-tzgg",
+   "sourceName": "数学与统计学院·通知公告",
+   "school": "zzu",
+   "title": "郑州大学数学与统计学院2026年“求是”计划人员聘期考核结果公示",
+   "url": "https://www5.zzu.edu.cn/math/nry.jsp?urltype=news.NewsContentUrl&wbtreeid=1168&wbnewsid=5364",
+   "date": "2026-06-30",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-29T20:25:37.511Z",
+   "unit": "数学与统计学院"
   },
   {
    "id": "46c8f01c2a54f807",
@@ -2257,6 +2971,21 @@
    "unit": "研究生院"
   },
   {
+   "id": "35ebae8d46095ae3",
+   "sourceId": "hxx-tzgg",
+   "sourceName": "化学学院·通知公告",
+   "school": "zzu",
+   "title": "关于郑州大学化学学院2026年“求是”计划人员聘期考核、聘期中期考核结果（第3批）公示的通知",
+   "url": "https://www7.zzu.edu.cn/hxx/info/1062/5917.htm",
+   "date": "2026-06-24",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-29T20:25:37.511Z",
+   "unit": "化学学院"
+  },
+  {
    "id": "9549befa57ae7dd4",
    "sourceId": "gs-gg",
    "sourceName": "研究生院·公告",
@@ -2269,6 +2998,21 @@
    "alsoIn": [],
    "firstSeenAt": "2026-10-21T10:57:47.397Z",
    "unit": "研究生院"
+  },
+  {
+   "id": "2099b7980262c83d",
+   "sourceId": "hxx-tzgg",
+   "sourceName": "化学学院·通知公告",
+   "school": "zzu",
+   "title": "2026年郑州大学化学学院博士研究生复试结果综合排序公示（第二批）",
+   "url": "https://www7.zzu.edu.cn/hxx/info/1062/5907.htm",
+   "date": "2026-06-17",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-29T20:25:37.511Z",
+   "unit": "化学学院"
   },
   {
    "id": "df1b819ceefb7b89",
@@ -2496,6 +3240,51 @@
    "alsoIn": [],
    "firstSeenAt": "2026-10-21T10:57:47.397Z",
    "unit": "研究生院"
+  },
+  {
+   "id": "d8546b6dd0e74664",
+   "sourceId": "math-tzgg",
+   "sourceName": "数学与统计学院·通知公告",
+   "school": "zzu",
+   "title": "郑州大学数学与统计学院2026年硕士研究生调剂结果综合排序公示",
+   "url": "https://www5.zzu.edu.cn/math/info/1168/5266.htm",
+   "date": "2026-04-10",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-29T20:25:37.511Z",
+   "unit": "数学与统计学院"
+  },
+  {
+   "id": "3a8c7bce20ea3a8c",
+   "sourceId": "math-tzgg",
+   "sourceName": "数学与统计学院·通知公告",
+   "school": "zzu",
+   "title": "郑州大学数学与统计学院2026年“求是”计划人员聘期考核结果公示",
+   "url": "https://www5.zzu.edu.cn/math/nry.jsp?urltype=news.NewsContentUrl&wbtreeid=1168&wbnewsid=5261",
+   "date": "2026-04-09",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-29T20:25:37.511Z",
+   "unit": "数学与统计学院"
+  },
+  {
+   "id": "a19e8fc8e3cf8877",
+   "sourceId": "math-tzgg",
+   "sourceName": "数学与统计学院·通知公告",
+   "school": "zzu",
+   "title": "郑州大学数学与统计学院 2026 年硕士研究生复试结果综合排序公示表",
+   "url": "https://www5.zzu.edu.cn/math/info/1168/5249.htm",
+   "date": "2026-03-30",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-29T20:25:37.511Z",
+   "unit": "数学与统计学院"
   },
   {
    "id": "37a55f754443da47",
@@ -2776,6 +3565,141 @@
    "alsoIn": [],
    "firstSeenAt": "2026-10-21T10:57:47.397Z",
    "unit": "研究生院"
+  },
+  {
+   "id": "239a7887a37cb167",
+   "sourceId": "wuli-tzgg",
+   "sourceName": "物理学院·通知公告",
+   "school": "zzu",
+   "title": "关于李瑞等3位同志“求是”聘期考核结果的公示2026-12-07",
+   "url": "https://www5.zzu.edu.cn/wuli/info/1012/7127.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-29T20:25:37.511Z",
+   "unit": "物理学院"
+  },
+  {
+   "id": "04c9760eeb125ee2",
+   "sourceId": "wuli-tzgg",
+   "sourceName": "物理学院·通知公告",
+   "school": "zzu",
+   "title": "2026年度江西省自然科学奖提名公示2026-11-24",
+   "url": "https://www5.zzu.edu.cn/wuli/info/1012/7109.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-29T20:25:37.511Z",
+   "unit": "物理学院"
+  },
+  {
+   "id": "52e1a9691e876ccb",
+   "sourceId": "wuli-tzgg",
+   "sourceName": "物理学院·通知公告",
+   "school": "zzu",
+   "title": "关于开展郑州大学“格物致理钻石璀璨奖学金”申报工作的通知2026-11-06",
+   "url": "https://www5.zzu.edu.cn/wuli/info/1012/7090.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-29T20:25:37.511Z",
+   "unit": "物理学院"
+  },
+  {
+   "id": "ba4c9aeacd33e06d",
+   "sourceId": "wuli-tzgg",
+   "sourceName": "物理学院·通知公告",
+   "school": "zzu",
+   "title": "物理学院2027届本科生新增拟推免名单公示2026-09-15",
+   "url": "https://www5.zzu.edu.cn/wuli/info/1012/7029.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-29T20:25:37.511Z",
+   "unit": "物理学院"
+  },
+  {
+   "id": "c5e2b8ce5a38dcdd",
+   "sourceId": "wuli-tzgg",
+   "sourceName": "物理学院·通知公告",
+   "school": "zzu",
+   "title": "物理学院2027届本科生拟推免名单公示2026-09-13",
+   "url": "https://www5.zzu.edu.cn/wuli/info/1012/7023.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-29T20:25:37.511Z",
+   "unit": "物理学院"
+  },
+  {
+   "id": "82bc5e0ba7f8d376",
+   "sourceId": "wuli-tzgg",
+   "sourceName": "物理学院·通知公告",
+   "school": "zzu",
+   "title": "郑州大学物理学院2026年博士研究生“申请-考核”制综合考核（第二批）成绩公示2026-06-10",
+   "url": "https://www5.zzu.edu.cn/wuli/info/1012/6890.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-29T20:25:37.511Z",
+   "unit": "物理学院"
+  },
+  {
+   "id": "124822c1066cf345",
+   "sourceId": "wuli-tzgg",
+   "sourceName": "物理学院·通知公告",
+   "school": "zzu",
+   "title": "郑州大学2026年硕士研究生调剂复试结果综合排序公示表2026-04-10",
+   "url": "https://www5.zzu.edu.cn/wuli/info/1012/6825.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-29T20:25:37.511Z",
+   "unit": "物理学院"
+  },
+  {
+   "id": "4ccf06127f09be82",
+   "sourceId": "wuli-tzgg",
+   "sourceName": "物理学院·通知公告",
+   "school": "zzu",
+   "title": "郑州大学物理学院2026年一志愿硕士研究生复试结果综合排序公示2026-04-02",
+   "url": "https://www5.zzu.edu.cn/wuli/info/1012/6811.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-29T20:25:37.511Z",
+   "unit": "物理学院"
+  },
+  {
+   "id": "eeba47ae3706013d",
+   "sourceId": "wuli-tzgg",
+   "sourceName": "物理学院·通知公告",
+   "school": "zzu",
+   "title": "郑州大学物理学院2026年博士研究生“申请-考核”制选拔初审材料通过名单公示2026-03-10",
+   "url": "https://www5.zzu.edu.cn/wuli/info/1012/6768.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-29T20:25:37.511Z",
+   "unit": "物理学院"
   }
  ]
 }

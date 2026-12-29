@@ -3,13 +3,28 @@
  "name": "浙江工业大学",
  "province": "浙江省",
  "city": "杭州市",
- "generatedAt": "2026-12-29T12:29:54.926Z",
- "total": 13,
+ "generatedAt": "2026-12-29T20:36:28.244Z",
+ "total": 30,
  "bySource": [
+  {
+   "sourceId": "sxkxxy-tzgg",
+   "sourceName": "数学科学学院·通知公告",
+   "count": 9
+  },
   {
    "sourceId": "jwc-tzgg",
    "sourceName": "教务处·通知公告",
    "count": 13
+  },
+  {
+   "sourceId": "ie-tzgg",
+   "sourceName": "信息工程学院·通知公告",
+   "count": 5
+  },
+  {
+   "sourceId": "zute-tzgg",
+   "sourceName": "浙江工业大学埃克塞特联合学院·通知公告",
+   "count": 3
   }
  ],
  "units": [
@@ -24,20 +39,26 @@
   {
    "id": "数学科学学院",
    "name": "数学科学学院",
-   "sources": [],
-   "count": 0
+   "sources": [
+    "数学科学学院·通知公告"
+   ],
+   "count": 9
   },
   {
    "id": "信息工程学院",
    "name": "信息工程学院",
-   "sources": [],
-   "count": 0
+   "sources": [
+    "信息工程学院·通知公告"
+   ],
+   "count": 5
   },
   {
    "id": "浙江工业大学埃克塞特联合学院",
    "name": "浙江工业大学埃克塞特联合学院",
-   "sources": [],
-   "count": 0
+   "sources": [
+    "浙江工业大学埃克塞特联合学院·通知公告"
+   ],
+   "count": 3
   }
  ],
  "sourceCatalog": [
@@ -69,14 +90,89 @@
  "sourceChecks": {
   "jwc-tzgg": {
    "name": "教务处·通知公告",
-   "checkedAt": "2026-12-14T04:24:56.962Z",
-   "lastSuccessAt": "2026-12-14T04:24:56.962Z",
+   "checkedAt": "2026-12-29T20:25:26.678Z",
+   "lastSuccessAt": "2026-12-29T20:25:26.678Z",
    "outcome": "ok",
    "status": 200,
    "items": 14
+  },
+  "ie-tzgg": {
+   "name": "信息工程学院·通知公告",
+   "checkedAt": "2026-12-29T20:25:24.980Z",
+   "lastSuccessAt": "2026-12-29T20:25:24.980Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 15
+  },
+  "sxkxxy-tzgg": {
+   "name": "数学科学学院·通知公告",
+   "checkedAt": "2026-12-29T20:25:24.980Z",
+   "lastSuccessAt": "2026-12-29T20:25:24.980Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 14
+  },
+  "zute-tzgg": {
+   "name": "浙江工业大学埃克塞特联合学院·通知公告",
+   "checkedAt": "2026-12-29T20:25:24.980Z",
+   "lastSuccessAt": "2026-12-29T20:25:24.980Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 5
   }
  },
  "items": [
+  {
+   "id": "db45c7d7244843f3",
+   "sourceId": "sxkxxy-tzgg",
+   "sourceName": "数学科学学院·通知公告",
+   "school": "zjut",
+   "title": "数学科学学院团委关于2026年下半年入团发展对象的公示",
+   "url": "http://sxkxxy.zjut.edu.cn/2026/1218/c8371a356348/page.htm",
+   "date": "2026-12-18",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-29T20:25:25.037Z",
+   "unit": "数学科学学院"
+  },
+  {
+   "id": "75cd4da04f11121e",
+   "sourceId": "sxkxxy-tzgg",
+   "sourceName": "数学科学学院·通知公告",
+   "school": "zjut",
+   "title": "关于“优云新生奖学金”评选结果的通知",
+   "url": "http://sxkxxy.zjut.edu.cn/2026/1214/c8371a355828/page.htm",
+   "date": "2026-12-14",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "attachments": [
+    {
+     "name": "附件：数学科学学院2026年“优云新生奖学金”获奖名单.xlsx",
+     "url": "http://sxkxxy.zjut.edu.cn/_upload/article/files/3b/ef/cc78692c4526b417e1d0557e643a/3bb1744b-82f5-4486-bbd5-0fce89bec487.xlsx"
+    }
+   ],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-29T20:25:25.037Z",
+   "unit": "数学科学学院"
+  },
+  {
+   "id": "d7eaaec254c1e0fc",
+   "sourceId": "sxkxxy-tzgg",
+   "sourceName": "数学科学学院·通知公告",
+   "school": "zjut",
+   "title": "数学科学学院首届“学在数学·学优引领” 系列评选活动拟获评名单公示",
+   "url": "http://sxkxxy.zjut.edu.cn/2026/1211/c8371a355769/page.htm",
+   "date": "2026-12-11",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-29T20:25:25.037Z",
+   "unit": "数学科学学院"
+  },
   {
    "id": "a0f25b958f6c8573",
    "sourceId": "jwc-tzgg",
@@ -121,6 +217,102 @@
    "tier": "digest",
    "firstSeenAt": "2026-12-13T07:38:28.144Z",
    "unit": "教务处"
+  },
+  {
+   "id": "5d0a44eef8cc7548",
+   "sourceId": "sxkxxy-tzgg",
+   "sourceName": "数学科学学院·通知公告",
+   "school": "zjut",
+   "title": "关于拟向学校推荐优秀青年志愿者、十佳青年志愿者的公示",
+   "url": "http://sxkxxy.zjut.edu.cn/2026/1125/c8371a349903/page.htm",
+   "date": "2026-11-25",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-29T20:25:25.037Z",
+   "unit": "数学科学学院"
+  },
+  {
+   "id": "fd130580a85fd077",
+   "sourceId": "sxkxxy-tzgg",
+   "sourceName": "数学科学学院·通知公告",
+   "school": "zjut",
+   "title": "关于拟向学校推荐6名日出“向阳奖学金”候选人的公示",
+   "url": "http://sxkxxy.zjut.edu.cn/2026/1123/c8371a349687/page.htm",
+   "date": "2026-11-23",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "attachments": [
+    {
+     "name": "附件.docx",
+     "url": "http://sxkxxy.zjut.edu.cn/_upload/article/files/86/e0/6191592640b0baf1a72c45f1528b/618bcb85-27fc-49c4-897d-e527b4d9b4a4.docx"
+    }
+   ],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-29T20:25:25.037Z",
+   "unit": "数学科学学院"
+  },
+  {
+   "id": "9102002899d3975e",
+   "sourceId": "sxkxxy-tzgg",
+   "sourceName": "数学科学学院·通知公告",
+   "school": "zjut",
+   "title": "数学科学学院关于2026年暑期社会实践评优推荐结果的公示",
+   "url": "http://sxkxxy.zjut.edu.cn/2025/1104/c8371a348949/page.htm",
+   "date": "2026-11-06",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-29T20:25:25.037Z",
+   "unit": "数学科学学院"
+  },
+  {
+   "id": "e775662a249525e4",
+   "sourceId": "sxkxxy-tzgg",
+   "sourceName": "数学科学学院·通知公告",
+   "school": "zjut",
+   "title": "数学科学学院关于2025/2026学年“泰隆之星”奖学金拟推荐名单的公示",
+   "url": "http://sxkxxy.zjut.edu.cn/2025/1127/c8371a324176/page.htm",
+   "date": "2026-11-06",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-29T20:25:25.037Z",
+   "unit": "数学科学学院"
+  },
+  {
+   "id": "b7a6a2e7d825fb20",
+   "sourceId": "sxkxxy-tzgg",
+   "sourceName": "数学科学学院·通知公告",
+   "school": "zjut",
+   "title": "关于浙江工业大学数学科学学院大学生职业生涯规划大赛结果的公示",
+   "url": "http://sxkxxy.zjut.edu.cn/2026/1102/c8371a348507/page.htm",
+   "date": "2026-11-02",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-29T20:25:25.037Z",
+   "unit": "数学科学学院"
+  },
+  {
+   "id": "28991367a6ff902f",
+   "sourceId": "sxkxxy-tzgg",
+   "sourceName": "数学科学学院·通知公告",
+   "school": "zjut",
+   "title": "关于数学科学学院2025/2026学年国家励志奖学金名单公示",
+   "url": "http://sxkxxy.zjut.edu.cn/2026/1029/c8371a348328/page.htm",
+   "date": "2026-10-29",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-29T20:25:25.037Z",
+   "unit": "数学科学学院"
   },
   {
    "id": "3ced74a2a1f34dd3",
@@ -272,6 +464,156 @@
    "tier": "digest",
    "firstSeenAt": "2026-12-13T07:38:28.144Z",
    "unit": "教务处"
+  },
+  {
+   "id": "6fcd7daa5bcb201e",
+   "sourceId": "ie-tzgg",
+   "sourceName": "信息工程学院·通知公告",
+   "school": "zjut",
+   "title": "浙江工业大学信息学院分党校2021 (下) 发展对象培训班结业名单",
+   "url": "https://ie.zjut.edu.cn/2021/1117/c9799a344232/page.htm",
+   "date": "2021-11-17",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "attachments": [
+    {
+     "name": "信息工程学院2021 (下) 发展对象培训班结业名单.pdf",
+     "url": "https://ie.zjut.edu.cn/_upload/article/files/1a/de/38750e704d9bbb535d0d83cf8450/4e503db4-b3ed-4dfd-a049-de6c1a400513.pdf"
+    }
+   ],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-29T20:25:25.037Z",
+   "unit": "信息工程学院"
+  },
+  {
+   "id": "0f53f88b44825656",
+   "sourceId": "ie-tzgg",
+   "sourceName": "信息工程学院·通知公告",
+   "school": "zjut",
+   "title": "浙江工业大学信息学院分党校第258期(七)班《党的建设理论》培训班结业名单",
+   "url": "https://ie.zjut.edu.cn/2021/1108/c9799a344224/page.htm",
+   "date": "2021-11-17",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "attachments": [
+    {
+     "name": "信息工程学院258期（七）《党的建设理论》培训班结业名单.pdf",
+     "url": "https://ie.zjut.edu.cn/_upload/article/files/73/06/2f8acb8d4d6487d6ba49e8cecf7c/7d74234e-bfa9-4d6b-8899-7a95d66a26a6.pdf"
+    }
+   ],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-29T20:25:25.037Z",
+   "unit": "信息工程学院"
+  },
+  {
+   "id": "05393f49e8adc86c",
+   "sourceId": "ie-tzgg",
+   "sourceName": "信息工程学院·通知公告",
+   "school": "zjut",
+   "title": "浙江工业大学信息学院分党校第257期(七)班《党的基本知识》培训班结业名单",
+   "url": "https://ie.zjut.edu.cn/2021/1107/c9799a344223/page.htm",
+   "date": "2021-11-17",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "attachments": [
+    {
+     "name": "信息工程学院257期（七）《党的基本知识》培训班结业名单.pdf",
+     "url": "https://ie.zjut.edu.cn/_upload/article/files/62/fd/20f1495f402db31f0f0e5ac9d941/18983dab-bdab-41e8-a844-d953e57a92ba.pdf"
+    }
+   ],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-29T20:25:25.037Z",
+   "unit": "信息工程学院"
+  },
+  {
+   "id": "2bf8972b31c79033",
+   "sourceId": "ie-tzgg",
+   "sourceName": "信息工程学院·通知公告",
+   "school": "zjut",
+   "title": "浙江工业大学信息学院分党校第253期(九)班《党的基本知识》培训班(朝晖)结业名单",
+   "url": "https://ie.zjut.edu.cn/2021/0427/c9799a344137/page.htm",
+   "date": "2021-04-27",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "attachments": [
+    {
+     "name": "08-信息工程学院分党校第253期(九)班《党的基本知识》培训班结业名单.pdf",
+     "url": "https://ie.zjut.edu.cn/_upload/article/files/d4/8b/c04a21ca487aae1d1e90006fcaed/b74c56cf-8a59-4c44-96f2-d593a230b48a.pdf"
+    }
+   ],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-29T20:25:25.037Z",
+   "unit": "信息工程学院"
+  },
+  {
+   "id": "4aed696f34d7c5c3",
+   "sourceId": "ie-tzgg",
+   "sourceName": "信息工程学院·通知公告",
+   "school": "zjut",
+   "title": "浙江工业大学信息学院分党校第254期(五)班《党的建设理论》培训班结业名单",
+   "url": "https://ie.zjut.edu.cn/2021/0427/c9799a344136/page.htm",
+   "date": "2021-04-27",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "attachments": [
+    {
+     "name": "10-信息工程学院分党校254期(五班)《党的建设理论》培训班结业名单.pdf",
+     "url": "https://ie.zjut.edu.cn/_upload/article/files/5b/c0/1f4e90574696949bfe509ae69238/5c7172f9-b127-47b3-9132-40836fecc645.pdf"
+    }
+   ],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-29T20:25:25.037Z",
+   "unit": "信息工程学院"
+  },
+  {
+   "id": "a8703d6df0b235bf",
+   "sourceId": "zute-tzgg",
+   "sourceName": "浙江工业大学埃克塞特联合学院·通知公告",
+   "school": "zjut",
+   "title": "【本科生教育】2026-2027第二学期本科教学新增境外教材公示 2026年12月21日",
+   "url": "https://zute.zjut.edu.cn/cn/news/bkbkjbkjcbkjcg",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-29T20:25:25.037Z",
+   "unit": "浙江工业大学埃克塞特联合学院"
+  },
+  {
+   "id": "1a3b7535b7939bf5",
+   "sourceId": "zute-tzgg",
+   "sourceName": "浙江工业大学埃克塞特联合学院·通知公告",
+   "school": "zjut",
+   "title": "浙江工业大学埃克塞特联合学院2026年度专业技术职务评聘推荐结果公示 2026年12月15日",
+   "url": "https://zute.zjut.edu.cn/cn/news/gongshi",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-29T20:25:25.037Z",
+   "unit": "浙江工业大学埃克塞特联合学院"
+  },
+  {
+   "id": "07b6b4a69150045c",
+   "sourceId": "zute-tzgg",
+   "sourceName": "浙江工业大学埃克塞特联合学院·通知公告",
+   "school": "zjut",
+   "title": "浙江工业大学埃克塞特联合学院党总支2026年下半年预备党员拟转正公示 2026年12月10日",
+   "url": "https://zute.zjut.edu.cn/cn/partybuilding/notice/blrdyfz",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-29T20:25:25.037Z",
+   "unit": "浙江工业大学埃克塞特联合学院"
   }
  ]
 }

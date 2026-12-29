@@ -3,16 +3,65 @@
  "name": "山西农业大学",
  "province": "山西省",
  "city": "晋中市",
- "generatedAt": "2026-12-29T12:29:54.926Z",
- "total": 10,
+ "generatedAt": "2026-12-29T20:36:28.244Z",
+ "total": 55,
  "bySource": [
   {
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
    "count": 10
+  },
+  {
+   "sourceId": "med-tzgg",
+   "sourceName": "动物医学学院·通知公告",
+   "count": 6
+  },
+  {
+   "sourceId": "forestry-tzgg",
+   "sourceName": "林学院·通知公告",
+   "count": 12
+  },
+  {
+   "sourceId": "sem-tzgg",
+   "sourceName": "公共管理学院·通知公告",
+   "count": 10
+  },
+  {
+   "sourceId": "cxcyxy-tzgg",
+   "sourceName": "创新创业学院·通知公告",
+   "count": 4
+  },
+  {
+   "sourceId": "life-tzgg",
+   "sourceName": "生命科学学院·通知公告",
+   "count": 13
   }
  ],
  "units": [
+  {
+   "id": "生命科学学院",
+   "name": "生命科学学院",
+   "sources": [
+    "生命科学学院·通知公告"
+   ],
+   "count": 13
+  },
+  {
+   "id": "林学院",
+   "name": "林学院",
+   "sources": [
+    "林学院·通知公告"
+   ],
+   "count": 12
+  },
+  {
+   "id": "公共管理学院",
+   "name": "公共管理学院",
+   "sources": [
+    "公共管理学院·通知公告"
+   ],
+   "count": 10
+  },
   {
    "id": "教务",
    "name": "教务",
@@ -22,38 +71,24 @@
    "count": 10
   },
   {
-   "id": "草业学院",
-   "name": "草业学院",
-   "sources": [],
-   "count": 0
+   "id": "动物医学学院",
+   "name": "动物医学学院",
+   "sources": [
+    "动物医学学院·通知公告"
+   ],
+   "count": 6
   },
   {
    "id": "创新创业学院",
    "name": "创新创业学院",
-   "sources": [],
-   "count": 0
+   "sources": [
+    "创新创业学院·通知公告"
+   ],
+   "count": 4
   },
   {
-   "id": "动物医学学院",
-   "name": "动物医学学院",
-   "sources": [],
-   "count": 0
-  },
-  {
-   "id": "公共管理学院",
-   "name": "公共管理学院",
-   "sources": [],
-   "count": 0
-  },
-  {
-   "id": "林学院",
-   "name": "林学院",
-   "sources": [],
-   "count": 0
-  },
-  {
-   "id": "生命科学学院",
-   "name": "生命科学学院",
+   "id": "草业学院",
+   "name": "草业学院",
    "sources": [],
    "count": 0
   }
@@ -105,11 +140,59 @@
  "sourceChecks": {
   "jwc-tzgg": {
    "name": "教务·通知公告",
-   "checkedAt": "2026-12-28T11:23:09.996Z",
-   "lastSuccessAt": "2026-12-28T11:23:09.996Z",
+   "checkedAt": "2026-12-29T20:35:20.423Z",
+   "lastSuccessAt": "2026-12-29T20:35:20.423Z",
    "outcome": "ok",
    "status": 200,
    "items": 31
+  },
+  "forestry-tzgg": {
+   "name": "林学院·通知公告",
+   "checkedAt": "2026-12-29T20:35:17.629Z",
+   "lastSuccessAt": "2026-12-29T20:35:17.629Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 15
+  },
+  "med-tzgg": {
+   "name": "动物医学学院·通知公告",
+   "checkedAt": "2026-12-29T20:35:17.629Z",
+   "lastSuccessAt": "2026-12-29T20:35:17.629Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 15
+  },
+  "sem-tzgg": {
+   "name": "公共管理学院·通知公告",
+   "checkedAt": "2026-12-29T20:35:17.629Z",
+   "lastSuccessAt": "2026-12-29T20:35:17.629Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 15
+  },
+  "cxcyxy-tzgg": {
+   "name": "创新创业学院·通知公告",
+   "checkedAt": "2026-12-29T20:35:17.629Z",
+   "lastSuccessAt": "2026-12-29T20:35:17.629Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 15
+  },
+  "life-tzgg": {
+   "name": "生命科学学院·通知公告",
+   "checkedAt": "2026-12-29T20:35:17.629Z",
+   "lastSuccessAt": "2026-12-29T20:35:17.629Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 78
+  },
+  "cyxy-tzgg": {
+   "name": "草业学院·通知公告",
+   "checkedAt": "2026-12-29T20:35:17.629Z",
+   "lastSuccessAt": null,
+   "outcome": "network",
+   "status": null,
+   "items": 0
   }
  },
  "items": [
@@ -189,6 +272,21 @@
    "unit": "教务"
   },
   {
+   "id": "fca25c559459160d",
+   "sourceId": "med-tzgg",
+   "sourceName": "动物医学学院·通知公告",
+   "school": "4114010113",
+   "title": "动物医学学院2026年秋季学期研究生申请学位审核结果公示",
+   "url": "https://dyxy.sxau.edu.cn/info/1061/11026.htm",
+   "date": "2026-12-01",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-29T20:35:17.689Z",
+   "unit": "动物医学学院"
+  },
+  {
    "id": "88171b7a0041d72b",
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
@@ -219,6 +317,66 @@
    "unit": "教务"
   },
   {
+   "id": "547652935d43963f",
+   "sourceId": "forestry-tzgg",
+   "sourceName": "林学院·通知公告",
+   "school": "4114010113",
+   "title": "林学院2025-2026学年研究生评优拟推荐名单公示",
+   "url": "https://lxy.sxau.edu.cn/info/1003/9780.htm",
+   "date": "2026-11-20",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-29T20:35:17.689Z",
+   "unit": "林学院"
+  },
+  {
+   "id": "23020546a52b7c45",
+   "sourceId": "med-tzgg",
+   "sourceName": "动物医学学院·通知公告",
+   "school": "4114010113",
+   "title": "动物医学学院2026年秋季学期硕、博研究生学位论文答辩会（二）",
+   "url": "https://dyxy.sxau.edu.cn/info/1061/11001.htm",
+   "date": "2026-11-20",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-29T20:35:17.689Z",
+   "unit": "动物医学学院"
+  },
+  {
+   "id": "e6873acbfd0692c1",
+   "sourceId": "med-tzgg",
+   "sourceName": "动物医学学院·通知公告",
+   "school": "4114010113",
+   "title": "关于做好动物医学学院2022级动医和2023级动检专业本科生生产实习、毕业实习和毕业论文工作的实施方案",
+   "url": "https://dyxy.sxau.edu.cn/info/1061/10931.htm",
+   "date": "2026-10-28",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-29T20:35:17.689Z",
+   "unit": "动物医学学院"
+  },
+  {
+   "id": "c1b5b04cd553e6b9",
+   "sourceId": "med-tzgg",
+   "sourceName": "动物医学学院·通知公告",
+   "school": "4114010113",
+   "title": "2026年动物医学学院本科推免硕士研究生复试结果与拟录取名单",
+   "url": "https://dyxy.sxau.edu.cn/info/1061/10911.htm",
+   "date": "2026-10-16",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-29T20:35:17.689Z",
+   "unit": "动物医学学院"
+  },
+  {
    "id": "ce0f389c1a9ff454",
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
@@ -232,6 +390,292 @@
    "tier": "digest",
    "firstSeenAt": "2026-12-28T11:23:10.003Z",
    "unit": "教务"
+  },
+  {
+   "id": "20ea9e1dd846e433",
+   "sourceId": "forestry-tzgg",
+   "sourceName": "林学院·通知公告",
+   "school": "4114010113",
+   "title": "2026年林学院本科生国家励志奖学金拟推荐学生名单公示",
+   "url": "https://lxy.sxau.edu.cn/info/1003/9707.htm",
+   "date": "2026-10-12",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-29T20:35:17.689Z",
+   "unit": "林学院"
+  },
+  {
+   "id": "73ef61ae53b97d4f",
+   "sourceId": "sem-tzgg",
+   "sourceName": "公共管理学院·通知公告",
+   "school": "4114010113",
+   "title": "研究生国家奖学金评选结果公示",
+   "url": "https://ggxy.sxau.edu.cn/info/1045/5180.htm",
+   "date": "2026-10-10",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-29T20:35:17.689Z",
+   "unit": "公共管理学院"
+  },
+  {
+   "id": "a1ce52e20f104b33",
+   "sourceId": "forestry-tzgg",
+   "sourceName": "林学院·通知公告",
+   "school": "4114010113",
+   "title": "林学院2026年研究生国家奖学金评审结果公示",
+   "url": "https://lxy.sxau.edu.cn/info/1003/9702.htm",
+   "date": "2026-10-09",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2026-10-14",
+   "attachments": [
+    {
+     "name": "林学院研究生2026年国奖评选名单及支撑材料表.xlsx",
+     "url": "https://lxy.sxau.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1674672151&wbfileid=14998289"
+    }
+   ],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-29T20:35:17.689Z",
+   "unit": "林学院"
+  },
+  {
+   "id": "820e5a700d95acbb",
+   "sourceId": "forestry-tzgg",
+   "sourceName": "林学院·通知公告",
+   "school": "4114010113",
+   "title": "林学院2026年研究生国家奖学金评审委员会",
+   "url": "https://lxy.sxau.edu.cn/info/1003/9699.htm",
+   "date": "2026-09-30",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-29T20:35:17.689Z",
+   "unit": "林学院"
+  },
+  {
+   "id": "1a47c40164d887a1",
+   "sourceId": "forestry-tzgg",
+   "sourceName": "林学院·通知公告",
+   "school": "4114010113",
+   "title": "林学院研究生国家奖学金评定细则(2026)",
+   "url": "https://lxy.sxau.edu.cn/info/1003/9697.htm",
+   "date": "2026-09-30",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-29T20:35:17.689Z",
+   "unit": "林学院"
+  },
+  {
+   "id": "b560715af2a200ea",
+   "sourceId": "forestry-tzgg",
+   "sourceName": "林学院·通知公告",
+   "school": "4114010113",
+   "title": "关于开展我校2026年研究生国家奖学金评选工作的通知",
+   "url": "https://grs.sxau.edu.cn/info/1036/4769.htm",
+   "date": "2026-09-28",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "attachments": [
+    {
+     "name": "附件1 山西农业大学研究生国家奖学金评审办法.pdf",
+     "url": "https://grs.sxau.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1668180822&wbfileid=14996891"
+    },
+    {
+     "name": "附件2 研究生国家奖学金申请审批表（样表）.docx",
+     "url": "https://grs.sxau.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1668180822&wbfileid=14996890"
+    },
+    {
+     "name": "附件3 2026年博士研究生国家奖学金评选名单及支撑材料表.xlsx",
+     "url": "https://grs.sxau.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1668180822&wbfileid=14996889"
+    },
+    {
+     "name": "附件4 2026年硕士研究生国家奖学金评选名单及支撑材料表.xlsx",
+     "url": "https://grs.sxau.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1668180822&wbfileid=14996893"
+    },
+    {
+     "name": "附件5 研究生国家奖学金参评论文原创性声明.docx",
+     "url": "https://grs.sxau.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1668180822&wbfileid=14996892"
+    }
+   ],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-29T20:35:17.689Z",
+   "unit": "林学院"
+  },
+  {
+   "id": "d0268ecd63205efb",
+   "sourceId": "forestry-tzgg",
+   "sourceName": "林学院·通知公告",
+   "school": "4114010113",
+   "title": "2026年林学院本科生校长奖学金初审汇总表公示",
+   "url": "https://lxy.sxau.edu.cn/info/1003/9689.htm",
+   "date": "2026-09-23",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-29T20:35:17.689Z",
+   "unit": "林学院"
+  },
+  {
+   "id": "44e1214d00d74eee",
+   "sourceId": "forestry-tzgg",
+   "sourceName": "林学院·通知公告",
+   "school": "4114010113",
+   "title": "2026年林学院本科生国家奖学金拟推荐学生名单",
+   "url": "https://lxy.sxau.edu.cn/info/1003/9682.htm",
+   "date": "2026-09-18",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-29T20:35:17.689Z",
+   "unit": "林学院"
+  },
+  {
+   "id": "032711c5a38a883c",
+   "sourceId": "forestry-tzgg",
+   "sourceName": "林学院·通知公告",
+   "school": "4114010113",
+   "title": "林学院2026年秋季学期研究生学位授予工作方案",
+   "url": "https://lxy.sxau.edu.cn/info/1003/9678.htm",
+   "date": "2026-09-17",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-29T20:35:17.689Z",
+   "unit": "林学院"
+  },
+  {
+   "id": "088d3bfa8c10fd0e",
+   "sourceId": "med-tzgg",
+   "sourceName": "动物医学学院·通知公告",
+   "school": "4114010113",
+   "title": "动物医学学院2026年秋季学期研究生学位授予工作方案",
+   "url": "https://dyxy.sxau.edu.cn/info/1061/10865.htm",
+   "date": "2026-09-14",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-29T20:35:17.689Z",
+   "unit": "动物医学学院"
+  },
+  {
+   "id": "3da06c8e7312caed",
+   "sourceId": "sem-tzgg",
+   "sourceName": "公共管理学院·通知公告",
+   "school": "4114010113",
+   "title": "公共管理学院2027年推荐优秀应届本科毕业生免试攻读研究生公示",
+   "url": "https://ggxy.sxau.edu.cn/info/1045/5153.htm",
+   "date": "2026-09-02",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-29T20:35:17.689Z",
+   "unit": "公共管理学院"
+  },
+  {
+   "id": "993107ef9f233f1d",
+   "sourceId": "forestry-tzgg",
+   "sourceName": "林学院·通知公告",
+   "school": "4114010113",
+   "title": "林学院2027年推荐优秀应届本科毕业生免试攻读研究生公示名单",
+   "url": "https://lxy.sxau.edu.cn/info/1003/9632.htm",
+   "date": "2026-09-01",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-29T20:35:17.689Z",
+   "unit": "林学院"
+  },
+  {
+   "id": "b654d674a89e6642",
+   "sourceId": "forestry-tzgg",
+   "sourceName": "林学院·通知公告",
+   "school": "4114010113",
+   "title": "林学院2027年推荐优秀应届本科毕业生免试攻读研究生申报材料审核及答辩结果公示说明",
+   "url": "https://lxy.sxau.edu.cn/info/1003/9630.htm",
+   "date": "2026-09-01",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2026-09-01",
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-29T20:35:17.689Z",
+   "unit": "林学院"
+  },
+  {
+   "id": "6b092fc7c9a32353",
+   "sourceId": "forestry-tzgg",
+   "sourceName": "林学院·通知公告",
+   "school": "4114010113",
+   "title": "关于开展林学院申请2027年推免资格学生学术成果公开答辩的通知",
+   "url": "https://lxy.sxau.edu.cn/info/1003/9628.htm",
+   "date": "2026-08-31",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "actionUrl": "https://lxy.sxau.edu.cn/info/1003/9630.htm",
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-29T20:35:17.689Z",
+   "unit": "林学院"
+  },
+  {
+   "id": "da03230ef501812c",
+   "sourceId": "sem-tzgg",
+   "sourceName": "公共管理学院·通知公告",
+   "school": "4114010113",
+   "title": "公共管理学院2027年接收优秀应届本科毕业生免试攻读研究生工作实施细则",
+   "url": "https://ggxy.sxau.edu.cn/info/1045/5152.htm",
+   "date": "2026-08-28",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-29T20:35:17.689Z",
+   "unit": "公共管理学院"
+  },
+  {
+   "id": "6539cda2cf87157e",
+   "sourceId": "med-tzgg",
+   "sourceName": "动物医学学院·通知公告",
+   "school": "4114010113",
+   "title": "山西农业大学动物医学学院2027年推荐优秀应届本科毕业生免试攻读研究生工作实施细则",
+   "url": "https://dyxy.sxau.edu.cn/info/1061/10843.htm",
+   "date": "2026-08-27",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-29T20:35:17.689Z",
+   "unit": "动物医学学院"
+  },
+  {
+   "id": "2fdcdb174d4037fa",
+   "sourceId": "sem-tzgg",
+   "sourceName": "公共管理学院·通知公告",
+   "school": "4114010113",
+   "title": "山西农业大学公共管理学院2027年推免研究生工作实施细则",
+   "url": "https://ggxy.sxau.edu.cn/info/1045/5151.htm",
+   "date": "2026-08-27",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-29T20:35:17.689Z",
+   "unit": "公共管理学院"
   },
   {
    "id": "79d547be7e51e8fd",
@@ -249,6 +693,111 @@
    "unit": "教务"
   },
   {
+   "id": "dc0d70eeedd2a47c",
+   "sourceId": "sem-tzgg",
+   "sourceName": "公共管理学院·通知公告",
+   "school": "4114010113",
+   "title": "公共管理学院2026年春季学期学位授予情况公示",
+   "url": "https://ggxy.sxau.edu.cn/info/1045/5103.htm",
+   "date": "2026-06-11",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-29T20:35:17.689Z",
+   "unit": "公共管理学院"
+  },
+  {
+   "id": "dbc25f50c5163dd9",
+   "sourceId": "sem-tzgg",
+   "sourceName": "公共管理学院·通知公告",
+   "school": "4114010113",
+   "title": "关于山西农业大学公共管理学院2026届硕士研究生优秀学位论文（实践成果）推荐的公示",
+   "url": "https://ggxy.sxau.edu.cn/info/1045/5084.htm",
+   "date": "2026-06-01",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-29T20:35:17.689Z",
+   "unit": "公共管理学院"
+  },
+  {
+   "id": "85d82c8f3e124b59",
+   "sourceId": "cxcyxy-tzgg",
+   "sourceName": "创新创业学院·通知公告",
+   "school": "4114010113",
+   "title": "山西农业大学关于山西省 2026 年大学生创新训练计划项目评审结果公示",
+   "url": "https://cxcyxy.sxau.edu.cn/info/1024/2292.htm",
+   "date": "2026-05-26",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-29T20:35:17.689Z",
+   "unit": "创新创业学院"
+  },
+  {
+   "id": "f3eed5c577075014",
+   "sourceId": "sem-tzgg",
+   "sourceName": "公共管理学院·通知公告",
+   "school": "4114010113",
+   "title": "公共管理学院公共管理学硕士研究生一志愿复试结果与拟录取名单",
+   "url": "https://ggxy.sxau.edu.cn/info/1045/5004.htm",
+   "date": "2026-04-21",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-29T20:35:17.689Z",
+   "unit": "公共管理学院"
+  },
+  {
+   "id": "f5bcc9d24b75eb95",
+   "sourceId": "sem-tzgg",
+   "sourceName": "公共管理学院·通知公告",
+   "school": "4114010113",
+   "title": "公共管理学院农村发展专业2026年硕士研究生调剂复试结果与拟录取名单",
+   "url": "https://ggxy.sxau.edu.cn/info/1045/4995.htm",
+   "date": "2026-04-10",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-29T20:35:17.689Z",
+   "unit": "公共管理学院"
+  },
+  {
+   "id": "59773580b5ee9903",
+   "sourceId": "sem-tzgg",
+   "sourceName": "公共管理学院·通知公告",
+   "school": "4114010113",
+   "title": "公共管理学院公共管理学调剂复试结果与拟录取公示名单",
+   "url": "https://ggxy.sxau.edu.cn/info/1045/4994.htm",
+   "date": "2026-04-09",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-29T20:35:17.689Z",
+   "unit": "公共管理学院"
+  },
+  {
+   "id": "96fd0075f6fc503b",
+   "sourceId": "sem-tzgg",
+   "sourceName": "公共管理学院·通知公告",
+   "school": "4114010113",
+   "title": "公共管理学院农村发展硕士研究生一志愿复试结果与拟录取名单",
+   "url": "https://ggxy.sxau.edu.cn/info/1045/4980.htm",
+   "date": "2026-03-30",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-29T20:35:17.689Z",
+   "unit": "公共管理学院"
+  },
+  {
    "id": "5b991395452b2b99",
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
@@ -262,6 +811,246 @@
    "tier": "urgent",
    "firstSeenAt": "2026-12-28T11:23:10.003Z",
    "unit": "教务"
+  },
+  {
+   "id": "c0d040b7911e837d",
+   "sourceId": "cxcyxy-tzgg",
+   "sourceName": "创新创业学院·通知公告",
+   "school": "4114010113",
+   "title": "2025年乡村振兴创新创业实验班拟录取学生名单公示",
+   "url": "https://cxcyxy.sxau.edu.cn/info/1024/2244.htm",
+   "date": "2025-06-30",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-29T20:35:17.689Z",
+   "unit": "创新创业学院"
+  },
+  {
+   "id": "d1e4974e60ff913b",
+   "sourceId": "cxcyxy-tzgg",
+   "sourceName": "创新创业学院·通知公告",
+   "school": "4114010113",
+   "title": "山西农业大学关于山西省2025年大学生创新训练计划项目评审结果公示",
+   "url": "https://cxcyxy.sxau.edu.cn/info/1024/2241.htm",
+   "date": "2025-05-26",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-29T20:35:17.689Z",
+   "unit": "创新创业学院"
+  },
+  {
+   "id": "77b92e5887d1811b",
+   "sourceId": "cxcyxy-tzgg",
+   "sourceName": "创新创业学院·通知公告",
+   "school": "4114010113",
+   "title": "第十五届全国大学生电子商务“创新、创意及创业”挑战赛山西农业大学校赛结果公示",
+   "url": "https://cxcyxy.sxau.edu.cn/info/1024/2221.htm",
+   "date": "2025-04-29",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-29T20:35:17.689Z",
+   "unit": "创新创业学院"
+  },
+  {
+   "id": "de88218b31d24052",
+   "sourceId": "life-tzgg",
+   "sourceName": "生命科学学院·通知公告",
+   "school": "4114010113",
+   "title": "2026年冬季学期硕士研究生学术成果公示",
+   "url": "https://sky.sxau.edu.cn/info/1051/7376.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-29T20:35:17.689Z",
+   "unit": "生命科学学院"
+  },
+  {
+   "id": "aded4f435409c44d",
+   "sourceId": "life-tzgg",
+   "sourceName": "生命科学学院·通知公告",
+   "school": "4114010113",
+   "title": "生命科学学院2026年度考核优秀人员名单公示",
+   "url": "https://sky.sxau.edu.cn/info/1051/7360.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-29T20:35:17.689Z",
+   "unit": "生命科学学院"
+  },
+  {
+   "id": "be0e20f2416682f8",
+   "sourceId": "life-tzgg",
+   "sourceName": "生命科学学院·通知公告",
+   "school": "4114010113",
+   "title": "生命科学学院2026年研究生评优推荐名单公示",
+   "url": "https://sky.sxau.edu.cn/info/1051/7351.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-29T20:35:17.689Z",
+   "unit": "生命科学学院"
+  },
+  {
+   "id": "85242efcef24f807",
+   "sourceId": "life-tzgg",
+   "sourceName": "生命科学学院·通知公告",
+   "school": "4114010113",
+   "title": "生命科学学院2026年研究生国家奖学金评选推荐名单公示",
+   "url": "https://sky.sxau.edu.cn/info/1051/7284.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-29T20:35:17.689Z",
+   "unit": "生命科学学院"
+  },
+  {
+   "id": "4db8f06d3d8ebe74",
+   "sourceId": "life-tzgg",
+   "sourceName": "生命科学学院·通知公告",
+   "school": "4114010113",
+   "title": "山西农业大学第七次党代会生命科学学院代表候选人初步人选公示",
+   "url": "https://sky.sxau.edu.cn/info/1051/7251.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-29T20:35:17.689Z",
+   "unit": "生命科学学院"
+  },
+  {
+   "id": "1e76e6a08f837b5f",
+   "sourceId": "life-tzgg",
+   "sourceName": "生命科学学院·通知公告",
+   "school": "4114010113",
+   "title": "生科院2027年优秀应届本科毕业生免试攻读硕士学位研究生推荐人选公示",
+   "url": "https://sky.sxau.edu.cn/info/1051/7243.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-29T20:35:17.689Z",
+   "unit": "生命科学学院"
+  },
+  {
+   "id": "4911be113dfd5733",
+   "sourceId": "life-tzgg",
+   "sourceName": "生命科学学院·通知公告",
+   "school": "4114010113",
+   "title": "生命科学学院2027年推荐优秀应届本科毕业生免试攻读硕士研究生工作方案",
+   "url": "https://sky.sxau.edu.cn/info/1051/7241.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-29T20:35:17.689Z",
+   "unit": "生命科学学院"
+  },
+  {
+   "id": "727dc3867a57280b",
+   "sourceId": "life-tzgg",
+   "sourceName": "生命科学学院·通知公告",
+   "school": "4114010113",
+   "title": "2026届硕士研究生学术成果公示",
+   "url": "https://sky.sxau.edu.cn/info/1051/7199.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-29T20:35:17.689Z",
+   "unit": "生命科学学院"
+  },
+  {
+   "id": "17347614d010a10b",
+   "sourceId": "life-tzgg",
+   "sourceName": "生命科学学院·通知公告",
+   "school": "4114010113",
+   "title": "生命科学学院关于推荐校级“两优一先”拟表彰对象的公示",
+   "url": "https://sky.sxau.edu.cn/info/1051/7184.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-29T20:35:17.689Z",
+   "unit": "生命科学学院"
+  },
+  {
+   "id": "0580512dc9f8cb2f",
+   "sourceId": "life-tzgg",
+   "sourceName": "生命科学学院·通知公告",
+   "school": "4114010113",
+   "title": "关于生命科学学院2026年“两优一先” 拟表彰对象的公示",
+   "url": "https://sky.sxau.edu.cn/info/1051/7183.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-29T20:35:17.689Z",
+   "unit": "生命科学学院"
+  },
+  {
+   "id": "25a1364b6556820e",
+   "sourceId": "life-tzgg",
+   "sourceName": "生命科学学院·通知公告",
+   "school": "4114010113",
+   "title": "生命科学学院2023级硕士研究生校级优秀论文推荐名单公示",
+   "url": "https://sky.sxau.edu.cn/info/1051/7192.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-29T20:35:17.689Z",
+   "unit": "生命科学学院"
+  },
+  {
+   "id": "429686303b0e1be0",
+   "sourceId": "life-tzgg",
+   "sourceName": "生命科学学院·通知公告",
+   "school": "4114010113",
+   "title": "山西农业大学生命科学学院第十届“兴农杯”大学生创业计划竞赛拟推荐校赛作品的公示",
+   "url": "https://sky.sxau.edu.cn/info/1051/7131.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-29T20:35:17.689Z",
+   "unit": "生命科学学院"
+  },
+  {
+   "id": "cdefce3060e8de0a",
+   "sourceId": "life-tzgg",
+   "sourceName": "生命科学学院·通知公告",
+   "school": "4114010113",
+   "title": "生命科学学院2026年硕士研究生一志愿复试结果及拟录取名单",
+   "url": "https://sky.sxau.edu.cn/info/1051/7112.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-29T20:35:17.689Z",
+   "unit": "生命科学学院"
   }
  ]
 }

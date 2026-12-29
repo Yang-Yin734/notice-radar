@@ -3,16 +3,34 @@
  "name": "天津工业大学",
  "province": "天津市",
  "city": "",
- "generatedAt": "2026-12-29T12:29:54.926Z",
- "total": 8,
+ "generatedAt": "2026-12-29T20:36:28.244Z",
+ "total": 28,
  "bySource": [
   {
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
    "count": 8
+  },
+  {
+   "sourceId": "electrical-tzgg",
+   "sourceName": "电气工程学院·通知公告",
+   "count": 6
+  },
+  {
+   "sourceId": "cs-tzgg",
+   "sourceName": "计算机科学与技术学院·通知公告",
+   "count": 14
   }
  ],
  "units": [
+  {
+   "id": "计算机科学与技术学院",
+   "name": "计算机科学与技术学院",
+   "sources": [
+    "计算机科学与技术学院·通知公告"
+   ],
+   "count": 14
+  },
   {
    "id": "教务",
    "name": "教务",
@@ -24,8 +42,10 @@
   {
    "id": "电气工程学院",
    "name": "电气工程学院",
-   "sources": [],
-   "count": 0
+   "sources": [
+    "电气工程学院·通知公告"
+   ],
+   "count": 6
   },
   {
    "id": "法学院",
@@ -36,12 +56,6 @@
   {
    "id": "化学学院",
    "name": "化学学院",
-   "sources": [],
-   "count": 0
-  },
-  {
-   "id": "计算机科学与技术学院",
-   "name": "计算机科学与技术学院",
    "sources": [],
    "count": 0
   }
@@ -81,8 +95,40 @@
  "sourceChecks": {
   "jwc-tzgg": {
    "name": "教务·通知公告",
-   "checkedAt": "2026-12-28T11:22:59.973Z",
-   "lastSuccessAt": "2026-12-28T11:22:59.973Z",
+   "checkedAt": "2026-12-29T20:29:16.206Z",
+   "lastSuccessAt": "2026-12-29T20:29:16.206Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 14
+  },
+  "cs-tzgg": {
+   "name": "计算机科学与技术学院·通知公告",
+   "checkedAt": "2026-12-29T20:29:14.205Z",
+   "lastSuccessAt": "2026-12-29T20:29:14.205Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 14
+  },
+  "chem-tzgg": {
+   "name": "化学学院·通知公告",
+   "checkedAt": "2026-12-29T20:29:14.205Z",
+   "lastSuccessAt": null,
+   "outcome": "network",
+   "status": null,
+   "items": 0
+  },
+  "law-tzgg": {
+   "name": "法学院·通知公告",
+   "checkedAt": "2026-12-29T20:29:14.205Z",
+   "lastSuccessAt": null,
+   "outcome": "network",
+   "status": null,
+   "items": 0
+  },
+  "electrical-tzgg": {
+   "name": "电气工程学院·通知公告",
+   "checkedAt": "2026-12-29T20:29:14.205Z",
+   "lastSuccessAt": "2026-12-29T20:29:14.205Z",
    "outcome": "ok",
    "status": 200,
    "items": 14
@@ -208,6 +254,306 @@
    "tier": "digest",
    "firstSeenAt": "2026-12-28T11:22:59.979Z",
    "unit": "教务"
+  },
+  {
+   "id": "e365c1d51502e4e5",
+   "sourceId": "electrical-tzgg",
+   "sourceName": "电气工程学院·通知公告",
+   "school": "4112010058",
+   "title": "天津工业大学电气工程学院2027年推荐优秀应届本科毕业生免试攻读硕士学位和直接攻读博士学位研究生招生录取工作实施细则",
+   "url": "https://ee.tiangong.edu.cn/2026/0918/c7465a117585/page.htm",
+   "date": "2026-09-18",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-29T20:29:14.257Z",
+   "unit": "电气工程学院"
+  },
+  {
+   "id": "0db7b41ce5786350",
+   "sourceId": "electrical-tzgg",
+   "sourceName": "电气工程学院·通知公告",
+   "school": "4112010058",
+   "title": "电气工程学院2027年应届本科毕业生免试攻读研究生推荐名单公示",
+   "url": "https://ee.tiangong.edu.cn/2026/0912/c7465a117343/page.htm",
+   "date": "2026-09-12",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-29T20:29:14.257Z",
+   "unit": "电气工程学院"
+  },
+  {
+   "id": "64ae4ca1cf12073d",
+   "sourceId": "electrical-tzgg",
+   "sourceName": "电气工程学院·通知公告",
+   "school": "4112010058",
+   "title": "电气工程学院综合素质评价竞赛加分附录（2026年修订）",
+   "url": "https://ee.tiangong.edu.cn/2026/0716/c7465a116566/page.htm",
+   "date": "2026-07-16",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-29T20:29:14.257Z",
+   "unit": "电气工程学院"
+  },
+  {
+   "id": "bdbddb8abdd12336",
+   "sourceId": "electrical-tzgg",
+   "sourceName": "电气工程学院·通知公告",
+   "school": "4112010058",
+   "title": "天津工业大学2026年电气工程学术学位博士研究生招生拟录取考生名单公示（第二、三轮）",
+   "url": "https://ee.tiangong.edu.cn/2026/0612/c7465a115748/page.htm",
+   "date": "2026-06-12",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-29T20:29:14.257Z",
+   "unit": "电气工程学院"
+  },
+  {
+   "id": "672ed24394fd2afc",
+   "sourceId": "cs-tzgg",
+   "sourceName": "计算机科学与技术学院·通知公告",
+   "school": "4112010058",
+   "title": "计算机学院2026年转专业综合成绩及排序结果",
+   "url": "https://cs.tiangong.edu.cn/2026/0514/c1929a114859/page.htm",
+   "date": "2026-05-14",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-29T20:29:14.257Z",
+   "unit": "计算机科学与技术学院"
+  },
+  {
+   "id": "1cc8b787901cc2c7",
+   "sourceId": "cs-tzgg",
+   "sourceName": "计算机科学与技术学院·通知公告",
+   "school": "4112010058",
+   "title": "计算机科学与技术学院2026年转专业面试名单",
+   "url": "https://cs.tiangong.edu.cn/2026/0511/c1929a114758/page.htm",
+   "date": "2026-05-11",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-29T20:29:14.257Z",
+   "unit": "计算机科学与技术学院"
+  },
+  {
+   "id": "a31b52924df78cb1",
+   "sourceId": "electrical-tzgg",
+   "sourceName": "电气工程学院·通知公告",
+   "school": "4112010058",
+   "title": "天津工业大学2026年电气工程学术学位博士研究生招生拟录取考生名单公示",
+   "url": "https://ee.tiangong.edu.cn/2026/0508/c7465a114674/page.htm",
+   "date": "2026-05-08",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-29T20:29:14.257Z",
+   "unit": "电气工程学院"
+  },
+  {
+   "id": "3d442c3c02ca9500",
+   "sourceId": "electrical-tzgg",
+   "sourceName": "电气工程学院·通知公告",
+   "school": "4112010058",
+   "title": "电气工程学院2025-2026学年第二学期转专业面试名单",
+   "url": "https://ee.tiangong.edu.cn/2026/0430/c7465a114526/page.htm",
+   "date": "2026-04-30",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-29T20:29:14.257Z",
+   "unit": "电气工程学院"
+  },
+  {
+   "id": "759a143ff00ade24",
+   "sourceId": "cs-tzgg",
+   "sourceName": "计算机科学与技术学院·通知公告",
+   "school": "4112010058",
+   "title": "物联网工程2024级本科专业人才培养方案",
+   "url": "https://cs.tiangong.edu.cn/2025/0427/c1921a104255/page.htm",
+   "date": "2025-04-27",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-29T20:29:14.257Z",
+   "unit": "计算机科学与技术学院"
+  },
+  {
+   "id": "dee65be9d801e042",
+   "sourceId": "cs-tzgg",
+   "sourceName": "计算机科学与技术学院·通知公告",
+   "school": "4112010058",
+   "title": "数据科学与大数据2024级本科专业人才培养方案",
+   "url": "https://cs.tiangong.edu.cn/2025/0427/c1921a104254/page.htm",
+   "date": "2025-04-27",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-29T20:29:14.257Z",
+   "unit": "计算机科学与技术学院"
+  },
+  {
+   "id": "ba8d6f83b3a2aa22",
+   "sourceId": "cs-tzgg",
+   "sourceName": "计算机科学与技术学院·通知公告",
+   "school": "4112010058",
+   "title": "计算机科学与技术专业2024级本科专业人才培养方案",
+   "url": "https://cs.tiangong.edu.cn/2025/0427/c1921a104253/page.htm",
+   "date": "2025-04-27",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-29T20:29:14.257Z",
+   "unit": "计算机科学与技术学院"
+  },
+  {
+   "id": "b842da5fdcc5d30a",
+   "sourceId": "cs-tzgg",
+   "sourceName": "计算机科学与技术学院·通知公告",
+   "school": "4112010058",
+   "title": "动画专业2024级本科专业人才培养方案 - 虚拟交互方向",
+   "url": "https://cs.tiangong.edu.cn/2025/0427/c1921a104252/page.htm",
+   "date": "2025-04-27",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-29T20:29:14.257Z",
+   "unit": "计算机科学与技术学院"
+  },
+  {
+   "id": "9dcaed0435266085",
+   "sourceId": "cs-tzgg",
+   "sourceName": "计算机科学与技术学院·通知公告",
+   "school": "4112010058",
+   "title": "动画专业2024级本科专业人才培养方案 - 三维动画方向",
+   "url": "https://cs.tiangong.edu.cn/2025/0427/c1921a104251/page.htm",
+   "date": "2025-04-27",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-29T20:29:14.257Z",
+   "unit": "计算机科学与技术学院"
+  },
+  {
+   "id": "30ef0b1734e15b40",
+   "sourceId": "cs-tzgg",
+   "sourceName": "计算机科学与技术学院·通知公告",
+   "school": "4112010058",
+   "title": "动画专业2024级本科专业人才培养方案 - 二维动画方向",
+   "url": "https://cs.tiangong.edu.cn/2025/0427/c1921a104250/page.htm",
+   "date": "2025-04-27",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-29T20:29:14.257Z",
+   "unit": "计算机科学与技术学院"
+  },
+  {
+   "id": "eeb52ec99ab9c39e",
+   "sourceId": "cs-tzgg",
+   "sourceName": "计算机科学与技术学院·通知公告",
+   "school": "4112010058",
+   "title": "动画专业2024级本科专业人才培养方案 - 定格动画与影视后期方向",
+   "url": "https://cs.tiangong.edu.cn/2025/0427/c1921a104248/page.htm",
+   "date": "2025-04-27",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-29T20:29:14.257Z",
+   "unit": "计算机科学与技术学院"
+  },
+  {
+   "id": "eb20c950a2c4256f",
+   "sourceId": "cs-tzgg",
+   "sourceName": "计算机科学与技术学院·通知公告",
+   "school": "4112010058",
+   "title": "计算机科学与技术专业2023级本科专业人才培养方案",
+   "url": "https://cs.tiangong.edu.cn/2024/0407/c1921a93276/page.htm",
+   "date": "2024-04-07",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-29T20:29:14.257Z",
+   "unit": "计算机科学与技术学院"
+  },
+  {
+   "id": "89ded1fd31308b8f",
+   "sourceId": "cs-tzgg",
+   "sourceName": "计算机科学与技术学院·通知公告",
+   "school": "4112010058",
+   "title": "物联网工程2023级本科专业人才培养方案",
+   "url": "https://cs.tiangong.edu.cn/2024/0407/c1921a93275/page.htm",
+   "date": "2024-04-07",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-29T20:29:14.257Z",
+   "unit": "计算机科学与技术学院"
+  },
+  {
+   "id": "944c292069fcf60c",
+   "sourceId": "cs-tzgg",
+   "sourceName": "计算机科学与技术学院·通知公告",
+   "school": "4112010058",
+   "title": "数据科学与大数据2023级本科专业人才培养方案",
+   "url": "https://cs.tiangong.edu.cn/2024/0407/c1921a93274/page.htm",
+   "date": "2024-04-07",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-29T20:29:14.257Z",
+   "unit": "计算机科学与技术学院"
+  },
+  {
+   "id": "a6e90d9854bce90d",
+   "sourceId": "cs-tzgg",
+   "sourceName": "计算机科学与技术学院·通知公告",
+   "school": "4112010058",
+   "title": "动画专业2023级本科专业人才培养方案 - 虚拟交互方向",
+   "url": "https://cs.tiangong.edu.cn/2024/0407/c1921a93273/page.htm",
+   "date": "2024-04-07",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-29T20:29:14.257Z",
+   "unit": "计算机科学与技术学院"
+  },
+  {
+   "id": "f7d70ac310abe33b",
+   "sourceId": "cs-tzgg",
+   "sourceName": "计算机科学与技术学院·通知公告",
+   "school": "4112010058",
+   "title": "动画专业2023级本科专业人才培养方案 - 三维动画方向",
+   "url": "https://cs.tiangong.edu.cn/2024/0407/c1921a93272/page.htm",
+   "date": "2024-04-07",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-29T20:29:14.257Z",
+   "unit": "计算机科学与技术学院"
   }
  ]
 }

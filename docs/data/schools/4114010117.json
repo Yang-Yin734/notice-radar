@@ -3,16 +3,39 @@
  "name": "长治医学院",
  "province": "山西省",
  "city": "长治市",
- "generatedAt": "2026-12-29T12:29:54.926Z",
- "total": 6,
+ "generatedAt": "2026-12-29T20:36:28.244Z",
+ "total": 30,
  "bySource": [
+  {
+   "sourceId": "yjsc-tzgg",
+   "sourceName": "研究生学院·通知公告",
+   "count": 18
+  },
+  {
+   "sourceId": "zhkycyxy-tzgg",
+   "sourceName": "智慧康养产业学院·通知公告",
+   "count": 1
+  },
   {
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
    "count": 6
+  },
+  {
+   "sourceId": "public-health-tzgg",
+   "sourceName": "公共卫生学院·通知公告",
+   "count": 5
   }
  ],
  "units": [
+  {
+   "id": "研究生学院",
+   "name": "研究生学院",
+   "sources": [
+    "研究生学院·通知公告"
+   ],
+   "count": 18
+  },
   {
    "id": "教务",
    "name": "教务",
@@ -24,20 +47,18 @@
   {
    "id": "公共卫生学院",
    "name": "公共卫生学院",
-   "sources": [],
-   "count": 0
-  },
-  {
-   "id": "研究生学院",
-   "name": "研究生学院",
-   "sources": [],
-   "count": 0
+   "sources": [
+    "公共卫生学院·通知公告"
+   ],
+   "count": 5
   },
   {
    "id": "智慧康养产业学院",
    "name": "智慧康养产业学院",
-   "sources": [],
-   "count": 0
+   "sources": [
+    "智慧康养产业学院·通知公告"
+   ],
+   "count": 1
   }
  ],
  "sourceCatalog": [
@@ -69,14 +90,68 @@
  "sourceChecks": {
   "jwc-tzgg": {
    "name": "教务·通知公告",
-   "checkedAt": "2026-12-28T11:23:10.242Z",
-   "lastSuccessAt": "2026-12-28T11:23:10.242Z",
+   "checkedAt": "2026-12-29T20:35:32.373Z",
+   "lastSuccessAt": "2026-12-29T20:35:32.373Z",
    "outcome": "ok",
    "status": 200,
    "items": 10
+  },
+  "public-health-tzgg": {
+   "name": "公共卫生学院·通知公告",
+   "checkedAt": "2026-12-29T20:35:29.582Z",
+   "lastSuccessAt": "2026-12-29T20:35:29.582Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 16
+  },
+  "yjsc-tzgg": {
+   "name": "研究生学院·通知公告",
+   "checkedAt": "2026-12-29T20:35:29.582Z",
+   "lastSuccessAt": "2026-12-29T20:35:29.582Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 53
+  },
+  "zhkycyxy-tzgg": {
+   "name": "智慧康养产业学院·通知公告",
+   "checkedAt": "2026-12-29T20:35:29.582Z",
+   "lastSuccessAt": "2026-12-29T20:35:29.582Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 16
   }
  },
  "items": [
+  {
+   "id": "2bcdb654e1acc06d",
+   "sourceId": "yjsc-tzgg",
+   "sourceName": "研究生学院·通知公告",
+   "school": "4114010117",
+   "title": "考前必读！长治医学院2027年硕士研究生招生考试自命题科目答题注意事项",
+   "url": "https://yjsc.czmc.edu.cn/info/1062/18422.htm",
+   "date": "2026-12-01",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-29T20:35:29.645Z",
+   "unit": "研究生学院"
+  },
+  {
+   "id": "27cdd4ca2a899923",
+   "sourceId": "zhkycyxy-tzgg",
+   "sourceName": "智慧康养产业学院·通知公告",
+   "school": "4114010117",
+   "title": "“智慧长护管理”微专业人才培养方案研讨——锚定长护管理主线 AI赋能贯穿培养全程",
+   "url": "https://zhkycyxy.czmc.edu.cn/info/1161/1679.htm",
+   "date": "2026-11-09",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-29T20:35:29.645Z",
+   "unit": "智慧康养产业学院"
+  },
   {
    "id": "2613a92b5cc55146",
    "sourceId": "jwc-tzgg",
@@ -123,6 +198,37 @@
    "unit": "教务"
   },
   {
+   "id": "7a31cf8126bf2260",
+   "sourceId": "yjsc-tzgg",
+   "sourceName": "研究生学院·通知公告",
+   "school": "4114010117",
+   "title": "长治医学院2026年接受同等学力人员申请临床医学硕士专业学位报名的通知",
+   "url": "https://yjsc.czmc.edu.cn/info/1062/18262.htm",
+   "date": "2026-09-03",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "actionUrl": "https://yjsc.czmc.edu.cn/zsgz/cjcx.htm",
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-29T20:35:29.645Z",
+   "unit": "研究生学院"
+  },
+  {
+   "id": "bb34a6bbd3cb8822",
+   "sourceId": "yjsc-tzgg",
+   "sourceName": "研究生学院·通知公告",
+   "school": "4114010117",
+   "title": "关于2027年硕士研究生招生考试初试科目调整的公告",
+   "url": "https://yjsc.czmc.edu.cn/info/1062/18342.htm",
+   "date": "2026-09-03",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-29T20:35:29.645Z",
+   "unit": "研究生学院"
+  },
+  {
    "id": "79d0778e1a033c3e",
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
@@ -136,6 +242,21 @@
    "tier": "digest",
    "firstSeenAt": "2026-12-28T11:23:10.246Z",
    "unit": "教务"
+  },
+  {
+   "id": "14d80b365d91f81c",
+   "sourceId": "public-health-tzgg",
+   "sourceName": "公共卫生学院·通知公告",
+   "school": "4114010117",
+   "title": "关于调整公共卫生专业硕士研究生招生考试初试自命题科目考试大纲及参考书目的通知",
+   "url": "https://yfyx.czmc.edu.cn/info/2286/10861.htm",
+   "date": "2026-06-10",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-29T20:35:29.645Z",
+   "unit": "公共卫生学院"
   },
   {
    "id": "e2d7dad87476d723",
@@ -153,6 +274,126 @@
    "unit": "教务"
   },
   {
+   "id": "ece279862d5a752f",
+   "sourceId": "public-health-tzgg",
+   "sourceName": "公共卫生学院·通知公告",
+   "school": "4114010117",
+   "title": "2026年长治医学院公共卫生硕士专业学位研究生调剂办法",
+   "url": "https://yfyx.czmc.edu.cn/info/2286/9271.htm",
+   "date": "2026-04-02",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-29T20:35:29.645Z",
+   "unit": "公共卫生学院"
+  },
+  {
+   "id": "70d6019ad3f7fa6d",
+   "sourceId": "yjsc-tzgg",
+   "sourceName": "研究生学院·通知公告",
+   "school": "4114010117",
+   "title": "长治医学院2026年硕士研究生招生考试一志愿复试有关事宜的通知",
+   "url": "https://yjsc.czmc.edu.cn/info/1062/18382.htm",
+   "date": "2026-03-23",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-29T20:35:29.645Z",
+   "unit": "研究生学院"
+  },
+  {
+   "id": "dea012f66ba87df5",
+   "sourceId": "yjsc-tzgg",
+   "sourceName": "研究生学院·通知公告",
+   "school": "4114010117",
+   "title": "长治医学院2026年硕士研究生招生享受加分政策考生复试名单公示",
+   "url": "https://yjsc.czmc.edu.cn/info/1062/17822.htm",
+   "date": "2026-03-23",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-29T20:35:29.645Z",
+   "unit": "研究生学院"
+  },
+  {
+   "id": "7a030bf6d670ace5",
+   "sourceId": "yjsc-tzgg",
+   "sourceName": "研究生学院·通知公告",
+   "school": "4114010117",
+   "title": "长治医学院2026年硕士研究生招生一志愿复试名单",
+   "url": "https://yjsc.czmc.edu.cn/info/1062/17792.htm",
+   "date": "2026-03-23",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-29T20:35:29.645Z",
+   "unit": "研究生学院"
+  },
+  {
+   "id": "201a78eed259fd57",
+   "sourceId": "yjsc-tzgg",
+   "sourceName": "研究生学院·通知公告",
+   "school": "4114010117",
+   "title": "长治医学院2026年硕士研究生招生考试初试成绩复核结果通知",
+   "url": "https://yjsc.czmc.edu.cn/info/1062/17712.htm",
+   "date": "2026-03-06",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-29T20:35:29.645Z",
+   "unit": "研究生学院"
+  },
+  {
+   "id": "3468ef7dee797e16",
+   "sourceId": "yjsc-tzgg",
+   "sourceName": "研究生学院·通知公告",
+   "school": "4114010117",
+   "title": "长治医学院2026年硕士研究生招生考试初试成绩查询及复核有关事项的通知",
+   "url": "https://yjsc.czmc.edu.cn/info/1062/17682.htm",
+   "date": "2026-02-27",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-29T20:35:29.645Z",
+   "unit": "研究生学院"
+  },
+  {
+   "id": "2c42863536a2b85d",
+   "sourceId": "yjsc-tzgg",
+   "sourceName": "研究生学院·通知公告",
+   "school": "4114010117",
+   "title": "长治医学院2026年硕士研究生招生考试自命题科目答题注意事项",
+   "url": "https://yjsc.czmc.edu.cn/info/1062/17652.htm",
+   "date": "2025-12-10",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-29T20:35:29.645Z",
+   "unit": "研究生学院"
+  },
+  {
+   "id": "00cc368387ce2eba",
+   "sourceId": "public-health-tzgg",
+   "sourceName": "公共卫生学院·通知公告",
+   "school": "4114010117",
+   "title": "公共卫生学院学生转专业工作实施细则",
+   "url": "https://yfyx.czmc.edu.cn/info/2286/7941.htm",
+   "date": "2025-11-26",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-29T20:35:29.645Z",
+   "unit": "公共卫生学院"
+  },
+  {
    "id": "f06f03ec693f68be",
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
@@ -166,6 +407,177 @@
    "tier": "urgent",
    "firstSeenAt": "2026-12-28T11:23:10.246Z",
    "unit": "教务"
+  },
+  {
+   "id": "a34eab8dd741c354",
+   "sourceId": "yjsc-tzgg",
+   "sourceName": "研究生学院·通知公告",
+   "school": "4114010117",
+   "title": "长治医学院2026年硕士研究生招生考试自命题科目考试大纲及调整说明",
+   "url": "https://yjsc.czmc.edu.cn/info/1062/16792.htm",
+   "date": "2025-10-07",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-29T20:35:29.645Z",
+   "unit": "研究生学院"
+  },
+  {
+   "id": "3b0129fea2c52785",
+   "sourceId": "yjsc-tzgg",
+   "sourceName": "研究生学院·通知公告",
+   "school": "4114010117",
+   "title": "关于2025年秋季班“同等学力人员申请临床医学硕士专业学位”招生通知",
+   "url": "https://yjsc.czmc.edu.cn/info/1062/16742.htm",
+   "date": "2025-09-10",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-29T20:35:29.645Z",
+   "unit": "研究生学院"
+  },
+  {
+   "id": "3d64b9a70bd8c9e0",
+   "sourceId": "public-health-tzgg",
+   "sourceName": "公共卫生学院·通知公告",
+   "school": "4114010117",
+   "title": "长治医学院2025年公共卫生硕士专业学位研究生招生调剂公告（三）",
+   "url": "https://yfyx.czmc.edu.cn/info/2286/4191.htm",
+   "date": "2025-04-21",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "attachments": [
+    {
+     "name": "长治医学院2025年公共卫生硕士专业学位研究生招生调剂阶段网络远程复试考生须知.docx",
+     "url": "https://yfyx.czmc.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=2032721426&wbfileid=686ABBAED16E3743B5305847C8C36BEB"
+    }
+   ],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-29T20:35:29.645Z",
+   "unit": "公共卫生学院"
+  },
+  {
+   "id": "efb8fb69924e635b",
+   "sourceId": "public-health-tzgg",
+   "sourceName": "公共卫生学院·通知公告",
+   "school": "4114010117",
+   "title": "通知：公共卫生与预防医学系转专业学生考核方案",
+   "url": "https://yfyx.czmc.edu.cn/info/2286/2971.htm",
+   "date": "2025-01-08",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-29T20:35:29.645Z",
+   "unit": "公共卫生学院"
+  },
+  {
+   "id": "3ae7d3caaea368b0",
+   "sourceId": "yjsc-tzgg",
+   "sourceName": "研究生学院·通知公告",
+   "school": "4114010117",
+   "title": "成绩查询",
+   "url": "https://yjsc.czmc.edu.cn/zsgz/cjcx.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-29T20:35:29.645Z",
+   "unit": "研究生学院"
+  },
+  {
+   "id": "de59e591bf1e96b8",
+   "sourceId": "yjsc-tzgg",
+   "sourceName": "研究生学院·通知公告",
+   "school": "4114010117",
+   "title": "学位工作",
+   "url": "https://yjsc.czmc.edu.cn/xwgz.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-29T20:35:29.645Z",
+   "unit": "研究生学院"
+  },
+  {
+   "id": "2398f9396376043d",
+   "sourceId": "yjsc-tzgg",
+   "sourceName": "研究生学院·通知公告",
+   "school": "4114010117",
+   "title": "学位管理",
+   "url": "https://yjsc.czmc.edu.cn/xwgz/xwgl.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-29T20:35:29.645Z",
+   "unit": "研究生学院"
+  },
+  {
+   "id": "4a34ec38fe5bbb2f",
+   "sourceId": "yjsc-tzgg",
+   "sourceName": "研究生学院·通知公告",
+   "school": "4114010117",
+   "title": "学位",
+   "url": "https://yjsc.czmc.edu.cn/zlxz/xw.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-29T20:35:29.645Z",
+   "unit": "研究生学院"
+  },
+  {
+   "id": "a2cc10671d24a87b",
+   "sourceId": "yjsc-tzgg",
+   "sourceName": "研究生学院·通知公告",
+   "school": "4114010117",
+   "title": "学籍",
+   "url": "https://yjsc.czmc.edu.cn/zlxz/xj.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-29T20:35:29.645Z",
+   "unit": "研究生学院"
+  },
+  {
+   "id": "3c0fb0208a3afe11",
+   "sourceId": "yjsc-tzgg",
+   "sourceName": "研究生学院·通知公告",
+   "school": "4114010117",
+   "title": "中国学位与研究生教育信息网(学位网)",
+   "url": "https://www.cdgdc.edu.cn/",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-29T20:35:29.645Z",
+   "unit": "研究生学院"
+  },
+  {
+   "id": "4d5878ac9751cbd3",
+   "sourceId": "yjsc-tzgg",
+   "sourceName": "研究生学院·通知公告",
+   "school": "4114010117",
+   "title": "山西省招生考试网",
+   "url": "http://www.sxkszx.cn/index.html",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-29T20:35:29.645Z",
+   "unit": "研究生学院"
   }
  ]
 }

@@ -3,16 +3,34 @@
  "name": "天津外国语大学",
  "province": "天津市",
  "city": "",
- "generatedAt": "2026-12-29T12:29:54.926Z",
- "total": 3,
+ "generatedAt": "2026-12-29T20:36:28.244Z",
+ "total": 9,
  "bySource": [
   {
    "sourceId": "jwc-tzgg",
    "sourceName": "校级·通知公告",
    "count": 3
+  },
+  {
+   "sourceId": "japanese-tzgg",
+   "sourceName": "日语学院·通知公告",
+   "count": 2
+  },
+  {
+   "sourceId": "honors-tzgg",
+   "sourceName": "求索荣誉学院·通知公告",
+   "count": 4
   }
  ],
  "units": [
+  {
+   "id": "求索荣誉学院",
+   "name": "求索荣誉学院",
+   "sources": [
+    "求索荣誉学院·通知公告"
+   ],
+   "count": 4
+  },
   {
    "id": "校级",
    "name": "校级",
@@ -20,6 +38,14 @@
     "校级·通知公告"
    ],
    "count": 3
+  },
+  {
+   "id": "日语学院",
+   "name": "日语学院",
+   "sources": [
+    "日语学院·通知公告"
+   ],
+   "count": 2
   },
   {
    "id": "马克思主义学院",
@@ -30,18 +56,6 @@
   {
    "id": "欧洲语言文化学院",
    "name": "欧洲语言文化学院",
-   "sources": [],
-   "count": 0
-  },
-  {
-   "id": "求索荣誉学院",
-   "name": "求索荣誉学院",
-   "sources": [],
-   "count": 0
-  },
-  {
-   "id": "日语学院",
-   "name": "日语学院",
    "sources": [],
    "count": 0
   },
@@ -93,11 +107,51 @@
  "sourceChecks": {
   "jwc-tzgg": {
    "name": "校级·通知公告",
-   "checkedAt": "2026-12-28T11:23:01.733Z",
-   "lastSuccessAt": "2026-12-28T11:23:01.733Z",
+   "checkedAt": "2026-12-29T20:30:14.413Z",
+   "lastSuccessAt": "2026-12-29T20:30:14.413Z",
    "outcome": "ok",
    "status": 200,
    "items": 10
+  },
+  "education-tzgg": {
+   "name": "通识教育学院·通知公告",
+   "checkedAt": "2026-12-29T20:30:12.457Z",
+   "lastSuccessAt": null,
+   "outcome": "network",
+   "status": null,
+   "items": 0
+  },
+  "japanese-tzgg": {
+   "name": "日语学院·通知公告",
+   "checkedAt": "2026-12-29T20:30:12.457Z",
+   "lastSuccessAt": "2026-12-29T20:30:12.457Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 20
+  },
+  "chem-tzgg": {
+   "name": "欧洲语言文化学院·通知公告",
+   "checkedAt": "2026-12-29T20:30:12.457Z",
+   "lastSuccessAt": null,
+   "outcome": "network",
+   "status": null,
+   "items": 0
+  },
+  "marxism-tzgg": {
+   "name": "马克思主义学院·通知公告",
+   "checkedAt": "2026-12-29T20:30:12.457Z",
+   "lastSuccessAt": null,
+   "outcome": "network",
+   "status": null,
+   "items": 0
+  },
+  "honors-tzgg": {
+   "name": "求索荣誉学院·通知公告",
+   "checkedAt": "2026-12-29T20:30:12.457Z",
+   "lastSuccessAt": "2026-12-29T20:30:12.457Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 15
   }
  },
  "items": [
@@ -145,6 +199,98 @@
    "tier": "urgent",
    "firstSeenAt": "2026-12-28T11:23:01.735Z",
    "unit": "校级"
+  },
+  {
+   "id": "2116f06f1811c9cb",
+   "sourceId": "japanese-tzgg",
+   "sourceName": "日语学院·通知公告",
+   "school": "4112010068",
+   "title": "天津外国语大学日语学院 2027年优秀应届本科毕业生推荐免试攻读研究生工作实施方案",
+   "url": "https://japanese.tjfsu.edu.cn/info/1112/4055.htm",
+   "date": "2026-09-05",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-29T20:30:12.504Z",
+   "unit": "日语学院"
+  },
+  {
+   "id": "9382ad895bcf2656",
+   "sourceId": "japanese-tzgg",
+   "sourceName": "日语学院·通知公告",
+   "school": "4112010068",
+   "title": "“日聚微光语绘山海”天津外国语大学日语学院2026届毕业晚会预告",
+   "url": "https://japanese.tjfsu.edu.cn/info/1112/3873.htm",
+   "date": "2026-05-20",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-29T20:30:12.504Z",
+   "unit": "日语学院"
+  },
+  {
+   "id": "a486001a14fa2647",
+   "sourceId": "honors-tzgg",
+   "sourceName": "求索荣誉学院·通知公告",
+   "school": "4112010068",
+   "title": "全国大学生电子商务“创新、创意及创业”挑战赛报名通知v",
+   "url": "https://mp.weixin.qq.com/s/fW354C7cKLnLXgU5tXozfQ",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2026-12-09",
+   "tier": "digest",
+   "firstSeenAt": "2026-12-29T20:30:12.504Z",
+   "unit": "求索荣誉学院"
+  },
+  {
+   "id": "46629a95adb15633",
+   "sourceId": "honors-tzgg",
+   "sourceName": "求索荣誉学院·通知公告",
+   "school": "4112010068",
+   "title": "报名开启！“一带一路”数智经贸产业学院国际财经资质证书CFA/ACCA/CPA项目班等你来",
+   "url": "https://mp.weixin.qq.com/s/jnEdXQnmu9YlVSl5YS13Lg",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-29T20:30:12.504Z",
+   "unit": "求索荣誉学院"
+  },
+  {
+   "id": "33893fcc2e28f45f",
+   "sourceId": "honors-tzgg",
+   "sourceName": "求索荣誉学院·通知公告",
+   "school": "4112010068",
+   "title": "求索荣誉学院2026年招生报名通知",
+   "url": "https://mp.weixin.qq.com/s/oy_i4LsfV4XI8sEJtQDceA",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2027-08-08",
+   "tier": "digest",
+   "firstSeenAt": "2026-12-29T20:30:12.504Z",
+   "unit": "求索荣誉学院"
+  },
+  {
+   "id": "b1a80eb84ea304b8",
+   "sourceId": "honors-tzgg",
+   "sourceName": "求索荣誉学院·通知公告",
+   "school": "4112010068",
+   "title": "招生季 | 天津外国语大学求索荣誉学院报名指南",
+   "url": "https://mp.weixin.qq.com/s/fzjoS1dRw3fYeRzoYTJnRw",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-29T20:30:12.504Z",
+   "unit": "求索荣誉学院"
   }
  ]
 }

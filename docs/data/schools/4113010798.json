@@ -3,13 +3,28 @@
  "name": "河北科技师范学院",
  "province": "河北省",
  "city": "秦皇岛市",
- "generatedAt": "2026-12-29T12:29:54.926Z",
- "total": 17,
+ "generatedAt": "2026-12-29T20:36:28.244Z",
+ "total": 49,
  "bySource": [
+  {
+   "sourceId": "env-tzgg",
+   "sourceName": "海洋资源与环境学院·通知公告",
+   "count": 9
+  },
   {
    "sourceId": "law-tzgg",
    "sourceName": "文法学院·通知公告",
    "count": 10
+  },
+  {
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "count": 10
+  },
+  {
+   "sourceId": "physics-tzgg",
+   "sourceName": "物理科学与技术学院·通知公告",
+   "count": 13
   },
   {
    "sourceId": "education-tzgg",
@@ -24,12 +39,36 @@
  ],
  "units": [
   {
+   "id": "物理科学与技术学院",
+   "name": "物理科学与技术学院",
+   "sources": [
+    "物理科学与技术学院·通知公告"
+   ],
+   "count": 13
+  },
+  {
+   "id": "教务",
+   "name": "教务",
+   "sources": [
+    "教务·通知公告"
+   ],
+   "count": 10
+  },
+  {
    "id": "文法学院",
    "name": "文法学院",
    "sources": [
     "文法学院·通知公告"
    ],
    "count": 10
+  },
+  {
+   "id": "海洋资源与环境学院",
+   "name": "海洋资源与环境学院",
+   "sources": [
+    "海洋资源与环境学院·通知公告"
+   ],
+   "count": 9
   },
   {
    "id": "农学与生物科技学院",
@@ -48,26 +87,8 @@
    "count": 3
   },
   {
-   "id": "海洋资源与环境学院",
-   "name": "海洋资源与环境学院",
-   "sources": [],
-   "count": 0
-  },
-  {
    "id": "化学工程学院",
    "name": "化学工程学院",
-   "sources": [],
-   "count": 0
-  },
-  {
-   "id": "教务",
-   "name": "教务",
-   "sources": [],
-   "count": 0
-  },
-  {
-   "id": "物理科学与技术学院",
-   "name": "物理科学与技术学院",
    "sources": [],
    "count": 0
   }
@@ -119,62 +140,138 @@
  "sourceChecks": {
   "jwc-tzgg": {
    "name": "教务·通知公告",
-   "checkedAt": "2026-12-28T11:31:51.762Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-29T20:33:30.752Z",
+   "lastSuccessAt": "2026-12-29T20:33:30.752Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 10
   },
   "education-tzgg": {
    "name": "教育学院·通知公告",
-   "checkedAt": "2026-12-28T11:31:56.681Z",
-   "lastSuccessAt": "2026-12-28T11:31:56.681Z",
+   "checkedAt": "2026-12-29T20:33:25.993Z",
+   "lastSuccessAt": "2026-12-29T20:33:25.993Z",
    "outcome": "ok",
    "status": 200,
    "items": 44
   },
   "env-tzgg": {
    "name": "海洋资源与环境学院·通知公告",
-   "checkedAt": "2026-12-28T11:31:56.681Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-29T20:33:25.993Z",
+   "lastSuccessAt": "2026-12-29T20:33:25.993Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 42
   },
   "law-tzgg": {
    "name": "文法学院·通知公告",
-   "checkedAt": "2026-12-28T11:31:56.681Z",
-   "lastSuccessAt": "2026-12-28T11:31:56.681Z",
+   "checkedAt": "2026-12-29T20:33:25.993Z",
+   "lastSuccessAt": "2026-12-29T20:33:25.993Z",
    "outcome": "ok",
    "status": 200,
    "items": 10
   },
   "life-tzgg": {
    "name": "农学与生物科技学院·通知公告",
-   "checkedAt": "2026-12-28T11:31:56.681Z",
-   "lastSuccessAt": "2026-12-28T11:31:56.681Z",
+   "checkedAt": "2026-12-29T20:33:25.993Z",
+   "lastSuccessAt": "2026-12-29T20:33:25.993Z",
    "outcome": "ok",
    "status": 200,
    "items": 7
   },
   "physics-tzgg": {
    "name": "物理科学与技术学院·通知公告",
-   "checkedAt": "2026-12-28T11:31:56.681Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-29T20:33:25.993Z",
+   "lastSuccessAt": "2026-12-29T20:33:25.993Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 32
   },
   "chem-tzgg": {
    "name": "化学工程学院·通知公告",
-   "checkedAt": "2026-12-28T11:31:56.681Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-29T20:33:25.993Z",
+   "lastSuccessAt": "2026-12-29T20:33:25.993Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 8
   }
  },
  "items": [
+  {
+   "id": "80c60edfc4f8033f",
+   "sourceId": "env-tzgg",
+   "sourceName": "海洋资源与环境学院·通知公告",
+   "school": "4113010798",
+   "title": "海洋资源与环境学院关于2027年硕士研究生招生考试（初试）的考前提示",
+   "url": "https://hyxy.hevttc.edu.cn/info/1106/4655.htm",
+   "date": "2026-12-15",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-29T20:33:26.044Z",
+   "unit": "海洋资源与环境学院"
+  },
+  {
+   "id": "50cb2e04db856193",
+   "sourceId": "env-tzgg",
+   "sourceName": "海洋资源与环境学院·通知公告",
+   "school": "4113010798",
+   "title": "关于大学英语四六级考试诚信教育友情提示",
+   "url": "https://hyxy.hevttc.edu.cn/info/1106/4645.htm",
+   "date": "2026-12-07",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-29T20:33:26.044Z",
+   "unit": "海洋资源与环境学院"
+  },
+  {
+   "id": "01f326dfd387d2a2",
+   "sourceId": "env-tzgg",
+   "sourceName": "海洋资源与环境学院·通知公告",
+   "school": "4113010798",
+   "title": "河北科技师范学院全日制专业学位渔业发展领域研究生培养方案(试行)",
+   "url": "https://hyxy.hevttc.edu.cn/content.jsp?urltype=news.NewsContentUrl&wbtreeid=1109&wbnewsid=3467",
+   "date": "2026-09-27",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-29T20:33:26.044Z",
+   "unit": "海洋资源与环境学院"
+  },
+  {
+   "id": "363c6869c3d1354f",
+   "sourceId": "env-tzgg",
+   "sourceName": "海洋资源与环境学院·通知公告",
+   "school": "4113010798",
+   "title": "关于2026年下半年全国计算机等级考试的考前提示",
+   "url": "https://hyxy.hevttc.edu.cn/info/1106/4646.htm",
+   "date": "2026-09-14",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-29T20:33:26.044Z",
+   "unit": "海洋资源与环境学院"
+  },
+  {
+   "id": "07e4de044aab57ee",
+   "sourceId": "env-tzgg",
+   "sourceName": "海洋资源与环境学院·通知公告",
+   "school": "4113010798",
+   "title": "关于2026年下半年教师资格证考试的考前提示",
+   "url": "https://hyxy.hevttc.edu.cn/info/1106/4647.htm",
+   "date": "2026-09-07",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "actionUrl": "https://hyxy.hevttc.edu.cn/info/1106/4555.htm",
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-29T20:33:26.044Z",
+   "unit": "海洋资源与环境学院"
+  },
   {
    "id": "96a6731b73aea9fc",
    "sourceId": "law-tzgg",
@@ -189,6 +286,43 @@
    "tier": "digest",
    "firstSeenAt": "2026-12-28T11:31:56.684Z",
    "unit": "文法学院"
+  },
+  {
+   "id": "4c50d499c0977928",
+   "sourceId": "env-tzgg",
+   "sourceName": "海洋资源与环境学院·通知公告",
+   "school": "4113010798",
+   "title": "海洋资源与环境学院2026年教师系列职称申报拟推荐结果公示",
+   "url": "https://hyxy.hevttc.edu.cn/info/1106/4555.htm",
+   "date": "2026-08-13",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2026-08-15",
+   "attachments": [
+    {
+     "name": "海洋资源环境学院26年职称汇总表.pdf",
+     "url": "https://hyxy.hevttc.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1644572802&wbfileid=15616263"
+    }
+   ],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-29T20:33:26.044Z",
+   "unit": "海洋资源与环境学院"
+  },
+  {
+   "id": "23cead00d04b00b0",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4113010798",
+   "title": "关于第八届中华经典诵读书写大赛省赛作品选拔与推荐结果的公示",
+   "url": "https://jwc.hevttc.edu.cn/info/1059/4042.htm",
+   "date": "2026-07-14",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-29T20:33:30.805Z",
+   "unit": "教务"
   },
   {
    "id": "36bedc4d24e3bbb7",
@@ -206,6 +340,87 @@
    "unit": "文法学院"
   },
   {
+   "id": "a775aba2929ecf7f",
+   "sourceId": "env-tzgg",
+   "sourceName": "海洋资源与环境学院·通知公告",
+   "school": "4113010798",
+   "title": "关于期末考试“诚信应考”的倡议书",
+   "url": "https://hyxy.hevttc.edu.cn/info/1108/4048.htm",
+   "date": "2026-06-25",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-29T20:33:26.044Z",
+   "unit": "海洋资源与环境学院"
+  },
+  {
+   "id": "f60d71c64e15b202",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4113010798",
+   "title": "关于2026年大学生创新训练计划项目评审推荐结果的公示",
+   "url": "https://jwc.hevttc.edu.cn/info/1059/4000.htm",
+   "date": "2026-06-05",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-29T20:33:30.805Z",
+   "unit": "教务"
+  },
+  {
+   "id": "216ee9034c6bc3c9",
+   "sourceId": "env-tzgg",
+   "sourceName": "海洋资源与环境学院·通知公告",
+   "school": "4113010798",
+   "title": "海洋资源与环境学院召开2026级培养方案论证会",
+   "url": "https://hyxy.hevttc.edu.cn/content.jsp?urltype=news.NewsContentUrl&wbtreeid=1107&wbnewsid=4505",
+   "date": "2026-06-05",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-29T20:33:26.044Z",
+   "unit": "海洋资源与环境学院"
+  },
+  {
+   "id": "000a5274b7daa3d2",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4113010798",
+   "title": "关于2026届校级本科优秀毕业论文（设计）评选推荐结果的公示",
+   "url": "https://jwc.hevttc.edu.cn/info/1059/3999.htm",
+   "date": "2026-06-04",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-29T20:33:30.805Z",
+   "unit": "教务"
+  },
+  {
+   "id": "70dcde5f6ce7ed6b",
+   "sourceId": "env-tzgg",
+   "sourceName": "海洋资源与环境学院·通知公告",
+   "school": "4113010798",
+   "title": "海洋资源与环境学院杨英熙等同学获评2026届校级本科优秀毕业论文（设计）",
+   "url": "https://hyxy.hevttc.edu.cn/info/1107/4483.htm",
+   "date": "2026-06-04",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "attachments": [
+    {
+     "name": "附件 2026届校级本科优秀毕业论文(设计)评选推荐结果.pdf",
+     "url": "https://hyxy.hevttc.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1644572802&wbfileid=15613697"
+    }
+   ],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-29T20:33:26.044Z",
+   "unit": "海洋资源与环境学院"
+  },
+  {
    "id": "1dd3e23b13a230ce",
    "sourceId": "law-tzgg",
    "sourceName": "文法学院·通知公告",
@@ -219,6 +434,21 @@
    "tier": "digest",
    "firstSeenAt": "2026-12-28T11:31:56.684Z",
    "unit": "文法学院"
+  },
+  {
+   "id": "a14d650eb3fef8de",
+   "sourceId": "physics-tzgg",
+   "sourceName": "物理科学与技术学院·通知公告",
+   "school": "4113010798",
+   "title": "物理科学与技术学院2025年年终津贴公示",
+   "url": "https://wlx.hevttc.edu.cn/info/1015/2757.htm",
+   "date": "2026-05-20",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-29T20:33:26.044Z",
+   "unit": "物理科学与技术学院"
   },
   {
    "id": "f5bd5b6f2f5486b9",
@@ -236,6 +466,51 @@
    "unit": "文法学院"
   },
   {
+   "id": "67ace4fe302e60e0",
+   "sourceId": "physics-tzgg",
+   "sourceName": "物理科学与技术学院·通知公告",
+   "school": "4113010798",
+   "title": "关于拟同意于晓雯等11名同志按期转正的公示",
+   "url": "https://wlx.hevttc.edu.cn/info/1015/2756.htm",
+   "date": "2026-05-19",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-29T20:33:26.044Z",
+   "unit": "物理科学与技术学院"
+  },
+  {
+   "id": "6505857ace3727cd",
+   "sourceId": "physics-tzgg",
+   "sourceName": "物理科学与技术学院·通知公告",
+   "school": "4113010798",
+   "title": "关于将常佳煜等10名发展对象拟吸收为中共预备党员的公示",
+   "url": "https://wlx.hevttc.edu.cn/info/1015/2755.htm",
+   "date": "2026-05-19",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-29T20:33:26.044Z",
+   "unit": "物理科学与技术学院"
+  },
+  {
+   "id": "b1ac66a7079fdc82",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4113010798",
+   "title": "关于同意李增勋等两名学生转专业申请审核结果的公示",
+   "url": "https://jwc.hevttc.edu.cn/info/1059/3971.htm",
+   "date": "2026-05-09",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-29T20:33:30.805Z",
+   "unit": "教务"
+  },
+  {
    "id": "54795b990f099e4e",
    "sourceId": "law-tzgg",
    "sourceName": "文法学院·通知公告",
@@ -249,6 +524,37 @@
    "tier": "digest",
    "firstSeenAt": "2026-12-28T11:31:56.684Z",
    "unit": "文法学院"
+  },
+  {
+   "id": "5a3c5d446596cfeb",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4113010798",
+   "title": "关于2026年师范生免试认定教师资格教育教学能力测试成绩合格名单的公示",
+   "url": "https://jwc.hevttc.edu.cn/info/1059/3951.htm",
+   "date": "2026-04-15",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "actionUrl": "https://jwc.hevttc.edu.cn/info/1059/3922.htm",
+   "tier": "digest",
+   "firstSeenAt": "2026-12-29T20:33:30.805Z",
+   "unit": "教务"
+  },
+  {
+   "id": "9c704c7e0c5e2bbb",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4113010798",
+   "title": "关于2026年高校师范生免试认定中小学教师资格报名信息的公示",
+   "url": "https://jwc.hevttc.edu.cn/info/1059/3922.htm",
+   "date": "2026-03-19",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-29T20:33:30.805Z",
+   "unit": "教务"
   },
   {
    "id": "2405f31880583b21",
@@ -266,6 +572,22 @@
    "unit": "文法学院"
   },
   {
+   "id": "318af68fed11194f",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4113010798",
+   "title": "关于2025年学生转专业申请审核结果的公示",
+   "url": "https://jwc.hevttc.edu.cn/info/1059/3892.htm",
+   "date": "2026-02-25",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "actionUrl": "https://jwc.hevttc.edu.cn/info/1059/3922.htm",
+   "tier": "digest",
+   "firstSeenAt": "2026-12-29T20:33:30.805Z",
+   "unit": "教务"
+  },
+  {
    "id": "e4fcf60c9c60ca94",
    "sourceId": "law-tzgg",
    "sourceName": "文法学院·通知公告",
@@ -279,6 +601,21 @@
    "tier": "digest",
    "firstSeenAt": "2026-12-28T11:31:56.684Z",
    "unit": "文法学院"
+  },
+  {
+   "id": "d74c6a8c0a3aebf2",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4113010798",
+   "title": "关于2025年度现代产业学院建设阶段性考核结果的公示",
+   "url": "https://jwc.hevttc.edu.cn/info/1059/3869.htm",
+   "date": "2026-01-09",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-29T20:33:30.805Z",
+   "unit": "教务"
   },
   {
    "id": "75c3a4baa81002d7",
@@ -311,6 +648,21 @@
    "unit": "文法学院"
   },
   {
+   "id": "032cab4ff8a87ffc",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4113010798",
+   "title": "关于2025年度校级现代产业学院名单的公示",
+   "url": "https://jwc.hevttc.edu.cn/info/1059/3820.htm",
+   "date": "2025-12-01",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-29T20:33:30.805Z",
+   "unit": "教务"
+  },
+  {
    "id": "eaee6b337fe8d826",
    "sourceId": "law-tzgg",
    "sourceName": "文法学院·通知公告",
@@ -324,6 +676,21 @@
    "tier": "digest",
    "firstSeenAt": "2026-12-28T11:31:56.684Z",
    "unit": "文法学院"
+  },
+  {
+   "id": "498fa0b2d38ff4a0",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4113010798",
+   "title": "关于对2025年高等教育（本科）河北省教学成果奖拟获奖项目的公示",
+   "url": "https://jwc.hevttc.edu.cn/info/1059/3794.htm",
+   "date": "2025-11-10",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-29T20:33:30.805Z",
+   "unit": "教务"
   },
   {
    "id": "5843e71f2b53f6e8",
@@ -429,6 +796,156 @@
    "tier": "digest",
    "firstSeenAt": "2026-12-28T11:31:56.684Z",
    "unit": "农学与生物科技学院"
+  },
+  {
+   "id": "ed995659b36ea739",
+   "sourceId": "physics-tzgg",
+   "sourceName": "物理科学与技术学院·通知公告",
+   "school": "4113010798",
+   "title": "关于拟确定常佳煜等10名同志为发展对象的公示",
+   "url": "https://wlx.hevttc.edu.cn/info/1015/2745.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-29T20:33:26.044Z",
+   "unit": "物理科学与技术学院"
+  },
+  {
+   "id": "b682fcd30545acd7",
+   "sourceId": "physics-tzgg",
+   "sourceName": "物理科学与技术学院·通知公告",
+   "school": "4113010798",
+   "title": "2025级申请转专业学生拟接收人员名单公示",
+   "url": "https://wlx.hevttc.edu.cn/info/1015/2715.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-29T20:33:26.044Z",
+   "unit": "物理科学与技术学院"
+  },
+  {
+   "id": "b90494e0add4d23b",
+   "sourceId": "physics-tzgg",
+   "sourceName": "物理科学与技术学院·通知公告",
+   "school": "4113010798",
+   "title": "关于拟将王志鑫等17名同志转为中共正式党员的公示",
+   "url": "https://wlx.hevttc.edu.cn/info/1015/2667.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-29T20:33:26.044Z",
+   "unit": "物理科学与技术学院"
+  },
+  {
+   "id": "5f52e72564ce9861",
+   "sourceId": "physics-tzgg",
+   "sourceName": "物理科学与技术学院·通知公告",
+   "school": "4113010798",
+   "title": "关于将戴祺远等25名发展对象拟吸收为中共预备党员的公示",
+   "url": "https://wlx.hevttc.edu.cn/info/1015/2666.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-29T20:33:26.044Z",
+   "unit": "物理科学与技术学院"
+  },
+  {
+   "id": "cf443094dec0d33d",
+   "sourceId": "physics-tzgg",
+   "sourceName": "物理科学与技术学院·通知公告",
+   "school": "4113010798",
+   "title": "2025年物理科学与技术学院推荐校级优秀教师申报情况公示",
+   "url": "https://wlx.hevttc.edu.cn/info/1015/2515.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-29T20:33:26.044Z",
+   "unit": "物理科学与技术学院"
+  },
+  {
+   "id": "1d901c1f8b3e2439",
+   "sourceId": "physics-tzgg",
+   "sourceName": "物理科学与技术学院·通知公告",
+   "school": "4113010798",
+   "title": "关于将于晓雯等11名发展对象拟吸收为中共预备党员的公示",
+   "url": "https://wlx.hevttc.edu.cn/info/1015/2505.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-29T20:33:26.044Z",
+   "unit": "物理科学与技术学院"
+  },
+  {
+   "id": "77407c282b54a1d2",
+   "sourceId": "physics-tzgg",
+   "sourceName": "物理科学与技术学院·通知公告",
+   "school": "4113010798",
+   "title": "关于物理科学与技术学院2025年港城英才服务卡（B卡）推荐人选的公示",
+   "url": "https://wlx.hevttc.edu.cn/info/1015/2500.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-29T20:33:26.044Z",
+   "unit": "物理科学与技术学院"
+  },
+  {
+   "id": "7a66d29c96b53073",
+   "sourceId": "physics-tzgg",
+   "sourceName": "物理科学与技术学院·通知公告",
+   "school": "4113010798",
+   "title": "关于拟确定于晓雯等11名同志为发展对象的公示",
+   "url": "https://wlx.hevttc.edu.cn/info/1015/2475.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-29T20:33:26.044Z",
+   "unit": "物理科学与技术学院"
+  },
+  {
+   "id": "555272bce7a4b7f5",
+   "sourceId": "physics-tzgg",
+   "sourceName": "物理科学与技术学院·通知公告",
+   "school": "4113010798",
+   "title": "关于将邓清莹等35名发展对象拟吸收为中共预备党员的公示",
+   "url": "https://wlx.hevttc.edu.cn/info/1015/2324.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-29T20:33:26.044Z",
+   "unit": "物理科学与技术学院"
+  },
+  {
+   "id": "77a95697b3afdf37",
+   "sourceId": "physics-tzgg",
+   "sourceName": "物理科学与技术学院·通知公告",
+   "school": "4113010798",
+   "title": "关于拟将沈玉炜等27名同志转为中共正式党员的公示",
+   "url": "https://wlx.hevttc.edu.cn/info/1015/2298.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-29T20:33:26.044Z",
+   "unit": "物理科学与技术学院"
   }
  ]
 }
