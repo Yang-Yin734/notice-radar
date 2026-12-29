@@ -3,47 +3,16 @@
  "name": "仰恩大学",
  "province": "福建省",
  "city": "泉州市",
- "generatedAt": "2026-12-29T04:56:30.238Z",
+ "generatedAt": "2026-12-29T05:13:58.594Z",
  "total": 1,
  "bySource": [
   {
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
    "count": 1
-  },
-  {
-   "sourceId": "literature-tzgg",
-   "sourceName": "人文学院·通知公告",
-   "count": 13
-  },
-  {
-   "sourceId": "accounting-tzgg",
-   "sourceName": "会计学院·通知公告",
-   "count": 9
-  },
-  {
-   "sourceId": "econ-tzgg",
-   "sourceName": "经济学院·通知公告",
-   "count": 1
   }
  ],
  "units": [
-  {
-   "id": "人文学院",
-   "name": "人文学院",
-   "sources": [
-    "人文学院·通知公告"
-   ],
-   "count": 13
-  },
-  {
-   "id": "会计学院",
-   "name": "会计学院",
-   "sources": [
-    "会计学院·通知公告"
-   ],
-   "count": 9
-  },
   {
    "id": "教务",
    "name": "教务",
@@ -53,12 +22,22 @@
    "count": 1
   },
   {
+   "id": "会计学院",
+   "name": "会计学院",
+   "sources": [],
+   "count": 0
+  },
+  {
    "id": "经济学院",
    "name": "经济学院",
-   "sources": [
-    "经济学院·通知公告"
-   ],
-   "count": 1
+   "sources": [],
+   "count": 0
+  },
+  {
+   "id": "人文学院",
+   "name": "人文学院",
+   "sources": [],
+   "count": 0
   }
  ],
  "sourceCatalog": [
@@ -90,32 +69,32 @@
  "sourceChecks": {
   "jwc-tzgg": {
    "name": "教务·通知公告",
-   "checkedAt": "2026-12-29T03:46:54.856Z",
+   "checkedAt": "2026-12-29T05:13:27.138Z",
    "lastSuccessAt": "2026-12-29T03:46:54.856Z",
-   "outcome": "ok",
-   "status": 200,
-   "items": 30
+   "outcome": "network",
+   "status": null,
+   "items": 0
   },
   "literature-tzgg": {
    "name": "人文学院·通知公告",
-   "checkedAt": "2026-12-29T03:46:50.690Z",
-   "lastSuccessAt": "2026-12-29T03:46:50.690Z",
-   "outcome": "ok",
-   "status": 200,
-   "items": 14
+   "checkedAt": "2026-12-29T05:13:23.930Z",
+   "lastSuccessAt": null,
+   "outcome": "network",
+   "status": null,
+   "items": 0
   },
   "accounting-tzgg": {
    "name": "会计学院·通知公告",
-   "checkedAt": "2026-12-29T03:46:50.690Z",
-   "lastSuccessAt": "2026-12-29T03:46:50.690Z",
-   "outcome": "ok",
-   "status": 200,
-   "items": 15
+   "checkedAt": "2026-12-29T05:13:23.930Z",
+   "lastSuccessAt": null,
+   "outcome": "network",
+   "status": null,
+   "items": 0
   },
   "econ-tzgg": {
    "name": "经济学院·通知公告",
-   "checkedAt": "2026-12-29T03:46:50.690Z",
-   "lastSuccessAt": "2026-12-28T20:48:20.567Z",
+   "checkedAt": "2026-12-29T05:13:23.930Z",
+   "lastSuccessAt": null,
    "outcome": "network",
    "status": null,
    "items": 0
@@ -136,356 +115,6 @@
    "tier": "urgent",
    "firstSeenAt": "2026-12-14T00:20:25.138Z",
    "unit": "教务"
-  },
-  {
-   "id": "29f3757d69b805ca",
-   "sourceId": "literature-tzgg",
-   "sourceName": "人文学院·通知公告",
-   "school": "4135011784",
-   "title": "人文学院2025-2026学年先进集体、三好学生和优秀学生干部评选结果公示",
-   "url": "https://rwxy.yeu.edu.cn/2026/1110/c308a59406/page.htm",
-   "date": "2026-11-10",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-28T20:48:20.596Z",
-   "unit": "人文学院"
-  },
-  {
-   "id": "eeae956443188498",
-   "sourceId": "literature-tzgg",
-   "sourceName": "人文学院·通知公告",
-   "school": "4135011784",
-   "title": "人文学院25-26学年“农行泉州分行助学奖学金”和“钰齐集团和诚奖学金”评审结果公示",
-   "url": "https://rwxy.yeu.edu.cn/2026/1023/c308a59086/page.htm",
-   "date": "2026-10-23",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-28T20:48:20.596Z",
-   "unit": "人文学院"
-  },
-  {
-   "id": "4e2c8a0c5fa75fde",
-   "sourceId": "literature-tzgg",
-   "sourceName": "人文学院·通知公告",
-   "school": "4135011784",
-   "title": "人文学院25-26学年吴庆星奖学金和仰恩奖学金评审结果公示",
-   "url": "https://rwxy.yeu.edu.cn/2026/0929/c308a58740/page.htm",
-   "date": "2026-09-29",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-28T20:48:20.596Z",
-   "unit": "人文学院"
-  },
-  {
-   "id": "45e84e1f9db0d509",
-   "sourceId": "accounting-tzgg",
-   "sourceName": "会计学院·通知公告",
-   "school": "4135011784",
-   "title": "仰恩大学会计学院2026年会计学专业第二学位招生工作方案",
-   "url": "https://kjxy.yeu.edu.cn/2026/0715/c237a57589/page.htm",
-   "date": "2026-07-15",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-28T20:48:20.596Z",
-   "unit": "会计学院"
-  },
-  {
-   "id": "34b73697ea199c72",
-   "sourceId": "accounting-tzgg",
-   "sourceName": "会计学院·通知公告",
-   "school": "4135011784",
-   "title": "2026年西部计划报名指南",
-   "url": "https://kjxy.yeu.edu.cn/2026/0327/c237a55223/page.htm",
-   "date": "2026-03-27",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "deadline": "2026-05-10",
-   "tier": "digest",
-   "firstSeenAt": "2026-12-28T20:48:20.596Z",
-   "unit": "会计学院"
-  },
-  {
-   "id": "f5ee865535a91a86",
-   "sourceId": "accounting-tzgg",
-   "sourceName": "会计学院·通知公告",
-   "school": "4135011784",
-   "title": "福建省会计专业技术资格考试领导小组办公室关于2026年度全国会计专业技术资格考试福建考区考务日程安排及有关事项的通知",
-   "url": "https://kjxy.yeu.edu.cn/2026/0105/c237a54370/page.htm",
-   "date": "2026-01-05",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "deadline": "2026-12-31",
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-28T20:48:20.596Z",
-   "unit": "会计学院"
-  },
-  {
-   "id": "e276c6a644080015",
-   "sourceId": "literature-tzgg",
-   "sourceName": "人文学院·通知公告",
-   "school": "4135011784",
-   "title": "人文学院2026届优秀毕业生评选结果公示",
-   "url": "https://rwxy.yeu.edu.cn/2025/1219/c308a54053/page.htm",
-   "date": "2025-12-19",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-28T20:48:20.596Z",
-   "unit": "人文学院"
-  },
-  {
-   "id": "841d1f9cb5283123",
-   "sourceId": "literature-tzgg",
-   "sourceName": "人文学院·通知公告",
-   "school": "4135011784",
-   "title": "人文学院2024-2025学年“E+奖学金”（个人、集体）推荐结果公示",
-   "url": "https://rwxy.yeu.edu.cn/2025/1217/c308a54022/page.htm",
-   "date": "2025-12-17",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-28T20:48:20.596Z",
-   "unit": "人文学院"
-  },
-  {
-   "id": "50eee82f6809a010",
-   "sourceId": "literature-tzgg",
-   "sourceName": "人文学院·通知公告",
-   "school": "4135011784",
-   "title": "人文学院2024-2025学年先进集体、三好学生和优秀学生干部评选结果公示",
-   "url": "https://rwxy.yeu.edu.cn/2025/1106/c308a53260/page.htm",
-   "date": "2025-11-06",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-28T20:48:20.596Z",
-   "unit": "人文学院"
-  },
-  {
-   "id": "4e147243b5ab90f5",
-   "sourceId": "literature-tzgg",
-   "sourceName": "人文学院·通知公告",
-   "school": "4135011784",
-   "title": "人文学院2024-2025年国家励志奖学金初评结果公示",
-   "url": "https://rwxy.yeu.edu.cn/2025/0928/c308a51787/page.htm",
-   "date": "2025-09-28",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-28T20:48:20.596Z",
-   "unit": "人文学院"
-  },
-  {
-   "id": "a7bc9f4b4b29fbf6",
-   "sourceId": "literature-tzgg",
-   "sourceName": "人文学院·通知公告",
-   "school": "4135011784",
-   "title": "人文学院2024-2025年国家奖学金初评结果公示",
-   "url": "https://rwxy.yeu.edu.cn/2025/0928/c308a51785/page.htm",
-   "date": "2025-09-28",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-28T20:48:20.596Z",
-   "unit": "人文学院"
-  },
-  {
-   "id": "af3660dbf2c15c8f",
-   "sourceId": "literature-tzgg",
-   "sourceName": "人文学院·通知公告",
-   "school": "4135011784",
-   "title": "人文学院2024-2025学年仰恩奖学金、农行助学奖学金、钰齐集团和诚鞋业奖学金、吴庆星奖学金初评结果公示",
-   "url": "https://rwxy.yeu.edu.cn/2025/0916/c308a51529/page.htm",
-   "date": "2025-09-16",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-28T20:48:20.596Z",
-   "unit": "人文学院"
-  },
-  {
-   "id": "942c92571f1abbf8",
-   "sourceId": "accounting-tzgg",
-   "sourceName": "会计学院·通知公告",
-   "school": "4135011784",
-   "title": "福建省2025年高校毕业生“三支一扶” 计划实施方案",
-   "url": "https://kjxy.yeu.edu.cn/2025/0417/c237a48746/page.htm",
-   "date": "2025-04-17",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-28T20:48:20.596Z",
-   "unit": "会计学院"
-  },
-  {
-   "id": "b228d9615b920580",
-   "sourceId": "accounting-tzgg",
-   "sourceName": "会计学院·通知公告",
-   "school": "4135011784",
-   "title": "福建省2024年高校毕业生“三支一扶” 计划实施方案",
-   "url": "https://kjxy.yeu.edu.cn/2025/0417/c237a48745/page.htm",
-   "date": "2025-04-17",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-28T20:48:20.596Z",
-   "unit": "会计学院"
-  },
-  {
-   "id": "fd6f82fbe507ab8f",
-   "sourceId": "econ-tzgg",
-   "sourceName": "经济学院·通知公告",
-   "school": "4135011784",
-   "title": "关于组织“国际物流与供应链”等五个微专业宣讲活动及学习报名的通知",
-   "url": "https://jjxy.yeu.edu.cn/2025/0226/c983a47580/page.htm",
-   "date": "2025-02-26",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "deadline": "2025-02-17",
-   "tier": "digest",
-   "firstSeenAt": "2026-12-28T20:48:20.596Z",
-   "unit": "经济学院"
-  },
-  {
-   "id": "ff56a09757fdd062",
-   "sourceId": "accounting-tzgg",
-   "sourceName": "会计学院·通知公告",
-   "school": "4135011784",
-   "title": "2025年度初级会计师考试有关事项通知",
-   "url": "https://kjxy.yeu.edu.cn/2025/0107/c237a47259/page.htm",
-   "date": "2025-01-07",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-28T20:48:20.596Z",
-   "unit": "会计学院"
-  },
-  {
-   "id": "6269f4cc1eec778a",
-   "sourceId": "literature-tzgg",
-   "sourceName": "人文学院·通知公告",
-   "school": "4135011784",
-   "title": "人文学院2025届优秀毕业生评审结果公示",
-   "url": "https://rwxy.yeu.edu.cn/2024/1219/c308a47017/page.htm",
-   "date": "2024-12-19",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-28T20:48:20.596Z",
-   "unit": "人文学院"
-  },
-  {
-   "id": "8fd8e69739b2b3d3",
-   "sourceId": "literature-tzgg",
-   "sourceName": "人文学院·通知公告",
-   "school": "4135011784",
-   "title": "人文学院国奖候选（追加名额）名单公示",
-   "url": "https://rwxy.yeu.edu.cn/2024/1105/c308a46321/page.htm",
-   "date": "2024-11-05",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-28T20:48:20.596Z",
-   "unit": "人文学院"
-  },
-  {
-   "id": "be5bcb2a9813c2fb",
-   "sourceId": "literature-tzgg",
-   "sourceName": "人文学院·通知公告",
-   "school": "4135011784",
-   "title": "人文学院2023-2024学年先进集体、三好学生和优秀学生干部评选结果公示",
-   "url": "https://rwxy.yeu.edu.cn/2024/1030/c308a46239/page.htm",
-   "date": "2024-10-30",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-28T20:48:20.596Z",
-   "unit": "人文学院"
-  },
-  {
-   "id": "92b71bd96c211353",
-   "sourceId": "literature-tzgg",
-   "sourceName": "人文学院·通知公告",
-   "school": "4135011784",
-   "title": "人文学院2024年国家奖学金、国家励志奖学金初评结果公示",
-   "url": "https://rwxy.yeu.edu.cn/2024/0929/c308a45877/page.htm",
-   "date": "2024-09-29",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-28T20:48:20.596Z",
-   "unit": "人文学院"
-  },
-  {
-   "id": "52d5616075abe963",
-   "sourceId": "accounting-tzgg",
-   "sourceName": "会计学院·通知公告",
-   "school": "4135011784",
-   "title": "2024年度全国初级会计师考试通知",
-   "url": "https://kjxy.yeu.edu.cn/2024/0108/c237a42247/page.htm",
-   "date": "2024-01-08",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-28T20:48:20.596Z",
-   "unit": "会计学院"
-  },
-  {
-   "id": "7e14833d12fdebfb",
-   "sourceId": "accounting-tzgg",
-   "sourceName": "会计学院·通知公告",
-   "school": "4135011784",
-   "title": "关于2023年度全国会计专业技术资格考试考务日程安排及有关事项的通知",
-   "url": "https://kjxy.yeu.edu.cn/2023/0217/c237a36955/page.htm",
-   "date": "2023-02-17",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "deadline": "2023-12-31",
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-28T20:48:20.596Z",
-   "unit": "会计学院"
-  },
-  {
-   "id": "6fe705799c380114",
-   "sourceId": "accounting-tzgg",
-   "sourceName": "会计学院·通知公告",
-   "school": "4135011784",
-   "title": "关于2022年度全国会计专业技术资格考试考务日程安排及有关事项的通知",
-   "url": "https://kjxy.yeu.edu.cn/2021/1210/c237a4014/page.htm",
-   "date": "2021-12-10",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "deadline": "2022-12-31",
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-28T20:48:20.596Z",
-   "unit": "会计学院"
   }
  ]
 }

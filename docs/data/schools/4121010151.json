@@ -3,16 +3,29 @@
  "name": "大连海事大学",
  "province": "辽宁省",
  "city": "大连市",
- "generatedAt": "2026-12-29T04:56:30.238Z",
- "total": 1,
+ "generatedAt": "2026-12-29T05:13:58.594Z",
+ "total": 2,
  "bySource": [
   {
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
    "count": 1
+  },
+  {
+   "sourceId": "sem-tzgg",
+   "sourceName": "公共管理与人文学院·通知公告",
+   "count": 1
   }
  ],
  "units": [
+  {
+   "id": "公共管理与人文学院",
+   "name": "公共管理与人文学院",
+   "sources": [
+    "公共管理与人文学院·通知公告"
+   ],
+   "count": 1
+  },
   {
    "id": "教务",
    "name": "教务",
@@ -22,45 +35,16 @@
    "count": 1
   },
   {
-   "id": "公共管理与人文学院",
-   "name": "公共管理与人文学院",
+   "id": "航海学院",
+   "name": "航海学院",
    "sources": [],
    "count": 0
   },
   {
-   "sourceId": "env-tzgg",
-   "sourceName": "环境科学与工程学院·通知公告",
-   "count": 6
-  },
-  {
-   "sourceId": "sem-tzgg",
-   "sourceName": "公共管理与人文学院·通知公告",
-   "count": 4
-  },
-  {
-   "sourceId": "ai-tzgg",
-   "sourceName": "人工智能学院·通知公告",
-   "count": 6
-  },
-  {
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务·通知公告",
-   "count": 1
-  },
-  {
-   "sourceId": "econ-tzgg",
-   "sourceName": "航运经济与管理学院·通知公告",
-   "count": 3
-  }
- ],
- "units": [
-  {
-   "id": "航海学院",
-   "name": "航海学院",
-   "sources": [
-    "航海学院·通知公告"
-   ],
-   "count": 6
+   "id": "航运经济与管理学院",
+   "name": "航运经济与管理学院",
+   "sources": [],
+   "count": 0
   },
   {
    "id": "环境科学与工程学院",
@@ -71,34 +55,8 @@
   {
    "id": "人工智能学院",
    "name": "人工智能学院",
-   "sources": [
-    "人工智能学院·通知公告"
-   ],
-   "count": 6
-  },
-  {
-   "id": "公共管理与人文学院",
-   "name": "公共管理与人文学院",
-   "sources": [
-    "公共管理与人文学院·通知公告"
-   ],
-   "count": 4
-  },
-  {
-   "id": "航运经济与管理学院",
-   "name": "航运经济与管理学院",
-   "sources": [
-    "航运经济与管理学院·通知公告"
-   ],
-   "count": 3
-  },
-  {
-   "id": "教务",
-   "name": "教务",
-   "sources": [
-    "教务·通知公告"
-   ],
-   "count": 1
+   "sources": [],
+   "count": 0
   }
  ],
  "sourceCatalog": [
@@ -164,6 +122,21 @@
    "tier": "digest",
    "firstSeenAt": "2026-12-28T11:23:16.792Z",
    "unit": "教务"
+  },
+  {
+   "id": "74839f8e5dd3e7cb",
+   "sourceId": "sem-tzgg",
+   "sourceName": "公共管理与人文学院·通知公告",
+   "school": "4121010151",
+   "title": "大连海事大学2022年公共管理硕士（MPA）专业学位研究生招生简章",
+   "url": "https://hums.dlmu.edu.cn/info/1086/1185.htm",
+   "date": "2021-10-20",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T01:39:16.754Z",
+   "unit": "公共管理与人文学院"
   }
  ]
 }

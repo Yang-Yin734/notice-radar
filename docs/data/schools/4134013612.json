@@ -3,13 +3,28 @@
  "name": "合肥理工学院",
  "province": "安徽省",
  "city": "合肥市",
- "generatedAt": "2026-12-29T04:56:30.238Z",
- "total": 8,
+ "generatedAt": "2026-12-29T05:13:58.594Z",
+ "total": 25,
  "bySource": [
   {
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
+   "count": 9
+  },
+  {
+   "sourceId": "energy-tzgg",
+   "sourceName": "新能源工程学院·通知公告",
    "count": 8
+  },
+  {
+   "sourceId": "ee-tzgg",
+   "sourceName": "电子信息工程学院·通知公告",
+   "count": 7
+  },
+  {
+   "sourceId": "ged-tzgg",
+   "sourceName": "公共基础教学部·通知公告",
+   "count": 1
   }
  ],
  "units": [
@@ -19,19 +34,7 @@
    "sources": [
     "教务·通知公告"
    ],
-   "count": 8
-  },
-  {
-   "id": "电子信息工程学院",
-   "name": "电子信息工程学院",
-   "sources": [],
-   "count": 0
-  },
-  {
-   "id": "公共基础教学部",
-   "name": "公共基础教学部",
-   "sources": [],
-   "count": 0
+   "count": 9
   },
   {
    "id": "新能源工程学院",
@@ -87,14 +90,71 @@
  "sourceChecks": {
   "jwc-tzgg": {
    "name": "教务·通知公告",
-   "checkedAt": "2026-12-28T11:23:47.786Z",
-   "lastSuccessAt": "2026-12-28T11:23:47.786Z",
+   "checkedAt": "2026-12-29T05:10:34.965Z",
+   "lastSuccessAt": "2026-12-29T05:10:34.965Z",
    "outcome": "ok",
    "status": 200,
    "items": 14
+  },
+  "ee-tzgg": {
+   "name": "电子信息工程学院·通知公告",
+   "checkedAt": "2026-12-29T05:10:24.898Z",
+   "lastSuccessAt": "2026-12-29T05:10:24.898Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 12
+  },
+  "energy-tzgg": {
+   "name": "新能源工程学院·通知公告",
+   "checkedAt": "2026-12-29T05:10:24.898Z",
+   "lastSuccessAt": "2026-12-29T05:10:24.898Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 13
+  },
+  "ged-tzgg": {
+   "name": "公共基础教学部·通知公告",
+   "checkedAt": "2026-12-29T05:10:24.898Z",
+   "lastSuccessAt": "2026-12-29T05:10:24.898Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 10
   }
  },
  "items": [
+  {
+   "id": "1bf9529e7875b475",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4134013612",
+   "title": "关于2026-2027学年第一学期第19周考试安排的通知",
+   "url": "https://jwc.hfit.edu.cn/2026/1229/c347a4612/page.htm",
+   "date": "2026-12-29",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "attachments": [
+    {
+     "name": "附件1：2026-2027学年第一学期第19周考试考场安排.xlsx",
+     "url": "https://jwc.hfit.edu.cn/_upload/article/files/b3/1b/ca8420fc4401878cc27b523d89ca/346356c0-7263-4733-be5d-96811cc2205b.xlsx"
+    },
+    {
+     "name": "附件2：合肥理工学院巡考情况记录表.docx",
+     "url": "https://jwc.hfit.edu.cn/_upload/article/files/b3/1b/ca8420fc4401878cc27b523d89ca/e19d6b24-cfe4-4bed-8406-76d536833d2e.docx"
+    },
+    {
+     "name": "附件3：考试记录表.doc",
+     "url": "https://jwc.hfit.edu.cn/_upload/article/files/b3/1b/ca8420fc4401878cc27b523d89ca/45a42560-8c2c-4fac-9d8c-026abe6f70c8.doc"
+    },
+    {
+     "name": "附件4：考试签到表.docx",
+     "url": "https://jwc.hfit.edu.cn/_upload/article/files/b3/1b/ca8420fc4401878cc27b523d89ca/17a1daad-6288-4605-a0c4-ea322b04a88c.docx"
+    }
+   ],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-29T05:10:35.001Z",
+   "unit": "教务"
+  },
   {
    "id": "071880d80426d379",
    "sourceId": "jwc-tzgg",
@@ -214,6 +274,264 @@
    "tier": "urgent",
    "firstSeenAt": "2026-12-28T11:23:47.789Z",
    "unit": "教务"
+  },
+  {
+   "id": "b16aa08c114e84bc",
+   "sourceId": "energy-tzgg",
+   "sourceName": "新能源工程学院·通知公告",
+   "school": "4134013612",
+   "title": "关于新能源工程学院2026-2027学年国家助学金拟推荐公示",
+   "url": "https://nee.hfit.edu.cn/2026/1013/c989a3996/page.htm",
+   "date": "2026-10-13",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-29T05:10:24.933Z",
+   "unit": "新能源工程学院"
+  },
+  {
+   "id": "e740f4074b5e99c5",
+   "sourceId": "energy-tzgg",
+   "sourceName": "新能源工程学院·通知公告",
+   "school": "4134013612",
+   "title": "关于新能源工程学院2026-2027学年家庭经济困难生认定结果公示",
+   "url": "https://nee.hfit.edu.cn/2026/1008/c989a3982/page.htm",
+   "date": "2026-10-08",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-29T05:10:24.933Z",
+   "unit": "新能源工程学院"
+  },
+  {
+   "id": "b1f92677d02cf61b",
+   "sourceId": "energy-tzgg",
+   "sourceName": "新能源工程学院·通知公告",
+   "school": "4134013612",
+   "title": "关于2026-2027学年秋季学期新能源工程学院勤工助学岗位拟录用学生名单的公示",
+   "url": "https://nee.hfit.edu.cn/2026/0929/c989a3968/page.htm",
+   "date": "2026-09-29",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-29T05:10:24.933Z",
+   "unit": "新能源工程学院"
+  },
+  {
+   "id": "de080158948c76f7",
+   "sourceId": "ee-tzgg",
+   "sourceName": "电子信息工程学院·通知公告",
+   "school": "4134013612",
+   "title": "电子信息工程学院转专业拟录取名单公示",
+   "url": "https://eie.hfit.edu.cn/2026/0910/c314a3906/page.htm",
+   "date": "2026-09-10",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-29T05:10:24.933Z",
+   "unit": "电子信息工程学院"
+  },
+  {
+   "id": "7f19a51acf47ecf1",
+   "sourceId": "ee-tzgg",
+   "sourceName": "电子信息工程学院·通知公告",
+   "school": "4134013612",
+   "title": "“大恒光电奖学金”推荐学生名单",
+   "url": "https://eie.hfit.edu.cn/2026/0909/c314a3888/page.htm",
+   "date": "2026-09-09",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-29T05:10:24.933Z",
+   "unit": "电子信息工程学院"
+  },
+  {
+   "id": "42b86832f423f3bf",
+   "sourceId": "energy-tzgg",
+   "sourceName": "新能源工程学院·通知公告",
+   "school": "4134013612",
+   "title": "关于新能源工程学院2025级储能科学与工程专业第一次转专业拟录取学生名单的公示",
+   "url": "https://nee.hfit.edu.cn/2026/0909/c989a3892/page.htm",
+   "date": "2026-09-09",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-29T05:10:24.933Z",
+   "unit": "新能源工程学院"
+  },
+  {
+   "id": "059a10763917077c",
+   "sourceId": "ee-tzgg",
+   "sourceName": "电子信息工程学院·通知公告",
+   "school": "4134013612",
+   "title": "关于成立“大恒光电奖学金” 电子信息工程学院评审工作组的公示",
+   "url": "https://eie.hfit.edu.cn/2026/0908/c314a3876/page.htm",
+   "date": "2026-09-08",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-29T05:10:24.933Z",
+   "unit": "电子信息工程学院"
+  },
+  {
+   "id": "e4e03bd6cf81c13a",
+   "sourceId": "ged-tzgg",
+   "sourceName": "公共基础教学部·通知公告",
+   "school": "4134013612",
+   "title": "关于举办大学英语四、六级考试公益讲座的通知",
+   "url": "https://ged.hfit.edu.cn/2026/0908/c807a3878/page.htm",
+   "date": "2026-09-08",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-29T05:10:24.933Z",
+   "unit": "公共基础教学部"
+  },
+  {
+   "id": "121222f29f8b673c",
+   "sourceId": "energy-tzgg",
+   "sourceName": "新能源工程学院·通知公告",
+   "school": "4134013612",
+   "title": "2025 级储能科学与工程专业接收第一次转专业学生面试考核流程",
+   "url": "https://nee.hfit.edu.cn/2026/0901/c989a3825/page.htm",
+   "date": "2026-09-01",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-29T05:10:24.933Z",
+   "unit": "新能源工程学院"
+  },
+  {
+   "id": "b7b361da195587b6",
+   "sourceId": "energy-tzgg",
+   "sourceName": "新能源工程学院·通知公告",
+   "school": "4134013612",
+   "title": "新能源工程学院2025级储能科学与工程专业第二批入团发展对象结果公示",
+   "url": "https://nee.hfit.edu.cn/2026/0616/c989a3401/page.htm",
+   "date": "2026-06-16",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-29T05:10:24.933Z",
+   "unit": "新能源工程学院"
+  },
+  {
+   "id": "cd4c353dfafc4089",
+   "sourceId": "ee-tzgg",
+   "sourceName": "电子信息工程学院·通知公告",
+   "school": "4134013612",
+   "title": "关于成立电子信息工程学院2025级学生转专业方案制定小组的公示",
+   "url": "https://eie.hfit.edu.cn/2026/0611/c314a3346/page.htm",
+   "date": "2026-06-11",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-29T05:10:24.933Z",
+   "unit": "电子信息工程学院"
+  },
+  {
+   "id": "20913f434d5c38fb",
+   "sourceId": "energy-tzgg",
+   "sourceName": "新能源工程学院·通知公告",
+   "school": "4134013612",
+   "title": "【转发教务管理部通知】2026年上半年全国大学英语四、六级考试温馨提示",
+   "url": "https://nee.hfit.edu.cn/2026/0603/c989a3283/page.htm",
+   "date": "2026-06-03",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-29T05:10:24.933Z",
+   "unit": "新能源工程学院"
+  },
+  {
+   "id": "0a9b76033fd78b71",
+   "sourceId": "energy-tzgg",
+   "sourceName": "新能源工程学院·通知公告",
+   "school": "4134013612",
+   "title": "关于2025-2026学年春季学期文明宿舍评选结果的公示",
+   "url": "https://nee.hfit.edu.cn/2026/0520/c989a3045/page.htm",
+   "date": "2026-05-20",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-29T05:10:24.933Z",
+   "unit": "新能源工程学院"
+  },
+  {
+   "id": "3e3d6151f109d664",
+   "sourceId": "ee-tzgg",
+   "sourceName": "电子信息工程学院·通知公告",
+   "school": "4134013612",
+   "title": "关于举办第二届安徽省大学生物理实验竞赛（创新）校级选拔赛的通知",
+   "url": "https://eie.hfit.edu.cn/2026/0513/c314a2928/page.htm",
+   "date": "2026-05-13",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "attachments": [
+    {
+     "name": "附件1：参赛材料提交清单.docx",
+     "url": "https://eie.hfit.edu.cn/_upload/article/files/d8/6c/8a05020f42a7a0f5456282a6426c/56b58e2f-4012-4426-820e-bbf6903cb80a.docx"
+    }
+   ],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-29T05:10:24.933Z",
+   "unit": "电子信息工程学院"
+  },
+  {
+   "id": "999ad7e255bbe221",
+   "sourceId": "ee-tzgg",
+   "sourceName": "电子信息工程学院·通知公告",
+   "school": "4134013612",
+   "title": "电子信息工程学院2025年“金汇奖学金”评选结果公示",
+   "url": "https://eie.hfit.edu.cn/2025/1031/c314a1459/page.htm",
+   "date": "2025-10-31",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "attachments": [
+    {
+     "name": "电子信息工程学院2025年“金汇奖学金”评选结果公示名单.pdf",
+     "url": "https://eie.hfit.edu.cn/_upload/article/files/5f/1b/8516260946cc94715134ec652f69/e5a965ab-dfed-4e77-a256-6b81ab656dca.pdf"
+    }
+   ],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-29T05:10:24.933Z",
+   "unit": "电子信息工程学院"
+  },
+  {
+   "id": "b681bef98eb8085c",
+   "sourceId": "ee-tzgg",
+   "sourceName": "电子信息工程学院·通知公告",
+   "school": "4134013612",
+   "title": "电子信息工程学院2025-2026学年本科生国家助学金评选结果公示",
+   "url": "https://eie.hfit.edu.cn/2025/1023/c314a1373/page.htm",
+   "date": "2025-10-23",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "attachments": [
+    {
+     "name": "附件：电子信息工程学院2025-2026学年本科生国家助学金评选结果公示名单.pdf",
+     "url": "https://eie.hfit.edu.cn/_upload/article/files/ee/31/c9f0c9d945369e3e84eb06b4ff42/e592fa82-582c-478b-a76f-1ec799f510c6.pdf"
+    }
+   ],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-29T05:10:24.933Z",
+   "unit": "电子信息工程学院"
   }
  ]
 }

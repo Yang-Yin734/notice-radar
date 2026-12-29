@@ -3,13 +3,23 @@
  "name": "厦门理工学院",
  "province": "福建省",
  "city": "厦门市",
- "generatedAt": "2026-12-29T04:56:30.238Z",
- "total": 7,
+ "generatedAt": "2026-12-29T05:13:58.594Z",
+ "total": 9,
  "bySource": [
   {
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
    "count": 7
+  },
+  {
+   "sourceId": "foreign-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "count": 1
+  },
+  {
+   "sourceId": "me-tzgg",
+   "sourceName": "机械与汽车工程学院·通知公告",
+   "count": 1
   }
  ],
  "units": [
@@ -22,32 +32,12 @@
    "count": 7
   },
   {
-   "id": "光电与通信工程学院",
-   "name": "光电与通信工程学院",
-   "sources": [],
-   "count": 0
-  },
-  {
    "id": "机械与汽车工程学院",
    "name": "机械与汽车工程学院",
-   "sources": [],
-   "count": 0
-  },
-  {
-   "id": "马克思主义学院",
-   "name": "马克思主义学院",
    "sources": [
-    "马克思主义学院·通知公告"
+    "机械与汽车工程学院·通知公告"
    ],
-   "count": 12
-  },
-  {
-   "id": "光电与通信工程学院",
-   "name": "光电与通信工程学院",
-   "sources": [
-    "光电与通信工程学院·通知公告"
-   ],
-   "count": 11
+   "count": 1
   },
   {
    "id": "外国语学院",
@@ -55,23 +45,31 @@
    "sources": [
     "外国语学院·通知公告"
    ],
-   "count": 9
+   "count": 1
   },
   {
-   "id": "教务",
-   "name": "教务",
-   "sources": [
-    "教务·通知公告"
-   ],
-   "count": 7
+   "id": "光电与通信工程学院",
+   "name": "光电与通信工程学院",
+   "sources": [],
+   "count": 0
+  },
+  {
+   "id": "马克思主义学院",
+   "name": "马克思主义学院",
+   "sources": [],
+   "count": 0
+  },
+  {
+   "id": "数学与统计学院",
+   "name": "数学与统计学院",
+   "sources": [],
+   "count": 0
   },
   {
    "id": "文化产业与旅游学院",
    "name": "文化产业与旅游学院",
-   "sources": [
-    "文化产业与旅游学院·通知公告"
-   ],
-   "count": 2
+   "sources": [],
+   "count": 0
   }
  ],
  "sourceCatalog": [
@@ -121,11 +119,59 @@
  "sourceChecks": {
   "jwc-tzgg": {
    "name": "教务·通知公告",
-   "checkedAt": "2026-12-28T11:23:50.150Z",
+   "checkedAt": "2026-12-29T05:12:47.863Z",
    "lastSuccessAt": "2026-12-28T11:23:50.150Z",
-   "outcome": "ok",
-   "status": 200,
-   "items": 20
+   "outcome": "network",
+   "status": null,
+   "items": 0
+  },
+  "tourism-tzgg": {
+   "name": "文化产业与旅游学院·通知公告",
+   "checkedAt": "2026-12-29T05:12:44.625Z",
+   "lastSuccessAt": null,
+   "outcome": "network",
+   "status": null,
+   "items": 0
+  },
+  "math-tzgg": {
+   "name": "数学与统计学院·通知公告",
+   "checkedAt": "2026-12-29T05:12:44.625Z",
+   "lastSuccessAt": null,
+   "outcome": "network",
+   "status": null,
+   "items": 0
+  },
+  "foreign-tzgg": {
+   "name": "外国语学院·通知公告",
+   "checkedAt": "2026-12-29T05:12:44.625Z",
+   "lastSuccessAt": null,
+   "outcome": "network",
+   "status": null,
+   "items": 0
+  },
+  "me-tzgg": {
+   "name": "机械与汽车工程学院·通知公告",
+   "checkedAt": "2026-12-29T05:12:44.625Z",
+   "lastSuccessAt": null,
+   "outcome": "network",
+   "status": null,
+   "items": 0
+  },
+  "comm-eng-tzgg": {
+   "name": "光电与通信工程学院·通知公告",
+   "checkedAt": "2026-12-29T05:12:44.625Z",
+   "lastSuccessAt": null,
+   "outcome": "network",
+   "status": null,
+   "items": 0
+  },
+  "marxism-tzgg": {
+   "name": "马克思主义学院·通知公告",
+   "checkedAt": "2026-12-29T05:12:44.625Z",
+   "lastSuccessAt": null,
+   "outcome": "network",
+   "status": null,
+   "items": 0
   }
  },
  "items": [
@@ -233,6 +279,36 @@
    "tier": "digest",
    "firstSeenAt": "2026-12-28T11:23:50.152Z",
    "unit": "教务"
+  },
+  {
+   "id": "153f82e6ea2db329",
+   "sourceId": "foreign-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "school": "4135011062",
+   "title": "外国语学院首批“优秀青年人才培育计划”入选名单公布",
+   "url": "https://fld.xmut.edu.cn/info/1096/5126.htm",
+   "date": "2025-10-18",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T20:48:03.555Z",
+   "unit": "外国语学院"
+  },
+  {
+   "id": "e20ee719c590699b",
+   "sourceId": "me-tzgg",
+   "sourceName": "机械与汽车工程学院·通知公告",
+   "school": "4135011062",
+   "title": "机械与汽车工程学院党委关于近期拟发展对象的公示",
+   "url": "https://jx.xmut.edu.cn/info/1090/2253.htm",
+   "date": "2019-05-15",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T20:48:03.555Z",
+   "unit": "机械与汽车工程学院"
   }
  ]
 }

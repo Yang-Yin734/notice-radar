@@ -3,30 +3,26 @@
  "name": "浙江工业大学之江学院",
  "province": "浙江省",
  "city": "杭州市",
- "generatedAt": "2026-12-29T04:56:30.238Z",
- "total": 2,
+ "generatedAt": "2026-12-29T05:13:58.594Z",
+ "total": 11,
  "bySource": [
+  {
+   "sourceId": "arch-tzgg",
+   "sourceName": "建筑学院·通知公告",
+   "count": 6
+  },
   {
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
    "count": 2
+  },
+  {
+   "sourceId": "cxcy-tzgg",
+   "sourceName": "创业学院·通知公告",
+   "count": 3
   }
  ],
  "units": [
-  {
-   "id": "教务",
-   "name": "教务",
-   "sources": [
-    "教务·通知公告"
-   ],
-   "count": 2
-  },
-  {
-   "id": "创业学院",
-   "name": "创业学院",
-   "sources": [],
-   "count": 0
-  },
   {
    "id": "建筑学院",
    "name": "建筑学院",
@@ -44,12 +40,24 @@
    "count": 3
   },
   {
+   "id": "教务",
+   "name": "教务",
+   "sources": [
+    "教务·通知公告"
+   ],
+   "count": 2
+  },
+  {
    "id": "旅游学院",
    "name": "旅游学院",
-   "sources": [
-    "旅游学院·通知公告"
-   ],
-   "count": 1
+   "sources": [],
+   "count": 0
+  },
+  {
+   "id": "商学院",
+   "name": "商学院",
+   "sources": [],
+   "count": 0
   }
  ],
  "sourceCatalog": [
@@ -87,14 +95,71 @@
  "sourceChecks": {
   "jwc-tzgg": {
    "name": "教务·通知公告",
-   "checkedAt": "2026-12-28T11:23:41.922Z",
+   "checkedAt": "2026-12-29T05:06:48.770Z",
    "lastSuccessAt": "2026-12-28T11:23:41.922Z",
+   "outcome": "network",
+   "status": null,
+   "items": 0
+  },
+  "cxcy-tzgg": {
+   "name": "创业学院·通知公告",
+   "checkedAt": "2026-12-29T05:06:46.781Z",
+   "lastSuccessAt": "2026-12-29T05:06:46.781Z",
    "outcome": "ok",
    "status": 200,
    "items": 10
+  },
+  "arch-tzgg": {
+   "name": "建筑学院·通知公告",
+   "checkedAt": "2026-12-29T05:06:46.781Z",
+   "lastSuccessAt": "2026-12-29T05:06:46.781Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 10
+  },
+  "tourism-tzgg": {
+   "name": "旅游学院·通知公告",
+   "checkedAt": "2026-12-29T05:06:46.781Z",
+   "lastSuccessAt": null,
+   "outcome": "network",
+   "status": null,
+   "items": 0
+  },
+  "sem-tzgg": {
+   "name": "商学院·通知公告",
+   "checkedAt": "2026-12-29T05:06:46.781Z",
+   "lastSuccessAt": null,
+   "outcome": "network",
+   "status": null,
+   "items": 0
   }
  },
  "items": [
+  {
+   "id": "58d6ecf9d246fd68",
+   "sourceId": "arch-tzgg",
+   "sourceName": "建筑学院·通知公告",
+   "school": "4133013275",
+   "title": "建筑学院2026-2027第2学期教材审核情况公示[2026-12-24]",
+   "url": "https://archi.zzjc.edu.cn/info/1027/2376.htm",
+   "date": "2026-12-24",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "attachments": [
+    {
+     "name": "教材审查工作汇总表公示-2627-2用书.docx",
+     "url": "https://archi.zzjc.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1599195055&wbfileid=2541412"
+    },
+    {
+     "name": "2026-2027-2教材征订表公示.zip",
+     "url": "https://archi.zzjc.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1599195055&wbfileid=2541413"
+    }
+   ],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-29T05:06:46.819Z",
+   "unit": "建筑学院"
+  },
   {
    "id": "109e9808c3360c69",
    "sourceId": "jwc-tzgg",
@@ -111,6 +176,21 @@
    "unit": "教务"
   },
   {
+   "id": "0e71a2e6a62af407",
+   "sourceId": "arch-tzgg",
+   "sourceName": "建筑学院·通知公告",
+   "school": "4133013275",
+   "title": "建筑学院2026年专业技术职称评聘推荐结果公示[2026-12-02]",
+   "url": "https://archi.zzjc.edu.cn/info/1027/2343.htm",
+   "date": "2026-12-02",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-29T05:06:46.819Z",
+   "unit": "建筑学院"
+  },
+  {
    "id": "85989fd02bbf4ad4",
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
@@ -124,6 +204,142 @@
    "tier": "digest",
    "firstSeenAt": "2026-12-28T11:23:41.925Z",
    "unit": "教务"
+  },
+  {
+   "id": "184a74c1bd42625c",
+   "sourceId": "arch-tzgg",
+   "sourceName": "建筑学院·通知公告",
+   "school": "4133013275",
+   "title": "浙江工业大学之江学院建筑学院关于成立奖学金评审小组的通知[2026-09-24]",
+   "url": "https://archi.zzjc.edu.cn/info/1027/2292.htm",
+   "date": "2026-09-24",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-29T05:06:46.819Z",
+   "unit": "建筑学院"
+  },
+  {
+   "id": "10fa573b76317d97",
+   "sourceId": "arch-tzgg",
+   "sourceName": "建筑学院·通知公告",
+   "school": "4133013275",
+   "title": "建筑学院2026-2027第1学期新生教材审核情况公示[2026-07-09]",
+   "url": "https://archi.zzjc.edu.cn/info/1027/2276.htm",
+   "date": "2026-07-09",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "attachments": [
+    {
+     "name": "教材审查工作汇总表-2627-1新生用书.docx",
+     "url": "https://archi.zzjc.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1599195055&wbfileid=2539777"
+    },
+    {
+     "name": "2627-1新生教材征订单.zip",
+     "url": "https://archi.zzjc.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1599195055&wbfileid=2539778"
+    }
+   ],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-29T05:06:46.819Z",
+   "unit": "建筑学院"
+  },
+  {
+   "id": "daf6533b4b985341",
+   "sourceId": "cxcy-tzgg",
+   "sourceName": "创业学院·通知公告",
+   "school": "4133013275",
+   "title": "浙江工业大学之江学院2026年暑假雅思训练营预报名通知[2026-06-12]",
+   "url": "https://cxcy.zzjc.edu.cn/info/1037/2052.htm",
+   "date": "2026-06-12",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2026-07-17",
+   "tier": "digest",
+   "firstSeenAt": "2026-12-29T05:06:46.819Z",
+   "unit": "创业学院"
+  },
+  {
+   "id": "55ac4071a66f28ea",
+   "sourceId": "cxcy-tzgg",
+   "sourceName": "创业学院·通知公告",
+   "school": "4133013275",
+   "title": "关于 2026 年度创业团队入驻学院大学生创新创业园项目评审结果的公示[2026-06-04]",
+   "url": "https://cxcy.zzjc.edu.cn/info/1037/2051.htm",
+   "date": "2026-06-04",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-29T05:06:46.819Z",
+   "unit": "创业学院"
+  },
+  {
+   "id": "123cde9d19eabf7a",
+   "sourceId": "arch-tzgg",
+   "sourceName": "建筑学院·通知公告",
+   "school": "4133013275",
+   "title": "建筑学院2026-2027第1学期教材审核情况公示[2026-05-21]",
+   "url": "https://archi.zzjc.edu.cn/info/1027/2259.htm",
+   "date": "2026-05-21",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "attachments": [
+    {
+     "name": "2026-2027（1）教材征订单.zip",
+     "url": "https://archi.zzjc.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1599195055&wbfileid=2539309"
+    },
+    {
+     "name": "教材审查工作汇总表-2627-1用书.docx",
+     "url": "https://archi.zzjc.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1599195055&wbfileid=2539310"
+    }
+   ],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-29T05:06:46.819Z",
+   "unit": "建筑学院"
+  },
+  {
+   "id": "6eb600f22c7ec6df",
+   "sourceId": "arch-tzgg",
+   "sourceName": "建筑学院·通知公告",
+   "school": "4133013275",
+   "title": "建筑学院召开跨学科竞赛与科研专题研讨会[2026-05-01]",
+   "url": "https://archi.zzjc.edu.cn/info/1027/2244.htm",
+   "date": "2026-05-01",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-29T05:06:46.819Z",
+   "unit": "建筑学院"
+  },
+  {
+   "id": "f2c451058fd4df47",
+   "sourceId": "cxcy-tzgg",
+   "sourceName": "创业学院·通知公告",
+   "school": "4133013275",
+   "title": "之江学院2026年“致知”精英班录取名单公示[2026-03-18]",
+   "url": "https://cxcy.zzjc.edu.cn/info/1037/2011.htm",
+   "date": "2026-03-18",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "attachments": [
+    {
+     "name": "之江学院2026年致知精英班新生录取名单.xlsx",
+     "url": "https://cxcy.zzjc.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1654498743&wbfileid=2538697"
+    },
+    {
+     "name": "之江学院2026年致知精英班插班生录取名单.xlsx",
+     "url": "https://cxcy.zzjc.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1654498743&wbfileid=2538696"
+    }
+   ],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-29T05:06:46.819Z",
+   "unit": "创业学院"
   }
  ]
 }

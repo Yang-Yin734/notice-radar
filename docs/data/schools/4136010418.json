@@ -3,44 +3,16 @@
  "name": "赣南师范大学",
  "province": "江西省",
  "city": "赣州市",
- "generatedAt": "2026-12-29T04:56:30.238Z",
+ "generatedAt": "2026-12-29T05:13:58.594Z",
  "total": 2,
  "bySource": [
   {
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
    "count": 2
-  },
-  {
-   "sourceId": "literature-tzgg",
-   "sourceName": "文学与新闻传播学院·通知公告",
-   "count": 2
-  },
-  {
-   "sourceId": "law-tzgg",
-   "sourceName": "经济管理与法学学院·通知公告",
-   "count": 1
-  },
-  {
-   "sourceId": "foreign-tzgg",
-   "sourceName": "外国语学院·通知公告",
-   "count": 2
-  },
-  {
-   "sourceId": "chem-tzgg",
-   "sourceName": "化学与材料学院·通知公告",
-   "count": 6
   }
  ],
  "units": [
-  {
-   "id": "化学与材料学院",
-   "name": "化学与材料学院",
-   "sources": [
-    "化学与材料学院·通知公告"
-   ],
-   "count": 6
-  },
   {
    "id": "教务",
    "name": "教务",
@@ -50,32 +22,32 @@
    "count": 2
   },
   {
-   "id": "外国语学院",
-   "name": "外国语学院",
-   "sources": [
-    "外国语学院·通知公告"
-   ],
-   "count": 2
-  },
-  {
-   "id": "文学与新闻传播学院",
-   "name": "文学与新闻传播学院",
-   "sources": [
-    "文学与新闻传播学院·通知公告"
-   ],
-   "count": 2
+   "id": "化学与材料学院",
+   "name": "化学与材料学院",
+   "sources": [],
+   "count": 0
   },
   {
    "id": "经济管理与法学学院",
    "name": "经济管理与法学学院",
-   "sources": [
-    "经济管理与法学学院·通知公告"
-   ],
-   "count": 1
+   "sources": [],
+   "count": 0
   },
   {
    "id": "历史文化与旅游学院",
    "name": "历史文化与旅游学院",
+   "sources": [],
+   "count": 0
+  },
+  {
+   "id": "外国语学院",
+   "name": "外国语学院",
+   "sources": [],
+   "count": 0
+  },
+  {
+   "id": "文学与新闻传播学院",
+   "name": "文学与新闻传播学院",
    "sources": [],
    "count": 0
   }
@@ -126,46 +98,6 @@
    "outcome": "ok",
    "status": 200,
    "items": 32
-  },
-  "law-tzgg": {
-   "name": "经济管理与法学学院·通知公告",
-   "checkedAt": "2026-12-28T20:49:50.144Z",
-   "lastSuccessAt": "2026-12-28T20:49:50.144Z",
-   "outcome": "ok",
-   "status": 200,
-   "items": 10
-  },
-  "foreign-tzgg": {
-   "name": "外国语学院·通知公告",
-   "checkedAt": "2026-12-28T20:49:50.144Z",
-   "lastSuccessAt": "2026-12-28T20:49:50.144Z",
-   "outcome": "ok",
-   "status": 200,
-   "items": 19
-  },
-  "literature-tzgg": {
-   "name": "文学与新闻传播学院·通知公告",
-   "checkedAt": "2026-12-28T20:49:50.144Z",
-   "lastSuccessAt": "2026-12-28T20:49:50.144Z",
-   "outcome": "ok",
-   "status": 200,
-   "items": 24
-  },
-  "history-tzgg": {
-   "name": "历史文化与旅游学院·通知公告",
-   "checkedAt": "2026-12-28T20:49:50.144Z",
-   "lastSuccessAt": "2026-12-28T20:49:50.144Z",
-   "outcome": "ok",
-   "status": 200,
-   "items": 9
-  },
-  "chem-tzgg": {
-   "name": "化学与材料学院·通知公告",
-   "checkedAt": "2026-12-28T20:49:50.144Z",
-   "lastSuccessAt": "2026-12-28T20:49:50.144Z",
-   "outcome": "ok",
-   "status": 200,
-   "items": 14
   }
  },
  "items": [
@@ -198,172 +130,6 @@
    "tier": "urgent",
    "firstSeenAt": "2026-12-14T04:04:17.010Z",
    "unit": "教务"
-  },
-  {
-   "id": "77065e53060a2fb5",
-   "sourceId": "literature-tzgg",
-   "sourceName": "文学与新闻传播学院·通知公告",
-   "school": "4136010418",
-   "title": "文学院2025年全国硕士研究生调剂复试名单",
-   "url": "https://wxy.gnnu.edu.cn/info/1131/10852.htm",
-   "date": "2025-04-12",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-27T21:23:06.527Z",
-   "unit": "文学与新闻传播学院"
-  },
-  {
-   "id": "04bb2b6cde11d8b8",
-   "sourceId": "law-tzgg",
-   "sourceName": "经济管理与法学学院·通知公告",
-   "school": "4136010418",
-   "title": "经济管理学院2025年全国硕士研究生调剂复试名单",
-   "url": "https://jgxy.gnnu.edu.cn/info/1039/13881.htm",
-   "date": "2025-04-11",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-27T21:23:06.527Z",
-   "unit": "经济管理与法学学院"
-  },
-  {
-   "id": "470e0f561bc1d1ee",
-   "sourceId": "literature-tzgg",
-   "sourceName": "文学与新闻传播学院·通知公告",
-   "school": "4136010418",
-   "title": "关于开展征集“奋斗•青春”高校毕业生基层就业人物事迹活动的通知",
-   "url": "https://wxy.gnnu.edu.cn/info/1131/8571.htm",
-   "date": "2017-03-02",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-27T21:23:06.527Z",
-   "unit": "文学与新闻传播学院"
-  },
-  {
-   "id": "bea9a5058341cb2d",
-   "sourceId": "foreign-tzgg",
-   "sourceName": "外国语学院·通知公告",
-   "school": "4136010418",
-   "title": "关于做好2020-2021学年国家励志奖学金评审工作的通知",
-   "url": "https://sfl.gnnu.edu.cn/info/1025/1104.htm",
-   "date": null,
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-27T21:23:06.527Z",
-   "unit": "外国语学院"
-  },
-  {
-   "id": "57cfa3614fd55b4d",
-   "sourceId": "foreign-tzgg",
-   "sourceName": "外国语学院·通知公告",
-   "school": "4136010418",
-   "title": "关于组织全校师生参加庆祝中国共产党成立100周年保密知识竞赛活动的通知",
-   "url": "https://sfl.gnnu.edu.cn/info/1025/1102.htm",
-   "date": null,
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-27T21:23:06.527Z",
-   "unit": "外国语学院"
-  },
-  {
-   "id": "c8c45ecaa261ab30",
-   "sourceId": "chem-tzgg",
-   "sourceName": "化学与材料学院·通知公告",
-   "school": "4136010418",
-   "title": "化学与材料学院2026年博士研究生招生结果公示",
-   "url": "https://chem.gnnu.edu.cn/info/1033/5541.htm",
-   "date": null,
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-27T21:23:06.527Z",
-   "unit": "化学与材料学院"
-  },
-  {
-   "id": "a755995401a26305",
-   "sourceId": "chem-tzgg",
-   "sourceName": "化学与材料学院·通知公告",
-   "school": "4136010418",
-   "title": "2026年赣南师范大学博士研究生材料评议结果公示",
-   "url": "https://chem.gnnu.edu.cn/info/1033/5511.htm",
-   "date": null,
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-27T21:23:06.527Z",
-   "unit": "化学与材料学院"
-  },
-  {
-   "id": "095272dd3f676901",
-   "sourceId": "chem-tzgg",
-   "sourceName": "化学与材料学院·通知公告",
-   "school": "4136010418",
-   "title": "赣南师范大学2026年博士研究生招生第二次报名公告",
-   "url": "https://chem.gnnu.edu.cn/info/1033/5481.htm",
-   "date": null,
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "deadline": "2027-05-08",
-   "tier": "digest",
-   "firstSeenAt": "2026-12-27T21:23:06.527Z",
-   "unit": "化学与材料学院"
-  },
-  {
-   "id": "fcc821b6b66de17e",
-   "sourceId": "chem-tzgg",
-   "sourceName": "化学与材料学院·通知公告",
-   "school": "4136010418",
-   "title": "2025年化学化工学院博士研究生招生结果公示",
-   "url": "https://chem.gnnu.edu.cn/info/1033/4541.htm",
-   "date": null,
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-27T21:23:06.527Z",
-   "unit": "化学与材料学院"
-  },
-  {
-   "id": "ba71cc8877c07005",
-   "sourceId": "chem-tzgg",
-   "sourceName": "化学与材料学院·通知公告",
-   "school": "4136010418",
-   "title": "2025年赣南师范大学博士研究生材料评议结果公示",
-   "url": "https://chem.gnnu.edu.cn/info/1033/4431.htm",
-   "date": null,
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-27T21:23:06.527Z",
-   "unit": "化学与材料学院"
-  },
-  {
-   "id": "67c30093ed25b145",
-   "sourceId": "chem-tzgg",
-   "sourceName": "化学与材料学院·通知公告",
-   "school": "4136010418",
-   "title": "化学化工学院2025年全国硕士研究生调剂复试名单（第二批）",
-   "url": "https://chem.gnnu.edu.cn/info/1033/4291.htm",
-   "date": null,
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-27T21:23:06.527Z",
-   "unit": "化学与材料学院"
   }
  ]
 }

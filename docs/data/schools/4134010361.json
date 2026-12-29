@@ -3,38 +3,26 @@
  "name": "安徽理工大学",
  "province": "安徽省",
  "city": "淮南市",
- "generatedAt": "2026-12-29T04:56:30.238Z",
- "total": 8,
+ "generatedAt": "2026-12-29T05:13:58.594Z",
+ "total": 39,
  "bySource": [
   {
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
    "count": 8
+  },
+  {
+   "sourceId": "data-tzgg",
+   "sourceName": "数学与大数据学院·通知公告",
+   "count": 15
+  },
+  {
+   "sourceId": "civil-tzgg",
+   "sourceName": "土木建筑学院·通知公告",
+   "count": 16
   }
  ],
  "units": [
-  {
-   "id": "教务",
-   "name": "教务",
-   "sources": [
-    "教务·通知公告"
-   ],
-   "count": 8
-  },
-  {
-   "id": "材料科学与工程学院",
-   "name": "材料科学与工程学院",
-   "sources": [],
-   "count": 0
-  },
-  {
-   "id": "力学与光电物理学院",
-   "name": "力学与光电物理学院",
-   "sources": [
-    "力学与光电物理学院·通知公告"
-   ],
-   "count": 19
-  },
   {
    "id": "土木建筑学院",
    "name": "土木建筑学院",
@@ -52,22 +40,6 @@
    "count": 15
   },
   {
-   "id": "外国语学院",
-   "name": "外国语学院",
-   "sources": [
-    "外国语学院·通知公告"
-   ],
-   "count": 10
-  },
-  {
-   "id": "材料科学与工程学院",
-   "name": "材料科学与工程学院",
-   "sources": [
-    "材料科学与工程学院·通知公告"
-   ],
-   "count": 9
-  },
-  {
    "id": "教务",
    "name": "教务",
    "sources": [
@@ -76,12 +48,28 @@
    "count": 8
   },
   {
+   "id": "材料科学与工程学院",
+   "name": "材料科学与工程学院",
+   "sources": [],
+   "count": 0
+  },
+  {
+   "id": "力学与光电物理学院",
+   "name": "力学与光电物理学院",
+   "sources": [],
+   "count": 0
+  },
+  {
+   "id": "外国语学院",
+   "name": "外国语学院",
+   "sources": [],
+   "count": 0
+  },
+  {
    "id": "医学院",
    "name": "医学院",
-   "sources": [
-    "医学院·通知公告"
-   ],
-   "count": 4
+   "sources": [],
+   "count": 0
   }
  ],
  "sourceCatalog": [
@@ -131,11 +119,59 @@
  "sourceChecks": {
   "jwc-tzgg": {
    "name": "教务·通知公告",
-   "checkedAt": "2026-12-28T11:23:45.190Z",
+   "checkedAt": "2026-12-29T05:08:19.352Z",
    "lastSuccessAt": "2026-12-28T11:23:45.190Z",
+   "outcome": "network",
+   "status": null,
+   "items": 0
+  },
+  "physics-tzgg": {
+   "name": "力学与光电物理学院·通知公告",
+   "checkedAt": "2026-12-29T05:08:17.930Z",
+   "lastSuccessAt": null,
+   "outcome": "network",
+   "status": null,
+   "items": 0
+  },
+  "materials-tzgg": {
+   "name": "材料科学与工程学院·通知公告",
+   "checkedAt": "2026-12-29T05:08:17.930Z",
+   "lastSuccessAt": null,
+   "outcome": "network",
+   "status": null,
+   "items": 0
+  },
+  "med-tzgg": {
+   "name": "医学院·通知公告",
+   "checkedAt": "2026-12-29T05:08:17.930Z",
+   "lastSuccessAt": null,
+   "outcome": "network",
+   "status": null,
+   "items": 0
+  },
+  "foreign-tzgg": {
+   "name": "外国语学院·通知公告",
+   "checkedAt": "2026-12-29T05:08:17.930Z",
+   "lastSuccessAt": null,
+   "outcome": "network",
+   "status": null,
+   "items": 0
+  },
+  "data-tzgg": {
+   "name": "数学与大数据学院·通知公告",
+   "checkedAt": "2026-12-29T05:08:17.930Z",
+   "lastSuccessAt": "2026-12-29T05:08:17.930Z",
    "outcome": "ok",
    "status": 200,
-   "items": 10
+   "items": 79
+  },
+  "civil-tzgg": {
+   "name": "土木建筑学院·通知公告",
+   "checkedAt": "2026-12-29T05:08:17.930Z",
+   "lastSuccessAt": "2026-12-29T05:08:17.930Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 79
   }
  },
  "items": [
@@ -258,6 +294,535 @@
    "tier": "urgent",
    "firstSeenAt": "2026-12-28T11:23:45.194Z",
    "unit": "教务"
+  },
+  {
+   "id": "faa338aead710dc7",
+   "sourceId": "data-tzgg",
+   "sourceName": "数学与大数据学院·通知公告",
+   "school": "4134010361",
+   "title": "数大学院2026年2025级留学研究生奖学金评审情况公示",
+   "url": "https://sxydsjxy.aust.edu.cn/info/1058/6289.htm",
+   "date": "2026-09-20",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-29T05:08:17.966Z",
+   "unit": "数学与大数据学院"
+  },
+  {
+   "id": "a16ccad8e1609984",
+   "sourceId": "data-tzgg",
+   "sourceName": "数学与大数据学院·通知公告",
+   "school": "4134010361",
+   "title": "数学与大数据学院2026年研究生国家奖学金拟推荐名单公示",
+   "url": "https://sxydsjxy.aust.edu.cn/info/1058/6287.htm",
+   "date": "2026-09-18",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "attachments": [
+    {
+     "name": "附件：国奖推荐名单.pdf",
+     "url": "https://sxydsjxy.aust.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1309666813&wbfileid=A8DE4527BC7BAAEBAFA8728E6A262179"
+    }
+   ],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-29T05:08:17.966Z",
+   "unit": "数学与大数据学院"
+  },
+  {
+   "id": "0198e43a09757ec5",
+   "sourceId": "data-tzgg",
+   "sourceName": "数学与大数据学院·通知公告",
+   "school": "4134010361",
+   "title": "数学与大数据学院2026年研究生先进个人拟推荐名单公示",
+   "url": "https://sxydsjxy.aust.edu.cn/info/1058/6285.htm",
+   "date": "2026-09-18",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "attachments": [
+    {
+     "name": "附件：安徽理工大学研究生先进个人推荐学生汇总表.pdf",
+     "url": "https://sxydsjxy.aust.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1309666813&wbfileid=AD9593BD9D6438CCF3A20597DCDD24A5"
+    }
+   ],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-29T05:08:17.966Z",
+   "unit": "数学与大数据学院"
+  },
+  {
+   "id": "458170c9c7b3dc66",
+   "sourceId": "data-tzgg",
+   "sourceName": "数学与大数据学院·通知公告",
+   "school": "4134010361",
+   "title": "数学与大数据学院2026年研究生学业奖学金拟推荐名单公示",
+   "url": "https://sxydsjxy.aust.edu.cn/info/1058/6284.htm",
+   "date": "2026-09-18",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "attachments": [
+    {
+     "name": "数大附件1：安徽理工大学硕士研究生学业奖学金推荐学生汇总表.pdf",
+     "url": "https://sxydsjxy.aust.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1309666813&wbfileid=656D040A5D355E2F4771753298AAC0B6"
+    },
+    {
+     "name": "数大附件2：安徽理工大学博士研究生学业奖学金推荐学生汇总表.pdf",
+     "url": "https://sxydsjxy.aust.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1309666813&wbfileid=5CA1192C72A5BE7F4F64D60A66C47896"
+    }
+   ],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-29T05:08:17.966Z",
+   "unit": "数学与大数据学院"
+  },
+  {
+   "id": "b31a9f6b3b8ee8b1",
+   "sourceId": "data-tzgg",
+   "sourceName": "数学与大数据学院·通知公告",
+   "school": "4134010361",
+   "title": "2026安徽理工大学研究生数学建模竞赛赛题",
+   "url": "https://sxydsjxy.aust.edu.cn/info/1058/6253.htm",
+   "date": "2026-07-09",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "attachments": [
+    {
+     "name": "2026安徽理工大学研究生数学建模竞赛赛题.rar",
+     "url": "https://sxydsjxy.aust.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1309666813&wbfileid=EA9763B63D9F1F7DC2262D4793B055D7"
+    }
+   ],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-29T05:08:17.966Z",
+   "unit": "数学与大数据学院"
+  },
+  {
+   "id": "749f0ae887651592",
+   "sourceId": "data-tzgg",
+   "sourceName": "数学与大数据学院·通知公告",
+   "school": "4134010361",
+   "title": "数学与大数据学院2027年硕士研究生招生考试中初试科目专业课调整的公告",
+   "url": "https://sxydsjxy.aust.edu.cn/info/1058/6197.htm",
+   "date": "2026-05-08",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "attachments": [
+    {
+     "name": "数学与大数据学院2027年硕士研究生招生考试中初试科目专业课调整的公告.pdf",
+     "url": "https://sxydsjxy.aust.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1309666813&wbfileid=7838A0599C17C4CB3F71896ED999B339"
+    }
+   ],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-29T05:08:17.966Z",
+   "unit": "数学与大数据学院"
+  },
+  {
+   "id": "bc2e3ac7ff28cf75",
+   "sourceId": "data-tzgg",
+   "sourceName": "数学与大数据学院·通知公告",
+   "school": "4134010361",
+   "title": "安徽理工大学数学与大数据学院2026年硕士研究生招生拟录取名单公示（调剂）",
+   "url": "https://sxydsjxy.aust.edu.cn/info/1058/6180.htm",
+   "date": "2026-04-10",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "attachments": [
+    {
+     "name": "安徽理工大学数学与大数据学院2026年硕士研究生招生拟录取名单公示（调剂）.xls",
+     "url": "https://sxydsjxy.aust.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1309666813&wbfileid=37C63BD9067F1DE930C1BE51209B8C64"
+    }
+   ],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-29T05:08:17.966Z",
+   "unit": "数学与大数据学院"
+  },
+  {
+   "id": "64b691da2958aa96",
+   "sourceId": "data-tzgg",
+   "sourceName": "数学与大数据学院·通知公告",
+   "school": "4134010361",
+   "title": "安徽理工大学数学与大数据学院2026年硕士研究生招生调剂复试考生名单",
+   "url": "https://sxydsjxy.aust.edu.cn/info/1058/6179.htm",
+   "date": "2026-04-09",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "attachments": [
+    {
+     "name": "安徽理工大学数学与大数据学院2026年硕士研究生招生调剂复试考生名单.xlsx",
+     "url": "https://sxydsjxy.aust.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1309666813&wbfileid=445F36E9B100CABC163BE588719D5731"
+    }
+   ],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-29T05:08:17.966Z",
+   "unit": "数学与大数据学院"
+  },
+  {
+   "id": "1bf8e783df4114de",
+   "sourceId": "data-tzgg",
+   "sourceName": "数学与大数据学院·通知公告",
+   "school": "4134010361",
+   "title": "安徽理工大学数学与大数据学院2026年硕士研究生招生复试和拟录取情况公示（一志愿）",
+   "url": "https://sxydsjxy.aust.edu.cn/info/1058/6166.htm",
+   "date": "2026-03-30",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "attachments": [
+    {
+     "name": "安徽理工大学数学与大数据学院2026年硕士研究生招生复试和拟录取情况公示（一志愿）.xls",
+     "url": "https://sxydsjxy.aust.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1309666813&wbfileid=4F81B0D0F5CFC46A6DE08BBAA328E488"
+    }
+   ],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-29T05:08:17.966Z",
+   "unit": "数学与大数据学院"
+  },
+  {
+   "id": "42586e18e3a420cc",
+   "sourceId": "data-tzgg",
+   "sourceName": "数学与大数据学院·通知公告",
+   "school": "4134010361",
+   "title": "数学与大数据学院关于2026年全日制本科生择优转专业转入学生考核遴选办法",
+   "url": "https://sxydsjxy.aust.edu.cn/info/1058/6112.htm",
+   "date": "2026-01-16",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "attachments": [
+    {
+     "name": "数大政（2026）1号数学与大数据学院关于2025年全日制转专业遴选办法.pdf",
+     "url": "https://sxydsjxy.aust.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1309666813&wbfileid=769C937164328D0F476748D34437B774"
+    }
+   ],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-29T05:08:17.966Z",
+   "unit": "数学与大数据学院"
+  },
+  {
+   "id": "3f744fb9686030b6",
+   "sourceId": "data-tzgg",
+   "sourceName": "数学与大数据学院·通知公告",
+   "school": "4134010361",
+   "title": "第十二届“挑战杯”安徽理工大学大学生创业计划竞赛数学与大数据学院院赛结果公示",
+   "url": "https://sxydsjxy.aust.edu.cn/info/1058/6072.htm",
+   "date": "2025-12-12",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "attachments": [
+    {
+     "name": "挑战杯比赛结果.xlsx",
+     "url": "https://sxydsjxy.aust.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1309666813&wbfileid=2E57DED17A8CBA5FAD3107129C833D08"
+    }
+   ],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-29T05:08:17.966Z",
+   "unit": "数学与大数据学院"
+  },
+  {
+   "id": "2979fc0043e8676f",
+   "sourceId": "data-tzgg",
+   "sourceName": "数学与大数据学院·通知公告",
+   "school": "4134010361",
+   "title": "毕业合影",
+   "url": "https://sxydsjxy.aust.edu.cn/xyfh/byhy.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-29T05:08:17.966Z",
+   "unit": "数学与大数据学院"
+  },
+  {
+   "id": "5bc810bfa525f079",
+   "sourceId": "data-tzgg",
+   "sourceName": "数学与大数据学院·通知公告",
+   "school": "4134010361",
+   "title": "安徽理工大学数学与大数据学院2025年度研究生国家奖学金、学业奖学金推荐公示",
+   "url": "https://sxydsjxy.aust.edu.cn/info/1058/5967.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-29T05:08:17.966Z",
+   "unit": "数学与大数据学院"
+  },
+  {
+   "id": "2f8859180a76e94e",
+   "sourceId": "data-tzgg",
+   "sourceName": "数学与大数据学院·通知公告",
+   "school": "4134010361",
+   "title": "推荐免试攻读研究生名单公示",
+   "url": "https://sxydsjxy.aust.edu.cn/info/1058/5942.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-29T05:08:17.966Z",
+   "unit": "数学与大数据学院"
+  },
+  {
+   "id": "ce9dcb7185a86714",
+   "sourceId": "data-tzgg",
+   "sourceName": "数学与大数据学院·通知公告",
+   "school": "4134010361",
+   "title": "数学与大数据学院2026年推荐免试攻读硕士学位研究生实施细则",
+   "url": "https://sxydsjxy.aust.edu.cn/info/1058/5930.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-29T05:08:17.966Z",
+   "unit": "数学与大数据学院"
+  },
+  {
+   "id": "644559f10f427cfc",
+   "sourceId": "civil-tzgg",
+   "sourceName": "土木建筑学院·通知公告",
+   "school": "4134010361",
+   "title": "培养方案",
+   "url": "https://tmxy.aust.edu.cn/yjsjy/pyfa.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-29T05:08:17.966Z",
+   "unit": "土木建筑学院"
+  },
+  {
+   "id": "d4e8ee3306b18c9f",
+   "sourceId": "civil-tzgg",
+   "sourceName": "土木建筑学院·通知公告",
+   "school": "4134010361",
+   "title": "学位点建设",
+   "url": "https://tmxy.aust.edu.cn/xkjs/xwdjs.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-29T05:08:17.966Z",
+   "unit": "土木建筑学院"
+  },
+  {
+   "id": "86b3b5fb85e7a303",
+   "sourceId": "civil-tzgg",
+   "sourceName": "土木建筑学院·通知公告",
+   "school": "4134010361",
+   "title": "土木建筑学院关于预超过学习年限且联系不到研究生名单及警示书告知公示",
+   "url": "https://tmxy.aust.edu.cn/info/1179/10701.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-29T05:08:17.966Z",
+   "unit": "土木建筑学院"
+  },
+  {
+   "id": "a8d31fbf4672c833",
+   "sourceId": "civil-tzgg",
+   "sourceName": "土木建筑学院·通知公告",
+   "school": "4134010361",
+   "title": "安徽理工大学2025-2026学年院士奖学金土木建筑学院拟上报名单公示",
+   "url": "https://tmxy.aust.edu.cn/info/1179/10680.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-29T05:08:17.966Z",
+   "unit": "土木建筑学院"
+  },
+  {
+   "id": "c1ac56dc14d08d64",
+   "sourceId": "civil-tzgg",
+   "sourceName": "土木建筑学院·通知公告",
+   "school": "4134010361",
+   "title": "土木建筑学院2025-2026学年评奖评优公示",
+   "url": "https://tmxy.aust.edu.cn/content.jsp?urltype=news.NewsContentUrl&wbtreeid=1179&wbnewsid=10653",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-29T05:08:17.966Z",
+   "unit": "土木建筑学院"
+  },
+  {
+   "id": "46f46f9f00bad448",
+   "sourceId": "civil-tzgg",
+   "sourceName": "土木建筑学院·通知公告",
+   "school": "4134010361",
+   "title": "土木建筑学院2026-2027学年拟获国家励志奖学金国家助学金公示",
+   "url": "https://tmxy.aust.edu.cn/content.jsp?urltype=news.NewsContentUrl&wbtreeid=1179&wbnewsid=10654",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-29T05:08:17.966Z",
+   "unit": "土木建筑学院"
+  },
+  {
+   "id": "8b31bee2de68fb25",
+   "sourceId": "civil-tzgg",
+   "sourceName": "土木建筑学院·通知公告",
+   "school": "4134010361",
+   "title": "土木建筑学院2026年硕士研究生学业奖学金推荐学生公示",
+   "url": "https://tmxy.aust.edu.cn/info/1179/10599.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-29T05:08:17.966Z",
+   "unit": "土木建筑学院"
+  },
+  {
+   "id": "651c4cfd586cc637",
+   "sourceId": "civil-tzgg",
+   "sourceName": "土木建筑学院·通知公告",
+   "school": "4134010361",
+   "title": "土木建筑学院2026年博士研究生学业奖学金推荐学生公示",
+   "url": "https://tmxy.aust.edu.cn/info/1179/10598.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-29T05:08:17.966Z",
+   "unit": "土木建筑学院"
+  },
+  {
+   "id": "ad7c0d0deeb68449",
+   "sourceId": "civil-tzgg",
+   "sourceName": "土木建筑学院·通知公告",
+   "school": "4134010361",
+   "title": "土木建筑学院2026年研究生先进个人推荐人选公示",
+   "url": "https://tmxy.aust.edu.cn/info/1179/10597.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-29T05:08:17.966Z",
+   "unit": "土木建筑学院"
+  },
+  {
+   "id": "76c46d5266f8fc8e",
+   "sourceId": "civil-tzgg",
+   "sourceName": "土木建筑学院·通知公告",
+   "school": "4134010361",
+   "title": "2026年土木建筑学院研究生国家奖学金推荐名单公示",
+   "url": "https://tmxy.aust.edu.cn/info/1179/10596.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-29T05:08:17.966Z",
+   "unit": "土木建筑学院"
+  },
+  {
+   "id": "55846a2084410190",
+   "sourceId": "civil-tzgg",
+   "sourceName": "土木建筑学院·通知公告",
+   "school": "4134010361",
+   "title": "2026年安徽理工大学土木建筑学院留学研究生奖学金评审结果公示",
+   "url": "https://tmxy.aust.edu.cn/info/1179/10594.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-29T05:08:17.966Z",
+   "unit": "土木建筑学院"
+  },
+  {
+   "id": "0668b68e4d327b0c",
+   "sourceId": "civil-tzgg",
+   "sourceName": "土木建筑学院·通知公告",
+   "school": "4134010361",
+   "title": "土木建筑学院研究生奖助学金评审实施细则",
+   "url": "https://tmxy.aust.edu.cn/info/1179/10587.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-29T05:08:17.966Z",
+   "unit": "土木建筑学院"
+  },
+  {
+   "id": "89a6a0cdc9e96259",
+   "sourceId": "civil-tzgg",
+   "sourceName": "土木建筑学院·通知公告",
+   "school": "4134010361",
+   "title": "土木建筑学院2027年拟推荐免试攻读研究生候选人考核结果公示（一）",
+   "url": "https://tmxy.aust.edu.cn/info/1179/10571.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-29T05:08:17.966Z",
+   "unit": "土木建筑学院"
+  },
+  {
+   "id": "70a773490b5841e4",
+   "sourceId": "civil-tzgg",
+   "sourceName": "土木建筑学院·通知公告",
+   "school": "4134010361",
+   "title": "土木建筑学院2027年拟推荐免试攻读研究生候选人考核结果公示（二）",
+   "url": "https://tmxy.aust.edu.cn/info/1179/10570.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-29T05:08:17.966Z",
+   "unit": "土木建筑学院"
+  },
+  {
+   "id": "05aa04ac618a88e0",
+   "sourceId": "civil-tzgg",
+   "sourceName": "土木建筑学院·通知公告",
+   "school": "4134010361",
+   "title": "土木建筑学院2027年推荐免试攻读硕士研究生名额分配公示",
+   "url": "https://tmxy.aust.edu.cn/info/1179/10562.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-29T05:08:17.966Z",
+   "unit": "土木建筑学院"
+  },
+  {
+   "id": "c17e3d610a5ded01",
+   "sourceId": "civil-tzgg",
+   "sourceName": "土木建筑学院·通知公告",
+   "school": "4134010361",
+   "title": "土木建筑学院2027年推荐免试攻读硕士学位研究生工作实施细则",
+   "url": "https://tmxy.aust.edu.cn/info/1179/10558.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-29T05:08:17.966Z",
+   "unit": "土木建筑学院"
   }
  ]
 }

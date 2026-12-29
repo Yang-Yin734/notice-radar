@@ -3,30 +3,36 @@
  "name": "江苏第二师范学院",
  "province": "江苏省",
  "city": "南京市",
- "generatedAt": "2026-12-29T04:56:30.238Z",
- "total": 3,
+ "generatedAt": "2026-12-29T05:13:58.594Z",
+ "total": 35,
  "bySource": [
   {
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
    "count": 3
-  }
- ],
- "units": [
+  },
   {
-   "id": "教务",
-   "name": "教务",
-   "sources": [
-    "教务·通知公告"
-   ],
+   "sourceId": "sports-tzgg",
+   "sourceName": "体育学院·通知公告",
+   "count": 5
+  },
+  {
+   "sourceId": "chemeng-tzgg",
+   "sourceName": "生命科学与化学化工学院·通知公告",
+   "count": 14
+  },
+  {
+   "sourceId": "foreign-tzgg",
+   "sourceName": "外国语学院·通知公告",
    "count": 3
   },
   {
-   "id": "计算机工程学院、人工智能学院",
-   "name": "计算机工程学院、人工智能学院",
-   "sources": [],
-   "count": 0
-  },
+   "sourceId": "cs-tzgg",
+   "sourceName": "计算机工程学院、人工智能学院·通知公告",
+   "count": 10
+  }
+ ],
+ "units": [
   {
    "id": "生命科学与化学化工学院",
    "name": "生命科学与化学化工学院",
@@ -103,11 +109,43 @@
  "sourceChecks": {
   "jwc-tzgg": {
    "name": "教务·通知公告",
-   "checkedAt": "2026-12-28T11:23:38.543Z",
-   "lastSuccessAt": "2026-12-28T11:23:38.543Z",
+   "checkedAt": "2026-12-29T05:03:47.444Z",
+   "lastSuccessAt": "2026-12-29T05:03:47.444Z",
    "outcome": "ok",
    "status": 200,
    "items": 21
+  },
+  "sports-tzgg": {
+   "name": "体育学院·通知公告",
+   "checkedAt": "2026-12-29T05:03:42.244Z",
+   "lastSuccessAt": "2026-12-29T05:03:42.244Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 14
+  },
+  "chemeng-tzgg": {
+   "name": "生命科学与化学化工学院·通知公告",
+   "checkedAt": "2026-12-29T05:03:42.244Z",
+   "lastSuccessAt": "2026-12-29T05:03:42.244Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 14
+  },
+  "cs-tzgg": {
+   "name": "计算机工程学院、人工智能学院·通知公告",
+   "checkedAt": "2026-12-29T05:03:42.244Z",
+   "lastSuccessAt": "2026-12-29T05:03:42.244Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 14
+  },
+  "foreign-tzgg": {
+   "name": "外国语学院·通知公告",
+   "checkedAt": "2026-12-29T05:03:42.244Z",
+   "lastSuccessAt": "2026-12-29T05:03:42.244Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 11
   }
  },
  "items": [
@@ -125,6 +163,533 @@
    "tier": "digest",
    "firstSeenAt": "2026-12-28T11:23:38.545Z",
    "unit": "教务"
+  },
+  {
+   "id": "a4724cc0ce3406e6",
+   "sourceId": "sports-tzgg",
+   "sourceName": "体育学院·通知公告",
+   "school": "4132014436",
+   "title": "26-27-2学期教材选用公示",
+   "url": "https://tyx.jssnu.edu.cn/2026/1211/c872a73866/page.htm",
+   "date": "2026-12-11",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-29T05:03:42.283Z",
+   "unit": "体育学院"
+  },
+  {
+   "id": "9f95c37dcac908d1",
+   "sourceId": "chemeng-tzgg",
+   "sourceName": "生命科学与化学化工学院·通知公告",
+   "school": "4132014436",
+   "title": "生化学院2026-2027学年第二学期本科教材选用公示",
+   "url": "https://bc.jssnu.edu.cn/2026/1203/c4185a73770/page.htm",
+   "date": "2026-12-03",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "attachments": [
+    {
+     "name": "2026-2027学年第二学期教材选用汇总表（公示版）.xlsx",
+     "url": "https://bc.jssnu.edu.cn/_upload/article/files/68/c1/e51f405b4505b9831eea8f0d8bc0/1324a53e-be2d-4008-8174-f4abd2acd550.xlsx"
+    }
+   ],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-29T05:03:42.283Z",
+   "unit": "生命科学与化学化工学院"
+  },
+  {
+   "id": "01f6d450d14f5644",
+   "sourceId": "foreign-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "school": "4132014436",
+   "title": "关于2026-2027学年第二学期外国语学院专业课教材选用结果的公示",
+   "url": "https://wy.jssnu.edu.cn/2026/1127/c3493a73691/page.htm",
+   "date": "2026-11-27",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-29T05:03:42.283Z",
+   "unit": "外国语学院"
+  },
+  {
+   "id": "9f9e28a54248dd86",
+   "sourceId": "cs-tzgg",
+   "sourceName": "计算机工程学院、人工智能学院·通知公告",
+   "school": "4132014436",
+   "title": "计智学院2026批次大学生创新创业训练计划项目中期检查结果公示",
+   "url": "https://ce.jssnu.edu.cn/2026/1117/c2781a73493/page.htm",
+   "date": "2026-11-17",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-29T05:03:42.283Z",
+   "unit": "计算机工程学院、人工智能学院"
+  },
+  {
+   "id": "a7f321038f3e750a",
+   "sourceId": "chemeng-tzgg",
+   "sourceName": "生命科学与化学化工学院·通知公告",
+   "school": "4132014436",
+   "title": "2026年生命科学与化学化工学院大学生创新创业训练计划项目中期检查结果公示",
+   "url": "https://bc.jssnu.edu.cn/2026/1116/c4185a73453/page.htm",
+   "date": "2026-11-16",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "attachments": [
+    {
+     "name": "附件：2026中期检查情况汇总-生化学院.xls",
+     "url": "https://bc.jssnu.edu.cn/_upload/article/files/2b/ba/2bb3dccc4917b8d2dc609ab462b9/2e166e79-c7ed-4c41-87ec-6370946ca3a9.xls"
+    }
+   ],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-29T05:03:42.283Z",
+   "unit": "生命科学与化学化工学院"
+  },
+  {
+   "id": "531181a7adcd1b08",
+   "sourceId": "chemeng-tzgg",
+   "sourceName": "生命科学与化学化工学院·通知公告",
+   "school": "4132014436",
+   "title": "2025级化学拔尖人才基地班拟调整人员名单公示",
+   "url": "https://bc.jssnu.edu.cn/2026/1014/c4185a73087/page.htm",
+   "date": "2026-10-14",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "attachments": [
+    {
+     "name": "2025级化学拔尖人才基地班拟调整名单.xls",
+     "url": "https://bc.jssnu.edu.cn/_upload/article/files/38/2a/660fa2364ac2ae6e878691b100fa/bdb9a0e2-e6eb-4a91-87d5-5fb71118e0be.xls"
+    }
+   ],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-29T05:03:42.283Z",
+   "unit": "生命科学与化学化工学院"
+  },
+  {
+   "id": "b91eb3d137e25f49",
+   "sourceId": "sports-tzgg",
+   "sourceName": "体育学院·通知公告",
+   "school": "4132014436",
+   "title": "体育师范生AI教案设计创新大赛院内选拔赛结果公示",
+   "url": "https://tyx.jssnu.edu.cn/2026/0929/c872a72841/page.htm",
+   "date": "2026-09-29",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-29T05:03:42.283Z",
+   "unit": "体育学院"
+  },
+  {
+   "id": "b490c189cf3ba95e",
+   "sourceId": "sports-tzgg",
+   "sourceName": "体育学院·通知公告",
+   "school": "4132014436",
+   "title": "26-27-1 体育俱乐部选课结果公示",
+   "url": "https://tyx.jssnu.edu.cn/2026/0924/c872a72817/page.htm",
+   "date": "2026-09-24",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-29T05:03:42.283Z",
+   "unit": "体育学院"
+  },
+  {
+   "id": "8ce4cb951d0f6735",
+   "sourceId": "sports-tzgg",
+   "sourceName": "体育学院·通知公告",
+   "school": "4132014436",
+   "title": "2026-2027-1学期教材公示",
+   "url": "https://tyx.jssnu.edu.cn/2026/0920/c872a72723/page.htm",
+   "date": "2026-09-20",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-29T05:03:42.283Z",
+   "unit": "体育学院"
+  },
+  {
+   "id": "201aa296bbb98dc4",
+   "sourceId": "foreign-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "school": "4132014436",
+   "title": "关于做好2026-2027学年第一学期信息技术类公共课免修班选课的通知",
+   "url": "https://wy.jssnu.edu.cn/2026/0807/c764a72328/page.htm",
+   "date": "2026-08-07",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-29T05:03:42.283Z",
+   "unit": "外国语学院"
+  },
+  {
+   "id": "b7576ea5caff865a",
+   "sourceId": "foreign-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "school": "4132014436",
+   "title": "【转发】江苏省2026年下半年中小学教师资格考试笔试报名通告 （网上报名：7月3日10:00至6日16:00）",
+   "url": "https://wy.jssnu.edu.cn/2026/0807/c764a72324/page.htm",
+   "date": "2026-08-07",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-29T05:03:42.283Z",
+   "unit": "外国语学院"
+  },
+  {
+   "id": "ae12e7574b252607",
+   "sourceId": "cs-tzgg",
+   "sourceName": "计算机工程学院、人工智能学院·通知公告",
+   "school": "4132014436",
+   "title": "计智学院2026-2027学年第二学期本科教材选用公示",
+   "url": "https://ce.jssnu.edu.cn/2026/0713/c2781a73830/page.htm",
+   "date": "2026-07-13",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-29T05:03:42.283Z",
+   "unit": "计算机工程学院、人工智能学院"
+  },
+  {
+   "id": "4085d4105ca17193",
+   "sourceId": "cs-tzgg",
+   "sourceName": "计算机工程学院、人工智能学院·通知公告",
+   "school": "4132014436",
+   "title": "计算机学院2026-2027学年第一学期本科教材选用公示",
+   "url": "https://ce.jssnu.edu.cn/2026/0713/c2781a72138/page.htm",
+   "date": "2026-07-13",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-29T05:03:42.283Z",
+   "unit": "计算机工程学院、人工智能学院"
+  },
+  {
+   "id": "67b7831538d1f007",
+   "sourceId": "chemeng-tzgg",
+   "sourceName": "生命科学与化学化工学院·通知公告",
+   "school": "4132014436",
+   "title": "关于2026届乡村定向师范生综合考核成绩评定结果的公示",
+   "url": "https://bc.jssnu.edu.cn/2026/0604/c4185a71685/page.htm",
+   "date": "2026-06-04",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "attachments": [
+    {
+     "name": "2.1定向师范生综合考核与国家教师资格笔试成绩汇总表(22化学定向)公示.xls",
+     "url": "https://bc.jssnu.edu.cn/_upload/article/files/f1/e5/da7d1ab74d949293094f3b57986c/6b1e2de4-8baa-4477-b23b-661ac4e6399b.xls"
+    },
+    {
+     "name": "2.2定向师范生综合考核与国家教师资格笔试成绩汇总表 (22生师定向)公示.xlsx",
+     "url": "https://bc.jssnu.edu.cn/_upload/article/files/f1/e5/da7d1ab74d949293094f3b57986c/52b732b3-0552-42d2-b1e9-2abd760df961.xlsx"
+    }
+   ],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-29T05:03:42.283Z",
+   "unit": "生命科学与化学化工学院"
+  },
+  {
+   "id": "3334561eccee88a9",
+   "sourceId": "chemeng-tzgg",
+   "sourceName": "生命科学与化学化工学院·通知公告",
+   "school": "4132014436",
+   "title": "生命科学与化学化工学院2026届普通高等教育本科毕业生学士学位授予情况公示",
+   "url": "https://bc.jssnu.edu.cn/2026/0602/c4185a71654/page.htm",
+   "date": "2026-06-02",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "attachments": [
+    {
+     "name": "学士学位授予情况公示(生化第一批）.xlsx",
+     "url": "https://bc.jssnu.edu.cn/_upload/article/files/2e/a8/a06744dc43909a4a7b01eeaf23cd/fc7cbbab-961f-4d5d-9fa7-9bd6621abdaa.xlsx"
+    }
+   ],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-29T05:03:42.283Z",
+   "unit": "生命科学与化学化工学院"
+  },
+  {
+   "id": "39797886f741c279",
+   "sourceId": "cs-tzgg",
+   "sourceName": "计算机工程学院、人工智能学院·通知公告",
+   "school": "4132014436",
+   "title": "计算机学院2026届普通高等教育本科毕业生学士学位授予情况公示",
+   "url": "https://ce.jssnu.edu.cn/2026/0601/c2781a71642/page.htm",
+   "date": "2026-06-01",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-29T05:03:42.283Z",
+   "unit": "计算机工程学院、人工智能学院"
+  },
+  {
+   "id": "e51deb1b7110e26b",
+   "sourceId": "chemeng-tzgg",
+   "sourceName": "生命科学与化学化工学院·通知公告",
+   "school": "4132014436",
+   "title": "2025级化学拔尖人才基地班拟调整人员名单公示",
+   "url": "https://bc.jssnu.edu.cn/2026/0506/c4185a71334/page.htm",
+   "date": "2026-05-06",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "attachments": [
+    {
+     "name": "2025级化学拔尖人才基地班拟调整名单.xls",
+     "url": "https://bc.jssnu.edu.cn/_upload/article/files/f3/ca/09766f77496b91960adb9d921666/862959ae-9beb-4c89-b73f-ac8a0f790a43.xls"
+    }
+   ],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-29T05:03:42.283Z",
+   "unit": "生命科学与化学化工学院"
+  },
+  {
+   "id": "c2a71fd0a581c276",
+   "sourceId": "cs-tzgg",
+   "sourceName": "计算机工程学院、人工智能学院·通知公告",
+   "school": "4132014436",
+   "title": "计算机学院2026年转专业名单公示",
+   "url": "https://ce.jssnu.edu.cn/2026/0420/c2781a71144/page.htm",
+   "date": "2026-04-20",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-29T05:03:42.283Z",
+   "unit": "计算机工程学院、人工智能学院"
+  },
+  {
+   "id": "48adcc3319b44450",
+   "sourceId": "chemeng-tzgg",
+   "sourceName": "生命科学与化学化工学院·通知公告",
+   "school": "4132014436",
+   "title": "2026年生命科学与化学化工学院转专业审核结果公示",
+   "url": "https://bc.jssnu.edu.cn/2026/0419/c4185a71139/page.htm",
+   "date": "2026-04-19",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2026-04-21",
+   "attachments": [
+    {
+     "name": "生化学院转专业院部审核结果.xlsx",
+     "url": "https://bc.jssnu.edu.cn/_upload/article/files/87/a6/79587976443492f7fd56380f08dc/0710f528-a967-49a7-b979-27c240a7d6c2.xlsx"
+    }
+   ],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-29T05:03:42.283Z",
+   "unit": "生命科学与化学化工学院"
+  },
+  {
+   "id": "5be6f7f93af065d3",
+   "sourceId": "chemeng-tzgg",
+   "sourceName": "生命科学与化学化工学院·通知公告",
+   "school": "4132014436",
+   "title": "2024级化学拔尖人才基地班拟调整人员名单公示",
+   "url": "https://bc.jssnu.edu.cn/2026/0402/c4185a70937/page.htm",
+   "date": "2026-04-02",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-29T05:03:42.283Z",
+   "unit": "生命科学与化学化工学院"
+  },
+  {
+   "id": "f98761d00dca3301",
+   "sourceId": "chemeng-tzgg",
+   "sourceName": "生命科学与化学化工学院·通知公告",
+   "school": "4132014436",
+   "title": "2026年生命科学与化学化工学院大学生创新创业训练计划项目立项结果公示",
+   "url": "https://bc.jssnu.edu.cn/2026/0401/c4185a70933/page.htm",
+   "date": "2026-04-01",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-29T05:03:42.283Z",
+   "unit": "生命科学与化学化工学院"
+  },
+  {
+   "id": "55807656f2bd768e",
+   "sourceId": "chemeng-tzgg",
+   "sourceName": "生命科学与化学化工学院·通知公告",
+   "school": "4132014436",
+   "title": "生化学院2026大学生计算机设计大赛校赛初评公示",
+   "url": "https://bc.jssnu.edu.cn/2026/0330/c4185a70896/page.htm",
+   "date": "2026-03-30",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-29T05:03:42.283Z",
+   "unit": "生命科学与化学化工学院"
+  },
+  {
+   "id": "3073e742af38fd8f",
+   "sourceId": "cs-tzgg",
+   "sourceName": "计算机工程学院、人工智能学院·通知公告",
+   "school": "4132014436",
+   "title": "2026年计算机学院普通本科生转专业工作方案",
+   "url": "https://ce.jssnu.edu.cn/2026/0330/c2781a70880/page.htm",
+   "date": "2026-03-30",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-29T05:03:42.283Z",
+   "unit": "计算机工程学院、人工智能学院"
+  },
+  {
+   "id": "25f51faf480d3b6d",
+   "sourceId": "chemeng-tzgg",
+   "sourceName": "生命科学与化学化工学院·通知公告",
+   "school": "4132014436",
+   "title": "生化学院2026年转专业计划及考核科目一览表",
+   "url": "https://bc.jssnu.edu.cn/2026/0325/c4185a70827/page.htm",
+   "date": "2026-03-25",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-29T05:03:42.283Z",
+   "unit": "生命科学与化学化工学院"
+  },
+  {
+   "id": "7940acefce6e2aa6",
+   "sourceId": "chemeng-tzgg",
+   "sourceName": "生命科学与化学化工学院·通知公告",
+   "school": "4132014436",
+   "title": "生化学院2026届优秀实习指导教师、优秀实习生推荐名单公示",
+   "url": "https://bc.jssnu.edu.cn/2026/0311/c4185a70620/page.htm",
+   "date": "2026-03-11",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-29T05:03:42.283Z",
+   "unit": "生命科学与化学化工学院"
+  },
+  {
+   "id": "a9409f125eaba579",
+   "sourceId": "cs-tzgg",
+   "sourceName": "计算机工程学院、人工智能学院·通知公告",
+   "school": "4132014436",
+   "title": "计算机学院2025年度考核优秀人员公示",
+   "url": "https://ce.jssnu.edu.cn/2026/0309/c2781a70593/page.htm",
+   "date": "2026-03-09",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-29T05:03:42.283Z",
+   "unit": "计算机工程学院、人工智能学院"
+  },
+  {
+   "id": "c9f23338d679e102",
+   "sourceId": "chemeng-tzgg",
+   "sourceName": "生命科学与化学化工学院·通知公告",
+   "school": "4132014436",
+   "title": "2025年度生命科学与化学化工学院年度考核优秀人员公示",
+   "url": "https://bc.jssnu.edu.cn/2026/0302/c4185a70542/page.htm",
+   "date": "2026-03-02",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-29T05:03:42.283Z",
+   "unit": "生命科学与化学化工学院"
+  },
+  {
+   "id": "f8b1a128d6aeacc1",
+   "sourceId": "cs-tzgg",
+   "sourceName": "计算机工程学院、人工智能学院·通知公告",
+   "school": "4132014436",
+   "title": "计算机学院2025-2026学年第二学期本科教材选用公示",
+   "url": "https://ce.jssnu.edu.cn/2026/0123/c2781a70468/page.htm",
+   "date": "2026-01-23",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-29T05:03:42.283Z",
+   "unit": "计算机工程学院、人工智能学院"
+  },
+  {
+   "id": "7a3ca1e1d9839df5",
+   "sourceId": "sports-tzgg",
+   "sourceName": "体育学院·通知公告",
+   "school": "4132014436",
+   "title": "2025-2026学年第二学期教材选用结果公示",
+   "url": "https://tyx.jssnu.edu.cn/2026/0106/c872a70349/page.htm",
+   "date": "2026-01-06",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-29T05:03:42.283Z",
+   "unit": "体育学院"
+  },
+  {
+   "id": "22a043b5819f83c5",
+   "sourceId": "chemeng-tzgg",
+   "sourceName": "生命科学与化学化工学院·通知公告",
+   "school": "4132014436",
+   "title": "生化学院2025-2026学年第二学期本科教材选用公示",
+   "url": "https://bc.jssnu.edu.cn/2025/1230/c4185a70326/page.htm",
+   "date": "2025-12-30",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-29T05:03:42.283Z",
+   "unit": "生命科学与化学化工学院"
+  },
+  {
+   "id": "c86fedd8dab326ce",
+   "sourceId": "cs-tzgg",
+   "sourceName": "计算机工程学院、人工智能学院·通知公告",
+   "school": "4132014436",
+   "title": "2024级计算机科学与技术专业卓越工程师实验班录取公示",
+   "url": "https://ce.jssnu.edu.cn/2025/0704/c2781a68486/page.htm",
+   "date": "2025-07-04",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-29T05:03:42.283Z",
+   "unit": "计算机工程学院、人工智能学院"
+  },
+  {
+   "id": "01ceb7740b0ba41d",
+   "sourceId": "cs-tzgg",
+   "sourceName": "计算机工程学院、人工智能学院·通知公告",
+   "school": "4132014436",
+   "title": "计算机工程学院2025届普通高等教育本科毕业生学士学位授予情况公示",
+   "url": "https://ce.jssnu.edu.cn/2025/0606/c2781a68220/page.htm",
+   "date": "2025-06-06",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-29T05:03:42.283Z",
+   "unit": "计算机工程学院、人工智能学院"
   },
   {
    "id": "70fe7de113e5284a",

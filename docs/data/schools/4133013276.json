@@ -3,13 +3,28 @@
  "name": "浙江师范大学行知学院",
  "province": "浙江省",
  "city": "金华市",
- "generatedAt": "2026-12-29T04:56:30.238Z",
- "total": 11,
+ "generatedAt": "2026-12-29T05:13:58.594Z",
+ "total": 27,
  "bySource": [
   {
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
    "count": 11
+  },
+  {
+   "sourceId": "engineering-tzgg",
+   "sourceName": "工学院·通知公告",
+   "count": 2
+  },
+  {
+   "sourceId": "law-tzgg",
+   "sourceName": "法学院、马克思主义学院·通知公告",
+   "count": 9
+  },
+  {
+   "sourceId": "jcb-tzgg",
+   "sourceName": "公共基础学院·通知公告",
+   "count": 5
   }
  ],
  "units": [
@@ -18,32 +33,6 @@
    "name": "教务",
    "sources": [
     "教务·通知公告"
-   ],
-   "count": 11
-  },
-  {
-   "id": "法学院、马克思主义学院",
-   "name": "法学院、马克思主义学院",
-   "sources": [],
-   "count": 0
-  },
-  {
-   "id": "工学院",
-   "name": "工学院",
-   "sources": [],
-   "count": 0
-  },
-  {
-   "id": "公共基础学院",
-   "name": "公共基础学院",
-   "sources": [],
-   "count": 0
-  },
-  {
-   "id": "理学院",
-   "name": "理学院",
-   "sources": [
-    "理学院·通知公告"
    ],
    "count": 11
   },
@@ -70,6 +59,12 @@
     "工学院·通知公告"
    ],
    "count": 2
+  },
+  {
+   "id": "理学院",
+   "name": "理学院",
+   "sources": [],
+   "count": 0
   },
   {
    "id": "商学院",
@@ -119,11 +114,51 @@
  "sourceChecks": {
   "jwc-tzgg": {
    "name": "教务·通知公告",
-   "checkedAt": "2026-12-28T11:23:42.120Z",
-   "lastSuccessAt": "2026-12-28T11:23:42.120Z",
+   "checkedAt": "2026-12-29T05:07:09.788Z",
+   "lastSuccessAt": "2026-12-29T05:07:09.788Z",
    "outcome": "ok",
    "status": 200,
    "items": 17
+  },
+  "engineering-tzgg": {
+   "name": "工学院·通知公告",
+   "checkedAt": "2026-12-29T05:07:07.092Z",
+   "lastSuccessAt": "2026-12-29T05:07:07.092Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 14
+  },
+  "law-tzgg": {
+   "name": "法学院、马克思主义学院·通知公告",
+   "checkedAt": "2026-12-29T05:07:07.092Z",
+   "lastSuccessAt": "2026-12-29T05:07:07.092Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 14
+  },
+  "science-tzgg": {
+   "name": "理学院·通知公告",
+   "checkedAt": "2026-12-29T05:07:07.092Z",
+   "lastSuccessAt": null,
+   "outcome": "network",
+   "status": null,
+   "items": 0
+  },
+  "jcb-tzgg": {
+   "name": "公共基础学院·通知公告",
+   "checkedAt": "2026-12-29T05:07:07.092Z",
+   "lastSuccessAt": "2026-12-29T05:07:07.092Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 7
+  },
+  "sem-tzgg": {
+   "name": "商学院·通知公告",
+   "checkedAt": "2026-12-29T05:07:07.092Z",
+   "lastSuccessAt": null,
+   "outcome": "network",
+   "status": null,
+   "items": 0
   }
  },
  "items": [
@@ -141,6 +176,21 @@
    "tier": "urgent",
    "firstSeenAt": "2026-12-28T11:23:42.124Z",
    "unit": "教务"
+  },
+  {
+   "id": "258ee91105a4fb6f",
+   "sourceId": "engineering-tzgg",
+   "sourceName": "工学院·通知公告",
+   "school": "4133013276",
+   "title": "《2026-2027学年浙江师范大学行知学院工学院第二届课堂笔记大赛获奖名单公示》",
+   "url": "https://gxy.zjxz.edu.cn/2026/1218/c1171a29936/page.htm",
+   "date": "2026-12-18",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-29T05:07:07.131Z",
+   "unit": "工学院"
   },
   {
    "id": "b65de8641dbe1664",
@@ -291,6 +341,237 @@
    "tier": "urgent",
    "firstSeenAt": "2026-12-28T11:23:42.124Z",
    "unit": "教务"
+  },
+  {
+   "id": "34ce9a72a1c6ac48",
+   "sourceId": "engineering-tzgg",
+   "sourceName": "工学院·通知公告",
+   "school": "4133013276",
+   "title": "2026-2027学年第二学期入党积极分子公示",
+   "url": "https://gxy.zjxz.edu.cn/2026/1028/c1171a28866/page.htm",
+   "date": "2026-10-28",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-29T05:07:07.131Z",
+   "unit": "工学院"
+  },
+  {
+   "id": "eb42b57c21e0f2b2",
+   "sourceId": "law-tzgg",
+   "sourceName": "法学院、马克思主义学院·通知公告",
+   "school": "4133013276",
+   "title": "浙江师范大学行知学院法学院、马克思主义学院2026级专业方向分流结果公示",
+   "url": "https://fxy.zjxz.edu.cn/2026/1014/c860a28716/page.htm",
+   "date": "2026-10-14",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-29T05:07:07.131Z",
+   "unit": "法学院、马克思主义学院"
+  },
+  {
+   "id": "0080376df2435051",
+   "sourceId": "law-tzgg",
+   "sourceName": "法学院、马克思主义学院·通知公告",
+   "school": "4133013276",
+   "title": "浙江师范大学学行知学院举行第十三届大学生法律职业能力竞赛法律辩论类比赛暨省赛选拔赛",
+   "url": "https://fxy.zjxz.edu.cn/2026/0924/c860a28502/page.htm",
+   "date": "2026-09-24",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-29T05:07:07.131Z",
+   "unit": "法学院、马克思主义学院"
+  },
+  {
+   "id": "5ca231a99d59620e",
+   "sourceId": "law-tzgg",
+   "sourceName": "法学院、马克思主义学院·通知公告",
+   "school": "4133013276",
+   "title": "2026-2027学年浙江师范大学行知学院法学院学生受资助对象认定公示",
+   "url": "https://fxy.zjxz.edu.cn/2026/0626/c860a28055/page.htm",
+   "date": "2026-06-26",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-29T05:07:07.131Z",
+   "unit": "法学院、马克思主义学院"
+  },
+  {
+   "id": "9b9a8dc842ab6b51",
+   "sourceId": "law-tzgg",
+   "sourceName": "法学院、马克思主义学院·通知公告",
+   "school": "4133013276",
+   "title": "【公示】法学院 2026 年暑期社会实践队名单",
+   "url": "https://fxy.zjxz.edu.cn/2026/0620/c860a28021/page.htm",
+   "date": "2026-06-20",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-29T05:07:07.131Z",
+   "unit": "法学院、马克思主义学院"
+  },
+  {
+   "id": "a0b544af63fcdeb5",
+   "sourceId": "law-tzgg",
+   "sourceName": "法学院、马克思主义学院·通知公告",
+   "school": "4133013276",
+   "title": "【公示】浙江师范大学行知学院法学院2025-2026学年国家助学金汇总名单公示，如有异议，公示期内向法学院学工办反馈。",
+   "url": "https://fxy.zjxz.edu.cn/2026/0526/c860a27840/page.htm",
+   "date": "2026-05-26",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-29T05:07:07.131Z",
+   "unit": "法学院、马克思主义学院"
+  },
+  {
+   "id": "8a9fa328ae8faf67",
+   "sourceId": "law-tzgg",
+   "sourceName": "法学院、马克思主义学院·通知公告",
+   "school": "4133013276",
+   "title": "浙江师范大学行知学院法学院2025-2026学年文明寝室和特色寝室评比结果公示",
+   "url": "https://fxy.zjxz.edu.cn/2026/0519/c860a27737/page.htm",
+   "date": "2026-05-19",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-29T05:07:07.131Z",
+   "unit": "法学院、马克思主义学院"
+  },
+  {
+   "id": "b1bd34e9b2e2cefb",
+   "sourceId": "jcb-tzgg",
+   "sourceName": "公共基础学院·通知公告",
+   "school": "4133013276",
+   "title": "20252学期《高等数学（二）》、《大学物理》等课程期中考试缓考安排的通知",
+   "url": "https://jcb.zjxz.edu.cn/2026/0518/c977a27720/page.htm",
+   "date": "2026-05-18",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "attachments": [
+    {
+     "name": "20252高等数学、大学物理期中考试缓考名单.xlsx",
+     "url": "https://jcb.zjxz.edu.cn/_upload/article/files/dd/11/d9423a1748dc91c5f8da516814e8/f5f5bd6d-975b-4ceb-856a-33dfb0c190f6.xlsx"
+    }
+   ],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-29T05:07:07.131Z",
+   "unit": "公共基础学院"
+  },
+  {
+   "id": "851ea5fe1dcdc69e",
+   "sourceId": "jcb-tzgg",
+   "sourceName": "公共基础学院·通知公告",
+   "school": "4133013276",
+   "title": "关于20252学期公共基础学院期中考试安排的通知",
+   "url": "https://jcb.zjxz.edu.cn/2026/0421/c977a27464/page.htm",
+   "date": "2026-04-21",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-29T05:07:07.131Z",
+   "unit": "公共基础学院"
+  },
+  {
+   "id": "d7173441d9f77b69",
+   "sourceId": "law-tzgg",
+   "sourceName": "法学院、马克思主义学院·通知公告",
+   "school": "4133013276",
+   "title": "浙江师范大学行知学院法学院 2025-2026 学年第二学期团员发展推荐人员公示",
+   "url": "https://fxy.zjxz.edu.cn/2026/0415/c860a27402/page.htm",
+   "date": "2026-04-15",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-29T05:07:07.131Z",
+   "unit": "法学院、马克思主义学院"
+  },
+  {
+   "id": "def480552516396e",
+   "sourceId": "law-tzgg",
+   "sourceName": "法学院、马克思主义学院·通知公告",
+   "school": "4133013276",
+   "title": "法学院拟推荐第十七届“行知学院十佳大学生”候选人公示",
+   "url": "https://fxy.zjxz.edu.cn/2026/0415/c860a27401/page.htm",
+   "date": "2026-04-15",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-29T05:07:07.131Z",
+   "unit": "法学院、马克思主义学院"
+  },
+  {
+   "id": "b8b3f3327c5573ec",
+   "sourceId": "jcb-tzgg",
+   "sourceName": "公共基础学院·通知公告",
+   "school": "4133013276",
+   "title": "关于20251学期《高等数学（一）》课程期中考试安排的通知",
+   "url": "https://jcb.zjxz.edu.cn/2025/1114/c977a26176/page.htm",
+   "date": "2025-11-14",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-29T05:07:07.131Z",
+   "unit": "公共基础学院"
+  },
+  {
+   "id": "ae653bbe5fbd2427",
+   "sourceId": "jcb-tzgg",
+   "sourceName": "公共基础学院·通知公告",
+   "school": "4133013276",
+   "title": "关于20242学期《高等数学》、《大学物理》课程期中考试安排的通知",
+   "url": "https://jcb.zjxz.edu.cn/2025/0328/c977a23001/page.htm",
+   "date": "2025-03-28",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-29T05:07:07.131Z",
+   "unit": "公共基础学院"
+  },
+  {
+   "id": "a7ad20ea5cebef19",
+   "sourceId": "jcb-tzgg",
+   "sourceName": "公共基础学院·通知公告",
+   "school": "4133013276",
+   "title": "关于20241学期《高等数学》课程期中考试安排的通知",
+   "url": "https://jcb.zjxz.edu.cn/2024/1125/c977a22283/page.htm",
+   "date": "2024-11-25",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-29T05:07:07.131Z",
+   "unit": "公共基础学院"
+  },
+  {
+   "id": "0ce4ed4f8e31775d",
+   "sourceId": "law-tzgg",
+   "sourceName": "法学院、马克思主义学院·通知公告",
+   "school": "4133013276",
+   "title": "关于做好法学专业2024届毕业生本科毕业论文答辩工作的通知",
+   "url": "https://fxy.zjxz.edu.cn/2024/0423/c860a20990/page.htm",
+   "date": "2024-04-23",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-29T05:07:07.131Z",
+   "unit": "法学院、马克思主义学院"
   }
  ]
 }

@@ -3,7 +3,7 @@
  "name": "福建理工大学",
  "province": "福建省",
  "city": "福州市",
- "generatedAt": "2026-12-29T04:56:30.238Z",
+ "generatedAt": "2026-12-29T05:13:58.594Z",
  "total": 5,
  "bySource": [
   {
@@ -24,10 +24,14 @@
   {
    "id": "电子电气与物理学院",
    "name": "电子电气与物理学院",
-   "sources": [
-    "电子电气与物理学院·通知公告"
-   ],
-   "count": 14
+   "sources": [],
+   "count": 0
+  },
+  {
+   "id": "法学院",
+   "name": "法学院",
+   "sources": [],
+   "count": 0
   },
   {
    "id": "管理学院",
@@ -44,42 +48,14 @@
   {
    "id": "经济学院",
    "name": "经济学院",
-   "sources": [
-    "经济学院·通知公告"
-   ],
-   "count": 10
-  },
-  {
-   "id": "法学院",
-   "name": "法学院",
-   "sources": [
-    "法学院·通知公告"
-   ],
-   "count": 8
-  },
-  {
-   "id": "机械与汽车工程学院",
-   "name": "机械与汽车工程学院",
-   "sources": [
-    "机械与汽车工程学院·通知公告"
-   ],
-   "count": 7
+   "sources": [],
+   "count": 0
   },
   {
    "id": "马克思主义学院",
    "name": "马克思主义学院",
-   "sources": [
-    "马克思主义学院·通知公告"
-   ],
-   "count": 6
-  },
-  {
-   "id": "教务",
-   "name": "教务",
-   "sources": [
-    "教务·通知公告"
-   ],
-   "count": 4
+   "sources": [],
+   "count": 0
   }
  ],
  "sourceCatalog": [
@@ -129,11 +105,59 @@
  "sourceChecks": {
   "jwc-tzgg": {
    "name": "教务·通知公告",
-   "checkedAt": "2026-12-28T11:23:48.995Z",
+   "checkedAt": "2026-12-29T05:11:37.591Z",
    "lastSuccessAt": "2026-12-28T11:23:48.995Z",
-   "outcome": "ok",
-   "status": 200,
-   "items": 21
+   "outcome": "network",
+   "status": null,
+   "items": 0
+  },
+  "sem-tzgg": {
+   "name": "管理学院·通知公告",
+   "checkedAt": "2026-12-29T05:11:35.729Z",
+   "lastSuccessAt": null,
+   "outcome": "network",
+   "status": null,
+   "items": 0
+  },
+  "ee-tzgg": {
+   "name": "电子电气与物理学院·通知公告",
+   "checkedAt": "2026-12-29T05:11:35.729Z",
+   "lastSuccessAt": null,
+   "outcome": "network",
+   "status": null,
+   "items": 0
+  },
+  "marxism-tzgg": {
+   "name": "马克思主义学院·通知公告",
+   "checkedAt": "2026-12-29T05:11:35.729Z",
+   "lastSuccessAt": null,
+   "outcome": "network",
+   "status": null,
+   "items": 0
+  },
+  "law-tzgg": {
+   "name": "法学院·通知公告",
+   "checkedAt": "2026-12-29T05:11:35.729Z",
+   "lastSuccessAt": null,
+   "outcome": "network",
+   "status": null,
+   "items": 0
+  },
+  "econ-tzgg": {
+   "name": "经济学院·通知公告",
+   "checkedAt": "2026-12-29T05:11:35.729Z",
+   "lastSuccessAt": null,
+   "outcome": "network",
+   "status": null,
+   "items": 0
+  },
+  "me-tzgg": {
+   "name": "机械与汽车工程学院·通知公告",
+   "checkedAt": "2026-12-29T05:11:35.729Z",
+   "lastSuccessAt": null,
+   "outcome": "network",
+   "status": null,
+   "items": 0
   }
  },
  "items": [

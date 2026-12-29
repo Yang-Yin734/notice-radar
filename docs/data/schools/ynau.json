@@ -3,18 +3,13 @@
  "name": "云南农业大学",
  "province": "云南省",
  "city": "昆明市",
- "generatedAt": "2026-12-29T04:56:30.238Z",
+ "generatedAt": "2026-12-29T05:13:58.594Z",
  "total": 11,
  "bySource": [
   {
    "sourceId": "jwc-tzgg",
-   "sourceName": "教务处·通知公告",
-   "count": 12
-  },
-  {
-   "sourceId": "marxism-tzgg",
-   "sourceName": "马克思主义学院·通知公告",
-   "count": 6
+   "sourceName": "教务·通知公告",
+   "count": 11
   }
  ],
  "units": [
@@ -27,24 +22,20 @@
    "count": 11
   },
   {
-   "id": "马克思主义学院",
-   "name": "马克思主义学院",
-   "sources": [
-    "马克思主义学院·通知公告"
-   ],
-   "count": 6
+   "id": "机电工程学院",
+   "name": "机电工程学院",
+   "sources": [],
+   "count": 0
   },
   {
    "id": "教务处",
    "name": "教务处",
-   "sources": [
-    "教务处·通知公告"
-   ],
-   "count": 1
+   "sources": [],
+   "count": 0
   },
   {
-   "id": "机电工程学院",
-   "name": "机电工程学院",
+   "id": "马克思主义学院",
+   "name": "马克思主义学院",
    "sources": [],
    "count": 0
   },
@@ -89,48 +80,9 @@
    "outcome": "ok",
    "status": 200,
    "items": 15
-  },
-  "marxism-tzgg": {
-   "name": "马克思主义学院·通知公告",
-   "checkedAt": "2026-12-28T09:51:10.746Z",
-   "lastSuccessAt": "2026-12-28T09:51:10.746Z",
-   "outcome": "ok",
-   "status": 200,
-   "items": 8
-  },
-  "foreign-tzgg": {
-   "name": "外国语学院·通知公告",
-   "checkedAt": "2026-12-28T09:51:10.746Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
-  },
-  "me-tzgg": {
-   "name": "机电工程学院·通知公告",
-   "checkedAt": "2026-12-28T09:51:10.746Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
   }
  },
  "items": [
-  {
-   "id": "8ee6fc1188218d31",
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务处·通知公告",
-   "school": "ynau",
-   "title": "关于做好2026-2027学年第二学期2025级本科生转专业工作的通知",
-   "url": "https://jwc.ynau.edu.cn/info/1021/4640.htm",
-   "date": "2026-12-15",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-26T13:51:00.275Z",
-   "unit": "教务处"
-  },
   {
    "id": "628c81f71783e5eb",
    "sourceId": "jwc-tzgg",
@@ -296,96 +248,6 @@
    "tier": "digest",
    "firstSeenAt": "2026-12-07T05:16:16.499Z",
    "unit": "教务"
-  },
-  {
-   "id": "f083a9a3b0fa7f0e",
-   "sourceId": "marxism-tzgg",
-   "sourceName": "马克思主义学院·通知公告",
-   "school": "ynau",
-   "title": "马克思主义学院2027年招收优秀应届本科毕业生免试攻读研究生实施细则",
-   "url": "https://marx.ynau.edu.cn/info/1033/5299.htm",
-   "date": "2026-09-21",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "digest",
-   "firstSeenAt": "2026-12-27T09:32:22.447Z",
-   "unit": "马克思主义学院"
-  },
-  {
-   "id": "8a44de4714670d99",
-   "sourceId": "marxism-tzgg",
-   "sourceName": "马克思主义学院·通知公告",
-   "school": "ynau",
-   "title": "马克思主义学院2026年春季学期硕士学位授予审核公示",
-   "url": "https://marx.ynau.edu.cn/info/1033/5049.htm",
-   "date": "2026-05-27",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-27T09:32:22.447Z",
-   "unit": "马克思主义学院"
-  },
-  {
-   "id": "8d542f0ed2bda178",
-   "sourceId": "marxism-tzgg",
-   "sourceName": "马克思主义学院·通知公告",
-   "school": "ynau",
-   "title": "马克思主义学院2026年春季学期硕士学位授予审核公示",
-   "url": "https://marx.ynau.edu.cn/info/1033/4989.htm",
-   "date": "2026-05-15",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-27T09:32:22.447Z",
-   "unit": "马克思主义学院"
-  },
-  {
-   "id": "1de9320794c89eb6",
-   "sourceId": "marxism-tzgg",
-   "sourceName": "马克思主义学院·通知公告",
-   "school": "ynau",
-   "title": "科学技术史学位点2023年硕士研究生复试录取工作细则（调剂考生）",
-   "url": "https://marx.ynau.edu.cn/info/1033/2328.htm",
-   "date": "2023-04-10",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-27T09:32:22.447Z",
-   "unit": "马克思主义学院"
-  },
-  {
-   "id": "686af30f69f993a1",
-   "sourceId": "marxism-tzgg",
-   "sourceName": "马克思主义学院·通知公告",
-   "school": "ynau",
-   "title": "马克思主义基本原理学位点2023年硕士研究生第一志愿初复试总成绩排名情况公告",
-   "url": "https://marx.ynau.edu.cn/info/1033/2327.htm",
-   "date": "2023-04-06",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-27T09:32:22.447Z",
-   "unit": "马克思主义学院"
-  },
-  {
-   "id": "2b9cc357544c1dab",
-   "sourceId": "marxism-tzgg",
-   "sourceName": "马克思主义学院·通知公告",
-   "school": "ynau",
-   "title": "马克思主义基本原理学位点参加2023年硕士研究生第一志愿复试名单公告",
-   "url": "https://marx.ynau.edu.cn/info/1033/2323.htm",
-   "date": "2023-04-02",
-   "tag": null,
-   "category": null,
-   "alsoIn": [],
-   "tier": "urgent",
-   "firstSeenAt": "2026-12-27T09:32:22.447Z",
-   "unit": "马克思主义学院"
   }
  ]
 }

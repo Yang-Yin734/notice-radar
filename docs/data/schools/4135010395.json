@@ -3,16 +3,29 @@
  "name": "闽江学院",
  "province": "福建省",
  "city": "福州市",
- "generatedAt": "2026-12-29T04:56:30.238Z",
- "total": 4,
+ "generatedAt": "2026-12-29T05:13:58.594Z",
+ "total": 11,
  "bySource": [
   {
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
    "count": 4
+  },
+  {
+   "sourceId": "sem-tzgg",
+   "sourceName": "新华都商学院·通知公告",
+   "count": 7
   }
  ],
  "units": [
+  {
+   "id": "新华都商学院",
+   "name": "新华都商学院",
+   "sources": [
+    "新华都商学院·通知公告"
+   ],
+   "count": 7
+  },
   {
    "id": "教务",
    "name": "教务",
@@ -36,46 +49,12 @@
   {
    "id": "物理与电子信息工程学院",
    "name": "物理与电子信息工程学院",
-   "sources": [
-    "物理与电子信息工程学院·通知公告"
-   ],
-   "count": 13
+   "sources": [],
+   "count": 0
   },
   {
    "id": "新闻传播学院",
    "name": "新闻传播学院",
-   "sources": [
-    "新闻传播学院·通知公告"
-   ],
-   "count": 9
-  },
-  {
-   "id": "新华都商学院",
-   "name": "新华都商学院",
-   "sources": [
-    "新华都商学院·通知公告"
-   ],
-   "count": 7
-  },
-  {
-   "id": "法学院",
-   "name": "法学院",
-   "sources": [
-    "法学院·通知公告"
-   ],
-   "count": 4
-  },
-  {
-   "id": "计算机与大数据学院",
-   "name": "计算机与大数据学院",
-   "sources": [
-    "计算机与大数据学院·通知公告"
-   ],
-   "count": 3
-  },
-  {
-   "id": "教务",
-   "name": "教务",
    "sources": [],
    "count": 0
   }
@@ -121,11 +100,51 @@
  "sourceChecks": {
   "jwc-tzgg": {
    "name": "教务·通知公告",
-   "checkedAt": "2026-12-28T11:23:49.348Z",
+   "checkedAt": "2026-12-29T05:12:16.834Z",
    "lastSuccessAt": "2026-12-28T11:23:49.348Z",
+   "outcome": "network",
+   "status": null,
+   "items": 0
+  },
+  "physics-tzgg": {
+   "name": "物理与电子信息工程学院·通知公告",
+   "checkedAt": "2026-12-29T05:12:15.346Z",
+   "lastSuccessAt": null,
+   "outcome": "network",
+   "status": null,
+   "items": 0
+  },
+  "journalism-tzgg": {
+   "name": "新闻传播学院·通知公告",
+   "checkedAt": "2026-12-29T05:12:15.346Z",
+   "lastSuccessAt": null,
+   "outcome": "network",
+   "status": null,
+   "items": 0
+  },
+  "sem-tzgg": {
+   "name": "新华都商学院·通知公告",
+   "checkedAt": "2026-12-29T05:12:15.346Z",
+   "lastSuccessAt": "2026-12-29T05:12:15.346Z",
    "outcome": "ok",
    "status": 200,
-   "items": 6
+   "items": 14
+  },
+  "law-tzgg": {
+   "name": "法学院·通知公告",
+   "checkedAt": "2026-12-29T05:12:15.346Z",
+   "lastSuccessAt": null,
+   "outcome": "network",
+   "status": null,
+   "items": 0
+  },
+  "cs-tzgg": {
+   "name": "计算机与大数据学院·通知公告",
+   "checkedAt": "2026-12-29T05:12:15.346Z",
+   "lastSuccessAt": null,
+   "outcome": "network",
+   "status": null,
+   "items": 0
   }
  },
  "items": [
@@ -160,6 +179,51 @@
    "unit": "教务"
   },
   {
+   "id": "0d15708c3184b8f7",
+   "sourceId": "sem-tzgg",
+   "sourceName": "新华都商学院·通知公告",
+   "school": "4135010395",
+   "title": "闽江大学新华都商学院2026年工商管理硕士研究生招生考试补充拟录取公示（一志愿）",
+   "url": "https://nbs.mju.edu.cn/2026/0402/c6380a216633/page.htm",
+   "date": "2026-04-02",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-29T05:12:15.381Z",
+   "unit": "新华都商学院"
+  },
+  {
+   "id": "fdbf9eecd24d086c",
+   "sourceId": "sem-tzgg",
+   "sourceName": "新华都商学院·通知公告",
+   "school": "4135010395",
+   "title": "闽江大学新华都商学院2026年硕士研究生招生复试结果公示 （一志愿）",
+   "url": "https://nbs.mju.edu.cn/2026/0329/c6380a216366/page.htm",
+   "date": "2026-03-29",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-29T05:12:15.381Z",
+   "unit": "新华都商学院"
+  },
+  {
+   "id": "6d9c366117b999b8",
+   "sourceId": "sem-tzgg",
+   "sourceName": "新华都商学院·通知公告",
+   "school": "4135010395",
+   "title": "闽江大学2026年工商管理硕士研究生招生考试同等学力加试成绩公示（一志愿）",
+   "url": "https://nbs.mju.edu.cn/2026/0327/c6380a216278/page.htm",
+   "date": "2026-03-27",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-29T05:12:15.381Z",
+   "unit": "新华都商学院"
+  },
+  {
    "id": "4f0ed2b9e73da824",
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
@@ -188,6 +252,66 @@
    "tier": "urgent",
    "firstSeenAt": "2026-12-28T11:23:49.350Z",
    "unit": "教务"
+  },
+  {
+   "id": "716b743060a16c63",
+   "sourceId": "sem-tzgg",
+   "sourceName": "新华都商学院·通知公告",
+   "school": "4135010395",
+   "title": "闽江学院新华都商学院2025年工商管理硕士研究生招生考试补充拟录取公示（一志愿）",
+   "url": "https://nbs.mju.edu.cn/2025/0506/c6380a201920/page.htm",
+   "date": "2025-05-06",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-29T05:12:15.381Z",
+   "unit": "新华都商学院"
+  },
+  {
+   "id": "11a316424a401914",
+   "sourceId": "sem-tzgg",
+   "sourceName": "新华都商学院·通知公告",
+   "school": "4135010395",
+   "title": "闽江学院新华都商学院2025年工商管理硕士研究生招生复试结果公示（第二次调剂）",
+   "url": "https://nbs.mju.edu.cn/2025/0412/c6380a200113/page.htm",
+   "date": "2025-04-12",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-29T05:12:15.381Z",
+   "unit": "新华都商学院"
+  },
+  {
+   "id": "319d58c1583f2590",
+   "sourceId": "sem-tzgg",
+   "sourceName": "新华都商学院·通知公告",
+   "school": "4135010395",
+   "title": "闽江学院2025年工商管理硕士研究生招生考试同等学力加试成绩公示（第一次调剂）",
+   "url": "https://nbs.mju.edu.cn/2025/0411/c6380a200093/page.htm",
+   "date": "2025-04-11",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-29T05:12:15.381Z",
+   "unit": "新华都商学院"
+  },
+  {
+   "id": "e48f0130ecc0b20b",
+   "sourceId": "sem-tzgg",
+   "sourceName": "新华都商学院·通知公告",
+   "school": "4135010395",
+   "title": "闽江学院新华都商学院2025年工商管理硕士研究生招生复试名单公示（第二次调剂）",
+   "url": "https://nbs.mju.edu.cn/2025/0411/c6380a200050/page.htm",
+   "date": "2025-04-11",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-29T05:12:15.381Z",
+   "unit": "新华都商学院"
   }
  ]
 }
