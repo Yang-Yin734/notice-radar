@@ -3,13 +3,13 @@
  "name": "浙江师范大学",
  "province": "浙江省",
  "city": "金华市",
- "generatedAt": "2026-12-28T20:55:56.722Z",
- "total": 37,
+ "generatedAt": "2026-12-29T03:47:54.390Z",
+ "total": 51,
  "bySource": [
   {
    "sourceId": "env-tzgg",
    "sourceName": "地理与环境科学学院·通知公告",
-   "count": 11
+   "count": 12
   },
   {
    "sourceId": "education-tzgg",
@@ -30,16 +30,29 @@
    "sourceId": "math-tzgg",
    "sourceName": "数学科学学院·通知公告",
    "count": 3
+  },
+  {
+   "sourceId": "literature-tzgg",
+   "sourceName": "人文学院·通知公告",
+   "count": 13
   }
  ],
  "units": [
+  {
+   "id": "人文学院",
+   "name": "人文学院",
+   "sources": [
+    "人文学院·通知公告"
+   ],
+   "count": 13
+  },
   {
    "id": "地理与环境科学学院",
    "name": "地理与环境科学学院",
    "sources": [
     "地理与环境科学学院·通知公告"
    ],
-   "count": 11
+   "count": 12
   },
   {
    "id": "教育学院",
@@ -76,12 +89,6 @@
   {
    "id": "化学与材料科学学院",
    "name": "化学与材料科学学院",
-   "sources": [],
-   "count": 0
-  },
-  {
-   "id": "人文学院",
-   "name": "人文学院",
    "sources": [],
    "count": 0
   }
@@ -133,62 +140,77 @@
  "sourceChecks": {
   "jwc-tzgg": {
    "name": "教务·通知公告",
-   "checkedAt": "2026-12-26T18:54:27.053Z",
-   "lastSuccessAt": "2026-12-26T18:54:27.053Z",
+   "checkedAt": "2026-12-29T03:41:16.471Z",
+   "lastSuccessAt": "2026-12-29T03:41:16.471Z",
    "outcome": "ok",
    "status": 200,
    "items": 17
   },
   "physics-tzgg": {
    "name": "物理与电子信息工程学院·通知公告",
-   "checkedAt": "2026-12-26T18:54:23.865Z",
+   "checkedAt": "2026-12-29T03:41:14.480Z",
    "lastSuccessAt": "2026-12-26T18:54:23.865Z",
-   "outcome": "ok",
-   "status": 200,
-   "items": 18
-  },
-  "literature-tzgg": {
-   "name": "人文学院·通知公告",
-   "checkedAt": "2026-12-26T18:54:23.865Z",
-   "lastSuccessAt": null,
    "outcome": "network",
    "status": null,
    "items": 0
   },
-  "education-tzgg": {
-   "name": "教育学院·通知公告",
-   "checkedAt": "2026-12-26T18:54:23.865Z",
-   "lastSuccessAt": "2026-12-26T18:54:23.865Z",
+  "literature-tzgg": {
+   "name": "人文学院·通知公告",
+   "checkedAt": "2026-12-29T03:41:14.480Z",
+   "lastSuccessAt": "2026-12-29T03:41:14.480Z",
    "outcome": "ok",
    "status": 200,
-   "items": 14
+   "items": 27
+  },
+  "education-tzgg": {
+   "name": "教育学院·通知公告",
+   "checkedAt": "2026-12-29T03:41:14.480Z",
+   "lastSuccessAt": "2026-12-26T18:54:23.865Z",
+   "outcome": "network",
+   "status": null,
+   "items": 0
   },
   "chem-tzgg": {
    "name": "化学与材料科学学院·通知公告",
-   "checkedAt": "2026-12-26T18:54:23.865Z",
-   "lastSuccessAt": "2026-12-26T18:54:23.865Z",
+   "checkedAt": "2026-12-29T03:41:14.480Z",
+   "lastSuccessAt": "2026-12-29T03:41:14.480Z",
    "outcome": "ok",
    "status": 200,
    "items": 18
   },
   "math-tzgg": {
    "name": "数学科学学院·通知公告",
-   "checkedAt": "2026-12-26T18:54:23.865Z",
-   "lastSuccessAt": "2026-12-26T18:54:23.865Z",
+   "checkedAt": "2026-12-29T03:41:14.480Z",
+   "lastSuccessAt": "2026-12-29T03:41:14.480Z",
    "outcome": "ok",
    "status": 200,
    "items": 16
   },
   "env-tzgg": {
    "name": "地理与环境科学学院·通知公告",
-   "checkedAt": "2026-12-26T18:54:23.865Z",
-   "lastSuccessAt": "2026-12-26T18:54:23.865Z",
+   "checkedAt": "2026-12-29T03:41:14.480Z",
+   "lastSuccessAt": "2026-12-29T03:41:14.480Z",
    "outcome": "ok",
    "status": 200,
    "items": 27
   }
  },
  "items": [
+  {
+   "id": "77f8c6b22556cb76",
+   "sourceId": "env-tzgg",
+   "sourceName": "地理与环境科学学院·通知公告",
+   "school": "4133010345",
+   "title": "2026-2027学年第一学期本科生期末考试注意事项",
+   "url": "https://dlhj.zjnu.edu.cn/2026/1228/c17780a596984/page.htm",
+   "date": "2026-12-28",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-29T03:41:14.518Z",
+   "unit": "地理与环境科学学院"
+  },
   {
    "id": "ab84d21e19d6f491",
    "sourceId": "env-tzgg",
@@ -750,6 +772,201 @@
    "tier": "digest",
    "firstSeenAt": "2026-12-26T18:54:23.879Z",
    "unit": "物理与电子信息工程学院"
+  },
+  {
+   "id": "5c3da874d58f48e3",
+   "sourceId": "literature-tzgg",
+   "sourceName": "人文学院·通知公告",
+   "school": "4133010345",
+   "title": "人文学院2017-2018学年第一学期入党积极分子名单公示",
+   "url": "https://rw.zjnu.edu.cn/2017/1202/c2052a223908/page.htm",
+   "date": "2017-12-02",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-29T03:41:14.518Z",
+   "unit": "人文学院"
+  },
+  {
+   "id": "bc98cb97e4446c93",
+   "sourceId": "literature-tzgg",
+   "sourceName": "人文学院·通知公告",
+   "school": "4133010345",
+   "title": "人文学院2016年度党员考评优秀名单公示",
+   "url": "https://rw.zjnu.edu.cn/2017/0510/c2052a172701/page.htm",
+   "date": "2017-05-10",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-29T03:41:14.518Z",
+   "unit": "人文学院"
+  },
+  {
+   "id": "bbc63ce785880d3e",
+   "sourceId": "literature-tzgg",
+   "sourceName": "人文学院·通知公告",
+   "school": "4133010345",
+   "title": "2016-2017第二学期发展对象公示",
+   "url": "https://rw.zjnu.edu.cn/2017/0426/c2052a161588/page.htm",
+   "date": "2017-04-26",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-29T03:41:14.518Z",
+   "unit": "人文学院"
+  },
+  {
+   "id": "4e3832fea9748096",
+   "sourceId": "literature-tzgg",
+   "sourceName": "人文学院·通知公告",
+   "school": "4133010345",
+   "title": "人文学院2016—2017学年第二学期入党积极分子名单公示",
+   "url": "https://rw.zjnu.edu.cn/2017/0418/c2052a154931/page.htm",
+   "date": "2017-04-18",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-29T03:41:14.518Z",
+   "unit": "人文学院"
+  },
+  {
+   "id": "64fe9766cfe12ea1",
+   "sourceId": "literature-tzgg",
+   "sourceName": "人文学院·通知公告",
+   "school": "4133010345",
+   "title": "浙江师范大学第十九期人文分党校录取名单公示",
+   "url": "https://rw.zjnu.edu.cn/2016/1010/c2052a70918/page.htm",
+   "date": "2016-10-10",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-29T03:41:14.518Z",
+   "unit": "人文学院"
+  },
+  {
+   "id": "a7720acf630872c1",
+   "sourceId": "literature-tzgg",
+   "sourceName": "人文学院·通知公告",
+   "school": "4133010345",
+   "title": "2015-2016第二学期拟发展学生党员公示",
+   "url": "https://rw.zjnu.edu.cn/2016/0429/c2052a47732/page.htm",
+   "date": "2016-04-29",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-29T03:41:14.518Z",
+   "unit": "人文学院"
+  },
+  {
+   "id": "b8e96995547a095c",
+   "sourceId": "literature-tzgg",
+   "sourceName": "人文学院·通知公告",
+   "school": "4133010345",
+   "title": "人文学院2015—2016学年第二学期入党积极分子名单公示",
+   "url": "https://rw.zjnu.edu.cn/2016/0425/c2052a47731/page.htm",
+   "date": "2016-04-25",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-29T03:41:14.518Z",
+   "unit": "人文学院"
+  },
+  {
+   "id": "3c5382909b95ff6b",
+   "sourceId": "literature-tzgg",
+   "sourceName": "人文学院·通知公告",
+   "school": "4133010345",
+   "title": "人文学院2015-2016学年第二学期推荐优秀团员成为入党积极分子名单公示",
+   "url": "https://rw.zjnu.edu.cn/2016/0421/c2052a47730/page.htm",
+   "date": "2016-04-21",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-29T03:41:14.518Z",
+   "unit": "人文学院"
+  },
+  {
+   "id": "271922525892e40f",
+   "sourceId": "literature-tzgg",
+   "sourceName": "人文学院·通知公告",
+   "school": "4133010345",
+   "title": "人文学院2015年度党员考评优秀名单公示",
+   "url": "https://rw.zjnu.edu.cn/2016/0321/c2052a47728/page.htm",
+   "date": "2016-03-21",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-29T03:41:14.518Z",
+   "unit": "人文学院"
+  },
+  {
+   "id": "12b0e07d22c7bc26",
+   "sourceId": "literature-tzgg",
+   "sourceName": "人文学院·通知公告",
+   "school": "4133010345",
+   "title": "2015-2016第一学期拟发展学生党员公示",
+   "url": "https://rw.zjnu.edu.cn/2015/1118/c2052a47727/page.htm",
+   "date": "2015-11-18",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-29T03:41:14.518Z",
+   "unit": "人文学院"
+  },
+  {
+   "id": "a08e29d4d2c263ec",
+   "sourceId": "literature-tzgg",
+   "sourceName": "人文学院·通知公告",
+   "school": "4133010345",
+   "title": "人文学院2015—2016学年第一学期入党积极分子名单公示",
+   "url": "https://rw.zjnu.edu.cn/2015/1116/c2052a47726/page.htm",
+   "date": "2015-11-16",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-29T03:41:14.518Z",
+   "unit": "人文学院"
+  },
+  {
+   "id": "3caeb4f415986690",
+   "sourceId": "literature-tzgg",
+   "sourceName": "人文学院·通知公告",
+   "school": "4133010345",
+   "title": "人文学院2015-2016学年第一学期推荐优秀团员成为入党积极分子名单公示",
+   "url": "https://rw.zjnu.edu.cn/2015/1112/c2052a47725/page.htm",
+   "date": "2015-11-12",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-29T03:41:14.518Z",
+   "unit": "人文学院"
+  },
+  {
+   "id": "2760cb7810bf4826",
+   "sourceId": "literature-tzgg",
+   "sourceName": "人文学院·通知公告",
+   "school": "4133010345",
+   "title": "浙江师范大学第十八期人文分党校录取名单公示",
+   "url": "https://rw.zjnu.edu.cn/2015/0930/c2052a47724/page.htm",
+   "date": "2015-09-30",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-29T03:41:14.518Z",
+   "unit": "人文学院"
   }
  ]
 }

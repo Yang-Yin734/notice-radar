@@ -3,15 +3,23 @@
  "name": "嘉兴南湖学院",
  "province": "浙江省",
  "city": "嘉兴市",
- "generatedAt": "2026-12-28T20:55:56.722Z",
- "total": 0,
- "bySource": [],
+ "generatedAt": "2026-12-29T03:47:54.390Z",
+ "total": 1,
+ "bySource": [
+  {
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "count": 1
+  }
+ ],
  "units": [
   {
    "id": "教务",
    "name": "教务",
-   "sources": [],
-   "count": 0
+   "sources": [
+    "教务·通知公告"
+   ],
+   "count": 1
   }
  ],
  "sourceCatalog": [
@@ -25,12 +33,28 @@
  "sourceChecks": {
   "jwc-tzgg": {
    "name": "教务·通知公告",
-   "checkedAt": "2026-12-28T20:44:04.451Z",
-   "lastSuccessAt": null,
-   "outcome": "error",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-29T03:43:28.748Z",
+   "lastSuccessAt": "2026-12-29T03:43:28.748Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 5
   }
  },
- "items": []
+ "items": [
+  {
+   "id": "0639257ed51937dd",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4133013291",
+   "title": "嘉兴南湖学院关于公布2025-2026学年第二学期学籍处理结果的通知",
+   "url": "https://jwc.jxnhu.edu.cn/content.jsp?urltype=news.NewsContentUrl&wbtreeid=1054&wbnewsid=15640",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-29T03:43:28.777Z",
+   "unit": "教务"
+  }
+ ]
 }

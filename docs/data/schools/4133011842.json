@@ -3,9 +3,14 @@
  "name": "浙江树人学院",
  "province": "浙江省",
  "city": "杭州市",
- "generatedAt": "2026-12-28T20:55:56.722Z",
- "total": 18,
+ "generatedAt": "2026-12-29T03:47:54.390Z",
+ "total": 19,
  "bySource": [
+  {
+   "sourceId": "cj-tzgg",
+   "sourceName": "城建学院·通知公告",
+   "count": 5
+  },
   {
    "sourceId": "info-tzgg",
    "sourceName": "信息科技学院·通知公告",
@@ -15,11 +20,6 @@
    "sourceId": "foreign-tzgg",
    "sourceName": "人文与外国语学院·通知公告",
    "count": 5
-  },
-  {
-   "sourceId": "cj-tzgg",
-   "sourceName": "城建学院·通知公告",
-   "count": 4
   },
   {
    "sourceId": "cyxy-tzgg",
@@ -42,20 +42,20 @@
    "count": 6
   },
   {
+   "id": "城建学院",
+   "name": "城建学院",
+   "sources": [
+    "城建学院·通知公告"
+   ],
+   "count": 5
+  },
+  {
    "id": "人文与外国语学院",
    "name": "人文与外国语学院",
    "sources": [
     "人文与外国语学院·通知公告"
    ],
    "count": 5
-  },
-  {
-   "id": "城建学院",
-   "name": "城建学院",
-   "sources": [
-    "城建学院·通知公告"
-   ],
-   "count": 4
   },
   {
    "id": "创新创业学院",
@@ -109,46 +109,61 @@
  "sourceChecks": {
   "cj-tzgg": {
    "name": "城建学院·通知公告",
-   "checkedAt": "2026-12-26T18:55:14.715Z",
-   "lastSuccessAt": "2026-12-26T18:55:14.715Z",
+   "checkedAt": "2026-12-29T03:42:22.788Z",
+   "lastSuccessAt": "2026-12-29T03:42:22.788Z",
    "outcome": "ok",
    "status": 200,
    "items": 15
   },
   "info-tzgg": {
    "name": "信息科技学院·通知公告",
-   "checkedAt": "2026-12-26T18:55:14.715Z",
-   "lastSuccessAt": "2026-12-26T18:55:14.715Z",
+   "checkedAt": "2026-12-29T03:42:22.788Z",
+   "lastSuccessAt": "2026-12-29T03:42:22.788Z",
    "outcome": "ok",
    "status": 200,
    "items": 10
   },
   "cyxy-tzgg": {
    "name": "创新创业学院·通知公告",
-   "checkedAt": "2026-12-26T18:55:14.715Z",
-   "lastSuccessAt": "2026-12-26T18:55:14.715Z",
+   "checkedAt": "2026-12-29T03:42:22.788Z",
+   "lastSuccessAt": "2026-12-29T03:42:22.788Z",
    "outcome": "ok",
    "status": 200,
    "items": 16
   },
   "foreign-tzgg": {
    "name": "人文与外国语学院·通知公告",
-   "checkedAt": "2026-12-26T18:55:14.715Z",
-   "lastSuccessAt": "2026-12-26T18:55:14.715Z",
+   "checkedAt": "2026-12-29T03:42:22.788Z",
+   "lastSuccessAt": "2026-12-29T03:42:22.788Z",
    "outcome": "ok",
    "status": 200,
    "items": 6
   },
   "jwc-tzgg": {
    "name": "教务·通知公告",
-   "checkedAt": "2026-12-26T18:55:20.080Z",
-   "lastSuccessAt": "2026-12-26T18:55:20.080Z",
+   "checkedAt": "2026-12-29T03:42:25.023Z",
+   "lastSuccessAt": "2026-12-29T03:42:25.023Z",
    "outcome": "ok",
    "status": 200,
    "items": 9
   }
  },
  "items": [
+  {
+   "id": "712efb5996e29ba9",
+   "sourceId": "cj-tzgg",
+   "sourceName": "城建学院·通知公告",
+   "school": "4133011842",
+   "title": "科技成果转让的公示",
+   "url": "https://cj.zjsru.edu.cn/info/1048/8577.htm",
+   "date": "2026-12-28",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-29T03:42:22.820Z",
+   "unit": "城建学院"
+  },
   {
    "id": "2335ab83144766f6",
    "sourceId": "info-tzgg",

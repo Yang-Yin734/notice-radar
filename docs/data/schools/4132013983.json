@@ -3,18 +3,18 @@
  "name": "苏州城市学院",
  "province": "江苏省",
  "city": "苏州市",
- "generatedAt": "2026-12-28T20:55:56.722Z",
- "total": 14,
+ "generatedAt": "2026-12-29T03:47:54.390Z",
+ "total": 15,
  "bySource": [
+  {
+   "sourceId": "jcb-tzgg",
+   "sourceName": "基础教学部·通知公告",
+   "count": 8
+  },
   {
    "sourceId": "econ-tzgg",
    "sourceName": "数字经济与管理学院·通知公告",
    "count": 5
-  },
-  {
-   "sourceId": "jcb-tzgg",
-   "sourceName": "基础教学部·通知公告",
-   "count": 7
   },
   {
    "sourceId": "art-tzgg",
@@ -29,7 +29,7 @@
    "sources": [
     "基础教学部·通知公告"
    ],
-   "count": 7
+   "count": 8
   },
   {
    "id": "数字经济与管理学院",
@@ -95,46 +95,61 @@
  "sourceChecks": {
   "jwc-tzgg": {
    "name": "教务·通知公告",
-   "checkedAt": "2026-12-26T18:53:53.660Z",
-   "lastSuccessAt": "2026-12-26T18:53:53.660Z",
+   "checkedAt": "2026-12-29T03:40:43.321Z",
+   "lastSuccessAt": "2026-12-29T03:40:43.321Z",
    "outcome": "ok",
    "status": 200,
    "items": 14
   },
   "art-tzgg": {
    "name": "艺术与创意设计学院·通知公告",
-   "checkedAt": "2026-12-26T18:53:51.260Z",
+   "checkedAt": "2026-12-29T03:40:40.903Z",
    "lastSuccessAt": "2026-12-26T18:53:51.260Z",
-   "outcome": "ok",
-   "status": 200,
-   "items": 14
+   "outcome": "network",
+   "status": null,
+   "items": 0
   },
   "jcb-tzgg": {
    "name": "基础教学部·通知公告",
-   "checkedAt": "2026-12-26T18:53:51.260Z",
-   "lastSuccessAt": "2026-12-26T18:53:51.260Z",
+   "checkedAt": "2026-12-29T03:40:40.903Z",
+   "lastSuccessAt": "2026-12-29T03:40:40.903Z",
    "outcome": "ok",
    "status": 200,
    "items": 14
   },
   "econ-tzgg": {
    "name": "数字经济与管理学院·通知公告",
-   "checkedAt": "2026-12-26T18:53:51.260Z",
-   "lastSuccessAt": "2026-12-26T18:53:51.260Z",
+   "checkedAt": "2026-12-29T03:40:40.903Z",
+   "lastSuccessAt": "2026-12-29T03:40:40.903Z",
    "outcome": "ok",
    "status": 200,
    "items": 10
   },
   "ee-tzgg": {
    "name": "光学与电子信息学院·通知公告",
-   "checkedAt": "2026-12-26T18:53:51.260Z",
-   "lastSuccessAt": "2026-12-26T18:53:51.260Z",
+   "checkedAt": "2026-12-29T03:40:40.903Z",
+   "lastSuccessAt": "2026-12-29T03:40:40.903Z",
    "outcome": "ok",
    "status": 200,
    "items": 16
   }
  },
  "items": [
+  {
+   "id": "82118b1321a98519",
+   "sourceId": "jcb-tzgg",
+   "sourceName": "基础教学部·通知公告",
+   "school": "4132013983",
+   "title": "基础教学部教职工2026年度考核优秀人员公示",
+   "url": "https://jcb.szcu.edu.cn/2026/1229/c2911a98219/page.htm",
+   "date": "2026-12-29",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-29T03:40:40.940Z",
+   "unit": "基础教学部"
+  },
   {
    "id": "9cda8240dd9561fd",
    "sourceId": "econ-tzgg",

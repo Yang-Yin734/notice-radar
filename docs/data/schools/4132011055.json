@@ -3,8 +3,8 @@
  "name": "常州工学院",
  "province": "江苏省",
  "city": "常州市",
- "generatedAt": "2026-12-28T20:55:56.722Z",
- "total": 12,
+ "generatedAt": "2026-12-29T03:47:54.390Z",
+ "total": 13,
  "bySource": [
   {
    "sourceId": "aero-tzgg",
@@ -20,6 +20,11 @@
    "sourceId": "foreign-tzgg",
    "sourceName": "外国语学院·通知公告",
    "count": 2
+  },
+  {
+   "sourceId": "chemeng-tzgg",
+   "sourceName": "化工与材料学院·通知公告",
+   "count": 1
   },
   {
    "sourceId": "info-tzgg",
@@ -66,18 +71,20 @@
    "count": 2
   },
   {
+   "id": "化工与材料学院",
+   "name": "化工与材料学院",
+   "sources": [
+    "化工与材料学院·通知公告"
+   ],
+   "count": 1
+  },
+  {
    "id": "艺术与设计学院",
    "name": "艺术与设计学院",
    "sources": [
     "艺术与设计学院·通知公告"
    ],
    "count": 1
-  },
-  {
-   "id": "化工与材料学院",
-   "name": "化工与材料学院",
-   "sources": [],
-   "count": 0
   },
   {
    "id": "汽车工程学院",
@@ -133,56 +140,56 @@
  "sourceChecks": {
   "jwc-tzgg": {
    "name": "教务·通知公告",
-   "checkedAt": "2026-12-27T02:37:43.853Z",
-   "lastSuccessAt": "2026-12-27T02:37:43.853Z",
+   "checkedAt": "2026-12-29T03:39:06.320Z",
+   "lastSuccessAt": "2026-12-29T03:39:06.320Z",
    "outcome": "ok",
    "status": 200,
    "items": 14
   },
   "chemeng-tzgg": {
    "name": "化工与材料学院·通知公告",
-   "checkedAt": "2026-12-27T02:37:42.238Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-29T03:39:04.103Z",
+   "lastSuccessAt": "2026-12-29T03:39:04.103Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 20
   },
   "aero-tzgg": {
    "name": "航空与飞行学院·通知公告",
-   "checkedAt": "2026-12-27T02:37:42.238Z",
-   "lastSuccessAt": "2026-12-26T18:52:14.280Z",
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-29T03:39:04.103Z",
+   "lastSuccessAt": "2026-12-29T03:39:04.103Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 14
   },
   "foreign-tzgg": {
    "name": "外国语学院·通知公告",
-   "checkedAt": "2026-12-27T02:37:42.238Z",
-   "lastSuccessAt": "2026-12-26T18:52:14.280Z",
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-29T03:39:04.103Z",
+   "lastSuccessAt": "2026-12-29T03:39:04.103Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 34
   },
   "art-tzgg": {
    "name": "艺术与设计学院·通知公告",
-   "checkedAt": "2026-12-27T02:37:42.238Z",
-   "lastSuccessAt": "2026-12-26T18:52:14.280Z",
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-29T03:39:04.103Z",
+   "lastSuccessAt": "2026-12-29T03:39:04.103Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 10
   },
   "transport-tzgg": {
    "name": "汽车工程学院·通知公告",
-   "checkedAt": "2026-12-27T02:37:42.238Z",
-   "lastSuccessAt": "2026-12-27T02:37:42.238Z",
+   "checkedAt": "2026-12-29T03:39:04.103Z",
+   "lastSuccessAt": "2026-12-29T03:39:04.103Z",
    "outcome": "ok",
    "status": 200,
    "items": 14
   },
   "info-tzgg": {
    "name": "电气信息工程学院·通知公告",
-   "checkedAt": "2026-12-27T02:37:42.238Z",
-   "lastSuccessAt": "2026-12-27T02:37:42.238Z",
+   "checkedAt": "2026-12-29T03:39:04.103Z",
+   "lastSuccessAt": "2026-12-29T03:39:04.103Z",
    "outcome": "ok",
    "status": 200,
    "items": 20
@@ -309,6 +316,21 @@
    "tier": "digest",
    "firstSeenAt": "2026-12-26T18:52:14.294Z",
    "unit": "外国语学院"
+  },
+  {
+   "id": "e5bb64043defa42f",
+   "sourceId": "chemeng-tzgg",
+   "sourceName": "化工与材料学院·通知公告",
+   "school": "4132011055",
+   "title": "化工与材料学院学生转专业选拔考核实施方案（2026-2027学年）",
+   "url": "https://hgycl.czu.cn/2026/1029/c5755a178890/page.htm",
+   "date": "2026-10-29",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-29T03:39:04.136Z",
+   "unit": "化工与材料学院"
   },
   {
    "id": "f357c5831b6c5b39",
