@@ -3,10 +3,24 @@
  "name": "贵阳学院",
  "province": "贵州省",
  "city": "贵阳市",
- "generatedAt": "2026-12-26T06:33:38.216Z",
- "total": 0,
- "bySource": [],
+ "generatedAt": "2026-12-29T04:56:30.238Z",
+ "total": 6,
+ "bySource": [
+  {
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "count": 6
+  }
+ ],
  "units": [
+  {
+   "id": "教务",
+   "name": "教务",
+   "sources": [
+    "教务·通知公告"
+   ],
+   "count": 6
+  },
   {
    "id": "法学院",
    "name": "法学院",
@@ -22,12 +36,6 @@
   {
    "id": "建筑科学与工程学院",
    "name": "建筑科学与工程学院",
-   "sources": [],
-   "count": 0
-  },
-  {
-   "id": "教务",
-   "name": "教务",
    "sources": [],
    "count": 0
   },
@@ -85,12 +93,103 @@
  "sourceChecks": {
   "jwc-tzgg": {
    "name": "教务·通知公告",
-   "checkedAt": "2026-12-14T04:11:11.983Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-28T11:24:35.802Z",
+   "lastSuccessAt": "2026-12-28T11:24:35.802Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 15
   }
  },
- "items": []
+ "items": [
+  {
+   "id": "21abc2a21bd5bba2",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4152010976",
+   "title": "关于邓珊毕业证遗失公告",
+   "url": "http://jxzl.gyu.edu.cn/info/1887/3376.htm",
+   "date": "2026-12-27",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:24:35.805Z",
+   "unit": "教务"
+  },
+  {
+   "id": "0fd44783c644ada3",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4152010976",
+   "title": "关于朱春琴毕业证、学位证遗失公告",
+   "url": "http://jxzl.gyu.edu.cn/info/1887/3366.htm",
+   "date": "2026-12-15",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T11:24:35.805Z",
+   "unit": "教务"
+  },
+  {
+   "id": "bcbca902176e1e43",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4152010976",
+   "title": "贵阳学院召开2027年学士学位授权审核工作推进会",
+   "url": "http://jxzl.gyu.edu.cn/info/1888/3356.htm",
+   "date": "2026-11-23",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T11:24:35.805Z",
+   "unit": "教务"
+  },
+  {
+   "id": "2746c6956264172d",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4152010976",
+   "title": "贵阳学院2026年“3+4”中本贯通培养转段考试安排的通知",
+   "url": "http://jxzl.gyu.edu.cn/info/1887/3336.htm",
+   "date": "2026-11-17",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T11:24:35.805Z",
+   "unit": "教务"
+  },
+  {
+   "id": "2c6e9b6e687cdb42",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4152010976",
+   "title": "关于龙向东毕业证、学位证遗失公告",
+   "url": "http://jxzl.gyu.edu.cn/info/1887/3316.htm",
+   "date": "2026-11-11",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T11:24:35.805Z",
+   "unit": "教务"
+  },
+  {
+   "id": "77cde622abe8f0ae",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4152010976",
+   "title": "贵阳学院毕业证明书、学位证明书办理流程",
+   "url": "http://jxzl.gyu.edu.cn/info/1887/1277.htm",
+   "date": "2018-09-11",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T11:24:35.805Z",
+   "unit": "教务"
+  }
+ ]
 }

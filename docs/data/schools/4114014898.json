@@ -3,15 +3,23 @@
  "name": "山西医药学院",
  "province": "山西省",
  "city": "吕梁市",
- "generatedAt": "2026-12-26T06:33:38.216Z",
- "total": 0,
- "bySource": [],
+ "generatedAt": "2026-12-29T04:56:30.238Z",
+ "total": 1,
+ "bySource": [
+  {
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "count": 1
+  }
+ ],
  "units": [
   {
    "id": "教务",
    "name": "教务",
-   "sources": [],
-   "count": 0
+   "sources": [
+    "教务·通知公告"
+   ],
+   "count": 1
   }
  ],
  "sourceCatalog": [
@@ -22,6 +30,31 @@
    "unit": "教务"
   }
  ],
- "sourceChecks": {},
- "items": []
+ "sourceChecks": {
+  "jwc-tzgg": {
+   "name": "教务·通知公告",
+   "checkedAt": "2026-12-28T11:23:13.827Z",
+   "lastSuccessAt": "2026-12-28T11:23:13.827Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 15
+  }
+ },
+ "items": [
+  {
+   "id": "7965d99e8564e9f1",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4114014898",
+   "title": "山西医药学院关于开展2027年寒假国（境）外短期交流研学项目报名工作的通知",
+   "url": "https://www.sxum.edu.cn/jwc/info/1169/3124.htm",
+   "date": "2026-10-15",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:23:13.830Z",
+   "unit": "教务"
+  }
+ ]
 }

@@ -1,0 +1,18 @@
+# 中国矿业大学（北京）（4111011413）—— 2026-12-28 校级扩容（双一流/教育部直属），实测可抓。
+# 状态：只采集不通知（collectOnly: true）。
+school: "4111011413"
+name: 中国矿业大学（北京）
+sources:
+  - id: jwc-tzgg
+    name: 教务处·通知公告
+    url: https://jwc.cumtb.edu.cn/tzgg.htm
+    adapter: html-list
+    baseUrl: https://jwc.cumtb.edu.cn/tzgg.htm
+    collectOnly: true
+    selectors:
+      item: '.detail ul li'
+      title: 'a'
+      link: 'a@href'
+      date: 'span'
+    include: [通知, 公告, 公示, 名单, 选课, 退课, 补选, 重修, 缓考, 补考, 考试, 四六级, 成绩, 学籍, 毕业, 学位, 推免, 保研, 奖学金, 助学金, 报名, 转专业, 教学, 课程, 竞赛, 放假, 安排]
+    exclude: [招聘, 招标, 采购, 中标, 成交, 校友, 捐赠]

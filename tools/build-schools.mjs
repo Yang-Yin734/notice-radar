@@ -225,8 +225,21 @@ function schoolNameFromConfig(schoolId) {
 }
 
 function build() {
-  if (!fs.existsSync(dataFile)) throw new Error(`找不到 ${dataFile}，先跑 node src/cli.ts dashboard`);
-  const data = JSON.parse(fs.readFileSync(dataFile, 'utf8'));
+  const historyFile = path.join(repo, 'data', 'history.json');
+  const dashFallback = fs.existsSync(dataFile) ? JSON.parse(fs.readFileSync(dataFile, 'utf8')) : null;
+  // 优先读取完整归档 data/history.json，确保分校 JSON 保留完整历史不受主包热切片影响
+  let data;
+  if (fs.existsSync(historyFile)) {
+    const hist = JSON.parse(fs.readFileSync(historyFile, 'utf8'));
+    data = {
+      generatedAt: dashFallback?.generatedAt ?? hist.updatedAt ?? new Date().toISOString(),
+      items: Array.isArray(hist.items) ? hist.items : [],
+    };
+  } else if (dashFallback) {
+    data = dashFallback;
+  } else {
+    throw new Error(`找不到 ${historyFile} 或 ${dataFile}，先跑 node src/cli.ts dashboard`);
+  }
   const runsFile = path.join(repo, 'data', 'runs.json');
   const checks = fs.existsSync(runsFile) ? JSON.parse(fs.readFileSync(runsFile, 'utf8')).checks ?? {} : {};
   fs.mkdirSync(outDir, { recursive: true });

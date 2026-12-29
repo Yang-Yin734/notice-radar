@@ -3,10 +3,24 @@
  "name": "西安建筑科技大学",
  "province": "陕西省",
  "city": "西安市",
- "generatedAt": "2026-12-26T06:33:38.216Z",
- "total": 0,
- "bySource": [],
+ "generatedAt": "2026-12-29T04:56:30.238Z",
+ "total": 1,
+ "bySource": [
+  {
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "count": 1
+  }
+ ],
  "units": [
+  {
+   "id": "教务",
+   "name": "教务",
+   "sources": [
+    "教务·通知公告"
+   ],
+   "count": 1
+  },
   {
    "id": "安德学院",
    "name": "安德学院",
@@ -22,12 +36,6 @@
   {
    "id": "机电工程学院",
    "name": "机电工程学院",
-   "sources": [],
-   "count": 0
-  },
-  {
-   "id": "教务",
-   "name": "教务",
    "sources": [],
    "count": 0
   },
@@ -97,12 +105,28 @@
  "sourceChecks": {
   "jwc-tzgg": {
    "name": "教务·通知公告",
-   "checkedAt": "2026-12-14T04:11:47.645Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-28T11:24:40.768Z",
+   "lastSuccessAt": "2026-12-28T11:24:40.768Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 20
   }
  },
- "items": []
+ "items": [
+  {
+   "id": "4e470d6af0d8d604",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4161010703",
+   "title": "关于2022年辅修学士学位授权与授予备案情况的公示",
+   "url": "https://jwc.xauat.edu.cn/xxwz_nry.jsp?urltype=news.NewsContentUrl&wbtreeid=1129&wbnewsid=13227",
+   "date": "2022-05-29",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T11:24:40.772Z",
+   "unit": "教务"
+  }
+ ]
 }

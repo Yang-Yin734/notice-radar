@@ -3,10 +3,24 @@
  "name": "安阳师范学院",
  "province": "河南省",
  "city": "安阳市",
- "generatedAt": "2026-12-26T06:33:38.216Z",
- "total": 0,
- "bySource": [],
+ "generatedAt": "2026-12-29T04:56:30.238Z",
+ "total": 3,
+ "bySource": [
+  {
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "count": 3
+  }
+ ],
  "units": [
+  {
+   "id": "教务",
+   "name": "教务",
+   "sources": [
+    "教务·通知公告"
+   ],
+   "count": 3
+  },
   {
    "id": "法学院",
    "name": "法学院",
@@ -16,12 +30,6 @@
   {
    "id": "化学化工学院",
    "name": "化学化工学院",
-   "sources": [],
-   "count": 0
-  },
-  {
-   "id": "教务",
-   "name": "教务",
    "sources": [],
    "count": 0
   },
@@ -61,11 +69,11 @@
  "sourceChecks": {
   "jwc-tzgg": {
    "name": "教务·通知公告",
-   "checkedAt": "2026-12-26T06:26:08.957Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-28T11:24:03.184Z",
+   "lastSuccessAt": "2026-12-28T11:24:03.184Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 31
   },
   "math-tzgg": {
    "name": "数学与统计学院·通知公告",
@@ -92,5 +100,51 @@
    "items": 0
   }
  },
- "items": []
+ "items": [
+  {
+   "id": "8dedd0e84bebee77",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4141010479",
+   "title": "关于组织在校生报名参加2027年全国大学生英语竞赛的通知",
+   "url": "https://jwc.aynu.edu.cn/info/1014/7742.htm",
+   "date": "2026-12-23",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:24:03.186Z",
+   "unit": "教务"
+  },
+  {
+   "id": "5cae050de997acaf",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4141010479",
+   "title": "关于2026-2027学年第1学期期末教学工作安排及期末考试的通知",
+   "url": "https://jwc.aynu.edu.cn/info/1014/7740.htm",
+   "date": "2026-12-17",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T11:24:03.186Z",
+   "unit": "教务"
+  },
+  {
+   "id": "c46a27ef45fcfe72",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4141010479",
+   "title": "选课中心",
+   "url": "https://jwc.aynu.edu.cn/jwgl/xkzx.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T11:24:03.186Z",
+   "unit": "教务"
+  }
+ ]
 }

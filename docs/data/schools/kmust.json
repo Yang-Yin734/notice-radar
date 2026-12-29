@@ -3,10 +3,24 @@
  "name": "昆明理工大学",
  "province": "云南省",
  "city": "昆明市",
- "generatedAt": "2026-12-26T06:33:38.216Z",
- "total": 0,
- "bySource": [],
+ "generatedAt": "2026-12-29T04:56:30.238Z",
+ "total": 12,
+ "bySource": [
+  {
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务处·教务通知",
+   "count": 12
+  }
+ ],
  "units": [
+  {
+   "id": "教务处",
+   "name": "教务处",
+   "sources": [
+    "教务处·教务通知"
+   ],
+   "count": 12
+  },
   {
    "id": "电力工程学院",
    "name": "电力工程学院",
@@ -22,12 +36,6 @@
   {
    "id": "管理与经济学院",
    "name": "管理与经济学院",
-   "sources": [],
-   "count": 0
-  },
-  {
-   "id": "教务处",
-   "name": "教务处",
    "sources": [],
    "count": 0
   },
@@ -97,12 +105,193 @@
  "sourceChecks": {
   "jwc-tzgg": {
    "name": "教务处·教务通知",
-   "checkedAt": "2026-12-14T04:18:41.814Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-28T11:24:36.672Z",
+   "lastSuccessAt": "2026-12-28T11:24:36.672Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 15
   }
  },
- "items": []
+ "items": [
+  {
+   "id": "d0f80423f5b33081",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务处·教务通知",
+   "school": "kmust",
+   "title": "昆明理工大学2027年上半年第79次全国计算机等级考试报名工作的通知",
+   "url": "https://jwc.kmust.edu.cn/info/1012/4273.htm",
+   "date": "2026-12-22",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T11:24:36.676Z",
+   "unit": "教务处"
+  },
+  {
+   "id": "6cbdaf27f63c03e6",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务处·教务通知",
+   "school": "kmust",
+   "title": "关于领取学位证书的通知",
+   "url": "https://jwc.kmust.edu.cn/info/1012/4272.htm",
+   "date": "2026-12-21",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T11:24:36.676Z",
+   "unit": "教务处"
+  },
+  {
+   "id": "f1f5badd5f1338fb",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务处·教务通知",
+   "school": "kmust",
+   "title": "关于做好2026-2027学年第一学期本科期末考试工作的通知",
+   "url": "https://jwc.kmust.edu.cn/info/1012/4271.htm",
+   "date": "2026-12-14",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T11:24:36.676Z",
+   "unit": "教务处"
+  },
+  {
+   "id": "61742e36e2f7ea4a",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务处·教务通知",
+   "school": "kmust",
+   "title": "关于开展 2026-2027学年第一学期本科生理论课程重新学习选课工作的通知",
+   "url": "https://jwc.kmust.edu.cn/info/1012/4253.htm",
+   "date": "2026-08-26",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T11:24:36.676Z",
+   "unit": "教务处"
+  },
+  {
+   "id": "ab28d4d79404b31d",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务处·教务通知",
+   "school": "kmust",
+   "title": "关于开展 2026 年入学新生2026-2027学年第一学期网上选课的通知",
+   "url": "https://jwc.kmust.edu.cn/info/1012/4254.htm",
+   "date": "2026-08-26",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T11:24:36.676Z",
+   "unit": "教务处"
+  },
+  {
+   "id": "9717bfc9ea1dce11",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务处·教务通知",
+   "school": "kmust",
+   "title": "昆明理工大学2026年下半年第78次全国计算机等级考试报名工作的通知",
+   "url": "https://jwc.kmust.edu.cn/info/1012/4229.htm",
+   "date": "2026-06-22",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T11:24:36.676Z",
+   "unit": "教务处"
+  },
+  {
+   "id": "62743d8a10ef3d7b",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务处·教务通知",
+   "school": "kmust",
+   "title": "昆明理工大学关于2026年上半年全国大学英语四六级考试报名的通知",
+   "url": "https://jwc.kmust.edu.cn/info/1012/4223.htm",
+   "date": "2026-03-23",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T11:24:36.676Z",
+   "unit": "教务处"
+  },
+  {
+   "id": "fc7e300534e9ab16",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务处·教务通知",
+   "school": "kmust",
+   "title": "关于做好2024-2025学年第二学期学籍处理工作的通知",
+   "url": "https://jwc.kmust.edu.cn/info/1012/4141.htm",
+   "date": "2025-03-13",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T11:24:36.676Z",
+   "unit": "教务处"
+  },
+  {
+   "id": "2099635375e80d59",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务处·教务通知",
+   "school": "kmust",
+   "title": "关于近期领取学位证书的通知",
+   "url": "https://jwc.kmust.edu.cn/info/1012/4127.htm",
+   "date": "2024-12-18",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T11:24:36.676Z",
+   "unit": "教务处"
+  },
+  {
+   "id": "cc4650f40337a890",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务处·教务通知",
+   "school": "kmust",
+   "title": "关于做好2024-2025学年第一学期开学缓考工作的通知",
+   "url": "https://jwc.kmust.edu.cn/info/1012/4111.htm",
+   "date": "2024-09-02",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T11:24:36.676Z",
+   "unit": "教务处"
+  },
+  {
+   "id": "36fb5b0f2e0f1d87",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务处·教务通知",
+   "school": "kmust",
+   "title": "昆明理工大学2024年下半年第74次全国计算机等级考试报名工作的通知",
+   "url": "https://jwc.kmust.edu.cn/info/1012/4091.htm",
+   "date": "2024-06-21",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T11:24:36.676Z",
+   "unit": "教务处"
+  },
+  {
+   "id": "b0620a75b12b4302",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务处·教务通知",
+   "school": "kmust",
+   "title": "关于做好2023-2024学年第二学期本科期末考试工作的通知",
+   "url": "https://jwc.kmust.edu.cn/info/1012/4086.htm",
+   "date": "2024-05-23",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T11:24:36.676Z",
+   "unit": "教务处"
+  }
+ ]
 }

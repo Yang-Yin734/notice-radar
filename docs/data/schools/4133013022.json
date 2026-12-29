@@ -3,15 +3,23 @@
  "name": "浙大宁波理工学院",
  "province": "浙江省",
  "city": "宁波市",
- "generatedAt": "2026-12-26T06:33:38.216Z",
- "total": 0,
- "bySource": [],
+ "generatedAt": "2026-12-29T04:56:30.238Z",
+ "total": 1,
+ "bySource": [
+  {
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "count": 1
+  }
+ ],
  "units": [
   {
    "id": "教务",
    "name": "教务",
-   "sources": [],
-   "count": 0
+   "sources": [
+    "教务·通知公告"
+   ],
+   "count": 1
   }
  ],
  "sourceCatalog": [
@@ -25,12 +33,28 @@
  "sourceChecks": {
   "jwc-tzgg": {
    "name": "教务·通知公告",
-   "checkedAt": "2026-12-14T04:02:26.891Z",
-   "lastSuccessAt": "2026-12-14T04:02:26.891Z",
+   "checkedAt": "2026-12-28T11:32:15.450Z",
+   "lastSuccessAt": "2026-12-28T11:32:15.450Z",
    "outcome": "ok",
    "status": 200,
    "items": 7
   }
  },
- "items": []
+ "items": [
+  {
+   "id": "5c07e1b21889bf69",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4133013022",
+   "title": "浙大宁波理工学院2026年3月拟聘用人员公示",
+   "url": "https://rsj.ningbo.gov.cn/col/col1229676741/art/2026/art_eb4824f1efbe4e029017306bebf0e259.html",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:32:15.456Z",
+   "unit": "教务"
+  }
+ ]
 }

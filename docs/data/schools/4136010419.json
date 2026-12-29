@@ -3,19 +3,27 @@
  "name": "井冈山大学",
  "province": "江西省",
  "city": "吉安市",
- "generatedAt": "2026-12-26T06:33:38.216Z",
- "total": 0,
- "bySource": [],
- "units": [
+ "generatedAt": "2026-12-29T04:56:30.238Z",
+ "total": 2,
+ "bySource": [
   {
-   "id": "化学化工学院",
-   "name": "化学化工学院",
-   "sources": [],
-   "count": 0
-  },
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "count": 2
+  }
+ ],
+ "units": [
   {
    "id": "教务",
    "name": "教务",
+   "sources": [
+    "教务·通知公告"
+   ],
+   "count": 2
+  },
+  {
+   "id": "化学化工学院",
+   "name": "化学化工学院",
    "sources": [],
    "count": 0
   },
@@ -70,6 +78,46 @@
    "unit": "人文学院"
   }
  ],
- "sourceChecks": {},
- "items": []
+ "sourceChecks": {
+  "jwc-tzgg": {
+   "name": "教务·通知公告",
+   "checkedAt": "2026-12-28T11:23:52.748Z",
+   "lastSuccessAt": "2026-12-28T11:23:52.748Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 10
+  }
+ },
+ "items": [
+  {
+   "id": "a342fe40ad1f34fc",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4136010419",
+   "title": "关于2027年春季普通本科生转专业工作的通知",
+   "url": "http://jwc.jgsu.edu.cn/info/1460/21937.htm",
+   "date": "2026-11-19",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:23:52.759Z",
+   "unit": "教务"
+  },
+  {
+   "id": "8c9f449682069375",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4136010419",
+   "title": "关于做好2027届毕业生学历电子注册照片补拍工作的通知",
+   "url": "http://jwc.jgsu.edu.cn/info/1460/21817.htm",
+   "date": "2026-10-19",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:23:52.759Z",
+   "unit": "教务"
+  }
+ ]
 }

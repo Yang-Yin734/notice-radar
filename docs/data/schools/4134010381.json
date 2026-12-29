@@ -3,10 +3,24 @@
  "name": "淮南师范学院",
  "province": "安徽省",
  "city": "淮南市",
- "generatedAt": "2026-12-26T06:33:38.216Z",
- "total": 0,
- "bySource": [],
+ "generatedAt": "2026-12-29T04:56:30.238Z",
+ "total": 1,
+ "bySource": [
+  {
+   "sourceId": "jwc-tzgg",
+   "sourceName": "校级·通知公告",
+   "count": 1
+  }
+ ],
  "units": [
+  {
+   "id": "校级",
+   "name": "校级",
+   "sources": [
+    "校级·通知公告"
+   ],
+   "count": 1
+  },
   {
    "id": "法学院",
    "name": "法学院",
@@ -34,12 +48,6 @@
   {
    "id": "外国语学院",
    "name": "外国语学院",
-   "sources": [],
-   "count": 0
-  },
-  {
-   "id": "校级",
-   "name": "校级",
    "sources": [],
    "count": 0
   }
@@ -82,6 +90,31 @@
    "unit": "法学院"
   }
  ],
- "sourceChecks": {},
- "items": []
+ "sourceChecks": {
+  "jwc-tzgg": {
+   "name": "校级·通知公告",
+   "checkedAt": "2026-12-28T11:23:46.568Z",
+   "lastSuccessAt": "2026-12-28T11:23:46.568Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 20
+  }
+ },
+ "items": [
+  {
+   "id": "7f168dac9f6a7348",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "校级·通知公告",
+   "school": "4134010381",
+   "title": "2026-2027学年第一学期重修单开班课程考试期间封闭教学楼D、E区的通知",
+   "url": "https://www.hnnu.edu.cn/2026/1202/c119a178104/page.htm",
+   "date": "2026-12-02",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T11:23:46.570Z",
+   "unit": "校级"
+  }
+ ]
 }

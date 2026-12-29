@@ -3,15 +3,23 @@
  "name": "安康学院",
  "province": "陕西省",
  "city": "安康市",
- "generatedAt": "2026-12-26T06:33:38.216Z",
- "total": 0,
- "bySource": [],
+ "generatedAt": "2026-12-29T04:56:30.238Z",
+ "total": 7,
+ "bySource": [
+  {
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "count": 7
+  }
+ ],
  "units": [
   {
    "id": "教务",
    "name": "教务",
-   "sources": [],
-   "count": 0
+   "sources": [
+    "教务·通知公告"
+   ],
+   "count": 7
   }
  ],
  "sourceCatalog": [
@@ -25,12 +33,118 @@
  "sourceChecks": {
   "jwc-tzgg": {
    "name": "教务·通知公告",
-   "checkedAt": "2026-12-14T04:12:12.443Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-28T11:24:42.668Z",
+   "lastSuccessAt": "2026-12-28T11:24:42.668Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 32
   }
  },
- "items": []
+ "items": [
+  {
+   "id": "ef0260cdb3f15c2a",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4161011397",
+   "title": "直属四党支部2026年教职工年度考核、师德考评结果公示",
+   "url": "https://jwc.aku.edu.cn/info/1003/9060.htm",
+   "date": "2026-12-25",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:24:42.672Z",
+   "unit": "教务"
+  },
+  {
+   "id": "879aa70fb8178310",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4161011397",
+   "title": "关于做好2027届毕业生学历电子注册图像信息",
+   "url": "https://jwc.aku.edu.cn/info/1003/9052.htm",
+   "date": "2026-12-22",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:24:42.672Z",
+   "unit": "教务"
+  },
+  {
+   "id": "91716108dcc485ac",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4161011397",
+   "title": "关于安康学院2026年虚拟教研室建设项目拟立项名单的公示",
+   "url": "https://jwc.aku.edu.cn/content.jsp?urltype=news.NewsContentUrl&wbtreeid=1003&wbnewsid=9049",
+   "date": "2026-12-17",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:24:42.672Z",
+   "unit": "教务"
+  },
+  {
+   "id": "423195f8f954d53b",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4161011397",
+   "title": "关于2026届本科毕业论文（设计）抽检结果反馈及整改安排的通知",
+   "url": "https://jwc.aku.edu.cn/content.jsp?urltype=news.NewsContentUrl&wbtreeid=1244&wbnewsid=9050",
+   "date": "2026-12-17",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:24:42.672Z",
+   "unit": "教务"
+  },
+  {
+   "id": "4418945055135f90",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4161011397",
+   "title": "关于开展2027届毕业生实习检查工作的通知",
+   "url": "https://jwc.aku.edu.cn/content.jsp?urltype=news.NewsContentUrl&wbtreeid=1244&wbnewsid=9002",
+   "date": "2026-11-03",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:24:42.672Z",
+   "unit": "教务"
+  },
+  {
+   "id": "1ccf8c18f989c044",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4161011397",
+   "title": "关于启动2027年届本科毕业论文（设计）工作的通知",
+   "url": "https://jwc.aku.edu.cn/content.jsp?urltype=news.NewsContentUrl&wbtreeid=1244&wbnewsid=8993",
+   "date": "2026-10-23",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:24:42.672Z",
+   "unit": "教务"
+  },
+  {
+   "id": "34501baabf08a25f",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4161011397",
+   "title": "中华人民共和国学位法",
+   "url": "https://jwc.aku.edu.cn/info/1187/7830.htm",
+   "date": "2026-07-22",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T11:24:42.672Z",
+   "unit": "教务"
+  }
+ ]
 }

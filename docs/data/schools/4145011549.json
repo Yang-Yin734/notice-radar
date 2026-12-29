@@ -3,19 +3,27 @@
  "name": "南宁学院",
  "province": "广西壮族自治区",
  "city": "南宁市",
- "generatedAt": "2026-12-26T06:33:38.216Z",
- "total": 0,
- "bySource": [],
- "units": [
+ "generatedAt": "2026-12-29T04:56:30.238Z",
+ "total": 6,
+ "bySource": [
   {
-   "id": "交通运输学院",
-   "name": "交通运输学院",
-   "sources": [],
-   "count": 0
-  },
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "count": 6
+  }
+ ],
+ "units": [
   {
    "id": "教务",
    "name": "教务",
+   "sources": [
+    "教务·通知公告"
+   ],
+   "count": 6
+  },
+  {
+   "id": "交通运输学院",
+   "name": "交通运输学院",
    "sources": [],
    "count": 0
   },
@@ -85,12 +93,103 @@
  "sourceChecks": {
   "jwc-tzgg": {
    "name": "教务·通知公告",
-   "checkedAt": "2026-12-14T04:09:29.302Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-28T11:24:24.934Z",
+   "lastSuccessAt": "2026-12-28T11:24:24.934Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 20
   }
  },
- "items": []
+ "items": [
+  {
+   "id": "4053163a680b93ce",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4145011549",
+   "title": "教字〔2025〕233号关于开展2026届毕业生职业技能培训需求摸底调研的通知",
+   "url": "https://jwc.unn.edu.cn/info/1051/3245.htm",
+   "date": "2025-09-11",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:24:24.937Z",
+   "unit": "教务"
+  },
+  {
+   "id": "1f82891aaff72654",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4145011549",
+   "title": "南宁学院2025年3月全国计算机等级考试考生须知",
+   "url": "https://jwc.unn.edu.cn/info/1051/3028.htm",
+   "date": "2025-03-21",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T11:24:24.937Z",
+   "unit": "教务"
+  },
+  {
+   "id": "b54a9cf61c900bf3",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4145011549",
+   "title": "关于组织未采集学历证书图像的2024届毕业生散拍的通知",
+   "url": "https://jwc.unn.edu.cn/info/1051/2858.htm",
+   "date": "2024-03-28",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:24:24.937Z",
+   "unit": "教务"
+  },
+  {
+   "id": "006af7e0ebcdb9c7",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4145011549",
+   "title": "关于做好2022届毕业生毕业资格和学位资格审核工作的通知",
+   "url": "https://jwc.unn.edu.cn/info/1051/2525.htm",
+   "date": "2022-05-18",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T11:24:24.937Z",
+   "unit": "教务"
+  },
+  {
+   "id": "ffb8c2ee44f9b78f",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4145011549",
+   "title": "关于开展2022届应届毕业生第二批创新学分冲抵课程的通知",
+   "url": "https://jwc.unn.edu.cn/info/1051/2523.htm",
+   "date": "2022-05-17",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:24:24.937Z",
+   "unit": "教务"
+  },
+  {
+   "id": "dd9ffbc121f07576",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4145011549",
+   "title": "南宁学院2022届优秀专科毕业生选拔升本工作实施细则",
+   "url": "https://jwc.unn.edu.cn/info/1051/2504.htm",
+   "date": "2022-04-25",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:24:24.937Z",
+   "unit": "教务"
+  }
+ ]
 }

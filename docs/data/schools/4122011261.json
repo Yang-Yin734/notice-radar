@@ -3,10 +3,24 @@
  "name": "吉林工商学院",
  "province": "吉林省",
  "city": "长春市",
- "generatedAt": "2026-12-26T06:33:38.216Z",
- "total": 0,
- "bySource": [],
+ "generatedAt": "2026-12-29T04:56:30.238Z",
+ "total": 8,
+ "bySource": [
+  {
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "count": 8
+  }
+ ],
  "units": [
+  {
+   "id": "教务",
+   "name": "教务",
+   "sources": [
+    "教务·通知公告"
+   ],
+   "count": 8
+  },
   {
    "id": "大数据与人工智能学院",
    "name": "大数据与人工智能学院",
@@ -22,12 +36,6 @@
   {
    "id": "会计与审计学院",
    "name": "会计与审计学院",
-   "sources": [],
-   "count": 0
-  },
-  {
-   "id": "教务",
-   "name": "教务",
    "sources": [],
    "count": 0
   },
@@ -97,12 +105,133 @@
  "sourceChecks": {
   "jwc-tzgg": {
    "name": "教务·通知公告",
-   "checkedAt": "2026-12-14T03:59:38.608Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-28T11:23:22.084Z",
+   "lastSuccessAt": "2026-12-28T11:23:22.084Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 37
   }
  },
- "items": []
+ "items": [
+  {
+   "id": "a87203b93c1fb5cb",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4122011261",
+   "title": "关于召开2026-2027学年第一学期期末考试考务工作会议的通知",
+   "url": "https://jwc1.jlbtc.edu.cn/info/1970/13399.htm",
+   "date": "2026-12-28",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T11:23:22.086Z",
+   "unit": "教务"
+  },
+  {
+   "id": "1c8f9b52e4f2e2f5",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4122011261",
+   "title": "2026年12月面向教学单位及教师的大学外语考试通知",
+   "url": "https://jwc1.jlbtc.edu.cn/info/1970/13359.htm",
+   "date": "2026-12-10",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T11:23:22.086Z",
+   "unit": "教务"
+  },
+  {
+   "id": "fb75f65c894a0fb3",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4122011261",
+   "title": "2026年12月面向学生的大学外语考试通知",
+   "url": "https://jwc1.jlbtc.edu.cn/info/1970/13339.htm",
+   "date": "2026-12-10",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T11:23:22.086Z",
+   "unit": "教务"
+  },
+  {
+   "id": "d5938bfb0ded993d",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4122011261",
+   "title": "关于2026-2027学年第二学期复选选课通知",
+   "url": "https://jwc1.jlbtc.edu.cn/info/1969/13329.htm",
+   "date": "2026-12-09",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T11:23:22.086Z",
+   "unit": "教务"
+  },
+  {
+   "id": "6b0de903c81dd8dc",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4122011261",
+   "title": "关于开展2026年下半年全国大学英语四、六级考试考务人员网上培训工作的通知",
+   "url": "https://jwc1.jlbtc.edu.cn/info/1970/13309.htm",
+   "date": "2026-12-07",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T11:23:22.086Z",
+   "unit": "教务"
+  },
+  {
+   "id": "ca25f66a92d49ab2",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4122011261",
+   "title": "关于2026-2027学年第二学期选课通知（通识教育选修课）",
+   "url": "https://jwc1.jlbtc.edu.cn/info/1969/13259.htm",
+   "date": "2026-11-30",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T11:23:22.086Z",
+   "unit": "教务"
+  },
+  {
+   "id": "952ee91d028ae19b",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4122011261",
+   "title": "2026-2027学年上学期重修考试通知",
+   "url": "https://jwc1.jlbtc.edu.cn/info/1970/13189.htm",
+   "date": "2026-11-09",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T11:23:22.086Z",
+   "unit": "教务"
+  },
+  {
+   "id": "7dec4ae017a5d2cc",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4122011261",
+   "title": "2026届毕业论文（设计）答辩工作要求",
+   "url": "https://jwc1.jlbtc.edu.cn/info/1949/12359.htm",
+   "date": "2026-04-27",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T11:23:22.086Z",
+   "unit": "教务"
+  }
+ ]
 }

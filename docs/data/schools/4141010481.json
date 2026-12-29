@@ -3,15 +3,23 @@
  "name": "南阳师范学院",
  "province": "河南省",
  "city": "南阳市",
- "generatedAt": "2026-12-26T06:33:38.216Z",
- "total": 0,
- "bySource": [],
+ "generatedAt": "2026-12-29T04:56:30.238Z",
+ "total": 2,
+ "bySource": [
+  {
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "count": 2
+  }
+ ],
  "units": [
   {
    "id": "教务",
    "name": "教务",
-   "sources": [],
-   "count": 0
+   "sources": [
+    "教务·通知公告"
+   ],
+   "count": 2
   }
  ],
  "sourceCatalog": [
@@ -25,12 +33,43 @@
  "sourceChecks": {
   "jwc-tzgg": {
    "name": "教务·通知公告",
-   "checkedAt": "2026-12-26T06:26:10.024Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-28T11:24:03.115Z",
+   "lastSuccessAt": "2026-12-28T11:24:03.115Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 10
   }
  },
- "items": []
+ "items": [
+  {
+   "id": "f60a1ba8c6bae291",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4141010481",
+   "title": "关于做好我校2027年高等学校教师资格考试相关事宜的通知",
+   "url": "https://www.nynu.edu.cn/info/1046/32499.htm",
+   "date": "2026-12-22",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T11:24:03.117Z",
+   "unit": "教务"
+  },
+  {
+   "id": "cb67711d44accc46",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4141010481",
+   "title": "关于召开2027年全国硕士研究生招生考试考务工作部署会的通知",
+   "url": "https://www.nynu.edu.cn/info/1046/32460.htm",
+   "date": "2026-12-10",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T11:24:03.117Z",
+   "unit": "教务"
+  }
+ ]
 }

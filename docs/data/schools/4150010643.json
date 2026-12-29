@@ -3,10 +3,24 @@
  "name": "重庆三峡学院",
  "province": "重庆市",
  "city": "",
- "generatedAt": "2026-12-26T06:33:38.216Z",
- "total": 0,
- "bySource": [],
+ "generatedAt": "2026-12-29T04:56:30.238Z",
+ "total": 6,
+ "bySource": [
+  {
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "count": 6
+  }
+ ],
  "units": [
+  {
+   "id": "教务",
+   "name": "教务",
+   "sources": [
+    "教务·通知公告"
+   ],
+   "count": 6
+  },
   {
    "id": "电子与信息工程学院",
    "name": "电子与信息工程学院",
@@ -16,12 +30,6 @@
   {
    "id": "工商管理学院",
    "name": "工商管理学院",
-   "sources": [],
-   "count": 0
-  },
-  {
-   "id": "教务",
-   "name": "教务",
    "sources": [],
    "count": 0
   },
@@ -85,12 +93,103 @@
  "sourceChecks": {
   "jwc-tzgg": {
    "name": "教务·通知公告",
-   "checkedAt": "2026-12-14T04:09:51.943Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-28T11:24:27.584Z",
+   "lastSuccessAt": "2026-12-28T11:24:27.584Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 19
   }
  },
- "items": []
+ "items": [
+  {
+   "id": "1ab58d450b73e12e",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4150010643",
+   "title": "重庆三峡科技大学关于组织2026年第2次换证考试及学位补授相关事宜的通知",
+   "url": "https://jwc.sanxiau.edu.cn/info/1261/5216.htm",
+   "date": "2026-09-23",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T11:24:27.587Z",
+   "unit": "教务"
+  },
+  {
+   "id": "6f9d1ed75964af63",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4150010643",
+   "title": "关于2026-2027学年第一学期普通话水平测试报名的通知",
+   "url": "https://jwc.sanxiau.edu.cn/info/1261/5214.htm",
+   "date": "2026-09-17",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:24:27.587Z",
+   "unit": "教务"
+  },
+  {
+   "id": "3f39b4458ed83776",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4150010643",
+   "title": "关于2026年下半年全国大学英语四六级和A级考试报名工作的通知",
+   "url": "https://jwc.sanxiau.edu.cn/info/1261/5212.htm",
+   "date": "2026-09-14",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T11:24:27.587Z",
+   "unit": "教务"
+  },
+  {
+   "id": "6d5b509cefccdf82",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4150010643",
+   "title": "学籍事宜办理指南",
+   "url": "https://jwc.sanxiau.edu.cn/info/1275/5066.htm",
+   "date": "2026-05-08",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T11:24:27.587Z",
+   "unit": "教务"
+  },
+  {
+   "id": "31a79a4c9a90fb54",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4150010643",
+   "title": "补办毕业证明书、学位证明书须知",
+   "url": "https://jwc.sanxiau.edu.cn/info/1275/4678.htm",
+   "date": "2026-05-06",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T11:24:27.587Z",
+   "unit": "教务"
+  },
+  {
+   "id": "ac7c93b6888a0685",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4150010643",
+   "title": "重庆三峡科技大学关于组织2026年第1次换证考试及学位补授相关事宜的通知",
+   "url": "https://jwc.sanxiau.edu.cn/info/1261/5175.htm",
+   "date": "2026-04-01",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T11:24:27.587Z",
+   "unit": "教务"
+  }
+ ]
 }

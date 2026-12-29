@@ -19,7 +19,8 @@ set -uo pipefail
 
 APP_DIR="${APP_DIR:-$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)}"
 DATA_DIR="${DATA_DIR:-/var/lib/notice-radar}"
-SHARDS="${SHARDS:-8}"
+SHARDS="${SHARDS:-12}"
+export UV_THREADPOOL_SIZE="${UV_THREADPOOL_SIZE:-64}"
 ALL_DIR="$DATA_DIR/all"
 LOG="$DATA_DIR/poll-all.log"
 

@@ -3,15 +3,23 @@
  "name": "合肥城市学院",
  "province": "安徽省",
  "city": "合肥市",
- "generatedAt": "2026-12-26T06:33:38.216Z",
- "total": 0,
- "bySource": [],
+ "generatedAt": "2026-12-29T04:56:30.238Z",
+ "total": 6,
+ "bySource": [
+  {
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "count": 6
+  }
+ ],
  "units": [
   {
    "id": "教务",
    "name": "教务",
-   "sources": [],
-   "count": 0
+   "sources": [
+    "教务·通知公告"
+   ],
+   "count": 6
   }
  ],
  "sourceCatalog": [
@@ -22,6 +30,106 @@
    "unit": "教务"
   }
  ],
- "sourceChecks": {},
- "items": []
+ "sourceChecks": {
+  "jwc-tzgg": {
+   "name": "教务·通知公告",
+   "checkedAt": "2026-12-28T11:23:48.036Z",
+   "lastSuccessAt": "2026-12-28T11:23:48.036Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 22
+  }
+ },
+ "items": [
+  {
+   "id": "8cc6b59bc923212e",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4134013615",
+   "title": "关于2026-2027学年第一学期C段（第17-18周）考试安排的通知",
+   "url": "https://www.cuhf.edu.cn/jwc/2026/1221/c90a38070/page.htm",
+   "date": "2026-12-21",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T11:23:48.038Z",
+   "unit": "教务"
+  },
+  {
+   "id": "af0d138d98dd76c0",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4134013615",
+   "title": "关于2026年下半年计算机水平考试（CCT）报名工作的通知",
+   "url": "https://www.cuhf.edu.cn/jwc/2026/1130/c90a37649/page.htm",
+   "date": "2026-11-30",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T11:23:48.038Z",
+   "unit": "教务"
+  },
+  {
+   "id": "75c289c436e875c8",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4134013615",
+   "title": "关于2026-2027学年第一学期B段（第13-15周）考试安排的通知",
+   "url": "https://www.cuhf.edu.cn/jwc/2026/1124/c90a37529/page.htm",
+   "date": "2026-11-24",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T11:23:48.038Z",
+   "unit": "教务"
+  },
+  {
+   "id": "38f07bf96a25146b",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4134013615",
+   "title": "学生课程缓考申请表",
+   "url": "https://www.cuhf.edu.cn/jwc/2026/1015/c95a36636/page.htm",
+   "date": "2026-10-15",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T11:23:48.038Z",
+   "unit": "教务"
+  },
+  {
+   "id": "50876594ec6295d0",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4134013615",
+   "title": "毕业班分流培养管理平台",
+   "url": "https://hfcssx.v.chaoxing.com",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:23:48.038Z",
+   "unit": "教务"
+  },
+  {
+   "id": "194e3d9a6af3e7e8",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4134013615",
+   "title": "毕业设计（论文）系统",
+   "url": "https://co.gocheck.cn/13615",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:23:48.038Z",
+   "unit": "教务"
+  }
+ ]
 }

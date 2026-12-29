@@ -3,15 +3,23 @@
  "name": "重庆大学",
  "province": "重庆市",
  "city": "",
- "generatedAt": "2026-12-26T06:33:38.216Z",
- "total": 0,
- "bySource": [],
+ "generatedAt": "2026-12-29T04:56:30.238Z",
+ "total": 1,
+ "bySource": [
+  {
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "count": 1
+  }
+ ],
  "units": [
   {
    "id": "教务",
    "name": "教务",
-   "sources": [],
-   "count": 0
+   "sources": [
+    "教务·通知公告"
+   ],
+   "count": 1
   }
  ],
  "sourceCatalog": [
@@ -25,12 +33,28 @@
  "sourceChecks": {
   "jwc-tzgg": {
    "name": "教务·通知公告",
-   "checkedAt": "2026-12-14T04:09:44.099Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-28T11:32:44.558Z",
+   "lastSuccessAt": "2026-12-28T11:32:44.558Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 30
   }
  },
- "items": []
+ "items": [
+  {
+   "id": "a2265eaf8dff0877",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "cqc",
+   "title": "｜ 浏览数： 2026届毕业生授位照片下载通知",
+   "url": "https://www.cqu.edu.cn/info/1631/67781.htm",
+   "date": "2026-06-28",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:32:44.561Z",
+   "unit": "教务"
+  }
+ ]
 }

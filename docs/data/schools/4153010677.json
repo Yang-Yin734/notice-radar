@@ -3,10 +3,24 @@
  "name": "西南林业大学",
  "province": "云南省",
  "city": "昆明市",
- "generatedAt": "2026-12-26T06:33:38.216Z",
- "total": 0,
- "bySource": [],
+ "generatedAt": "2026-12-29T04:56:30.238Z",
+ "total": 3,
+ "bySource": [
+  {
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "count": 3
+  }
+ ],
  "units": [
+  {
+   "id": "教务",
+   "name": "教务",
+   "sources": [
+    "教务·通知公告"
+   ],
+   "count": 3
+  },
   {
    "id": "材料与化学工程学院",
    "name": "材料与化学工程学院",
@@ -16,12 +30,6 @@
   {
    "id": "机械与交通学院",
    "name": "机械与交通学院",
-   "sources": [],
-   "count": 0
-  },
-  {
-   "id": "教务",
-   "name": "教务",
    "sources": [],
    "count": 0
   },
@@ -97,12 +105,58 @@
  "sourceChecks": {
   "jwc-tzgg": {
    "name": "教务·通知公告",
-   "checkedAt": "2026-12-14T04:11:18.200Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-28T11:24:36.936Z",
+   "lastSuccessAt": "2026-12-28T11:24:36.936Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 20
   }
  },
- "items": []
+ "items": [
+  {
+   "id": "fc8a164716c7c987",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4153010677",
+   "title": "【学科竞赛】关于第十二届全国大学生生命科学竞赛（科学探究类）报名的通知",
+   "url": "https://jwc.swfu.edu.cn/info/1461/11121.htm",
+   "date": "2026-12-22",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:24:36.941Z",
+   "unit": "教务"
+  },
+  {
+   "id": "4fd0f866fb3e5f85",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4153010677",
+   "title": "2026年高本“3+2”贯通培养学生转段考核成绩公示",
+   "url": "https://jwc.swfu.edu.cn/info/1461/10971.htm",
+   "date": "2026-11-18",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:24:36.941Z",
+   "unit": "教务"
+  },
+  {
+   "id": "8ca50f9b5a479b99",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4153010677",
+   "title": "关于2026年新增学士学位授权专业的公示",
+   "url": "https://jwc.swfu.edu.cn/info/1461/10871.htm",
+   "date": "2026-10-29",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T11:24:36.941Z",
+   "unit": "教务"
+  }
+ ]
 }

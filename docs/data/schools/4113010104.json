@@ -3,15 +3,23 @@
  "name": "邢台学院",
  "province": "河北省",
  "city": "邢台市",
- "generatedAt": "2026-12-26T06:33:38.216Z",
- "total": 0,
- "bySource": [],
+ "generatedAt": "2026-12-29T04:56:30.238Z",
+ "total": 1,
+ "bySource": [
+  {
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "count": 1
+  }
+ ],
  "units": [
   {
    "id": "教务",
    "name": "教务",
-   "sources": [],
-   "count": 0
+   "sources": [
+    "教务·通知公告"
+   ],
+   "count": 1
   },
   {
    "id": "马克思主义学院",
@@ -73,12 +81,28 @@
  "sourceChecks": {
   "jwc-tzgg": {
    "name": "教务·通知公告",
-   "checkedAt": "2026-12-14T03:57:23.657Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-28T11:23:05.471Z",
+   "lastSuccessAt": "2026-12-28T11:23:05.471Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 5
   }
  },
- "items": []
+ "items": [
+  {
+   "id": "f50c05cbc56a44cc",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4113010104",
+   "title": "2026年秋季学期转专业情况公示",
+   "url": "https://jwc.xttc.edu.cn/info/1381/14592.htm",
+   "date": "2026-09-16",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:23:05.473Z",
+   "unit": "教务"
+  }
+ ]
 }

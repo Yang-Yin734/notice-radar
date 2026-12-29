@@ -3,15 +3,23 @@
  "name": "武汉商学院",
  "province": "湖北省",
  "city": "武汉市",
- "generatedAt": "2026-12-26T06:33:38.216Z",
- "total": 0,
- "bySource": [],
+ "generatedAt": "2026-12-29T04:56:30.238Z",
+ "total": 1,
+ "bySource": [
+  {
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "count": 1
+  }
+ ],
  "units": [
   {
    "id": "教务",
    "name": "教务",
-   "sources": [],
-   "count": 0
+   "sources": [
+    "教务·通知公告"
+   ],
+   "count": 1
   }
  ],
  "sourceCatalog": [
@@ -25,12 +33,28 @@
  "sourceChecks": {
   "jwc-tzgg": {
    "name": "教务·通知公告",
-   "checkedAt": "2026-12-26T06:32:51.246Z",
-   "lastSuccessAt": "2026-12-26T06:32:51.246Z",
+   "checkedAt": "2026-12-28T11:24:08.780Z",
+   "lastSuccessAt": "2026-12-28T11:24:08.780Z",
    "outcome": "ok",
    "status": 200,
    "items": 15
   }
  },
- "items": []
+ "items": [
+  {
+   "id": "7ee6cbfa738f8c63",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4142011654",
+   "title": "我校召开2025年毕业生座谈会",
+   "url": "https://jwc.wbu.edu.cn/2025/0710/c2432a82131/page.htm",
+   "date": "2025-07-10",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:24:08.782Z",
+   "unit": "教务"
+  }
+ ]
 }

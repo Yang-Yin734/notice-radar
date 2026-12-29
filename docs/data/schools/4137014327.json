@@ -3,15 +3,23 @@
  "name": "青岛电影学院",
  "province": "山东省",
  "city": "青岛市",
- "generatedAt": "2026-12-26T06:33:38.216Z",
- "total": 0,
- "bySource": [],
+ "generatedAt": "2026-12-29T04:56:30.238Z",
+ "total": 5,
+ "bySource": [
+  {
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "count": 5
+  }
+ ],
  "units": [
   {
    "id": "教务",
    "name": "教务",
-   "sources": [],
-   "count": 0
+   "sources": [
+    "教务·通知公告"
+   ],
+   "count": 5
   }
  ],
  "sourceCatalog": [
@@ -25,12 +33,88 @@
  "sourceChecks": {
   "jwc-tzgg": {
    "name": "教务·通知公告",
-   "checkedAt": "2026-12-26T06:24:54.467Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-28T11:24:01.500Z",
+   "lastSuccessAt": "2026-12-28T11:24:01.500Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 6
   }
  },
- "items": []
+ "items": [
+  {
+   "id": "f64cb1fc5383b9fd",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4137014327",
+   "title": "2026new 12/07 关于公布青岛电影学院党委宣传部融媒体中心第九届学生记者团队名单的...",
+   "url": "https://www.qdfa.edu.cn/html/xyfw/xygg/11972.html",
+   "date": "2026-12-07",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:24:01.502Z",
+   "unit": "教务"
+  },
+  {
+   "id": "8bf191f976e1afb1",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4137014327",
+   "title": "2026new 07/24 青岛电影学院2027届毕业联合创作项目入围剧本公示",
+   "url": "https://www.qdfa.edu.cn/html/xyfw/xygg/11815.html",
+   "date": "2026-07-24",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:24:01.502Z",
+   "unit": "教务"
+  },
+  {
+   "id": "d6115cd38045c10c",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4137014327",
+   "title": "2026new 07/24 关于同意张晶晶等同学转专业的公示",
+   "url": "https://www.qdfa.edu.cn/html/xyfw/xygg/11814.html",
+   "date": "2026-07-24",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:24:01.502Z",
+   "unit": "教务"
+  },
+  {
+   "id": "ba4c77e6dcdac598",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4137014327",
+   "title": "2026new 07/10 关于准予2026届全日制普通本科生、专科生毕业的决定",
+   "url": "https://www.qdfa.edu.cn/html/xyfw/xygg/11782.html",
+   "date": "2026-07-10",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:24:01.502Z",
+   "unit": "教务"
+  },
+  {
+   "id": "37b7b742888d0eb6",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4137014327",
+   "title": "2026new 07/10 关于授予2026届本科毕业生学士学位的决定",
+   "url": "https://www.qdfa.edu.cn/html/xyfw/xygg/11781.html",
+   "date": "2026-07-10",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T11:24:01.502Z",
+   "unit": "教务"
+  }
+ ]
 }

@@ -3,15 +3,23 @@
  "name": "西安医学院",
  "province": "陕西省",
  "city": "西安市",
- "generatedAt": "2026-12-26T06:33:38.216Z",
- "total": 0,
- "bySource": [],
+ "generatedAt": "2026-12-29T04:56:30.238Z",
+ "total": 6,
+ "bySource": [
+  {
+   "sourceId": "jwc-tzgg",
+   "sourceName": "校级·通知公告",
+   "count": 6
+  }
+ ],
  "units": [
   {
    "id": "校级",
    "name": "校级",
-   "sources": [],
-   "count": 0
+   "sources": [
+    "校级·通知公告"
+   ],
+   "count": 6
   }
  ],
  "sourceCatalog": [
@@ -22,6 +30,106 @@
    "unit": "校级"
   }
  ],
- "sourceChecks": {},
- "items": []
+ "sourceChecks": {
+  "jwc-tzgg": {
+   "name": "校级·通知公告",
+   "checkedAt": "2026-12-28T11:24:43.324Z",
+   "lastSuccessAt": "2026-12-28T11:24:43.324Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 15
+  }
+ },
+ "items": [
+  {
+   "id": "b3d0cffccaa28832",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "校级·通知公告",
+   "school": "4161011840",
+   "title": "西安医学院2025年省级本科教育教学成果奖拟推荐结果公示",
+   "url": "https://www.xiyi.edu.cn/info/1047/21116.htm",
+   "date": "2025-09-10",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:24:43.329Z",
+   "unit": "校级"
+  },
+  {
+   "id": "f5495a83f0716f3d",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "校级·通知公告",
+   "school": "4161011840",
+   "title": "关于西安医学院2025年度本科专业增设的公示",
+   "url": "https://www.xiyi.edu.cn/info/1047/20752.htm",
+   "date": "2025-07-11",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:24:43.329Z",
+   "unit": "校级"
+  },
+  {
+   "id": "163760a16a89c25b",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "校级·通知公告",
+   "school": "4161011840",
+   "title": "西安医学院2025年同等学力人员申请硕士学位报名通知",
+   "url": "https://www.xiyi.edu.cn/info/1047/19510.htm",
+   "date": "2025-02-17",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T11:24:43.329Z",
+   "unit": "校级"
+  },
+  {
+   "id": "1d082cc8d9473196",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "校级·通知公告",
+   "school": "4161011840",
+   "title": "西安医学院考点（6145）2025年全国硕士研究生招生考试公告",
+   "url": "http://yjsc.xiyi.edu.cn/info/1030/3610.htm",
+   "date": "2024-12-17",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T11:24:43.329Z",
+   "unit": "校级"
+  },
+  {
+   "id": "718ed1d439779584",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "校级·通知公告",
+   "school": "4161011840",
+   "title": "2024年研究生学业奖学金校级公示",
+   "url": "https://www.xiyi.edu.cn/info/1047/19097.htm",
+   "date": "2024-12-09",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T11:24:43.329Z",
+   "unit": "校级"
+  },
+  {
+   "id": "e33e1e7f9aec97a2",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "校级·通知公告",
+   "school": "4161011840",
+   "title": "2024年研究生国家奖学金（第二批）校级公示",
+   "url": "https://www.xiyi.edu.cn/info/1047/18923.htm",
+   "date": "2024-11-18",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T11:24:43.329Z",
+   "unit": "校级"
+  }
+ ]
 }

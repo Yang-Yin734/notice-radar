@@ -3,15 +3,23 @@
  "name": "大连大学",
  "province": "辽宁省",
  "city": "大连市",
- "generatedAt": "2026-12-26T06:33:38.216Z",
- "total": 0,
- "bySource": [],
+ "generatedAt": "2026-12-29T04:56:30.238Z",
+ "total": 4,
+ "bySource": [
+  {
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "count": 4
+  }
+ ],
  "units": [
   {
    "id": "教务",
    "name": "教务",
-   "sources": [],
-   "count": 0
+   "sources": [
+    "教务·通知公告"
+   ],
+   "count": 4
   },
   {
    "id": "软件工程学院",
@@ -61,12 +69,73 @@
  "sourceChecks": {
   "jwc-tzgg": {
    "name": "教务·通知公告",
-   "checkedAt": "2026-12-14T03:59:06.095Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-28T11:23:18.590Z",
+   "lastSuccessAt": "2026-12-28T11:23:18.590Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 10
   }
  },
- "items": []
+ "items": [
+  {
+   "id": "f72a0886ec97cb68",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4121011258",
+   "title": "教务通知[2026]116号关于2027年3月份全国计算机等级考试报名的通知",
+   "url": "https://jwc.dlu.edu.cn/info/1054/4082.htm",
+   "date": "2026-12-22",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T11:23:18.592Z",
+   "unit": "教务"
+  },
+  {
+   "id": "f1537cfa4e97a6a8",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4121011258",
+   "title": "教务通知[2026]115号关于2027年优秀本科学生转专业相关事宜的通知",
+   "url": "https://jwc.dlu.edu.cn/copy_1_content.jsp?urltype=news.NewsContentUrl&wbtreeid=1054&wbnewsid=4080",
+   "date": "2026-12-22",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:23:18.592Z",
+   "unit": "教务"
+  },
+  {
+   "id": "b359010530864ba2",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4121011258",
+   "title": "教务通知[2026]112号2026-2027学年第二学期选课工作安排",
+   "url": "https://jwc.dlu.edu.cn/copy_1_content.jsp?urltype=news.NewsContentUrl&wbtreeid=1054&wbnewsid=4075",
+   "date": "2026-12-16",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T11:23:18.592Z",
+   "unit": "教务"
+  },
+  {
+   "id": "0e6d09e5eb7ebab7",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4121011258",
+   "title": "教务通知[2026]110号关于开展《大连大学本科生大学英语四六级考试工作奖励办法》征求意见工作的通知",
+   "url": "https://jwc.dlu.edu.cn/copy_1_content.jsp?urltype=news.NewsContentUrl&wbtreeid=1054&wbnewsid=4063",
+   "date": "2026-12-08",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T11:23:18.592Z",
+   "unit": "教务"
+  }
+ ]
 }

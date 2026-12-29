@@ -3,10 +3,24 @@
  "name": "深圳大学",
  "province": "广东省",
  "city": "深圳市",
- "generatedAt": "2026-12-26T06:33:38.216Z",
- "total": 0,
- "bySource": [],
+ "generatedAt": "2026-12-29T04:56:30.238Z",
+ "total": 5,
+ "bySource": [
+  {
+   "sourceId": "tzgg",
+   "sourceName": "学校·通知公告",
+   "count": 5
+  }
+ ],
  "units": [
+  {
+   "id": "学校",
+   "name": "学校",
+   "sources": [
+    "学校·通知公告"
+   ],
+   "count": 5
+  },
   {
    "id": "材料学院",
    "name": "材料学院",
@@ -52,12 +66,6 @@
   {
    "id": "心理学院",
    "name": "心理学院",
-   "sources": [],
-   "count": 0
-  },
-  {
-   "id": "学校",
-   "name": "学校",
    "sources": [],
    "count": 0
   }
@@ -185,12 +193,88 @@
   },
   "tzgg": {
    "name": "学校·通知公告",
-   "checkedAt": "2026-12-14T04:22:46.199Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-28T11:24:18.728Z",
+   "lastSuccessAt": "2026-12-28T11:24:18.728Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 10
   }
  },
- "items": []
+ "items": [
+  {
+   "id": "aa903698504a7ad3",
+   "sourceId": "tzgg",
+   "sourceName": "学校·通知公告",
+   "school": "szu",
+   "title": "2027年全国硕士研究生招生考试深圳大学考点路线指引说明",
+   "url": "https://mp.weixin.qq.com/s/G2KILgROWI59A12HFiiJCQ",
+   "date": "2026-12-12",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T11:24:18.730Z",
+   "unit": "学校"
+  },
+  {
+   "id": "630798f1955e061e",
+   "sourceId": "tzgg",
+   "sourceName": "学校·通知公告",
+   "school": "szu",
+   "title": "提灯引航，聚梦成光｜2027 “深生不息计划”寒招报名启动， 等你赴约！",
+   "url": "https://mp.weixin.qq.com/s/TXtP7oiKsr51XsOqmoy--A",
+   "date": "2026-10-26",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:24:18.730Z",
+   "unit": "学校"
+  },
+  {
+   "id": "3790a2cd9e8ad321",
+   "sourceId": "tzgg",
+   "sourceName": "学校·通知公告",
+   "school": "szu",
+   "title": "9日预报名！深圳大学2027年硕士研究生招生章程发布",
+   "url": "https://mp.weixin.qq.com/s/heNa1rVJdQZZHx6clBfZXQ",
+   "date": "2026-10-08",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:24:18.730Z",
+   "unit": "学校"
+  },
+  {
+   "id": "63984c988e37646a",
+   "sourceId": "tzgg",
+   "sourceName": "学校·通知公告",
+   "school": "szu",
+   "title": "关于推荐作品参加第十五届“挑战杯”中国大学生创业计划竞赛东北振兴产业升级专项...",
+   "url": "https://www.szu.edu.cn/info/1154/21034.htm",
+   "date": "2026-08-14",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:24:18.730Z",
+   "unit": "学校"
+  },
+  {
+   "id": "ebf3927ed74800c1",
+   "sourceId": "tzgg",
+   "sourceName": "学校·通知公告",
+   "school": "szu",
+   "title": "关于推荐作品参加第十五届“挑战杯”中国大学生创业计划竞赛的公示",
+   "url": "https://www.szu.edu.cn/info/1154/20989.htm",
+   "date": "2026-06-22",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:24:18.730Z",
+   "unit": "学校"
+  }
+ ]
 }

@@ -3,15 +3,23 @@
  "name": "广州华商学院",
  "province": "广东省",
  "city": "广州市",
- "generatedAt": "2026-12-26T06:33:38.216Z",
- "total": 0,
- "bySource": [],
+ "generatedAt": "2026-12-29T04:56:30.238Z",
+ "total": 7,
+ "bySource": [
+  {
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "count": 7
+  }
+ ],
  "units": [
   {
    "id": "教务",
    "name": "教务",
-   "sources": [],
-   "count": 0
+   "sources": [
+    "教务·通知公告"
+   ],
+   "count": 7
   },
   {
    "id": "马克思主义学院",
@@ -61,12 +69,118 @@
  "sourceChecks": {
   "jwc-tzgg": {
    "name": "教务·通知公告",
-   "checkedAt": "2026-12-14T04:08:58.254Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-28T11:24:20.532Z",
+   "lastSuccessAt": "2026-12-28T11:24:20.532Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 12
   }
  },
- "items": []
+ "items": [
+  {
+   "id": "8da82c5a0c25fceb",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4144012621",
+   "title": "2026-2027学年第一学期放假前学籍异动办理安排通知",
+   "url": "https://jwc.gzhs.edu.cn/info/1970/7726.htm",
+   "date": "2026-12-10",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T11:24:20.542Z",
+   "unit": "教务"
+  },
+  {
+   "id": "e572361b55dec8b6",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4144012621",
+   "title": "广州华商学院教务处关于开展2026-2027学年第二学期转专业工作的通知",
+   "url": "https://jwc.gzhs.edu.cn/info/1970/7721.htm",
+   "date": "2026-11-29",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:24:20.542Z",
+   "unit": "教务"
+  },
+  {
+   "id": "f5ce9851911ff2db",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4144012621",
+   "title": "关于组织2026年新生学信网核查本科学籍信息的通知",
+   "url": "https://mp.weixin.qq.com/s/EHeN3OcF9szDrATtOWq4tg",
+   "date": "2026-10-09",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T11:24:20.542Z",
+   "unit": "教务"
+  },
+  {
+   "id": "54c78e46d6019b53",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4144012621",
+   "title": "广州华商学院教务处关于公布2026年9月毕业换证考试申请学生名单的通知",
+   "url": "https://jwc.gzhs.edu.cn/info/1970/7194.htm",
+   "date": "2026-09-18",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T11:24:20.542Z",
+   "unit": "教务"
+  },
+  {
+   "id": "ce413cbd29ec90be",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4144012621",
+   "title": "2026-2027-1学期关于同意72同学转专业的公示",
+   "url": "https://jwc.gzhs.edu.cn/info/1970/7198.htm",
+   "date": "2026-07-21",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:24:20.542Z",
+   "unit": "教务"
+  },
+  {
+   "id": "8a6afc292fbcd9b6",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4144012621",
+   "title": "2026年三二分段专升本转段考试《专业能力考核》成绩公示的通知",
+   "url": "https://jwc.gzhs.edu.cn/info/1970/7199.htm",
+   "date": "2026-04-20",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T11:24:20.542Z",
+   "unit": "教务"
+  },
+  {
+   "id": "7e2ccbecad331a08",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4144012621",
+   "title": "2025-2026-2学期关于同意等8位退役复学学生转专业的公示",
+   "url": "https://jwc.gzhs.edu.cn/info/1970/7200.htm",
+   "date": "2026-04-01",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:24:20.542Z",
+   "unit": "教务"
+  }
+ ]
 }

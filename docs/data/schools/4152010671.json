@@ -3,10 +3,24 @@
  "name": "贵州财经大学",
  "province": "贵州省",
  "city": "贵阳市",
- "generatedAt": "2026-12-26T06:33:38.216Z",
- "total": 0,
- "bySource": [],
+ "generatedAt": "2026-12-29T04:56:30.238Z",
+ "total": 5,
+ "bySource": [
+  {
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "count": 5
+  }
+ ],
  "units": [
+  {
+   "id": "教务",
+   "name": "教务",
+   "sources": [
+    "教务·通知公告"
+   ],
+   "count": 5
+  },
   {
    "id": "大数据统计学院",
    "name": "大数据统计学院",
@@ -22,12 +36,6 @@
   {
    "id": "会计学院",
    "name": "会计学院",
-   "sources": [],
-   "count": 0
-  },
-  {
-   "id": "教务",
-   "name": "教务",
    "sources": [],
    "count": 0
   },
@@ -97,12 +105,88 @@
  "sourceChecks": {
   "jwc-tzgg": {
    "name": "教务·通知公告",
-   "checkedAt": "2026-12-14T04:11:01.268Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-28T11:24:34.408Z",
+   "lastSuccessAt": "2026-12-28T11:24:34.408Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 9
   }
  },
- "items": []
+ "items": [
+  {
+   "id": "3fbd4e781afded27",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4152010671",
+   "title": "关于2027年上半年全国计算机等级考试报名的通知",
+   "url": "https://jwc.gufe.edu.cn/info/1049/2012.htm",
+   "date": "2026-12-17",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T11:24:34.412Z",
+   "unit": "教务"
+  },
+  {
+   "id": "ae6332a1d94f4d1b",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4152010671",
+   "title": "关于贵州财经大学全国学校美育名师工作室拟推荐名单公示",
+   "url": "https://jwc.gufe.edu.cn/info/1049/1932.htm",
+   "date": "2026-10-31",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:24:34.412Z",
+   "unit": "教务"
+  },
+  {
+   "id": "f88a73c46b34952f",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4152010671",
+   "title": "关于贵州财经大学2026年度暑期夏令营成绩名单的公示",
+   "url": "https://jwc.gufe.edu.cn/info/1049/1560.htm",
+   "date": "2026-09-08",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:24:34.412Z",
+   "unit": "教务"
+  },
+  {
+   "id": "4143175420c35bb8",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4152010671",
+   "title": "关于2026年暑期学籍管理日常事务办理安排的通知",
+   "url": "https://jwc.gufe.edu.cn/info/1049/1536.htm",
+   "date": "2026-07-07",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T11:24:34.412Z",
+   "unit": "教务"
+  },
+  {
+   "id": "baeff0469cf267cf",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4152010671",
+   "title": "关于2026年3月全国计算机等级考试报名的通知",
+   "url": "https://jwc.gufe.edu.cn/info/1049/1545.htm",
+   "date": "2025-12-23",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T11:24:34.412Z",
+   "unit": "教务"
+  }
+ ]
 }

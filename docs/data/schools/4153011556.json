@@ -3,15 +3,23 @@
  "name": "文山学院",
  "province": "云南省",
  "city": "文山壮族苗族自治州",
- "generatedAt": "2026-12-26T06:33:38.216Z",
- "total": 0,
- "bySource": [],
+ "generatedAt": "2026-12-29T04:56:30.238Z",
+ "total": 4,
+ "bySource": [
+  {
+   "sourceId": "jwc-tzgg",
+   "sourceName": "校级·通知公告",
+   "count": 4
+  }
+ ],
  "units": [
   {
    "id": "校级",
    "name": "校级",
-   "sources": [],
-   "count": 0
+   "sources": [
+    "校级·通知公告"
+   ],
+   "count": 4
   }
  ],
  "sourceCatalog": [
@@ -22,6 +30,76 @@
    "unit": "校级"
   }
  ],
- "sourceChecks": {},
- "items": []
+ "sourceChecks": {
+  "jwc-tzgg": {
+   "name": "校级·通知公告",
+   "checkedAt": "2026-12-28T11:24:38.608Z",
+   "lastSuccessAt": "2026-12-28T11:24:38.608Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 15
+  }
+ },
+ "items": [
+  {
+   "id": "daa2553f241f9fce",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "校级·通知公告",
+   "school": "4153011556",
+   "title": "关于对 2026-2027 学年第 1 学期期末教学情况和期末考试秩序进行巡查的通知",
+   "url": "https://www.wsu.edu.cn/info/1121/64252.htm",
+   "date": "2026-12-21",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T11:24:38.609Z",
+   "unit": "校级"
+  },
+  {
+   "id": "f4766fe0086031ca",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "校级·通知公告",
+   "school": "4153011556",
+   "title": "关于开展2027届本科毕业论文（设计）中期检查的通知",
+   "url": "https://www.wsu.edu.cn/info/1121/63202.htm",
+   "date": "2026-11-18",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:24:38.609Z",
+   "unit": "校级"
+  },
+  {
+   "id": "1e8f6826c19a91e2",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "校级·通知公告",
+   "school": "4153011556",
+   "title": "关于对2025-2026学年第2学期期末教学情况和期末考试秩序进行巡查的通知",
+   "url": "https://www.wsu.edu.cn/info/1121/62342.htm",
+   "date": "2026-06-26",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T11:24:38.609Z",
+   "unit": "校级"
+  },
+  {
+   "id": "ecfe88b1cd9c0def",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "校级·通知公告",
+   "school": "4153011556",
+   "title": "关于开展课程材料、毕业论文（设计）和实习实践材料专项检查督查的通知",
+   "url": "https://www.wsu.edu.cn/info/1121/62312.htm",
+   "date": "2026-04-07",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:24:38.609Z",
+   "unit": "校级"
+  }
+ ]
 }

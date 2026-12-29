@@ -35,6 +35,48 @@ export const PER_SCHOOL_FLOOR = 8;
 
 export const emptyHistory = (): History => ({ version: 1, updatedAt: new Date(0).toISOString(), items: [] });
 
+/**
+ * 热数据切片：全站主包 `docs/dashboard-data.json` 只保留最近 `days` 天（默认 90 天）
+ * 的条目，同时每所学校保底留最新 `perSchoolFloor` 条（默认 15 条），避免单文件随
+ * 全国 800+ 所累积无限膨胀。分校 JSON 仍从完整 `data/history.json` 构建。
+ */
+export function sliceHotHistory<
+  T extends { school?: string; date?: string | null; firstSeenAt?: string },
+>(
+  items: T[],
+  options: { days?: number; perSchoolFloor?: number; now?: Date } = {},
+): T[] {
+  const days = options.days ?? 90;
+  const perSchoolFloor = options.perSchoolFloor ?? 15;
+  const now = options.now ?? new Date();
+  const cutoff = new Date(now.getTime() - days * 86400000 + 8 * 3600000).toISOString().slice(0, 10);
+
+  const keep = new Set<number>();
+  const bySchool = new Map<string, { index: number; key: string }[]>();
+
+  for (let i = 0; i < items.length; i += 1) {
+    const it = items[i];
+    const day = it.date || (it.firstSeenAt ? it.firstSeenAt.slice(0, 10) : '');
+    if (day && day >= cutoff) keep.add(i);
+    const sid = it.school || 'default';
+    let list = bySchool.get(sid);
+    if (!list) {
+      list = [];
+      bySchool.set(sid, list);
+    }
+    list.push({ index: i, key: day || it.firstSeenAt || '' });
+  }
+
+  for (const list of bySchool.values()) {
+    list.sort((a, b) => (a.key < b.key ? 1 : a.key > b.key ? -1 : a.index - b.index));
+    for (const slot of list.slice(0, perSchoolFloor)) {
+      keep.add(slot.index);
+    }
+  }
+
+  return items.filter((_, i) => keep.has(i));
+}
+
 export function loadHistory(file: string = DEFAULT_HISTORY_FILE): History {
   try {
     const parsed = JSON.parse(fs.readFileSync(file, 'utf8')) as Partial<History>;

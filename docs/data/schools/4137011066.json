@@ -3,10 +3,24 @@
  "name": "烟台大学",
  "province": "山东省",
  "city": "烟台市",
- "generatedAt": "2026-12-26T06:33:38.216Z",
- "total": 0,
- "bySource": [],
+ "generatedAt": "2026-12-29T04:56:30.238Z",
+ "total": 7,
+ "bySource": [
+  {
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "count": 7
+  }
+ ],
  "units": [
+  {
+   "id": "教务",
+   "name": "教务",
+   "sources": [
+    "教务·通知公告"
+   ],
+   "count": 7
+  },
   {
    "id": "法学院",
    "name": "法学院",
@@ -16,12 +30,6 @@
   {
    "id": "计算机与控制工程学院",
    "name": "计算机与控制工程学院",
-   "sources": [],
-   "count": 0
-  },
-  {
-   "id": "教务",
-   "name": "教务",
    "sources": [],
    "count": 0
   },
@@ -97,11 +105,11 @@
  "sourceChecks": {
   "jwc-tzgg": {
    "name": "教务·通知公告",
-   "checkedAt": "2026-12-26T06:22:52.611Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-28T11:23:57.967Z",
+   "lastSuccessAt": "2026-12-28T11:23:57.967Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 10
   },
   "math-tzgg": {
    "name": "数学与信息科学学院·通知公告",
@@ -152,5 +160,111 @@
    "items": 0
   }
  },
- "items": []
+ "items": [
+  {
+   "id": "5dea23d76fc7088b",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4137011066",
+   "title": "关于2021年下半年在校生普通话水平测试报名的通知",
+   "url": "https://jwc.ytu.edu.cn/info/1197/2771.htm",
+   "date": "2021-11-18",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:23:57.971Z",
+   "unit": "教务"
+  },
+  {
+   "id": "4f79cf8abc7946e1",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4137011066",
+   "title": "关于2021年上半年在校生普通话水平测试报名的通知",
+   "url": "https://jwc.ytu.edu.cn/info/1197/2772.htm",
+   "date": "2021-05-27",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:23:57.971Z",
+   "unit": "教务"
+  },
+  {
+   "id": "c0b3573c963f59fe",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4137011066",
+   "title": "关于2020年下半年在校生普通话水平测试报名的通知",
+   "url": "https://jwc.ytu.edu.cn/info/1197/2773.htm",
+   "date": "2020-10-30",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:23:57.971Z",
+   "unit": "教务"
+  },
+  {
+   "id": "9ad77e2d1f819e15",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4137011066",
+   "title": "关于2019年下半年在校生普通话水平测试报名的通知",
+   "url": "https://jwc.ytu.edu.cn/info/1197/2774.htm",
+   "date": "2019-12-02",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:23:57.971Z",
+   "unit": "教务"
+  },
+  {
+   "id": "b3db4347ec3790e6",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4137011066",
+   "title": "关于组织2019年教师普通话水平测试报名的通知",
+   "url": "https://jwc.ytu.edu.cn/info/1197/2775.htm",
+   "date": "2019-10-24",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:23:57.971Z",
+   "unit": "教务"
+  },
+  {
+   "id": "4917f8f872b7dd5e",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4137011066",
+   "title": "关于2019年上半年在校生普通话水平测试报名的通知",
+   "url": "https://jwc.ytu.edu.cn/info/1197/2776.htm",
+   "date": "2019-04-17",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:23:57.971Z",
+   "unit": "教务"
+  },
+  {
+   "id": "76a02aea3c8a6a9d",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4137011066",
+   "title": "关于组织2018年教师普通话水平测试报名的通知",
+   "url": "https://jwc.ytu.edu.cn/info/1197/2777.htm",
+   "date": "2018-10-29",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:23:57.971Z",
+   "unit": "教务"
+  }
+ ]
 }

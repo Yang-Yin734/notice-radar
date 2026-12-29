@@ -3,15 +3,23 @@
  "name": "泉州师范学院",
  "province": "福建省",
  "city": "泉州市",
- "generatedAt": "2026-12-26T06:33:38.216Z",
- "total": 0,
- "bySource": [],
+ "generatedAt": "2026-12-29T04:56:30.238Z",
+ "total": 7,
+ "bySource": [
+  {
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "count": 7
+  }
+ ],
  "units": [
   {
    "id": "教务",
    "name": "教务",
-   "sources": [],
-   "count": 0
+   "sources": [
+    "教务·通知公告"
+   ],
+   "count": 7
   }
  ],
  "sourceCatalog": [
@@ -25,12 +33,118 @@
  "sourceChecks": {
   "jwc-tzgg": {
    "name": "教务·通知公告",
-   "checkedAt": "2026-12-14T04:03:26.634Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-28T11:23:49.620Z",
+   "lastSuccessAt": "2026-12-28T11:23:49.620Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 28
   }
  },
- "items": []
+ "items": [
+  {
+   "id": "c12f556799f431c2",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4135010399",
+   "title": "泉州师范学院专业实习成绩评定表、鉴定表（非师范专业）",
+   "url": "https://www.qztc.edu.cn/jwc/2026/1225/c1026a297830/page.htm",
+   "date": "2026-12-25",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:23:49.624Z",
+   "unit": "教务"
+  },
+  {
+   "id": "7b03376227ba0db2",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4135010399",
+   "title": "泉州师范学院教育实习成绩评定表、鉴定表（师范专业）",
+   "url": "https://www.qztc.edu.cn/jwc/2026/1225/c1026a297835/page.htm",
+   "date": "2026-12-25",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:23:49.624Z",
+   "unit": "教务"
+  },
+  {
+   "id": "6ac5486ce1caa5e4",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4135010399",
+   "title": "关于申请新增学士学位授权专业的公示",
+   "url": "https://www.qztc.edu.cn/jwc/2026/1224/c1025a297812/page.htm",
+   "date": "2026-12-24",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T11:23:49.624Z",
+   "unit": "教务"
+  },
+  {
+   "id": "6400eb610e1103d5",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4135010399",
+   "title": "关于2027年上半年全国计算机等级考试报名的通知",
+   "url": "https://www.qztc.edu.cn/jwc/2026/1222/c1025a297771/page.htm",
+   "date": "2026-12-22",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T11:23:49.624Z",
+   "unit": "教务"
+  },
+  {
+   "id": "8d4a5db553e5e72d",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4135010399",
+   "title": "关于开展2026-2027学年度本科毕业论文（设计）抽检送审工作的通知",
+   "url": "https://www.qztc.edu.cn/jwc/2026/1215/c1025a297589/page.htm",
+   "date": "2026-12-15",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:23:49.624Z",
+   "unit": "教务"
+  },
+  {
+   "id": "ac056a36ff8be627",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4135010399",
+   "title": "关于做好2027年春季学期本科生转专业工作的通知",
+   "url": "https://www.qztc.edu.cn/jwc/2026/1215/c1025a297587/page.htm",
+   "date": "2026-12-15",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:23:49.624Z",
+   "unit": "教务"
+  },
+  {
+   "id": "d0dfed972a5234fe",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4135010399",
+   "title": "泉州师范学院关于印发《泉州师范学院学位授予实施细则》的通知",
+   "url": "https://www.qztc.edu.cn/jwc/2026/0831/c1022a295123/page.htm",
+   "date": "2026-08-31",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T11:23:49.624Z",
+   "unit": "教务"
+  }
+ ]
 }

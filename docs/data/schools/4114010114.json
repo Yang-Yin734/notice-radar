@@ -3,15 +3,23 @@
  "name": "山西医科大学",
  "province": "山西省",
  "city": "太原市",
- "generatedAt": "2026-12-26T06:33:38.216Z",
- "total": 0,
- "bySource": [],
+ "generatedAt": "2026-12-29T04:56:30.238Z",
+ "total": 6,
+ "bySource": [
+  {
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "count": 6
+  }
+ ],
  "units": [
   {
    "id": "教务",
    "name": "教务",
-   "sources": [],
-   "count": 0
+   "sources": [
+    "教务·通知公告"
+   ],
+   "count": 6
   }
  ],
  "sourceCatalog": [
@@ -25,12 +33,103 @@
  "sourceChecks": {
   "jwc-tzgg": {
    "name": "教务·通知公告",
-   "checkedAt": "2026-12-14T03:57:54.621Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-28T11:23:10.207Z",
+   "lastSuccessAt": "2026-12-28T11:23:10.207Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 22
   }
  },
- "items": []
+ "items": [
+  {
+   "id": "642adcee1b63acc1",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4114010114",
+   "title": "关于进一步规范考试期间监考教师履职行为和考生考试行为的通知",
+   "url": "https://www.sxmu.edu.cn/jwc/info/1003/4153.htm",
+   "date": "2026-12-04",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T11:23:10.221Z",
+   "unit": "教务"
+  },
+  {
+   "id": "e1f9a80a9ef37f7d",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4114010114",
+   "title": "关于2026~2027学年第一学期普通话水平测试考试的通知",
+   "url": "https://www.sxmu.edu.cn/jwc/info/1003/4127.htm",
+   "date": "2026-10-22",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T11:23:10.221Z",
+   "unit": "教务"
+  },
+  {
+   "id": "eb650db944be58ea",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4114010114",
+   "title": "关于选调2026年农村订单定向免费培养医学生结果的公示",
+   "url": "https://www.sxmu.edu.cn/jwc/info/1003/4125.htm",
+   "date": "2026-10-14",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:23:10.221Z",
+   "unit": "教务"
+  },
+  {
+   "id": "8cb964ae541be8f7",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4114010114",
+   "title": "山西医科大学关于 2026 年下半年普通话水平测试报名的通知",
+   "url": "https://www.sxmu.edu.cn/jwc/info/1003/4119.htm",
+   "date": "2026-09-16",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:23:10.221Z",
+   "unit": "教务"
+  },
+  {
+   "id": "ca772cbd13eaae85",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4114010114",
+   "title": "关于2026年度山西省高等学校教学改革创新项目（思想政治理论课）申报推荐结果的公示",
+   "url": "https://www.sxmu.edu.cn/jwc/info/1003/4109.htm",
+   "date": "2026-07-13",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:23:10.221Z",
+   "unit": "教务"
+  },
+  {
+   "id": "1543123cb8483805",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4114010114",
+   "title": "山西医科大学关于申报2026年高等教育（本科）国家级教学成果奖的公示",
+   "url": "https://www.sxmu.edu.cn/jwc/info/1003/4073.htm",
+   "date": "2026-06-22",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:23:10.221Z",
+   "unit": "教务"
+  }
+ ]
 }

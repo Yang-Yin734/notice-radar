@@ -3,10 +3,24 @@
  "name": "福建理工大学",
  "province": "福建省",
  "city": "福州市",
- "generatedAt": "2026-12-26T06:33:38.216Z",
- "total": 0,
- "bySource": [],
+ "generatedAt": "2026-12-29T04:56:30.238Z",
+ "total": 5,
+ "bySource": [
+  {
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "count": 5
+  }
+ ],
  "units": [
+  {
+   "id": "教务",
+   "name": "教务",
+   "sources": [
+    "教务·通知公告"
+   ],
+   "count": 5
+  },
   {
    "id": "电子电气与物理学院",
    "name": "电子电气与物理学院",
@@ -28,12 +42,6 @@
   {
    "id": "机械与汽车工程学院",
    "name": "机械与汽车工程学院",
-   "sources": [],
-   "count": 0
-  },
-  {
-   "id": "教务",
-   "name": "教务",
    "sources": [],
    "count": 0
   },
@@ -97,12 +105,88 @@
  "sourceChecks": {
   "jwc-tzgg": {
    "name": "教务·通知公告",
-   "checkedAt": "2026-12-14T04:03:21.023Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-28T11:23:48.995Z",
+   "lastSuccessAt": "2026-12-28T11:23:48.995Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 21
   }
  },
- "items": []
+ "items": [
+  {
+   "id": "36f6dab8b183db5d",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4135010388",
+   "title": "关于2026-2027学年第二学期全校性公共选修课选课的通知",
+   "url": "https://jwc.fjut.edu.cn/2026/1228/c12007a276001/page.htm",
+   "date": "2026-12-22",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T11:23:48.998Z",
+   "unit": "教务"
+  },
+  {
+   "id": "de9d315292c24d90",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4135010388",
+   "title": "关于翟翊辰等5位学生转专业情况的公示",
+   "url": "https://jwc.fjut.edu.cn/2026/1207/c12008a274776/page.htm",
+   "date": "2026-12-07",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:23:48.998Z",
+   "unit": "教务"
+  },
+  {
+   "id": "86d96d01e8cbd821",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4135010388",
+   "title": "福建理工大学2027年毕业（学位）证书封皮、内芯印刷服务校内网上竞价(综合成交)（XNWJ2026046）成交结果公告",
+   "url": "https://www.yuncaitong.cn/publish/2026/11/20/20MWONNPKVEHKPIK.shtml",
+   "date": "2026-11-21",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T11:23:48.998Z",
+   "unit": "教务"
+  },
+  {
+   "id": "f11d72c233898e73",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4135010388",
+   "title": "福建理工大学召开转专业工作领导小组会议暨转专业工作部署会",
+   "url": "https://www.fjut.edu.cn/2026/1119/c561a273903/page.htm",
+   "date": "2026-11-19",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:23:48.998Z",
+   "unit": "教务"
+  },
+  {
+   "id": "b137d21cd19f5c94",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4135010388",
+   "title": "福建理工大学2026～2027学年本科生转专业工作方案",
+   "url": "https://jwc.fjut.edu.cn/2026/1117/c12008a273774/page.htm",
+   "date": "2026-11-17",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:23:48.998Z",
+   "unit": "教务"
+  }
+ ]
 }

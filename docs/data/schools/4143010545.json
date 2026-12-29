@@ -3,15 +3,23 @@
  "name": "湘南学院",
  "province": "湖南省",
  "city": "郴州市",
- "generatedAt": "2026-12-26T06:33:38.216Z",
- "total": 0,
- "bySource": [],
+ "generatedAt": "2026-12-29T04:56:30.238Z",
+ "total": 5,
+ "bySource": [
+  {
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "count": 5
+  }
+ ],
  "units": [
   {
    "id": "教务",
    "name": "教务",
-   "sources": [],
-   "count": 0
+   "sources": [
+    "教务·通知公告"
+   ],
+   "count": 5
   }
  ],
  "sourceCatalog": [
@@ -25,12 +33,88 @@
  "sourceChecks": {
   "jwc-tzgg": {
    "name": "教务·通知公告",
-   "checkedAt": "2026-12-14T04:07:47.993Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-28T11:24:13.511Z",
+   "lastSuccessAt": "2026-12-28T11:24:13.511Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 29
   }
  },
- "items": []
+ "items": [
+  {
+   "id": "24bffe8b761e36b3",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4143010545",
+   "title": "关于湘南学院2027届本科毕业生申请创新创业实践成果替代毕业论文（设计）评审结果的公示",
+   "url": "https://jwc.xnu.edu.cn/2026_12/21_10/content-112522.shtml",
+   "date": "2026-12-21",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:24:13.513Z",
+   "unit": "教务"
+  },
+  {
+   "id": "82d74293d2c6ece8",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4143010545",
+   "title": "湘南学院2026年专升本招生考试普通计划拟录取名单公示",
+   "url": "https://jwc.xnu.edu.cn/2026_05/25_15/content-107280.shtml",
+   "date": "2026-05-25",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T11:24:13.513Z",
+   "unit": "教务"
+  },
+  {
+   "id": "14ab49488cc85b5e",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4143010545",
+   "title": "湘南学院2026年专升本考试免试生职业技能测试方案",
+   "url": "https://jwc.xnu.edu.cn/2026_03/25_16/content-105790.shtml",
+   "date": "2026-03-25",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T11:24:13.513Z",
+   "unit": "教务"
+  },
+  {
+   "id": "0435b4413d07794d",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4143010545",
+   "title": "湘南学院2026年专升本招生考试缴费通知",
+   "url": "https://jwc.xnu.edu.cn/2026_03/25_10/content-105819.shtml",
+   "date": "2026-03-25",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T11:24:13.513Z",
+   "unit": "教务"
+  },
+  {
+   "id": "834a7841c5a92e7f",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4143010545",
+   "title": "湘南学院2025级学生转专业结果公示",
+   "url": "https://jwc.xnu.edu.cn/2026_03/12_12/content-105394.shtml",
+   "date": "2026-03-12",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:24:13.513Z",
+   "unit": "教务"
+  }
+ ]
 }

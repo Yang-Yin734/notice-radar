@@ -3,15 +3,23 @@
  "name": "甘肃警察学院",
  "province": "甘肃省",
  "city": "兰州市",
- "generatedAt": "2026-12-26T06:33:38.216Z",
- "total": 0,
- "bySource": [],
+ "generatedAt": "2026-12-29T04:56:30.238Z",
+ "total": 4,
+ "bySource": [
+  {
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "count": 4
+  }
+ ],
  "units": [
   {
    "id": "教务",
    "name": "教务",
-   "sources": [],
-   "count": 0
+   "sources": [
+    "教务·通知公告"
+   ],
+   "count": 4
   }
  ],
  "sourceCatalog": [
@@ -22,6 +30,76 @@
    "unit": "教务"
   }
  ],
- "sourceChecks": {},
- "items": []
+ "sourceChecks": {
+  "jwc-tzgg": {
+   "name": "教务·通知公告",
+   "checkedAt": "2026-12-28T11:24:47.012Z",
+   "lastSuccessAt": "2026-12-28T11:24:47.012Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 10
+  }
+ },
+ "items": [
+  {
+   "id": "c58b1fd5a1589b94",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4162012834",
+   "title": "甘肃警察学院26年高校人才提升公示",
+   "url": "https://www.gsjcxy.edu.cn/jwc/info/1644/7592.htm",
+   "date": "2026-11-16",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:24:47.014Z",
+   "unit": "教务"
+  },
+  {
+   "id": "ea0d4db6c145d7ac",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4162012834",
+   "title": "2026年8、9月甘肃警察学院教师教学课时量公示",
+   "url": "https://www.gsjcxy.edu.cn/jwc/info/1644/7401.htm",
+   "date": "2026-10-20",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:24:47.014Z",
+   "unit": "教务"
+  },
+  {
+   "id": "9b546bd0e5c535c9",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4162012834",
+   "title": "2026年6、7月甘肃警察学院教师教学工作量公示",
+   "url": "https://www.gsjcxy.edu.cn/jwc/info/1644/7391.htm",
+   "date": "2026-07-20",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:24:47.014Z",
+   "unit": "教务"
+  },
+  {
+   "id": "cc773e2a674ec574",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4162012834",
+   "title": "2026年6、7月甘肃警察学院教师教学工作量公示",
+   "url": "https://www.gsjcxy.edu.cn/jwc/info/1644/7702.htm",
+   "date": "2026-07-17",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:24:47.014Z",
+   "unit": "教务"
+  }
+ ]
 }

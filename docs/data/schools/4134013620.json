@@ -3,15 +3,23 @@
  "name": "淮北理工学院",
  "province": "安徽省",
  "city": "淮北市",
- "generatedAt": "2026-12-26T06:33:38.216Z",
- "total": 0,
- "bySource": [],
+ "generatedAt": "2026-12-29T04:56:30.238Z",
+ "total": 1,
+ "bySource": [
+  {
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "count": 1
+  }
+ ],
  "units": [
   {
    "id": "教务",
    "name": "教务",
-   "sources": [],
-   "count": 0
+   "sources": [
+    "教务·通知公告"
+   ],
+   "count": 1
   }
  ],
  "sourceCatalog": [
@@ -22,6 +30,31 @@
    "unit": "教务"
   }
  ],
- "sourceChecks": {},
- "items": []
+ "sourceChecks": {
+  "jwc-tzgg": {
+   "name": "教务·通知公告",
+   "checkedAt": "2026-12-28T11:23:48.392Z",
+   "lastSuccessAt": "2026-12-28T11:23:48.392Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 14
+  }
+ },
+ "items": [
+  {
+   "id": "2def6a0d9b82ac2c",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4134013620",
+   "title": "淮北理工学院修订后的新章程公示",
+   "url": "https://hblgxy.edu.cn/info/1029/7973.htm",
+   "date": "2026-12-14",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:23:48.394Z",
+   "unit": "教务"
+  }
+ ]
 }

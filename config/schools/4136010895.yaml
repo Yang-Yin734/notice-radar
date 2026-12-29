@@ -10,8 +10,8 @@ sources:
     adapter: html-list
     collectOnly: true
     selectors:
-      item: 'ul.flex li'
-      title: 'h3'
+      item: 'ul li'
+      title: 'p'
       link: 'a@href'
       date: 'span'
     include: [选课, 退课, 补选, 重修, 缓考, 补考, 考试, 四六级, 成绩, 学籍, 毕业, 学位, 推免, 保研, 奖学金, 助学金, 报名, 公示, 名单, 转专业]

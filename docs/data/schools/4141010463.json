@@ -3,10 +3,24 @@
  "name": "河南工业大学",
  "province": "河南省",
  "city": "郑州市",
- "generatedAt": "2026-12-26T06:33:38.216Z",
- "total": 0,
- "bySource": [],
+ "generatedAt": "2026-12-29T04:56:30.238Z",
+ "total": 3,
+ "bySource": [
+  {
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "count": 3
+  }
+ ],
  "units": [
+  {
+   "id": "教务",
+   "name": "教务",
+   "sources": [
+    "教务·通知公告"
+   ],
+   "count": 3
+  },
   {
    "id": "材料科学与工程学院",
    "name": "材料科学与工程学院",
@@ -34,12 +48,6 @@
   {
    "id": "环境工程学院",
    "name": "环境工程学院",
-   "sources": [],
-   "count": 0
-  },
-  {
-   "id": "教务",
-   "name": "教务",
    "sources": [],
    "count": 0
   },
@@ -145,12 +153,58 @@
   },
   "jwc-tzgg": {
    "name": "教务·通知公告",
-   "checkedAt": "2026-12-26T06:25:21.978Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-28T11:24:01.042Z",
+   "lastSuccessAt": "2026-12-28T11:24:01.042Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 18
   }
  },
- "items": []
+ "items": [
+  {
+   "id": "08805fc8651eb2fb",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4141010463",
+   "title": "巡察整改情况公示",
+   "url": "https://jwc.haut.edu.cn/content.jsp?urltype=news.NewsContentUrl&wbtreeid=1114&wbnewsid=16091",
+   "date": "2026-12-21",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:24:01.045Z",
+   "unit": "教务"
+  },
+  {
+   "id": "788508e873b8e67a",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4141010463",
+   "title": "关于2026年12月全国大学英语四、六级考试有关事宜的通知",
+   "url": "https://jwc.haut.edu.cn/content.jsp?urltype=news.NewsContentUrl&wbtreeid=1114&wbnewsid=16051",
+   "date": "2026-12-09",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T11:24:01.045Z",
+   "unit": "教务"
+  },
+  {
+   "id": "c9d54141cea3fd93",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4141010463",
+   "title": "河工大政教〔2024〕47号-《河南工业大学本科学生转专业管理办...",
+   "url": "https://jwc.haut.edu.cn/content.jsp?urltype=news.NewsContentUrl&wbtreeid=1113&wbnewsid=9881",
+   "date": "2025-03-25",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:24:01.045Z",
+   "unit": "教务"
+  }
+ ]
 }

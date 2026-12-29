@@ -3,15 +3,23 @@
  "name": "乐山师范学院",
  "province": "四川省",
  "city": "乐山市",
- "generatedAt": "2026-12-26T06:33:38.216Z",
- "total": 0,
- "bySource": [],
+ "generatedAt": "2026-12-29T04:56:30.238Z",
+ "total": 3,
+ "bySource": [
+  {
+   "sourceId": "jwc-tzgg",
+   "sourceName": "校级·通知公告",
+   "count": 3
+  }
+ ],
  "units": [
   {
    "id": "校级",
    "name": "校级",
-   "sources": [],
-   "count": 0
+   "sources": [
+    "校级·通知公告"
+   ],
+   "count": 3
   }
  ],
  "sourceCatalog": [
@@ -22,6 +30,61 @@
    "unit": "校级"
   }
  ],
- "sourceChecks": {},
- "items": []
+ "sourceChecks": {
+  "jwc-tzgg": {
+   "name": "校级·通知公告",
+   "checkedAt": "2026-12-28T11:24:31.219Z",
+   "lastSuccessAt": "2026-12-28T11:24:31.219Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 10
+  }
+ },
+ "items": [
+  {
+   "id": "f6eb97cf0b4e1f20",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "校级·通知公告",
+   "school": "4151010649",
+   "title": "关于四川省2027年上半年中小学教师资格考试（笔试）报名的通知",
+   "url": "https://www.lsnu.edu.cn/info/1039/15441.htm",
+   "date": "2026-12-25",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T11:24:31.221Z",
+   "unit": "校级"
+  },
+  {
+   "id": "948acc41afd749d3",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "校级·通知公告",
+   "school": "4151010649",
+   "title": "关于2026年职称评审结果的公示",
+   "url": "https://www.lsnu.edu.cn/info/1039/15251.htm",
+   "date": "2026-12-22",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:24:31.221Z",
+   "unit": "校级"
+  },
+  {
+   "id": "9f90f7979a3c4184",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "校级·通知公告",
+   "school": "4151010649",
+   "title": "关于2027年全国硕士研究生招生考试期间海棠校区北校区实行交通管制的通告",
+   "url": "https://www.lsnu.edu.cn/info/1039/15101.htm",
+   "date": "2026-12-16",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T11:24:31.221Z",
+   "unit": "校级"
+  }
+ ]
 }

@@ -3,15 +3,23 @@
  "name": "杭州职业技术大学",
  "province": "浙江省",
  "city": "杭州市",
- "generatedAt": "2026-12-26T06:33:38.216Z",
- "total": 0,
- "bySource": [],
+ "generatedAt": "2026-12-29T04:56:30.238Z",
+ "total": 5,
+ "bySource": [
+  {
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "count": 5
+  }
+ ],
  "units": [
   {
    "id": "教务",
    "name": "教务",
-   "sources": [],
-   "count": 0
+   "sources": [
+    "教务·通知公告"
+   ],
+   "count": 5
   }
  ],
  "sourceCatalog": [
@@ -22,6 +30,91 @@
    "unit": "教务"
   }
  ],
- "sourceChecks": {},
- "items": []
+ "sourceChecks": {
+  "jwc-tzgg": {
+   "name": "教务·通知公告",
+   "checkedAt": "2026-12-28T11:23:45.001Z",
+   "lastSuccessAt": "2026-12-28T11:23:45.001Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 10
+  }
+ },
+ "items": [
+  {
+   "id": "56ced2ae8a35c920",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4133012872",
+   "title": "2026年12月20日电工（四级）职业技能等级认定成绩公示",
+   "url": "https://www.hzvtc.edu.cn/info/1044/34656.htm",
+   "date": "2026-12-24",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:23:45.009Z",
+   "unit": "教务"
+  },
+  {
+   "id": "87f82a02787f3db0",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4133012872",
+   "title": "2026年12月20日电工（三级）职业技能等级认定成绩公示",
+   "url": "https://www.hzvtc.edu.cn/info/1044/34655.htm",
+   "date": "2026-12-24",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:23:45.009Z",
+   "unit": "教务"
+  },
+  {
+   "id": "7ad87fcc27aff5e7",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4133012872",
+   "title": "2026年12月19日电工（三级）职业技能等级认定成绩公示",
+   "url": "https://www.hzvtc.edu.cn/info/1044/34654.htm",
+   "date": "2026-12-24",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:23:45.009Z",
+   "unit": "教务"
+  },
+  {
+   "id": "33bf38c7a96910f5",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4133012872",
+   "title": "2026年12月工业废水处理工三级（高级）职业技能等级认定考生信息公示",
+   "url": "https://www.hzvtc.edu.cn/info/1044/34580.htm",
+   "date": "2026-12-21",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:23:45.009Z",
+   "unit": "教务"
+  },
+  {
+   "id": "df65165a5feb719f",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4133012872",
+   "title": "2026年12月27日电工（三级）职业技能等级认定考生信息公示",
+   "url": "https://www.hzvtc.edu.cn/info/1044/34564.htm",
+   "date": "2026-12-18",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:23:45.009Z",
+   "unit": "教务"
+  }
+ ]
 }

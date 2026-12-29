@@ -3,10 +3,24 @@
  "name": "吉林建筑大学",
  "province": "吉林省",
  "city": "长春市",
- "generatedAt": "2026-12-26T06:33:38.216Z",
- "total": 0,
- "bySource": [],
+ "generatedAt": "2026-12-29T04:56:30.238Z",
+ "total": 7,
+ "bySource": [
+  {
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "count": 7
+  }
+ ],
  "units": [
+  {
+   "id": "教务",
+   "name": "教务",
+   "sources": [
+    "教务·通知公告"
+   ],
+   "count": 7
+  },
   {
    "id": "测绘与勘查工程学院",
    "name": "测绘与勘查工程学院",
@@ -28,12 +42,6 @@
   {
    "id": "建筑与规划学院",
    "name": "建筑与规划学院",
-   "sources": [],
-   "count": 0
-  },
-  {
-   "id": "教务",
-   "name": "教务",
    "sources": [],
    "count": 0
   },
@@ -97,12 +105,118 @@
  "sourceChecks": {
   "jwc-tzgg": {
    "name": "教务·通知公告",
-   "checkedAt": "2026-12-14T03:59:32.477Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-28T11:23:20.602Z",
+   "lastSuccessAt": "2026-12-28T11:23:20.602Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 17
   }
  },
- "items": []
+ "items": [
+  {
+   "id": "75b93c0bc4384a20",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4122010191",
+   "title": "关于2027年上半年（第79次）全国计算机等级考试报名工作的通知",
+   "url": "https://jwc.jlju.edu.cn/info/1551/15581.htm",
+   "date": "2026-12-25",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T11:23:20.608Z",
+   "unit": "教务"
+  },
+  {
+   "id": "b331e156629cda6c",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4122010191",
+   "title": "关于2026年度吉林建筑大学教育科学规划课题立项名单公示的通知",
+   "url": "https://jwc.jlju.edu.cn/info/1551/15551.htm",
+   "date": "2026-12-18",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:23:20.608Z",
+   "unit": "教务"
+  },
+  {
+   "id": "9a9e198e020c3126",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4122010191",
+   "title": "关于2026-2027学年第二学期学科基础选修课和专业教育选修课选课的通知",
+   "url": "https://jwc.jlju.edu.cn/info/1551/15441.htm",
+   "date": "2026-11-23",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T11:23:20.608Z",
+   "unit": "教务"
+  },
+  {
+   "id": "86e51c50cf358ea7",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4122010191",
+   "title": "关于第三批校级校外实践教学基地拟立项建设名单的公示",
+   "url": "https://jwc.jlju.edu.cn/info/1551/15431.htm",
+   "date": "2026-11-18",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:23:20.608Z",
+   "unit": "教务"
+  },
+  {
+   "id": "7e3a07e36b330ca8",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4122010191",
+   "title": "关于对学校第三批产业教授拟聘任名单的公示",
+   "url": "https://jwc.jlju.edu.cn/info/1551/15421.htm",
+   "date": "2026-11-18",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:23:20.608Z",
+   "unit": "教务"
+  },
+  {
+   "id": "d2575f28404f92e3",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4122010191",
+   "title": "关于2026-2027学年第一学期开放实验课程选课的通知",
+   "url": "https://jwc.jlju.edu.cn/info/1551/15321.htm",
+   "date": "2026-10-19",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T11:23:20.608Z",
+   "unit": "教务"
+  },
+  {
+   "id": "b05279841e226eda",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4122010191",
+   "title": "关于推荐申报吉林省高等教育“科技+人文” 教学典型案例公示的通知",
+   "url": "https://jwc.jlju.edu.cn/info/1551/15271.htm",
+   "date": "2026-09-27",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:23:20.608Z",
+   "unit": "教务"
+  }
+ ]
 }

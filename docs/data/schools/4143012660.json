@@ -3,15 +3,23 @@
  "name": "湖南工程学院应用技术学院",
  "province": "湖南省",
  "city": "湘潭市",
- "generatedAt": "2026-12-26T06:33:38.216Z",
- "total": 0,
- "bySource": [],
+ "generatedAt": "2026-12-29T04:56:30.238Z",
+ "total": 5,
+ "bySource": [
+  {
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "count": 5
+  }
+ ],
  "units": [
   {
    "id": "教务",
    "name": "教务",
-   "sources": [],
-   "count": 0
+   "sources": [
+    "教务·通知公告"
+   ],
+   "count": 5
   }
  ],
  "sourceCatalog": [
@@ -22,6 +30,91 @@
    "unit": "教务"
   }
  ],
- "sourceChecks": {},
- "items": []
+ "sourceChecks": {
+  "jwc-tzgg": {
+   "name": "教务·通知公告",
+   "checkedAt": "2026-12-28T11:24:14.999Z",
+   "lastSuccessAt": "2026-12-28T11:24:14.999Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 10
+  }
+ },
+ "items": [
+  {
+   "id": "55d7d0df5690dba3",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4143012660",
+   "title": "关于周子婷转学的公示",
+   "url": "https://hnieyy.hnie.edu.cn/info/1015/8756.htm",
+   "date": "2026-12-14",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:24:15.002Z",
+   "unit": "教务"
+  },
+  {
+   "id": "50a63ce73ace6f4a",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4143012660",
+   "title": "2026-关于同意丁学斌等8同学放弃入学的决定公示",
+   "url": "https://hnieyy.hnie.edu.cn/info/1015/8681.htm",
+   "date": "2026-09-30",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:24:15.002Z",
+   "unit": "教务"
+  },
+  {
+   "id": "a650b1d6464c254b",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4143012660",
+   "title": "关于同意周慧君等36名学生放弃入学资格的公示决定",
+   "url": "https://hnieyy.hnie.edu.cn/info/1015/8293.htm",
+   "date": "2025-10-15",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:24:15.002Z",
+   "unit": "教务"
+  },
+  {
+   "id": "d44783ab66d3c1c8",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4143012660",
+   "title": "关于启动2026届本科毕业设计（论文）工作的通知",
+   "url": "https://hnieyy.hnie.edu.cn/info/1015/8281.htm",
+   "date": "2025-09-17",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:24:15.002Z",
+   "unit": "教务"
+  },
+  {
+   "id": "edae05d6a91a5b41",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4143012660",
+   "title": "关于开展2025届院级本科优秀毕业设计(论文)评选的通知",
+   "url": "https://hnieyy.hnie.edu.cn/info/1015/8143.htm",
+   "date": "2025-04-28",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:24:15.002Z",
+   "unit": "教务"
+  }
+ ]
 }

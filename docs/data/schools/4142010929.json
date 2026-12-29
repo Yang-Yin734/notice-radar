@@ -3,15 +3,23 @@
  "name": "湖北医药学院",
  "province": "湖北省",
  "city": "十堰市",
- "generatedAt": "2026-12-26T06:33:38.216Z",
- "total": 0,
- "bySource": [],
+ "generatedAt": "2026-12-29T04:56:30.238Z",
+ "total": 4,
+ "bySource": [
+  {
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "count": 4
+  }
+ ],
  "units": [
   {
    "id": "教务",
    "name": "教务",
-   "sources": [],
-   "count": 0
+   "sources": [
+    "教务·通知公告"
+   ],
+   "count": 4
   }
  ],
  "sourceCatalog": [
@@ -25,12 +33,73 @@
  "sourceChecks": {
   "jwc-tzgg": {
    "name": "教务·通知公告",
-   "checkedAt": "2026-12-26T06:32:26.995Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-28T11:24:07.817Z",
+   "lastSuccessAt": "2026-12-28T11:24:07.817Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 14
   }
  },
- "items": []
+ "items": [
+  {
+   "id": "aa99b61285b772e1",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4142010929",
+   "title": "关于2027年上半年全国计算机等级考试报名工作的通知",
+   "url": "https://jwc.hbmu.edu.cn/2026/1218/c1145a175260/page.htm",
+   "date": "2026-12-18",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T11:24:07.819Z",
+   "unit": "教务"
+  },
+  {
+   "id": "7538bfee7e762784",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4142010929",
+   "title": "关于进一步加强CET考试考风考纪宣传教育的通知 （CET262）",
+   "url": "https://jwc.hbmu.edu.cn/2026/1201/c1145a174858/page.htm",
+   "date": "2026-12-01",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T11:24:07.819Z",
+   "unit": "教务"
+  },
+  {
+   "id": "fc6c26c519df9814",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4142010929",
+   "title": "关于做好期中考试及结业考试工作的通知",
+   "url": "https://jwc.hbmu.edu.cn/2026/1125/c1145a174650/page.htm",
+   "date": "2026-11-25",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T11:24:07.819Z",
+   "unit": "教务"
+  },
+  {
+   "id": "93141945179c7dac",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4142010929",
+   "title": "关于2026-2027学年第一学期考试安排发布的通知",
+   "url": "https://jwc.hbmu.edu.cn/2026/1112/c1145a174322/page.htm",
+   "date": "2026-11-12",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T11:24:07.819Z",
+   "unit": "教务"
+  }
+ ]
 }

@@ -3,19 +3,27 @@
  "name": "内蒙古民族大学",
  "province": "内蒙古自治区",
  "city": "通辽市",
- "generatedAt": "2026-12-26T06:33:38.216Z",
- "total": 0,
- "bySource": [],
- "units": [
+ "generatedAt": "2026-12-29T04:56:30.238Z",
+ "total": 5,
+ "bySource": [
   {
-   "id": "化学与材料学院",
-   "name": "化学与材料学院",
-   "sources": [],
-   "count": 0
-  },
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "count": 5
+  }
+ ],
+ "units": [
   {
    "id": "教务",
    "name": "教务",
+   "sources": [
+    "教务·通知公告"
+   ],
+   "count": 5
+  },
+  {
+   "id": "化学与材料学院",
+   "name": "化学与材料学院",
    "sources": [],
    "count": 0
   },
@@ -97,12 +105,88 @@
  "sourceChecks": {
   "jwc-tzgg": {
    "name": "教务·通知公告",
-   "checkedAt": "2026-12-14T03:58:24.206Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-28T11:23:14.275Z",
+   "lastSuccessAt": "2026-12-28T11:23:14.275Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 21
   }
  },
- "items": []
+ "items": [
+  {
+   "id": "2cdf4dedd00471ac",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4115010136",
+   "title": "2025年秋季学期期末考试日程安排汇总表",
+   "url": "https://jiaowu.imun.edu.cn/info/1030/1684.htm",
+   "date": "2026-01-05",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T11:23:14.285Z",
+   "unit": "教务"
+  },
+  {
+   "id": "5dd78519be867076",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4115010136",
+   "title": "2026年全国硕士研究生招生考试（初试）封楼通知",
+   "url": "https://jiaowu.imun.edu.cn/info/1030/1068.htm",
+   "date": "2025-12-19",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T11:23:14.285Z",
+   "unit": "教务"
+  },
+  {
+   "id": "6ba5aed9dff6d7a0",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4115010136",
+   "title": "2026年全国硕士研究生考试监考教师报到时间地点一览表",
+   "url": "https://jiaowu.imun.edu.cn/info/1030/1066.htm",
+   "date": "2025-12-19",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T11:23:14.285Z",
+   "unit": "教务"
+  },
+  {
+   "id": "0bae2adc8cb67287",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4115010136",
+   "title": "2025年12月大学英语四六级考试监考教师报到时间地点一览表",
+   "url": "https://jiaowu.imun.edu.cn/info/1030/1065.htm",
+   "date": "2025-12-12",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T11:23:14.285Z",
+   "unit": "教务"
+  },
+  {
+   "id": "b0c7f2ae6c8c2eb9",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4115010136",
+   "title": "2025年下半年全国大学英语四六级考试封楼通知",
+   "url": "https://jiaowu.imun.edu.cn/info/1030/1064.htm",
+   "date": "2025-12-12",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T11:23:14.285Z",
+   "unit": "教务"
+  }
+ ]
 }

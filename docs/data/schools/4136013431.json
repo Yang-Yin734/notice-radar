@@ -3,19 +3,27 @@
  "name": "南昌交通学院",
  "province": "江西省",
  "city": "南昌市",
- "generatedAt": "2026-12-26T06:33:38.216Z",
- "total": 0,
- "bySource": [],
- "units": [
+ "generatedAt": "2026-12-29T04:56:30.238Z",
+ "total": 5,
+ "bySource": [
   {
-   "id": "交通运输学院",
-   "name": "交通运输学院",
-   "sources": [],
-   "count": 0
-  },
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "count": 5
+  }
+ ],
+ "units": [
   {
    "id": "教务",
    "name": "教务",
+   "sources": [
+    "教务·通知公告"
+   ],
+   "count": 5
+  },
+  {
+   "id": "交通运输学院",
+   "name": "交通运输学院",
    "sources": [],
    "count": 0
   },
@@ -82,6 +90,91 @@
    "unit": "文法学院"
   }
  ],
- "sourceChecks": {},
- "items": []
+ "sourceChecks": {
+  "jwc-tzgg": {
+   "name": "教务·通知公告",
+   "checkedAt": "2026-12-28T11:23:55.261Z",
+   "lastSuccessAt": "2026-12-28T11:23:55.261Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 10
+  }
+ },
+ "items": [
+  {
+   "id": "1449e123065aa1af",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4136013431",
+   "title": "关于2020-2024年立项校级教学团队答辩结果的公示",
+   "url": "https://jwc.ncjti.edu.cn/info/1025/2979.htm",
+   "date": "2026-12-28",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T11:23:55.264Z",
+   "unit": "教务"
+  },
+  {
+   "id": "ba369b5b9fdccee0",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4136013431",
+   "title": "关于公布“书香润心·阅见未来”大学生读书征文大赛暨读书分享活动获奖名单的通知",
+   "url": "https://jwc.ncjti.edu.cn/info/1025/2977.htm",
+   "date": "2026-12-28",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:23:55.264Z",
+   "unit": "教务"
+  },
+  {
+   "id": "7e2406e9f6c2ea89",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4136013431",
+   "title": "关于2026年新增学士学位授予专业的公示",
+   "url": "https://jwc.ncjti.edu.cn/info/1025/2967.htm",
+   "date": "2026-12-18",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T11:23:55.264Z",
+   "unit": "教务"
+  },
+  {
+   "id": "7a0a595bca0e37b8",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4136013431",
+   "title": "关于第二期试题库建设项目验收结果的公示",
+   "url": "https://jwc.ncjti.edu.cn/info/1025/2961.htm",
+   "date": "2026-12-16",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:23:55.264Z",
+   "unit": "教务"
+  },
+  {
+   "id": "b507856f9be261b2",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4136013431",
+   "title": "补办学历证明书及学位证明书流程图示",
+   "url": "https://jwc.ncjti.edu.cn/info/1025/1779.htm",
+   "date": "2024-08-21",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T11:23:55.264Z",
+   "unit": "教务"
+  }
+ ]
 }

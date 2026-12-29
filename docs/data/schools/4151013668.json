@@ -3,15 +3,23 @@
  "name": "成都理工大学工程技术学院",
  "province": "四川省",
  "city": "乐山市",
- "generatedAt": "2026-12-26T06:33:38.216Z",
- "total": 0,
- "bySource": [],
+ "generatedAt": "2026-12-29T04:56:30.238Z",
+ "total": 4,
+ "bySource": [
+  {
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "count": 4
+  }
+ ],
  "units": [
   {
    "id": "教务",
    "name": "教务",
-   "sources": [],
-   "count": 0
+   "sources": [
+    "教务·通知公告"
+   ],
+   "count": 4
   }
  ],
  "sourceCatalog": [
@@ -22,6 +30,76 @@
    "unit": "教务"
   }
  ],
- "sourceChecks": {},
- "items": []
+ "sourceChecks": {
+  "jwc-tzgg": {
+   "name": "教务·通知公告",
+   "checkedAt": "2026-12-28T11:24:31.699Z",
+   "lastSuccessAt": "2026-12-28T11:24:31.699Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 11
+  }
+ },
+ "items": [
+  {
+   "id": "6f4f7aadaab0022d",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4151013668",
+   "title": "成都理工大学工程技术学院12月学士学位授予名单公示",
+   "url": "https://jwc.cdutetc.cn/c/14f25e4a-e03a-4eb1-924a-9d1fb61dce0e.html",
+   "date": "2026-12-28",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T11:24:31.702Z",
+   "unit": "教务"
+  },
+  {
+   "id": "c0222a572486a755",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4151013668",
+   "title": "关于2027年上半年（第79次）全国计算机等级考试报名通知",
+   "url": "https://jwc.cdutetc.cn/c/a69068a5-a95e-4707-8d60-8aee4ee2e0c9.html",
+   "date": "2026-12-22",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T11:24:31.702Z",
+   "unit": "教务"
+  },
+  {
+   "id": "881a3d4d99822c01",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4151013668",
+   "title": "2027年“专升本”学生专科阶段专业成绩核算方案和排名规则",
+   "url": "https://jwc.cdutetc.cn/c/ce85e8b8-a216-410e-8f0b-8d74b17ba610.html",
+   "date": "2026-12-21",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:24:31.702Z",
+   "unit": "教务"
+  },
+  {
+   "id": "aafd60852ffe6b12",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4151013668",
+   "title": "四川省普通高校专升本《计算机基础》考试要求",
+   "url": "https://jwc.cdutetc.cn/c/183d5f4e-a9c7-481b-8dfd-bac56f02b9e9.html",
+   "date": "2023-09-13",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T11:24:31.702Z",
+   "unit": "教务"
+  }
+ ]
 }

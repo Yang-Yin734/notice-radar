@@ -3,10 +3,50 @@
  "name": "河北科技师范学院",
  "province": "河北省",
  "city": "秦皇岛市",
- "generatedAt": "2026-12-26T06:33:38.216Z",
- "total": 0,
- "bySource": [],
+ "generatedAt": "2026-12-29T04:56:30.238Z",
+ "total": 17,
+ "bySource": [
+  {
+   "sourceId": "law-tzgg",
+   "sourceName": "文法学院·通知公告",
+   "count": 10
+  },
+  {
+   "sourceId": "education-tzgg",
+   "sourceName": "教育学院·通知公告",
+   "count": 3
+  },
+  {
+   "sourceId": "life-tzgg",
+   "sourceName": "农学与生物科技学院·通知公告",
+   "count": 4
+  }
+ ],
  "units": [
+  {
+   "id": "文法学院",
+   "name": "文法学院",
+   "sources": [
+    "文法学院·通知公告"
+   ],
+   "count": 10
+  },
+  {
+   "id": "农学与生物科技学院",
+   "name": "农学与生物科技学院",
+   "sources": [
+    "农学与生物科技学院·通知公告"
+   ],
+   "count": 4
+  },
+  {
+   "id": "教育学院",
+   "name": "教育学院",
+   "sources": [
+    "教育学院·通知公告"
+   ],
+   "count": 3
+  },
   {
    "id": "海洋资源与环境学院",
    "name": "海洋资源与环境学院",
@@ -22,24 +62,6 @@
   {
    "id": "教务",
    "name": "教务",
-   "sources": [],
-   "count": 0
-  },
-  {
-   "id": "教育学院",
-   "name": "教育学院",
-   "sources": [],
-   "count": 0
-  },
-  {
-   "id": "农学与生物科技学院",
-   "name": "农学与生物科技学院",
-   "sources": [],
-   "count": 0
-  },
-  {
-   "id": "文法学院",
-   "name": "文法学院",
    "sources": [],
    "count": 0
   },
@@ -94,6 +116,319 @@
    "unit": "化学工程学院"
   }
  ],
- "sourceChecks": {},
- "items": []
+ "sourceChecks": {
+  "jwc-tzgg": {
+   "name": "教务·通知公告",
+   "checkedAt": "2026-12-28T11:31:51.762Z",
+   "lastSuccessAt": null,
+   "outcome": "network",
+   "status": null,
+   "items": 0
+  },
+  "education-tzgg": {
+   "name": "教育学院·通知公告",
+   "checkedAt": "2026-12-28T11:31:56.681Z",
+   "lastSuccessAt": "2026-12-28T11:31:56.681Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 44
+  },
+  "env-tzgg": {
+   "name": "海洋资源与环境学院·通知公告",
+   "checkedAt": "2026-12-28T11:31:56.681Z",
+   "lastSuccessAt": null,
+   "outcome": "network",
+   "status": null,
+   "items": 0
+  },
+  "law-tzgg": {
+   "name": "文法学院·通知公告",
+   "checkedAt": "2026-12-28T11:31:56.681Z",
+   "lastSuccessAt": "2026-12-28T11:31:56.681Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 10
+  },
+  "life-tzgg": {
+   "name": "农学与生物科技学院·通知公告",
+   "checkedAt": "2026-12-28T11:31:56.681Z",
+   "lastSuccessAt": "2026-12-28T11:31:56.681Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 7
+  },
+  "physics-tzgg": {
+   "name": "物理科学与技术学院·通知公告",
+   "checkedAt": "2026-12-28T11:31:56.681Z",
+   "lastSuccessAt": null,
+   "outcome": "network",
+   "status": null,
+   "items": 0
+  },
+  "chem-tzgg": {
+   "name": "化学工程学院·通知公告",
+   "checkedAt": "2026-12-28T11:31:56.681Z",
+   "lastSuccessAt": null,
+   "outcome": "network",
+   "status": null,
+   "items": 0
+  }
+ },
+ "items": [
+  {
+   "id": "96a6731b73aea9fc",
+   "sourceId": "law-tzgg",
+   "sourceName": "文法学院·通知公告",
+   "school": "4113010798",
+   "title": "文法学院2026年职称评审基层推荐结果公示",
+   "url": "https://wfxy.hevttc.edu.cn/info/1079/7394.htm",
+   "date": "2026-08-15",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:31:56.684Z",
+   "unit": "文法学院"
+  },
+  {
+   "id": "36bedc4d24e3bbb7",
+   "sourceId": "law-tzgg",
+   "sourceName": "文法学院·通知公告",
+   "school": "4113010798",
+   "title": "文法学院2025年津贴分配方案及明细公示",
+   "url": "https://wfxy.hevttc.edu.cn/info/1079/7365.htm",
+   "date": "2026-06-26",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:31:56.684Z",
+   "unit": "文法学院"
+  },
+  {
+   "id": "1dd3e23b13a230ce",
+   "sourceId": "law-tzgg",
+   "sourceName": "文法学院·通知公告",
+   "school": "4113010798",
+   "title": "关于全校优秀共产党员、优秀党务工作者、 先进基层党组织推荐对象的公示",
+   "url": "https://wfxy.hevttc.edu.cn/info/1079/7314.htm",
+   "date": "2026-06-01",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:31:56.684Z",
+   "unit": "文法学院"
+  },
+  {
+   "id": "f5bd5b6f2f5486b9",
+   "sourceId": "law-tzgg",
+   "sourceName": "文法学院·通知公告",
+   "school": "4113010798",
+   "title": "文法学院2026年师德标兵候选人公示",
+   "url": "https://wfxy.hevttc.edu.cn/info/1079/7263.htm",
+   "date": "2026-05-20",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:31:56.684Z",
+   "unit": "文法学院"
+  },
+  {
+   "id": "54795b990f099e4e",
+   "sourceId": "law-tzgg",
+   "sourceName": "文法学院·通知公告",
+   "school": "4113010798",
+   "title": "文法学院2025年度纵向科研业绩津贴公示",
+   "url": "https://wfxy.hevttc.edu.cn/info/1079/7239.htm",
+   "date": "2026-04-20",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:31:56.684Z",
+   "unit": "文法学院"
+  },
+  {
+   "id": "2405f31880583b21",
+   "sourceId": "law-tzgg",
+   "sourceName": "文法学院·通知公告",
+   "school": "4113010798",
+   "title": "文法学院2025年研究生工作量公示",
+   "url": "https://wfxy.hevttc.edu.cn/info/1079/7195.htm",
+   "date": "2026-03-13",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:31:56.684Z",
+   "unit": "文法学院"
+  },
+  {
+   "id": "e4fcf60c9c60ca94",
+   "sourceId": "law-tzgg",
+   "sourceName": "文法学院·通知公告",
+   "school": "4113010798",
+   "title": "文法学院2025-2026学年本科生转专业拟录取结果公示",
+   "url": "https://wfxy.hevttc.edu.cn/info/1079/7167.htm",
+   "date": "2026-01-21",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:31:56.684Z",
+   "unit": "文法学院"
+  },
+  {
+   "id": "75c3a4baa81002d7",
+   "sourceId": "law-tzgg",
+   "sourceName": "文法学院·通知公告",
+   "school": "4113010798",
+   "title": "文法学院2025年年度考核、师德考核结果公示",
+   "url": "https://wfxy.hevttc.edu.cn/info/1079/7159.htm",
+   "date": "2026-01-05",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:31:56.684Z",
+   "unit": "文法学院"
+  },
+  {
+   "id": "99ea0426b32d4692",
+   "sourceId": "law-tzgg",
+   "sourceName": "文法学院·通知公告",
+   "school": "4113010798",
+   "title": "文法学院2025年度党建述职报告、领导班子工作总结及领导干部个人述学述职述廉述法报告公示",
+   "url": "https://wfxy.hevttc.edu.cn/info/1079/7154.htm",
+   "date": "2025-12-30",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:31:56.684Z",
+   "unit": "文法学院"
+  },
+  {
+   "id": "eaee6b337fe8d826",
+   "sourceId": "law-tzgg",
+   "sourceName": "文法学院·通知公告",
+   "school": "4113010798",
+   "title": "关于文法学院民主推荐第八届教代会、工代会代表的结果公示",
+   "url": "https://wfxy.hevttc.edu.cn/info/1079/7114.htm",
+   "date": "2025-11-27",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:31:56.684Z",
+   "unit": "文法学院"
+  },
+  {
+   "id": "5843e71f2b53f6e8",
+   "sourceId": "education-tzgg",
+   "sourceName": "教育学院·通知公告",
+   "school": "4113010798",
+   "title": "关于开展2024年本科生国家励志奖学金、 国家助学金评审工作的通知栏目：通知公告发布时间：2024-09-06",
+   "url": "https://jyxy.hevttc.edu.cn/info/1011/7881.htm",
+   "date": "2024-09-06",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T11:31:56.684Z",
+   "unit": "教育学院"
+  },
+  {
+   "id": "93d0c9975427fd3d",
+   "sourceId": "education-tzgg",
+   "sourceName": "教育学院·通知公告",
+   "school": "4113010798",
+   "title": "关于开展2023年本科生国家励志奖学金、国家助学金评选工作的通知栏目：通知公告发布时间：2023-09-26",
+   "url": "https://jyxy.hevttc.edu.cn/info/1011/7878.htm",
+   "date": "2023-09-26",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T11:31:56.684Z",
+   "unit": "教育学院"
+  },
+  {
+   "id": "2cf0f25c34306595",
+   "sourceId": "education-tzgg",
+   "sourceName": "教育学院·通知公告",
+   "school": "4113010798",
+   "title": "关于开展2022年本科生国家励志奖学金、国家助学金评选工作的通知栏目：通知公告发布时间：2022-09-29",
+   "url": "https://jyxy.hevttc.edu.cn/info/1011/7876.htm",
+   "date": "2022-09-29",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T11:31:56.684Z",
+   "unit": "教育学院"
+  },
+  {
+   "id": "a92ad03764e937b5",
+   "sourceId": "life-tzgg",
+   "sourceName": "农学与生物科技学院·通知公告",
+   "school": "4113010798",
+   "title": "农学与生物科技学院2021届硕士研究生毕业论文答辩海报",
+   "url": "https://smkjxy.hevttc.edu.cn/info/1073/1048.htm",
+   "date": "2021-05-24",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T11:31:56.684Z",
+   "unit": "农学与生物科技学院"
+  },
+  {
+   "id": "0f54881a952b3c20",
+   "sourceId": "life-tzgg",
+   "sourceName": "农学与生物科技学院·通知公告",
+   "school": "4113010798",
+   "title": "农学与生物科技学院2019年津贴分配公示",
+   "url": "https://smkjxy.hevttc.edu.cn/info/1073/1047.htm",
+   "date": "2020-11-18",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:31:56.684Z",
+   "unit": "农学与生物科技学院"
+  },
+  {
+   "id": "263b44f6e2bef850",
+   "sourceId": "life-tzgg",
+   "sourceName": "农学与生物科技学院·通知公告",
+   "school": "4113010798",
+   "title": "农学与生物科技学院2020年职称评定推荐结果公示",
+   "url": "https://smkjxy.hevttc.edu.cn/info/1073/1046.htm",
+   "date": "2020-09-25",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:31:56.684Z",
+   "unit": "农学与生物科技学院"
+  },
+  {
+   "id": "2015a146df36a4b4",
+   "sourceId": "life-tzgg",
+   "sourceName": "农学与生物科技学院·通知公告",
+   "school": "4113010798",
+   "title": "请40岁以下青年教师做好参加“教学基本功竞赛”准备",
+   "url": "https://smkjxy.hevttc.edu.cn/info/1073/1045.htm",
+   "date": "2018-09-19",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:31:56.684Z",
+   "unit": "农学与生物科技学院"
+  }
+ ]
 }

@@ -3,15 +3,23 @@
  "name": "太原科技大学",
  "province": "山西省",
  "city": "太原市",
- "generatedAt": "2026-12-26T06:33:38.216Z",
- "total": 0,
- "bySource": [],
+ "generatedAt": "2026-12-29T04:56:30.238Z",
+ "total": 6,
+ "bySource": [
+  {
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "count": 6
+  }
+ ],
  "units": [
   {
    "id": "教务",
    "name": "教务",
-   "sources": [],
-   "count": 0
+   "sources": [
+    "教务·通知公告"
+   ],
+   "count": 6
   }
  ],
  "sourceCatalog": [
@@ -22,6 +30,106 @@
    "unit": "教务"
   }
  ],
- "sourceChecks": {},
- "items": []
+ "sourceChecks": {
+  "jwc-tzgg": {
+   "name": "教务·通知公告",
+   "checkedAt": "2026-12-28T11:23:09.370Z",
+   "lastSuccessAt": "2026-12-28T11:23:09.370Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 15
+  }
+ },
+ "items": [
+  {
+   "id": "a5bc0382eea2695c",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4114010109",
+   "title": "关于2026-2027学年第一学期期末考试有关事宜的通知",
+   "url": "https://jwc.tyust.edu.cn/info/1101/2682.htm",
+   "date": "2026-12-09",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T11:23:09.375Z",
+   "unit": "教务"
+  },
+  {
+   "id": "23d1741cfc5072df",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4114010109",
+   "title": "关于做好我校本科结业生申请学历证书及补授学士学位工作的通知",
+   "url": "https://jwc.tyust.edu.cn/info/1101/2663.htm",
+   "date": "2026-09-07",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T11:23:09.375Z",
+   "unit": "教务"
+  },
+  {
+   "id": "03da37aaef7f4668",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4114010109",
+   "title": "关于开展2026年微专业报名的通知",
+   "url": "https://jwc.tyust.edu.cn/info/1101/2647.htm",
+   "date": "2026-06-15",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:23:09.375Z",
+   "unit": "教务"
+  },
+  {
+   "id": "8d71266091942ae3",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4114010109",
+   "title": "关于2025-2026学年第二学期期末考试有关事宜的通知",
+   "url": "https://jwc.tyust.edu.cn/info/1101/2641.htm",
+   "date": "2026-06-02",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T11:23:09.375Z",
+   "unit": "教务"
+  },
+  {
+   "id": "28d60ca94497ad02",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4114010109",
+   "title": "关于批准2026年孙鹏飞等286名本科生转专业的通知",
+   "url": "https://jwc.tyust.edu.cn/info/1101/2632.htm",
+   "date": "2026-03-04",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:23:09.375Z",
+   "unit": "教务"
+  },
+  {
+   "id": "a72e4972756f508d",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4114010109",
+   "title": "关于组织开展2026年度本科生转专业工作的通知",
+   "url": "https://jwc.tyust.edu.cn/info/1101/2626.htm",
+   "date": "2026-01-27",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:23:09.375Z",
+   "unit": "教务"
+  }
+ ]
 }

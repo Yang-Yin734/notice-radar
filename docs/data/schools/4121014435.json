@@ -3,15 +3,23 @@
  "name": "营口理工学院",
  "province": "辽宁省",
  "city": "营口市",
- "generatedAt": "2026-12-26T06:33:38.216Z",
- "total": 0,
- "bySource": [],
+ "generatedAt": "2026-12-29T04:56:30.238Z",
+ "total": 4,
+ "bySource": [
+  {
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "count": 4
+  }
+ ],
  "units": [
   {
    "id": "教务",
    "name": "教务",
-   "sources": [],
-   "count": 0
+   "sources": [
+    "教务·通知公告"
+   ],
+   "count": 4
   }
  ],
  "sourceCatalog": [
@@ -22,6 +30,76 @@
    "unit": "教务"
   }
  ],
- "sourceChecks": {},
- "items": []
+ "sourceChecks": {
+  "jwc-tzgg": {
+   "name": "教务·通知公告",
+   "checkedAt": "2026-12-28T11:23:20.774Z",
+   "lastSuccessAt": "2026-12-28T11:23:20.774Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 21
+  }
+ },
+ "items": [
+  {
+   "id": "3fb6e54d09bae3d4",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4121014435",
+   "title": "营口理工学院2027届毕业生秋季就业双选会",
+   "url": "https://www.yku.edu.cn/info/1028/13681.htm",
+   "date": "2026-10-09",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:23:20.778Z",
+   "unit": "教务"
+  },
+  {
+   "id": "fe441340b8eda169",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4121014435",
+   "title": "关于我校学生跨校参加“挑战杯”中国大学生创业计划竞赛东北振兴产业升级专项赛信息公示",
+   "url": "https://www.yku.edu.cn/info/1028/13461.htm",
+   "date": "2026-08-17",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:23:20.778Z",
+   "unit": "教务"
+  },
+  {
+   "id": "eeb640a0a83e2cd2",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4121014435",
+   "title": "营口理工学院2026届毕业生春季就业双选会",
+   "url": "https://www.yku.edu.cn/info/1028/12665.htm",
+   "date": "2026-03-05",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:23:20.778Z",
+   "unit": "教务"
+  },
+  {
+   "id": "35878aa241cee6c0",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4121014435",
+   "title": "营口理工学院2026届毕业生秋季就业双选会",
+   "url": "https://www.yku.edu.cn/info/1028/11990.htm",
+   "date": "2025-10-09",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:23:20.778Z",
+   "unit": "教务"
+  }
+ ]
 }

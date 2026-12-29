@@ -3,15 +3,23 @@
  "name": "吕梁学院",
  "province": "山西省",
  "city": "吕梁市",
- "generatedAt": "2026-12-26T06:33:38.216Z",
- "total": 0,
- "bySource": [],
+ "generatedAt": "2026-12-29T04:56:30.238Z",
+ "total": 4,
+ "bySource": [
+  {
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "count": 4
+  }
+ ],
  "units": [
   {
    "id": "教务",
    "name": "教务",
-   "sources": [],
-   "count": 0
+   "sources": [
+    "教务·通知公告"
+   ],
+   "count": 4
   }
  ],
  "sourceCatalog": [
@@ -22,6 +30,76 @@
    "unit": "教务"
   }
  ],
- "sourceChecks": {},
- "items": []
+ "sourceChecks": {
+  "jwc-tzgg": {
+   "name": "教务·通知公告",
+   "checkedAt": "2026-12-28T11:23:12.012Z",
+   "lastSuccessAt": "2026-12-28T11:23:12.012Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 8
+  }
+ },
+ "items": [
+  {
+   "id": "ae80439d5648cfda",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4114010812",
+   "title": "吕梁学院2026-2027学年第一学期期末考试巡视工作通知",
+   "url": "https://jwc.llu.edu.cn/info/1875/16245.htm",
+   "date": "2026-12-28",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T11:23:12.015Z",
+   "unit": "教务"
+  },
+  {
+   "id": "eacb038c2c38aeb4",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4114010812",
+   "title": "关于做好2026-2027学年第2学期交口基地实训选课工作安排",
+   "url": "https://jwc.llu.edu.cn/info/1875/16165.htm",
+   "date": "2026-12-18",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T11:23:12.015Z",
+   "unit": "教务"
+  },
+  {
+   "id": "fd30221b2164a905",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4114010812",
+   "title": "关于做好2027届本科毕业论文（设计）工作的通知",
+   "url": "https://jwc.llu.edu.cn/info/1875/16155.htm",
+   "date": "2026-12-18",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:23:12.015Z",
+   "unit": "教务"
+  },
+  {
+   "id": "09e619ac77c30aae",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4114010812",
+   "title": "关于做好2027年全国硕士研究生招生考试考生服务保障工作的温馨提示",
+   "url": "https://jwc.llu.edu.cn/info/1875/16145.htm",
+   "date": "2026-12-18",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T11:23:12.015Z",
+   "unit": "教务"
+  }
+ ]
 }

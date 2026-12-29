@@ -3,15 +3,23 @@
  "name": "四川旅游学院",
  "province": "四川省",
  "city": "成都市",
- "generatedAt": "2026-12-26T06:33:38.216Z",
- "total": 0,
- "bySource": [],
+ "generatedAt": "2026-12-29T04:56:30.238Z",
+ "total": 4,
+ "bySource": [
+  {
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "count": 4
+  }
+ ],
  "units": [
   {
    "id": "教务",
    "name": "教务",
-   "sources": [],
-   "count": 0
+   "sources": [
+    "教务·通知公告"
+   ],
+   "count": 4
   }
  ],
  "sourceCatalog": [
@@ -25,12 +33,73 @@
  "sourceChecks": {
   "jwc-tzgg": {
    "name": "教务·通知公告",
-   "checkedAt": "2026-12-14T04:10:46.419Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-28T11:24:31.167Z",
+   "lastSuccessAt": "2026-12-28T11:24:31.167Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 19
   }
  },
- "items": []
+ "items": [
+  {
+   "id": "f1696b4ebe2a3d64",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4151011552",
+   "title": "四川旅游学院2026年下半年往届毕业生拟毕业名单公示",
+   "url": "https://www.sctu.edu.cn/jwc/info/1194/2933.htm",
+   "date": "2026-12-16",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:24:31.170Z",
+   "unit": "教务"
+  },
+  {
+   "id": "9592a9cbc497e548",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4151011552",
+   "title": "四川旅游学院2026年下半年全国大学英语四、六级考试敬告考生书",
+   "url": "https://www.sctu.edu.cn/jwc/info/1194/2921.htm",
+   "date": "2026-12-01",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T11:24:31.170Z",
+   "unit": "教务"
+  },
+  {
+   "id": "dd8ddd155f84d772",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4151011552",
+   "title": "关于2024-2025学年第一学期往届生通识选修课补修报名的通知",
+   "url": "https://www.sctu.edu.cn/jwc/info/1194/2301.htm",
+   "date": "2024-10-10",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:24:31.170Z",
+   "unit": "教务"
+  },
+  {
+   "id": "1ae1ecd2a9fb0888",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4151011552",
+   "title": "关于2024-2025学年第一学期往届毕业生重修申请及缴费的通知",
+   "url": "https://www.sctu.edu.cn/jwc/info/1194/2316.htm",
+   "date": "2024-09-25",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T11:24:31.170Z",
+   "unit": "教务"
+  }
+ ]
 }

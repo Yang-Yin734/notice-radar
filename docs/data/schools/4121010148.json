@@ -3,15 +3,23 @@
  "name": "辽宁石油化工大学",
  "province": "辽宁省",
  "city": "抚顺市",
- "generatedAt": "2026-12-26T06:33:38.216Z",
- "total": 0,
- "bySource": [],
+ "generatedAt": "2026-12-29T04:56:30.238Z",
+ "total": 3,
+ "bySource": [
+  {
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "count": 3
+  }
+ ],
  "units": [
   {
    "id": "教务",
    "name": "教务",
-   "sources": [],
-   "count": 0
+   "sources": [
+    "教务·通知公告"
+   ],
+   "count": 3
   },
   {
    "id": "经济管理学院",
@@ -73,12 +81,58 @@
  "sourceChecks": {
   "jwc-tzgg": {
    "name": "教务·通知公告",
-   "checkedAt": "2026-12-14T03:58:39.355Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-28T11:23:16.476Z",
+   "lastSuccessAt": "2026-12-28T11:23:16.476Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 17
   }
  },
- "items": []
+ "items": [
+  {
+   "id": "6728d033941b1f60",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4121010148",
+   "title": "关于做好2027年3月全国计算机等级考试报名工作的通知",
+   "url": "https://www.lnpu.edu.cn/info/1431/124521.htm",
+   "date": "2026-12-22",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T11:23:16.478Z",
+   "unit": "教务"
+  },
+  {
+   "id": "48607a42c75566b0",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4121010148",
+   "title": "2027年全国硕士研究生招生考试辽宁石油化工大学考点考生须知",
+   "url": "https://www.lnpu.edu.cn/info/1431/124081.htm",
+   "date": "2026-12-16",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T11:23:16.478Z",
+   "unit": "教务"
+  },
+  {
+   "id": "2bf366d5781b34a0",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4121010148",
+   "title": "2026年下半年全国大学英语四、六级口语考试考生须知",
+   "url": "https://www.lnpu.edu.cn/info/1431/121881.htm",
+   "date": "2026-11-18",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T11:23:16.478Z",
+   "unit": "教务"
+  }
+ ]
 }

@@ -3,15 +3,23 @@
  "name": "贵州民族大学",
  "province": "贵州省",
  "city": "贵阳市",
- "generatedAt": "2026-12-26T06:33:38.216Z",
- "total": 0,
- "bySource": [],
+ "generatedAt": "2026-12-29T04:56:30.238Z",
+ "total": 5,
+ "bySource": [
+  {
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "count": 5
+  }
+ ],
  "units": [
   {
    "id": "教务",
    "name": "教务",
-   "sources": [],
-   "count": 0
+   "sources": [
+    "教务·通知公告"
+   ],
+   "count": 5
   }
  ],
  "sourceCatalog": [
@@ -22,6 +30,91 @@
    "unit": "教务"
   }
  ],
- "sourceChecks": {},
- "items": []
+ "sourceChecks": {
+  "jwc-tzgg": {
+   "name": "教务·通知公告",
+   "checkedAt": "2026-12-28T11:24:34.786Z",
+   "lastSuccessAt": "2026-12-28T11:24:34.786Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 10
+  }
+ },
+ "items": [
+  {
+   "id": "4152010672:c20d5e251da0a0d6",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4152010672",
+   "title": "转学公示",
+   "url": "https://jwc.gzmu.edu.cn/tzgg/content_87731",
+   "date": "2026-09-24",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:24:34.789Z",
+   "unit": "教务"
+  },
+  {
+   "id": "1d83219e88837fca",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4152010672",
+   "title": "学位证丢失了怎么办？",
+   "url": "https://jwc.gzmu.edu.cn/ssfw/cjwt/content_87399",
+   "date": "2026-09-14",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T11:24:34.789Z",
+   "unit": "教务"
+  },
+  {
+   "id": "da072a091e01d9b6",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4152010672",
+   "title": "学籍信息修改需要怎么办理手续？",
+   "url": "https://jwc.gzmu.edu.cn/ssfw/cjwt/content_87398",
+   "date": "2026-09-14",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T11:24:34.789Z",
+   "unit": "教务"
+  },
+  {
+   "id": "e097d29e91f18de3",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4152010672",
+   "title": "需要补充“学位授予材料”怎么办？",
+   "url": "https://jwc.gzmu.edu.cn/ssfw/cjwt/content_87396",
+   "date": "2026-09-14",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T11:24:34.789Z",
+   "unit": "教务"
+  },
+  {
+   "id": "285c427521e0aabb",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4152010672",
+   "title": "贵州民族大学学生考试违纪处理办法…",
+   "url": "https://jwc.gzmu.edu.cn/ssfw/zlxz/content_86759",
+   "date": "2026-09-09",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T11:24:34.789Z",
+   "unit": "教务"
+  }
+ ]
 }

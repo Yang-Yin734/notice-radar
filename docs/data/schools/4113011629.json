@@ -3,15 +3,23 @@
  "name": "北华航天工业学院",
  "province": "河北省",
  "city": "廊坊市",
- "generatedAt": "2026-12-26T06:33:38.216Z",
- "total": 0,
- "bySource": [],
+ "generatedAt": "2026-12-29T04:56:30.238Z",
+ "total": 4,
+ "bySource": [
+  {
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "count": 4
+  }
+ ],
  "units": [
   {
    "id": "教务",
    "name": "教务",
-   "sources": [],
-   "count": 0
+   "sources": [
+    "教务·通知公告"
+   ],
+   "count": 4
   }
  ],
  "sourceCatalog": [
@@ -25,12 +33,73 @@
  "sourceChecks": {
   "jwc-tzgg": {
    "name": "教务·通知公告",
-   "checkedAt": "2026-12-14T03:57:51.548Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-28T11:23:08.300Z",
+   "lastSuccessAt": "2026-12-28T11:23:08.300Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 10
   }
  },
- "items": []
+ "items": [
+  {
+   "id": "c701f4a6e794ad8f",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4113011629",
+   "title": "关于进行2026-2027学年第2学期通识选修课选课的通知",
+   "url": "https://jwc.nciae.edu.cn/info/1032/4725.htm",
+   "date": "2026-12-23",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T11:23:08.301Z",
+   "unit": "教务"
+  },
+  {
+   "id": "462c4926f67e8daf",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4113011629",
+   "title": "关于2026级本科生转专业增设人工智能专业接收名额的补充通知",
+   "url": "https://jwc.nciae.edu.cn/info/1032/4722.htm",
+   "date": "2026-12-22",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:23:08.301Z",
+   "unit": "教务"
+  },
+  {
+   "id": "d05d7934c9b5b9ab",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4113011629",
+   "title": "关于做好2026级本科生转专业工作的通知",
+   "url": "https://jwc.nciae.edu.cn/info/1032/4701.htm",
+   "date": "2026-12-15",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:23:08.301Z",
+   "unit": "教务"
+  },
+  {
+   "id": "f8fce4ef56ffdf53",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4113011629",
+   "title": "关于做好2027届本科毕业设计（论文）工作的通知",
+   "url": "https://jwc.nciae.edu.cn/info/1032/4562.htm",
+   "date": "2026-11-19",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:23:08.301Z",
+   "unit": "教务"
+  }
+ ]
 }

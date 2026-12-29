@@ -3,15 +3,23 @@
  "name": "佳木斯大学",
  "province": "黑龙江省",
  "city": "佳木斯市",
- "generatedAt": "2026-12-26T06:33:38.216Z",
- "total": 0,
- "bySource": [],
+ "generatedAt": "2026-12-29T04:56:30.238Z",
+ "total": 2,
+ "bySource": [
+  {
+   "sourceId": "jwc-tzgg",
+   "sourceName": "校级·通知公告",
+   "count": 2
+  }
+ ],
  "units": [
   {
    "id": "校级",
    "name": "校级",
-   "sources": [],
-   "count": 0
+   "sources": [
+    "校级·通知公告"
+   ],
+   "count": 2
   }
  ],
  "sourceCatalog": [
@@ -22,6 +30,46 @@
    "unit": "校级"
   }
  ],
- "sourceChecks": {},
- "items": []
+ "sourceChecks": {
+  "jwc-tzgg": {
+   "name": "校级·通知公告",
+   "checkedAt": "2026-12-28T11:23:24.179Z",
+   "lastSuccessAt": "2026-12-28T11:23:24.179Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 10
+  }
+ },
+ "items": [
+  {
+   "id": "6fd50a3a210b773b",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "校级·通知公告",
+   "school": "4123010222",
+   "title": "佳木斯大学第十五届“挑战杯”中国大学生创业计划竞赛拟推荐至国赛作品公示",
+   "url": "http://www.jmsu.edu.cn/info/1055/17811.htm",
+   "date": "2026-06-11",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:23:24.182Z",
+   "unit": "校级"
+  },
+  {
+   "id": "e52499fb658cb1cd",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "校级·通知公告",
+   "school": "4123010222",
+   "title": "2026年全国硕士研究生招生考试佳木斯大学报考点公告",
+   "url": "http://www.jmsu.edu.cn/info/1055/10791.htm",
+   "date": "2025-10-10",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T11:23:24.182Z",
+   "unit": "校级"
+  }
+ ]
 }

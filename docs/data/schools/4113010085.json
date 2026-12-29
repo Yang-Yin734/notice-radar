@@ -3,15 +3,23 @@
  "name": "河北水利电力学院",
  "province": "河北省",
  "city": "沧州市",
- "generatedAt": "2026-12-26T06:33:38.216Z",
- "total": 0,
- "bySource": [],
+ "generatedAt": "2026-12-29T04:56:30.238Z",
+ "total": 2,
+ "bySource": [
+  {
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "count": 2
+  }
+ ],
  "units": [
   {
    "id": "教务",
    "name": "教务",
-   "sources": [],
-   "count": 0
+   "sources": [
+    "教务·通知公告"
+   ],
+   "count": 2
   }
  ],
  "sourceCatalog": [
@@ -25,12 +33,43 @@
  "sourceChecks": {
   "jwc-tzgg": {
    "name": "教务·通知公告",
-   "checkedAt": "2026-12-14T03:57:12.955Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-28T11:23:03.840Z",
+   "lastSuccessAt": "2026-12-28T11:23:03.840Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 15
   }
  },
- "items": []
+ "items": [
+  {
+   "id": "9214eb3d3817c69d",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4113010085",
+   "title": "喜报｜我校学子在全国多校联合毕业设计中斩获佳绩",
+   "url": "https://jiaowu.hbwe.edu.cn/info/1067/14564.htm",
+   "date": "2026-07-08",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:23:03.844Z",
+   "unit": "教务"
+  },
+  {
+   "id": "127a6c508ef789c9",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4113010085",
+   "title": "关于启动2025级学生转专业工作的通知（教务通知2026年48号）",
+   "url": "https://jiaowu.hbwe.edu.cn/info/1067/14434.htm",
+   "date": "2026-06-04",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:23:03.844Z",
+   "unit": "教务"
+  }
+ ]
 }

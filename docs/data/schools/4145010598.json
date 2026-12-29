@@ -3,19 +3,27 @@
  "name": "广西医科大学",
  "province": "广西壮族自治区",
  "city": "南宁市",
- "generatedAt": "2026-12-26T06:33:38.216Z",
- "total": 0,
- "bySource": [],
- "units": [
+ "generatedAt": "2026-12-29T04:56:30.238Z",
+ "total": 9,
+ "bySource": [
   {
-   "id": "公共卫生学院",
-   "name": "公共卫生学院",
-   "sources": [],
-   "count": 0
-  },
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "count": 9
+  }
+ ],
+ "units": [
   {
    "id": "教务",
    "name": "教务",
+   "sources": [
+    "教务·通知公告"
+   ],
+   "count": 9
+  },
+  {
+   "id": "公共卫生学院",
+   "name": "公共卫生学院",
    "sources": [],
    "count": 0
   },
@@ -61,12 +69,148 @@
  "sourceChecks": {
   "jwc-tzgg": {
    "name": "教务·通知公告",
-   "checkedAt": "2026-12-14T04:09:20.154Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-28T11:24:23.240Z",
+   "lastSuccessAt": "2026-12-28T11:24:23.240Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 18
   }
  },
- "items": []
+ "items": [
+  {
+   "id": "a22a796d985cb0b2",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4145010598",
+   "title": "关于加强2026年秋季学期期末考试工作的通知",
+   "url": "https://jwc.gxmu.edu.cn/jwxx/jwtz/t243759.html",
+   "date": "2026-12-17",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T11:24:23.242Z",
+   "unit": "教务"
+  },
+  {
+   "id": "9dae31bb7cfd6043",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4145010598",
+   "title": "关于加强校内考试智能手机和穿戴设备入场检查的通知",
+   "url": "https://jwc.gxmu.edu.cn/jwxx/jwtz/t243735.html",
+   "date": "2026-12-17",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T11:24:23.242Z",
+   "unit": "教务"
+  },
+  {
+   "id": "234af6b1296cf093",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4145010598",
+   "title": "关于大学英语四六级、能力B级考试入场的重要补充通知",
+   "url": "https://jwc.gxmu.edu.cn/jwxx/jwtz/t243531.html",
+   "date": "2026-12-11",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T11:24:23.242Z",
+   "unit": "教务"
+  },
+  {
+   "id": "fc76711855f70643",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4145010598",
+   "title": "广西医科大学本科生转专业申请表",
+   "url": "https://jwc.gxmu.edu.cn/bgxz/xjgl/P020261126367311573669.doc",
+   "date": "2026-10-23",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:24:23.242Z",
+   "unit": "教务"
+  },
+  {
+   "id": "5952d8eb9f858755",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4145010598",
+   "title": "2026年9月智慧考试系统培训视频",
+   "url": "https://jwc.gxmu.edu.cn/bgxz/ksgl/P020260930352989273463.rar",
+   "date": "2026-09-30",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T11:24:23.242Z",
+   "unit": "教务"
+  },
+  {
+   "id": "7d462b5db60daabf",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4145010598",
+   "title": "智慧考试系统操作手册V1.0",
+   "url": "https://jwc.gxmu.edu.cn/bgxz/ksgl/P020260623617635007799.docx",
+   "date": "2026-06-23",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T11:24:23.242Z",
+   "unit": "教务"
+  },
+  {
+   "id": "0c5f937e18eb3b08",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4145010598",
+   "title": "智慧考试系统操作视频以及方案",
+   "url": "https://jwc.gxmu.edu.cn/bgxz/ksgl/P020260623616473984788.rar",
+   "date": "2026-06-23",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T11:24:23.242Z",
+   "unit": "教务"
+  },
+  {
+   "id": "dc68a495a5ead3b7",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4145010598",
+   "title": "广西医科大学网络任选课补修申请表-2026",
+   "url": "https://jwc.gxmu.edu.cn/bgxz/jwk/P020260430566065369115.docx",
+   "date": "2026-04-30",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T11:24:23.242Z",
+   "unit": "教务"
+  },
+  {
+   "id": "3830217ed67c76fc",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4145010598",
+   "title": "教务系统培训（教材填报、排课、成绩录入）",
+   "url": "https://jwc.gxmu.edu.cn/bszn_2958/jwk_2459/t205601.html",
+   "date": "2025-01-07",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:24:23.242Z",
+   "unit": "教务"
+  }
+ ]
 }

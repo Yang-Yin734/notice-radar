@@ -3,15 +3,23 @@
  "name": "南昌师范学院",
  "province": "江西省",
  "city": "南昌市",
- "generatedAt": "2026-12-26T06:33:38.216Z",
- "total": 0,
- "bySource": [],
+ "generatedAt": "2026-12-29T04:56:30.238Z",
+ "total": 5,
+ "bySource": [
+  {
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "count": 5
+  }
+ ],
  "units": [
   {
    "id": "教务",
    "name": "教务",
-   "sources": [],
-   "count": 0
+   "sources": [
+    "教务·通知公告"
+   ],
+   "count": 5
   }
  ],
  "sourceCatalog": [
@@ -25,12 +33,88 @@
  "sourceChecks": {
   "jwc-tzgg": {
    "name": "教务·通知公告",
-   "checkedAt": "2026-12-26T06:21:23.691Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-28T11:23:55.336Z",
+   "lastSuccessAt": "2026-12-28T11:23:55.336Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 15
   }
  },
- "items": []
+ "items": [
+  {
+   "id": "d74978c3ff4c915c",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4136014437",
+   "title": "关于做好2028届普通本科毕业生图像采集工作的通知",
+   "url": "http://jwc.ncnu.edu.cn/news-show-2301.html",
+   "date": "2026-12-21",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:23:55.369Z",
+   "unit": "教务"
+  },
+  {
+   "id": "f013832b610e3ad6",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4136014437",
+   "title": "关于开展2026级新生学籍自查工作的通知",
+   "url": "http://jwc.ncnu.edu.cn/news-show-2284.html",
+   "date": "2026-10-14",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T11:23:55.369Z",
+   "unit": "教务"
+  },
+  {
+   "id": "64852cd770fcd3a5",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4136014437",
+   "title": "关于做好2027届本科生毕业资格预审核工作的通知",
+   "url": "http://jwc.ncnu.edu.cn/news-show-2282.html",
+   "date": "2026-09-11",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:23:55.369Z",
+   "unit": "教务"
+  },
+  {
+   "id": "213b38f9b9dc9212",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4136014437",
+   "title": "关于做好南昌师范学院2026年5月普通话水平测试（校内学生专场）报名工作的通知",
+   "url": "http://jwc.ncnu.edu.cn/news-show-2259.html",
+   "date": "2026-04-22",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:23:55.369Z",
+   "unit": "教务"
+  },
+  {
+   "id": "7df5e825a192f669",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4136014437",
+   "title": "关于做好2025-2026学年第二学期转专业工作的通知",
+   "url": "http://jwc.ncnu.edu.cn/news-show-2243.html",
+   "date": "2026-03-06",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:23:55.369Z",
+   "unit": "教务"
+  }
+ ]
 }

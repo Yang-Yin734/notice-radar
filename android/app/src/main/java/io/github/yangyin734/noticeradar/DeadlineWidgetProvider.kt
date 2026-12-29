@@ -28,23 +28,44 @@ class DeadlineWidgetProvider : AppWidgetProvider() {
             val store = Store(ctx)
             val schoolId = store.schoolId
             val schoolFile = store.schoolFile
-            val snapshot = if (schoolId.isNotEmpty() && schoolFile.isNotEmpty()) {
+            val followed = store.followedSchools().filter { it.id != schoolId }
+            val primarySnap = if (schoolId.isNotEmpty() && schoolFile.isNotEmpty()) {
                 store.cachedSchool(schoolFile) ?: store.bundledSchool(schoolFile)
             } else {
                 store.cached() ?: store.bundled()
+            }
+            val extraSnaps = followed.mapNotNull { f ->
+                val snap = store.cachedSchool(f.file) ?: store.bundledSchool(f.file)
+                if (snap != null) f.id to snap else null
+            }
+            val mergedItems = if (extraSnaps.isEmpty()) {
+                primarySnap?.items.orEmpty()
+            } else {
+                val allSnaps = buildList {
+                    if (primarySnap != null) add(schoolId to primarySnap)
+                    addAll(extraSnaps)
+                }
+                mergeFollowedSnapshots(allSnaps)?.items.orEmpty()
             }
             val schoolName = if (schoolId.isNotEmpty()) {
                 store.bundledSchoolIndex().firstOrNull { it.id == schoolId }?.name ?: schoolId
             } else {
                 "全部学校"
             }
+            val widgetTitle = if (followed.isNotEmpty()) {
+                val count = followed.size + if (schoolId.isNotEmpty()) 1 else 0
+                "校园通知雷达 · $schoolName 等 $count 校"
+            } else {
+                "校园通知雷达 · $schoolName"
+            }
             val rows = selectWidgetNotices(
-                items = snapshot?.items.orEmpty(),
+                items = mergedItems,
                 schoolId = schoolId,
                 units = store.schoolUnits(),
                 muteKeywords = store.muteKeywords,
                 todayYmd = beijingTodayYmd(),
                 maxCount = 3,
+                followedSchoolIds = followed.map { it.id }.toSet(),
             )
 
             val launchIntent = Intent(ctx, MainActivity::class.java).apply {
@@ -65,7 +86,7 @@ class DeadlineWidgetProvider : AppWidgetProvider() {
 
             for (appWidgetId in appWidgetIds) {
                 val views = RemoteViews(ctx.packageName, R.layout.widget_deadlines)
-                views.setTextViewText(R.id.widget_title, "校园通知雷达 · $schoolName")
+                views.setTextViewText(R.id.widget_title, widgetTitle)
                 views.setOnClickPendingIntent(R.id.widget_header, openAppPending)
                 views.setViewVisibility(R.id.widget_empty, if (rows.isEmpty()) View.VISIBLE else View.GONE)
 

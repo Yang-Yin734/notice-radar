@@ -3,19 +3,27 @@
  "name": "南京晓庄学院",
  "province": "江苏省",
  "city": "南京市",
- "generatedAt": "2026-12-26T06:33:38.216Z",
- "total": 0,
- "bySource": [],
- "units": [
+ "generatedAt": "2026-12-29T04:56:30.238Z",
+ "total": 4,
+ "bySource": [
   {
-   "id": "电子工程学院",
-   "name": "电子工程学院",
-   "sources": [],
-   "count": 0
-  },
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "count": 4
+  }
+ ],
+ "units": [
   {
    "id": "教务",
    "name": "教务",
+   "sources": [
+    "教务·通知公告"
+   ],
+   "count": 4
+  },
+  {
+   "id": "电子工程学院",
+   "name": "电子工程学院",
    "sources": [],
    "count": 0
   },
@@ -97,12 +105,73 @@
  "sourceChecks": {
   "jwc-tzgg": {
    "name": "教务·通知公告",
-   "checkedAt": "2026-12-14T04:01:29.922Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-28T11:23:33.735Z",
+   "lastSuccessAt": "2026-12-28T11:23:33.735Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 18
   }
  },
- "items": []
+ "items": [
+  {
+   "id": "840575856efd6f6a",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4132011460",
+   "title": "关于2026年新增学士学位授权专业审核结果的公示",
+   "url": "https://jwc.njxzc.edu.cn/4a/89/c9179a150153/page.htm",
+   "date": "2026-12-23",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T11:23:33.737Z",
+   "unit": "教务"
+  },
+  {
+   "id": "11d9dd3a9ac5f996",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4132011460",
+   "title": "关于组织开展2026-2027学年寒假学期微专业报名工作的通知",
+   "url": "https://jwc.njxzc.edu.cn/49/4e/c9179a149838/page.htm",
+   "date": "2026-12-10",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:23:33.737Z",
+   "unit": "教务"
+  },
+  {
+   "id": "5362cb8abe82bc9a",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4132011460",
+   "title": "关于2026年下半年大学英语四、六级考试相关注意事项的通知",
+   "url": "https://jwc.njxzc.edu.cn/48/a7/c9179a149671/page.htm",
+   "date": "2026-12-04",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T11:23:33.737Z",
+   "unit": "教务"
+  },
+  {
+   "id": "47217725ff5f3fe1",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4132011460",
+   "title": "补办毕业证明书（学位证明书）流程",
+   "url": "https://jwc.njxzc.edu.cn/47/97/c9179a149399/page.htm",
+   "date": "2026-11-26",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T11:23:33.737Z",
+   "unit": "教务"
+  }
+ ]
 }

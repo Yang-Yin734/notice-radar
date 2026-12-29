@@ -3,15 +3,23 @@
  "name": "泉州信息工程学院",
  "province": "福建省",
  "city": "泉州市",
- "generatedAt": "2026-12-26T06:33:38.216Z",
- "total": 0,
- "bySource": [],
+ "generatedAt": "2026-12-29T04:56:30.238Z",
+ "total": 3,
+ "bySource": [
+  {
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "count": 3
+  }
+ ],
  "units": [
   {
    "id": "教务",
    "name": "教务",
-   "sources": [],
-   "count": 0
+   "sources": [
+    "教务·通知公告"
+   ],
+   "count": 3
   }
  ],
  "sourceCatalog": [
@@ -22,6 +30,61 @@
    "unit": "教务"
   }
  ],
- "sourceChecks": {},
- "items": []
+ "sourceChecks": {
+  "jwc-tzgg": {
+   "name": "教务·通知公告",
+   "checkedAt": "2026-12-28T11:23:51.576Z",
+   "lastSuccessAt": "2026-12-28T11:23:51.576Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 8
+  }
+ },
+ "items": [
+  {
+   "id": "8bf22c91568b4e2f",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4135013766",
+   "title": "关于推荐申报福建省高等教育学会2026年度高等教育科学研究实验室研究专项课题的公示",
+   "url": "http://jwc.qzuie.edu.cn/index.php?s=news&c=show&id=1650",
+   "date": "2026-11-25",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:23:51.578Z",
+   "unit": "教务"
+  },
+  {
+   "id": "d021ecef04ca2e0e",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4135013766",
+   "title": "关于福建省“十四五”普通高等教育本科规划教材结项验收拟推荐名单的公示",
+   "url": "http://jwc.qzuie.edu.cn/index.php?s=news&c=show&id=1649",
+   "date": "2026-11-09",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:23:51.578Z",
+   "unit": "教务"
+  },
+  {
+   "id": "c5de670eebb57bfc",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4135013766",
+   "title": "关于2027届毕业生图像信息采集的通知",
+   "url": "http://jwc.qzuie.edu.cn/index.php?s=news&c=show&id=1647",
+   "date": "2026-10-22",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:23:51.578Z",
+   "unit": "教务"
+  }
+ ]
 }

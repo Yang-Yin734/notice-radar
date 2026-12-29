@@ -3,10 +3,24 @@
  "name": "合肥理工学院",
  "province": "安徽省",
  "city": "合肥市",
- "generatedAt": "2026-12-26T06:33:38.216Z",
- "total": 0,
- "bySource": [],
+ "generatedAt": "2026-12-29T04:56:30.238Z",
+ "total": 8,
+ "bySource": [
+  {
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "count": 8
+  }
+ ],
  "units": [
+  {
+   "id": "教务",
+   "name": "教务",
+   "sources": [
+    "教务·通知公告"
+   ],
+   "count": 8
+  },
   {
    "id": "电子信息工程学院",
    "name": "电子信息工程学院",
@@ -16,12 +30,6 @@
   {
    "id": "公共基础教学部",
    "name": "公共基础教学部",
-   "sources": [],
-   "count": 0
-  },
-  {
-   "id": "教务",
-   "name": "教务",
    "sources": [],
    "count": 0
   },
@@ -58,6 +66,136 @@
    "unit": "公共基础教学部"
   }
  ],
- "sourceChecks": {},
- "items": []
+ "sourceChecks": {
+  "jwc-tzgg": {
+   "name": "教务·通知公告",
+   "checkedAt": "2026-12-28T11:23:47.786Z",
+   "lastSuccessAt": "2026-12-28T11:23:47.786Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 14
+  }
+ },
+ "items": [
+  {
+   "id": "071880d80426d379",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4134013612",
+   "title": "关于2026-2027学年第一学期第18周考试安排的通知",
+   "url": "https://jwc.hfit.edu.cn/2026/1228/c347a4603/page.htm",
+   "date": "2026-12-28",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T11:23:47.789Z",
+   "unit": "教务"
+  },
+  {
+   "id": "09c7422d5b638458",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4134013612",
+   "title": "关于合肥理工学院2026-2027学年第二学期教材选用的公示",
+   "url": "https://jwc.hfit.edu.cn/2026/1224/c347a4583/page.htm",
+   "date": "2026-12-24",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:23:47.789Z",
+   "unit": "教务"
+  },
+  {
+   "id": "bff3470538af913e",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4134013612",
+   "title": "关于2027年3月全国计算机等级考试的报名通知",
+   "url": "https://jwc.hfit.edu.cn/2026/1221/c347a4572/page.htm",
+   "date": "2026-12-21",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T11:23:47.789Z",
+   "unit": "教务"
+  },
+  {
+   "id": "218ab070a9ff663c",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4134013612",
+   "title": "关于2026-2027学年第二学期学生选课安排的通知",
+   "url": "https://jwc.hfit.edu.cn/2026/1221/c347a4571/page.htm",
+   "date": "2026-12-21",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T11:23:47.789Z",
+   "unit": "教务"
+  },
+  {
+   "id": "bb9c1a2e0a614476",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4134013612",
+   "title": "关于2026-2027学年第一学期第17周考试安排的通知",
+   "url": "https://jwc.hfit.edu.cn/2026/1218/c347a4561/page.htm",
+   "date": "2026-12-18",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T11:23:47.789Z",
+   "unit": "教务"
+  },
+  {
+   "id": "24a83830e9733c11",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4134013612",
+   "title": "关于2026-2027学年第一学期第16周《Python语言程序设计》考试安排的通知",
+   "url": "https://jwc.hfit.edu.cn/2026/1215/c347a4532/page.htm",
+   "date": "2026-12-15",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T11:23:47.789Z",
+   "unit": "教务"
+  },
+  {
+   "id": "5c337279525f879f",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4134013612",
+   "title": "关于2026年12月12日全国大学英语四、六级考试的封楼通知",
+   "url": "https://jwc.hfit.edu.cn/2026/1208/c347a4505/page.htm",
+   "date": "2026-12-08",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T11:23:47.789Z",
+   "unit": "教务"
+  },
+  {
+   "id": "4134013612:0b7647b21298cfe1",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4134013612",
+   "title": "关于2026年下半年全国大学英语四、六级考试的温馨提示",
+   "url": "https://jwc.hfit.edu.cn/2026/1207/c347a4497/page.htm",
+   "date": "2026-12-07",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T11:23:47.789Z",
+   "unit": "教务"
+  }
+ ]
 }

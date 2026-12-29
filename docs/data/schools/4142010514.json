@@ -3,19 +3,27 @@
  "name": "黄冈师范学院",
  "province": "湖北省",
  "city": "黄冈市",
- "generatedAt": "2026-12-26T06:33:38.216Z",
- "total": 0,
- "bySource": [],
- "units": [
+ "generatedAt": "2026-12-29T04:56:30.238Z",
+ "total": 3,
+ "bySource": [
   {
-   "id": "计算机与人工智能学院",
-   "name": "计算机与人工智能学院",
-   "sources": [],
-   "count": 0
-  },
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "count": 3
+  }
+ ],
+ "units": [
   {
    "id": "教务",
    "name": "教务",
+   "sources": [
+    "教务·通知公告"
+   ],
+   "count": 3
+  },
+  {
+   "id": "计算机与人工智能学院",
+   "name": "计算机与人工智能学院",
    "sources": [],
    "count": 0
   },
@@ -105,12 +113,58 @@
   },
   "jwc-tzgg": {
    "name": "教务·通知公告",
-   "checkedAt": "2026-12-26T06:31:37.998Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-28T11:24:07.009Z",
+   "lastSuccessAt": "2026-12-28T11:24:07.009Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 6
   }
  },
- "items": []
+ "items": [
+  {
+   "id": "b67c6eb5a0484bf4",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4142010514",
+   "title": "黄冈师范学院2026级本科生转专业考试资格审核结果及笔试安排公示",
+   "url": "https://jwc.hgnu.edu.cn/2026/1223/c444a132012/page.htm",
+   "date": "2026-12-23",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T11:24:07.011Z",
+   "unit": "教务"
+  },
+  {
+   "id": "1a89dfa5fc33e97d",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4142010514",
+   "title": "黄冈师范学院关于做好2026级本科生转专业工作的通知",
+   "url": "https://jwc.hgnu.edu.cn/2026/1215/c444a131790/page.htm",
+   "date": "2026-12-15",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:24:07.011Z",
+   "unit": "教务"
+  },
+  {
+   "id": "8927ccecd61aae9a",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4142010514",
+   "title": "关于黄冈师范学院2026年校级数字教材拟推荐出版名单的公示（已结束）",
+   "url": "https://jwc.hgnu.edu.cn/2026/1125/c444a131252/page.htm",
+   "date": "2026-11-25",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:24:07.011Z",
+   "unit": "教务"
+  }
+ ]
 }

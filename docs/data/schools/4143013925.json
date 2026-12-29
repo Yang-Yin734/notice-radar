@@ -3,15 +3,23 @@
  "name": "湖南软件职业技术大学",
  "province": "湖南省",
  "city": "湘潭市",
- "generatedAt": "2026-12-26T06:33:38.216Z",
- "total": 0,
- "bySource": [],
+ "generatedAt": "2026-12-29T04:56:30.238Z",
+ "total": 4,
+ "bySource": [
+  {
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "count": 4
+  }
+ ],
  "units": [
   {
    "id": "教务",
    "name": "教务",
-   "sources": [],
-   "count": 0
+   "sources": [
+    "教务·通知公告"
+   ],
+   "count": 4
   }
  ],
  "sourceCatalog": [
@@ -22,6 +30,76 @@
    "unit": "教务"
   }
  ],
- "sourceChecks": {},
- "items": []
+ "sourceChecks": {
+  "jwc-tzgg": {
+   "name": "教务·通知公告",
+   "checkedAt": "2026-12-28T11:24:16.433Z",
+   "lastSuccessAt": "2026-12-28T11:24:16.433Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 20
+  }
+ },
+ "items": [
+  {
+   "id": "9701118f1793d6fd",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4143013925",
+   "title": "关于校级课程思政教学设计案例及微课作品评选结果的公示",
+   "url": "https://jwc.hnsoftedu.com/article.php?id=1287",
+   "date": "2026-12-21",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:24:16.437Z",
+   "unit": "教务"
+  },
+  {
+   "id": "fb728f59fc505f35",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4143013925",
+   "title": "关于做好2026-2027学年第二学期学生转专业工作的通知",
+   "url": "https://jwc.hnsoftedu.com/article.php?id=1273",
+   "date": "2026-11-23",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:24:16.437Z",
+   "unit": "教务"
+  },
+  {
+   "id": "8853670e0a7b748d",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4143013925",
+   "title": "关于做好2026-2027学年第一学期课程重修、补修报名及缴费工...",
+   "url": "https://jwc.hnsoftedu.com/article.php?id=1263",
+   "date": "2026-10-29",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T11:24:16.437Z",
+   "unit": "教务"
+  },
+  {
+   "id": "597ec473c31cc5aa",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4143013925",
+   "title": "关于2027届预计毕业生教材费核对的通知",
+   "url": "https://jwc.hnsoftedu.com/ct_outlink_displace=aHJlZj0xJnNjaGVtZT1odHRwcyZzaWc9YTViMGEwNGY0NjY1YTZkMGUzNjBjYTY2NjZmYzA3ZmQmaG9zdD1udy5obnNvZnRlZHUuY29tJnNjaGVtZV9jYXNlPTElMjBzZWxmX291dGxpbmsmdGltZXM9MQ==/file/20261030114528410.html",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:24:16.437Z",
+   "unit": "教务"
+  }
+ ]
 }

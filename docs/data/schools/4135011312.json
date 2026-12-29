@@ -3,10 +3,24 @@
  "name": "龙岩学院",
  "province": "福建省",
  "city": "龙岩市",
- "generatedAt": "2026-12-26T06:33:38.216Z",
- "total": 0,
- "bySource": [],
+ "generatedAt": "2026-12-29T04:56:30.238Z",
+ "total": 8,
+ "bySource": [
+  {
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "count": 8
+  }
+ ],
  "units": [
+  {
+   "id": "教务",
+   "name": "教务",
+   "sources": [
+    "教务·通知公告"
+   ],
+   "count": 8
+  },
   {
    "id": "传播与设计学院",
    "name": "传播与设计学院",
@@ -16,12 +30,6 @@
   {
    "id": "化学与材料学院",
    "name": "化学与材料学院",
-   "sources": [],
-   "count": 0
-  },
-  {
-   "id": "教务",
-   "name": "教务",
    "sources": [],
    "count": 0
   },
@@ -97,12 +105,133 @@
  "sourceChecks": {
   "jwc-tzgg": {
    "name": "教务·通知公告",
-   "checkedAt": "2026-12-14T04:03:41.977Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-28T11:23:50.550Z",
+   "lastSuccessAt": "2026-12-28T11:23:50.550Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 14
   }
  },
- "items": []
+ "items": [
+  {
+   "id": "612bbdc9f9264583",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4135011312",
+   "title": "关于2026年校级课程思政示范课程拟认定名单的公示",
+   "url": "http://jwc.lyun.edu.cn/info/1383/6371.htm",
+   "date": "2026-12-24",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:23:50.554Z",
+   "unit": "教务"
+  },
+  {
+   "id": "50148f877842b28c",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4135011312",
+   "title": "2026-2027学年龙岩学院各二级学院接收转专业学生计划表",
+   "url": "http://jwc.lyun.edu.cn/info/1129/6311.htm",
+   "date": "2026-11-27",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:23:50.554Z",
+   "unit": "教务"
+  },
+  {
+   "id": "ca2bd9e68676a9c7",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4135011312",
+   "title": "关于推荐申报省级人工智能赋能高校教育教学改革项目的公示",
+   "url": "http://jwc.lyun.edu.cn/info/1383/6041.htm",
+   "date": "2026-06-22",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:23:50.554Z",
+   "unit": "教务"
+  },
+  {
+   "id": "3a2c5419d3b0286d",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4135011312",
+   "title": "关于2026年度面向龙岩市基础教育教学改革研究项目结题验收结果的公示",
+   "url": "http://jwc.lyun.edu.cn/info/1191/6001.htm",
+   "date": "2026-06-05",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:23:50.554Z",
+   "unit": "教务"
+  },
+  {
+   "id": "95016386bde34e6f",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4135011312",
+   "title": "2026年“人工智能＋教育”应用场景典型案例推荐名单公示",
+   "url": "http://jwc.lyun.edu.cn/info/1383/5951.htm",
+   "date": "2026-05-26",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:23:50.554Z",
+   "unit": "教务"
+  },
+  {
+   "id": "18922b06b3ca0f41",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4135011312",
+   "title": "关于2026年校级教学成果奖及推荐申报省级的公示",
+   "url": "http://jwc.lyun.edu.cn/info/1191/5941.htm",
+   "date": "2026-05-26",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:23:50.554Z",
+   "unit": "教务"
+  },
+  {
+   "id": "dcf9b61350bd7624",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4135011312",
+   "title": "龙岩学院第六届教师教学创新大赛校级获奖及省赛推荐教师名单公示",
+   "url": "http://jwc.lyun.edu.cn/content.jsp?urltype=news.NewsContentUrl&wbtreeid=1383&wbnewsid=5811",
+   "date": "2026-03-31",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:23:50.554Z",
+   "unit": "教务"
+  },
+  {
+   "id": "dcbf276c3624f98b",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4135011312",
+   "title": "关于推荐普通高等教育本科国家级规划教材申报名单的公示",
+   "url": "http://jwc.lyun.edu.cn/info/1194/5731.htm",
+   "date": "2026-01-20",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:23:50.554Z",
+   "unit": "教务"
+  }
+ ]
 }

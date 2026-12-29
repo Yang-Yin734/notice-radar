@@ -3,19 +3,40 @@
  "name": "湖北大学知行学院",
  "province": "湖北省",
  "city": "武汉市",
- "generatedAt": "2026-12-26T06:33:38.216Z",
- "total": 0,
- "bySource": [],
+ "generatedAt": "2026-12-29T04:56:30.238Z",
+ "total": 8,
+ "bySource": [
+  {
+   "sourceId": "foreign-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "count": 6
+  },
+  {
+   "sourceId": "cs-tzgg",
+   "sourceName": "计算机与信息工程学院·通知公告",
+   "count": 2
+  }
+ ],
  "units": [
   {
-   "id": "会计学院",
-   "name": "会计学院",
-   "sources": [],
-   "count": 0
+   "id": "外国语学院",
+   "name": "外国语学院",
+   "sources": [
+    "外国语学院·通知公告"
+   ],
+   "count": 6
   },
   {
    "id": "计算机与信息工程学院",
    "name": "计算机与信息工程学院",
+   "sources": [
+    "计算机与信息工程学院·通知公告"
+   ],
+   "count": 2
+  },
+  {
+   "id": "会计学院",
+   "name": "会计学院",
    "sources": [],
    "count": 0
   },
@@ -34,12 +55,6 @@
   {
    "id": "粮食与食品工程学院",
    "name": "粮食与食品工程学院",
-   "sources": [],
-   "count": 0
-  },
-  {
-   "id": "外国语学院",
-   "name": "外国语学院",
    "sources": [],
    "count": 0
   }
@@ -82,6 +97,176 @@
    "unit": "会计学院"
   }
  ],
- "sourceChecks": {},
- "items": []
+ "sourceChecks": {
+  "jwc-tzgg": {
+   "name": "教务·通知公告",
+   "checkedAt": "2026-12-28T11:32:39.675Z",
+   "lastSuccessAt": null,
+   "outcome": "network",
+   "status": null,
+   "items": 0
+  },
+  "cs-tzgg": {
+   "name": "计算机与信息工程学院·通知公告",
+   "checkedAt": "2026-12-28T11:32:47.308Z",
+   "lastSuccessAt": "2026-12-28T11:32:47.308Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 52
+  },
+  "food-tzgg": {
+   "name": "粮食与食品工程学院·通知公告",
+   "checkedAt": "2026-12-28T11:32:47.308Z",
+   "lastSuccessAt": null,
+   "outcome": "network",
+   "status": null,
+   "items": 0
+  },
+  "econ-tzgg": {
+   "name": "经济与管理学院·通知公告",
+   "checkedAt": "2026-12-28T11:32:47.308Z",
+   "lastSuccessAt": null,
+   "outcome": "network",
+   "status": null,
+   "items": 0
+  },
+  "foreign-tzgg": {
+   "name": "外国语学院·通知公告",
+   "checkedAt": "2026-12-28T11:32:47.308Z",
+   "lastSuccessAt": "2026-12-28T11:32:47.308Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 21
+  },
+  "accounting-tzgg": {
+   "name": "会计学院·通知公告",
+   "checkedAt": "2026-12-28T11:32:47.308Z",
+   "lastSuccessAt": null,
+   "outcome": "network",
+   "status": null,
+   "items": 0
+  }
+ },
+ "items": [
+  {
+   "id": "6678d0fcb5aae1dd",
+   "sourceId": "foreign-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "school": "4142013234",
+   "title": "2026年度外语词汇能力竞赛新生个人赛决赛通知",
+   "url": "https://wyx.hudazx.edu.cn/info/1044/7547.htm",
+   "date": "2026-12-21",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:32:47.313Z",
+   "unit": "外国语学院"
+  },
+  {
+   "id": "30805d242d087e25",
+   "sourceId": "foreign-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "school": "4142013234",
+   "title": "关于第二届湖北大学知行学院课程思政外语词汇能力竞赛的校赛方案",
+   "url": "https://wyx.hudazx.edu.cn/info/1044/7387.htm",
+   "date": "2026-12-01",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:32:47.313Z",
+   "unit": "外国语学院"
+  },
+  {
+   "id": "3a6af6e078454d0a",
+   "sourceId": "foreign-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "school": "4142013234",
+   "title": "2027年英语专业四、八级统测报名工作通知",
+   "url": "https://wyx.hudazx.edu.cn/info/1044/7367.htm",
+   "date": "2026-11-19",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:32:47.313Z",
+   "unit": "外国语学院"
+  },
+  {
+   "id": "b1a81b1f1eba20fb",
+   "sourceId": "foreign-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "school": "4142013234",
+   "title": "外国语学院2025级英语专业方向分流名单公示",
+   "url": "https://wyx.hudazx.edu.cn/info/1044/7287.htm",
+   "date": "2026-11-04",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:32:47.313Z",
+   "unit": "外国语学院"
+  },
+  {
+   "id": "422b928bc5b4bb08",
+   "sourceId": "foreign-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "school": "4142013234",
+   "title": "外国语学院2027届本科专业实习和毕业实习告知书",
+   "url": "https://wyx.hudazx.edu.cn/info/1044/7277.htm",
+   "date": "2026-10-28",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:32:47.313Z",
+   "unit": "外国语学院"
+  },
+  {
+   "id": "c0695cc7ef4dc35f",
+   "sourceId": "foreign-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "school": "4142013234",
+   "title": "2026年“理解当代中国”全国大学生外语能力大赛 ——“四新”专项赛校级竞赛实施方案",
+   "url": "https://wyx.hudazx.edu.cn/info/1044/7027.htm",
+   "date": "2026-06-16",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:32:47.313Z",
+   "unit": "外国语学院"
+  },
+  {
+   "id": "3a0ef43d74a77e7b",
+   "sourceId": "cs-tzgg",
+   "sourceName": "计算机与信息工程学院·通知公告",
+   "school": "4142013234",
+   "title": "就业毕业",
+   "url": "https://jsjx.hudazx.edu.cn/zsjy/jyby.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:32:47.313Z",
+   "unit": "计算机与信息工程学院"
+  },
+  {
+   "id": "64cd896fc7eba759",
+   "sourceId": "cs-tzgg",
+   "sourceName": "计算机与信息工程学院·通知公告",
+   "school": "4142013234",
+   "title": "成绩查询",
+   "url": "https://jsjx.hudazx.edu.cn/ggfw/cjcx.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T11:32:47.313Z",
+   "unit": "计算机与信息工程学院"
+  }
+ ]
 }

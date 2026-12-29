@@ -3,15 +3,23 @@
  "name": "遵义医科大学医学与科技学院",
  "province": "贵州省",
  "city": "遵义市",
- "generatedAt": "2026-12-26T06:33:38.216Z",
- "total": 0,
- "bySource": [],
+ "generatedAt": "2026-12-29T04:56:30.238Z",
+ "total": 5,
+ "bySource": [
+  {
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "count": 5
+  }
+ ],
  "units": [
   {
    "id": "教务",
    "name": "教务",
-   "sources": [],
-   "count": 0
+   "sources": [
+    "教务·通知公告"
+   ],
+   "count": 5
   }
  ],
  "sourceCatalog": [
@@ -22,6 +30,91 @@
    "unit": "教务"
   }
  ],
- "sourceChecks": {},
- "items": []
+ "sourceChecks": {
+  "jwc-tzgg": {
+   "name": "教务·通知公告",
+   "checkedAt": "2026-12-28T11:24:35.177Z",
+   "lastSuccessAt": "2026-12-28T11:24:35.177Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 10
+  }
+ },
+ "items": [
+  {
+   "id": "84c291663bdb4b81",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4152013653",
+   "title": "2026年下半年全国大学英语四、六级考试报名须知",
+   "url": "https://mts.zmu.edu.cn/info/1114/13513.htm",
+   "date": "2026-09-15",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T11:24:35.181Z",
+   "unit": "教务"
+  },
+  {
+   "id": "c38b2d6e6828d92b",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4152013653",
+   "title": "关于2026年春季学期通识选修课选课的通知",
+   "url": "https://mts.zmu.edu.cn/info/1114/10533.htm",
+   "date": "2026-04-23",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T11:24:35.181Z",
+   "unit": "教务"
+  },
+  {
+   "id": "3375bdd779bfee5b",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4152013653",
+   "title": "关于开展 2026 年学生转专业的通知",
+   "url": "https://mts.zmu.edu.cn/info/1114/10523.htm",
+   "date": "2026-01-05",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:24:35.181Z",
+   "unit": "教务"
+  },
+  {
+   "id": "4152013653:191c5a8eaac452c9",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4152013653",
+   "title": "中华人民共和国学位法",
+   "url": "https://mts.zmu.edu.cn/info/1114/8665.htm",
+   "date": "2025-01-08",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T11:24:35.181Z",
+   "unit": "教务"
+  },
+  {
+   "id": "7623ebcf72c8353c",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4152013653",
+   "title": "关于2024年秋季学期通识选修课选课的通知",
+   "url": "https://mts.zmu.edu.cn/info/1114/8474.htm",
+   "date": "2024-10-25",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T11:24:35.181Z",
+   "unit": "教务"
+  }
+ ]
 }

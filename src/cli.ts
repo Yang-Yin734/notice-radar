@@ -10,9 +10,9 @@ import { getAdapter, listAdapters } from './adapters/index.ts';
 import { nextPageUrl } from './adapters/html-list.ts';
 import { evaluate } from './core/filter.ts';
 import { extractDeadline } from './core/deadline.ts';
-import { withDeadlines } from './core/detail.ts';
+import { enrichNoticeDetails } from './core/detail.ts';
 import { loadState, markSeen, saveState, splitNew, dedupeAcrossSources } from './core/dedupe.ts';
-import { appendHistory, countBySource, loadHistory, loadScopedHistory, renderStats, saveHistory, summarize } from './core/history.ts';
+import { appendHistory, countBySource, loadHistory, loadScopedHistory, renderStats, saveHistory, sliceHotHistory, summarize } from './core/history.ts';
 import { dropLegacyKeys, loadRuns, ratesForSchool, recordRun, saveRuns, scopedKey, summarizeRuns } from './core/runs.ts';
 import { catchUpPlan } from './core/catchup.ts';
 import { renderRssFeed } from './core/feed.ts';
@@ -764,17 +764,35 @@ async function cmdRun(flags: Flags): Promise<number> {
   // 截止日只在"新通知"这一小撮上抓（一轮通常 0-3 条）：标题里几乎没有截止日，
   // 正文里才有 —— 实测 386 条归档按标题抽 0 条，按正文能命中办事型通知的一半。
   const freshRaw = splitNew(filtered0, state);
+  const detailTimeoutMs = flags.timeoutMs > 0 ? flags.timeoutMs : 15000;
+  // 一趟详情页 HTTP 请求同时补齐：发布日、截止日、附件清单、办事入口
   const fresh = flags.noDetail
     ? freshRaw
-    : await withDeadlines(freshRaw, {
+    : await enrichNoticeDetails(freshRaw, {
         limit: 12,
         concurrency: 3,
-        timeoutMs: flags.timeoutMs > 0 ? flags.timeoutMs : 15000,
+        timeoutMs: detailTimeoutMs,
       });
-  // 归档要的是"本轮命中的全部"，把刚抽到的截止日按 id 并回去，这样老条目也能补上
-  const dueById = new Map(fresh.filter((n) => n.deadline).map((n) => [n.id, n.deadline as string]));
-  const filtered = dueById.size
-    ? filtered0.map((n) => (dueById.has(n.id) ? { ...n, deadline: dueById.get(n.id) } : n))
+  // 归档要的是"本轮命中的全部"，把刚抽到的详情增强字段按 id 并回去，保持 id 不变
+  const enrichedById = new Map(
+    fresh
+      .filter((n) => n.date || n.deadline || (n.attachments && n.attachments.length > 0) || n.actionUrl)
+      .map((n) => [n.id, n]),
+  );
+  const filtered = enrichedById.size
+    ? filtered0.map((n) => {
+        const e = enrichedById.get(n.id);
+        if (!e) return n;
+        const next = { ...n };
+        if (!next.date && e.date) {
+          next.date = e.date;
+          if ('dateSuspect' in next) delete (next as { dateSuspect?: string }).dateSuspect;
+        }
+        if (e.deadline) next.deadline = e.deadline;
+        if (e.attachments && e.attachments.length > 0) next.attachments = e.attachments;
+        if (e.actionUrl) next.actionUrl = e.actionUrl;
+        return next;
+      })
     : filtered0;
 
   for (const r of results) {
@@ -1039,15 +1057,16 @@ function cmdDashboard(flags: Flags): number {
   const pkgVersion = (JSON.parse(fs.readFileSync(pkgJsonPath, 'utf8')) as { version: string }).version;
   fs.writeFileSync(outFile, renderDashboard(history, { generatedAt, version: pkgVersion }), 'utf8');
 
-  // 顺手把原始数据也放进 Pages 目录，方便别人二次利用（自己做图表、接别的工具）
+  // 冷热分层：全站主包只放近 90 天热数据 + 每校保底 15 条；完整历史留在 data/history.json 与分校 JSON
+  const hotItems = sliceHotHistory(history.items, { days: 60, perSchoolFloor: 8 });
   const dataFile = path.join(path.dirname(outFile), 'dashboard-data.json');
   fs.writeFileSync(
     dataFile,
-    `${JSON.stringify({ generatedAt, total: history.items.length, bySource: countBySource(history), items: history.items }, null, 2)}\n`,
+    `${JSON.stringify({ generatedAt, total: history.items.length, hotTotal: hotItems.length, bySource: countBySource(history), items: hotItems }, null, 2)}\n`,
     'utf8',
   );
 
-  console.log(`▸ 仪表盘已生成：${outFile}（归档 ${history.items.length} 条）`);
+  console.log(`▸ 仪表盘已生成：${outFile}（归档 ${history.items.length} 条，热数据 ${hotItems.length} 条）`);
   console.log(`▸ 原始数据：${dataFile}`);
 
   const feedFile = path.join(path.dirname(outFile), 'feed.xml');

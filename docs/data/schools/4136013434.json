@@ -3,15 +3,23 @@
  "name": "赣南科技学院",
  "province": "江西省",
  "city": "赣州市",
- "generatedAt": "2026-12-26T06:33:38.216Z",
- "total": 0,
- "bySource": [],
+ "generatedAt": "2026-12-29T04:56:30.238Z",
+ "total": 4,
+ "bySource": [
+  {
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "count": 4
+  }
+ ],
  "units": [
   {
    "id": "教务",
    "name": "教务",
-   "sources": [],
-   "count": 0
+   "sources": [
+    "教务·通知公告"
+   ],
+   "count": 4
   }
  ],
  "sourceCatalog": [
@@ -22,6 +30,76 @@
    "unit": "教务"
   }
  ],
- "sourceChecks": {},
- "items": []
+ "sourceChecks": {
+  "jwc-tzgg": {
+   "name": "教务·通知公告",
+   "checkedAt": "2026-12-28T11:23:54.230Z",
+   "lastSuccessAt": "2026-12-28T11:23:54.230Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 11
+  }
+ },
+ "items": [
+  {
+   "id": "e1b2c9a1190127e1",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4136013434",
+   "title": "关于开展赣南科技学院2025届毕业生校级优秀毕业设计（论文）评选工作的通知",
+   "url": "https://jwc.gnust.edu.cn/info/1091/9286.htm",
+   "date": "2025-06-28",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:23:54.235Z",
+   "unit": "教务"
+  },
+  {
+   "id": "372dab1aae6a0323",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4136013434",
+   "title": "关于做好2025届毕业实习工作的通知",
+   "url": "https://jwc.gnust.edu.cn/info/1091/8206.htm",
+   "date": "2024-12-09",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:23:54.235Z",
+   "unit": "教务"
+  },
+  {
+   "id": "d8858193d5fa3004",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4136013434",
+   "title": "关于做好2025届毕业生毕业实习及毕业设计（论文）工作的通知",
+   "url": "https://jwc.gnust.edu.cn/info/1091/8136.htm",
+   "date": "2024-11-23",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:23:54.235Z",
+   "unit": "教务"
+  },
+  {
+   "id": "0ccd392eecfdf691",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4136013434",
+   "title": "关于开展实验室安全准入网络课程重修学习及考试的通知",
+   "url": "https://jwc.gnust.edu.cn/info/1091/7706.htm",
+   "date": "2024-10-22",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T11:23:54.235Z",
+   "unit": "教务"
+  }
+ ]
 }

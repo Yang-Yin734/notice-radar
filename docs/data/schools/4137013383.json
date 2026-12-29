@@ -3,15 +3,23 @@
  "name": "山东财经大学燕山学院",
  "province": "山东省",
  "city": "济南市",
- "generatedAt": "2026-12-26T06:33:38.216Z",
- "total": 0,
- "bySource": [],
+ "generatedAt": "2026-12-29T04:56:30.238Z",
+ "total": 7,
+ "bySource": [
+  {
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "count": 7
+  }
+ ],
  "units": [
   {
    "id": "教务",
    "name": "教务",
-   "sources": [],
-   "count": 0
+   "sources": [
+    "教务·通知公告"
+   ],
+   "count": 7
   }
  ],
  "sourceCatalog": [
@@ -25,12 +33,118 @@
  "sourceChecks": {
   "jwc-tzgg": {
    "name": "教务·通知公告",
-   "checkedAt": "2026-12-26T06:24:14.509Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-28T11:23:59.039Z",
+   "lastSuccessAt": "2026-12-28T11:23:59.039Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 15
   }
  },
- "items": []
+ "items": [
+  {
+   "id": "5a93047fa6a62e2d",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4137013383",
+   "title": "[通知公告] 关于开展2025级新生学籍相关工作的通知",
+   "url": "http://jwc.ys.sdufe.edu.cn/info/1009/3833.htm",
+   "date": "2025-09-17",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T11:23:59.041Z",
+   "unit": "教务"
+  },
+  {
+   "id": "aa0382d7f2a5b4fe",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4137013383",
+   "title": "[通知公告] 关于做好2026届预计毕业生补拍图像信息的通知",
+   "url": "http://jwc.ys.sdufe.edu.cn/info/1009/3831.htm",
+   "date": "2025-09-15",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:23:59.041Z",
+   "unit": "教务"
+  },
+  {
+   "id": "92f51ae71630a30a",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4137013383",
+   "title": "[通知公告] 关于2025－2026学年第一学期重修安排的通知",
+   "url": "http://jwc.ys.sdufe.edu.cn/info/1009/3830.htm",
+   "date": "2025-09-15",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T11:23:59.041Z",
+   "unit": "教务"
+  },
+  {
+   "id": "f2e810c98e73a623",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4137013383",
+   "title": "[通知公告] 关于做好2025年12月全国大学英语四六级考试报名工作的通知",
+   "url": "http://jwc.ys.sdufe.edu.cn/info/1009/3829.htm",
+   "date": "2025-09-12",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T11:23:59.041Z",
+   "unit": "教务"
+  },
+  {
+   "id": "fa7b7ef6bf96d2eb",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4137013383",
+   "title": "[通知公告] 关于组织2025年下半年普通话水平测试报名工作的通知",
+   "url": "http://jwc.ys.sdufe.edu.cn/info/1009/3828.htm",
+   "date": "2025-09-08",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:23:59.041Z",
+   "unit": "教务"
+  },
+  {
+   "id": "3b933f12e7294675",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4137013383",
+   "title": "[通知公告] 关于拟推荐评选第十届高等教育省级教学成果奖的公示",
+   "url": "http://jwc.ys.sdufe.edu.cn/info/1009/3825.htm",
+   "date": "2025-09-08",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:23:59.041Z",
+   "unit": "教务"
+  },
+  {
+   "id": "2f33a1cb2bef87c4",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4137013383",
+   "title": "[通知公告] 关于做好2026届普通高等教育本科预计毕业生图像信息采集工作的通知",
+   "url": "http://jwc.ys.sdufe.edu.cn/info/1009/3822.htm",
+   "date": "2025-09-02",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:23:59.041Z",
+   "unit": "教务"
+  }
+ ]
 }

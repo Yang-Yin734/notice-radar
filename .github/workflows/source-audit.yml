@@ -1,0 +1,24 @@
+name: source-audit
+
+on:
+  schedule:
+    # 每周一 01:00 UTC（北京 09:00）
+    - cron: '0 1 * * 1'
+  workflow_dispatch:
+
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+          cache: npm
+
+      - run: npm ci
+
+      - name: 生成每周源健康与空壳学校巡检报告
+        run: node tools/weekly-audit.mjs >> "$GITHUB_STEP_SUMMARY"

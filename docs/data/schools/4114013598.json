@@ -3,15 +3,23 @@
  "name": "晋中健康学院",
  "province": "山西省",
  "city": "晋中市",
- "generatedAt": "2026-12-26T06:33:38.216Z",
- "total": 0,
- "bySource": [],
+ "generatedAt": "2026-12-29T04:56:30.238Z",
+ "total": 4,
+ "bySource": [
+  {
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "count": 4
+  }
+ ],
  "units": [
   {
    "id": "教务",
    "name": "教务",
-   "sources": [],
-   "count": 0
+   "sources": [
+    "教务·通知公告"
+   ],
+   "count": 4
   },
   {
    "id": "康养学院",
@@ -58,6 +66,76 @@
    "unit": "马克思主义学院"
   }
  ],
- "sourceChecks": {},
- "items": []
+ "sourceChecks": {
+  "jwc-tzgg": {
+   "name": "教务·通知公告",
+   "checkedAt": "2026-12-28T11:23:12.897Z",
+   "lastSuccessAt": "2026-12-28T11:23:12.897Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 5
+  }
+ },
+ "items": [
+  {
+   "id": "1a72255ca688b182",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4114013598",
+   "title": "05·122026 关于印发《晋中健康学院学籍、学历管理制度》的通知",
+   "url": "https://jwc.jzjkxy.com/detail/xjgltz/379338.html",
+   "date": "2026-05-12",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T11:23:12.899Z",
+   "unit": "教务"
+  },
+  {
+   "id": "67fcb1f68045b207",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4114013598",
+   "title": "04·072026 关于2025级本、专科生转专业名单的通知",
+   "url": "https://jwc.jzjkxy.com/detail/xjgltz/374963.html",
+   "date": "2026-04-07",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:23:12.899Z",
+   "unit": "教务"
+  },
+  {
+   "id": "5717ce4a37b89464",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4114013598",
+   "title": "03·112026 关于开展2025级本、专科生转专业工作的通知",
+   "url": "https://jwc.jzjkxy.com/detail/xjgltz/371260.html",
+   "date": "2026-03-11",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:23:12.899Z",
+   "unit": "教务"
+  },
+  {
+   "id": "bba19a97ea3ed8a8",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4114013598",
+   "title": "11·282025 关于《晋中健康学院学生转专业管理办法》的通知",
+   "url": "https://jwc.jzjkxy.com/detail/xjgltz/364123.html",
+   "date": "2025-11-28",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:23:12.899Z",
+   "unit": "教务"
+  }
+ ]
 }

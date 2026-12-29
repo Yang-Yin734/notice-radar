@@ -3,15 +3,23 @@
  "name": "浙江传媒学院",
  "province": "浙江省",
  "city": "杭州市",
- "generatedAt": "2026-12-26T06:33:38.216Z",
- "total": 0,
- "bySource": [],
+ "generatedAt": "2026-12-29T04:56:30.238Z",
+ "total": 4,
+ "bySource": [
+  {
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "count": 4
+  }
+ ],
  "units": [
   {
    "id": "教务",
    "name": "教务",
-   "sources": [],
-   "count": 0
+   "sources": [
+    "教务·通知公告"
+   ],
+   "count": 4
   }
  ],
  "sourceCatalog": [
@@ -25,12 +33,73 @@
  "sourceChecks": {
   "jwc-tzgg": {
    "name": "教务·通知公告",
-   "checkedAt": "2026-12-14T04:02:24.765Z",
-   "lastSuccessAt": "2026-12-14T04:02:24.765Z",
+   "checkedAt": "2026-12-28T11:32:15.056Z",
+   "lastSuccessAt": "2026-12-28T11:32:15.056Z",
    "outcome": "ok",
    "status": 200,
    "items": 18
   }
  },
- "items": []
+ "items": [
+  {
+   "id": "98b953522574f128",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4133011647",
+   "title": "关于第八届海峡两岸大学生摄影大赛获奖名单的公示",
+   "url": "https://www.cuz.edu.cn/info/1441/226622.htm",
+   "date": "2026-09-01",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:32:15.059Z",
+   "unit": "教务"
+  },
+  {
+   "id": "dd925c6e183be735",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4133011647",
+   "title": "浙江传媒学院关于“校园休眠饭卡” 专项清理的第二轮通知",
+   "url": "https://www.cuz.edu.cn/info/1441/225972.htm",
+   "date": "2026-07-21",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:32:15.059Z",
+   "unit": "教务"
+  },
+  {
+   "id": "bab3d1d6f3f9bd0e",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4133011647",
+   "title": "关于收看学校原创音乐剧《红船往事》节目的通知",
+   "url": "https://www.cuz.edu.cn/info/1441/225552.htm",
+   "date": "2026-07-02",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:32:15.059Z",
+   "unit": "教务"
+  },
+  {
+   "id": "cf58666a9d557cc5",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4133011647",
+   "title": "教育教学",
+   "url": "https://www.cuz.edu.cn/tzgg.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:32:15.059Z",
+   "unit": "教务"
+  }
+ ]
 }

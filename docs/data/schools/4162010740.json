@@ -3,10 +3,24 @@
  "name": "河西学院",
  "province": "甘肃省",
  "city": "张掖市",
- "generatedAt": "2026-12-26T06:33:38.216Z",
- "total": 0,
- "bySource": [],
+ "generatedAt": "2026-12-29T04:56:30.238Z",
+ "total": 5,
+ "bySource": [
+  {
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "count": 5
+  }
+ ],
  "units": [
+  {
+   "id": "教务",
+   "name": "教务",
+   "sources": [
+    "教务·通知公告"
+   ],
+   "count": 5
+  },
   {
    "id": "电气与智造工程学院",
    "name": "电气与智造工程学院",
@@ -16,12 +30,6 @@
   {
    "id": "教师教育学院",
    "name": "教师教育学院",
-   "sources": [],
-   "count": 0
-  },
-  {
-   "id": "教务",
-   "name": "教务",
    "sources": [],
    "count": 0
   },
@@ -97,12 +105,88 @@
  "sourceChecks": {
   "jwc-tzgg": {
    "name": "教务·通知公告",
-   "checkedAt": "2026-12-14T04:12:27.775Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-28T11:24:46.230Z",
+   "lastSuccessAt": "2026-12-28T11:24:46.230Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 15
   }
  },
- "items": []
+ "items": [
+  {
+   "id": "632797d4e00348f4",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4162010740",
+   "title": "关于做好2026届毕业生结业换证考试工作的通知",
+   "url": "https://jwc.hxu.edu.cn/info/1213/31294.htm",
+   "date": "2026-11-15",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T11:24:46.233Z",
+   "unit": "教务"
+  },
+  {
+   "id": "63dee6ff924df6e5",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4162010740",
+   "title": "关于做好2026级新生学籍信息自查工作的通知",
+   "url": "https://jwc.hxu.edu.cn/info/1213/30984.htm",
+   "date": "2026-10-10",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T11:24:46.233Z",
+   "unit": "教务"
+  },
+  {
+   "id": "6b29128a8f758a36",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4162010740",
+   "title": "关于2026年下半年普通话水平测试报名工作的通知",
+   "url": "https://jwc.hxu.edu.cn/info/1213/30294.htm",
+   "date": "2026-09-14",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:24:46.233Z",
+   "unit": "教务"
+  },
+  {
+   "id": "943f7935beb9617f",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4162010740",
+   "title": "关于做好2026级新生转专业工作的通知",
+   "url": "https://jwc.hxu.edu.cn/info/1213/29974.htm",
+   "date": "2026-09-08",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:24:46.233Z",
+   "unit": "教务"
+  },
+  {
+   "id": "7e4329a2db5ec83d",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4162010740",
+   "title": "关于做好2026年春学期学生转专业工作的通知",
+   "url": "https://jwc.hxu.edu.cn/info/1213/29534.htm",
+   "date": "2026-08-27",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:24:46.233Z",
+   "unit": "教务"
+  }
+ ]
 }

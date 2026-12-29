@@ -3,15 +3,23 @@
  "name": "广州工商学院",
  "province": "广东省",
  "city": "广州市",
- "generatedAt": "2026-12-26T06:33:38.216Z",
- "total": 0,
- "bySource": [],
+ "generatedAt": "2026-12-29T04:56:30.238Z",
+ "total": 5,
+ "bySource": [
+  {
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "count": 5
+  }
+ ],
  "units": [
   {
    "id": "教务",
    "name": "教务",
-   "sources": [],
-   "count": 0
+   "sources": [
+    "教务·通知公告"
+   ],
+   "count": 5
   }
  ],
  "sourceCatalog": [
@@ -22,6 +30,91 @@
    "unit": "教务"
   }
  ],
- "sourceChecks": {},
- "items": []
+ "sourceChecks": {
+  "jwc-tzgg": {
+   "name": "教务·通知公告",
+   "checkedAt": "2026-12-28T11:24:21.184Z",
+   "lastSuccessAt": "2026-12-28T11:24:21.184Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 8
+  }
+ },
+ "items": [
+  {
+   "id": "0139ad7b52da2f2c",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4144013714",
+   "title": "262026.12 关于2026年度校级教材建设项目立项评审结果的公示根据《关于开展2026年校级教材建设项目申报工作的通知》（教务函〔2026〕102号）及《广州工商...",
+   "url": "https://www.gzgs.edu.cn/jwc/info/1098/1982.htm",
+   "date": "2026-12-26",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:24:21.189Z",
+   "unit": "教务"
+  },
+  {
+   "id": "9e5490df74467b68",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4144013714",
+   "title": "232026.12 关于授予2026年12月普通高等教育本科毕业生学士学位名单的公示依据《中华人民共和国学位法》和《广州工商学院普通全日制本科毕业生学士学位授予工作实施细...",
+   "url": "https://www.gzgs.edu.cn/jwc/info/1097/1981.htm",
+   "date": "2026-12-23",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T11:24:21.189Z",
+   "unit": "教务"
+  },
+  {
+   "id": "b48c414223afcded",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4144013714",
+   "title": "222026.12 关于做好2026-2027学年第一学期2026级全日制高考学生转专业工作的通知各二级学院及2026级学生：根据《广州工商学院全日制在校生转专业实施细则》的要求，为做好本...",
+   "url": "https://www.gzgs.edu.cn/jwc/info/1097/1980.htm",
+   "date": "2026-12-22",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:24:21.189Z",
+   "unit": "教务"
+  },
+  {
+   "id": "4f7891ac539c9834",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4144013714",
+   "title": "162026.12 关于做好2027届毕业生学历电子注册信息和学历图像信息核查工作的通知各二级学院及2027届全体毕业生：为确保2027届毕业生毕业工作顺利进行，须核查毕业生有关学历...",
+   "url": "https://www.gzgs.edu.cn/jwc/info/1097/1979.htm",
+   "date": "2026-12-16",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:24:21.189Z",
+   "unit": "教务"
+  },
+  {
+   "id": "84dd952e1ed53959",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4144013714",
+   "title": "242026.11 关于组织2026年度全国商务英语专业四、八级考试考前模拟测试的通知各考生：2026年度全国商务英语专业考试（以下简称TBEM）正式考试将于2026年12月6日进行，为...",
+   "url": "https://www.gzgs.edu.cn/jwc/info/1039/1963.htm",
+   "date": "2026-11-24",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T11:24:21.189Z",
+   "unit": "教务"
+  }
+ ]
 }

@@ -3,19 +3,27 @@
  "name": "南通大学",
  "province": "江苏省",
  "city": "南通市",
- "generatedAt": "2026-12-26T06:33:38.216Z",
- "total": 0,
- "bySource": [],
- "units": [
+ "generatedAt": "2026-12-29T04:56:30.238Z",
+ "total": 7,
+ "bySource": [
   {
-   "id": "机械工程学院",
-   "name": "机械工程学院",
-   "sources": [],
-   "count": 0
-  },
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "count": 7
+  }
+ ],
+ "units": [
   {
    "id": "教务",
    "name": "教务",
+   "sources": [
+    "教务·通知公告"
+   ],
+   "count": 7
+  },
+  {
+   "id": "机械工程学院",
+   "name": "机械工程学院",
    "sources": [],
    "count": 0
   },
@@ -97,12 +105,118 @@
  "sourceChecks": {
   "jwc-tzgg": {
    "name": "教务·通知公告",
-   "checkedAt": "2026-12-14T04:00:59.504Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-28T11:23:31.328Z",
+   "lastSuccessAt": "2026-12-28T11:23:31.328Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 19
   }
  },
- "items": []
+ "items": [
+  {
+   "id": "203ae6909c3c1ce6",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4132010304",
+   "title": "关于2026级南通大学基础医学（张謇班）招生报名的通知",
+   "url": "https://jwc.ntu.edu.cn/2026/1221/c2701a305176/page.htm",
+   "date": "2026-12-21",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:23:31.330Z",
+   "unit": "教务"
+  },
+  {
+   "id": "02b92f775219b455",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4132010304",
+   "title": "关于2026-2027学年第二学期2025级学生大学英语网上选课的通知",
+   "url": "https://jwc.ntu.edu.cn/2026/1217/c2701a304951/page.htm",
+   "date": "2026-12-17",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T11:23:31.330Z",
+   "unit": "教务"
+  },
+  {
+   "id": "1b884fd580295a32",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4132010304",
+   "title": "2026-2027-1学期转专业英语考试成绩公示",
+   "url": "https://jwc.ntu.edu.cn/2026/1203/c2701a303869/page.htm",
+   "date": "2026-12-03",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T11:23:31.330Z",
+   "unit": "教务"
+  },
+  {
+   "id": "822235c7540348e2",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4132010304",
+   "title": "关于2026-2027-1学期转专业英语考试的公告",
+   "url": "https://jwc.ntu.edu.cn/2026/1123/c2701a303226/page.htm",
+   "date": "2026-11-23",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T11:23:31.330Z",
+   "unit": "教务"
+  },
+  {
+   "id": "587ab77e5b5a889e",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4132010304",
+   "title": "关于严肃考风考纪和倡导诚信考试的公告",
+   "url": "https://jwc.ntu.edu.cn/2026/1118/c2701a302933/page.htm",
+   "date": "2026-11-18",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T11:23:31.330Z",
+   "unit": "教务"
+  },
+  {
+   "id": "6c6a499f3197564d",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4132010304",
+   "title": "关于公布南通大学2026级全日制普通本科生转专业方案的通知",
+   "url": "https://jwc.ntu.edu.cn/2026/1111/c2701a302509/page.htm",
+   "date": "2026-11-11",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:23:31.330Z",
+   "unit": "教务"
+  },
+  {
+   "id": "49dcfc45c658e618",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4132010304",
+   "title": "关于做好2026级全日制普通本科生转专业有关工作的通知",
+   "url": "https://jwc.ntu.edu.cn/2026/1022/c2701a300916/page.htm",
+   "date": "2026-10-22",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:23:31.330Z",
+   "unit": "教务"
+  }
+ ]
 }

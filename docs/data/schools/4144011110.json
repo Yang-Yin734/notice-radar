@@ -3,15 +3,23 @@
  "name": "广东警官学院",
  "province": "广东省",
  "city": "广州市",
- "generatedAt": "2026-12-26T06:33:38.216Z",
- "total": 0,
- "bySource": [],
+ "generatedAt": "2026-12-29T04:56:30.238Z",
+ "total": 4,
+ "bySource": [
+  {
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "count": 4
+  }
+ ],
  "units": [
   {
    "id": "教务",
    "name": "教务",
-   "sources": [],
-   "count": 0
+   "sources": [
+    "教务·通知公告"
+   ],
+   "count": 4
   }
  ],
  "sourceCatalog": [
@@ -22,6 +30,76 @@
    "unit": "教务"
   }
  ],
- "sourceChecks": {},
- "items": []
+ "sourceChecks": {
+  "jwc-tzgg": {
+   "name": "教务·通知公告",
+   "checkedAt": "2026-12-28T11:32:40.087Z",
+   "lastSuccessAt": "2026-12-28T11:32:40.087Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 5
+  }
+ },
+ "items": [
+  {
+   "id": "4d1e30f2bf1a7b77",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4144011110",
+   "title": "聚焦AI赋能，革新教学模式——学校举办“人工智能赋能教学改革提质增效”专题培训",
+   "url": "https://jwb.gdppla.edu.cn/info/1004/7702.htm",
+   "date": "2026-01-14",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:32:40.091Z",
+   "unit": "教务"
+  },
+  {
+   "id": "a539a36730808242",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4144011110",
+   "title": "聚焦教学创新聚力国赛攻坚 --教务部通过“请进来、走出去”助力教师备战教创赛国赛",
+   "url": "https://jwb.gdppla.edu.cn/info/1004/7712.htm",
+   "date": "2025-05-29",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:32:40.091Z",
+   "unit": "教务"
+  },
+  {
+   "id": "081e07228b3adeba",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4144011110",
+   "title": "警苑讲坛丨社会综合治理视角下乡村治理创新路径的实践研究",
+   "url": "https://jwb.gdppla.edu.cn/info/1004/7722.htm",
+   "date": "2025-05-13",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:32:40.091Z",
+   "unit": "教务"
+  },
+  {
+   "id": "c30d5e44ea6b01dd",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4144011110",
+   "title": "学校举办教育教学成果奖申报专题培训会",
+   "url": "https://jwb.gdppla.edu.cn/info/1004/7742.htm",
+   "date": "2025-05-09",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:32:40.091Z",
+   "unit": "教务"
+  }
+ ]
 }

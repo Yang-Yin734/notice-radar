@@ -3,10 +3,24 @@
  "name": "天津职业技术师范大学",
  "province": "天津市",
  "city": "",
- "generatedAt": "2026-12-26T06:33:38.216Z",
- "total": 0,
- "bySource": [],
+ "generatedAt": "2026-12-29T04:56:30.238Z",
+ "total": 10,
+ "bySource": [
+  {
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "count": 10
+  }
+ ],
  "units": [
+  {
+   "id": "教务",
+   "name": "教务",
+   "sources": [
+    "教务·通知公告"
+   ],
+   "count": 10
+  },
   {
    "id": "电子工程学院",
    "name": "电子工程学院",
@@ -16,12 +30,6 @@
   {
    "id": "机械工程学院",
    "name": "机械工程学院",
-   "sources": [],
-   "count": 0
-  },
-  {
-   "id": "教务",
-   "name": "教务",
    "sources": [],
    "count": 0
   },
@@ -97,12 +105,163 @@
  "sourceChecks": {
   "jwc-tzgg": {
    "name": "教务·通知公告",
-   "checkedAt": "2026-12-14T03:56:45.956Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-28T11:22:59.993Z",
+   "lastSuccessAt": "2026-12-28T11:22:59.993Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 17
   }
  },
- "items": []
+ "items": [
+  {
+   "id": "be71b9be0598fa97",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4112010066",
+   "title": "2026年下半年天津市全国中小学教师资格考试（面试）报名通知",
+   "url": "https://jwc.tute.edu.cn/info/1181/18273.htm",
+   "date": "2026-11-02",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T11:23:00.001Z",
+   "unit": "教务"
+  },
+  {
+   "id": "56a19d29d93ac2d3",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4112010066",
+   "title": "2026年下半年普通话测试报名通知",
+   "url": "https://jwc.tute.edu.cn/info/1181/18233.htm",
+   "date": "2026-10-27",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:23:00.001Z",
+   "unit": "教务"
+  },
+  {
+   "id": "29082fbec2f11ecd",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4112010066",
+   "title": "天津职业技术师范大学关于2026年下半年全国大学英语四、六级考试报名工作的通知",
+   "url": "https://jwc.tute.edu.cn/info/1181/18053.htm",
+   "date": "2026-09-14",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T11:23:00.001Z",
+   "unit": "教务"
+  },
+  {
+   "id": "b4cfe79e590809bc",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4112010066",
+   "title": "天津职业技术师范大学 2027年推免生拟分配名额（按学院分配）",
+   "url": "https://jwc.tute.edu.cn/info/1181/18003.htm",
+   "date": "2026-09-09",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T11:23:00.001Z",
+   "unit": "教务"
+  },
+  {
+   "id": "4690fe292ef27442",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4112010066",
+   "title": "天津职业技术师范大学推荐优秀应届本科毕业生免试攻读研究生工作管理办法（试行）",
+   "url": "https://jwc.tute.edu.cn/info/1181/17403.htm",
+   "date": "2026-09-03",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:23:00.001Z",
+   "unit": "教务"
+  },
+  {
+   "id": "76f9feb21b92ce0a",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4112010066",
+   "title": "我校2026年下半年全国中小学教师资格考试（笔试）报名通知",
+   "url": "https://jwc.tute.edu.cn/info/1181/17973.htm",
+   "date": "2026-07-01",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T11:23:00.001Z",
+   "unit": "教务"
+  },
+  {
+   "id": "2a38c09455047714",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4112010066",
+   "title": "2026年上半年国家普通话测试报名通知",
+   "url": "https://jwc.tute.edu.cn/info/1181/17793.htm",
+   "date": "2026-03-04",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:23:00.001Z",
+   "unit": "教务"
+  },
+  {
+   "id": "bb350b5781d90237",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4112010066",
+   "title": "我校2026年上半年全国中小学教师资格考试（笔试）报名工作安排通知",
+   "url": "https://jwc.tute.edu.cn/info/1181/17703.htm",
+   "date": "2026-01-04",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T11:23:00.001Z",
+   "unit": "教务"
+  },
+  {
+   "id": "c48a3cb8c1f32d7d",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4112010066",
+   "title": "2025年下半年天津市全国中小学教师资格考试（面试）报名通知",
+   "url": "https://jwc.tute.edu.cn/info/1181/17673.htm",
+   "date": "2025-10-31",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T11:23:00.001Z",
+   "unit": "教务"
+  },
+  {
+   "id": "60439e72cc495c8b",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4112010066",
+   "title": "2025年下半年普通话测试报名通知",
+   "url": "https://jwc.tute.edu.cn/info/1181/17643.htm",
+   "date": "2025-10-20",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:23:00.001Z",
+   "unit": "教务"
+  }
+ ]
 }

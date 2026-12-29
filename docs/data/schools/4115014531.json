@@ -3,15 +3,23 @@
  "name": "内蒙古艺术学院",
  "province": "内蒙古自治区",
  "city": "呼和浩特市",
- "generatedAt": "2026-12-26T06:33:38.216Z",
- "total": 0,
- "bySource": [],
+ "generatedAt": "2026-12-29T04:56:30.238Z",
+ "total": 5,
+ "bySource": [
+  {
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "count": 5
+  }
+ ],
  "units": [
   {
    "id": "教务",
    "name": "教务",
-   "sources": [],
-   "count": 0
+   "sources": [
+    "教务·通知公告"
+   ],
+   "count": 5
   },
   {
    "id": "马克思主义学院",
@@ -94,6 +102,91 @@
    "unit": "戏剧影视学院"
   }
  ],
- "sourceChecks": {},
- "items": []
+ "sourceChecks": {
+  "jwc-tzgg": {
+   "name": "教务·通知公告",
+   "checkedAt": "2026-12-28T11:23:14.788Z",
+   "lastSuccessAt": "2026-12-28T11:23:14.788Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 14
+  }
+ },
+ "items": [
+  {
+   "id": "ee71d3e09b7c644e",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4115014531",
+   "title": "关于同意李嘉祺同学转学（转入）的公示",
+   "url": "https://jwc.imac.edu.cn/html-jwc/tzgg/20260618/40875.shtml",
+   "date": "2026-06-18",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:23:14.791Z",
+   "unit": "教务"
+  },
+  {
+   "id": "a5c827c9f5828028",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4115014531",
+   "title": "2026年上半年大学英语四六级考试报名通知",
+   "url": "https://jwc.imac.edu.cn/html-jwc/tzgg/20260309/38959.shtml",
+   "date": "2026-03-09",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T11:23:14.791Z",
+   "unit": "教务"
+  },
+  {
+   "id": "b2765e351be8f9ee",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4115014531",
+   "title": "关于做好2026届本科毕业生毕业论文（设计）工作安排的通知",
+   "url": "https://jwc.imac.edu.cn/html-jwc/tzgg/20251013/38956.shtml",
+   "date": "2025-10-13",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:23:14.791Z",
+   "unit": "教务"
+  },
+  {
+   "id": "784b0a0897965773",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4115014531",
+   "title": "关注 | 关于内蒙古艺术学院音乐学院 2025年秋季学期微专业报名的通知",
+   "url": "https://mp.weixin.qq.com/s/97R6BmUVPwyKdeYj-Ogl9Q",
+   "date": "2025-09-25",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:23:14.791Z",
+   "unit": "教务"
+  },
+  {
+   "id": "73c662a41a6e9eec",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4115014531",
+   "title": "关于 2025 年本科生转专业（方向）的通知",
+   "url": "https://jwc.imac.edu.cn/html-jwc/tzgg/20250407/33964.shtml",
+   "date": "2025-04-07",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:23:14.791Z",
+   "unit": "教务"
+  }
+ ]
 }

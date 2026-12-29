@@ -3,15 +3,23 @@
  "name": "河南师范大学",
  "province": "河南省",
  "city": "新乡市",
- "generatedAt": "2026-12-26T06:33:38.216Z",
- "total": 0,
- "bySource": [],
+ "generatedAt": "2026-12-29T04:56:30.238Z",
+ "total": 1,
+ "bySource": [
+  {
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "count": 1
+  }
+ ],
  "units": [
   {
    "id": "教务",
    "name": "教务",
-   "sources": [],
-   "count": 0
+   "sources": [
+    "教务·通知公告"
+   ],
+   "count": 1
   }
  ],
  "sourceCatalog": [
@@ -25,12 +33,28 @@
  "sourceChecks": {
   "jwc-tzgg": {
    "name": "教务·通知公告",
-   "checkedAt": "2026-12-26T06:25:46.431Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-28T11:24:02.056Z",
+   "lastSuccessAt": "2026-12-28T11:24:02.056Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 24
   }
  },
- "items": []
+ "items": [
+  {
+   "id": "08f8d71304f77516",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4141010476",
+   "title": "2026 12 23 关于组织2027年春季应征报名大学生初检和预体检的通知",
+   "url": "https://www.htu.edu.cn/stu/2026/1222/c9610a419208/page.htm",
+   "date": "2026-12-22",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:24:02.059Z",
+   "unit": "教务"
+  }
+ ]
 }

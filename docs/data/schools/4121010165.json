@@ -3,19 +3,27 @@
  "name": "辽宁师范大学",
  "province": "辽宁省",
  "city": "大连市",
- "generatedAt": "2026-12-26T06:33:38.216Z",
- "total": 0,
- "bySource": [],
- "units": [
+ "generatedAt": "2026-12-29T04:56:30.238Z",
+ "total": 7,
+ "bySource": [
   {
-   "id": "国际商学院",
-   "name": "国际商学院",
-   "sources": [],
-   "count": 0
-  },
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "count": 7
+  }
+ ],
+ "units": [
   {
    "id": "教务",
    "name": "教务",
+   "sources": [
+    "教务·通知公告"
+   ],
+   "count": 7
+  },
+  {
+   "id": "国际商学院",
+   "name": "国际商学院",
    "sources": [],
    "count": 0
   },
@@ -85,12 +93,118 @@
  "sourceChecks": {
   "jwc-tzgg": {
    "name": "教务·通知公告",
-   "checkedAt": "2026-12-14T03:58:55.761Z",
-   "lastSuccessAt": "2026-12-13T23:31:47.611Z",
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-28T11:23:17.615Z",
+   "lastSuccessAt": "2026-12-28T11:23:17.615Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 20
   }
  },
- "items": []
+ "items": [
+  {
+   "id": "2ac0d40edb013fe3",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4121010165",
+   "title": "关于做好2026-2027学年第二学期选课工作的通知（辽师大教发[2026]101号）",
+   "url": "https://jwc.lnnu.edu.cn/info/1026/4230.htm",
+   "date": "2026-12-28",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T11:23:17.619Z",
+   "unit": "教务"
+  },
+  {
+   "id": "d2ae8b633c584ffe",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4121010165",
+   "title": "2027年硕士研究生招生考试考场安排",
+   "url": "https://jwc.lnnu.edu.cn/info/1026/4221.htm",
+   "date": "2026-12-15",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T11:23:17.619Z",
+   "unit": "教务"
+  },
+  {
+   "id": "2df77f5fb2f34d4c",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4121010165",
+   "title": "2027年全国硕士研究生招生考试辽宁师范大学考点公告（辽师大教发[2026]96号）",
+   "url": "https://jwc.lnnu.edu.cn/info/1026/4220.htm",
+   "date": "2026-12-15",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T11:23:17.619Z",
+   "unit": "教务"
+  },
+  {
+   "id": "56ccf147dd8fe9d2",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4121010165",
+   "title": "2026-2027学年第一学期期末考试工作安排（辽师大教发[2026]89号）",
+   "url": "https://jwc.lnnu.edu.cn/info/1026/4201.htm",
+   "date": "2026-11-25",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T11:23:17.619Z",
+   "unit": "教务"
+  },
+  {
+   "id": "4d706bf7b9c38f98",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4121010165",
+   "title": "2026年7月日本语能力测试成绩单（认定书）发放及邮寄通知 （辽师大教发[2026]77号）",
+   "url": "https://jwc.lnnu.edu.cn/info/1026/4156.htm",
+   "date": "2026-10-19",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:23:17.619Z",
+   "unit": "教务"
+  },
+  {
+   "id": "c6219fb986a36d7c",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4121010165",
+   "title": "关于2027届本科生毕业论文（设计）工作安排的通知（辽师大教发[2026]72号）",
+   "url": "https://jwc.lnnu.edu.cn/info/1026/4143.htm",
+   "date": "2026-10-08",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:23:17.619Z",
+   "unit": "教务"
+  },
+  {
+   "id": "2e6732278bb139d9",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4121010165",
+   "title": "关于2026年12月全国大学英语四、六级考试报名工作有关事宜的通知（辽师大教发[2026]65号）",
+   "url": "https://jwc.lnnu.edu.cn/info/1026/4120.htm",
+   "date": "2026-09-07",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T11:23:17.619Z",
+   "unit": "教务"
+  }
+ ]
 }

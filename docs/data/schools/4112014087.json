@@ -3,15 +3,23 @@
  "name": "天津财经大学珠江学院",
  "province": "天津市",
  "city": "",
- "generatedAt": "2026-12-26T06:33:38.216Z",
- "total": 0,
- "bySource": [],
+ "generatedAt": "2026-12-29T04:56:30.238Z",
+ "total": 5,
+ "bySource": [
+  {
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "count": 5
+  }
+ ],
  "units": [
   {
    "id": "教务",
    "name": "教务",
-   "sources": [],
-   "count": 0
+   "sources": [
+    "教务·通知公告"
+   ],
+   "count": 5
   }
  ],
  "sourceCatalog": [
@@ -22,6 +30,91 @@
    "unit": "教务"
   }
  ],
- "sourceChecks": {},
- "items": []
+ "sourceChecks": {
+  "jwc-tzgg": {
+   "name": "教务·通知公告",
+   "checkedAt": "2026-12-28T11:23:01.883Z",
+   "lastSuccessAt": "2026-12-28T11:23:01.883Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 14
+  }
+ },
+ "items": [
+  {
+   "id": "73a224e73bf52f4c",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4112014087",
+   "title": "2026-2027-1学期期末考试注意事项 -致学生",
+   "url": "http://zhujiang.tjufe.edu.cn/jwb/2026/1223/c457a32161/page.htm",
+   "date": "2026-12-23",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T11:23:01.886Z",
+   "unit": "教务"
+  },
+  {
+   "id": "06d0ffe54bb77d65",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4112014087",
+   "title": "天津财经大学珠江学院关于2026年12月全国大学英语四六级考试注意事项的通知",
+   "url": "http://zhujiang.tjufe.edu.cn/jwb/2026/1210/c457a32016/page.htm",
+   "date": "2026-12-10",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T11:23:01.886Z",
+   "unit": "教务"
+  },
+  {
+   "id": "e98ac2f6f1e4ac6d",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4112014087",
+   "title": "关于做好2026-2027-1学期期末考试缓考工作的通知",
+   "url": "http://zhujiang.tjufe.edu.cn/jwb/2026/1208/c457a31969/page.htm",
+   "date": "2026-12-08",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T11:23:01.886Z",
+   "unit": "教务"
+  },
+  {
+   "id": "0f2db65d2f5dd4c3",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4112014087",
+   "title": "关于公布2026-2027-1学期期末考试安排的通知",
+   "url": "http://zhujiang.tjufe.edu.cn/jwb/2026/1208/c457a31968/page.htm",
+   "date": "2026-12-08",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T11:23:01.886Z",
+   "unit": "教务"
+  },
+  {
+   "id": "b790f58f49982b93",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4112014087",
+   "title": "2026年下半年全国大学英语四、六级考试考务人员网上培训工作安排",
+   "url": "http://zhujiang.tjufe.edu.cn/jwb/2026/1207/c457a31951/page.htm",
+   "date": "2026-12-07",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T11:23:01.886Z",
+   "unit": "教务"
+  }
+ ]
 }

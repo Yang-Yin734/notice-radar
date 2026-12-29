@@ -3,19 +3,27 @@
  "name": "青海师范大学",
  "province": "青海省",
  "city": "西宁市",
- "generatedAt": "2026-12-26T06:33:38.216Z",
- "total": 0,
- "bySource": [],
- "units": [
+ "generatedAt": "2026-12-29T04:56:30.238Z",
+ "total": 8,
+ "bySource": [
   {
-   "id": "国家安全与应急管理学院",
-   "name": "国家安全与应急管理学院",
-   "sources": [],
-   "count": 0
-  },
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务处·通知公告",
+   "count": 8
+  }
+ ],
+ "units": [
   {
    "id": "教务处",
    "name": "教务处",
+   "sources": [
+    "教务处·通知公告"
+   ],
+   "count": 8
+  },
+  {
+   "id": "国家安全与应急管理学院",
+   "name": "国家安全与应急管理学院",
    "sources": [],
    "count": 0
   },
@@ -97,12 +105,133 @@
  "sourceChecks": {
   "jwc-tzgg": {
    "name": "教务处·通知公告",
-   "checkedAt": "2026-12-14T04:20:44.327Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-28T11:24:47.443Z",
+   "lastSuccessAt": "2026-12-28T11:24:47.443Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 16
   }
  },
- "items": []
+ "items": [
+  {
+   "id": "695da9810cb3e600",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务处·通知公告",
+   "school": "qhu2",
+   "title": "青海师范大学2027年推荐优秀应届本科毕业生免试攻读硕士学位研究生名单公示",
+   "url": "https://jwc.qhnu.edu.cn/info/1045/4308.htm",
+   "date": "2026-09-11",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T11:24:47.445Z",
+   "unit": "教务处"
+  },
+  {
+   "id": "589bc57866872468",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务处·通知公告",
+   "school": "qhu2",
+   "title": "关于2026年国家级教学成果奖申报结果的公示",
+   "url": "https://jwc.qhnu.edu.cn/info/1045/4290.htm",
+   "date": "2026-06-15",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:24:47.445Z",
+   "unit": "教务处"
+  },
+  {
+   "id": "326e47786548e1d9",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务处·通知公告",
+   "school": "qhu2",
+   "title": "青海师范大学2026年推荐优秀应届本科毕业生免试攻读硕士学位研究生名单公示",
+   "url": "https://jwc.qhnu.edu.cn/info/1045/3975.htm",
+   "date": "2025-09-11",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T11:24:47.445Z",
+   "unit": "教务处"
+  },
+  {
+   "id": "e547e563f08dd055",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务处·通知公告",
+   "school": "qhu2",
+   "title": "青海师范大学补办毕业证明书、 学位证明书流程",
+   "url": "https://jwc.qhnu.edu.cn/info/1045/3883.htm",
+   "date": "2025-01-07",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T11:24:47.445Z",
+   "unit": "教务处"
+  },
+  {
+   "id": "45fa439a6b22d0c7",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务处·通知公告",
+   "school": "qhu2",
+   "title": "青海师范大学2025年推荐优秀应届本科毕业生免试攻读硕士学位研究生名单公示",
+   "url": "https://jwc.qhnu.edu.cn/info/1045/3815.htm",
+   "date": "2024-09-15",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T11:24:47.445Z",
+   "unit": "教务处"
+  },
+  {
+   "id": "c9b9af6dc8442603",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务处·通知公告",
+   "school": "qhu2",
+   "title": "关于2023-2024学年春季学期重修选课的通知",
+   "url": "https://jwc.qhnu.edu.cn/info/1045/3686.htm",
+   "date": "2024-03-11",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T11:24:47.445Z",
+   "unit": "教务处"
+  },
+  {
+   "id": "533985c725e35e67",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务处·通知公告",
+   "school": "qhu2",
+   "title": "关于汤佳慧同学转学（转出）的公示",
+   "url": "https://jwc.qhnu.edu.cn/info/1045/3591.htm",
+   "date": "2023-10-30",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:24:47.445Z",
+   "unit": "教务处"
+  },
+  {
+   "id": "4bca564587935f63",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务处·通知公告",
+   "school": "qhu2",
+   "title": "2024年我校推荐免试攻读硕士学位研究生名单公示",
+   "url": "https://jwc.qhnu.edu.cn/info/1045/3563.htm",
+   "date": "2023-09-20",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T11:24:47.445Z",
+   "unit": "教务处"
+  }
+ ]
 }

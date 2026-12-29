@@ -3,10 +3,24 @@
  "name": "广东海洋大学",
  "province": "广东省",
  "city": "湛江市",
- "generatedAt": "2026-12-26T06:33:38.216Z",
- "total": 0,
- "bySource": [],
+ "generatedAt": "2026-12-29T04:56:30.238Z",
+ "total": 9,
+ "bySource": [
+  {
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "count": 9
+  }
+ ],
  "units": [
+  {
+   "id": "教务",
+   "name": "教务",
+   "sources": [
+    "教务·通知公告"
+   ],
+   "count": 9
+  },
   {
    "id": "材料科学与工程学院",
    "name": "材料科学与工程学院",
@@ -16,12 +30,6 @@
   {
    "id": "电子与信息工程学院",
    "name": "电子与信息工程学院",
-   "sources": [],
-   "count": 0
-  },
-  {
-   "id": "教务",
-   "name": "教务",
    "sources": [],
    "count": 0
   },
@@ -85,12 +93,148 @@
  "sourceChecks": {
   "jwc-tzgg": {
    "name": "教务·通知公告",
-   "checkedAt": "2026-12-14T04:08:32.800Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-28T11:24:16.293Z",
+   "lastSuccessAt": "2026-12-28T11:24:16.293Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 26
   }
  },
- "items": []
+ "items": [
+  {
+   "id": "3e9ae40336d82ba1",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4144010566",
+   "title": "关于同意杨蕊荧等11名学生转专业的公示",
+   "url": "https://jwc.gdou.edu.cn/info/1151/13544.htm",
+   "date": "2026-12-25",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:24:16.296Z",
+   "unit": "教务"
+  },
+  {
+   "id": "e0daf0b5c0c45078",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4144010566",
+   "title": "梁森林等101名学生授予学士学位公告",
+   "url": "https://jwc.gdou.edu.cn/info/1151/13524.htm",
+   "date": "2026-12-22",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T11:24:16.296Z",
+   "unit": "教务"
+  },
+  {
+   "id": "33bb1dae3617dfb6",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4144010566",
+   "title": "关于拟对罗洁怡等8名学生变更学籍信息的公示",
+   "url": "https://jwc.gdou.edu.cn/info/1151/13434.htm",
+   "date": "2026-12-07",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T11:24:16.296Z",
+   "unit": "教务"
+  },
+  {
+   "id": "8a9efab85b60ae31",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4144010566",
+   "title": "关于拟对邵雪等7名学生变更学籍信息的公示",
+   "url": "https://jwc.gdou.edu.cn/info/1151/13034.htm",
+   "date": "2026-09-29",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T11:24:16.296Z",
+   "unit": "教务"
+  },
+  {
+   "id": "3472bed66f3c857c",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4144010566",
+   "title": "我校推荐2027年优秀本科毕业生免试攻读研究生结果公示",
+   "url": "https://jwc.gdou.edu.cn/info/1151/12154.htm",
+   "date": "2026-09-11",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:24:16.296Z",
+   "unit": "教务"
+  },
+  {
+   "id": "bf96a2b9715b3196",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4144010566",
+   "title": "关于2026届毕业生第二批毕业资格及学士学位授予资格审核结果的公告",
+   "url": "https://jwc.gdou.edu.cn/info/1151/11913.htm",
+   "date": "2026-07-24",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T11:24:16.296Z",
+   "unit": "教务"
+  },
+  {
+   "id": "e38bf5ba8ee3dbc5",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4144010566",
+   "title": "广东海洋大学2026届本科生校级优秀毕业论文（设计）公示",
+   "url": "https://jwc.gdou.edu.cn/info/1151/11904.htm",
+   "date": "2026-07-20",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:24:16.296Z",
+   "unit": "教务"
+  },
+  {
+   "id": "c22fe70edf66a0b3",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4144010566",
+   "title": "关于同意董鸿林等244名学生转专业的公示",
+   "url": "https://jwc.gdou.edu.cn/info/1151/11843.htm",
+   "date": "2026-06-30",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:24:16.296Z",
+   "unit": "教务"
+  },
+  {
+   "id": "fa4d81cc3fefe36e",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4144010566",
+   "title": "关于2026届毕业生毕业资格及学士学位授予资格审核结果的公告",
+   "url": "https://jwc.gdou.edu.cn/info/1151/11831.htm",
+   "date": "2026-06-18",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T11:24:16.296Z",
+   "unit": "教务"
+  }
+ ]
 }

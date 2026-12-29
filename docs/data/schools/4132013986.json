@@ -3,15 +3,23 @@
  "name": "江苏大学京江学院",
  "province": "江苏省",
  "city": "镇江市",
- "generatedAt": "2026-12-26T06:33:38.216Z",
- "total": 0,
- "bySource": [],
+ "generatedAt": "2026-12-29T04:56:30.238Z",
+ "total": 2,
+ "bySource": [
+  {
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "count": 2
+  }
+ ],
  "units": [
   {
    "id": "教务",
    "name": "教务",
-   "sources": [],
-   "count": 0
+   "sources": [
+    "教务·通知公告"
+   ],
+   "count": 2
   }
  ],
  "sourceCatalog": [
@@ -22,6 +30,46 @@
    "unit": "教务"
   }
  ],
- "sourceChecks": {},
- "items": []
+ "sourceChecks": {
+  "jwc-tzgg": {
+   "name": "教务·通知公告",
+   "checkedAt": "2026-12-28T11:23:36.400Z",
+   "lastSuccessAt": "2026-12-28T11:23:36.400Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 14
+  }
+ },
+ "items": [
+  {
+   "id": "0568cc11d3c66d38",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4132013986",
+   "title": "关于做好2026年下半年全国大学英语四、六级考试工作的通知",
+   "url": "https://jjxy.ujs.edu.cn/nry2024.jsp?urltype=news.NewsContentUrl&wbtreeid=1469&wbnewsid=84014",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T11:23:36.411Z",
+   "unit": "教务"
+  },
+  {
+   "id": "bc0d9f1d79d88a4b",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4132013986",
+   "title": "关于四六级考试期间校内实施交通管制的通告",
+   "url": "https://jjxy.ujs.edu.cn/nry2024.jsp?urltype=news.NewsContentUrl&wbtreeid=1469&wbnewsid=83834",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T11:23:36.411Z",
+   "unit": "教务"
+  }
+ ]
 }

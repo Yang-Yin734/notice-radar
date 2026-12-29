@@ -1,0 +1,9 @@
+gradle.beforeProject { project ->
+    project.pluginManager.withPlugin("com.android.application") {
+        project.extensions.getByName("androidComponents").finalizeDsl { android ->
+            android.buildTypes.getByName("debug").applicationIdSuffix = ".preview"
+            android.buildTypes.getByName("debug").versionNameSuffix = "-preview"
+            android.defaultConfig.versionName = "0.16.9"
+        }
+    }
+}

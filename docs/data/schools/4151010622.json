@@ -3,10 +3,24 @@
  "name": "四川轻化工大学",
  "province": "四川省",
  "city": "自贡市",
- "generatedAt": "2026-12-26T06:33:38.216Z",
- "total": 0,
- "bySource": [],
+ "generatedAt": "2026-12-29T04:56:30.238Z",
+ "total": 2,
+ "bySource": [
+  {
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "count": 2
+  }
+ ],
  "units": [
+  {
+   "id": "教务",
+   "name": "教务",
+   "sources": [
+    "教务·通知公告"
+   ],
+   "count": 2
+  },
   {
    "id": "法学院",
    "name": "法学院",
@@ -16,12 +30,6 @@
   {
    "id": "管理学院",
    "name": "管理学院",
-   "sources": [],
-   "count": 0
-  },
-  {
-   "id": "教务",
-   "name": "教务",
    "sources": [],
    "count": 0
   },
@@ -97,12 +105,43 @@
  "sourceChecks": {
   "jwc-tzgg": {
    "name": "教务·通知公告",
-   "checkedAt": "2026-12-14T04:10:03.681Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-28T11:24:30.266Z",
+   "lastSuccessAt": "2026-12-28T11:24:30.266Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 20
   }
  },
- "items": []
+ "items": [
+  {
+   "id": "8a0cdad598cc46bf",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4151010622",
+   "title": "四川轻化工大学2026-2027-1学期公共课补（缓）考、结业换证考试安排",
+   "url": "https://jwc.suse.edu.cn/2026/0806/c3720a213045/page.htm",
+   "date": "2026-08-06",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T11:24:30.269Z",
+   "unit": "教务"
+  },
+  {
+   "id": "06f567cedf198e29",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4151010622",
+   "title": "中国教育考试网",
+   "url": "https://www.neea.edu.cn/",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T11:24:30.269Z",
+   "unit": "教务"
+  }
+ ]
 }

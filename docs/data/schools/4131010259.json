@@ -3,10 +3,24 @@
  "name": "上海应用技术大学",
  "province": "上海市",
  "city": "",
- "generatedAt": "2026-12-26T06:33:38.216Z",
- "total": 0,
- "bySource": [],
+ "generatedAt": "2026-12-29T04:56:30.238Z",
+ "total": 4,
+ "bySource": [
+  {
+   "sourceId": "jwc-tzgg",
+   "sourceName": "校级·通知公告",
+   "count": 4
+  }
+ ],
  "units": [
+  {
+   "id": "校级",
+   "name": "校级",
+   "sources": [
+    "校级·通知公告"
+   ],
+   "count": 4
+  },
   {
    "id": "国际化妆品学院",
    "name": "国际化妆品学院",
@@ -28,12 +42,6 @@
   {
    "id": "马克思主义学院",
    "name": "马克思主义学院",
-   "sources": [],
-   "count": 0
-  },
-  {
-   "id": "校级",
-   "name": "校级",
    "sources": [],
    "count": 0
   },
@@ -82,6 +90,76 @@
    "unit": "国际化妆品学院"
   }
  ],
- "sourceChecks": {},
- "items": []
+ "sourceChecks": {
+  "jwc-tzgg": {
+   "name": "校级·通知公告",
+   "checkedAt": "2026-12-28T11:23:28.295Z",
+   "lastSuccessAt": "2026-12-28T11:23:28.295Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 10
+  }
+ },
+ "items": [
+  {
+   "id": "421b717f13bff147",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "校级·通知公告",
+   "school": "4131010259",
+   "title": "关于2027年全国硕士研究生招生考试（初试）期间徐汇校区交通管控的通知",
+   "url": "https://www.sit.edu.cn/info/1004/251243.htm",
+   "date": "2026-12-15",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T11:23:28.298Z",
+   "unit": "校级"
+  },
+  {
+   "id": "af63f8430673dbed",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "校级·通知公告",
+   "school": "4131010259",
+   "title": "2026届毕业生离校工作温馨提示",
+   "url": "https://www.sit.edu.cn/info/1004/233583.htm",
+   "date": "2026-05-21",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:23:28.298Z",
+   "unit": "校级"
+  },
+  {
+   "id": "520473a4b15c1122",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "校级·通知公告",
+   "school": "4131010259",
+   "title": "上海应用技术大学2026届毕业生寝室电费清退通知",
+   "url": "https://www.sit.edu.cn/info/1004/233563.htm",
+   "date": "2026-05-21",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:23:28.298Z",
+   "unit": "校级"
+  },
+  {
+   "id": "0f6231472f756569",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "校级·通知公告",
+   "school": "4131010259",
+   "title": "上海应用技术大学2026届春季毕业生离校须知",
+   "url": "https://www.sit.edu.cn/info/1004/229683.htm",
+   "date": "2026-04-08",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:23:28.298Z",
+   "unit": "校级"
+  }
+ ]
 }

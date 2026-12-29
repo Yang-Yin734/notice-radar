@@ -3,10 +3,24 @@
  "name": "新疆工业学院",
  "province": "新疆维吾尔自治区",
  "city": "和田地区",
- "generatedAt": "2026-12-26T06:33:38.216Z",
- "total": 0,
- "bySource": [],
+ "generatedAt": "2026-12-29T04:56:30.238Z",
+ "total": 6,
+ "bySource": [
+  {
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "count": 6
+  }
+ ],
  "units": [
+  {
+   "id": "教务",
+   "name": "教务",
+   "sources": [
+    "教务·通知公告"
+   ],
+   "count": 6
+  },
   {
    "id": "大数据与信息工程学院",
    "name": "大数据与信息工程学院",
@@ -16,12 +30,6 @@
   {
    "id": "机电与自动化工程学院",
    "name": "机电与自动化工程学院",
-   "sources": [],
-   "count": 0
-  },
-  {
-   "id": "教务",
-   "name": "教务",
    "sources": [],
    "count": 0
   },
@@ -70,6 +78,106 @@
    "unit": "经济与管理学院"
   }
  ],
- "sourceChecks": {},
- "items": []
+ "sourceChecks": {
+  "jwc-tzgg": {
+   "name": "教务·通知公告",
+   "checkedAt": "2026-12-28T11:24:52.066Z",
+   "lastSuccessAt": "2026-12-28T11:24:52.066Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 15
+  }
+ },
+ "items": [
+  {
+   "id": "0e3e48dce63dbd15",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4165014897",
+   "title": "关于做好2026级新生入学资格复查、学籍注册信息核对工作的通知",
+   "url": "https://jwc.xjut.edu.cn/info/1571/3141.htm",
+   "date": "2026-10-08",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T11:24:52.075Z",
+   "unit": "教务"
+  },
+  {
+   "id": "7644cdbec09ae93e",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4165014897",
+   "title": "关于同意谢可豪等11名学生转专业的通知",
+   "url": "https://jwc.xjut.edu.cn/info/1571/3051.htm",
+   "date": "2026-09-17",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:24:52.075Z",
+   "unit": "教务"
+  },
+  {
+   "id": "c51867df267c7819",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4165014897",
+   "title": "新疆工业学院2025级拟转专业学生名单公示",
+   "url": "https://jwc.xjut.edu.cn/info/1571/3001.htm",
+   "date": "2026-09-10",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:24:52.075Z",
+   "unit": "教务"
+  },
+  {
+   "id": "fbad2fa2e0d7d9d9",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4165014897",
+   "title": "关于转发兵团教育科研2026年度课题立项名单的通知",
+   "url": "https://jwc.xjut.edu.cn/info/1571/2901.htm",
+   "date": "2026-07-07",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:24:52.075Z",
+   "unit": "教务"
+  },
+  {
+   "id": "cef7b5a0a771caec",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4165014897",
+   "title": "关于开展2026年秋学期本科生转专业工作的通知",
+   "url": "https://jwc.xjut.edu.cn/info/1571/2881.htm",
+   "date": "2026-07-02",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:24:52.075Z",
+   "unit": "教务"
+  },
+  {
+   "id": "304f5097ee1de368",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4165014897",
+   "title": "新疆工业学院2025级拟参加“1+2+1”交流培养学习学生名单公示",
+   "url": "https://jwc.xjut.edu.cn/info/1571/2761.htm",
+   "date": "2026-06-02",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:24:52.075Z",
+   "unit": "教务"
+  }
+ ]
 }

@@ -3,19 +3,27 @@
  "name": "湖南汽车工程职业大学",
  "province": "湖南省",
  "city": "株洲市",
- "generatedAt": "2026-12-26T06:33:38.216Z",
- "total": 0,
- "bySource": [],
- "units": [
+ "generatedAt": "2026-12-29T04:56:30.238Z",
+ "total": 2,
+ "bySource": [
   {
-   "id": "车辆工程学院",
-   "name": "车辆工程学院",
-   "sources": [],
-   "count": 0
-  },
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "count": 2
+  }
+ ],
+ "units": [
   {
    "id": "教务",
    "name": "教务",
+   "sources": [
+    "教务·通知公告"
+   ],
+   "count": 2
+  },
+  {
+   "id": "车辆工程学院",
+   "name": "车辆工程学院",
    "sources": [],
    "count": 0
   },
@@ -70,6 +78,46 @@
    "unit": "商务贸易学院"
   }
  ],
- "sourceChecks": {},
- "items": []
+ "sourceChecks": {
+  "jwc-tzgg": {
+   "name": "教务·通知公告",
+   "checkedAt": "2026-12-28T11:24:17.533Z",
+   "lastSuccessAt": "2026-12-28T11:24:17.533Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 10
+  }
+ },
+ "items": [
+  {
+   "id": "1230a9645c694590",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4143013937",
+   "title": "关于2026年湖南省职业院校教育教学改革研究项目拟推荐结果的公示",
+   "url": "http://jwc.hnae.edu.cn/info/1013/3935.htm",
+   "date": "2026-11-02",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:24:17.534Z",
+   "unit": "教务"
+  },
+  {
+   "id": "c033adf107ee1965",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4143013937",
+   "title": "关于进一步规范课程考试（考核）档案管理工作的通知",
+   "url": "http://jwc.hnae.edu.cn/info/1013/3755.htm",
+   "date": "2026-09-21",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T11:24:17.534Z",
+   "unit": "教务"
+  }
+ ]
 }

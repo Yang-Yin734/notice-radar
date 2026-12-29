@@ -3,19 +3,27 @@
  "name": "长沙工业学院",
  "province": "湖南省",
  "city": "长沙市",
- "generatedAt": "2026-12-26T06:33:38.216Z",
- "total": 0,
- "bySource": [],
- "units": [
+ "generatedAt": "2026-12-29T04:56:30.238Z",
+ "total": 4,
+ "bySource": [
   {
-   "id": "电子信息工程学院",
-   "name": "电子信息工程学院",
-   "sources": [],
-   "count": 0
-  },
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "count": 4
+  }
+ ],
+ "units": [
   {
    "id": "教务",
    "name": "教务",
+   "sources": [
+    "教务·通知公告"
+   ],
+   "count": 4
+  },
+  {
+   "id": "电子信息工程学院",
+   "name": "电子信息工程学院",
    "sources": [],
    "count": 0
   },
@@ -82,6 +90,76 @@
    "unit": "电子信息工程学院"
   }
  ],
- "sourceChecks": {},
- "items": []
+ "sourceChecks": {
+  "jwc-tzgg": {
+   "name": "教务·通知公告",
+   "checkedAt": "2026-12-28T11:24:14.911Z",
+   "lastSuccessAt": "2026-12-28T11:24:14.911Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 12
+  }
+ },
+ "items": [
+  {
+   "id": "e0d56b14b85b8821",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4143012652",
+   "title": "长沙工业学院2026-2027学年在校学生转专业通知",
+   "url": "https://jwc.ccsut.edu.cn/html/319/20261215/180.html",
+   "date": "2026-12-15",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:24:14.914Z",
+   "unit": "教务"
+  },
+  {
+   "id": "0bb548ed2d2d7d3a",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4143012652",
+   "title": "湖南省教育考试院领导来我校检查验收全国计算机等级考试考点建设工作",
+   "url": "https://jwc.ccsut.edu.cn/html/319/20261110/174.html",
+   "date": "2026-11-10",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T11:24:14.914Z",
+   "unit": "教务"
+  },
+  {
+   "id": "14f3c6998be77316",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4143012652",
+   "title": "关于2026年度湖南省课程思政示范课程拟推荐名单的公示",
+   "url": "https://jwc.ccsut.edu.cn/html/319/20260918/159.html",
+   "date": "2026-09-18",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:24:14.914Z",
+   "unit": "教务"
+  },
+  {
+   "id": "7a7800daf7bff198",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4143012652",
+   "title": "关于2026年拟正式申报、预申报新增本科专业的公示",
+   "url": "https://jwc.ccsut.edu.cn/html/319/20260804/157.html",
+   "date": "2026-08-04",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:24:14.914Z",
+   "unit": "教务"
+  }
+ ]
 }

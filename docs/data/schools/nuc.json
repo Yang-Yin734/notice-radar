@@ -3,15 +3,23 @@
  "name": "中北大学",
  "province": "山西省",
  "city": "太原市",
- "generatedAt": "2026-12-26T06:33:38.216Z",
- "total": 0,
- "bySource": [],
+ "generatedAt": "2026-12-29T04:56:30.238Z",
+ "total": 2,
+ "bySource": [
+  {
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "count": 2
+  }
+ ],
  "units": [
   {
    "id": "教务",
    "name": "教务",
-   "sources": [],
-   "count": 0
+   "sources": [
+    "教务·通知公告"
+   ],
+   "count": 2
   }
  ],
  "sourceCatalog": [
@@ -25,12 +33,43 @@
  "sourceChecks": {
   "jwc-tzgg": {
    "name": "教务·通知公告",
-   "checkedAt": "2026-12-14T04:19:47.472Z",
-   "lastSuccessAt": "2026-12-13T23:35:00.633Z",
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-28T11:23:09.743Z",
+   "lastSuccessAt": "2026-12-28T11:23:09.743Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 10
   }
  },
- "items": []
+ "items": [
+  {
+   "id": "f7aa937ef784ba31",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "nuc",
+   "title": "2026年上半年申请认定高等学校教师资格人员教育教学能力测试工作的通知",
+   "url": "https://www.nuc.edu.cn/info/1014/48823.htm",
+   "date": "2026-03-04",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:23:09.751Z",
+   "unit": "教务"
+  },
+  {
+   "id": "9439f139981b160c",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "nuc",
+   "title": "关于组织开展2025-2026-2学期本科课堂教学质量评价工作的通知",
+   "url": "https://www.nuc.edu.cn/info/1014/48813.htm",
+   "date": "2026-03-04",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:23:09.751Z",
+   "unit": "教务"
+  }
+ ]
 }

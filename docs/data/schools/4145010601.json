@@ -3,15 +3,23 @@
  "name": "桂林医科大学",
  "province": "广西壮族自治区",
  "city": "桂林市",
- "generatedAt": "2026-12-26T06:33:38.216Z",
- "total": 0,
- "bySource": [],
+ "generatedAt": "2026-12-29T04:56:30.238Z",
+ "total": 3,
+ "bySource": [
+  {
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "count": 3
+  }
+ ],
  "units": [
   {
    "id": "教务",
    "name": "教务",
-   "sources": [],
-   "count": 0
+   "sources": [
+    "教务·通知公告"
+   ],
+   "count": 3
   }
  ],
  "sourceCatalog": [
@@ -22,6 +30,61 @@
    "unit": "教务"
   }
  ],
- "sourceChecks": {},
- "items": []
+ "sourceChecks": {
+  "jwc-tzgg": {
+   "name": "教务·通知公告",
+   "checkedAt": "2026-12-28T11:24:26.475Z",
+   "lastSuccessAt": "2026-12-28T11:24:26.475Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 50
+  }
+ },
+ "items": [
+  {
+   "id": "87c2342bc9229f6b",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4145010601",
+   "title": "桂林医科大学廉洁征兵监督员名单及各级举报电话公示",
+   "url": "https://www.glmc.edu.cn/jwc/info/1058/64971.htm",
+   "date": "2025-10-29",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:24:26.477Z",
+   "unit": "教务"
+  },
+  {
+   "id": "da74557789e3d61e",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4145010601",
+   "title": "关于召开2027届毕业生第一次就业工作推进会的通知",
+   "url": "https://www.glmc.edu.cn/jwc/info/1058/64959.htm",
+   "date": "2025-10-29",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:24:26.477Z",
+   "unit": "教务"
+  },
+  {
+   "id": "fd01531c08417cc8",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4145010601",
+   "title": "学校开展临床医学专业学位博士研究生实践教学专项检查",
+   "url": "https://www.glmc.edu.cn/jwc/info/1060/64958.htm",
+   "date": "2025-10-29",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T11:24:26.477Z",
+   "unit": "教务"
+  }
+ ]
 }

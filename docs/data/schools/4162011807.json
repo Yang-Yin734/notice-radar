@@ -3,15 +3,23 @@
  "name": "兰州工业学院",
  "province": "甘肃省",
  "city": "兰州市",
- "generatedAt": "2026-12-26T06:33:38.216Z",
- "total": 0,
- "bySource": [],
+ "generatedAt": "2026-12-29T04:56:30.238Z",
+ "total": 3,
+ "bySource": [
+  {
+   "sourceId": "jwc-tzgg",
+   "sourceName": "校级·通知公告",
+   "count": 3
+  }
+ ],
  "units": [
   {
    "id": "校级",
    "name": "校级",
-   "sources": [],
-   "count": 0
+   "sources": [
+    "校级·通知公告"
+   ],
+   "count": 3
   }
  ],
  "sourceCatalog": [
@@ -22,6 +30,61 @@
    "unit": "校级"
   }
  ],
- "sourceChecks": {},
- "items": []
+ "sourceChecks": {
+  "jwc-tzgg": {
+   "name": "校级·通知公告",
+   "checkedAt": "2026-12-28T11:24:46.317Z",
+   "lastSuccessAt": "2026-12-28T11:24:46.317Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 15
+  }
+ },
+ "items": [
+  {
+   "id": "ee1e7a25723f6cea",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "校级·通知公告",
+   "school": "4162011807",
+   "title": "关于景富刚同志通过中级职称评审结果的公示",
+   "url": "https://rsc.lzit.edu.cn/info/1029/2346.htm",
+   "date": "2026-12-25",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:24:46.319Z",
+   "unit": "校级"
+  },
+  {
+   "id": "ab468450b1a78210",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "校级·通知公告",
+   "school": "4162011807",
+   "title": "关于王生廷等30名同志通过高级职称评审结果的公示",
+   "url": "https://rsc.lzit.edu.cn/info/1029/2345.htm",
+   "date": "2026-12-25",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:24:46.319Z",
+   "unit": "校级"
+  },
+  {
+   "id": "25b602f1ecc848ea",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "校级·通知公告",
+   "school": "4162011807",
+   "title": "2026年12月5日甘肃省社会化职业技能等级认定成绩公示",
+   "url": "https://cxcy.lzit.edu.cn/info/1051/3044.htm",
+   "date": "2026-12-09",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:24:46.319Z",
+   "unit": "校级"
+  }
+ ]
 }

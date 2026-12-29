@@ -2,6 +2,15 @@
 
 本项目遵循 [语义化版本](https://semver.org/lang/zh-CN/)。
 
+## v0.21.0 — 全国 1,210 所高校覆盖（98.4% 有数据）、详情页四合一增强、多校关注与桌面小组件升级
+
+- **全国高校大规模扩容与空壳清零**：新增 **374 所**实测可抓高校（含中国石油大学（北京）、中国地质大学（北京）、中国矿业大学（北京）、宁波大学、江西财经大学、上海科技大学、兰州交通大学、湖北大学、中南民族大学、安徽农业大学、国家开放大学等），已接入总数由 **836 → 1,210 所**；配合空壳排查与选择器修复，已有真实数据学校由 **247（P0 前）→ 1,191 所（98.4% 覆盖率）**，归档通知达 **12,409 条**（剩余 19 所均为 WAF/人机验证、TLS 缺陷、纯 SPA 或外网超时，严格不绕过）。
+- **详情页四合一增强与发布日期回填**：`src/core/detail.ts` 新增发布日期、附件下载链接与办理入口提取（单次请求完成）；新增 `tools/backfill-dates.mjs` 独立回填工具，未来日期保持零容忍。
+- **主包瘦身与持续抓取推送底座加固**：主包热切片 `sliceHotHistory` 收紧至近 60 天且每校至少保留最新 8 条（`docs/dashboard-data.json` 热数据瘦身至 8,359 条，分校 JSON 仍保留全部 12,409 条完整历史）；`deploy/poll-all.sh` 升级为 12 分片并发并设置 `UV_THREADPOOL_SIZE=64`；`deploy/publish-site.sh` 补齐 `active-index.json` 同步发布。
+- **存量源治理与 `collectOnly` 转正闭环**：禁用 1 个确认连续失败 >= 5 次且零历史的冗余子源；新增 `tools/promote-collect-only.mjs` 及单元测试（当前达标可转正 1,362 个 / 继续观察 1,858 个），默认只出评估报告不擅自打开全局邮件/Webhook。
+- **Android 端体验升级**：新增办事摘要卡（`ActionCard.kt`）、多校关注（上限 5 所）、离线收藏快照；后台轮询（`NoticeNotify.kt`）与桌面小组件（`DeadlineWidgetProvider.kt` / `WidgetData.kt`）均已支持合并主校与全部已关注高校，优先显示中文校名与截止日倒计时；更新 Fastlane `21000.txt` 变更说明（`versionCode=21000`）。
+- **网页端增强**：新增 `?school=&unit=` 分院直达深链、零依赖 SVG 二维码分享弹窗（`src/core/qr.ts`）与 Apple 日历订阅（`webcal://`）；已接入且有数据学校排序靠前并区分角标。
+
 ## v0.20.1 — F-Droid / IzzyOnDroid 商店分发就绪
 
 - **双变体隔离（`direct` / `fdroid`）**：`android/app/build.gradle` 新增共享 `applicationId` 的两个 flavor。`direct` 保留国内镜像与自更新；`fdroid` 变体通过 `BuildConfig.ENABLE_SELF_UPDATE = false` 与独立 Manifest 移除 `REQUEST_INSTALL_PACKAGES`、`FOREGROUND_SERVICE`、`FOREGROUND_SERVICE_DATA_SYNC`、`UpdateDownloadService` 及明文 HTTP 例外。

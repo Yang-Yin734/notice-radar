@@ -3,15 +3,23 @@
  "name": "呼和浩特职业技术大学",
  "province": "内蒙古自治区",
  "city": "呼和浩特市",
- "generatedAt": "2026-12-26T06:33:38.216Z",
- "total": 0,
- "bySource": [],
+ "generatedAt": "2026-12-29T04:56:30.238Z",
+ "total": 5,
+ "bySource": [
+  {
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "count": 5
+  }
+ ],
  "units": [
   {
    "id": "教务",
    "name": "教务",
-   "sources": [],
-   "count": 0
+   "sources": [
+    "教务·通知公告"
+   ],
+   "count": 5
   }
  ],
  "sourceCatalog": [
@@ -22,6 +30,91 @@
    "unit": "教务"
   }
  ],
- "sourceChecks": {},
- "items": []
+ "sourceChecks": {
+  "jwc-tzgg": {
+   "name": "教务·通知公告",
+   "checkedAt": "2026-12-28T11:23:15.669Z",
+   "lastSuccessAt": "2026-12-28T11:23:15.669Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 15
+  }
+ },
+ "items": [
+  {
+   "id": "c74ced9097c046a5",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4115012670",
+   "title": "关于2026年下半年全国大学英语四、六级笔试报名的通知",
+   "url": "https://www.hhpu.edu.cn/jwc/info/1190/4781.htm",
+   "date": "2026-09-07",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:23:15.678Z",
+   "unit": "教务"
+  },
+  {
+   "id": "4f5b41be42a7440a",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4115012670",
+   "title": "呼和浩特职业技术大学关于申报2026年职业教育国家教学成果奖的公示",
+   "url": "https://www.hhpu.edu.cn/jwc/info/1190/4767.htm",
+   "date": "2026-06-29",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:23:15.678Z",
+   "unit": "教务"
+  },
+  {
+   "id": "6bec8b5b179d963c",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4115012670",
+   "title": "关于2026—2027学年度第一学期公共选修课（超市课）网上选课的通知",
+   "url": "https://www.hhpu.edu.cn/jwc/info/1190/4762.htm",
+   "date": "2026-06-17",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T11:23:15.678Z",
+   "unit": "教务"
+  },
+  {
+   "id": "1c35448f37b9a74b",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4115012670",
+   "title": "2026年上半年全国大学英语四、六级考试温馨提示",
+   "url": "https://www.hhpu.edu.cn/jwc/info/1190/4757.htm",
+   "date": "2026-06-12",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T11:23:15.678Z",
+   "unit": "教务"
+  },
+  {
+   "id": "466f701f12b69aec",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4115012670",
+   "title": "关于组织开展“青春逐梦正当时”高校毕业季系列教育活动的通知",
+   "url": "https://www.hhpu.edu.cn/jwc/info/1190/4755.htm",
+   "date": "2026-06-04",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:23:15.678Z",
+   "unit": "教务"
+  }
+ ]
 }

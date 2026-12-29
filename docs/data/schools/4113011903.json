@@ -3,15 +3,23 @@
  "name": "中央司法警官学院",
  "province": "河北省",
  "city": "保定市",
- "generatedAt": "2026-12-26T06:33:38.216Z",
- "total": 0,
- "bySource": [],
+ "generatedAt": "2026-12-29T04:56:30.238Z",
+ "total": 2,
+ "bySource": [
+  {
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "count": 2
+  }
+ ],
  "units": [
   {
    "id": "教务",
    "name": "教务",
-   "sources": [],
-   "count": 0
+   "sources": [
+    "教务·通知公告"
+   ],
+   "count": 2
   }
  ],
  "sourceCatalog": [
@@ -22,6 +30,46 @@
    "unit": "教务"
   }
  ],
- "sourceChecks": {},
- "items": []
+ "sourceChecks": {
+  "jwc-tzgg": {
+   "name": "教务·通知公告",
+   "checkedAt": "2026-12-28T11:23:07.714Z",
+   "lastSuccessAt": "2026-12-28T11:23:07.714Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 4
+  }
+ },
+ "items": [
+  {
+   "id": "1b14baf189859476",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4113011903",
+   "title": "关于河北省第三批一流本科课程推荐名单的公示",
+   "url": "https://www.cicp.edu.cn/jwc/",
+   "date": "2026-12-18",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:23:07.715Z",
+   "unit": "教务"
+  },
+  {
+   "id": "23e535e1075e2928",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4113011903",
+   "title": "2026年高校人工智能赋能教改专项课题推荐名单的公示",
+   "url": "https://www.cicp.edu.cn/jwc/",
+   "date": "2026-12-18",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:23:07.715Z",
+   "unit": "教务"
+  }
+ ]
 }

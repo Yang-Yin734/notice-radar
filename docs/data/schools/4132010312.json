@@ -3,10 +3,24 @@
  "name": "南京医科大学",
  "province": "江苏省",
  "city": "南京市",
- "generatedAt": "2026-12-26T06:33:38.216Z",
- "total": 0,
- "bySource": [],
+ "generatedAt": "2026-12-29T04:56:30.238Z",
+ "total": 7,
+ "bySource": [
+  {
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "count": 7
+  }
+ ],
  "units": [
+  {
+   "id": "教务",
+   "name": "教务",
+   "sources": [
+    "教务·通知公告"
+   ],
+   "count": 7
+  },
   {
    "id": "第二临床医学院",
    "name": "第二临床医学院",
@@ -22,12 +36,6 @@
   {
    "id": "基础医学院",
    "name": "基础医学院",
-   "sources": [],
-   "count": 0
-  },
-  {
-   "id": "教务",
-   "name": "教务",
    "sources": [],
    "count": 0
   },
@@ -97,12 +105,118 @@
  "sourceChecks": {
   "jwc-tzgg": {
    "name": "教务·通知公告",
-   "checkedAt": "2026-12-14T04:01:14.027Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-28T11:23:31.827Z",
+   "lastSuccessAt": "2026-12-28T11:23:31.827Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 14
   }
  },
- "items": []
+ "items": [
+  {
+   "id": "2607b608c0653798",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4132010312",
+   "title": "关于做好2025级本科生第一轮转专业工作的通知",
+   "url": "https://jwc.njmu.edu.cn/2025/1231/c20778a296372/page.htm",
+   "date": "2025-12-31",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:23:31.830Z",
+   "unit": "教务"
+  },
+  {
+   "id": "0b5e1aaa32fab739",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4132010312",
+   "title": "关于进行2025年12月学位补授工作的通知",
+   "url": "https://jwc.njmu.edu.cn/2025/1216/c20778a295672/page.htm",
+   "date": "2025-12-16",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T11:23:31.830Z",
+   "unit": "教务"
+  },
+  {
+   "id": "f2110a4ef96f89c7",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4132010312",
+   "title": "关于开展2025年度本科生学籍核查和清理工作的通知",
+   "url": "https://jwc.njmu.edu.cn/2025/1024/c20778a292653/page.htm",
+   "date": "2025-10-24",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T11:23:31.830Z",
+   "unit": "教务"
+  },
+  {
+   "id": "f7fb9f48443b5f88",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4132010312",
+   "title": "关于开展2025级本科新生校纪校规考试的通知",
+   "url": "https://jwc.njmu.edu.cn/2025/0929/c20778a291659/page.htm",
+   "date": "2025-09-29",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T11:23:31.830Z",
+   "unit": "教务"
+  },
+  {
+   "id": "b2b4f24cb3dd01c0",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4132010312",
+   "title": "关于做好2026届南京医科大学毕业生图像信息补采集工作的通知",
+   "url": "https://jwc.njmu.edu.cn/2025/0923/c20778a291661/page.htm",
+   "date": "2025-09-23",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:23:31.830Z",
+   "unit": "教务"
+  },
+  {
+   "id": "9d750ea4fb80ec13",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4132010312",
+   "title": "关于进行2025年9月学位补授工作的通知",
+   "url": "https://jwc.njmu.edu.cn/2025/0918/c20778a291662/page.htm",
+   "date": "2025-09-18",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T11:23:31.830Z",
+   "unit": "教务"
+  },
+  {
+   "id": "6a33e4735e095fcd",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4132010312",
+   "title": "关于做好2026级本科新生学信网学籍信息自查工作的通知",
+   "url": "https://jwc.njmu.edu.cn/2024/1015/c20778a274207/page.htm",
+   "date": "2024-10-15",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T11:23:31.830Z",
+   "unit": "教务"
+  }
+ ]
 }

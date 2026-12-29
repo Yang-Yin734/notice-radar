@@ -3,10 +3,24 @@
  "name": "烟台科技学院",
  "province": "山东省",
  "city": "烟台市",
- "generatedAt": "2026-12-26T06:33:38.216Z",
- "total": 0,
- "bySource": [],
+ "generatedAt": "2026-12-29T04:56:30.238Z",
+ "total": 1,
+ "bySource": [
+  {
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "count": 1
+  }
+ ],
  "units": [
+  {
+   "id": "教务",
+   "name": "教务",
+   "sources": [
+    "教务·通知公告"
+   ],
+   "count": 1
+  },
   {
    "id": "国际葡萄酒学院",
    "name": "国际葡萄酒学院",
@@ -16,12 +30,6 @@
   {
    "id": "海洋工程学院",
    "name": "海洋工程学院",
-   "sources": [],
-   "count": 0
-  },
-  {
-   "id": "教务",
-   "name": "教务",
    "sources": [],
    "count": 0
   },
@@ -85,12 +93,28 @@
   },
   "jwc-tzgg": {
    "name": "教务·通知公告",
-   "checkedAt": "2026-12-26T06:24:38.508Z",
-   "lastSuccessAt": null,
-   "outcome": "error",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-28T11:24:00.099Z",
+   "lastSuccessAt": "2026-12-28T11:24:00.099Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 15
   }
  },
- "items": []
+ "items": [
+  {
+   "id": "e7b7a6324da82a8d",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4137014002",
+   "title": "关于报送26届专科毕业生专升本录取情况统计数据的通知",
+   "url": "https://jwc.ytkj.edu.cn/info/1314/3835.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:24:00.101Z",
+   "unit": "教务"
+  }
+ ]
 }

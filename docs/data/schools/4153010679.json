@@ -3,15 +3,23 @@
  "name": "大理大学",
  "province": "云南省",
  "city": "大理白族自治州",
- "generatedAt": "2026-12-26T06:33:38.216Z",
- "total": 0,
- "bySource": [],
+ "generatedAt": "2026-12-29T04:56:30.238Z",
+ "total": 1,
+ "bySource": [
+  {
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "count": 1
+  }
+ ],
  "units": [
   {
    "id": "教务",
    "name": "教务",
-   "sources": [],
-   "count": 0
+   "sources": [
+    "教务·通知公告"
+   ],
+   "count": 1
   },
   {
    "id": "马克思主义学院",
@@ -61,12 +69,28 @@
  "sourceChecks": {
   "jwc-tzgg": {
    "name": "教务·通知公告",
-   "checkedAt": "2026-12-14T04:11:19.207Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-28T11:24:37.010Z",
+   "lastSuccessAt": "2026-12-28T11:24:37.010Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 20
   }
  },
- "items": []
+ "items": [
+  {
+   "id": "2cffcad258fed38d",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4153010679",
+   "title": "关于组织2027年教师教学创新大赛训练营报名的通知",
+   "url": "https://www.dali.edu.cn/jwc/tzgg/7ea5118a04ba4ff1ad842ec4ad614bbd.htm",
+   "date": "2026-05-22",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:24:37.013Z",
+   "unit": "教务"
+  }
+ ]
 }

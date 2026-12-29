@@ -11,6 +11,7 @@ data class UserProfile(
     val muteKeywords: List<String>,
     val fav: Set<String>,
     val themeOverride: Boolean?,
+    val followedSchools: List<FollowedSchool> = emptyList(),
 )
 
 fun exportProfileJson(
@@ -21,6 +22,7 @@ fun exportProfileJson(
     muteKeywords: List<String>,
     fav: Set<String>,
     themeOverride: Boolean?,
+    followedSchools: List<FollowedSchool> = emptyList(),
 ): String {
     val root = JSONObject().apply {
         put("app", "notice-radar")
@@ -39,6 +41,17 @@ fun exportProfileJson(
                 null -> "system"
             },
         )
+        if (followedSchools.isNotEmpty()) {
+            val arr = JSONArray()
+            followedSchools.forEach { s ->
+                arr.put(JSONObject().apply {
+                    put("id", s.id)
+                    put("name", s.name)
+                    put("file", s.file)
+                })
+            }
+            put("followedSchools", arr)
+        }
     }
     return root.toString(2)
 }
@@ -70,6 +83,19 @@ fun importProfileJson(raw: String): Result<UserProfile> = runCatching {
     val schoolId = obj.optString("schoolId").takeIf { it.isNotEmpty() && it != "null" }.orEmpty()
     val schoolFile = obj.optString("schoolFile").takeIf { it.isNotEmpty() && it != "null" }.orEmpty()
 
+    val followedArr = obj.optJSONArray("followedSchools")
+    val followedSchools = if (followedArr != null) {
+        (0 until followedArr.length()).mapNotNull { i ->
+            val o = followedArr.optJSONObject(i) ?: return@mapNotNull null
+            val id = o.optString("id").trim().takeIf { it.isNotEmpty() && it != "null" } ?: return@mapNotNull null
+            val name = o.optString("name").trim().takeIf { it.isNotEmpty() && it != "null" } ?: id
+            val file = o.optString("file").trim().takeIf { it.isNotEmpty() && it != "null" } ?: "$id.json"
+            FollowedSchool(id = id, name = name, file = file)
+        }.distinctBy { it.id }.take(MAX_FOLLOWED_SCHOOLS)
+    } else {
+        emptyList()
+    }
+
     UserProfile(
         schoolId = schoolId,
         schoolFile = if (schoolId.isNotEmpty() && schoolFile.isEmpty()) "$schoolId.json" else schoolFile,
@@ -78,5 +104,6 @@ fun importProfileJson(raw: String): Result<UserProfile> = runCatching {
         muteKeywords = readStringList("muteKeywords"),
         fav = readStringSet("fav"),
         themeOverride = themeOverride,
+        followedSchools = followedSchools,
     )
 }

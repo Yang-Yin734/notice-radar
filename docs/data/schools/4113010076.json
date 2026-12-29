@@ -3,10 +3,24 @@
  "name": "河北工程大学",
  "province": "河北省",
  "city": "邯郸市",
- "generatedAt": "2026-12-26T06:33:38.216Z",
- "total": 0,
- "bySource": [],
+ "generatedAt": "2026-12-29T04:56:30.238Z",
+ "total": 7,
+ "bySource": [
+  {
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "count": 7
+  }
+ ],
  "units": [
+  {
+   "id": "教务",
+   "name": "教务",
+   "sources": [
+    "教务·通知公告"
+   ],
+   "count": 7
+  },
   {
    "id": "材料科学与工程学院",
    "name": "材料科学与工程学院",
@@ -16,12 +30,6 @@
   {
    "id": "机械与装备工程学院",
    "name": "机械与装备工程学院",
-   "sources": [],
-   "count": 0
-  },
-  {
-   "id": "教务",
-   "name": "教务",
    "sources": [],
    "count": 0
   },
@@ -97,12 +105,118 @@
  "sourceChecks": {
   "jwc-tzgg": {
    "name": "教务·通知公告",
-   "checkedAt": "2026-12-14T03:57:05.843Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-28T11:23:03.492Z",
+   "lastSuccessAt": "2026-12-28T11:23:03.492Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 15
   }
  },
- "items": []
+ "items": [
+  {
+   "id": "f9890918aa28f755",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4113010076",
+   "title": "关于加强期末考试管理及巡查工作的通知",
+   "url": "https://jiaowu.hebeu.edu.cn/show.jsp?urltype=news.NewsContentUrl&wbtreeid=1026&wbnewsid=11593",
+   "date": "2026-12-23",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T11:23:03.496Z",
+   "unit": "教务"
+  },
+  {
+   "id": "4894c79add6f90b6",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4113010076",
+   "title": "河北工程大学考点2027年全国硕士研究生招生考试（初试）温馨提示",
+   "url": "https://jiaowu.hebeu.edu.cn/info/1026/11533.htm",
+   "date": "2026-12-17",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T11:23:03.496Z",
+   "unit": "教务"
+  },
+  {
+   "id": "cdcbf5f0c6111aed",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4113010076",
+   "title": "关于2027硕士研究生招生考试期间授课安排调整的通知",
+   "url": "https://jiaowu.hebeu.edu.cn/info/1026/11513.htm",
+   "date": "2026-12-14",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T11:23:03.496Z",
+   "unit": "教务"
+  },
+  {
+   "id": "e76e2542c00e3f8b",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4113010076",
+   "title": "关于公布2026年12月大学英语四六级考试取卷时间、监考地点的通知",
+   "url": "https://jiaowu.hebeu.edu.cn/info/1026/11493.htm",
+   "date": "2026-12-11",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T11:23:03.496Z",
+   "unit": "教务"
+  },
+  {
+   "id": "6c21c9a7592965c3",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4113010076",
+   "title": "2026年下半年全国大学英语四六级考试温馨提示",
+   "url": "https://jiaowu.hebeu.edu.cn/info/1026/11473.htm",
+   "date": "2026-12-08",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T11:23:03.496Z",
+   "unit": "教务"
+  },
+  {
+   "id": "98b1bc61334ed78f",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4113010076",
+   "title": "关于2027届毕业生图像信息采集的通知",
+   "url": "https://jiaowu.hebeu.edu.cn/info/1026/11463.htm",
+   "date": "2026-12-07",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:23:03.496Z",
+   "unit": "教务"
+  },
+  {
+   "id": "7b1525109a97fb86",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4113010076",
+   "title": "关于全国大学英语四六级考试期间授课安排调整的通知",
+   "url": "https://jiaowu.hebeu.edu.cn/info/1026/11453.htm",
+   "date": "2026-12-07",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T11:23:03.496Z",
+   "unit": "教务"
+  }
+ ]
 }

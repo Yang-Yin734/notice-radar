@@ -3,15 +3,23 @@
  "name": "阜阳理工学院",
  "province": "安徽省",
  "city": "阜阳市",
- "generatedAt": "2026-12-26T06:33:38.216Z",
- "total": 0,
- "bySource": [],
+ "generatedAt": "2026-12-29T04:56:30.238Z",
+ "total": 5,
+ "bySource": [
+  {
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "count": 5
+  }
+ ],
  "units": [
   {
    "id": "教务",
    "name": "教务",
-   "sources": [],
-   "count": 0
+   "sources": [
+    "教务·通知公告"
+   ],
+   "count": 5
   }
  ],
  "sourceCatalog": [
@@ -22,6 +30,91 @@
    "unit": "教务"
   }
  ],
- "sourceChecks": {},
- "items": []
+ "sourceChecks": {
+  "jwc-tzgg": {
+   "name": "教务·通知公告",
+   "checkedAt": "2026-12-28T11:23:48.191Z",
+   "lastSuccessAt": "2026-12-28T11:23:48.191Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 10
+  }
+ },
+ "items": [
+  {
+   "id": "9dbe0c3567ebdb8f",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4134013619",
+   "title": "关于拟同意陈康亮同学转学（转出）申请的公示",
+   "url": "https://fyut.edu.cn/jwc/info/1261/2141.htm",
+   "date": "2026-12-28",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:23:48.194Z",
+   "unit": "教务"
+  },
+  {
+   "id": "8142b67cf5a1a7bb",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4134013619",
+   "title": "关于公布2026年度校级质量工程项目名单的通知",
+   "url": "https://fyut.edu.cn/jwc/info/1261/2031.htm",
+   "date": "2026-12-22",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:23:48.194Z",
+   "unit": "教务"
+  },
+  {
+   "id": "c19f638826401f6a",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4134013619",
+   "title": "关于阜阳理工学院2026年度校级质量工程项目立项名单的公示",
+   "url": "https://fyut.edu.cn/jwc/info/1261/1961.htm",
+   "date": "2026-12-14",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:23:48.194Z",
+   "unit": "教务"
+  },
+  {
+   "id": "a4357fd2d1e0126e",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4134013619",
+   "title": "关于做好2027届本科毕业论文（设计）工作的通知",
+   "url": "https://fyut.edu.cn/jwc/info/1261/1831.htm",
+   "date": "2026-11-09",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:23:48.194Z",
+   "unit": "教务"
+  },
+  {
+   "id": "e37a144c834bee55",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4134013619",
+   "title": "关于2026-2027学年第一学期第10周考试安排的通知",
+   "url": "https://fyut.edu.cn/jwc/info/1261/1721.htm",
+   "date": "2026-10-26",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T11:23:48.194Z",
+   "unit": "教务"
+  }
+ ]
 }

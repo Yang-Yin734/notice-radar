@@ -3,15 +3,23 @@
  "name": "武汉纺织大学",
  "province": "湖北省",
  "city": "武汉市",
- "generatedAt": "2026-12-26T06:33:38.216Z",
- "total": 0,
- "bySource": [],
+ "generatedAt": "2026-12-29T04:56:30.238Z",
+ "total": 4,
+ "bySource": [
+  {
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "count": 4
+  }
+ ],
  "units": [
   {
    "id": "教务",
    "name": "教务",
-   "sources": [],
-   "count": 0
+   "sources": [
+    "教务·通知公告"
+   ],
+   "count": 4
   }
  ],
  "sourceCatalog": [
@@ -25,12 +33,73 @@
  "sourceChecks": {
   "jwc-tzgg": {
    "name": "教务·通知公告",
-   "checkedAt": "2026-12-26T06:30:24.563Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-28T11:32:31.974Z",
+   "lastSuccessAt": "2026-12-28T11:32:31.974Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 14
   }
  },
- "items": []
+ "items": [
+  {
+   "id": "aac2375e13ac2a66",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4142010495",
+   "title": "全国英语等级考试考前听力试音通知",
+   "url": "https://jwc.wtu.edu.cn/info/1055/14832.htm",
+   "date": "2026-12-08",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T11:32:31.977Z",
+   "unit": "教务"
+  },
+  {
+   "id": "85691a10283bc4cb",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4142010495",
+   "title": "大学英语四六级考试考生应试守则",
+   "url": "https://jwc.wtu.edu.cn/info/1055/14802.htm",
+   "date": "2026-11-27",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T11:32:31.977Z",
+   "unit": "教务"
+  },
+  {
+   "id": "2b683c7046a42614",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4142010495",
+   "title": "关于2023-2025级在校生学籍信息变更有关问题的通知",
+   "url": "https://jwc.wtu.edu.cn/info/1055/14672.htm",
+   "date": "2026-11-10",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T11:32:31.977Z",
+   "unit": "教务"
+  },
+  {
+   "id": "5418ce15cd9615d5",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4142010495",
+   "title": "2026-2027学年第一学期转专业各学院计划接收人数汇总表",
+   "url": "https://jwc.wtu.edu.cn/info/1055/14662.htm",
+   "date": "2026-11-10",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:32:31.977Z",
+   "unit": "教务"
+  }
+ ]
 }

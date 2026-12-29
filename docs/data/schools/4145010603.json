@@ -3,19 +3,27 @@
  "name": "南宁师范大学",
  "province": "广西壮族自治区",
  "city": "南宁市",
- "generatedAt": "2026-12-26T06:33:38.216Z",
- "total": 0,
- "bySource": [],
- "units": [
+ "generatedAt": "2026-12-29T04:56:30.238Z",
+ "total": 6,
+ "bySource": [
   {
-   "id": "法学与社会学院",
-   "name": "法学与社会学院",
-   "sources": [],
-   "count": 0
-  },
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "count": 6
+  }
+ ],
+ "units": [
   {
    "id": "教务",
    "name": "教务",
+   "sources": [
+    "教务·通知公告"
+   ],
+   "count": 6
+  },
+  {
+   "id": "法学与社会学院",
+   "name": "法学与社会学院",
    "sources": [],
    "count": 0
   },
@@ -73,12 +81,103 @@
  "sourceChecks": {
   "jwc-tzgg": {
    "name": "教务·通知公告",
-   "checkedAt": "2026-12-14T04:09:22.464Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-28T11:24:23.963Z",
+   "lastSuccessAt": "2026-12-28T11:24:23.963Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 22
   }
  },
- "items": []
+ "items": [
+  {
+   "id": "55bc0d170e8a8689",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4145010603",
+   "title": "南宁师范大学关于遴选课程参加第八届全国高校混合式教学设计创新大赛复赛的公示",
+   "url": "https://jwc.nnnu.edu.cn/info/1045/2729.htm",
+   "date": "2026-07-31",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T11:24:23.966Z",
+   "unit": "教务"
+  },
+  {
+   "id": "4a4a407c2ac82e73",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4145010603",
+   "title": "2026年校级教材资助出版申报名单公示",
+   "url": "https://jwc.nnnu.edu.cn/info/1045/2687.htm",
+   "date": "2026-04-23",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:24:23.966Z",
+   "unit": "教务"
+  },
+  {
+   "id": "db4bdb4d2fb95da4",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4145010603",
+   "title": "关于做好我校2026年普通高等教育本科生转专业工作的通知",
+   "url": "https://jwc.nnnu.edu.cn/info/1045/2678.htm",
+   "date": "2026-04-08",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:24:23.966Z",
+   "unit": "教务"
+  },
+  {
+   "id": "a86b9e73c3fede9e",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4145010603",
+   "title": "南宁师范大学关于遴选课程参加第七届全国高校混合式教学设计创新大赛复赛的公示",
+   "url": "https://jwc.nnnu.edu.cn/info/1045/2618.htm",
+   "date": "2025-07-19",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T11:24:23.966Z",
+   "unit": "教务"
+  },
+  {
+   "id": "3605e173e8420faf",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4145010603",
+   "title": "关于我校2025年校级本科规划教材建设资助项目拟申报名单的公示",
+   "url": "https://jwc.nnnu.edu.cn/info/1045/2617.htm",
+   "date": "2025-06-30",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:24:23.966Z",
+   "unit": "教务"
+  },
+  {
+   "id": "477ed04877a084f8",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4145010603",
+   "title": "南宁师范大学2025年拟同意转专业学生名单的公示",
+   "url": "https://jwc.nnnu.edu.cn/info/1045/2610.htm",
+   "date": "2025-06-19",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:24:23.966Z",
+   "unit": "教务"
+  }
+ ]
 }

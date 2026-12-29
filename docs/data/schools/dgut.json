@@ -3,19 +3,27 @@
  "name": "东莞理工学院",
  "province": "广东省",
  "city": "东莞市",
- "generatedAt": "2026-12-26T06:33:38.216Z",
- "total": 0,
- "bySource": [],
- "units": [
+ "generatedAt": "2026-12-29T04:56:30.238Z",
+ "total": 4,
+ "bySource": [
   {
-   "id": "电信工程与智能化学院",
-   "name": "电信工程与智能化学院",
-   "sources": [],
-   "count": 0
-  },
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务部·教务通知",
+   "count": 4
+  }
+ ],
+ "units": [
   {
    "id": "教务部",
    "name": "教务部",
+   "sources": [
+    "教务部·教务通知"
+   ],
+   "count": 4
+  },
+  {
+   "id": "电信工程与智能化学院",
+   "name": "电信工程与智能化学院",
    "sources": [],
    "count": 0
   },
@@ -61,12 +69,73 @@
  "sourceChecks": {
   "jwc-tzgg": {
    "name": "教务部·教务通知",
-   "checkedAt": "2026-12-14T04:14:28.872Z",
-   "lastSuccessAt": "2026-12-14T04:14:28.872Z",
+   "checkedAt": "2026-12-28T11:24:19.962Z",
+   "lastSuccessAt": "2026-12-28T11:24:19.962Z",
    "outcome": "ok",
    "status": 200,
    "items": 8
   }
  },
- "items": []
+ "items": [
+  {
+   "id": "297ff09bc0e5f470",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务部·教务通知",
+   "school": "dgut",
+   "title": "关于继续教育学院计算机应用专业新增拟选用境外原版教材的公示",
+   "url": "https://jwb.dgut.edu.cn/info/1071/33871.htm",
+   "date": "2026-12-21",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:24:19.965Z",
+   "unit": "教务部"
+  },
+  {
+   "id": "dgut:18d882bd4728a8a3",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务部·教务通知",
+   "school": "dgut",
+   "title": "2026-2027学年第一学期期末考试安排",
+   "url": "https://jwb.dgut.edu.cn/info/1071/33751.htm",
+   "date": "2026-12-08",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T11:24:19.965Z",
+   "unit": "教务部"
+  },
+  {
+   "id": "dgut:e0cd3ee5500c2e63",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务部·教务通知",
+   "school": "dgut",
+   "title": "关于做好2026-2027学年第一学期期末考试工作的通知",
+   "url": "https://jwb.dgut.edu.cn/info/1071/33741.htm",
+   "date": "2026-12-08",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T11:24:19.965Z",
+   "unit": "教务部"
+  },
+  {
+   "id": "91692850a282eec3",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务部·教务通知",
+   "school": "dgut",
+   "title": "关于2026-2027学年第二学期专业（基础）选修课程网上选课的通知",
+   "url": "https://jwb.dgut.edu.cn/info/1071/33671.htm",
+   "date": "2026-12-08",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T11:24:19.965Z",
+   "unit": "教务部"
+  }
+ ]
 }

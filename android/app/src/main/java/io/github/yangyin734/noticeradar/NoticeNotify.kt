@@ -341,9 +341,18 @@ class NoticeWorker(ctx: Context, params: WorkerParameters) : CoroutineWorker(ctx
         if (fetched == null) event("ANNOUNCEMENT_FETCH_FAILED")
         else event("ANNOUNCEMENT_FETCH_SUCCESS", "items=${fetched.first.items.size}")
 
-        val scopedItems = fetched?.first?.items.orEmpty().filter {
+        val primaryScoped = fetched?.first?.items.orEmpty().filter {
             subscription.school.isEmpty() ||
                 ((it.school.isEmpty() || it.school == subscription.school) && unitOf(it) in subscription.units)
+        }
+        // 多校关注后台轮询：同时拉取已关注高校的新公告（与主校去重合并）
+        val followed = store.followedSchools().filter { it.id != subscription.school }
+        val followedItems = followed.flatMap { f ->
+            val snap = runCatching { store.refreshSchool(f.file, onlineOnly = true)?.first }.getOrNull()
+            snap?.items.orEmpty().map { n -> if (n.school.isBlank()) n.copy(school = f.id) else n }
+        }
+        val scopedItems = if (followedItems.isEmpty()) primaryScoped else {
+            (primaryScoped + followedItems).distinctBy { it.id }
         }
         val mute = store.muteKeywords
         val watch = store.watchKeywords
@@ -353,7 +362,11 @@ class NoticeWorker(ctx: Context, params: WorkerParameters) : CoroutineWorker(ctx
                 QueuedAnnouncement.from(item)?.let { it.copy(school = it.school.ifEmpty { subscription.school }) }
             }
         val schools = if (NoticeNotify.canPost(applicationContext)) {
-            store.bundledSchoolIndex().associate { it.id to it.name }
+            buildMap {
+                for (s in store.bundledSchoolIndex()) put(s.id, s.name)
+                // 优先用关注列表里记录的中文校名，避免新接入学校尚未进内置目录时显示 10 位编码
+                for (f in followed) if (f.name.isNotBlank()) put(f.id, f.name)
+            }
         } else emptyMap()
         val result = store.withNotificationSubscription(subscription) {
             val previous = store.readNotificationQueue()

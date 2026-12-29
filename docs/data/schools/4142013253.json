@@ -3,15 +3,23 @@
  "name": "武汉体育学院体育科技学院",
  "province": "湖北省",
  "city": "武汉市",
- "generatedAt": "2026-12-26T06:33:38.216Z",
- "total": 0,
- "bySource": [],
+ "generatedAt": "2026-12-29T04:56:30.238Z",
+ "total": 4,
+ "bySource": [
+  {
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "count": 4
+  }
+ ],
  "units": [
   {
    "id": "教务",
    "name": "教务",
-   "sources": [],
-   "count": 0
+   "sources": [
+    "教务·通知公告"
+   ],
+   "count": 4
   }
  ],
  "sourceCatalog": [
@@ -22,6 +30,76 @@
    "unit": "教务"
   }
  ],
- "sourceChecks": {},
- "items": []
+ "sourceChecks": {
+  "jwc-tzgg": {
+   "name": "教务·通知公告",
+   "checkedAt": "2026-12-28T11:24:11.224Z",
+   "lastSuccessAt": "2026-12-28T11:24:11.224Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 10
+  }
+ },
+ "items": [
+  {
+   "id": "be2f0988e5febe98",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4142013253",
+   "title": "关于2026-2027学年上学期假前教学与考试工作安排",
+   "url": "https://kyjwc.whsu.edu.cn/info/1021/8621.htm",
+   "date": "2026-12-22",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T11:24:11.226Z",
+   "unit": "教务"
+  },
+  {
+   "id": "3596a490f7403259",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4142013253",
+   "title": "关于我校2026年学生转专业结果的公示",
+   "url": "https://kyjwc.whsu.edu.cn/info/1021/8611.htm",
+   "date": "2026-12-22",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:24:11.226Z",
+   "unit": "教务"
+  },
+  {
+   "id": "5e83d5788a7ac427",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4142013253",
+   "title": "关于大学英语四、六级考试听力试音的通知",
+   "url": "https://kyjwc.whsu.edu.cn/info/1021/8521.htm",
+   "date": "2026-12-07",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T11:24:11.226Z",
+   "unit": "教务"
+  },
+  {
+   "id": "0e6fe06573fa6a09",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4142013253",
+   "title": "关于大学英语四级考试监考员选派与考前培训的通知",
+   "url": "https://kyjwc.whsu.edu.cn/info/1021/8501.htm",
+   "date": "2026-12-02",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T11:24:11.226Z",
+   "unit": "教务"
+  }
+ ]
 }

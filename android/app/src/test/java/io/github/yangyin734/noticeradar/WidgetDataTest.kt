@@ -38,4 +38,27 @@ class WidgetDataTest {
         assertEquals(listOf("n4", "n2", "n3"), rows.map { it.notice.id })
         assertEquals(listOf("今天截止", "剩 3天", "12-06"), rows.map { it.badge })
     }
+
+    @Test
+    fun includesFollowedSchoolsAndRespectsMuteKeywords() {
+        val primary = item("p1", "2026-12-06", deadline = null, title = "主校通知")
+        val followedUrgent = item("f1", "2026-12-07", deadline = "2026-12-08", title = "关注校四六级报名")
+            .copy(school = "4133011646", unit = "教务处")
+        val followedMuted = item("f2", "2026-12-07", deadline = "2026-12-07", title = "关注校设备采购招标")
+            .copy(school = "4133011646", unit = "教务处")
+        val unfollowed = item("u1", "2026-12-07", deadline = "2026-12-07", title = "未关注校通知")
+            .copy(school = "zzu", unit = "教务处")
+
+        val rows = selectWidgetNotices(
+            items = listOf(primary, followedUrgent, followedMuted, unfollowed),
+            schoolId = "uestc",
+            units = setOf("教务处"),
+            muteKeywords = listOf("招标"),
+            todayYmd = "2026-12-07",
+            maxCount = 3,
+            followedSchoolIds = setOf("4133011646"),
+        )
+        assertEquals(listOf("f1", "p1"), rows.map { it.notice.id })
+        assertEquals(listOf("明天截止", "12-06"), rows.map { it.badge })
+    }
 }

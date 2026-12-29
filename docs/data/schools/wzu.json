@@ -3,10 +3,24 @@
  "name": "温州大学",
  "province": "浙江省",
  "city": "温州市",
- "generatedAt": "2026-12-26T06:33:38.216Z",
- "total": 0,
- "bySource": [],
+ "generatedAt": "2026-12-29T04:56:30.238Z",
+ "total": 5,
+ "bySource": [
+  {
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务处·教师/学生公告",
+   "count": 5
+  }
+ ],
  "units": [
+  {
+   "id": "教务处",
+   "name": "教务处",
+   "sources": [
+    "教务处·教师/学生公告"
+   ],
+   "count": 5
+  },
   {
    "id": "电气与电子工程学院",
    "name": "电气与电子工程学院",
@@ -16,12 +30,6 @@
   {
    "id": "化学与材料工程学院",
    "name": "化学与材料工程学院",
-   "sources": [],
-   "count": 0
-  },
-  {
-   "id": "教务处",
-   "name": "教务处",
    "sources": [],
    "count": 0
   },
@@ -61,12 +69,88 @@
  "sourceChecks": {
   "jwc-tzgg": {
    "name": "教务处·教师/学生公告",
-   "checkedAt": "2026-12-14T04:23:59.684Z",
-   "lastSuccessAt": "2026-12-14T04:23:59.684Z",
+   "checkedAt": "2026-12-28T11:23:40.322Z",
+   "lastSuccessAt": "2026-12-28T11:23:40.322Z",
    "outcome": "ok",
    "status": 200,
-   "items": 18
+   "items": 16
   }
  },
- "items": []
+ "items": [
+  {
+   "id": "fe9c4409585ebe42",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务处·教师/学生公告",
+   "school": "wzu",
+   "title": "2026-2027第一学期期末集中考试安排细表的通知",
+   "url": "https://jwc.wzu.edu.cn/new2021/xdetails.jsp?urltype=news.NewsContentUrl&wbtreeid=1177&wbnewsid=44854",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T11:23:40.324Z",
+   "unit": "教务处"
+  },
+  {
+   "id": "24c411147148a75b",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务处·教师/学生公告",
+   "school": "wzu",
+   "title": "关于2027年全国大学生英语竞赛（初赛）的报名通知",
+   "url": "https://jwc.wzu.edu.cn/new2021/xdetails.jsp?urltype=news.NewsContentUrl&wbtreeid=1177&wbnewsid=44684",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:23:40.324Z",
+   "unit": "教务处"
+  },
+  {
+   "id": "10f79b6f19ef3cee",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务处·教师/学生公告",
+   "school": "wzu",
+   "title": "关于研招考试期间北校区1、2号楼临时性封闭的通知",
+   "url": "https://jwc.wzu.edu.cn/new2021/xdetails.jsp?urltype=news.NewsContentUrl&wbtreeid=1177&wbnewsid=44594",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T11:23:40.324Z",
+   "unit": "教务处"
+  },
+  {
+   "id": "060cf8a7d8385bc5",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务处·教师/学生公告",
+   "school": "wzu",
+   "title": "关于2027年国际大学生数学建模竞赛（MCM/ICM）的预报名通知",
+   "url": "https://jwc.wzu.edu.cn/new2021/xdetails.jsp?urltype=news.NewsContentUrl&wbtreeid=1276&wbnewsid=44794",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:23:40.324Z",
+   "unit": "教务处"
+  },
+  {
+   "id": "48eb52d0de73756d",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务处·教师/学生公告",
+   "school": "wzu",
+   "title": "关于温州大学2026年大学生创新创业训练计划项目立项结果的公示",
+   "url": "https://jwc.wzu.edu.cn/new2021/xdetails.jsp?urltype=news.NewsContentUrl&wbtreeid=1276&wbnewsid=44654",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:23:40.324Z",
+   "unit": "教务处"
+  }
+ ]
 }

@@ -3,10 +3,24 @@
  "name": "安徽工业大学",
  "province": "安徽省",
  "city": "马鞍山市",
- "generatedAt": "2026-12-26T06:33:38.216Z",
- "total": 0,
- "bySource": [],
+ "generatedAt": "2026-12-29T04:56:30.238Z",
+ "total": 7,
+ "bySource": [
+  {
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "count": 7
+  }
+ ],
  "units": [
+  {
+   "id": "教务",
+   "name": "教务",
+   "sources": [
+    "教务·通知公告"
+   ],
+   "count": 7
+  },
   {
    "id": "电气与信息工程学院",
    "name": "电气与信息工程学院",
@@ -28,12 +42,6 @@
   {
    "id": "建筑工程学院",
    "name": "建筑工程学院",
-   "sources": [],
-   "count": 0
-  },
-  {
-   "id": "教务",
-   "name": "教务",
    "sources": [],
    "count": 0
   },
@@ -97,12 +105,118 @@
  "sourceChecks": {
   "jwc-tzgg": {
    "name": "教务·通知公告",
-   "checkedAt": "2026-12-14T04:02:35.025Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-28T11:23:45.158Z",
+   "lastSuccessAt": "2026-12-28T11:23:45.158Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 15
   }
  },
- "items": []
+ "items": [
+  {
+   "id": "c9c64ecf084ae283",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4134010360",
+   "title": "【汇文启学】选课咨询日通知",
+   "url": "https://jwc.ahut.edu.cn/info/1091/6261.htm",
+   "date": "2026-12-25",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T11:23:45.162Z",
+   "unit": "教务"
+  },
+  {
+   "id": "0c9f6d294ae3eb46",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4134010360",
+   "title": "关于2026-2027学年第二学期选课及教材征订的通知",
+   "url": "https://jwc.ahut.edu.cn/info/1091/6259.htm",
+   "date": "2026-12-25",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T11:23:45.162Z",
+   "unit": "教务"
+  },
+  {
+   "id": "cf70e5189d26be76",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4134010360",
+   "title": "2026-2027学年第一学期《概率论与数理统计C》课程考试安排",
+   "url": "https://jwc.ahut.edu.cn/info/1091/6249.htm",
+   "date": "2026-12-18",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T11:23:45.162Z",
+   "unit": "教务"
+  },
+  {
+   "id": "0c9c159b706f7486",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4134010360",
+   "title": "2026-2027学年第一学期军事理论课程考试安排",
+   "url": "https://jwc.ahut.edu.cn/info/1091/6248.htm",
+   "date": "2026-12-17",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T11:23:45.162Z",
+   "unit": "教务"
+  },
+  {
+   "id": "42ed0bb10c3da686",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4134010360",
+   "title": "2026-2027学年第一学期物理实验课程期末考试的通知",
+   "url": "https://jwc.ahut.edu.cn/info/1091/6247.htm",
+   "date": "2026-12-17",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T11:23:45.162Z",
+   "unit": "教务"
+  },
+  {
+   "id": "414641318db9f666",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4134010360",
+   "title": "2026-2027学年第一学期高等数学A1、B1、A2、B2重学课程考试通知",
+   "url": "https://jwc.ahut.edu.cn/info/1091/6246.htm",
+   "date": "2026-12-16",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T11:23:45.162Z",
+   "unit": "教务"
+  },
+  {
+   "id": "e5637c33894c7e81",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4134010360",
+   "title": "2026-2027学年第一学期《大学物理A2》课程（含单开重学班）考试安排",
+   "url": "https://jwc.ahut.edu.cn/info/1091/6245.htm",
+   "date": "2026-12-16",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T11:23:45.162Z",
+   "unit": "教务"
+  }
+ ]
 }

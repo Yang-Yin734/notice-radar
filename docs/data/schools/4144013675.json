@@ -3,15 +3,23 @@
  "name": "北京理工大学珠海学院",
  "province": "广东省",
  "city": "珠海市",
- "generatedAt": "2026-12-26T06:33:38.216Z",
- "total": 0,
- "bySource": [],
+ "generatedAt": "2026-12-29T04:56:30.238Z",
+ "total": 1,
+ "bySource": [
+  {
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "count": 1
+  }
+ ],
  "units": [
   {
    "id": "教务",
    "name": "教务",
-   "sources": [],
-   "count": 0
+   "sources": [
+    "教务·通知公告"
+   ],
+   "count": 1
   }
  ],
  "sourceCatalog": [
@@ -22,6 +30,31 @@
    "unit": "教务"
   }
  ],
- "sourceChecks": {},
- "items": []
+ "sourceChecks": {
+  "jwc-tzgg": {
+   "name": "教务·通知公告",
+   "checkedAt": "2026-12-28T11:24:21.133Z",
+   "lastSuccessAt": "2026-12-28T11:24:21.133Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 6
+  }
+ },
+ "items": [
+  {
+   "id": "1b2b1c97570399eb",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4144013675",
+   "title": "15 12月关于2026级本科生学籍注册的通知",
+   "url": "https://jw.bitzh.edu.cn/tzgg/d9c274cf835b4900bc0a7e8633a18100.htm",
+   "date": "2026-12-15",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T11:24:21.135Z",
+   "unit": "教务"
+  }
+ ]
 }

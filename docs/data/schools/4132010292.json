@@ -3,15 +3,23 @@
  "name": "常州大学",
  "province": "江苏省",
  "city": "常州市",
- "generatedAt": "2026-12-26T06:33:38.216Z",
- "total": 0,
- "bySource": [],
+ "generatedAt": "2026-12-29T04:56:30.238Z",
+ "total": 1,
+ "bySource": [
+  {
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "count": 1
+  }
+ ],
  "units": [
   {
    "id": "教务",
    "name": "教务",
-   "sources": [],
-   "count": 0
+   "sources": [
+    "教务·通知公告"
+   ],
+   "count": 1
   }
  ],
  "sourceCatalog": [
@@ -25,12 +33,28 @@
  "sourceChecks": {
   "jwc-tzgg": {
    "name": "教务·通知公告",
-   "checkedAt": "2026-12-14T04:00:58.505Z",
-   "lastSuccessAt": "2026-12-14T04:00:58.505Z",
+   "checkedAt": "2026-12-28T11:23:31.109Z",
+   "lastSuccessAt": "2026-12-28T11:23:31.109Z",
    "outcome": "ok",
    "status": 200,
-   "items": 32
+   "items": 30
   }
  },
- "items": []
+ "items": [
+  {
+   "id": "469a7ca8178104c7",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4132010292",
+   "title": "关于毕（结）业学生2027年1月网上申请换发毕业证书和授予学位证书的通知",
+   "url": "https://www.cczu.edu.cn/2026/1228/c10361a429107/page.htm",
+   "date": "2026-12-28",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T11:23:31.119Z",
+   "unit": "教务"
+  }
+ ]
 }

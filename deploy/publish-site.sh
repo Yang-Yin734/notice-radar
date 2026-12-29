@@ -254,6 +254,13 @@ for attempt in 1 2 3; do
     --index="$SITE_DIR/data/schools/index.json" \
     "${school_files[@]}" \
     --out="$tmp_dir/index.json")
+  # 同步生成精简的 active-index.json（仅已接入学校，供 App/Web 选校首屏极速加载）
+  node -e '
+    const fs = require("fs");
+    const full = JSON.parse(fs.readFileSync(process.argv[1], "utf8"));
+    const activeOnly = { ...full, schools: (full.schools || []).filter((s) => s.status === "active") };
+    fs.writeFileSync(process.argv[2], JSON.stringify(activeOnly));
+  ' "$tmp_dir/index.json" "$tmp_dir/active-index.json"
   dash_changed=$(summary_field "$dash_summary" changed)
   index_changed=$(summary_field "$index_summary" changed)
   summaries_json="$tmp_dir/summaries.json"
@@ -317,6 +324,7 @@ for attempt in 1 2 3; do
   done
   install -m 0644 "$tmp_dir/dashboard-data.json" "$SITE_DIR/dashboard-data.json"
   install -m 0644 "$tmp_dir/index.json" "$SITE_DIR/data/schools/index.json"
+  install -m 0644 "$tmp_dir/active-index.json" "$SITE_DIR/data/schools/active-index.json"
   shell_paths=()
   if [ "$shell_changed" = "true" ]; then
     install -m 0644 "$APP_DIR/docs/index.html" "$SITE_DIR/index.html"
@@ -326,7 +334,7 @@ for attempt in 1 2 3; do
       shell_paths+=(sw.js)
     fi
   fi
-  git -C "$SITE_DIR" add -- "${publish_paths[@]}" dashboard-data.json data/schools/index.json "${shell_paths[@]}"
+  git -C "$SITE_DIR" add -- "${publish_paths[@]}" dashboard-data.json data/schools/index.json data/schools/active-index.json "${shell_paths[@]}"
   if git -C "$SITE_DIR" diff --cached --quiet; then
     write_state "$semantic_hash" "$summaries_json"
     echo "▸ 产物与公开站一致（$totals_text），跳过推送"

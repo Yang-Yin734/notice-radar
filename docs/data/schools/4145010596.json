@@ -3,19 +3,27 @@
  "name": "桂林理工大学",
  "province": "广西壮族自治区",
  "city": "桂林市",
- "generatedAt": "2026-12-26T06:33:38.216Z",
- "total": 0,
- "bySource": [],
- "units": [
+ "generatedAt": "2026-12-29T04:56:30.238Z",
+ "total": 2,
+ "bySource": [
   {
-   "id": "机械与控制工程学院",
-   "name": "机械与控制工程学院",
-   "sources": [],
-   "count": 0
-  },
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "count": 2
+  }
+ ],
+ "units": [
   {
    "id": "教务",
    "name": "教务",
+   "sources": [
+    "教务·通知公告"
+   ],
+   "count": 2
+  },
+  {
+   "id": "机械与控制工程学院",
+   "name": "机械与控制工程学院",
    "sources": [],
    "count": 0
   },
@@ -73,12 +81,43 @@
  "sourceChecks": {
   "jwc-tzgg": {
    "name": "教务·通知公告",
-   "checkedAt": "2026-12-14T04:09:19.138Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-28T11:24:23.399Z",
+   "lastSuccessAt": "2026-12-28T11:24:23.399Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 10
   }
  },
- "items": []
+ "items": [
+  {
+   "id": "fd89ac9a5f19ac02",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4145010596",
+   "title": "2026秋第16周周末公共课考试雁山监考发车时间安排",
+   "url": "https://jwc.glut.edu.cn/info/1838/10360.htm",
+   "date": "2026-12-23",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T11:24:23.402Z",
+   "unit": "教务"
+  },
+  {
+   "id": "2647aec86814614c",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4145010596",
+   "title": "关于组织做好2027届毕业实习与毕业设计(论文)工作的通知",
+   "url": "https://jwc.glut.edu.cn/info/1837/10352.htm",
+   "date": "2026-12-17",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:24:23.402Z",
+   "unit": "教务"
+  }
+ ]
 }

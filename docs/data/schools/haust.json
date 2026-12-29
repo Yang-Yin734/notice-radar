@@ -3,10 +3,24 @@
  "name": "河南科技大学",
  "province": "河南省",
  "city": "洛阳市",
- "generatedAt": "2026-12-26T06:33:38.216Z",
- "total": 0,
- "bySource": [],
+ "generatedAt": "2026-12-29T04:56:30.238Z",
+ "total": 8,
+ "bySource": [
+  {
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务处·通知公告",
+   "count": 8
+  }
+ ],
  "units": [
+  {
+   "id": "教务处",
+   "name": "教务处",
+   "sources": [
+    "教务处·通知公告"
+   ],
+   "count": 8
+  },
   {
    "id": "车辆与交通工程学院",
    "name": "车辆与交通工程学院",
@@ -16,12 +30,6 @@
   {
    "id": "化学化工学院",
    "name": "化学化工学院",
-   "sources": [],
-   "count": 0
-  },
-  {
-   "id": "教务处",
-   "name": "教务处",
    "sources": [],
    "count": 0
   }
@@ -49,11 +57,11 @@
  "sourceChecks": {
   "jwc-tzgg": {
    "name": "教务处·通知公告",
-   "checkedAt": "2026-12-14T04:15:48.799Z",
-   "lastSuccessAt": "2026-12-13T23:33:24.274Z",
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-28T11:24:01.143Z",
+   "lastSuccessAt": "2026-12-28T11:24:01.143Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 20
   },
   "chemeng-tzgg": {
    "name": "化学化工学院·通知公告",
@@ -72,5 +80,126 @@
    "items": 0
   }
  },
- "items": []
+ "items": [
+  {
+   "id": "1fe0b042b0313c21",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务处·通知公告",
+   "school": "haust",
+   "title": "关于2027年全国大学生英语竞赛报名的通知",
+   "url": "https://jwc.haust.edu.cn/tongzhigonggaodetail.jsp?urltype=news.NewsContentUrl&wbtreeid=1101&wbnewsid=19499",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:24:01.146Z",
+   "unit": "教务处"
+  },
+  {
+   "id": "73a16b87a8f56269",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务处·通知公告",
+   "school": "haust",
+   "title": "关于2026-2027学年第二学期第一、二轮选课的通知",
+   "url": "https://jwc.haust.edu.cn/tongzhigonggaodetail.jsp?urltype=news.NewsContentUrl&wbtreeid=1101&wbnewsid=19469",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T11:24:01.146Z",
+   "unit": "教务处"
+  },
+  {
+   "id": "0aeb338e7b7229c3",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务处·通知公告",
+   "school": "haust",
+   "title": "关于拟立项2026年度校级智慧课程名单的公示",
+   "url": "https://jwc.haust.edu.cn/tongzhigonggaodetail.jsp?urltype=news.NewsContentUrl&wbtreeid=1101&wbnewsid=19419",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:24:01.146Z",
+   "unit": "教务处"
+  },
+  {
+   "id": "798903672c70a718",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务处·通知公告",
+   "school": "haust",
+   "title": "关于2026-2027学年第一学期期末考试安排的通知",
+   "url": "https://jwc.haust.edu.cn/tongzhigonggaodetail.jsp?urltype=news.NewsContentUrl&wbtreeid=1101&wbnewsid=19389",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T11:24:01.146Z",
+   "unit": "教务处"
+  },
+  {
+   "id": "65697c94afff0e2a",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务处·通知公告",
+   "school": "haust",
+   "title": "关于2027年全国硕士研究生招生考试停课的通知",
+   "url": "https://jwc.haust.edu.cn/info/1101/19369.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T11:24:01.146Z",
+   "unit": "教务处"
+  },
+  {
+   "id": "6f6d129d2ec86557",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务处·通知公告",
+   "school": "haust",
+   "title": "关于全国大学英语四、六级考试封闭考场的通知",
+   "url": "https://jwc.haust.edu.cn/tongzhigonggaodetail.jsp?urltype=news.NewsContentUrl&wbtreeid=1101&wbnewsid=19319",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T11:24:01.146Z",
+   "unit": "教务处"
+  },
+  {
+   "id": "4bde51bfb4fcf557",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务处·通知公告",
+   "school": "haust",
+   "title": "关于2026年12月大学英语四、六级考试考务工作人员线上培训的通知",
+   "url": "https://jwc.haust.edu.cn/tongzhigonggaodetail.jsp?urltype=news.NewsContentUrl&wbtreeid=1101&wbnewsid=19309",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T11:24:01.146Z",
+   "unit": "教务处"
+  },
+  {
+   "id": "e0a8c37b56044721",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务处·通知公告",
+   "school": "haust",
+   "title": "关于网上打印2026年12月全国大学英语四、六级考试准考证的通知",
+   "url": "https://jwc.haust.edu.cn/tongzhigonggaodetail.jsp?urltype=news.NewsContentUrl&wbtreeid=1101&wbnewsid=19299",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T11:24:01.146Z",
+   "unit": "教务处"
+  }
+ ]
 }

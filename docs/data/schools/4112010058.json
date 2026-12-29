@@ -3,10 +3,24 @@
  "name": "天津工业大学",
  "province": "天津市",
  "city": "",
- "generatedAt": "2026-12-26T06:33:38.216Z",
- "total": 0,
- "bySource": [],
+ "generatedAt": "2026-12-29T04:56:30.238Z",
+ "total": 8,
+ "bySource": [
+  {
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "count": 8
+  }
+ ],
  "units": [
+  {
+   "id": "教务",
+   "name": "教务",
+   "sources": [
+    "教务·通知公告"
+   ],
+   "count": 8
+  },
   {
    "id": "电气工程学院",
    "name": "电气工程学院",
@@ -28,12 +42,6 @@
   {
    "id": "计算机科学与技术学院",
    "name": "计算机科学与技术学院",
-   "sources": [],
-   "count": 0
-  },
-  {
-   "id": "教务",
-   "name": "教务",
    "sources": [],
    "count": 0
   }
@@ -70,6 +78,136 @@
    "unit": "电气工程学院"
   }
  ],
- "sourceChecks": {},
- "items": []
+ "sourceChecks": {
+  "jwc-tzgg": {
+   "name": "教务·通知公告",
+   "checkedAt": "2026-12-28T11:22:59.973Z",
+   "lastSuccessAt": "2026-12-28T11:22:59.973Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 14
+  }
+ },
+ "items": [
+  {
+   "id": "2899fd192b2ff827",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4112010058",
+   "title": "关于2026-2027学年秋学期期末集中考试安排通知",
+   "url": "https://jwc.tiangong.edu.cn/2026/1209/c1328a120152/page.htm",
+   "date": "2026-12-09",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T11:22:59.979Z",
+   "unit": "教务"
+  },
+  {
+   "id": "be3bcf83176410b9",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4112010058",
+   "title": "致我校全国大学英语四六级考试监考教师的一封信",
+   "url": "https://jwc.tiangong.edu.cn/2026/1207/c1328a120084/page.htm",
+   "date": "2026-12-07",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T11:22:59.979Z",
+   "unit": "教务"
+  },
+  {
+   "id": "3acd148f79fa2349",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4112010058",
+   "title": "致我校参加全国大学英语四、六级考试考生的一封信",
+   "url": "https://jwc.tiangong.edu.cn/2026/1207/c1328a120083/page.htm",
+   "date": "2026-12-07",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T11:22:59.979Z",
+   "unit": "教务"
+  },
+  {
+   "id": "ecdb63965dd26b1d",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4112010058",
+   "title": "关于2026年下半年全国大学英语四、六级考试的要点提示",
+   "url": "https://jwc.tiangong.edu.cn/2026/1207/c1328a120082/page.htm",
+   "date": "2026-12-07",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T11:22:59.979Z",
+   "unit": "教务"
+  },
+  {
+   "id": "faff11b15cc34d0a",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4112010058",
+   "title": "关于2026年下半年全国大学英语四、六级考试听力试音的通知",
+   "url": "https://jwc.tiangong.edu.cn/2026/1201/c1328a119952/page.htm",
+   "date": "2026-12-01",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T11:22:59.979Z",
+   "unit": "教务"
+  },
+  {
+   "id": "47671c681b01c796",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4112010058",
+   "title": "关于2026年下半年全国大学英语四、六级口语考试的相关通知",
+   "url": "https://jwc.tiangong.edu.cn/2026/1116/c1328a119373/page.htm",
+   "date": "2026-11-16",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T11:22:59.979Z",
+   "unit": "教务"
+  },
+  {
+   "id": "12fdbdf1dcaef546",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4112010058",
+   "title": "关于报名参加2026 年天津市大学生新工科实践创新大赛的通知",
+   "url": "https://jwc.tiangong.edu.cn/2026/1020/c1328a118418/page.htm",
+   "date": "2026-10-20",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:22:59.979Z",
+   "unit": "教务"
+  },
+  {
+   "id": "22714d317fc4b696",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4112010058",
+   "title": "关于报名参加第十七届全国大学生市场调查与分析大赛的通知",
+   "url": "https://jwc.tiangong.edu.cn/2026/1019/c1328a118402/page.htm",
+   "date": "2026-10-19",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:22:59.979Z",
+   "unit": "教务"
+  }
+ ]
 }

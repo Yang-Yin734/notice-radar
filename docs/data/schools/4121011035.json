@@ -3,15 +3,23 @@
  "name": "沈阳大学",
  "province": "辽宁省",
  "city": "沈阳市",
- "generatedAt": "2026-12-26T06:33:38.216Z",
- "total": 0,
- "bySource": [],
+ "generatedAt": "2026-12-29T04:56:30.238Z",
+ "total": 3,
+ "bySource": [
+  {
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "count": 3
+  }
+ ],
  "units": [
   {
    "id": "教务",
    "name": "教务",
-   "sources": [],
-   "count": 0
+   "sources": [
+    "教务·通知公告"
+   ],
+   "count": 3
   }
  ],
  "sourceCatalog": [
@@ -25,12 +33,58 @@
  "sourceChecks": {
   "jwc-tzgg": {
    "name": "教务·通知公告",
-   "checkedAt": "2026-12-14T03:59:04.385Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-28T11:23:18.269Z",
+   "lastSuccessAt": "2026-12-28T11:23:18.269Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 15
   }
  },
- "items": []
+ "items": [
+  {
+   "id": "b4bb7022900393b0",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4121011035",
+   "title": "2026-2027第一学期转专业考核结果公示",
+   "url": "https://jwc.syu.edu.cn/info/1032/1211.htm",
+   "date": "2026-09-11",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:23:18.272Z",
+   "unit": "教务"
+  },
+  {
+   "id": "f460918946407ecb",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4121011035",
+   "title": "申请转专业学生名单汇总 - 公示",
+   "url": "https://jwc.syu.edu.cn/info/1032/1202.htm",
+   "date": "2026-09-02",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:23:18.272Z",
+   "unit": "教务"
+  },
+  {
+   "id": "c45c5fa23747b453",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4121011035",
+   "title": "关于印发《沈阳大学本科生转专业管理办法》的通知（沈大校发【2024】16号）",
+   "url": "https://jwc.syu.edu.cn/info/1032/1126.htm",
+   "date": "2024-06-26",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:23:18.272Z",
+   "unit": "教务"
+  }
+ ]
 }

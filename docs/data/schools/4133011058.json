@@ -3,19 +3,27 @@
  "name": "宁波工程学院",
  "province": "浙江省",
  "city": "宁波市",
- "generatedAt": "2026-12-26T06:33:38.216Z",
- "total": 0,
- "bySource": [],
- "units": [
+ "generatedAt": "2026-12-29T04:56:30.238Z",
+ "total": 10,
+ "bySource": [
   {
-   "id": "电子与信息工程学院",
-   "name": "电子与信息工程学院",
-   "sources": [],
-   "count": 0
-  },
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "count": 10
+  }
+ ],
+ "units": [
   {
    "id": "教务",
    "name": "教务",
+   "sources": [
+    "教务·通知公告"
+   ],
+   "count": 10
+  },
+  {
+   "id": "电子与信息工程学院",
+   "name": "电子与信息工程学院",
    "sources": [],
    "count": 0
   },
@@ -61,12 +69,163 @@
  "sourceChecks": {
   "jwc-tzgg": {
    "name": "教务·通知公告",
-   "checkedAt": "2026-12-14T04:02:17.066Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-28T11:23:40.372Z",
+   "lastSuccessAt": "2026-12-28T11:23:40.372Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 10
   }
  },
- "items": []
+ "items": [
+  {
+   "id": "2ad4ec70fbd42a2c",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4133011058",
+   "title": "关于组织2026年下半年省高校计算机等级考试报名工作的通知",
+   "url": "https://jwc.nbut.edu.cn/info/1214/2406.htm",
+   "date": "2026-10-06",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T11:23:40.374Z",
+   "unit": "教务"
+  },
+  {
+   "id": "fad0ffc83aafbf58",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4133011058",
+   "title": "关于宁波工程学院2026年12月份大学外语等级考试的报名通知",
+   "url": "https://jwc.nbut.edu.cn/info/1214/2404.htm",
+   "date": "2026-09-09",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T11:23:40.374Z",
+   "unit": "教务"
+  },
+  {
+   "id": "71b5d72d781bea85",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4133011058",
+   "title": "关于宁波工程学院2026年6月份大学外语等级考试报名的通知",
+   "url": "https://jwc.nbut.edu.cn/info/1214/2388.htm",
+   "date": "2026-03-11",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T11:23:40.374Z",
+   "unit": "教务"
+  },
+  {
+   "id": "ac55212c9f076171",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4133011058",
+   "title": "关于2025年12月全国大学英语四、六级考试的温馨提示",
+   "url": "https://jwc.nbut.edu.cn/info/1214/2381.htm",
+   "date": "2025-12-10",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T11:23:40.374Z",
+   "unit": "教务"
+  },
+  {
+   "id": "a941d289b8106f15",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4133011058",
+   "title": "关于宁波工程学院2025年12月份大学外语等级考试报名的通知",
+   "url": "https://jwc.nbut.edu.cn/info/1214/2361.htm",
+   "date": "2025-09-11",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T11:23:40.374Z",
+   "unit": "教务"
+  },
+  {
+   "id": "10b00adb0784b486",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4133011058",
+   "title": "关于2025年6月全国大学生外语四六级考试的温馨提示",
+   "url": "https://jwc.nbut.edu.cn/info/1214/2344.htm",
+   "date": "2025-06-13",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T11:23:40.374Z",
+   "unit": "教务"
+  },
+  {
+   "id": "04edc59a1ccf4cb9",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4133011058",
+   "title": "关于举行宁波工程学院2025届毕业典礼暨学位授予仪式的通知",
+   "url": "https://jwc.nbut.edu.cn/info/1214/2341.htm",
+   "date": "2025-06-12",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T11:23:40.374Z",
+   "unit": "教务"
+  },
+  {
+   "id": "b2645220f630873b",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4133011058",
+   "title": "关于宁波工程学院2025年6月份大学外语等级考试报名的通知",
+   "url": "https://jwc.nbut.edu.cn/info/1214/2317.htm",
+   "date": "2025-03-11",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T11:23:40.374Z",
+   "unit": "教务"
+  },
+  {
+   "id": "3078ac3bffcbb85b",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4133011058",
+   "title": "2025年全国硕士研究生招生考试宁波工程学院考点考生须知",
+   "url": "https://jwc.nbut.edu.cn/info/1214/2257.htm",
+   "date": "2024-12-18",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T11:23:40.374Z",
+   "unit": "教务"
+  },
+  {
+   "id": "d9a6198cbc3a92ce",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4133011058",
+   "title": "关于2024年12月全国大学生英语四六级考试的温馨提示",
+   "url": "https://jwc.nbut.edu.cn/info/1214/2256.htm",
+   "date": "2024-12-12",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T11:23:40.374Z",
+   "unit": "教务"
+  }
+ ]
 }

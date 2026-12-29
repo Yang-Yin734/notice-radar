@@ -3,10 +3,24 @@
  "name": "鄂尔多斯应用技术学院",
  "province": "内蒙古自治区",
  "city": "鄂尔多斯市",
- "generatedAt": "2026-12-26T06:33:38.216Z",
- "total": 0,
- "bySource": [],
+ "generatedAt": "2026-12-29T04:56:30.238Z",
+ "total": 1,
+ "bySource": [
+  {
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "count": 1
+  }
+ ],
  "units": [
+  {
+   "id": "教务",
+   "name": "教务",
+   "sources": [
+    "教务·通知公告"
+   ],
+   "count": 1
+  },
   {
    "id": "大飞机学院",
    "name": "大飞机学院",
@@ -22,12 +36,6 @@
   {
    "id": "机械与交通工程学院",
    "name": "机械与交通工程学院",
-   "sources": [],
-   "count": 0
-  },
-  {
-   "id": "教务",
-   "name": "教务",
    "sources": [],
    "count": 0
   }
@@ -58,6 +66,31 @@
    "unit": "机械与交通工程学院"
   }
  ],
- "sourceChecks": {},
- "items": []
+ "sourceChecks": {
+  "jwc-tzgg": {
+   "name": "教务·通知公告",
+   "checkedAt": "2026-12-28T11:23:15.254Z",
+   "lastSuccessAt": "2026-12-28T11:23:15.254Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 10
+  }
+ },
+ "items": [
+  {
+   "id": "9bcb01ed9da3952a",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4115014532",
+   "title": "鄂尔多斯应用技术学院关于推报第十五届“挑战杯”内蒙古大学生创业计划竞赛东北振兴产业升级专项赛作品的公示",
+   "url": "https://www.oit.edu.cn/info/1011/60947.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:23:15.258Z",
+   "unit": "教务"
+  }
+ ]
 }

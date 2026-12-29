@@ -3,19 +3,27 @@
  "name": "新疆医科大学",
  "province": "新疆维吾尔自治区",
  "city": "乌鲁木齐市",
- "generatedAt": "2026-12-26T06:33:38.216Z",
- "total": 0,
- "bySource": [],
- "units": [
+ "generatedAt": "2026-12-29T04:56:30.238Z",
+ "total": 1,
+ "bySource": [
   {
-   "id": "健康管理学院",
-   "name": "健康管理学院",
-   "sources": [],
-   "count": 0
-  },
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "count": 1
+  }
+ ],
+ "units": [
   {
    "id": "教务",
    "name": "教务",
+   "sources": [
+    "教务·通知公告"
+   ],
+   "count": 1
+  },
+  {
+   "id": "健康管理学院",
+   "name": "健康管理学院",
    "sources": [],
    "count": 0
   },
@@ -73,12 +81,28 @@
  "sourceChecks": {
   "jwc-tzgg": {
    "name": "教务·通知公告",
-   "checkedAt": "2026-12-14T04:12:36.285Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-28T11:24:49.191Z",
+   "lastSuccessAt": "2026-12-28T11:24:49.191Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 32
   }
  },
- "items": []
+ "items": [
+  {
+   "id": "1e6eaa6730fc9261",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4165010760",
+   "title": "新疆医科大学2026年高层次人才引进面试成绩及试工安排的公告",
+   "url": "https://www.xjmu.edu.cn/info/1061/15470.htm",
+   "date": "2026-12-21",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:24:49.194Z",
+   "unit": "教务"
+  }
+ ]
 }

@@ -3,15 +3,23 @@
  "name": "喀什大学",
  "province": "新疆维吾尔自治区",
  "city": "喀什地区",
- "generatedAt": "2026-12-26T06:33:38.216Z",
- "total": 0,
- "bySource": [],
+ "generatedAt": "2026-12-29T04:56:30.238Z",
+ "total": 1,
+ "bySource": [
+  {
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "count": 1
+  }
+ ],
  "units": [
   {
    "id": "教务",
    "name": "教务",
-   "sources": [],
-   "count": 0
+   "sources": [
+    "教务·通知公告"
+   ],
+   "count": 1
   }
  ],
  "sourceCatalog": [
@@ -25,12 +33,28 @@
  "sourceChecks": {
   "jwc-tzgg": {
    "name": "教务·通知公告",
-   "checkedAt": "2026-12-14T04:12:39.181Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-28T11:32:55.951Z",
+   "lastSuccessAt": "2026-12-28T11:32:55.951Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 12
   }
  },
- "items": []
+ "items": [
+  {
+   "id": "df03c67adcc93c59",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4165010763",
+   "title": "喀什大学2026年高层次人才引进公告",
+   "url": "https://www.ksu.edu.cn/info/1031/33315.htm",
+   "date": "2026-02-14",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:32:55.953Z",
+   "unit": "教务"
+  }
+ ]
 }

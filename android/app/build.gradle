@@ -13,8 +13,8 @@ android {
         minSdk 23
         targetSdk 36
         // 由 tools/android-version.mjs 在构建时按 package.json 确定性同步
-        versionCode 20001
-        versionName "0.20.1"
+        versionCode 21000
+        versionName "0.21.0"
         def cosBaseUrl = (System.getenv("COS_BASE_URL") ?: "").trim().replaceAll('/+$', '')
         buildConfigField "String", "COS_BASE_URL", "\"${cosBaseUrl}\""
     }

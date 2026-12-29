@@ -3,15 +3,23 @@
  "name": "内蒙古鸿德文理学院",
  "province": "内蒙古自治区",
  "city": "呼和浩特市",
- "generatedAt": "2026-12-26T06:33:38.216Z",
- "total": 0,
- "bySource": [],
+ "generatedAt": "2026-12-29T04:56:30.238Z",
+ "total": 1,
+ "bySource": [
+  {
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "count": 1
+  }
+ ],
  "units": [
   {
    "id": "教务",
    "name": "教务",
-   "sources": [],
-   "count": 0
+   "sources": [
+    "教务·通知公告"
+   ],
+   "count": 1
   }
  ],
  "sourceCatalog": [
@@ -22,6 +30,31 @@
    "unit": "教务"
   }
  ],
- "sourceChecks": {},
- "items": []
+ "sourceChecks": {
+  "jwc-tzgg": {
+   "name": "教务·通知公告",
+   "checkedAt": "2026-12-28T11:23:14.781Z",
+   "lastSuccessAt": "2026-12-28T11:23:14.781Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 8
+  }
+ },
+ "items": [
+  {
+   "id": "4d7f00a258c7b587",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4115014205",
+   "title": "学院经济管理系“职场素养提升”微专业报名通知",
+   "url": "https://www.honder.com/news/info28662.html",
+   "date": "2026-12-23",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:23:14.784Z",
+   "unit": "教务"
+  }
+ ]
 }

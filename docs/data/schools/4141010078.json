@@ -3,10 +3,24 @@
  "name": "华北水利水电大学",
  "province": "河南省",
  "city": "郑州市",
- "generatedAt": "2026-12-26T06:33:38.216Z",
- "total": 0,
- "bySource": [],
+ "generatedAt": "2026-12-29T04:56:30.238Z",
+ "total": 3,
+ "bySource": [
+  {
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "count": 3
+  }
+ ],
  "units": [
+  {
+   "id": "教务",
+   "name": "教务",
+   "sources": [
+    "教务·通知公告"
+   ],
+   "count": 3
+  },
   {
    "id": "材料学院",
    "name": "材料学院",
@@ -28,12 +42,6 @@
   {
    "id": "公共管理学院",
    "name": "公共管理学院",
-   "sources": [],
-   "count": 0
-  },
-  {
-   "id": "教务",
-   "name": "教务",
    "sources": [],
    "count": 0
   },
@@ -97,11 +105,11 @@
  "sourceChecks": {
   "jwc-tzgg": {
    "name": "教务·通知公告",
-   "checkedAt": "2026-12-26T06:25:05.119Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-28T11:24:00.979Z",
+   "lastSuccessAt": "2026-12-28T11:24:00.979Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 25
   },
   "materials-tzgg": {
    "name": "材料学院·通知公告",
@@ -152,5 +160,51 @@
    "items": 0
   }
  },
- "items": []
+ "items": [
+  {
+   "id": "4980b5b43f1a2696",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4141010078",
+   "title": "关于报送我校2027年转专业实施细则的通知 12-22",
+   "url": "https://www2.ncwu.edu.cn/jiaowu/info/1008/3046.htm",
+   "date": "2026-12-22",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:24:00.980Z",
+   "unit": "教务"
+  },
+  {
+   "id": "2581ef2f5c239a30",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4141010078",
+   "title": "关于2026-2027学年第二学期本科生网上选课的通知 12-21",
+   "url": "https://www2.ncwu.edu.cn/jiaowu/info/1008/3042.htm",
+   "date": "2026-12-21",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T11:24:00.980Z",
+   "unit": "教务"
+  },
+  {
+   "id": "58e2690a12176bcb",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4141010078",
+   "title": "关于2026年12月全国大学英语四六级考试注意事项的通知 12-07",
+   "url": "https://www2.ncwu.edu.cn/jiaowu/info/1008/3036.htm",
+   "date": "2026-12-07",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T11:24:00.980Z",
+   "unit": "教务"
+  }
+ ]
 }

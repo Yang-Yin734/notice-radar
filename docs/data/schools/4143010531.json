@@ -3,15 +3,23 @@
  "name": "吉首大学",
  "province": "湖南省",
  "city": "湘西土家族苗族自治州",
- "generatedAt": "2026-12-26T06:33:38.216Z",
- "total": 0,
- "bySource": [],
+ "generatedAt": "2026-12-29T04:56:30.238Z",
+ "total": 2,
+ "bySource": [
+  {
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "count": 2
+  }
+ ],
  "units": [
   {
    "id": "教务",
    "name": "教务",
-   "sources": [],
-   "count": 0
+   "sources": [
+    "教务·通知公告"
+   ],
+   "count": 2
   }
  ],
  "sourceCatalog": [
@@ -25,12 +33,43 @@
  "sourceChecks": {
   "jwc-tzgg": {
    "name": "教务·通知公告",
-   "checkedAt": "2026-12-14T04:07:43.802Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-28T11:24:12.486Z",
+   "lastSuccessAt": "2026-12-28T11:24:12.486Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 14
   }
  },
- "items": []
+ "items": [
+  {
+   "id": "4d9bc11e1dd3967c",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4143010531",
+   "title": "吉首大学2027年上半年全国计算机等级考试报名通知（吉首考点）",
+   "url": "https://jwc.jsu.edu.cn/tzgg/b6082118991c4c09a9e7b9c654349add.htm",
+   "date": "2026-12-28",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T11:24:12.488Z",
+   "unit": "教务"
+  },
+  {
+   "id": "e13c5036661eeabd",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4143010531",
+   "title": "关于做好2026-2027学年第一学期转专业工作的通知",
+   "url": "https://jwc.jsu.edu.cn/tzgg/xjglk/5acf1179a2714802b7016f855185117a.htm",
+   "date": "2026-12-21",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:24:12.488Z",
+   "unit": "教务"
+  }
+ ]
 }

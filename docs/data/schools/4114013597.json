@@ -3,10 +3,24 @@
  "name": "山西科技学院",
  "province": "山西省",
  "city": "晋城市",
- "generatedAt": "2026-12-26T06:33:38.216Z",
- "total": 0,
- "bySource": [],
+ "generatedAt": "2026-12-29T04:56:30.238Z",
+ "total": 3,
+ "bySource": [
+  {
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "count": 3
+  }
+ ],
  "units": [
+  {
+   "id": "教务",
+   "name": "教务",
+   "sources": [
+    "教务·通知公告"
+   ],
+   "count": 3
+  },
   {
    "id": "材料科学与工程学院",
    "name": "材料科学与工程学院",
@@ -28,12 +42,6 @@
   {
    "id": "环境科学与工程学院",
    "name": "环境科学与工程学院",
-   "sources": [],
-   "count": 0
-  },
-  {
-   "id": "教务",
-   "name": "教务",
    "sources": [],
    "count": 0
   },
@@ -94,6 +102,61 @@
    "unit": "大数据与计算机科学学院"
   }
  ],
- "sourceChecks": {},
- "items": []
+ "sourceChecks": {
+  "jwc-tzgg": {
+   "name": "教务·通知公告",
+   "checkedAt": "2026-12-28T11:23:12.425Z",
+   "lastSuccessAt": "2026-12-28T11:23:12.425Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 12
+  }
+ },
+ "items": [
+  {
+   "id": "18d882bd4728a8a3",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4114013597",
+   "title": "2026-2027学年第一学期期末考试安排",
+   "url": "https://jwb.sxist.edu.cn/info/2051/10021.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T11:23:12.427Z",
+   "unit": "教务"
+  },
+  {
+   "id": "51d1392e4d480aca",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4114013597",
+   "title": "关于2026年省级教学改革创新项目推荐名单的公示",
+   "url": "https://jwb.sxist.edu.cn/info/2061/10401.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:23:12.427Z",
+   "unit": "教务"
+  },
+  {
+   "id": "3d2100994a29e558",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4114013597",
+   "title": "关于山西科技学院2026年度晋升教师系列职称教学评价结果的公示",
+   "url": "https://jwb.sxist.edu.cn/info/2061/10131.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:23:12.427Z",
+   "unit": "教务"
+  }
+ ]
 }

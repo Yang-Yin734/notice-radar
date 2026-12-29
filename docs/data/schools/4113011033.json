@@ -3,15 +3,23 @@
  "name": "唐山学院",
  "province": "河北省",
  "city": "唐山市",
- "generatedAt": "2026-12-26T06:33:38.216Z",
- "total": 0,
- "bySource": [],
+ "generatedAt": "2026-12-29T04:56:30.238Z",
+ "total": 5,
+ "bySource": [
+  {
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "count": 5
+  }
+ ],
  "units": [
   {
    "id": "教务",
    "name": "教务",
-   "sources": [],
-   "count": 0
+   "sources": [
+    "教务·通知公告"
+   ],
+   "count": 5
   }
  ],
  "sourceCatalog": [
@@ -25,12 +33,88 @@
  "sourceChecks": {
   "jwc-tzgg": {
    "name": "教务·通知公告",
-   "checkedAt": "2026-12-14T03:57:27.447Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-28T11:23:06.058Z",
+   "lastSuccessAt": "2026-12-28T11:23:06.058Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 15
   }
  },
- "items": []
+ "items": [
+  {
+   "id": "5d9ddd9077be88ee",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4113011033",
+   "title": "唐山学院2027届毕业设计（论文）替代审核结果的公示",
+   "url": "https://jwc.tsc.edu.cn/col/1324260039640/2026/12/28/1798418170304.html",
+   "date": "2026-12-28",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:23:06.061Z",
+   "unit": "教务"
+  },
+  {
+   "id": "4581918dbec4befa",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4113011033",
+   "title": "喀山动力学院2026级各专业接收转专业计划及考核内容的通知",
+   "url": "https://jwc.tsc.edu.cn/col/1324260039640/2026/12/10/1796861196339.html",
+   "date": "2026-12-10",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:23:06.061Z",
+   "unit": "教务"
+  },
+  {
+   "id": "ff10a911aebe980f",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4113011033",
+   "title": "关于2025-2026学年第二学期学生学业预警与学籍异动的通知",
+   "url": "https://jwc.tsc.edu.cn/col/1324260039640/2026/10/26/1792982424357.html",
+   "date": "2026-10-26",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T11:23:06.061Z",
+   "unit": "教务"
+  },
+  {
+   "id": "2302e7f46f770b4e",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4113011033",
+   "title": "唐山学院报考点2027年全国硕士研究生招生考试报名及材料审核温馨提示",
+   "url": "https://jwc.tsc.edu.cn/col/1324260039640/2026/10/23/1792719447618.html",
+   "date": "2026-10-23",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T11:23:06.061Z",
+   "unit": "教务"
+  },
+  {
+   "id": "ae5ade5dcd60be7c",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4113011033",
+   "title": "唐山学院报考点（1348）2027年全国硕士研究生招生考试网上报名公告",
+   "url": "https://jwc.tsc.edu.cn/col/1324260039640/2026/10/08/1791420249393.html",
+   "date": "2026-10-08",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T11:23:06.061Z",
+   "unit": "教务"
+  }
+ ]
 }

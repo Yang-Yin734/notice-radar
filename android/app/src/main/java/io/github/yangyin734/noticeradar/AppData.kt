@@ -27,6 +27,12 @@ private fun utcNowIso(): String = SimpleDateFormat("yyyy-MM-dd'T'HH:mm:ss.SSS'Z'
 private fun JSONObject.optText(key: String): String? =
     optString(key).takeIf { it.isNotEmpty() && it != "null" }
 
+data class NoticeAttachment(val name: String, val url: String)
+
+data class FollowedSchool(val id: String, val name: String, val file: String)
+
+const val MAX_FOLLOWED_SCHOOLS = 5
+
 /** 一条通知。字段与网页版 dashboard-data.json 对齐（unit 只在按校数据里出现）。 */
 data class Notice(
     val id: String,
@@ -42,6 +48,8 @@ data class Notice(
     val deadline: String? = null,
     val deadlineEvidence: String? = null,
     val school: String = "",
+    val attachments: List<NoticeAttachment> = emptyList(),
+    val actionUrl: String? = null,
 )
 
 data class SourceStat(val sourceId: String, val sourceName: String, val count: Int)
@@ -258,7 +266,7 @@ fun searchSchools(list: List<SchoolInfo>, query: String, limit: Int = 40): List<
     return hit
         .sortedWith(
             compareBy(
-                { if (it.active) 0 else if (it.trial) 1 else 2 },
+                { if (it.active) (if (it.total > 0) 0 else 1) else if (it.trial) 2 else 3 },
                 { if (it.featured) 0 else 1 },
                 { when (it.level) { "本科" -> 0; "专科" -> 1; else -> 2 } },
                 { it.name },
@@ -368,6 +376,93 @@ fun labelOf(url: String): String = when {
     else -> url
 }
 
+/** 合并多所已关注学校的快照，按学校+ID 去重并汇总来源统计。 */
+fun mergeFollowedSnapshots(snaps: List<Pair<String, Snapshot>>): Snapshot? {
+    if (snaps.isEmpty()) return null
+    val seen = HashSet<String>()
+    val items = mutableListOf<Notice>()
+    val bySource = linkedMapOf<String, SourceStat>()
+    val checks = linkedMapOf<String, SourceCheck>()
+    var latestGen = ""
+    for ((schoolId, snap) in snaps) {
+        if (snap.generatedAt > latestGen) latestGen = snap.generatedAt
+        for (n in snap.items) {
+            val normalized = if (n.school.isBlank()) n.copy(school = schoolId) else n
+            val key = "${normalized.school}:${normalized.id}"
+            if (seen.add(key)) items.add(normalized)
+        }
+        for (s in snap.bySource) {
+            val prev = bySource[s.sourceId]
+            bySource[s.sourceId] = if (prev == null) s else prev.copy(count = prev.count + s.count)
+        }
+        checks.putAll(snap.sourceChecks)
+    }
+    return Snapshot(
+        generatedAt = latestGen,
+        total = items.size,
+        items = items,
+        bySource = bySource.values.toList(),
+        sourceChecks = checks,
+    )
+}
+
+/** 合并当前通知与本地收藏离线快照（切校或断网时收藏内容依然可读）。 */
+fun mergeFavoriteNotices(
+    current: List<Notice>,
+    favIds: Set<String>,
+    offlineSnaps: List<Notice>,
+): List<Notice> {
+    if (favIds.isEmpty()) return emptyList()
+    val byId = linkedMapOf<String, Notice>()
+    for (n in current) {
+        if (n.id in favIds) byId[n.id] = n
+    }
+    for (n in offlineSnaps) {
+        if (n.id in favIds && !byId.containsKey(n.id)) byId[n.id] = n
+    }
+    return byId.values.toList()
+}
+
+fun encodeNoticeListJson(items: List<Notice>): String {
+    val arr = JSONArray()
+    for (n in items) {
+        arr.put(JSONObject().apply {
+            put("id", n.id)
+            put("title", n.title)
+            put("url", n.url)
+            put("date", n.date)
+            if (n.tag != null) put("tag", n.tag)
+            put("sourceId", n.sourceId)
+            put("sourceName", n.sourceName)
+            put("firstSeenAt", n.firstSeenAt)
+            put("school", n.school)
+            if (n.unit != null) put("unit", n.unit)
+            if (n.deadline != null) put("deadline", n.deadline)
+            if (n.deadlineEvidence != null) put("deadlineEvidence", n.deadlineEvidence)
+            if (n.actionUrl != null) put("actionUrl", n.actionUrl)
+            if (n.attachments.isNotEmpty()) {
+                val atts = JSONArray()
+                for (a in n.attachments) {
+                    atts.put(JSONObject().apply {
+                        put("name", a.name)
+                        put("url", a.url)
+                    })
+                }
+                put("attachments", atts)
+            }
+        })
+    }
+    return arr.toString()
+}
+
+fun decodeNoticeListJson(raw: String?): List<Notice> {
+    if (raw.isNullOrBlank()) return emptyList()
+    return runCatching {
+        val wrapped = JSONObject().put("items", JSONArray(raw)).toString()
+        Json.parseSnapshot(wrapped)?.items.orEmpty()
+    }.getOrDefault(emptyList())
+}
+
 object Json {
     fun parseSnapshot(raw: String): Snapshot? {
         return try {
@@ -375,6 +470,15 @@ object Json {
             val arr = root.optJSONArray("items") ?: JSONArray()
             val items = (0 until arr.length()).mapNotNull { i ->
                 val n = arr.optJSONObject(i) ?: return@mapNotNull null
+                val attArr = n.optJSONArray("attachments")
+                val attachments = if (attArr != null) {
+                    (0 until attArr.length()).mapNotNull { j ->
+                        val a = attArr.optJSONObject(j) ?: return@mapNotNull null
+                        val aUrl = a.optText("url") ?: return@mapNotNull null
+                        if (!aUrl.startsWith("http")) return@mapNotNull null
+                        NoticeAttachment(name = a.optText("name") ?: "附件", url = aUrl)
+                    }
+                } else emptyList()
                 Notice(
                     id = n.optString("id"),
                     title = n.optString("title"),
@@ -388,6 +492,8 @@ object Json {
                     unit = n.optText("unit"),
                     deadline = n.optText("deadline"),
                     deadlineEvidence = n.optText("deadlineEvidence"),
+                    attachments = attachments,
+                    actionUrl = n.optText("actionUrl")?.takeIf { it.startsWith("http") },
                 )
             }
             if (items.isEmpty()) {
@@ -824,11 +930,68 @@ class Store(private val ctx: Context) {
      */
     fun apkUrl(): String = "$UPDATE_MIRROR_BASE/notice-radar.apk"
 
-    // ---------- 已读 / 收藏 ----------
+    // ---------- 已读 / 收藏 + 离线快照 ----------
     fun readIds(): MutableSet<String> = HashSet(prefs.getStringSet("read", emptySet()) ?: emptySet())
     fun favIds(): MutableSet<String> = HashSet(prefs.getStringSet("fav", emptySet()) ?: emptySet())
     fun saveRead(ids: Set<String>) = prefs.edit().putStringSet("read", HashSet(ids)).apply()
     fun saveFav(ids: Set<String>) = prefs.edit().putStringSet("fav", HashSet(ids)).apply()
+
+    private fun favSnapshotFile() = java.io.File(ctx.filesDir, "fav-snapshots.json")
+
+    fun favSnapshots(): List<Notice> = runCatching {
+        val f = favSnapshotFile()
+        if (!f.isFile) emptyList() else decodeNoticeListJson(f.readText(Charsets.UTF_8))
+    }.getOrDefault(emptyList())
+
+    fun saveFavSnapshot(notice: Notice) {
+        val cur = favSnapshots().filterNot { it.id == notice.id }
+        val next = (listOf(notice) + cur).take(200)
+        runCatching { favSnapshotFile().writeText(encodeNoticeListJson(next), Charsets.UTF_8) }
+    }
+
+    fun removeFavSnapshot(id: String) {
+        val next = favSnapshots().filterNot { it.id == id }
+        runCatching { favSnapshotFile().writeText(encodeNoticeListJson(next), Charsets.UTF_8) }
+    }
+
+    fun clearFavSnapshots() {
+        runCatching { favSnapshotFile().delete() }
+    }
+
+    // ---------- 多校关注（上限 5 所） ----------
+    fun followedSchools(): List<FollowedSchool> {
+        val raw = prefs.getString("followed_schools", null) ?: return emptyList()
+        return runCatching {
+            val arr = JSONArray(raw)
+            (0 until arr.length()).mapNotNull { i ->
+                val o = arr.optJSONObject(i) ?: return@mapNotNull null
+                val id = o.optText("id") ?: return@mapNotNull null
+                FollowedSchool(id = id, name = o.optText("name") ?: id, file = o.optText("file") ?: "$id.json")
+            }.distinctBy { it.id }.take(MAX_FOLLOWED_SCHOOLS)
+        }.getOrDefault(emptyList())
+    }
+
+    fun saveFollowedSchools(list: List<FollowedSchool>) {
+        val trimmed = list.distinctBy { it.id }.take(MAX_FOLLOWED_SCHOOLS)
+        val arr = JSONArray()
+        for (s in trimmed) {
+            arr.put(JSONObject().apply {
+                put("id", s.id)
+                put("name", s.name)
+                put("file", s.file)
+            })
+        }
+        prefs.edit().putString("followed_schools", arr.toString()).apply()
+    }
+
+    fun refreshFollowedSchools(schools: List<FollowedSchool> = followedSchools()): Snapshot? {
+        if (schools.isEmpty()) return null
+        val collected = schools.mapNotNull { s ->
+            val snap = refreshSchool(s.file)?.first ?: cachedSchool(s.file) ?: bundledSchool(s.file)
+            if (snap != null) s.id to snap else null
+        }
+        return mergeFollowedSnapshots(collected)
+    }
 
     // ---------- 个人关键词过滤（仅存本机） ----------
     var watchKeywords: List<String>
@@ -862,6 +1025,7 @@ class Store(private val ctx: Context) {
         muteKeywords = muteKeywords,
         fav = currentFav,
         themeOverride = themeOverride,
+        followedSchools = followedSchools(),
     )
 
     fun applyProfile(profile: UserProfile) {
@@ -877,6 +1041,7 @@ class Store(private val ctx: Context) {
         watchKeywords = profile.watchKeywords
         muteKeywords = profile.muteKeywords
         saveFav(profile.fav)
+        if (profile.followedSchools.isNotEmpty()) saveFollowedSchools(profile.followedSchools)
         themeOverride = profile.themeOverride
     }
 

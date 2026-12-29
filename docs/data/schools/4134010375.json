@@ -3,19 +3,27 @@
  "name": "黄山学院",
  "province": "安徽省",
  "city": "黄山市",
- "generatedAt": "2026-12-26T06:33:38.216Z",
- "total": 0,
- "bySource": [],
- "units": [
+ "generatedAt": "2026-12-29T04:56:30.238Z",
+ "total": 5,
+ "bySource": [
   {
-   "id": "机电工程学院",
-   "name": "机电工程学院",
-   "sources": [],
-   "count": 0
-  },
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "count": 5
+  }
+ ],
+ "units": [
   {
    "id": "教务",
    "name": "教务",
+   "sources": [
+    "教务·通知公告"
+   ],
+   "count": 5
+  },
+  {
+   "id": "机电工程学院",
+   "name": "机电工程学院",
    "sources": [],
    "count": 0
   },
@@ -61,12 +69,88 @@
  "sourceChecks": {
   "jwc-tzgg": {
    "name": "教务·通知公告",
-   "checkedAt": "2026-12-14T04:02:46.059Z",
-   "lastSuccessAt": "2026-12-14T04:02:46.059Z",
+   "checkedAt": "2026-12-28T11:23:46.014Z",
+   "lastSuccessAt": "2026-12-28T11:23:46.014Z",
    "outcome": "ok",
    "status": 200,
    "items": 14
   }
  },
- "items": []
+ "items": [
+  {
+   "id": "2f159b67a1ac8992",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4134010375",
+   "title": "关于2026-2027学年第二学期公共课程选课测试的通知",
+   "url": "https://www.hsu.edu.cn/60/8b/c3718a221323/page.htm",
+   "date": "2026-12-28",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T11:23:46.017Z",
+   "unit": "教务"
+  },
+  {
+   "id": "fcf7318c619106f9",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4134010375",
+   "title": "关于2027年全国大学生英语竞赛黄山学院（初赛）报名通知",
+   "url": "https://www.hsu.edu.cn/5f/d0/c3718a221136/page.htm",
+   "date": "2026-12-24",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:23:46.017Z",
+   "unit": "教务"
+  },
+  {
+   "id": "d06e83b0cc7bb324",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4134010375",
+   "title": "关于2026-2027学年第二学期美育通识课正式选课通知",
+   "url": "https://www.hsu.edu.cn/5f/cf/c3718a221135/page.htm",
+   "date": "2026-12-24",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T11:23:46.017Z",
+   "unit": "教务"
+  },
+  {
+   "id": "4cad574ce4285742",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4134010375",
+   "title": "关于2026-2027学年第二学期美育通识课选课测试通知",
+   "url": "https://www.hsu.edu.cn/5f/b5/c3718a221109/page.htm",
+   "date": "2026-12-23",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T11:23:46.017Z",
+   "unit": "教务"
+  },
+  {
+   "id": "a70e609b2d976818",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4134010375",
+   "title": "关于2025-2026年大学生创新创业奖学金评审结果的公示",
+   "url": "https://www.hsu.edu.cn/5f/98/c3718a221080/page.htm",
+   "date": "2026-12-22",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T11:23:46.017Z",
+   "unit": "教务"
+  }
+ ]
 }

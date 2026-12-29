@@ -3,10 +3,24 @@
  "name": "河北医科大学",
  "province": "河北省",
  "city": "石家庄市",
- "generatedAt": "2026-12-26T06:33:38.216Z",
- "total": 0,
- "bySource": [],
+ "generatedAt": "2026-12-29T04:56:30.238Z",
+ "total": 2,
+ "bySource": [
+  {
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "count": 2
+  }
+ ],
  "units": [
+  {
+   "id": "教务",
+   "name": "教务",
+   "sources": [
+    "教务·通知公告"
+   ],
+   "count": 2
+  },
   {
    "id": "公共卫生学院",
    "name": "公共卫生学院",
@@ -16,12 +30,6 @@
   {
    "id": "基础医学院",
    "name": "基础医学院",
-   "sources": [],
-   "count": 0
-  },
-  {
-   "id": "教务",
-   "name": "教务",
    "sources": [],
    "count": 0
   },
@@ -61,12 +69,43 @@
  "sourceChecks": {
   "jwc-tzgg": {
    "name": "教务·通知公告",
-   "checkedAt": "2026-12-14T03:57:14.282Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-28T11:23:03.989Z",
+   "lastSuccessAt": "2026-12-28T11:23:03.989Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 5
   }
  },
- "items": []
+ "items": [
+  {
+   "id": "319a14ea25ae51b9",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4113010089",
+   "title": "河北医科大学2026年度教育教学改革研究与实践项目拟立项项目及拟推荐省教改项目名单公示",
+   "url": "https://jwc.hebmu.edu.cn/a/2026/12/24/6894FD1EE0D44262B017A60CEE3E5A6F.html",
+   "date": "2026-12-24",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:23:03.992Z",
+   "unit": "教务"
+  },
+  {
+   "id": "be2b87e27ed1ce1e",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4113010089",
+   "title": "河北医科大学关于2026年12月全国大学英语四、六级考试考生须知",
+   "url": "https://jwc.hebmu.edu.cn/a/2026/11/30/EECCA7E8AB4A4203A574E6ADCEA5590E.html",
+   "date": "2026-11-30",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T11:23:03.992Z",
+   "unit": "教务"
+  }
+ ]
 }

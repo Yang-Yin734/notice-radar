@@ -3,19 +3,27 @@
  "name": "潍坊学院",
  "province": "山东省",
  "city": "潍坊市",
- "generatedAt": "2026-12-26T06:33:38.216Z",
- "total": 0,
- "bySource": [],
- "units": [
+ "generatedAt": "2026-12-29T04:56:30.238Z",
+ "total": 4,
+ "bySource": [
   {
-   "id": "计算机与人工智能学院",
-   "name": "计算机与人工智能学院",
-   "sources": [],
-   "count": 0
-  },
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "count": 4
+  }
+ ],
+ "units": [
   {
    "id": "教务",
    "name": "教务",
+   "sources": [
+    "教务·通知公告"
+   ],
+   "count": 4
+  },
+  {
+   "id": "计算机与人工智能学院",
+   "name": "计算机与人工智能学院",
    "sources": [],
    "count": 0
   },
@@ -61,11 +69,11 @@
  "sourceChecks": {
   "jwc-tzgg": {
    "name": "教务·通知公告",
-   "checkedAt": "2026-12-26T06:22:55.583Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-28T11:23:58.218Z",
+   "lastSuccessAt": "2026-12-28T11:23:58.218Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 23
   },
   "foreign-tzgg": {
    "name": "外国语学院·通知公告",
@@ -92,5 +100,66 @@
    "items": 0
   }
  },
- "items": []
+ "items": [
+  {
+   "id": "d15ab9943320e948",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4137011067",
+   "title": "关于做好2026年下半年全国大学英语四六级考试报名工作的通知",
+   "url": "https://jwc.wfu.edu.cn/2026/0910/c7450a272157/page.htm",
+   "date": "2026-09-10",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T11:23:58.221Z",
+   "unit": "教务"
+  },
+  {
+   "id": "a3270ad76784bbfc",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4137011067",
+   "title": "关于组织2026年上半年普通话水平测试报名工作的通知",
+   "url": "https://jwc.wfu.edu.cn/2026/0417/c7450a263544/page.htm",
+   "date": "2026-04-17",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:23:58.221Z",
+   "unit": "教务"
+  },
+  {
+   "id": "bb41ca9dce538c36",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4137011067",
+   "title": "关于2025-2026学年第二学期学生选课学分核对确认的通知",
+   "url": "https://jwc.wfu.edu.cn/2026/0417/c7450a263546/page.htm",
+   "date": "2026-04-17",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T11:23:58.221Z",
+   "unit": "教务"
+  },
+  {
+   "id": "a02e310692485e15",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4137011067",
+   "title": "申请补办毕业证明书准备材料",
+   "url": "https://jwc.wfu.edu.cn/2024/0320/c9581a216900/page.htm",
+   "date": "2024-03-20",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:23:58.221Z",
+   "unit": "教务"
+  }
+ ]
 }

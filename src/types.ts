@@ -39,6 +39,10 @@ export interface Notice {
    * 落库是为了回看"当初为什么推了/没推这条"——分级规则以后调整时，老条目还留着当时的判定。
    */
   tier?: 'urgent' | 'digest' | 'mute';
+  /** 详情页提取的附件清单（最多 5 个），按 URL 去重 */
+  attachments?: { name: string; url: string }[];
+  /** 详情页提取的关键办事入口链接（报名/选课/填报/查询等独立系统） */
+  actionUrl?: string;
 }
 
 /** 一个源本次抓取的结果（无论成功失败都返回，方便 doctor 展示） */

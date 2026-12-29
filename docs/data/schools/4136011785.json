@@ -3,10 +3,24 @@
  "name": "江西职业技术大学",
  "province": "江西省",
  "city": "九江市",
- "generatedAt": "2026-12-26T06:33:38.216Z",
- "total": 0,
- "bySource": [],
+ "generatedAt": "2026-12-29T04:56:30.238Z",
+ "total": 2,
+ "bySource": [
+  {
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "count": 2
+  }
+ ],
  "units": [
+  {
+   "id": "教务",
+   "name": "教务",
+   "sources": [
+    "教务·通知公告"
+   ],
+   "count": 2
+  },
   {
    "id": "船舶工程学院",
    "name": "船舶工程学院",
@@ -28,12 +42,6 @@
   {
    "id": "建筑工程学院",
    "name": "建筑工程学院",
-   "sources": [],
-   "count": 0
-  },
-  {
-   "id": "教务",
-   "name": "教务",
    "sources": [],
    "count": 0
   },
@@ -82,6 +90,46 @@
    "unit": "船舶工程学院"
   }
  ],
- "sourceChecks": {},
- "items": []
+ "sourceChecks": {
+  "jwc-tzgg": {
+   "name": "教务·通知公告",
+   "checkedAt": "2026-12-28T11:23:55.325Z",
+   "lastSuccessAt": "2026-12-28T11:23:55.325Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 6
+  }
+ },
+ "items": [
+  {
+   "id": "ae3d19e566dfd877",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4136011785",
+   "title": "关于江西职业技术大学2026年“课程思政”教育优秀案例评选结果的公示",
+   "url": "https://jw.jxpu.edu.cn/info/1103/1607.htm",
+   "date": "2026-11-19",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:23:55.369Z",
+   "unit": "教务"
+  },
+  {
+   "id": "51e1d3699bef684a",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4136011785",
+   "title": "关于江西职业技术大学2026年“课程思政”示范课程评选结果的公示",
+   "url": "https://jw.jxpu.edu.cn/info/1103/1597.htm",
+   "date": "2026-11-19",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:23:55.369Z",
+   "unit": "教务"
+  }
+ ]
 }

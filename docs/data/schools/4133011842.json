@@ -3,10 +3,24 @@
  "name": "浙江树人学院",
  "province": "浙江省",
  "city": "杭州市",
- "generatedAt": "2026-12-26T06:33:38.216Z",
- "total": 0,
- "bySource": [],
+ "generatedAt": "2026-12-29T04:56:30.238Z",
+ "total": 1,
+ "bySource": [
+  {
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "count": 1
+  }
+ ],
  "units": [
+  {
+   "id": "教务",
+   "name": "教务",
+   "sources": [
+    "教务·通知公告"
+   ],
+   "count": 1
+  },
   {
    "id": "城建学院",
    "name": "城建学院",
@@ -16,12 +30,6 @@
   {
    "id": "创新创业学院",
    "name": "创新创业学院",
-   "sources": [],
-   "count": 0
-  },
-  {
-   "id": "教务",
-   "name": "教务",
    "sources": [],
    "count": 0
   },
@@ -70,6 +78,31 @@
    "unit": "人文与外国语学院"
   }
  ],
- "sourceChecks": {},
- "items": []
+ "sourceChecks": {
+  "jwc-tzgg": {
+   "name": "教务·通知公告",
+   "checkedAt": "2026-12-28T11:23:40.578Z",
+   "lastSuccessAt": "2026-12-28T11:23:40.578Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 9
+  }
+ },
+ "items": [
+  {
+   "id": "b420a84c3797bf02",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4133011842",
+   "title": "关于第十五届“挑战杯”中国大学生创业计划竞赛推送国赛名单的公示",
+   "url": "https://www.zjsru.edu.cn/info/1143/55298.htm",
+   "date": "2026-06-18",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:23:40.590Z",
+   "unit": "教务"
+  }
+ ]
 }

@@ -3,15 +3,23 @@
  "name": "桂林航天工业学院",
  "province": "广西壮族自治区",
  "city": "桂林市",
- "generatedAt": "2026-12-26T06:33:38.216Z",
- "total": 0,
- "bySource": [],
+ "generatedAt": "2026-12-29T04:56:30.238Z",
+ "total": 3,
+ "bySource": [
+  {
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "count": 3
+  }
+ ],
  "units": [
   {
    "id": "教务",
    "name": "教务",
-   "sources": [],
-   "count": 0
+   "sources": [
+    "教务·通知公告"
+   ],
+   "count": 3
   }
  ],
  "sourceCatalog": [
@@ -25,12 +33,58 @@
  "sourceChecks": {
   "jwc-tzgg": {
    "name": "教务·通知公告",
-   "checkedAt": "2026-12-14T04:09:30.596Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-28T11:24:24.877Z",
+   "lastSuccessAt": "2026-12-28T11:24:24.877Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 18
   }
  },
- "items": []
+ "items": [
+  {
+   "id": "6c76e27424009e81",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4145011825",
+   "title": "桂林航天工业学院2026年中国国际大学生创新大赛校内选拔赛成绩排名公示",
+   "url": "https://jwc.guat.edu.cn/info/1100/4011.htm",
+   "date": "2026-06-30",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:24:24.878Z",
+   "unit": "教务"
+  },
+  {
+   "id": "6eb9527dd7014927",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4145011825",
+   "title": "桂林航天工业学院2025年中国国际大学生创新大赛校内选拔赛成绩排名公示",
+   "url": "https://jwc.guat.edu.cn/info/1100/3781.htm",
+   "date": "2025-06-29",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:24:24.878Z",
+   "unit": "教务"
+  },
+  {
+   "id": "097ea7c6f113098d",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4145011825",
+   "title": "关于2025届本科优秀毕业设计（论文）、优秀指导教师评选结果的公示",
+   "url": "https://jwc.guat.edu.cn/info/1100/3763.htm",
+   "date": "2025-06-09",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:24:24.878Z",
+   "unit": "教务"
+  }
+ ]
 }

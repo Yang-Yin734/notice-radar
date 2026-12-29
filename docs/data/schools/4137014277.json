@@ -3,15 +3,23 @@
  "name": "山东青年政治学院",
  "province": "山东省",
  "city": "济南市",
- "generatedAt": "2026-12-26T06:33:38.216Z",
- "total": 0,
- "bySource": [],
+ "generatedAt": "2026-12-29T04:56:30.238Z",
+ "total": 4,
+ "bySource": [
+  {
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "count": 4
+  }
+ ],
  "units": [
   {
    "id": "教务",
    "name": "教务",
-   "sources": [],
-   "count": 0
+   "sources": [
+    "教务·通知公告"
+   ],
+   "count": 4
   }
  ],
  "sourceCatalog": [
@@ -25,12 +33,73 @@
  "sourceChecks": {
   "jwc-tzgg": {
    "name": "教务·通知公告",
-   "checkedAt": "2026-12-26T06:24:53.317Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-28T11:24:00.206Z",
+   "lastSuccessAt": "2026-12-28T11:24:00.206Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 8
   }
  },
- "items": []
+ "items": [
+  {
+   "id": "128abe958ddd2315",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4137014277",
+   "title": "2026-2027学年第二学期选课通知",
+   "url": "https://jwc.sdyu.edu.cn/2024detail.jsp?urltype=news.NewsContentUrl&wbtreeid=1171&wbnewsid=10805",
+   "date": "2026-12-25",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T11:24:00.210Z",
+   "unit": "教务"
+  },
+  {
+   "id": "18c6004fdecbed09",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4137014277",
+   "title": "第十七届全国大学生电子商务“创新、创意及创业”挑战赛校赛选拔赛报名通知",
+   "url": "https://jwc.sdyu.edu.cn/2024detail.jsp?urltype=news.NewsContentUrl&wbtreeid=1171&wbnewsid=10803",
+   "date": "2026-12-18",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:24:00.210Z",
+   "unit": "教务"
+  },
+  {
+   "id": "43f89de932362c6d",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4137014277",
+   "title": "关于做好2026年下半年全国大学英语四六级考试（笔试）相关工作的通知",
+   "url": "https://jwc.sdyu.edu.cn/2024detail.jsp?urltype=news.NewsContentUrl&wbtreeid=1171&wbnewsid=10797",
+   "date": "2026-11-30",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T11:24:00.210Z",
+   "unit": "教务"
+  },
+  {
+   "id": "58ef09bd2ebf5c97",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4137014277",
+   "title": "致2026年下半年全国大学英语四六级考试（笔试）考生的一封信",
+   "url": "https://jwc.sdyu.edu.cn/info/1171/10796.htm",
+   "date": "2026-11-30",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T11:24:00.210Z",
+   "unit": "教务"
+  }
+ ]
 }

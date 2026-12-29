@@ -3,10 +3,24 @@
  "name": "浙江工业大学之江学院",
  "province": "浙江省",
  "city": "杭州市",
- "generatedAt": "2026-12-26T06:33:38.216Z",
- "total": 0,
- "bySource": [],
+ "generatedAt": "2026-12-29T04:56:30.238Z",
+ "total": 2,
+ "bySource": [
+  {
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "count": 2
+  }
+ ],
  "units": [
+  {
+   "id": "教务",
+   "name": "教务",
+   "sources": [
+    "教务·通知公告"
+   ],
+   "count": 2
+  },
   {
    "id": "创业学院",
    "name": "创业学院",
@@ -16,12 +30,6 @@
   {
    "id": "建筑学院",
    "name": "建筑学院",
-   "sources": [],
-   "count": 0
-  },
-  {
-   "id": "教务",
-   "name": "教务",
    "sources": [],
    "count": 0
   },
@@ -70,6 +78,46 @@
    "unit": "商学院"
   }
  ],
- "sourceChecks": {},
- "items": []
+ "sourceChecks": {
+  "jwc-tzgg": {
+   "name": "教务·通知公告",
+   "checkedAt": "2026-12-28T11:23:41.922Z",
+   "lastSuccessAt": "2026-12-28T11:23:41.922Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 10
+  }
+ },
+ "items": [
+  {
+   "id": "109e9808c3360c69",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4133013275",
+   "title": "2025-2026学年第二学期“优课优酬”奖励公示[2026-12-07]",
+   "url": "https://oaa.zzjc.edu.cn/x-news.jsp?urltype=news.NewsContentUrl&wbtreeid=1011&wbnewsid=2618",
+   "date": "2026-12-07",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:23:41.925Z",
+   "unit": "教务"
+  },
+  {
+   "id": "85989fd02bbf4ad4",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4133013275",
+   "title": "关于浙江工业大学之江学院2025年度大学生学科竞赛优秀指导教师名单的公示[2026-11-30]",
+   "url": "https://oaa.zzjc.edu.cn/x-news.jsp?urltype=news.NewsContentUrl&wbtreeid=1011&wbnewsid=2614",
+   "date": "2026-11-30",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:23:41.925Z",
+   "unit": "教务"
+  }
+ ]
 }

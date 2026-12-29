@@ -3,15 +3,23 @@
  "name": "宁夏师范大学",
  "province": "宁夏回族自治区",
  "city": "固原市",
- "generatedAt": "2026-12-26T06:33:38.216Z",
- "total": 0,
- "bySource": [],
+ "generatedAt": "2026-12-29T04:56:30.238Z",
+ "total": 4,
+ "bySource": [
+  {
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "count": 4
+  }
+ ],
  "units": [
   {
    "id": "教务",
    "name": "教务",
-   "sources": [],
-   "count": 0
+   "sources": [
+    "教务·通知公告"
+   ],
+   "count": 4
   }
  ],
  "sourceCatalog": [
@@ -25,12 +33,73 @@
  "sourceChecks": {
   "jwc-tzgg": {
    "name": "教务·通知公告",
-   "checkedAt": "2026-12-14T04:12:32.358Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-28T11:32:54.950Z",
+   "lastSuccessAt": "2026-12-28T11:32:54.950Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 25
   }
  },
- "items": []
+ "items": [
+  {
+   "id": "8f44ad9cee9d13af",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4164010753",
+   "title": "关于2026年第三批社会人员普通话测试报名通知",
+   "url": "https://jwc.nxnu.edu.cn/info/1887/11339.htm",
+   "date": "2026-12-01",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:32:54.953Z",
+   "unit": "教务"
+  },
+  {
+   "id": "1552c24f55ccef37",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4164010753",
+   "title": "关于开展我校学生2026年第六批全国普通话水平测试报名工作的通知",
+   "url": "https://jwc.nxnu.edu.cn/info/1887/11319.htm",
+   "date": "2026-11-30",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:32:54.953Z",
+   "unit": "教务"
+  },
+  {
+   "id": "4c7f448177f43918",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4164010753",
+   "title": "关于2027届本科生毕业论文（设计）工作安排的通知",
+   "url": "https://jwc.nxnu.edu.cn/info/1887/11039.htm",
+   "date": "2026-11-10",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:32:54.953Z",
+   "unit": "教务"
+  },
+  {
+   "id": "f74259eef7549524",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4164010753",
+   "title": "关于开展我校学生2026年第五批全国普通话水平测试报名工作的通知",
+   "url": "https://jwc.nxnu.edu.cn/info/1887/10949.htm",
+   "date": "2026-11-02",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:32:54.953Z",
+   "unit": "教务"
+  }
+ ]
 }

@@ -3,15 +3,23 @@
  "name": "防灾科技学院",
  "province": "河北省",
  "city": "廊坊市",
- "generatedAt": "2026-12-26T06:33:38.216Z",
- "total": 0,
- "bySource": [],
+ "generatedAt": "2026-12-29T04:56:30.238Z",
+ "total": 4,
+ "bySource": [
+  {
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "count": 4
+  }
+ ],
  "units": [
   {
    "id": "教务",
    "name": "教务",
-   "sources": [],
-   "count": 0
+   "sources": [
+    "教务·通知公告"
+   ],
+   "count": 4
   }
  ],
  "sourceCatalog": [
@@ -22,6 +30,76 @@
    "unit": "教务"
   }
  ],
- "sourceChecks": {},
- "items": []
+ "sourceChecks": {
+  "jwc-tzgg": {
+   "name": "教务·通知公告",
+   "checkedAt": "2026-12-28T11:31:50.241Z",
+   "lastSuccessAt": "2026-12-28T11:31:50.241Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 10
+  }
+ },
+ "items": [
+  {
+   "id": "f68bc77d67de24fe",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4113011775",
+   "title": "关于征集网络教育优秀作品的通知",
+   "url": "https://www.cidp.edu.cn/tzgg/0f8c9e5494634df48476ddb0fb342f0a.htm",
+   "date": "2026-12-16",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:31:50.242Z",
+   "unit": "教务"
+  },
+  {
+   "id": "bf3277b17ca7650a",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4113011775",
+   "title": "关于召开第一届人才与科技大会的通知",
+   "url": "https://www.cidp.edu.cn/tzgg/d7b06f78d6794cd49e52010a8b36cd24.htm",
+   "date": "2026-10-28",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:31:50.242Z",
+   "unit": "教务"
+  },
+  {
+   "id": "b8b141e6bf87bc97",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4113011775",
+   "title": "关于召开本科教育教学审核评估迎评工作部署会的通知",
+   "url": "https://www.cidp.edu.cn/tzgg/75c7b4f9c5624699b46f70921281fb98.htm",
+   "date": "2026-10-13",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:31:50.242Z",
+   "unit": "教务"
+  },
+  {
+   "id": "62804cc9b4d95eaa",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4113011775",
+   "title": "关于2026年中秋节、国庆节放假安排的通知",
+   "url": "https://www.cidp.edu.cn/tzgg/3bb306611af04989b08fa3c56f82e4ff.htm",
+   "date": "2026-09-15",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:31:50.242Z",
+   "unit": "教务"
+  }
+ ]
 }

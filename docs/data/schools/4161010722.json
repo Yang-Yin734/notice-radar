@@ -3,15 +3,23 @@
  "name": "咸阳师范学院",
  "province": "陕西省",
  "city": "咸阳市",
- "generatedAt": "2026-12-26T06:33:38.216Z",
- "total": 0,
- "bySource": [],
+ "generatedAt": "2026-12-29T04:56:30.238Z",
+ "total": 3,
+ "bySource": [
+  {
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "count": 3
+  }
+ ],
  "units": [
   {
    "id": "教务",
    "name": "教务",
-   "sources": [],
-   "count": 0
+   "sources": [
+    "教务·通知公告"
+   ],
+   "count": 3
   }
  ],
  "sourceCatalog": [
@@ -25,12 +33,58 @@
  "sourceChecks": {
   "jwc-tzgg": {
    "name": "教务·通知公告",
-   "checkedAt": "2026-12-14T04:11:58.834Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-28T11:24:41.844Z",
+   "lastSuccessAt": "2026-12-28T11:24:41.844Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 12
   }
  },
- "items": []
+ "items": [
+  {
+   "id": "02702f2c75554f64",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4161010722",
+   "title": "关于2026级新生学籍建档的通知教（评）〔2026〕133号",
+   "url": "https://jwc.xync.edu.cn/info/1032/26221.htm",
+   "date": "2026-12-24",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T11:24:41.847Z",
+   "unit": "教务"
+  },
+  {
+   "id": "41f355707ba3ca96",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4161010722",
+   "title": "关于做好我校2027年上半年全国计算机等级考试报名工作的通知",
+   "url": "https://jwc.xync.edu.cn/info/1032/26201.htm",
+   "date": "2026-12-23",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T11:24:41.847Z",
+   "unit": "教务"
+  },
+  {
+   "id": "04dba594b9edb2d8",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4161010722",
+   "title": "第十七届全国大学生电子商务“创新、创意及创业”挑战赛校赛报名通知",
+   "url": "https://jwc.xync.edu.cn/info/1032/26071.htm",
+   "date": "2026-11-30",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:24:41.847Z",
+   "unit": "教务"
+  }
+ ]
 }

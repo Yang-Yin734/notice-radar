@@ -3,10 +3,24 @@
  "name": "福建医科大学",
  "province": "福建省",
  "city": "福州市",
- "generatedAt": "2026-12-26T06:33:38.216Z",
- "total": 0,
- "bySource": [],
+ "generatedAt": "2026-12-29T04:56:30.238Z",
+ "total": 2,
+ "bySource": [
+  {
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "count": 2
+  }
+ ],
  "units": [
+  {
+   "id": "教务",
+   "name": "教务",
+   "sources": [
+    "教务·通知公告"
+   ],
+   "count": 2
+  },
   {
    "id": "基础医学院",
    "name": "基础医学院",
@@ -16,12 +30,6 @@
   {
    "id": "健康学院",
    "name": "健康学院",
-   "sources": [],
-   "count": 0
-  },
-  {
-   "id": "教务",
-   "name": "教务",
    "sources": [],
    "count": 0
   },
@@ -97,12 +105,43 @@
  "sourceChecks": {
   "jwc-tzgg": {
    "name": "教务·通知公告",
-   "checkedAt": "2026-12-14T04:03:22.317Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-28T11:23:49.148Z",
+   "lastSuccessAt": "2026-12-28T11:23:49.148Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 15
   }
  },
- "items": []
+ "items": [
+  {
+   "id": "574c908f1e2f10c1",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4135010392",
+   "title": "关于做好2026-2027学年第1学期2024级五年制临床医学专业《口腔科学》期末考试工作的通知",
+   "url": "https://jwc.fjmu.edu.cn/2026/1217/c2237a223604/page.htm",
+   "date": "2026-12-17",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T11:23:49.150Z",
+   "unit": "教务"
+  },
+  {
+   "id": "09ea99cde042e2a0",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4135010392",
+   "title": "关于开展2026-2027学年第二学期公共选修课网上选课工作的通知",
+   "url": "https://eone.fjmu.edu.cn/web/livecloud/content/detail/index.pagex?token=7j%2F7FwEUsBKM5Zq4U2M6DrJgAU32rzbcxwhSGp4iut2dusQXXl%2FvSYSve8bH9vX1FWkrFONsMKbVT%2FPA90voOcjU2dZ8XBmB86O6oc%2F9ZIPUe4VE1SAz3CthcBDAtXYrP%2BD9bwbz%2F0oNDNP1aiS%2BkGKWK6hnmN0jEIY1wJNmZCw%3D",
+   "date": "2026-12-09",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T11:23:49.150Z",
+   "unit": "教务"
+  }
+ ]
 }

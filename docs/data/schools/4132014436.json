@@ -3,19 +3,27 @@
  "name": "江苏第二师范学院",
  "province": "江苏省",
  "city": "南京市",
- "generatedAt": "2026-12-26T06:33:38.216Z",
- "total": 0,
- "bySource": [],
- "units": [
+ "generatedAt": "2026-12-29T04:56:30.238Z",
+ "total": 3,
+ "bySource": [
   {
-   "id": "计算机工程学院、人工智能学院",
-   "name": "计算机工程学院、人工智能学院",
-   "sources": [],
-   "count": 0
-  },
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "count": 3
+  }
+ ],
+ "units": [
   {
    "id": "教务",
    "name": "教务",
+   "sources": [
+    "教务·通知公告"
+   ],
+   "count": 3
+  },
+  {
+   "id": "计算机工程学院、人工智能学院",
+   "name": "计算机工程学院、人工智能学院",
    "sources": [],
    "count": 0
   },
@@ -73,12 +81,58 @@
  "sourceChecks": {
   "jwc-tzgg": {
    "name": "教务·通知公告",
-   "checkedAt": "2026-12-14T04:02:00.031Z",
-   "lastSuccessAt": "2026-12-14T03:32:15.945Z",
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-28T11:23:38.543Z",
+   "lastSuccessAt": "2026-12-28T11:23:38.543Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 21
   }
  },
- "items": []
+ "items": [
+  {
+   "id": "000ab2affb1fd8a8",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4132014436",
+   "title": "江苏第二师范学院关于组织学生参加2027寒假\"人工智能向未来——联合国可持续发展目标青年创新峰会\"项目的报名通知",
+   "url": "https://www.jssnu.edu.cn/2026/1218/c4884a73953/page.htm",
+   "date": "2026-12-18",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:23:38.545Z",
+   "unit": "教务"
+  },
+  {
+   "id": "70fe7de113e5284a",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4132014436",
+   "title": "教育部考试中心",
+   "url": "http://www.neea.edu.cn/",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T11:23:38.545Z",
+   "unit": "教务"
+  },
+  {
+   "id": "1f4eb3b720965a3d",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4132014436",
+   "title": "江苏省教育考试院",
+   "url": "http://www.jseea.cn/",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T11:23:38.545Z",
+   "unit": "教务"
+  }
+ ]
 }

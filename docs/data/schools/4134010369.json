@@ -3,19 +3,27 @@
  "name": "安徽中医药大学",
  "province": "安徽省",
  "city": "合肥市",
- "generatedAt": "2026-12-26T06:33:38.216Z",
- "total": 0,
- "bySource": [],
- "units": [
+ "generatedAt": "2026-12-29T04:56:30.238Z",
+ "total": 4,
+ "bySource": [
   {
-   "id": "护理学院",
-   "name": "护理学院",
-   "sources": [],
-   "count": 0
-  },
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "count": 4
+  }
+ ],
+ "units": [
   {
    "id": "教务",
    "name": "教务",
+   "sources": [
+    "教务·通知公告"
+   ],
+   "count": 4
+  },
+  {
+   "id": "护理学院",
+   "name": "护理学院",
    "sources": [],
    "count": 0
   },
@@ -58,6 +66,76 @@
    "unit": "马克思主义学院"
   }
  ],
- "sourceChecks": {},
- "items": []
+ "sourceChecks": {
+  "jwc-tzgg": {
+   "name": "教务·通知公告",
+   "checkedAt": "2026-12-28T11:23:45.510Z",
+   "lastSuccessAt": "2026-12-28T11:23:45.510Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 6
+  }
+ },
+ "items": [
+  {
+   "id": "b92eea97f858c197",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4134010369",
+   "title": "教材编写信息公示（2026.12.20）",
+   "url": "https://jwc.ahtcm.edu.cn/info/1281/27551.htm",
+   "date": "2026-12-20",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:23:45.514Z",
+   "unit": "教务"
+  },
+  {
+   "id": "ddf611192b448037",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4134010369",
+   "title": "关于做好我校2027年3月全国计算机等级考试（NCRE）报名工作的通知",
+   "url": "https://jwc.ahtcm.edu.cn/info/1281/27541.htm",
+   "date": "2026-12-18",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T11:23:45.514Z",
+   "unit": "教务"
+  },
+  {
+   "id": "7a3909d805b309f5",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4134010369",
+   "title": "关于2026年新增学士学位授予专业的公示",
+   "url": "https://jwc.ahtcm.edu.cn/info/1281/27531.htm",
+   "date": "2026-12-16",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T11:23:45.514Z",
+   "unit": "教务"
+  },
+  {
+   "id": "b6bf94c1bc9d2218",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4134010369",
+   "title": "安徽中医药大学2026年下半年全国大学英语四、六级考试监考员安排",
+   "url": "https://jwc.ahtcm.edu.cn/info/1281/27461.htm",
+   "date": "2026-12-09",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T11:23:45.514Z",
+   "unit": "教务"
+  }
+ ]
 }

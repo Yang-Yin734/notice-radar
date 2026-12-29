@@ -3,15 +3,23 @@
  "name": "浙江音乐学院",
  "province": "浙江省",
  "city": "杭州市",
- "generatedAt": "2026-12-26T06:33:38.216Z",
- "total": 0,
- "bySource": [],
+ "generatedAt": "2026-12-29T04:56:30.238Z",
+ "total": 3,
+ "bySource": [
+  {
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "count": 3
+  }
+ ],
  "units": [
   {
    "id": "教务",
    "name": "教务",
-   "sources": [],
-   "count": 0
+   "sources": [
+    "教务·通知公告"
+   ],
+   "count": 3
   }
  ],
  "sourceCatalog": [
@@ -22,6 +30,61 @@
    "unit": "教务"
   }
  ],
- "sourceChecks": {},
- "items": []
+ "sourceChecks": {
+  "jwc-tzgg": {
+   "name": "教务·通知公告",
+   "checkedAt": "2026-12-28T11:23:44.002Z",
+   "lastSuccessAt": "2026-12-28T11:23:44.002Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 14
+  }
+ },
+ "items": [
+  {
+   "id": "0881f4a8ea9f4785",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4133014535",
+   "title": "浙江音乐学院2026-2027学年第二学期重修选网上选课通知",
+   "url": "https://jwc.zjcm.edu.cn/tzgg/202612/77135.html",
+   "date": "2026-12-23",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T11:23:44.008Z",
+   "unit": "教务"
+  },
+  {
+   "id": "61a2d3f19f6d1ec9",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4133014535",
+   "title": "-2027学年第一学期期末考试工作安排",
+   "url": "https://jwc.zjcm.edu.cn/tzgg/202612/76976.html",
+   "date": "2026-12-09",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T11:23:44.008Z",
+   "unit": "教务"
+  },
+  {
+   "id": "057374fb064369dc",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4133014535",
+   "title": "关于2026-2027学年第一学期网络课期末考试安排查询、准考证打...",
+   "url": "https://jwc.zjcm.edu.cn/tzgg/202612/76855.html",
+   "date": "2026-12-03",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T11:23:44.008Z",
+   "unit": "教务"
+  }
+ ]
 }

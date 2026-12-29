@@ -16,18 +16,28 @@ fun selectWidgetNotices(
     muteKeywords: Collection<String>,
     todayYmd: String,
     maxCount: Int = 3,
+    followedSchoolIds: Set<String> = emptySet(),
 ): List<WidgetRow> {
     if (maxCount <= 0) return emptyList()
-    val visible = filterNotices(
-        items = items,
-        query = "",
-        sourceFilter = null,
-        favOnly = false,
-        fav = emptySet(),
-        schoolId = schoolId,
-        units = units,
-        muteKeywords = muteKeywords,
-    )
+    val visible = if (followedSchoolIds.isEmpty()) {
+        filterNotices(
+            items = items,
+            query = "",
+            sourceFilter = null,
+            favOnly = false,
+            fav = emptySet(),
+            schoolId = schoolId,
+            units = units,
+            muteKeywords = muteKeywords,
+        )
+    } else {
+        // 多校关注模式：主校仍按已选学院过滤，已关注高校保留其全部通知，统一去重并应用静音词
+        items.filter { n ->
+            val inPrimary = schoolId.isEmpty() || (n.school == schoolId && (units.isEmpty() || unitOf(n) in units))
+            val inFollowed = n.school in followedSchoolIds
+            (inPrimary || inFollowed) && (muteKeywords.isEmpty() || !matchesAnyKeyword(n, muteKeywords))
+        }
+    }
     if (visible.isEmpty()) return emptyList()
 
     val urgent = visible.mapNotNull { n ->

@@ -3,19 +3,27 @@
  "name": "山东农业工程学院",
  "province": "山东省",
  "city": "济南市",
- "generatedAt": "2026-12-26T06:33:38.216Z",
- "total": 0,
- "bySource": [],
- "units": [
+ "generatedAt": "2026-12-29T04:56:30.238Z",
+ "total": 1,
+ "bySource": [
   {
-   "id": "机械电子工程学院",
-   "name": "机械电子工程学院",
-   "sources": [],
-   "count": 0
-  },
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "count": 1
+  }
+ ],
+ "units": [
   {
    "id": "教务",
    "name": "教务",
+   "sources": [
+    "教务·通知公告"
+   ],
+   "count": 1
+  },
+  {
+   "id": "机械电子工程学院",
+   "name": "机械电子工程学院",
    "sources": [],
    "count": 0
   },
@@ -73,11 +81,11 @@
  "sourceChecks": {
   "jwc-tzgg": {
    "name": "教务·通知公告",
-   "checkedAt": "2026-12-26T06:25:01.948Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-28T11:24:00.887Z",
+   "lastSuccessAt": "2026-12-28T11:24:00.887Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 15
   },
   "me-tzgg": {
    "name": "机械电子工程学院·通知公告",
@@ -112,5 +120,21 @@
    "items": 0
   }
  },
- "items": []
+ "items": [
+  {
+   "id": "2b81651ddfac311d",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4137014439",
+   "title": "“职引未来·就选山东”山东农业工程学院2026届毕业生就业暨2027届毕业生实习春季双选会邀请函",
+   "url": "https://www.sdaeu.edu.cn/info/1027/31521.htm",
+   "date": "2026-04-20",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:24:00.889Z",
+   "unit": "教务"
+  }
+ ]
 }

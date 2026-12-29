@@ -3,15 +3,23 @@
  "name": "湖南人文科技学院",
  "province": "湖南省",
  "city": "娄底市",
- "generatedAt": "2026-12-26T06:33:38.216Z",
- "total": 0,
- "bySource": [],
+ "generatedAt": "2026-12-29T04:56:30.238Z",
+ "total": 5,
+ "bySource": [
+  {
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "count": 5
+  }
+ ],
  "units": [
   {
    "id": "教务",
    "name": "教务",
-   "sources": [],
-   "count": 0
+   "sources": [
+    "教务·通知公告"
+   ],
+   "count": 5
   }
  ],
  "sourceCatalog": [
@@ -22,6 +30,91 @@
    "unit": "教务"
   }
  ],
- "sourceChecks": {},
- "items": []
+ "sourceChecks": {
+  "jwc-tzgg": {
+   "name": "教务·通知公告",
+   "checkedAt": "2026-12-28T11:32:38.252Z",
+   "lastSuccessAt": "2026-12-28T11:32:38.252Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 10
+  }
+ },
+ "items": [
+  {
+   "id": "fe9faa2a89657649",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4143010553",
+   "title": "关于开展2026年学校二级网站专项检查的通知",
+   "url": "https://www.huhst.edu.cn/info/1260/190095.htm",
+   "date": "2026-12-23",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:32:38.255Z",
+   "unit": "教务"
+  },
+  {
+   "id": "0ed9f597b84f3519",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4143010553",
+   "title": "关于组织开展2026年湖南人文科技学院大学生网络文化节和网络教育优秀作品推选展示活动的通知",
+   "url": "https://www.huhst.edu.cn/info/1260/189995.htm",
+   "date": "2026-12-18",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:32:38.255Z",
+   "unit": "教务"
+  },
+  {
+   "id": "5bf14f554b0702f5",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4143010553",
+   "title": "关于报送2026年下学期期末和寒假工作安排的通知",
+   "url": "https://www.huhst.edu.cn/info/1260/189565.htm",
+   "date": "2026-12-04",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:32:38.255Z",
+   "unit": "教务"
+  },
+  {
+   "id": "0e7ea1f90d652ce4",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4143010553",
+   "title": "关于开展第六届“清廉高校•湖湘论坛” 论文征集活动的通知",
+   "url": "https://www.huhst.edu.cn/info/1260/189485.htm",
+   "date": "2026-11-27",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:32:38.255Z",
+   "unit": "教务"
+  },
+  {
+   "id": "9b61703c9c151310",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4143010553",
+   "title": "关于举办“赓续长征血脉勇担时代使命”纪念中国工农红军长征胜利90周年主题征文大赛的通知",
+   "url": "https://www.huhst.edu.cn/info/1260/189055.htm",
+   "date": "2026-11-05",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:32:38.255Z",
+   "unit": "教务"
+  }
+ ]
 }

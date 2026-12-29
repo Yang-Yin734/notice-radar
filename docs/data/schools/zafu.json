@@ -3,10 +3,24 @@
  "name": "浙江农林大学",
  "province": "浙江省",
  "city": "杭州市",
- "generatedAt": "2026-12-26T06:33:38.216Z",
- "total": 0,
- "bySource": [],
+ "generatedAt": "2026-12-29T04:56:30.238Z",
+ "total": 3,
+ "bySource": [
+  {
+   "sourceId": "jwc-tzgg",
+   "sourceName": "校级·通知公告",
+   "count": 3
+  }
+ ],
  "units": [
+  {
+   "id": "校级",
+   "name": "校级",
+   "sources": [
+    "校级·通知公告"
+   ],
+   "count": 3
+  },
   {
    "id": "化学与材料工程学院",
    "name": "化学与材料工程学院",
@@ -16,12 +30,6 @@
   {
    "id": "现代竹业科技学院",
    "name": "现代竹业科技学院",
-   "sources": [],
-   "count": 0
-  },
-  {
-   "id": "校级",
-   "name": "校级",
    "sources": [],
    "count": 0
   },
@@ -58,6 +66,61 @@
    "unit": "现代竹业科技学院"
   }
  ],
- "sourceChecks": {},
- "items": []
+ "sourceChecks": {
+  "jwc-tzgg": {
+   "name": "校级·通知公告",
+   "checkedAt": "2026-12-28T11:23:38.501Z",
+   "lastSuccessAt": "2026-12-28T11:23:38.501Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 16
+  }
+ },
+ "items": [
+  {
+   "id": "862c123f2510f747",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "校级·通知公告",
+   "school": "zafu",
+   "title": "关于2025-2026学年本科生学风建设奖学金评选结果的公示",
+   "url": "https://www.zafu.edu.cn/info/1018/123974.htm",
+   "date": "2026-12-28",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T11:23:38.504Z",
+   "unit": "校级"
+  },
+  {
+   "id": "5a41efcbf5788287",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "校级·通知公告",
+   "school": "zafu",
+   "title": "关于2027年硕士研究生入学考试期间实行交通管制的公告",
+   "url": "https://www.zafu.edu.cn/info/1018/123815.htm",
+   "date": "2026-12-16",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T11:23:38.504Z",
+   "unit": "校级"
+  },
+  {
+   "id": "c8ac3668f8c91e2f",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "校级·通知公告",
+   "school": "zafu",
+   "title": "关于研究生考试期间考试区域无线网络临时关闭的公告",
+   "url": "https://www.zafu.edu.cn/info/1018/123798.htm",
+   "date": "2026-12-15",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T11:23:38.504Z",
+   "unit": "校级"
+  }
+ ]
 }

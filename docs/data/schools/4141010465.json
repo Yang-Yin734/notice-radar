@@ -3,10 +3,24 @@
  "name": "中原工学院",
  "province": "河南省",
  "city": "郑州市",
- "generatedAt": "2026-12-26T06:33:38.216Z",
- "total": 0,
- "bySource": [],
+ "generatedAt": "2026-12-29T04:56:30.238Z",
+ "total": 1,
+ "bySource": [
+  {
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "count": 1
+  }
+ ],
  "units": [
+  {
+   "id": "教务",
+   "name": "教务",
+   "sources": [
+    "教务·通知公告"
+   ],
+   "count": 1
+  },
   {
    "id": "法学院",
    "name": "法学院",
@@ -16,12 +30,6 @@
   {
    "id": "计算机学院",
    "name": "计算机学院",
-   "sources": [],
-   "count": 0
-  },
-  {
-   "id": "教务",
-   "name": "教务",
    "sources": [],
    "count": 0
   },
@@ -73,11 +81,11 @@
  "sourceChecks": {
   "jwc-tzgg": {
    "name": "教务·通知公告",
-   "checkedAt": "2026-12-26T06:25:30.495Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-28T11:24:01.905Z",
+   "lastSuccessAt": "2026-12-28T11:24:01.905Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 16
   },
   "law-tzgg": {
    "name": "法学院·通知公告",
@@ -112,5 +120,21 @@
    "items": 0
   }
  },
- "items": []
+ "items": [
+  {
+   "id": "9bdc0bfc4327354b",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4141010465",
+   "title": "关于做好2025届本科毕业论文（设计）检测工作的通知",
+   "url": "https://jwc.zut.edu.cn/content.jsp?urltype=news.NewsContentUrl&wbtreeid=1072&wbnewsid=3814",
+   "date": "2025-04-16",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:24:01.908Z",
+   "unit": "教务"
+  }
+ ]
 }

@@ -3,15 +3,23 @@
  "name": "天津医科大学",
  "province": "天津市",
  "city": "",
- "generatedAt": "2026-12-26T06:33:38.216Z",
- "total": 0,
- "bySource": [],
+ "generatedAt": "2026-12-29T04:56:30.238Z",
+ "total": 5,
+ "bySource": [
+  {
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "count": 5
+  }
+ ],
  "units": [
   {
    "id": "教务",
    "name": "教务",
-   "sources": [],
-   "count": 0
+   "sources": [
+    "教务·通知公告"
+   ],
+   "count": 5
   }
  ],
  "sourceCatalog": [
@@ -25,12 +33,88 @@
  "sourceChecks": {
   "jwc-tzgg": {
    "name": "教务·通知公告",
-   "checkedAt": "2026-12-14T03:56:38.174Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-28T11:23:00.003Z",
+   "lastSuccessAt": "2026-12-28T11:23:00.003Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 14
   }
  },
- "items": []
+ "items": [
+  {
+   "id": "d46cb76102ab1dff",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4112010062",
+   "title": "2026-2027-1学期期末考试取消考试资格学生名单的公示（三）",
+   "url": "https://www.tmu.edu.cn/jwc/2026/1223/c2866a91758/page.htm",
+   "date": "2026-12-23",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T11:23:00.005Z",
+   "unit": "教务"
+  },
+  {
+   "id": "2ce16bc1d9a259f8",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4112010062",
+   "title": "天津医科大学关于公布2027年本科生转专业实施方案、咨询电话及宣讲安排的通知",
+   "url": "https://www.tmu.edu.cn/jwc/2026/1223/c2866a91756/page.htm",
+   "date": "2026-12-23",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:23:00.005Z",
+   "unit": "教务"
+  },
+  {
+   "id": "3a041e3742865591",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4112010062",
+   "title": "2026年下半年全国大学英语四、六级考试须知",
+   "url": "https://www.tmu.edu.cn/jwc/2026/1202/c2866a91317/page.htm",
+   "date": "2026-12-02",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T11:23:00.005Z",
+   "unit": "教务"
+  },
+  {
+   "id": "16bee94dd88bf9b1",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4112010062",
+   "title": "2026年下半年全国大学英语四、六级口语考试须知",
+   "url": "https://www.tmu.edu.cn/jwc/2026/1116/c2866a91008/page.htm",
+   "date": "2026-11-16",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T11:23:00.005Z",
+   "unit": "教务"
+  },
+  {
+   "id": "b01619b8e7efbed4",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4112010062",
+   "title": "2026-2027学年第一学期第二轮微专业报名通知",
+   "url": "https://www.tmu.edu.cn/jwc/2026/1109/c2866a90885/page.htm",
+   "date": "2026-11-09",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:23:00.005Z",
+   "unit": "教务"
+  }
+ ]
 }

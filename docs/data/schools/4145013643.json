@@ -3,15 +3,23 @@
  "name": "广西中医药大学赛恩斯新医药学院",
  "province": "广西壮族自治区",
  "city": "南宁市",
- "generatedAt": "2026-12-26T06:33:38.216Z",
- "total": 0,
- "bySource": [],
+ "generatedAt": "2026-12-29T04:56:30.238Z",
+ "total": 2,
+ "bySource": [
+  {
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "count": 2
+  }
+ ],
  "units": [
   {
    "id": "教务",
    "name": "教务",
-   "sources": [],
-   "count": 0
+   "sources": [
+    "教务·通知公告"
+   ],
+   "count": 2
   }
  ],
  "sourceCatalog": [
@@ -22,6 +30,46 @@
    "unit": "教务"
   }
  ],
- "sourceChecks": {},
- "items": []
+ "sourceChecks": {
+  "jwc-tzgg": {
+   "name": "教务·通知公告",
+   "checkedAt": "2026-12-28T11:24:25.471Z",
+   "lastSuccessAt": "2026-12-28T11:24:25.471Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 12
+  }
+ },
+ "items": [
+  {
+   "id": "87f4b0399055ec31",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4145013643",
+   "title": "关于办理2026-2027学年上学期返校重修课程手续的通知",
+   "url": "http://www.gxtcmusc.edu.cn/info/1077/88911.htm",
+   "date": "2026-12-01",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T11:24:25.473Z",
+   "unit": "教务"
+  },
+  {
+   "id": "d1936f4e497202f6",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4145013643",
+   "title": "关于提交2026年第二次学士学位补发申请的通知",
+   "url": "http://www.gxtcmusc.edu.cn/info/1077/87781.htm",
+   "date": "2026-11-11",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T11:24:25.473Z",
+   "unit": "教务"
+  }
+ ]
 }

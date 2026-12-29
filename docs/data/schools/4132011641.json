@@ -3,10 +3,24 @@
  "name": "江苏海洋大学",
  "province": "江苏省",
  "city": "连云港市",
- "generatedAt": "2026-12-26T06:33:38.216Z",
- "total": 0,
- "bySource": [],
+ "generatedAt": "2026-12-29T04:56:30.238Z",
+ "total": 4,
+ "bySource": [
+  {
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "count": 4
+  }
+ ],
  "units": [
+  {
+   "id": "教务",
+   "name": "教务",
+   "sources": [
+    "教务·通知公告"
+   ],
+   "count": 4
+  },
   {
    "id": "机械工程学院",
    "name": "机械工程学院",
@@ -16,12 +30,6 @@
   {
    "id": "计算机工程学院",
    "name": "计算机工程学院",
-   "sources": [],
-   "count": 0
-  },
-  {
-   "id": "教务",
-   "name": "教务",
    "sources": [],
    "count": 0
   },
@@ -73,12 +81,73 @@
  "sourceChecks": {
   "jwc-tzgg": {
    "name": "教务·通知公告",
-   "checkedAt": "2026-12-14T04:01:30.958Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-28T11:23:33.967Z",
+   "lastSuccessAt": "2026-12-28T11:23:33.967Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 24
   }
  },
- "items": []
+ "items": [
+  {
+   "id": "7121c01cf0caeec0",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4132011641",
+   "title": "关于做好本科生2026-2027-2学期体育课和部分专业课程网上选课工作的通知",
+   "url": "http://jwc.jou.edu.cn/info/1054/8308.htm",
+   "date": "2026-12-21",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T11:23:33.970Z",
+   "unit": "教务"
+  },
+  {
+   "id": "53c1b89adc5f0e91",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4132011641",
+   "title": "关于做好2026-2027-1学期课程期末考试工作的通知",
+   "url": "http://jwc.jou.edu.cn/info/1054/7828.htm",
+   "date": "2026-11-23",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T11:23:33.970Z",
+   "unit": "教务"
+  },
+  {
+   "id": "188b2f2e2c948ed4",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4132011641",
+   "title": "关于开展2027届本科毕业设计（论文）工作的通知",
+   "url": "http://jwc.jou.edu.cn/info/1054/7788.htm",
+   "date": "2026-11-16",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:23:33.970Z",
+   "unit": "教务"
+  },
+  {
+   "id": "feabd1a04049d860",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4132011641",
+   "title": "我校学籍管理案例获评2026年江苏省高校教务管理典型案例",
+   "url": "http://jwc.jou.edu.cn/info/1055/7728.htm",
+   "date": "2026-11-12",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T11:23:33.970Z",
+   "unit": "教务"
+  }
+ ]
 }

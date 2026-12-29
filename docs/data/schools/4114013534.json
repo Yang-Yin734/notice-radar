@@ -3,19 +3,27 @@
  "name": "山西工学院",
  "province": "山西省",
  "city": "朔州市",
- "generatedAt": "2026-12-26T06:33:38.216Z",
- "total": 0,
- "bySource": [],
- "units": [
+ "generatedAt": "2026-12-29T04:56:30.238Z",
+ "total": 7,
+ "bySource": [
   {
-   "id": "电力工程学院",
-   "name": "电力工程学院",
-   "sources": [],
-   "count": 0
-  },
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "count": 7
+  }
+ ],
+ "units": [
   {
    "id": "教务",
    "name": "教务",
+   "sources": [
+    "教务·通知公告"
+   ],
+   "count": 7
+  },
+  {
+   "id": "电力工程学院",
+   "name": "电力工程学院",
    "sources": [],
    "count": 0
   },
@@ -94,6 +102,121 @@
    "unit": "电力工程学院"
   }
  ],
- "sourceChecks": {},
- "items": []
+ "sourceChecks": {
+  "jwc-tzgg": {
+   "name": "教务·通知公告",
+   "checkedAt": "2026-12-28T11:23:12.240Z",
+   "lastSuccessAt": "2026-12-28T11:23:12.240Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 15
+  }
+ },
+ "items": [
+  {
+   "id": "2f2c5eaf7b395404",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4114013534",
+   "title": "关于公布2026年山西工学院微专业建设项目立项名单及填报任务书的通知",
+   "url": "https://jwb.sxct.edu.cn/info/1035/5671.htm",
+   "date": "2026-12-07",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:23:12.244Z",
+   "unit": "教务"
+  },
+  {
+   "id": "951452eeda739e63",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4114013534",
+   "title": "关于做好2026-2027-1学期期末成绩录入工作的通知",
+   "url": "https://jwb.sxct.edu.cn/info/1035/5641.htm",
+   "date": "2026-11-27",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:23:12.244Z",
+   "unit": "教务"
+  },
+  {
+   "id": "5c7e5d14f0b81ec1",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4114013534",
+   "title": "关于组织2026-2027-1学期补（缓）考成绩复查与成绩勘误工作的通知",
+   "url": "https://jwb.sxct.edu.cn/info/1035/5491.htm",
+   "date": "2026-09-21",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:23:12.244Z",
+   "unit": "教务"
+  },
+  {
+   "id": "54c2f0da72d0fcee",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4114013534",
+   "title": "关于2026年下半年全国大学英语四、六级考试笔试报名的通知",
+   "url": "https://jwb.sxct.edu.cn/info/1035/5451.htm",
+   "date": "2026-09-17",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T11:23:12.244Z",
+   "unit": "教务"
+  },
+  {
+   "id": "cd9f0e4015ab10ba",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4114013534",
+   "title": "关于开展2026届本科毕业设计（论文）检查整改“回头看”工作的通知",
+   "url": "https://jwb.sxct.edu.cn/info/1035/5431.htm",
+   "date": "2026-09-08",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:23:12.244Z",
+   "unit": "教务"
+  },
+  {
+   "id": "e75639365dc672a8",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4114013534",
+   "title": "关于组织开展2026-2027-1学期重修及补修课程的通知",
+   "url": "https://jwb.sxct.edu.cn/info/1035/5341.htm",
+   "date": "2026-09-04",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T11:23:12.244Z",
+   "unit": "教务"
+  },
+  {
+   "id": "d26de14e760baba4",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4114013534",
+   "title": "山西工学院2026年度转专业拟接收学生名单公示",
+   "url": "https://jwb.sxct.edu.cn/info/1035/5271.htm",
+   "date": "2026-08-31",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:23:12.244Z",
+   "unit": "教务"
+  }
+ ]
 }

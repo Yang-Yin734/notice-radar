@@ -5,6 +5,7 @@ school: "4121010169"
 name: 鞍山师范学院
 sources:
   - id: jwc-tzgg
+    enabled: false  # 2026-12-29 治理：多源学校连续失败 >=5 次且归档 0 条
     name: 教务·通知公告
     url: https://jwc.asnc.edu.cn/tzgg/
     adapter: html-list

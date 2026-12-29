@@ -3,15 +3,23 @@
  "name": "湖州学院",
  "province": "浙江省",
  "city": "湖州市",
- "generatedAt": "2026-12-26T06:33:38.216Z",
- "total": 0,
- "bySource": [],
+ "generatedAt": "2026-12-29T04:56:30.238Z",
+ "total": 4,
+ "bySource": [
+  {
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "count": 4
+  }
+ ],
  "units": [
   {
    "id": "教务",
    "name": "教务",
-   "sources": [],
-   "count": 0
+   "sources": [
+    "教务·通知公告"
+   ],
+   "count": 4
   }
  ],
  "sourceCatalog": [
@@ -22,6 +30,76 @@
    "unit": "教务"
   }
  ],
- "sourceChecks": {},
- "items": []
+ "sourceChecks": {
+  "jwc-tzgg": {
+   "name": "教务·通知公告",
+   "checkedAt": "2026-12-28T11:23:42.219Z",
+   "lastSuccessAt": "2026-12-28T11:23:42.219Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 14
+  }
+ },
+ "items": [
+  {
+   "id": "7e650eedcbb75f20",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4133013287",
+   "title": "期末考试特别提醒",
+   "url": "https://jwc.zjhzu.edu.cn/2026/1224/c669a47612/page.htm",
+   "date": "2026-12-24",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T11:23:42.226Z",
+   "unit": "教务"
+  },
+  {
+   "id": "797af50219a9c183",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4133013287",
+   "title": "关于做好湖州学院2027届本科毕业实习工作的通知",
+   "url": "https://jwc.zjhzu.edu.cn/2026/1125/c669a46967/page.htm",
+   "date": "2026-11-25",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:23:42.226Z",
+   "unit": "教务"
+  },
+  {
+   "id": "aed6023cc490ee08",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4133013287",
+   "title": "2027年全国高等英语专业四、八级考试（TEM）报名通知",
+   "url": "https://jwc.zjhzu.edu.cn/2026/1123/c669a46898/page.htm",
+   "date": "2026-11-23",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T11:23:42.226Z",
+   "unit": "教务"
+  },
+  {
+   "id": "0ecf46b99c9ea01c",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4133013287",
+   "title": "关于公布2026-2027学年青年教师助讲培养对象及其指导教师名单的通知",
+   "url": "https://jwc.zjhzu.edu.cn/2026/1118/c669a46759/page.htm",
+   "date": "2026-11-18",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:23:42.226Z",
+   "unit": "教务"
+  }
+ ]
 }

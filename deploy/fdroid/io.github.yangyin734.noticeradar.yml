@@ -14,9 +14,9 @@ RepoType: git
 Repo: https://github.com/Yang-Yin734/notice-radar.git
 
 Builds:
-  - versionName: 0.20.1
-    versionCode: 20001
-    commit: v0.20.1
+  - versionName: 0.21.0
+    versionCode: 21000
+    commit: v0.21.0
     subdir: android/app
     gradle:
       - fdroid
@@ -24,5 +24,5 @@ Builds:
 
 AutoUpdateMode: Version
 UpdateCheckMode: Tags
-CurrentVersion: 0.20.1
-CurrentVersionCode: 20001
+CurrentVersion: 0.21.0
+CurrentVersionCode: 21000

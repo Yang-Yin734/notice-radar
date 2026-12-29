@@ -1,5 +1,6 @@
 import type { History } from './core/history.ts';
 import { countBySource } from './core/history.ts';
+import { QR_CLIENT_JS } from './core/qr.ts';
 
 /**
  * 把历史归档渲染成一个**移动优先的 Web 应用**（PWA）。
@@ -203,7 +204,16 @@ export function renderDashboard(history: History, options: DashboardOptions = {}
   .action-card { margin-top:4px; font-size:12px; color:var(--muted); }
   .action-card summary { cursor:pointer; user-select:none; color:var(--ink2); padding:2px 0; }
   .action-card p { margin:4px 0 6px; line-height:1.5; }
-  .action-card .action-ops { display:flex; gap:10px; flex-wrap:wrap; }
+  .action-card .action-ops { display:flex; gap:10px; flex-wrap:wrap; align-items:center; }
+  .att-chip { display:inline-block; padding:2px 8px; border-radius:999px; border:1px solid var(--line); color:var(--ink2); text-decoration:none; font-size:11px; max-width:190px; overflow:hidden; text-overflow:ellipsis; white-space:nowrap; }
+  .att-chip:hover { border-color:var(--accent); color:var(--accent); }
+  .share-modal { position:fixed; inset:0; background:rgba(0,0,0,.45); display:flex; align-items:center; justify-content:center; z-index:99; padding:16px; }
+  .share-modal[hidden] { display:none; }
+  .share-dialog { background:var(--card, var(--bg)); color:var(--ink); border-radius:14px; padding:18px; width:100%; max-width:300px; text-align:center; box-shadow:0 12px 32px rgba(0,0,0,.22); border:1px solid var(--line); }
+  .share-dialog h4 { margin:0 0 10px; font-size:15px; }
+  .share-qr { display:flex; justify-content:center; margin:8px 0 10px; }
+  .share-qr svg { border-radius:6px; border:1px solid var(--line); }
+  .share-url { font-size:11px; color:var(--muted); word-break:break-all; margin:0 0 12px; }
   .item > details { grid-column:1/-1; }
   .star { grid-column:2; grid-row:1 / span 2; min-height:44px; align-self:center; border:none; background:transparent;
     color:var(--muted); cursor:pointer; display:grid; place-items:center; }
@@ -427,6 +437,8 @@ export function renderDashboard(history: History, options: DashboardOptions = {}
       <div class="row" style="margin-top:10px">
         <button class="btn ghost" id="copy-rss" type="button">复制 RSS</button>
         <button class="btn ghost" id="copy-cal" type="button">订阅日历</button>
+        <a class="btn ghost" id="webcal-link" href="webcal://yang-yin734.github.io/notice-radar-site/calendar.ics" style="text-decoration:none">苹果日历订阅</a>
+        <button class="btn ghost" id="share-school" type="button">分享本院链接</button>
         <button class="btn ghost" id="export-profile" type="button">导出配置</button>
         <button class="btn ghost" id="import-profile" type="button">导入配置</button>
         <input id="import-file" type="file" accept=".json,application/json" hidden>
@@ -449,6 +461,18 @@ export function renderDashboard(history: History, options: DashboardOptions = {}
   <button data-view="stats"><svg class="tab-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20h16"/><path d="M7.6 19.4V11.2"/><path d="M12 19.4V5"/><path d="M16.4 19.4v-5.6"/></svg>统计</button>
   <button data-view="settings"><svg class="tab-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8h3.4"/><path d="M11.6 8H20"/><circle cx="9.5" cy="8" r="1.7"/><path d="M4 16h8.4"/><path d="M16.6 16H20"/><circle cx="14.5" cy="16" r="1.7"/></svg>设置</button>
 </nav>
+
+<div class="share-modal" id="share-modal" hidden>
+  <div class="share-dialog" role="dialog" aria-modal="true" aria-label="分享本院直达链接">
+    <h4 id="share-title">分享直达链接</h4>
+    <div class="share-qr" id="share-qr"></div>
+    <p class="share-url" id="share-url"></p>
+    <div class="row" style="justify-content:center">
+      <button class="btn" id="share-copy" type="button">复制链接</button>
+      <button class="btn ghost" id="share-close" type="button">关闭</button>
+    </div>
+  </div>
+</div>
 
 <div class="toast" id="toast"></div>
 
@@ -598,6 +622,19 @@ export function renderDashboard(history: History, options: DashboardOptions = {}
     var el = document.getElementById('toast');
     el.textContent = msg; el.classList.add('show');
     setTimeout(function () { el.classList.remove('show'); }, 2200);
+  }
+  ${QR_CLIENT_JS}
+  function syncWebcalLink() {
+    var el = document.getElementById('webcal-link');
+    if (!el) return;
+    el.setAttribute('href', 'webcal://yang-yin734.github.io/notice-radar-site/' + (state.school ? 'calendars/' + encodeURIComponent(state.school) + '.ics' : 'calendar.ics'));
+  }
+  function buildShareUrl() {
+    var base = 'https://yang-yin734.github.io/notice-radar-site/';
+    if (!state.school) return base;
+    var qs = 'school=' + encodeURIComponent(state.school);
+    if (state.units && state.units.length === 1) qs += '&unit=' + encodeURIComponent(state.units[0]);
+    return base + '?' + qs;
   }
 
   /** 条目属于哪个学院/栏目：数据里带 unit 就用它，否则按源名「教务处·重要公告」取前缀 */
@@ -1035,6 +1072,7 @@ export function renderDashboard(history: History, options: DashboardOptions = {}
     document.getElementById('school-state').textContent = name;
     document.getElementById('feed-school-name').textContent = name;
     document.getElementById('feed-school').setAttribute('aria-label', name + '，选择学校');
+    syncWebcalLink();
   }
   function chipStyle(on) {
     return 'margin:4px 6px 0 0;padding:6px 10px;border-radius:999px;font-size:12px;cursor:pointer;' +
@@ -1071,7 +1109,8 @@ export function renderDashboard(history: History, options: DashboardOptions = {}
    */
   function schoolRank(s) {
     var level = s.level === '本科' ? 0 : s.level === '专科' ? 1 : 2;
-    return (s.status === 'active' ? 0 : 1) * 1000 + (s.featured ? 0 : 1) * 100 + level * 10;
+    var tier = s.status === 'active' ? ((s.total || 0) > 0 ? 0 : 1) : 2;
+    return tier * 1000 + (s.featured ? 0 : 1) * 100 + level * 10;
   }
   function schoolSort(a, b) {
     var d = schoolRank(a) - schoolRank(b);
@@ -1096,12 +1135,12 @@ export function renderDashboard(history: History, options: DashboardOptions = {}
     var hit = pool.slice().sort(schoolSort);
     if (countEl) {
       countEl.hidden = hit.length <= 40;
-      // 口径说清：没输关键词时列的是「已接入 + 重点」，不是全国总数；
-      // 已接入数单独报，免得看起来像新学校没同步进来。
-      var activeCount = all.filter(function (s) { return s.status === 'active'; }).length;
+      var activeAll = all.filter(function (s) { return s.status === 'active'; });
+      var activeCount = activeAll.length;
+      var withDataCount = activeAll.filter(function (s) { return (s.total || 0) > 0; }).length;
       countEl.textContent = countEl.hidden ? '' : qq
-        ? '显示前 40 所，共命中 ' + hit.length + ' 所（已接入 ' + activeCount + ' 所）'
-        : '显示前 40 所，已接入 ' + activeCount + ' 所';
+        ? '显示前 40 所，共命中 ' + hit.length + ' 所（已接入 ' + activeCount + ' 所，有数据 ' + withDataCount + ' 所）'
+        : '显示前 40 所，已接入 ' + activeCount + ' 所（有数据 ' + withDataCount + ' 所）';
     }
     hit = hit.slice(0, 40);
 
@@ -1111,11 +1150,13 @@ export function renderDashboard(history: History, options: DashboardOptions = {}
     }
     list.innerHTML = hit.map(function (s) {
       var active = s.status === 'active';
+      var total = s.total || 0;
       var where = [s.province, s.city === s.province ? '' : s.city].filter(Boolean).join(' · ');
       var selected = s.id === (state.pendingSchool || state.school);
+      var badge = active ? (total > 0 ? total + ' 条' : '采集中') : (s.status === 'trial' ? '试运行' : '待接入');
       return '<button class="school-option" data-school="' + esc(s.id) + '" aria-pressed="' + selected + '">' +
         '<span><b>' + esc(s.name) + '</b>' + (where ? '<span class="school-location">' + esc(where) + '</span>' : '') +
-        '</span>' + (active ? '' : '<span class="school-location">' + (s.status === 'trial' ? '试运行' : '待接入') + '</span>') + '</button>';
+        '</span><span class="school-location">' + esc(badge) + '</span></button>';
     }).join('');
     Array.prototype.forEach.call(list.querySelectorAll('[data-school]'), function (b) {
       b.addEventListener('click', function () { chooseSchool(b.getAttribute('data-school')); });
@@ -1197,7 +1238,9 @@ export function renderDashboard(history: History, options: DashboardOptions = {}
       return words.some(function (w) { return text.indexOf(w) >= 0; });
     };
     var actWords = ['报名','选课','退课','补选','重修','申请','缴费','注册','补考','缓考','转专业','推免','保研','奖学金','助学金','评优','答辩','实习','体测','四六级','CET','征集','提交'];
-    if (!it.deadline && !hasAny(actWords)) return '';
+    var hasAtt = Array.isArray(it.attachments) && it.attachments.length > 0;
+    var hasAct = typeof it.actionUrl === 'string' && it.actionUrl.indexOf('http') === 0;
+    if (!it.deadline && !hasAtt && !hasAct && !hasAny(actWords)) return '';
     var actionType = hasAny(['四六级','CET','补考','缓考','考试','答辩','体测']) ? '考试与考核'
       : hasAny(['选课','退课','补选','重修','微专业','辅修','转专业','注册']) ? '选课与学籍'
       : hasAny(['奖学金','助学金','资助','评优','推免','保研']) ? '资助与评奖'
@@ -1209,9 +1252,15 @@ export function renderDashboard(history: History, options: DashboardOptions = {}
     var hint = it.deadline
       ? '截止日期 ' + esc(it.deadline) + '，请核对原文确认材料与办理入口。'
       : '请打开原文确认具体办理时间、材料清单与系统入口。';
-    return '<details class="action-card"><summary>办事摘要 · ' + actionType + ' · ' + audience + '</summary>' +
+    var attHtml = hasAtt ? it.attachments.slice(0, 3).map(function (a) {
+      if (!a || !a.url || String(a.url).indexOf('http') !== 0) return '';
+      return '<a class="att-chip" href="' + esc(a.url) + '" target="_blank" rel="noreferrer">' + esc(a.name || '附件') + '</a>';
+    }).join('') : '';
+    var actHtml = hasAct ? '<a class="att-chip" href="' + esc(it.actionUrl) + '" target="_blank" rel="noreferrer">办理入口</a>' : '';
+    return '<details class="action-card"><summary>办事摘要 · ' + actionType + ' · ' + audience + (hasAtt ? ' · ' + it.attachments.length + ' 附件' : '') + '</summary>' +
       '<p>' + hint + '</p>' +
       '<div class="action-ops">' +
+        actHtml + attHtml +
         (it.deadline ? '<button type="button" class="share-btn" data-ics="' + esc(it.id) + '">导出日历 (.ics)</button>' : '') +
         '<button type="button" class="share-btn" data-share="' + esc(it.id) + '">复制班群播报</button>' +
       '</div></details>';
@@ -1587,6 +1636,33 @@ export function renderDashboard(history: History, options: DashboardOptions = {}
       }
     });
   }
+  var shareSchoolBtn = document.getElementById('share-school');
+  var shareModal = document.getElementById('share-modal');
+  if (shareSchoolBtn && shareModal) {
+    var shareUrlCur = '';
+    var shareClose = document.getElementById('share-close');
+    var shareCopy = document.getElementById('share-copy');
+    var shareQr = document.getElementById('share-qr');
+    var shareUrlEl = document.getElementById('share-url');
+    var shareTitleEl = document.getElementById('share-title');
+    shareSchoolBtn.addEventListener('click', function () {
+      shareUrlCur = buildShareUrl();
+      var s = schoolById(state.school);
+      if (shareTitleEl) shareTitleEl.textContent = s ? '分享 · ' + s.name : '分享校园通知雷达';
+      if (shareUrlEl) shareUrlEl.textContent = shareUrlCur;
+      if (shareQr) shareQr.innerHTML = renderQrSvg(shareUrlCur, 196);
+      shareModal.hidden = false;
+    });
+    if (shareClose) shareClose.addEventListener('click', function () { shareModal.hidden = true; });
+    shareModal.addEventListener('click', function (e) { if (e.target === shareModal) shareModal.hidden = true; });
+    if (shareCopy) shareCopy.addEventListener('click', function () {
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(shareUrlCur).then(function () { toast('已复制直达链接'); }).catch(function () { prompt('复制直达链接：', shareUrlCur); });
+      } else {
+        prompt('复制直达链接：', shareUrlCur);
+      }
+    });
+  }
   var exportBtn = document.getElementById('export-profile');
   if (exportBtn) {
     exportBtn.addEventListener('click', function () {
@@ -1669,14 +1745,33 @@ export function renderDashboard(history: History, options: DashboardOptions = {}
     toast('已清除收藏');
   });
 
-  // 启动：先用本机缓存（若比内置的新），再静默尝试网络；两者都失败也不影响打开
+  // 启动：支持 ?school=<id>&unit=<name> 直达链接；否则用本机缓存（若比内置的新）
   (function boot() {
+    var qsSchool = '', qsUnit = '';
+    try {
+      var params = new URLSearchParams(location.search || '');
+      qsSchool = (params.get('school') || '').trim();
+      qsUnit = (params.get('unit') || '').trim();
+    } catch (e) {}
+    if (qsSchool) {
+      ensureIndex().then(function () {
+        var hit = schoolById(qsSchool);
+        if (!hit || hit.status !== 'active') return;
+        state.school = hit.id;
+        lsWrite(KEY_SCHOOL, [hit.id]);
+        if (qsUnit) saveUnitsFor(hit.id, [qsUnit]);
+        return applySchool(hit.id, true);
+      });
+      renderDataInfo();
+      return;
+    }
     var cached = loadCached();
     if (!state.school && cached && isNewer(cached.data.generatedAt, BOOT.generatedAt)) {
       applyData(cached.data, cached.source || '本机缓存');
     } else {
       renderDataInfo();
     }
+    syncWebcalLink();
   })();
   checkVersion(false);
 

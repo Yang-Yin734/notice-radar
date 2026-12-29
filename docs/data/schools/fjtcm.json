@@ -3,19 +3,27 @@
  "name": "福建中医药大学",
  "province": "福建省",
  "city": "福州市",
- "generatedAt": "2026-12-26T06:33:38.216Z",
- "total": 0,
- "bySource": [],
- "units": [
+ "generatedAt": "2026-12-29T04:56:30.238Z",
+ "total": 9,
+ "bySource": [
   {
-   "id": "护理学院",
-   "name": "护理学院",
-   "sources": [],
-   "count": 0
-  },
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务处·教学通知",
+   "count": 9
+  }
+ ],
+ "units": [
   {
    "id": "教务处",
    "name": "教务处",
+   "sources": [
+    "教务处·教学通知"
+   ],
+   "count": 9
+  },
+  {
+   "id": "护理学院",
+   "name": "护理学院",
    "sources": [],
    "count": 0
   },
@@ -73,12 +81,148 @@
  "sourceChecks": {
   "jwc-tzgg": {
    "name": "教务处·教学通知",
-   "checkedAt": "2026-12-14T04:14:50.923Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-28T11:23:49.237Z",
+   "lastSuccessAt": "2026-12-28T11:23:49.237Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 14
   }
  },
- "items": []
+ "items": [
+  {
+   "id": "069f5de766a20f5a",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务处·教学通知",
+   "school": "fjtcm",
+   "title": "关于开展2026-2027学年第一学期网络公选课选课的通知",
+   "url": "https://jwc.fjtcm.edu.cn/2026/1027/c953a117024/page.htm",
+   "date": "2026-10-27",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T11:23:49.239Z",
+   "unit": "教务处"
+  },
+  {
+   "id": "b03e7a3f28987f9e",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务处·教学通知",
+   "school": "fjtcm",
+   "title": "关于2026-2027学年第一学期线下选修课选课有关安排的通知",
+   "url": "https://jwc.fjtcm.edu.cn/2026/0703/c953a114275/page.htm",
+   "date": "2026-07-03",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T11:23:49.239Z",
+   "unit": "教务处"
+  },
+  {
+   "id": "53d2d79ed409ab29",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务处·教学通知",
+   "school": "fjtcm",
+   "title": "关于开展2025-2026学年第二学期网络公选课选课的通知",
+   "url": "https://jwc.fjtcm.edu.cn/2026/0327/c953a111732/page.htm",
+   "date": "2026-03-27",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T11:23:49.239Z",
+   "unit": "教务处"
+  },
+  {
+   "id": "700cfa6cb6f11449",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务处·教学通知",
+   "school": "fjtcm",
+   "title": "关于2025-2026学年第二学期重新学习和补修报名的通知",
+   "url": "https://jwc.fjtcm.edu.cn/2026/0312/c953a111483/page.htm",
+   "date": "2026-03-12",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:23:49.239Z",
+   "unit": "教务处"
+  },
+  {
+   "id": "319bb7d0a13943c2",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务处·教学通知",
+   "school": "fjtcm",
+   "title": "2025-2026-1补缓考安排表",
+   "url": "https://jwc.fjtcm.edu.cn/2026/0302/c953a111326/page.htm",
+   "date": "2026-03-02",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T11:23:49.239Z",
+   "unit": "教务处"
+  },
+  {
+   "id": "9cc7285fde552986",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务处·教学通知",
+   "school": "fjtcm",
+   "title": "关于2025-2026学年第二学期线下选修课选课有关安排的通知",
+   "url": "https://jwc.fjtcm.edu.cn/2026/0107/c953a110810/page.htm",
+   "date": "2026-01-07",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T11:23:49.239Z",
+   "unit": "教务处"
+  },
+  {
+   "id": "44e1929a80ad5d31",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务处·教学通知",
+   "school": "fjtcm",
+   "title": "关于2025-2026学年第一学期缓考申请的通知",
+   "url": "https://jwc.fjtcm.edu.cn/2025/1111/c953a108930/page.htm",
+   "date": "2025-11-11",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T11:23:49.239Z",
+   "unit": "教务处"
+  },
+  {
+   "id": "4036209ae2380c70",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务处·教学通知",
+   "school": "fjtcm",
+   "title": "关于开展2025-2026学年第一学期网络公选课选课的通知",
+   "url": "https://jwc.fjtcm.edu.cn/2025/1010/c953a108283/page.htm",
+   "date": "2025-10-10",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T11:23:49.239Z",
+   "unit": "教务处"
+  },
+  {
+   "id": "c2f36b82661be421",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务处·教学通知",
+   "school": "fjtcm",
+   "title": "关于2025-2026学年第一学期重新学习和补修报名的通知",
+   "url": "https://jwc.fjtcm.edu.cn/2025/0919/c953a107796/page.htm",
+   "date": "2025-09-19",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:23:49.239Z",
+   "unit": "教务处"
+  }
+ ]
 }

@@ -141,11 +141,41 @@ fun NoticeRadarApp(store: Store, updateRequests: Int = 0) {
     var units by remember { mutableStateOf(store.schoolUnits()) }
     var watchKeywords by remember { mutableStateOf(store.watchKeywords) }
     var muteKeywords by remember { mutableStateOf(store.muteKeywords) }
+    var followedSchools by remember { mutableStateOf(store.followedSchools()) }
+    var followFilterId by remember { mutableStateOf<String?>(null) }
+    var followedSnapshot by remember { mutableStateOf<Snapshot?>(null) }
+    var favSnapshots by remember { mutableStateOf(store.favSnapshots()) }
     var schoolIndex by remember { mutableStateOf<List<SchoolInfo>?>(null) }
     var indexLoading by remember { mutableStateOf(false) }
     val schoolName = schoolIndex?.firstOrNull { it.id == schoolId }?.name ?: schoolId
 
     fun refreshWidgets() = DeadlineWidgetProvider.refreshAll(context)
+
+    fun toggleFollowSchool(s: SchoolInfo) {
+        val file = s.file ?: return
+        val cur = followedSchools
+        val next = if (cur.any { it.id == s.id }) {
+            cur.filterNot { it.id == s.id }
+        } else {
+            if (cur.size >= MAX_FOLLOWED_SCHOOLS) {
+                toast = "最多同时关注 $MAX_FOLLOWED_SCHOOLS 所学校"
+                return
+            }
+            cur + FollowedSchool(id = s.id, name = s.name, file = file)
+        }
+        followedSchools = next
+        store.saveFollowedSchools(next)
+        if (followFilterId != null && next.none { it.id == followFilterId }) followFilterId = null
+        toast = if (next.any { it.id == s.id }) "已关注 ${s.name}" else "已取消关注 ${s.name}"
+        if (next.size > 1) {
+            scope.launch {
+                val merged = withContext(Dispatchers.IO) { store.refreshFollowedSchools(next) }
+                if (merged != null) followedSnapshot = merged
+            }
+        } else {
+            followedSnapshot = null
+        }
+    }
 
     // 打开：先用内置/缓存（零网络），再静默尝试镜像，同时并行检查新版本。
     // 选过学校的用户，直接恢复**那所学校**的数据 —— 不能因为重启就悄悄变回默认学校。
@@ -176,6 +206,12 @@ fun NoticeRadarApp(store: Store, updateRequests: Int = 0) {
             }
         }
         withContext(Dispatchers.IO) {
+            val follows = store.followedSchools()
+            if (follows.size > 1) {
+                store.refreshFollowedSchools(follows)?.let { merged ->
+                    withContext(Dispatchers.Main) { followedSnapshot = merged }
+                }
+            }
             val selected = store.schoolId
             if (selected.isNotEmpty()) {
                 // schoolFile 缺失（老数据/异常）时用目录补上，否则读不到该校数据
@@ -359,8 +395,32 @@ fun NoticeRadarApp(store: Store, updateRequests: Int = 0) {
                                     )
                                 }
                             }
+                            if (tab == 0 && followedSchools.size > 1) {
+                                Row(
+                                    modifier = Modifier
+                                        .fillMaxWidth()
+                                        .horizontalScroll(rememberScrollState())
+                                        .padding(horizontal = Space.page, vertical = 4.dp),
+                                    horizontalArrangement = Arrangement.spacedBy(Space.s),
+                                ) {
+                                    FilterChip(text = "全部关注", active = followFilterId == null) {
+                                        followFilterId = null
+                                        sourceFilter = null
+                                    }
+                                    followedSchools.forEach { fs ->
+                                        FilterChip(text = fs.name, active = followFilterId == fs.id) {
+                                            followFilterId = fs.id
+                                            sourceFilter = null
+                                        }
+                                    }
+                                }
+                            }
+                            val activeMulti = tab == 0 && followedSchools.size > 1
+                            val listSnapshot = if (activeMulti) (followedSnapshot ?: snapshot) else snapshot
+                            val listSchoolId = if (activeMulti) (followFilterId ?: "") else if (tab == 1) "" else schoolId
+                            val listUnits = if (activeMulti || tab == 1) emptySet() else units
                             NoticeList(
-                                snapshot = snapshot,
+                                snapshot = listSnapshot,
                                 query = query,
                                 onQueryChange = { query = it },
                                 sourceFilter = sourceFilter,
@@ -368,14 +428,15 @@ fun NoticeRadarApp(store: Store, updateRequests: Int = 0) {
                                 favOnly = tab == 1,
                                 read = read,
                                 fav = fav,
-                                schoolId = schoolId,
+                                offlineFavs = favSnapshots,
+                                schoolId = listSchoolId,
                                 schoolName = schoolName.ifBlank { "全部学校" },
                                 onPickSchool = {
                                     openSchoolPicker = true
                                     tab = 3
                                     loadSchoolIndex()
                                 },
-                                units = units,
+                                units = listUnits,
                                 watchKeywords = watchKeywords,
                                 muteKeywords = muteKeywords,
                                 onOpen = { notice ->
@@ -398,8 +459,15 @@ fun NoticeRadarApp(store: Store, updateRequests: Int = 0) {
                                     toast = "已复制班群播报"
                                 },
                                 onToggleFav = { notice ->
-                                    fav = (if (notice.id in fav) fav - notice.id else fav + notice.id).toMutableSet()
+                                    val adding = notice.id !in fav
+                                    fav = (if (adding) fav + notice.id else fav - notice.id).toMutableSet()
                                     store.saveFav(fav)
+                                    if (adding) {
+                                        store.saveFavSnapshot(notice)
+                                    } else {
+                                        store.removeFavSnapshot(notice.id)
+                                    }
+                                    favSnapshots = store.favSnapshots()
                                 },
                             )
                         }
@@ -425,6 +493,8 @@ fun NoticeRadarApp(store: Store, updateRequests: Int = 0) {
                                 }
                             },
                             onSwitchSchool = { school -> switchSchool(school) },
+                            followedSchools = followedSchools,
+                            onToggleFollow = { school -> toggleFollowSchool(school) },
                             onSaveKeywords = { watch, mute ->
                                 watchKeywords = watch
                                 muteKeywords = mute
@@ -440,6 +510,7 @@ fun NoticeRadarApp(store: Store, updateRequests: Int = 0) {
                                 watchKeywords = profile.watchKeywords
                                 muteKeywords = profile.muteKeywords
                                 fav = profile.fav.toMutableSet()
+                                if (profile.followedSchools.isNotEmpty()) followedSchools = profile.followedSchools
                                 darkOverride = profile.themeOverride
                                 sourceFilter = null
                                 scope.launch {
@@ -467,7 +538,12 @@ fun NoticeRadarApp(store: Store, updateRequests: Int = 0) {
                                 }
                             },
                             onClearRead = { read = mutableSetOf(); store.saveRead(emptySet()) },
-                            onClearFav = { fav = mutableSetOf(); store.saveFav(emptySet()) },
+                            onClearFav = {
+                                fav = mutableSetOf()
+                                store.saveFav(emptySet())
+                                store.clearFavSnapshots()
+                                favSnapshots = emptyList()
+                            },
                             onRefreshData = {
                                 scope.launch {
                                     refreshing = true
@@ -657,6 +733,7 @@ private fun NoticeList(
     favOnly: Boolean,
     read: Set<String>,
     fav: Set<String>,
+    offlineFavs: List<Notice> = emptyList(),
     schoolId: String,
     schoolName: String,
     onPickSchool: () -> Unit,
@@ -668,7 +745,10 @@ private fun NoticeList(
     onBroadcast: (Notice) -> Unit,
     onToggleFav: (Notice) -> Unit,
 ) {
-    val all = snapshot?.items ?: emptyList()
+    val baseAll = snapshot?.items ?: emptyList()
+    val all = remember(baseAll, favOnly, fav, offlineFavs) {
+        if (favOnly) mergeFavoriteNotices(baseAll, fav, offlineFavs) else baseAll
+    }
     // 栏目 tab 只显示已勾选学院的来源（上次只修了网页 chips，安卓 tab 漏了）
     val sources = visibleSources(snapshot?.bySource ?: emptyList(), all, schoolId, units)
     val effectiveSourceFilter = sourceFilter?.takeIf { id -> sources.any { it.sourceId == id } }
@@ -955,6 +1035,69 @@ private fun NoticeRow(
                         maxLines = 1,
                     )
                     if (isNewlyFetched(notice.firstSeenAt)) TagLabel("新抓到")
+                }
+                val context = LocalContext.current
+                val actionCard = remember(notice.id, notice.deadline, notice.attachments, notice.actionUrl) {
+                    extractActionCard(notice)
+                }
+                if (actionCard != null) {
+                    Spacer(Modifier.height(6.dp))
+                    Column(
+                        modifier = Modifier
+                            .fillMaxWidth()
+                            .clip(Shape.tag)
+                            .background(AppColors.sunken)
+                            .padding(horizontal = 8.dp, vertical = 5.dp),
+                        verticalArrangement = Arrangement.spacedBy(3.dp),
+                    ) {
+                        Text(
+                            "办事摘要 · ${actionCard.actionType} · ${actionCard.audience}",
+                            style = Type.micro.copy(fontWeight = FontWeight.Medium),
+                            color = AppColors.ink2,
+                            maxLines = 1,
+                            overflow = TextOverflow.Ellipsis,
+                        )
+                        Text(
+                            actionCard.hint,
+                            style = Type.micro,
+                            color = AppColors.muted,
+                            maxLines = 2,
+                            overflow = TextOverflow.Ellipsis,
+                        )
+                        if (notice.attachments.isNotEmpty() || !notice.actionUrl.isNullOrBlank()) {
+                            Row(
+                                modifier = Modifier.horizontalScroll(rememberScrollState()),
+                                horizontalArrangement = Arrangement.spacedBy(6.dp),
+                            ) {
+                                notice.actionUrl?.let { actUrl ->
+                                    Text(
+                                        "办理入口",
+                                        style = Type.micro.copy(fontWeight = FontWeight.Medium),
+                                        color = AppColors.accent,
+                                        modifier = Modifier
+                                            .clip(Shape.tag)
+                                            .border(Hairline, AppColors.accent, Shape.tag)
+                                            .clickable { openUrl(context, actUrl) }
+                                            .padding(horizontal = 6.dp, vertical = 2.dp),
+                                    )
+                                }
+                                notice.attachments.take(3).forEach { att ->
+                                    Text(
+                                        att.name,
+                                        style = Type.micro,
+                                        color = AppColors.ink2,
+                                        maxLines = 1,
+                                        overflow = TextOverflow.Ellipsis,
+                                        modifier = Modifier
+                                            .clip(Shape.tag)
+                                            .border(Hairline, AppColors.line, Shape.tag)
+                                            .clickable { openUrl(context, att.url) }
+                                            .padding(horizontal = 6.dp, vertical = 2.dp),
+                                    )
+                                }
+                            }
+                        }
+                    }
                 }
                 if (notice.tag != null || isWatched) {
                     Spacer(Modifier.height(7.dp))
@@ -1403,7 +1546,13 @@ private fun unitRows(units: List<SchoolUnit>, maxWidth: Int = 300): List<List<Sc
 
 /** 目录左列展示校名和所在地，右列标出尚不能订阅的状态。 */
 @Composable
-private fun SchoolOptionRow(school: SchoolInfo, isSelected: Boolean, onClick: () -> Unit) {
+private fun SchoolOptionRow(
+    school: SchoolInfo,
+    isSelected: Boolean,
+    isFollowed: Boolean,
+    onToggleFollow: (() -> Unit)?,
+    onClick: () -> Unit,
+) {
     Row(
         modifier = Modifier
             .fillMaxWidth()
@@ -1425,9 +1574,26 @@ private fun SchoolOptionRow(school: SchoolInfo, isSelected: Boolean, onClick: ()
             )
             if (school.where.isNotEmpty()) Text(school.where, style = Type.micro, color = AppColors.muted)
         }
-        if (!school.active) {
+        Spacer(Modifier.width(6.dp))
+        val badge = when {
+            school.active && school.total > 0 -> "${school.total} 条"
+            school.active -> "采集中"
+            school.trial -> "试运行"
+            else -> "待接入"
+        }
+        Text(badge, style = Type.micro, color = AppColors.muted)
+        if (school.active && onToggleFollow != null) {
             Spacer(Modifier.width(8.dp))
-            Text(if (school.trial) "试运行" else "待接入", style = Type.micro, color = AppColors.muted)
+            Text(
+                if (isFollowed) "已关注" else "+ 关注",
+                style = Type.micro.copy(fontWeight = if (isFollowed) FontWeight.Medium else FontWeight.Normal),
+                color = if (isFollowed) AppColors.accent else AppColors.ink2,
+                modifier = Modifier
+                    .clip(Shape.tag)
+                    .border(Hairline, if (isFollowed) AppColors.accent else AppColors.line, Shape.tag)
+                    .clickable { onToggleFollow() }
+                    .padding(horizontal = 6.dp, vertical = 2.dp),
+            )
         }
     }
 }
@@ -1451,6 +1617,8 @@ private fun SchoolPickerCard(
     onNeedIndex: () -> Unit,
     onUnitsChange: (String, Set<String>) -> Unit,
     onSwitchSchool: (SchoolInfo) -> Unit,
+    followedSchools: List<FollowedSchool> = emptyList(),
+    onToggleFollow: (SchoolInfo) -> Unit = {},
 ) {
     var open by remember { mutableStateOf(initiallyOpen) }
     var query by remember { mutableStateOf("") }
@@ -1554,9 +1722,11 @@ private fun SchoolPickerCard(
                     )
                 } else if (ready == null) {
                     val matched = searchSchools(list, query, limit = Int.MAX_VALUE)
+                    val activeCount = list.count { it.active }
+                    val withDataCount = list.count { it.active && it.total > 0 }
                     if (matched.size > 40) Text(
-                        if (query.isBlank()) "显示前 40 所，已接入 ${list.count { it.active }} 所"
-                        else "显示前 40 所，共命中 ${matched.size} 所（已接入 ${list.count { it.active }} 所）",
+                        if (query.isBlank()) "显示前 40 所，已接入 $activeCount 所（有数据 $withDataCount 所）"
+                        else "显示前 40 所，共命中 ${matched.size} 所（已接入 $activeCount 所，有数据 $withDataCount 所）",
                         style = Type.micro,
                         color = AppColors.muted,
                     )
@@ -1572,6 +1742,8 @@ private fun SchoolPickerCard(
                         SchoolOptionRow(
                             school = s,
                             isSelected = s.id == schoolId,
+                            isFollowed = followedSchools.any { it.id == s.id },
+                            onToggleFollow = if (s.active && s.file != null) ({ onToggleFollow(s) }) else null,
                             onClick = {
                                 if (s.active) {
                                     pending = s
@@ -1655,6 +1827,8 @@ private fun SettingsScreen(
     onNeedIndex: () -> Unit,
     onUnitsChange: (String, Set<String>) -> Unit,
     onSwitchSchool: (SchoolInfo) -> Unit,
+    followedSchools: List<FollowedSchool> = emptyList(),
+    onToggleFollow: (SchoolInfo) -> Unit = {},
     onSaveKeywords: (List<String>, List<String>) -> Unit,
     onApplyProfile: (UserProfile) -> Unit,
     latestRemoteVersion: String?,
@@ -1714,6 +1888,8 @@ private fun SettingsScreen(
                 onNeedIndex = onNeedIndex,
                 onUnitsChange = onUnitsChange,
                 onSwitchSchool = onSwitchSchool,
+                followedSchools = followedSchools,
+                onToggleFollow = onToggleFollow,
             )
         }
 

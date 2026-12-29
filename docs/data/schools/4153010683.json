@@ -3,15 +3,23 @@
  "name": "昭通学院",
  "province": "云南省",
  "city": "昭通市",
- "generatedAt": "2026-12-26T06:33:38.216Z",
- "total": 0,
- "bySource": [],
+ "generatedAt": "2026-12-29T04:56:30.238Z",
+ "total": 2,
+ "bySource": [
+  {
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "count": 2
+  }
+ ],
  "units": [
   {
    "id": "教务",
    "name": "教务",
-   "sources": [],
-   "count": 0
+   "sources": [
+    "教务·通知公告"
+   ],
+   "count": 2
   }
  ],
  "sourceCatalog": [
@@ -25,12 +33,43 @@
  "sourceChecks": {
   "jwc-tzgg": {
    "name": "教务·通知公告",
-   "checkedAt": "2026-12-14T04:11:21.645Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-28T11:24:37.988Z",
+   "lastSuccessAt": "2026-12-28T11:24:37.988Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 19
   }
  },
- "items": []
+ "items": [
+  {
+   "id": "05cab61d80d5c419",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4153010683",
+   "title": "关于昭通学院2026年教师教学创新大赛暨青年教师课堂教学竞赛成绩排名的公示",
+   "url": "https://jwc.ztu.edu.cn/info/1194/5126.htm",
+   "date": "2026-12-05",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:24:37.990Z",
+   "unit": "教务"
+  },
+  {
+   "id": "750bd5d7158f5059",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4153010683",
+   "title": "关于参加2026年下半年全国大学英语四六级考试网上培训的通知",
+   "url": "https://jwc.ztu.edu.cn/info/1194/5121.htm",
+   "date": "2026-12-02",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T11:24:37.990Z",
+   "unit": "教务"
+  }
+ ]
 }

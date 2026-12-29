@@ -3,15 +3,23 @@
  "name": "广西职业师范学院",
  "province": "广西壮族自治区",
  "city": "南宁市",
- "generatedAt": "2026-12-26T06:33:38.216Z",
- "total": 0,
- "bySource": [],
+ "generatedAt": "2026-12-29T04:56:30.238Z",
+ "total": 2,
+ "bySource": [
+  {
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "count": 2
+  }
+ ],
  "units": [
   {
    "id": "教务",
    "name": "教务",
-   "sources": [],
-   "count": 0
+   "sources": [
+    "教务·通知公告"
+   ],
+   "count": 2
   }
  ],
  "sourceCatalog": [
@@ -22,6 +30,46 @@
    "unit": "教务"
   }
  ],
- "sourceChecks": {},
- "items": []
+ "sourceChecks": {
+  "jwc-tzgg": {
+   "name": "教务·通知公告",
+   "checkedAt": "2026-12-28T11:24:26.535Z",
+   "lastSuccessAt": "2026-12-28T11:24:26.535Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 5
+  }
+ },
+ "items": [
+  {
+   "id": "58706274a8de07d7",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4145014684",
+   "title": "关于举办学籍学历管理业务规范暨风险防控培训会的通知",
+   "url": "https://jwc.gxvnu.edu.cn/info/1089/1858.htm",
+   "date": "2026-09-28",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T11:24:26.538Z",
+   "unit": "教务"
+  },
+  {
+   "id": "0c118588735e803b",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4145014684",
+   "title": "关于公布2026年师德师风演讲比赛获奖名单的通知",
+   "url": "https://jwc.gxvnu.edu.cn/info/1089/1859.htm",
+   "date": "2026-09-21",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:24:26.538Z",
+   "unit": "教务"
+  }
+ ]
 }

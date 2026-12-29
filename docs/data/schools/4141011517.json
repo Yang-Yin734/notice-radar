@@ -3,15 +3,23 @@
  "name": "河南工程学院",
  "province": "河南省",
  "city": "郑州市",
- "generatedAt": "2026-12-26T06:33:38.216Z",
- "total": 0,
- "bySource": [],
+ "generatedAt": "2026-12-29T04:56:30.238Z",
+ "total": 5,
+ "bySource": [
+  {
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "count": 5
+  }
+ ],
  "units": [
   {
    "id": "教务",
    "name": "教务",
-   "sources": [],
-   "count": 0
+   "sources": [
+    "教务·通知公告"
+   ],
+   "count": 5
   }
  ],
  "sourceCatalog": [
@@ -25,12 +33,88 @@
  "sourceChecks": {
   "jwc-tzgg": {
    "name": "教务·通知公告",
-   "checkedAt": "2026-12-26T06:27:00.823Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-28T11:24:03.401Z",
+   "lastSuccessAt": "2026-12-28T11:24:03.401Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 10
   }
  },
- "items": []
+ "items": [
+  {
+   "id": "6fb659bf2eb2ba19",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4141011517",
+   "title": "关于河南工程学院2026年12月批次本科毕业生申请学士学位的通知",
+   "url": "http://jwc.haue.edu.cn/info/1005/4925.htm",
+   "date": "2026-12-25",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T11:24:03.404Z",
+   "unit": "教务"
+  },
+  {
+   "id": "21927e9b884fabd9",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4141011517",
+   "title": "关于开展2026-2027学年学生转专业工作的通知",
+   "url": "http://jwc.haue.edu.cn/info/1005/4919.htm",
+   "date": "2026-12-21",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:24:03.404Z",
+   "unit": "教务"
+  },
+  {
+   "id": "815e4a4601797b0f",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4141011517",
+   "title": "2026-12-182027年全国硕士研究生招生考试考前温馨提示",
+   "url": "http://jwc.haue.edu.cn/info/1005/4918.htm",
+   "date": "2026-12-18",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T11:24:03.404Z",
+   "unit": "教务"
+  },
+  {
+   "id": "f4bbff2d587e1d8b",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4141011517",
+   "title": "2026-12-112026年12月12日全国大学英语四、六级考试补充通知",
+   "url": "http://jwc.haue.edu.cn/info/1005/4916.htm",
+   "date": "2026-12-11",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T11:24:03.404Z",
+   "unit": "教务"
+  },
+  {
+   "id": "b89204ae293acaa1",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4141011517",
+   "title": "2026-12-032026年下半年大学英语四六级考试听力试音工作安排",
+   "url": "http://jwc.haue.edu.cn/info/1005/4914.htm",
+   "date": "2026-12-03",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T11:24:03.404Z",
+   "unit": "教务"
+  }
+ ]
 }

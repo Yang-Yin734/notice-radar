@@ -3,15 +3,23 @@
  "name": "陕西科技大学镐京学院",
  "province": "陕西省",
  "city": "咸阳市",
- "generatedAt": "2026-12-26T06:33:38.216Z",
- "total": 0,
- "bySource": [],
+ "generatedAt": "2026-12-29T04:56:30.238Z",
+ "total": 5,
+ "bySource": [
+  {
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "count": 5
+  }
+ ],
  "units": [
   {
    "id": "教务",
    "name": "教务",
-   "sources": [],
-   "count": 0
+   "sources": [
+    "教务·通知公告"
+   ],
+   "count": 5
   }
  ],
  "sourceCatalog": [
@@ -22,6 +30,91 @@
    "unit": "教务"
   }
  ],
- "sourceChecks": {},
- "items": []
+ "sourceChecks": {
+  "jwc-tzgg": {
+   "name": "教务·通知公告",
+   "checkedAt": "2026-12-28T11:24:45.048Z",
+   "lastSuccessAt": "2026-12-28T11:24:45.048Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 10
+  }
+ },
+ "items": [
+  {
+   "id": "1c9f89e3636167c6",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4161013681",
+   "title": "关于2024年创新实践专业团队验收结果的公示",
+   "url": "https://jwc.sxhju.cn/info/1021/5618.htm",
+   "date": "2026-12-28",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:24:45.051Z",
+   "unit": "教务"
+  },
+  {
+   "id": "ee371918b02570fb",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4161013681",
+   "title": "关于公示2027年度校级教育教学改革研究项目拟立项名单的通知",
+   "url": "https://jwc.sxhju.cn/info/1021/5608.htm",
+   "date": "2026-12-25",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:24:45.051Z",
+   "unit": "教务"
+  },
+  {
+   "id": "79296fac83f62394",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4161013681",
+   "title": "关于2026-2027学年第一学期期中考试工作的通知",
+   "url": "https://jwc.sxhju.cn/info/1021/5508.htm",
+   "date": "2026-10-21",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T11:24:45.051Z",
+   "unit": "教务"
+  },
+  {
+   "id": "d7588ce3f02beef2",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4161013681",
+   "title": "关于启动2026年微专业报名工作的通知",
+   "url": "https://jwc.sxhju.cn/info/1021/5418.htm",
+   "date": "2026-09-01",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:24:45.051Z",
+   "unit": "教务"
+  },
+  {
+   "id": "0fbee23c5f259eb0",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4161013681",
+   "title": "关于做好2025-2026学年第二学期期末考试工作的通知",
+   "url": "https://jwc.sxhju.cn/info/1021/5298.htm",
+   "date": "2026-06-12",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T11:24:45.051Z",
+   "unit": "教务"
+  }
+ ]
 }

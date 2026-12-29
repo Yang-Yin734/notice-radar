@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-15",
+  "updatedAt": "2026-12-29",
   "readme": "适配器市场：登记每个学校预设由谁维护、上次验证是什么时候。加自己的学校见 docs/add-your-school.md；这份文件被 CI 校验（预设文件必须存在、每个 config/schools/*.yaml 都要有登记）。",
   "statusLegend": {
     "verified": "维护者近期亲自跑通过",
@@ -12807,6 +12807,5616 @@
       "status": "verified",
       "lastVerified": "2026-12-14",
       "notes": "2026-12-14 批量接入：通知列表页，广州节点 doctor 实测可抓；collectOnly=true（只采集不通知）"
+    },
+    {
+      "id": "4133011646",
+      "name": "宁波大学",
+      "city": "宁波市",
+      "presets": [
+        "config/schools/4133011646.yaml"
+      ],
+      "sources": 1,
+      "maintainers": [
+        "Yang-Yin734"
+      ],
+      "status": "verified",
+      "lastVerified": "2026-12-28",
+      "notes": "2026-12-28 批量接入（双一流）：教务处通知公告页，实测可抓；collectOnly=true（只采集不通知）"
+    },
+    {
+      "id": "4111011413",
+      "name": "中国矿业大学（北京）",
+      "city": "北京",
+      "presets": [
+        "config/schools/4111011413.yaml"
+      ],
+      "sources": 1,
+      "maintainers": [
+        "Yang-Yin734"
+      ],
+      "status": "verified",
+      "lastVerified": "2026-12-28",
+      "notes": "2026-12-28 批量接入（双一流/教育部直属）：教务处通知公告页，实测可抓；collectOnly=true（只采集不通知）"
+    },
+    {
+      "id": "4111010009",
+      "name": "北方工业大学",
+      "city": "北京",
+      "presets": [
+        "config/schools/4111010009.yaml"
+      ],
+      "sources": 1,
+      "maintainers": [
+        "Yang-Yin734"
+      ],
+      "status": "verified",
+      "lastVerified": "2026-12-28",
+      "notes": "2026-12-28 批量接入：教务处通知公告页，实测可抓；collectOnly=true（只采集不通知）"
+    },
+    {
+      "id": "4131010254",
+      "name": "上海海事大学",
+      "city": "上海",
+      "presets": [
+        "config/schools/4131010254.yaml"
+      ],
+      "sources": 1,
+      "maintainers": [
+        "Yang-Yin734"
+      ],
+      "status": "verified",
+      "lastVerified": "2026-12-28",
+      "notes": "2026-12-28 批量接入：教务处通知公告页（dateFromLink 提取日期），实测可抓；collectOnly=true（只采集不通知）"
+    },
+    {
+      "id": "4134011305",
+      "name": "蚌埠学院",
+      "city": "蚌埠市",
+      "presets": [
+        "config/schools/4134011305.yaml"
+      ],
+      "sources": 1,
+      "maintainers": [
+        "Yang-Yin734"
+      ],
+      "status": "verified",
+      "lastVerified": "2026-12-28",
+      "notes": "2026-12-28 批量扩容（本科）：官网·通知公告，实测通过质检（12 条有效通知）；collectOnly=true"
+    },
+    {
+      "id": "jxufe",
+      "name": "江西财经大学",
+      "city": "南昌市",
+      "presets": [
+        "config/schools/jxufe.yaml"
+      ],
+      "sources": 1,
+      "maintainers": [
+        "Yang-Yin734"
+      ],
+      "status": "verified",
+      "lastVerified": "2026-12-28",
+      "notes": "2026-12-28 批量扩容（双一流/重点）：官网·通知公告，实测通过质检（6 条有效通知）；collectOnly=true"
+    },
+    {
+      "id": "4131014423",
+      "name": "上海科技大学",
+      "city": "上海",
+      "presets": [
+        "config/schools/4131014423.yaml"
+      ],
+      "sources": 1,
+      "maintainers": [
+        "Yang-Yin734"
+      ],
+      "status": "verified",
+      "lastVerified": "2026-12-28",
+      "notes": "2026-12-28 批量扩容（双一流/重点）：官网·通知公告，实测通过质检（14 条有效通知）；collectOnly=true"
+    },
+    {
+      "id": "4134010364",
+      "name": "安徽农业大学",
+      "city": "合肥市",
+      "presets": [
+        "config/schools/4134010364.yaml"
+      ],
+      "sources": 1,
+      "maintainers": [
+        "Yang-Yin734"
+      ],
+      "status": "verified",
+      "lastVerified": "2026-12-28",
+      "notes": "2026-12-28 批量扩容（本科）：官网·通知公告，实测通过质检（7 条有效通知）；collectOnly=true"
+    },
+    {
+      "id": "4134010372",
+      "name": "安庆师范大学",
+      "city": "安庆市",
+      "presets": [
+        "config/schools/4134010372.yaml"
+      ],
+      "sources": 1,
+      "maintainers": [
+        "Yang-Yin734"
+      ],
+      "status": "verified",
+      "lastVerified": "2026-12-28",
+      "notes": "2026-12-28 批量扩容（本科）：官网·通知公告，实测通过质检（13 条有效通知）；collectOnly=true"
+    },
+    {
+      "id": "4134010366",
+      "name": "安徽医科大学",
+      "city": "合肥市",
+      "presets": [
+        "config/schools/4134010366.yaml"
+      ],
+      "sources": 1,
+      "maintainers": [
+        "Yang-Yin734"
+      ],
+      "status": "verified",
+      "lastVerified": "2026-12-28",
+      "notes": "2026-12-28 批量扩容（本科）：教务处·通知公告，实测通过质检（8 条有效通知）；collectOnly=true"
+    },
+    {
+      "id": "4135010397",
+      "name": "武夷学院",
+      "city": "南平市",
+      "presets": [
+        "config/schools/4135010397.yaml"
+      ],
+      "sources": 1,
+      "maintainers": [
+        "Yang-Yin734"
+      ],
+      "status": "verified",
+      "lastVerified": "2026-12-28",
+      "notes": "2026-12-28 批量扩容（本科）：官网·通知公告，实测通过质检（28 条有效通知）；collectOnly=true"
+    },
+    {
+      "id": "4135011313",
+      "name": "福建商学院",
+      "city": "福州市",
+      "presets": [
+        "config/schools/4135011313.yaml"
+      ],
+      "sources": 1,
+      "maintainers": [
+        "Yang-Yin734"
+      ],
+      "status": "verified",
+      "lastVerified": "2026-12-28",
+      "notes": "2026-12-28 批量扩容（本科）：官网·通知公告，实测通过质检（7 条有效通知）；collectOnly=true"
+    },
+    {
+      "id": "4135011317",
+      "name": "黎明职业大学",
+      "city": "泉州市",
+      "presets": [
+        "config/schools/4135011317.yaml"
+      ],
+      "sources": 1,
+      "maintainers": [
+        "Yang-Yin734"
+      ],
+      "status": "verified",
+      "lastVerified": "2026-12-28",
+      "notes": "2026-12-28 批量扩容（本科）：官网·通知公告，实测通过质检（23 条有效通知）；collectOnly=true"
+    },
+    {
+      "id": "4162010735",
+      "name": "甘肃中医药大学",
+      "city": "兰州市",
+      "presets": [
+        "config/schools/4162010735.yaml"
+      ],
+      "sources": 1,
+      "maintainers": [
+        "Yang-Yin734"
+      ],
+      "status": "verified",
+      "lastVerified": "2026-12-28",
+      "notes": "2026-12-28 批量扩容（本科）：教务处·通知公告，实测通过质检（10 条有效通知）；collectOnly=true"
+    },
+    {
+      "id": "4162011562",
+      "name": "兰州文理学院",
+      "city": "兰州市",
+      "presets": [
+        "config/schools/4162011562.yaml"
+      ],
+      "sources": 1,
+      "maintainers": [
+        "Yang-Yin734"
+      ],
+      "status": "verified",
+      "lastVerified": "2026-12-28",
+      "notes": "2026-12-28 批量扩容（本科）：官网·通知公告，实测通过质检（13 条有效通知）；collectOnly=true"
+    },
+    {
+      "id": "4144010577",
+      "name": "惠州学院",
+      "city": "惠州市",
+      "presets": [
+        "config/schools/4144010577.yaml"
+      ],
+      "sources": 1,
+      "maintainers": [
+        "Yang-Yin734"
+      ],
+      "status": "verified",
+      "lastVerified": "2026-12-28",
+      "notes": "2026-12-28 批量扩容（本科）：教务处·通知公告，实测通过质检（17 条有效通知）；collectOnly=true"
+    },
+    {
+      "id": "4144011113",
+      "name": "深圳职业技术大学",
+      "city": "深圳市",
+      "presets": [
+        "config/schools/4144011113.yaml"
+      ],
+      "sources": 1,
+      "maintainers": [
+        "Yang-Yin734"
+      ],
+      "status": "verified",
+      "lastVerified": "2026-12-28",
+      "notes": "2026-12-28 批量扩容（本科）：官网·通知公告，实测通过质检（3 条有效通知）；collectOnly=true"
+    },
+    {
+      "id": "4144011347",
+      "name": "仲恺农业工程学院",
+      "city": "广州市",
+      "presets": [
+        "config/schools/4144011347.yaml"
+      ],
+      "sources": 1,
+      "maintainers": [
+        "Yang-Yin734"
+      ],
+      "status": "verified",
+      "lastVerified": "2026-12-28",
+      "notes": "2026-12-28 批量扩容（本科）：教务处·通知公告，实测通过质检（19 条有效通知）；collectOnly=true"
+    },
+    {
+      "id": "4144016410",
+      "name": "广东以色列理工学院",
+      "city": "汕头市",
+      "presets": [
+        "config/schools/4144016410.yaml"
+      ],
+      "sources": 1,
+      "maintainers": [
+        "Yang-Yin734"
+      ],
+      "status": "verified",
+      "lastVerified": "2026-12-28",
+      "notes": "2026-12-28 批量扩容（本科）：官网·通知公告，实测通过质检（3 条有效通知）；collectOnly=true"
+    },
+    {
+      "id": "4145010604",
+      "name": "广西民族师范学院",
+      "city": "崇左市",
+      "presets": [
+        "config/schools/4145010604.yaml"
+      ],
+      "sources": 1,
+      "maintainers": [
+        "Yang-Yin734"
+      ],
+      "status": "verified",
+      "lastVerified": "2026-12-28",
+      "notes": "2026-12-28 批量扩容（本科）：官网·通知公告，实测通过质检（9 条有效通知）；collectOnly=true"
+    },
+    {
+      "id": "4152010665",
+      "name": "铜仁学院",
+      "city": "铜仁市",
+      "presets": [
+        "config/schools/4152010665.yaml"
+      ],
+      "sources": 1,
+      "maintainers": [
+        "Yang-Yin734"
+      ],
+      "status": "verified",
+      "lastVerified": "2026-12-28",
+      "notes": "2026-12-28 批量扩容（本科）：官网·通知公告，实测通过质检（7 条有效通知）；collectOnly=true"
+    },
+    {
+      "id": "4152010669",
+      "name": "凯里学院",
+      "city": "黔东南苗族侗族自治州",
+      "presets": [
+        "config/schools/4152010669.yaml"
+      ],
+      "sources": 1,
+      "maintainers": [
+        "Yang-Yin734"
+      ],
+      "status": "verified",
+      "lastVerified": "2026-12-28",
+      "notes": "2026-12-28 批量扩容（本科）：官网·通知公告，实测通过质检（3 条有效通知）；collectOnly=true"
+    },
+    {
+      "id": "4152010670",
+      "name": "黔南民族师范学院",
+      "city": "黔南布依族苗族自治州",
+      "presets": [
+        "config/schools/4152010670.yaml"
+      ],
+      "sources": 1,
+      "maintainers": [
+        "Yang-Yin734"
+      ],
+      "status": "verified",
+      "lastVerified": "2026-12-28",
+      "notes": "2026-12-28 批量扩容（本科）：官网·通知公告，实测通过质检（4 条有效通知）；collectOnly=true"
+    },
+    {
+      "id": "4141010469",
+      "name": "河南牧业经济学院",
+      "city": "郑州市",
+      "presets": [
+        "config/schools/4141010469.yaml"
+      ],
+      "sources": 1,
+      "maintainers": [
+        "Yang-Yin734"
+      ],
+      "status": "verified",
+      "lastVerified": "2026-12-28",
+      "notes": "2026-12-28 批量扩容（本科）：教务处·通知公告，实测通过质检（8 条有效通知）；collectOnly=true"
+    },
+    {
+      "id": "4141010471",
+      "name": "河南中医药大学",
+      "city": "郑州市",
+      "presets": [
+        "config/schools/4141010471.yaml"
+      ],
+      "sources": 1,
+      "maintainers": [
+        "Yang-Yin734"
+      ],
+      "status": "verified",
+      "lastVerified": "2026-12-28",
+      "notes": "2026-12-28 批量扩容（本科）：教务处·通知公告，实测通过质检（7 条有效通知）；collectOnly=true"
+    },
+    {
+      "id": "4141011330",
+      "name": "安阳工学院",
+      "city": "安阳市",
+      "presets": [
+        "config/schools/4141011330.yaml"
+      ],
+      "sources": 1,
+      "maintainers": [
+        "Yang-Yin734"
+      ],
+      "status": "verified",
+      "lastVerified": "2026-12-28",
+      "notes": "2026-12-28 批量扩容（本科）：官网·通知公告，实测通过质检（6 条有效通知）；collectOnly=true"
+    },
+    {
+      "id": "4141011788",
+      "name": "河南警察学院",
+      "city": "郑州市",
+      "presets": [
+        "config/schools/4141011788.yaml"
+      ],
+      "sources": 1,
+      "maintainers": [
+        "Yang-Yin734"
+      ],
+      "status": "verified",
+      "lastVerified": "2026-12-28",
+      "notes": "2026-12-28 批量扩容（本科）：官网·通知公告，实测通过质检（7 条有效通知）；collectOnly=true"
+    },
+    {
+      "id": "4123010228",
+      "name": "黑龙江中医药大学",
+      "city": "哈尔滨市",
+      "presets": [
+        "config/schools/4123010228.yaml"
+      ],
+      "sources": 1,
+      "maintainers": [
+        "Yang-Yin734"
+      ],
+      "status": "verified",
+      "lastVerified": "2026-12-28",
+      "notes": "2026-12-28 批量扩容（本科）：官网·通知公告，实测通过质检（8 条有效通知）；collectOnly=true"
+    },
+    {
+      "id": "4123010232",
+      "name": "齐齐哈尔大学",
+      "city": "齐齐哈尔市",
+      "presets": [
+        "config/schools/4123010232.yaml"
+      ],
+      "sources": 1,
+      "maintainers": [
+        "Yang-Yin734"
+      ],
+      "status": "verified",
+      "lastVerified": "2026-12-28",
+      "notes": "2026-12-28 批量扩容（本科）：官网·通知公告，实测通过质检（12 条有效通知）；collectOnly=true"
+    },
+    {
+      "id": "4123010245",
+      "name": "哈尔滨金融学院",
+      "city": "哈尔滨市",
+      "presets": [
+        "config/schools/4123010245.yaml"
+      ],
+      "sources": 1,
+      "maintainers": [
+        "Yang-Yin734"
+      ],
+      "status": "verified",
+      "lastVerified": "2026-12-28",
+      "notes": "2026-12-28 批量扩容（本科）：官网·通知公告，实测通过质检（6 条有效通知）；collectOnly=true"
+    },
+    {
+      "id": "4123011802",
+      "name": "黑龙江工程学院",
+      "city": "哈尔滨市",
+      "presets": [
+        "config/schools/4123011802.yaml"
+      ],
+      "sources": 1,
+      "maintainers": [
+        "Yang-Yin734"
+      ],
+      "status": "verified",
+      "lastVerified": "2026-12-28",
+      "notes": "2026-12-28 批量扩容（本科）：官网·通知公告，实测通过质检（3 条有效通知）；collectOnly=true"
+    },
+    {
+      "id": "4142010512",
+      "name": "湖北大学",
+      "city": "武汉市",
+      "presets": [
+        "config/schools/4142010512.yaml"
+      ],
+      "sources": 1,
+      "maintainers": [
+        "Yang-Yin734"
+      ],
+      "status": "verified",
+      "lastVerified": "2026-12-28",
+      "notes": "2026-12-28 批量扩容（本科）：官网·通知公告，实测通过质检（7 条有效通知）；collectOnly=true"
+    },
+    {
+      "id": "4142010524",
+      "name": "中南民族大学",
+      "city": "武汉市",
+      "presets": [
+        "config/schools/4142010524.yaml"
+      ],
+      "sources": 1,
+      "maintainers": [
+        "Yang-Yin734"
+      ],
+      "status": "verified",
+      "lastVerified": "2026-12-28",
+      "notes": "2026-12-28 批量扩容（本科）：官网·通知公告，实测通过质检（3 条有效通知）；collectOnly=true"
+    },
+    {
+      "id": "4142011600",
+      "name": "湖北经济学院",
+      "city": "武汉市",
+      "presets": [
+        "config/schools/4142011600.yaml"
+      ],
+      "sources": 1,
+      "maintainers": [
+        "Yang-Yin734"
+      ],
+      "status": "verified",
+      "lastVerified": "2026-12-28",
+      "notes": "2026-12-28 批量扩容（本科）：官网·通知公告，实测通过质检（14 条有效通知）；collectOnly=true"
+    },
+    {
+      "id": "4143010543",
+      "name": "湖南理工学院",
+      "city": "岳阳市",
+      "presets": [
+        "config/schools/4143010543.yaml"
+      ],
+      "sources": 1,
+      "maintainers": [
+        "Yang-Yin734"
+      ],
+      "status": "verified",
+      "lastVerified": "2026-12-28",
+      "notes": "2026-12-28 批量扩容（本科）：官网·通知公告，实测通过质检（4 条有效通知）；collectOnly=true"
+    },
+    {
+      "id": "4143011535",
+      "name": "湖南工业大学",
+      "city": "株洲市",
+      "presets": [
+        "config/schools/4143011535.yaml"
+      ],
+      "sources": 1,
+      "maintainers": [
+        "Yang-Yin734"
+      ],
+      "status": "verified",
+      "lastVerified": "2026-12-28",
+      "notes": "2026-12-28 批量扩容（本科）：教务处·通知公告，实测通过质检（8 条有效通知）；collectOnly=true"
+    },
+    {
+      "id": "4122010207",
+      "name": "吉林财经大学",
+      "city": "长春市",
+      "presets": [
+        "config/schools/4122010207.yaml"
+      ],
+      "sources": 1,
+      "maintainers": [
+        "Yang-Yin734"
+      ],
+      "status": "verified",
+      "lastVerified": "2026-12-28",
+      "notes": "2026-12-28 批量扩容（本科）：官网·通知公告，实测通过质检（8 条有效通知）；collectOnly=true"
+    },
+    {
+      "id": "4122011437",
+      "name": "长春工程学院",
+      "city": "长春市",
+      "presets": [
+        "config/schools/4122011437.yaml"
+      ],
+      "sources": 1,
+      "maintainers": [
+        "Yang-Yin734"
+      ],
+      "status": "verified",
+      "lastVerified": "2026-12-28",
+      "notes": "2026-12-28 批量扩容（本科）：官网·通知公告，实测通过质检（4 条有效通知）；collectOnly=true"
+    },
+    {
+      "id": "4132010332",
+      "name": "苏州科技大学",
+      "city": "苏州市",
+      "presets": [
+        "config/schools/4132010332.yaml"
+      ],
+      "sources": 1,
+      "maintainers": [
+        "Yang-Yin734"
+      ],
+      "status": "verified",
+      "lastVerified": "2026-12-28",
+      "notes": "2026-12-28 批量扩容（本科）：官网·通知公告，实测通过质检（14 条有效通知）；collectOnly=true"
+    },
+    {
+      "id": "4132012048",
+      "name": "南京特殊教育师范学院",
+      "city": "南京市",
+      "presets": [
+        "config/schools/4132012048.yaml"
+      ],
+      "sources": 1,
+      "maintainers": [
+        "Yang-Yin734"
+      ],
+      "status": "verified",
+      "lastVerified": "2026-12-28",
+      "notes": "2026-12-28 批量扩容（本科）：教务处·通知公告，实测通过质检（8 条有效通知）；collectOnly=true"
+    },
+    {
+      "id": "4132016403",
+      "name": "西交利物浦大学",
+      "city": "苏州市",
+      "presets": [
+        "config/schools/4132016403.yaml"
+      ],
+      "sources": 1,
+      "maintainers": [
+        "Yang-Yin734"
+      ],
+      "status": "verified",
+      "lastVerified": "2026-12-28",
+      "notes": "2026-12-28 批量扩容（本科）：官网·通知公告，实测通过质检（4 条有效通知）；collectOnly=true"
+    },
+    {
+      "id": "4121010162",
+      "name": "辽宁中医药大学",
+      "city": "沈阳市",
+      "presets": [
+        "config/schools/4121010162.yaml"
+      ],
+      "sources": 1,
+      "maintainers": [
+        "Yang-Yin734"
+      ],
+      "status": "verified",
+      "lastVerified": "2026-12-28",
+      "notes": "2026-12-28 批量扩容（本科）：官网·通知公告，实测通过质检（19 条有效通知）；collectOnly=true"
+    },
+    {
+      "id": "4121010176",
+      "name": "沈阳体育学院",
+      "city": "沈阳市",
+      "presets": [
+        "config/schools/4121010176.yaml"
+      ],
+      "sources": 1,
+      "maintainers": [
+        "Yang-Yin734"
+      ],
+      "status": "verified",
+      "lastVerified": "2026-12-28",
+      "notes": "2026-12-28 批量扩容（本科）：教务处·通知公告，实测通过质检（10 条有效通知）；collectOnly=true"
+    },
+    {
+      "id": "4121010175",
+      "name": "中国刑事警察学院",
+      "city": "沈阳市",
+      "presets": [
+        "config/schools/4121010175.yaml"
+      ],
+      "sources": 1,
+      "maintainers": [
+        "Yang-Yin734"
+      ],
+      "status": "verified",
+      "lastVerified": "2026-12-28",
+      "notes": "2026-12-28 批量扩容（本科）：官网·通知公告，实测通过质检（8 条有效通知）；collectOnly=true"
+    },
+    {
+      "id": "4115010132",
+      "name": "内蒙古医科大学",
+      "city": "呼和浩特市",
+      "presets": [
+        "config/schools/4115010132.yaml"
+      ],
+      "sources": 1,
+      "maintainers": [
+        "Yang-Yin734"
+      ],
+      "status": "verified",
+      "lastVerified": "2026-12-28",
+      "notes": "2026-12-28 批量扩容（本科）：官网·通知公告，实测通过质检（9 条有效通知）；collectOnly=true"
+    },
+    {
+      "id": "4137010426",
+      "name": "青岛科技大学",
+      "city": "青岛市",
+      "presets": [
+        "config/schools/4137010426.yaml"
+      ],
+      "sources": 1,
+      "maintainers": [
+        "Yang-Yin734"
+      ],
+      "status": "verified",
+      "lastVerified": "2026-12-28",
+      "notes": "2026-12-28 批量扩容（本科）：官网·通知公告，实测通过质检（7 条有效通知）；collectOnly=true"
+    },
+    {
+      "id": "4137010443",
+      "name": "济宁医学院",
+      "city": "济宁市",
+      "presets": [
+        "config/schools/4137010443.yaml"
+      ],
+      "sources": 1,
+      "maintainers": [
+        "Yang-Yin734"
+      ],
+      "status": "verified",
+      "lastVerified": "2026-12-28",
+      "notes": "2026-12-28 批量扩容（本科）：教务处·通知公告，实测通过质检（5 条有效通知）；collectOnly=true"
+    },
+    {
+      "id": "4137010445",
+      "name": "山东师范大学",
+      "city": "济南市",
+      "presets": [
+        "config/schools/4137010445.yaml"
+      ],
+      "sources": 1,
+      "maintainers": [
+        "Yang-Yin734"
+      ],
+      "status": "verified",
+      "lastVerified": "2026-12-28",
+      "notes": "2026-12-28 批量扩容（本科）：官网·通知公告，实测通过质检（12 条有效通知）；collectOnly=true"
+    },
+    {
+      "id": "4137010458",
+      "name": "山东艺术学院",
+      "city": "济南市",
+      "presets": [
+        "config/schools/4137010458.yaml"
+      ],
+      "sources": 1,
+      "maintainers": [
+        "Yang-Yin734"
+      ],
+      "status": "verified",
+      "lastVerified": "2026-12-28",
+      "notes": "2026-12-28 批量扩容（本科）：官网·通知公告，实测通过质检（14 条有效通知）；collectOnly=true"
+    },
+    {
+      "id": "4137010448",
+      "name": "德州学院",
+      "city": "德州市",
+      "presets": [
+        "config/schools/4137010448.yaml"
+      ],
+      "sources": 1,
+      "maintainers": [
+        "Yang-Yin734"
+      ],
+      "status": "verified",
+      "lastVerified": "2026-12-28",
+      "notes": "2026-12-28 批量扩容（本科）：官网·通知公告，实测通过质检（3 条有效通知）；collectOnly=true"
+    },
+    {
+      "id": "4137014100",
+      "name": "山东政法学院",
+      "city": "济南市",
+      "presets": [
+        "config/schools/4137014100.yaml"
+      ],
+      "sources": 1,
+      "maintainers": [
+        "Yang-Yin734"
+      ],
+      "status": "verified",
+      "lastVerified": "2026-12-28",
+      "notes": "2026-12-28 批量扩容（本科）：官网·通知公告，实测通过质检（5 条有效通知）；collectOnly=true"
+    },
+    {
+      "id": "4137011510",
+      "name": "山东交通学院",
+      "city": "济南市",
+      "presets": [
+        "config/schools/4137011510.yaml"
+      ],
+      "sources": 1,
+      "maintainers": [
+        "Yang-Yin734"
+      ],
+      "status": "verified",
+      "lastVerified": "2026-12-28",
+      "notes": "2026-12-28 批量扩容（本科）：教务处·通知公告，实测通过质检（10 条有效通知）；collectOnly=true"
+    },
+    {
+      "id": "4137014878",
+      "name": "康复大学",
+      "city": "青岛市",
+      "presets": [
+        "config/schools/4137014878.yaml"
+      ],
+      "sources": 1,
+      "maintainers": [
+        "Yang-Yin734"
+      ],
+      "status": "verified",
+      "lastVerified": "2026-12-28",
+      "notes": "2026-12-28 批量扩容（本科）：官网·通知公告，实测通过质检（10 条有效通知）；collectOnly=true"
+    },
+    {
+      "id": "4114010124",
+      "name": "忻州师范学院",
+      "city": "忻州市",
+      "presets": [
+        "config/schools/4114010124.yaml"
+      ],
+      "sources": 1,
+      "maintainers": [
+        "Yang-Yin734"
+      ],
+      "status": "verified",
+      "lastVerified": "2026-12-28",
+      "notes": "2026-12-28 批量扩容（本科）：官网·通知公告，实测通过质检（5 条有效通知）；collectOnly=true"
+    },
+    {
+      "id": "4114011242",
+      "name": "太原学院",
+      "city": "太原市",
+      "presets": [
+        "config/schools/4114011242.yaml"
+      ],
+      "sources": 1,
+      "maintainers": [
+        "Yang-Yin734"
+      ],
+      "status": "verified",
+      "lastVerified": "2026-12-28",
+      "notes": "2026-12-28 批量扩容（本科）：官网·通知公告，实测通过质检（4 条有效通知）；collectOnly=true"
+    },
+    {
+      "id": "4114012111",
+      "name": "山西警察学院",
+      "city": "太原市",
+      "presets": [
+        "config/schools/4114012111.yaml"
+      ],
+      "sources": 1,
+      "maintainers": [
+        "Yang-Yin734"
+      ],
+      "status": "verified",
+      "lastVerified": "2026-12-28",
+      "notes": "2026-12-28 批量扩容（本科）：官网·通知公告，实测通过质检（7 条有效通知）；collectOnly=true"
+    },
+    {
+      "id": "4161011396",
+      "name": "商洛学院",
+      "city": "商洛市",
+      "presets": [
+        "config/schools/4161011396.yaml"
+      ],
+      "sources": 1,
+      "maintainers": [
+        "Yang-Yin734"
+      ],
+      "status": "verified",
+      "lastVerified": "2026-12-28",
+      "notes": "2026-12-28 批量扩容（本科）：官网·通知公告，实测通过质检（3 条有效通知）；collectOnly=true"
+    },
+    {
+      "id": "4161014390",
+      "name": "陕西学前师范学院",
+      "city": "西安市",
+      "presets": [
+        "config/schools/4161014390.yaml"
+      ],
+      "sources": 1,
+      "maintainers": [
+        "Yang-Yin734"
+      ],
+      "status": "verified",
+      "lastVerified": "2026-12-28",
+      "notes": "2026-12-28 批量扩容（本科）：官网·通知公告，实测通过质检（5 条有效通知）；collectOnly=true"
+    },
+    {
+      "id": "4131010279",
+      "name": "上海戏剧学院",
+      "city": "上海",
+      "presets": [
+        "config/schools/4131010279.yaml"
+      ],
+      "sources": 1,
+      "maintainers": [
+        "Yang-Yin734"
+      ],
+      "status": "verified",
+      "lastVerified": "2026-12-28",
+      "notes": "2026-12-28 批量扩容（本科）：官网·通知公告，实测通过质检（14 条有效通知）；collectOnly=true"
+    },
+    {
+      "id": "4131012044",
+      "name": "上海第二工业大学",
+      "city": "上海",
+      "presets": [
+        "config/schools/4131012044.yaml"
+      ],
+      "sources": 1,
+      "maintainers": [
+        "Yang-Yin734"
+      ],
+      "status": "verified",
+      "lastVerified": "2026-12-28",
+      "notes": "2026-12-28 批量扩容（本科）：官网·通知公告，实测通过质检（10 条有效通知）；collectOnly=true"
+    },
+    {
+      "id": "4131012050",
+      "name": "上海商学院",
+      "city": "上海",
+      "presets": [
+        "config/schools/4131012050.yaml"
+      ],
+      "sources": 1,
+      "maintainers": [
+        "Yang-Yin734"
+      ],
+      "status": "verified",
+      "lastVerified": "2026-12-28",
+      "notes": "2026-12-28 批量扩容（本科）：官网·通知公告，实测通过质检（8 条有效通知）；collectOnly=true"
+    },
+    {
+      "id": "4151010640",
+      "name": "内江师范学院",
+      "city": "内江市",
+      "presets": [
+        "config/schools/4151010640.yaml"
+      ],
+      "sources": 1,
+      "maintainers": [
+        "Yang-Yin734"
+      ],
+      "status": "verified",
+      "lastVerified": "2026-12-28",
+      "notes": "2026-12-28 批量扩容（本科）：官网·通知公告，实测通过质检（8 条有效通知）；collectOnly=true"
+    },
+    {
+      "id": "4151012212",
+      "name": "四川警察学院",
+      "city": "泸州市",
+      "presets": [
+        "config/schools/4151012212.yaml"
+      ],
+      "sources": 1,
+      "maintainers": [
+        "Yang-Yin734"
+      ],
+      "status": "verified",
+      "lastVerified": "2026-12-28",
+      "notes": "2026-12-28 批量扩容（本科）：官网·通知公告，实测通过质检（9 条有效通知）；collectOnly=true"
+    },
+    {
+      "id": "4153010684",
+      "name": "曲靖师范学院",
+      "city": "曲靖市",
+      "presets": [
+        "config/schools/4153010684.yaml"
+      ],
+      "sources": 1,
+      "maintainers": [
+        "Yang-Yin734"
+      ],
+      "status": "verified",
+      "lastVerified": "2026-12-28",
+      "notes": "2026-12-28 批量扩容（本科）：教务处·通知公告，实测通过质检（7 条有效通知）；collectOnly=true"
+    },
+    {
+      "id": "4153010686",
+      "name": "保山学院",
+      "city": "保山市",
+      "presets": [
+        "config/schools/4153010686.yaml"
+      ],
+      "sources": 1,
+      "maintainers": [
+        "Yang-Yin734"
+      ],
+      "status": "verified",
+      "lastVerified": "2026-12-28",
+      "notes": "2026-12-28 批量扩容（本科）：官网·通知公告，实测通过质检（4 条有效通知）；collectOnly=true"
+    },
+    {
+      "id": "4153010687",
+      "name": "红河学院",
+      "city": "红河哈尼族彝族自治州",
+      "presets": [
+        "config/schools/4153010687.yaml"
+      ],
+      "sources": 1,
+      "maintainers": [
+        "Yang-Yin734"
+      ],
+      "status": "verified",
+      "lastVerified": "2026-12-28",
+      "notes": "2026-12-28 批量扩容（本科）：官网·通知公告，实测通过质检（3 条有效通知）；collectOnly=true"
+    },
+    {
+      "id": "4153011391",
+      "name": "楚雄师范学院",
+      "city": "楚雄彝族自治州",
+      "presets": [
+        "config/schools/4153011391.yaml"
+      ],
+      "sources": 1,
+      "maintainers": [
+        "Yang-Yin734"
+      ],
+      "status": "verified",
+      "lastVerified": "2026-12-28",
+      "notes": "2026-12-28 批量扩容（本科）：官网·通知公告，实测通过质检（8 条有效通知）；collectOnly=true"
+    },
+    {
+      "id": "4133010343",
+      "name": "温州医科大学",
+      "city": "温州市",
+      "presets": [
+        "config/schools/4133010343.yaml"
+      ],
+      "sources": 1,
+      "maintainers": [
+        "Yang-Yin734"
+      ],
+      "status": "verified",
+      "lastVerified": "2026-12-28",
+      "notes": "2026-12-28 批量扩容（本科）：官网·通知公告，实测通过质检（24 条有效通知）；collectOnly=true"
+    },
+    {
+      "id": "4133013023",
+      "name": "杭州医学院",
+      "city": "杭州市",
+      "presets": [
+        "config/schools/4133013023.yaml"
+      ],
+      "sources": 1,
+      "maintainers": [
+        "Yang-Yin734"
+      ],
+      "status": "verified",
+      "lastVerified": "2026-12-28",
+      "notes": "2026-12-28 批量扩容（本科）：官网·通知公告，实测通过质检（7 条有效通知）；collectOnly=true"
+    },
+    {
+      "id": "4134013613",
+      "name": "安徽信息工程学院",
+      "city": "芜湖市",
+      "presets": [
+        "config/schools/4134013613.yaml"
+      ],
+      "sources": 1,
+      "maintainers": [
+        "Yang-Yin734"
+      ],
+      "status": "verified",
+      "lastVerified": "2026-12-28",
+      "notes": "2026-12-28 批量扩容（本科）：官网·通知公告，实测通过质检（13 条有效通知）；collectOnly=true"
+    },
+    {
+      "id": "4111013904",
+      "name": "北京工业大学耿丹学院",
+      "city": "北京",
+      "presets": [
+        "config/schools/4111013904.yaml"
+      ],
+      "sources": 1,
+      "maintainers": [
+        "Yang-Yin734"
+      ],
+      "status": "verified",
+      "lastVerified": "2026-12-28",
+      "notes": "2026-12-28 批量扩容（本科）：官网·通知公告，实测通过质检（13 条有效通知）；collectOnly=true"
+    },
+    {
+      "id": "4150013548",
+      "name": "重庆人文科技学院",
+      "city": "重庆",
+      "presets": [
+        "config/schools/4150013548.yaml"
+      ],
+      "sources": 1,
+      "maintainers": [
+        "Yang-Yin734"
+      ],
+      "status": "verified",
+      "lastVerified": "2026-12-28",
+      "notes": "2026-12-28 批量扩容（本科）：教务处·通知公告，实测通过质检（3 条有效通知）；collectOnly=true"
+    },
+    {
+      "id": "4135013115",
+      "name": "厦门工学院",
+      "city": "厦门市",
+      "presets": [
+        "config/schools/4135013115.yaml"
+      ],
+      "sources": 1,
+      "maintainers": [
+        "Yang-Yin734"
+      ],
+      "status": "verified",
+      "lastVerified": "2026-12-28",
+      "notes": "2026-12-28 批量扩容（本科）：官网·通知公告，实测通过质检（6 条有效通知）；collectOnly=true"
+    },
+    {
+      "id": "4144013177",
+      "name": "北京师范大学珠海分校",
+      "city": "珠海市",
+      "presets": [
+        "config/schools/4144013177.yaml"
+      ],
+      "sources": 1,
+      "maintainers": [
+        "Yang-Yin734"
+      ],
+      "status": "verified",
+      "lastVerified": "2026-12-28",
+      "notes": "2026-12-28 批量扩容（本科）：官网·通知公告，实测通过质检（14 条有效通知）；collectOnly=true"
+    },
+    {
+      "id": "4145013641",
+      "name": "桂林学院",
+      "city": "桂林市",
+      "presets": [
+        "config/schools/4145013641.yaml"
+      ],
+      "sources": 1,
+      "maintainers": [
+        "Yang-Yin734"
+      ],
+      "status": "verified",
+      "lastVerified": "2026-12-28",
+      "notes": "2026-12-28 批量扩容（本科）：官网·通知公告，实测通过质检（13 条有效通知）；collectOnly=true"
+    },
+    {
+      "id": "4113012784",
+      "name": "河北传媒学院",
+      "city": "石家庄市",
+      "presets": [
+        "config/schools/4113012784.yaml"
+      ],
+      "sources": 1,
+      "maintainers": [
+        "Yang-Yin734"
+      ],
+      "status": "verified",
+      "lastVerified": "2026-12-28",
+      "notes": "2026-12-28 批量扩容（本科）：教务处·通知公告，实测通过质检（8 条有效通知）；collectOnly=true"
+    },
+    {
+      "id": "4142012309",
+      "name": "武昌首义学院",
+      "city": "武汉市",
+      "presets": [
+        "config/schools/4142012309.yaml"
+      ],
+      "sources": 1,
+      "maintainers": [
+        "Yang-Yin734"
+      ],
+      "status": "verified",
+      "lastVerified": "2026-12-28",
+      "notes": "2026-12-28 批量扩容（本科）：官网·通知公告，实测通过质检（7 条有效通知）；collectOnly=true"
+    },
+    {
+      "id": "4142012310",
+      "name": "武昌理工学院",
+      "city": "武汉市",
+      "presets": [
+        "config/schools/4142012310.yaml"
+      ],
+      "sources": 1,
+      "maintainers": [
+        "Yang-Yin734"
+      ],
+      "status": "verified",
+      "lastVerified": "2026-12-28",
+      "notes": "2026-12-28 批量扩容（本科）：教务处·通知公告，实测通过质检（6 条有效通知）；collectOnly=true"
+    },
+    {
+      "id": "4123013307",
+      "name": "哈尔滨华德学院",
+      "city": "哈尔滨市",
+      "presets": [
+        "config/schools/4123013307.yaml"
+      ],
+      "sources": 1,
+      "maintainers": [
+        "Yang-Yin734"
+      ],
+      "status": "verified",
+      "lastVerified": "2026-12-28",
+      "notes": "2026-12-28 批量扩容（本科）：教务处·通知公告，实测通过质检（25 条有效通知）；collectOnly=true"
+    },
+    {
+      "id": "4143012303",
+      "name": "湖南涉外经济学院",
+      "city": "长沙市",
+      "presets": [
+        "config/schools/4143012303.yaml"
+      ],
+      "sources": 1,
+      "maintainers": [
+        "Yang-Yin734"
+      ],
+      "status": "verified",
+      "lastVerified": "2026-12-28",
+      "notes": "2026-12-28 批量扩容（本科）：官网·通知公告，实测通过质检（10 条有效通知）；collectOnly=true"
+    },
+    {
+      "id": "4136010846",
+      "name": "江西科技学院",
+      "city": "南昌市",
+      "presets": [
+        "config/schools/4136010846.yaml"
+      ],
+      "sources": 1,
+      "maintainers": [
+        "Yang-Yin734"
+      ],
+      "status": "verified",
+      "lastVerified": "2026-12-28",
+      "notes": "2026-12-28 批量扩容（本科）：官网·通知公告，实测通过质检（8 条有效通知）；collectOnly=true"
+    },
+    {
+      "id": "4121013201",
+      "name": "沈阳工学院",
+      "city": "抚顺市",
+      "presets": [
+        "config/schools/4121013201.yaml"
+      ],
+      "sources": 1,
+      "maintainers": [
+        "Yang-Yin734"
+      ],
+      "status": "verified",
+      "lastVerified": "2026-12-28",
+      "notes": "2026-12-28 批量扩容（本科）：官网·通知公告，实测通过质检（5 条有效通知）；collectOnly=true"
+    },
+    {
+      "id": "4121013218",
+      "name": "大连财经学院",
+      "city": "大连市",
+      "presets": [
+        "config/schools/4121013218.yaml"
+      ],
+      "sources": 1,
+      "maintainers": [
+        "Yang-Yin734"
+      ],
+      "status": "verified",
+      "lastVerified": "2026-12-28",
+      "notes": "2026-12-28 批量扩容（本科）：教务处·通知公告，实测通过质检（5 条有效通知）；collectOnly=true"
+    },
+    {
+      "id": "4164013820",
+      "name": "银川能源学院",
+      "city": "银川市",
+      "presets": [
+        "config/schools/4164013820.yaml"
+      ],
+      "sources": 1,
+      "maintainers": [
+        "Yang-Yin734"
+      ],
+      "status": "verified",
+      "lastVerified": "2026-12-28",
+      "notes": "2026-12-28 批量扩容（本科）：官网·通知公告，实测通过质检（7 条有效通知）；collectOnly=true"
+    },
+    {
+      "id": "4112010859",
+      "name": "天津天狮学院",
+      "city": "天津",
+      "presets": [
+        "config/schools/4112010859.yaml"
+      ],
+      "sources": 1,
+      "maintainers": [
+        "Yang-Yin734"
+      ],
+      "status": "verified",
+      "lastVerified": "2026-12-28",
+      "notes": "2026-12-28 批量扩容（本科）：官网·通知公告，实测通过质检（8 条有效通知）；collectOnly=true"
+    },
+    {
+      "id": "4133014206",
+      "name": "同济大学浙江学院",
+      "city": "嘉兴市",
+      "presets": [
+        "config/schools/4133014206.yaml"
+      ],
+      "sources": 1,
+      "maintainers": [
+        "Yang-Yin734"
+      ],
+      "status": "verified",
+      "lastVerified": "2026-12-28",
+      "notes": "2026-12-28 批量扩容（本科）：教务处·通知公告，实测通过质检（6 条有效通知）；collectOnly=true"
+    },
+    {
+      "id": "4134012074",
+      "name": "阜阳职业技术学院",
+      "city": "阜阳市",
+      "presets": [
+        "config/schools/4134012074.yaml"
+      ],
+      "sources": 1,
+      "maintainers": [
+        "Yang-Yin734"
+      ],
+      "status": "verified",
+      "lastVerified": "2026-12-28",
+      "notes": "2026-12-28 批量扩容（专科）：官网·通知公告，实测通过质检（11 条有效通知）；collectOnly=true"
+    },
+    {
+      "id": "4134011308",
+      "name": "淮南联合大学",
+      "city": "淮南市",
+      "presets": [
+        "config/schools/4134011308.yaml"
+      ],
+      "sources": 1,
+      "maintainers": [
+        "Yang-Yin734"
+      ],
+      "status": "verified",
+      "lastVerified": "2026-12-28",
+      "notes": "2026-12-28 批量扩容（专科）：教务处·通知公告，实测通过质检（15 条有效通知）；collectOnly=true"
+    },
+    {
+      "id": "4134013058",
+      "name": "合肥职业技术学院",
+      "city": "合肥市",
+      "presets": [
+        "config/schools/4134013058.yaml"
+      ],
+      "sources": 1,
+      "maintainers": [
+        "Yang-Yin734"
+      ],
+      "status": "verified",
+      "lastVerified": "2026-12-28",
+      "notes": "2026-12-28 批量扩容（专科）：官网·通知公告，实测通过质检（12 条有效通知）；collectOnly=true"
+    },
+    {
+      "id": "4134012813",
+      "name": "六安职业技术学院",
+      "city": "六安市",
+      "presets": [
+        "config/schools/4134012813.yaml"
+      ],
+      "sources": 1,
+      "maintainers": [
+        "Yang-Yin734"
+      ],
+      "status": "verified",
+      "lastVerified": "2026-12-28",
+      "notes": "2026-12-28 批量扩容（专科）：教务处·通知公告，实测通过质检（5 条有效通知）；collectOnly=true"
+    },
+    {
+      "id": "4134012217",
+      "name": "铜陵职业技术学院",
+      "city": "铜陵市",
+      "presets": [
+        "config/schools/4134012217.yaml"
+      ],
+      "sources": 1,
+      "maintainers": [
+        "Yang-Yin734"
+      ],
+      "status": "verified",
+      "lastVerified": "2026-12-28",
+      "notes": "2026-12-28 批量扩容（专科）：官网·通知公告，实测通过质检（17 条有效通知）；collectOnly=true"
+    },
+    {
+      "id": "4134013337",
+      "name": "安徽冶金科技职业学院",
+      "city": "马鞍山市",
+      "presets": [
+        "config/schools/4134013337.yaml"
+      ],
+      "sources": 1,
+      "maintainers": [
+        "Yang-Yin734"
+      ],
+      "status": "verified",
+      "lastVerified": "2026-12-28",
+      "notes": "2026-12-28 批量扩容（专科）：官网·通知公告，实测通过质检（9 条有效通知）；collectOnly=true"
+    },
+    {
+      "id": "4134013061",
+      "name": "宣城职业技术学院",
+      "city": "宣城市",
+      "presets": [
+        "config/schools/4134013061.yaml"
+      ],
+      "sources": 1,
+      "maintainers": [
+        "Yang-Yin734"
+      ],
+      "status": "verified",
+      "lastVerified": "2026-12-28",
+      "notes": "2026-12-28 批量扩容（专科）：教务处·通知公告，实测通过质检（10 条有效通知）；collectOnly=true"
+    },
+    {
+      "id": "4134013340",
+      "name": "安徽工商职业学院",
+      "city": "合肥市",
+      "presets": [
+        "config/schools/4134013340.yaml"
+      ],
+      "sources": 1,
+      "maintainers": [
+        "Yang-Yin734"
+      ],
+      "status": "verified",
+      "lastVerified": "2026-12-28",
+      "notes": "2026-12-28 批量扩容（专科）：官网·通知公告，实测通过质检（3 条有效通知）；collectOnly=true"
+    },
+    {
+      "id": "4134013760",
+      "name": "马鞍山师范高等专科学校",
+      "city": "马鞍山市",
+      "presets": [
+        "config/schools/4134013760.yaml"
+      ],
+      "sources": 1,
+      "maintainers": [
+        "Yang-Yin734"
+      ],
+      "status": "verified",
+      "lastVerified": "2026-12-28",
+      "notes": "2026-12-28 批量扩容（专科）：教务处·通知公告，实测通过质检（4 条有效通知）；collectOnly=true"
+    },
+    {
+      "id": "4134013852",
+      "name": "安徽工业职业技术学院",
+      "city": "铜陵市",
+      "presets": [
+        "config/schools/4134013852.yaml"
+      ],
+      "sources": 1,
+      "maintainers": [
+        "Yang-Yin734"
+      ],
+      "status": "verified",
+      "lastVerified": "2026-12-28",
+      "notes": "2026-12-28 批量扩容（专科）：官网·通知公告，实测通过质检（3 条有效通知）；collectOnly=true"
+    },
+    {
+      "id": "4134014192",
+      "name": "马鞍山职业技术学院",
+      "city": "马鞍山市",
+      "presets": [
+        "config/schools/4134014192.yaml"
+      ],
+      "sources": 1,
+      "maintainers": [
+        "Yang-Yin734"
+      ],
+      "status": "verified",
+      "lastVerified": "2026-12-28",
+      "notes": "2026-12-28 批量扩容（专科）：教务处·通知公告，实测通过质检（9 条有效通知）；collectOnly=true"
+    },
+    {
+      "id": "4134014330",
+      "name": "合肥幼儿师范高等专科学校",
+      "city": "合肥市",
+      "presets": [
+        "config/schools/4134014330.yaml"
+      ],
+      "sources": 1,
+      "maintainers": [
+        "Yang-Yin734"
+      ],
+      "status": "verified",
+      "lastVerified": "2026-12-28",
+      "notes": "2026-12-28 批量扩容（专科）：官网·通知公告，实测通过质检（3 条有效通知）；collectOnly=true"
+    },
+    {
+      "id": "4111011092",
+      "name": "北京交通职业技术学院",
+      "city": "北京",
+      "presets": [
+        "config/schools/4111011092.yaml"
+      ],
+      "sources": 1,
+      "maintainers": [
+        "Yang-Yin734"
+      ],
+      "status": "verified",
+      "lastVerified": "2026-12-28",
+      "notes": "2026-12-28 批量扩容（专科）：官网·通知公告，实测通过质检（10 条有效通知）；collectOnly=true"
+    },
+    {
+      "id": "4111014279",
+      "name": "北京交通运输职业学院",
+      "city": "北京",
+      "presets": [
+        "config/schools/4111014279.yaml"
+      ],
+      "sources": 1,
+      "maintainers": [
+        "Yang-Yin734"
+      ],
+      "status": "verified",
+      "lastVerified": "2026-12-28",
+      "notes": "2026-12-28 批量扩容（专科）：官网·通知公告，实测通过质检（6 条有效通知）；collectOnly=true"
+    },
+    {
+      "id": "4150012758",
+      "name": "重庆城市管理职业学院",
+      "city": "重庆",
+      "presets": [
+        "config/schools/4150012758.yaml"
+      ],
+      "sources": 1,
+      "maintainers": [
+        "Yang-Yin734"
+      ],
+      "status": "verified",
+      "lastVerified": "2026-12-28",
+      "notes": "2026-12-28 批量扩容（专科）：官网·通知公告，实测通过质检（5 条有效通知）；collectOnly=true"
+    },
+    {
+      "id": "4150011848",
+      "name": "重庆电力高等专科学校",
+      "city": "重庆",
+      "presets": [
+        "config/schools/4150011848.yaml"
+      ],
+      "sources": 1,
+      "maintainers": [
+        "Yang-Yin734"
+      ],
+      "status": "verified",
+      "lastVerified": "2026-12-28",
+      "notes": "2026-12-28 批量扩容（专科）：官网·通知公告，实测通过质检（3 条有效通知）；collectOnly=true"
+    },
+    {
+      "id": "4150013967",
+      "name": "重庆工商职业学院",
+      "city": "重庆",
+      "presets": [
+        "config/schools/4150013967.yaml"
+      ],
+      "sources": 1,
+      "maintainers": [
+        "Yang-Yin734"
+      ],
+      "status": "verified",
+      "lastVerified": "2026-12-28",
+      "notes": "2026-12-28 批量扩容（专科）：教务处·通知公告，实测通过质检（7 条有效通知）；collectOnly=true"
+    },
+    {
+      "id": "4150014246",
+      "name": "重庆商务职业学院",
+      "city": "重庆",
+      "presets": [
+        "config/schools/4150014246.yaml"
+      ],
+      "sources": 1,
+      "maintainers": [
+        "Yang-Yin734"
+      ],
+      "status": "verified",
+      "lastVerified": "2026-12-28",
+      "notes": "2026-12-28 批量扩容（专科）：官网·通知公告，实测通过质检（4 条有效通知）；collectOnly=true"
+    },
+    {
+      "id": "4135011314",
+      "name": "漳州职业技术学院",
+      "city": "漳州市",
+      "presets": [
+        "config/schools/4135011314.yaml"
+      ],
+      "sources": 1,
+      "maintainers": [
+        "Yang-Yin734"
+      ],
+      "status": "verified",
+      "lastVerified": "2026-12-28",
+      "notes": "2026-12-28 批量扩容（专科）：官网·通知公告，实测通过质检（8 条有效通知）；collectOnly=true"
+    },
+    {
+      "id": "4135013770",
+      "name": "泉州经贸职业技术学院",
+      "city": "泉州市",
+      "presets": [
+        "config/schools/4135013770.yaml"
+      ],
+      "sources": 1,
+      "maintainers": [
+        "Yang-Yin734"
+      ],
+      "status": "verified",
+      "lastVerified": "2026-12-28",
+      "notes": "2026-12-28 批量扩容（专科）：官网·通知公告，实测通过质检（4 条有效通知）；collectOnly=true"
+    },
+    {
+      "id": "4135013969",
+      "name": "福建生物工程职业技术学院",
+      "city": "福州市",
+      "presets": [
+        "config/schools/4135013969.yaml"
+      ],
+      "sources": 1,
+      "maintainers": [
+        "Yang-Yin734"
+      ],
+      "status": "verified",
+      "lastVerified": "2026-12-28",
+      "notes": "2026-12-28 批量扩容（专科）：官网·通知公告，实测通过质检（4 条有效通知）；collectOnly=true"
+    },
+    {
+      "id": "4135014110",
+      "name": "漳州城市职业学院",
+      "city": "漳州市",
+      "presets": [
+        "config/schools/4135014110.yaml"
+      ],
+      "sources": 1,
+      "maintainers": [
+        "Yang-Yin734"
+      ],
+      "status": "verified",
+      "lastVerified": "2026-12-28",
+      "notes": "2026-12-28 批量扩容（专科）：官网·通知公告，实测通过质检（9 条有效通知）；collectOnly=true"
+    },
+    {
+      "id": "4162012833",
+      "name": "兰州职业技术学院",
+      "city": "兰州市",
+      "presets": [
+        "config/schools/4162012833.yaml"
+      ],
+      "sources": 1,
+      "maintainers": [
+        "Yang-Yin734"
+      ],
+      "status": "verified",
+      "lastVerified": "2026-12-28",
+      "notes": "2026-12-28 批量扩容（专科）：教务处·通知公告，实测通过质检（8 条有效通知）；collectOnly=true"
+    },
+    {
+      "id": "4162013955",
+      "name": "甘肃畜牧工程职业技术学院",
+      "city": "武威市",
+      "presets": [
+        "config/schools/4162013955.yaml"
+      ],
+      "sources": 1,
+      "maintainers": [
+        "Yang-Yin734"
+      ],
+      "status": "verified",
+      "lastVerified": "2026-12-28",
+      "notes": "2026-12-28 批量扩容（专科）：官网·通知公告，实测通过质检（6 条有效通知）；collectOnly=true"
+    },
+    {
+      "id": "4144012572",
+      "name": "广东科学技术职业学院",
+      "city": "广州市",
+      "presets": [
+        "config/schools/4144012572.yaml"
+      ],
+      "sources": 1,
+      "maintainers": [
+        "Yang-Yin734"
+      ],
+      "status": "verified",
+      "lastVerified": "2026-12-28",
+      "notes": "2026-12-28 批量扩容（专科）：官网·通知公告，实测通过质检（12 条有效通知）；collectOnly=true"
+    },
+    {
+      "id": "4162014517",
+      "name": "甘肃卫生职业学院",
+      "city": "兰州市",
+      "presets": [
+        "config/schools/4162014517.yaml"
+      ],
+      "sources": 1,
+      "maintainers": [
+        "Yang-Yin734"
+      ],
+      "status": "verified",
+      "lastVerified": "2026-12-28",
+      "notes": "2026-12-28 批量扩容（专科）：官网·通知公告，实测通过质检（8 条有效通知）；collectOnly=true"
+    },
+    {
+      "id": "4162014376",
+      "name": "白银矿冶职业技术学院",
+      "city": "白银市",
+      "presets": [
+        "config/schools/4162014376.yaml"
+      ],
+      "sources": 1,
+      "maintainers": [
+        "Yang-Yin734"
+      ],
+      "status": "verified",
+      "lastVerified": "2026-12-28",
+      "notes": "2026-12-28 批量扩容（专科）：官网·通知公告，实测通过质检（8 条有效通知）；collectOnly=true"
+    },
+    {
+      "id": "4144013708",
+      "name": "广州体育职业技术学院",
+      "city": "广州市",
+      "presets": [
+        "config/schools/4144013708.yaml"
+      ],
+      "sources": 1,
+      "maintainers": [
+        "Yang-Yin734"
+      ],
+      "status": "verified",
+      "lastVerified": "2026-12-28",
+      "notes": "2026-12-28 批量扩容（专科）：教务处·通知公告，实测通过质检（9 条有效通知）；collectOnly=true"
+    },
+    {
+      "id": "4144013713",
+      "name": "珠海城市职业技术学院",
+      "city": "珠海市",
+      "presets": [
+        "config/schools/4144013713.yaml"
+      ],
+      "sources": 1,
+      "maintainers": [
+        "Yang-Yin734"
+      ],
+      "status": "verified",
+      "lastVerified": "2026-12-28",
+      "notes": "2026-12-28 批量扩容（专科）：官网·通知公告，实测通过质检（5 条有效通知）；collectOnly=true"
+    },
+    {
+      "id": "4144013929",
+      "name": "广州城市职业学院",
+      "city": "广州市",
+      "presets": [
+        "config/schools/4144013929.yaml"
+      ],
+      "sources": 1,
+      "maintainers": [
+        "Yang-Yin734"
+      ],
+      "status": "verified",
+      "lastVerified": "2026-12-28",
+      "notes": "2026-12-28 批量扩容（专科）：官网·通知公告，实测通过质检（12 条有效通知）；collectOnly=true"
+    },
+    {
+      "id": "4144014263",
+      "name": "东莞职业技术学院",
+      "city": "东莞市",
+      "presets": [
+        "config/schools/4144014263.yaml"
+      ],
+      "sources": 1,
+      "maintainers": [
+        "Yang-Yin734"
+      ],
+      "status": "verified",
+      "lastVerified": "2026-12-28",
+      "notes": "2026-12-28 批量扩容（专科）：官网·通知公告，实测通过质检（14 条有效通知）；collectOnly=true"
+    },
+    {
+      "id": "4145010867",
+      "name": "广西机电职业技术学院",
+      "city": "南宁市",
+      "presets": [
+        "config/schools/4145010867.yaml"
+      ],
+      "sources": 1,
+      "maintainers": [
+        "Yang-Yin734"
+      ],
+      "status": "verified",
+      "lastVerified": "2026-12-28",
+      "notes": "2026-12-28 批量扩容（专科）：官网·通知公告，实测通过质检（16 条有效通知）；collectOnly=true"
+    },
+    {
+      "id": "4144014845",
+      "name": "深圳城市职业学院",
+      "city": "深圳市",
+      "presets": [
+        "config/schools/4144014845.yaml"
+      ],
+      "sources": 1,
+      "maintainers": [
+        "Yang-Yin734"
+      ],
+      "status": "verified",
+      "lastVerified": "2026-12-28",
+      "notes": "2026-12-28 批量扩容（专科）：官网·通知公告，实测通过质检（9 条有效通知）；collectOnly=true"
+    },
+    {
+      "id": "4145011608",
+      "name": "广西水利电力职业技术学院",
+      "city": "南宁市",
+      "presets": [
+        "config/schools/4145011608.yaml"
+      ],
+      "sources": 1,
+      "maintainers": [
+        "Yang-Yin734"
+      ],
+      "status": "verified",
+      "lastVerified": "2026-12-28",
+      "notes": "2026-12-28 批量扩容（专科）：官网·通知公告，实测通过质检（5 条有效通知）；collectOnly=true"
+    },
+    {
+      "id": "4145013522",
+      "name": "广西现代职业技术学院",
+      "city": "河池市",
+      "presets": [
+        "config/schools/4145013522.yaml"
+      ],
+      "sources": 1,
+      "maintainers": [
+        "Yang-Yin734"
+      ],
+      "status": "verified",
+      "lastVerified": "2026-12-28",
+      "notes": "2026-12-28 批量扩容（专科）：官网·通知公告，实测通过质检（10 条有效通知）；collectOnly=true"
+    },
+    {
+      "id": "4152012336",
+      "name": "贵州电子信息职业技术学院",
+      "city": "黔东南苗族侗族自治州",
+      "presets": [
+        "config/schools/4152012336.yaml"
+      ],
+      "sources": 1,
+      "maintainers": [
+        "Yang-Yin734"
+      ],
+      "status": "verified",
+      "lastVerified": "2026-12-28",
+      "notes": "2026-12-28 批量扩容（专科）：官网·通知公告，实测通过质检（13 条有效通知）；collectOnly=true"
+    },
+    {
+      "id": "4145013138",
+      "name": "广西建设职业技术学院",
+      "city": "南宁市",
+      "presets": [
+        "config/schools/4145013138.yaml"
+      ],
+      "sources": 1,
+      "maintainers": [
+        "Yang-Yin734"
+      ],
+      "status": "verified",
+      "lastVerified": "2026-12-28",
+      "notes": "2026-12-28 批量扩容（专科）：官网·通知公告，实测通过质检（9 条有效通知）；collectOnly=true"
+    },
+    {
+      "id": "4152011663",
+      "name": "黔南民族医学高等专科学校",
+      "city": "黔南布依族苗族自治州",
+      "presets": [
+        "config/schools/4152011663.yaml"
+      ],
+      "sources": 1,
+      "maintainers": [
+        "Yang-Yin734"
+      ],
+      "status": "verified",
+      "lastVerified": "2026-12-28",
+      "notes": "2026-12-28 批量扩容（专科）：官网·通知公告，实测通过质检（10 条有效通知）；collectOnly=true"
+    },
+    {
+      "id": "4152014129",
+      "name": "贵阳职业技术学院",
+      "city": "贵阳市",
+      "presets": [
+        "config/schools/4152014129.yaml"
+      ],
+      "sources": 1,
+      "maintainers": [
+        "Yang-Yin734"
+      ],
+      "status": "verified",
+      "lastVerified": "2026-12-28",
+      "notes": "2026-12-28 批量扩容（专科）：官网·通知公告，实测通过质检（3 条有效通知）；collectOnly=true"
+    },
+    {
+      "id": "4152014578",
+      "name": "贵州电子商务职业技术学院",
+      "city": "贵阳市",
+      "presets": [
+        "config/schools/4152014578.yaml"
+      ],
+      "sources": 1,
+      "maintainers": [
+        "Yang-Yin734"
+      ],
+      "status": "verified",
+      "lastVerified": "2026-12-28",
+      "notes": "2026-12-28 批量扩容（专科）：官网·通知公告，实测通过质检（5 条有效通知）；collectOnly=true"
+    },
+    {
+      "id": "4152014580",
+      "name": "贵州电子科技职业学院",
+      "city": "贵阳市",
+      "presets": [
+        "config/schools/4152014580.yaml"
+      ],
+      "sources": 1,
+      "maintainers": [
+        "Yang-Yin734"
+      ],
+      "status": "verified",
+      "lastVerified": "2026-12-28",
+      "notes": "2026-12-28 批量扩容（专科）：官网·通知公告，实测通过质检（14 条有效通知）；collectOnly=true"
+    },
+    {
+      "id": "4152014616",
+      "name": "贵州经贸职业技术学院",
+      "city": "黔南布依族苗族自治州",
+      "presets": [
+        "config/schools/4152014616.yaml"
+      ],
+      "sources": 1,
+      "maintainers": [
+        "Yang-Yin734"
+      ],
+      "status": "verified",
+      "lastVerified": "2026-12-28",
+      "notes": "2026-12-28 批量扩容（专科）：官网·通知公告，实测通过质检（3 条有效通知）；collectOnly=true"
+    },
+    {
+      "id": "4152014613",
+      "name": "贵州装备制造职业学院",
+      "city": "贵阳市",
+      "presets": [
+        "config/schools/4152014613.yaml"
+      ],
+      "sources": 1,
+      "maintainers": [
+        "Yang-Yin734"
+      ],
+      "status": "verified",
+      "lastVerified": "2026-12-28",
+      "notes": "2026-12-28 批量扩容（专科）：官网·通知公告，实测通过质检（14 条有效通知）；collectOnly=true"
+    },
+    {
+      "id": "4146011999",
+      "name": "海南职业技术学院",
+      "city": "海口市",
+      "presets": [
+        "config/schools/4146011999.yaml"
+      ],
+      "sources": 1,
+      "maintainers": [
+        "Yang-Yin734"
+      ],
+      "status": "verified",
+      "lastVerified": "2026-12-28",
+      "notes": "2026-12-28 批量扩容（专科）：教务处·通知公告，实测通过质检（9 条有效通知）；collectOnly=true"
+    },
+    {
+      "id": "4146013875",
+      "name": "海南经贸职业技术学院",
+      "city": "海口市",
+      "presets": [
+        "config/schools/4146013875.yaml"
+      ],
+      "sources": 1,
+      "maintainers": [
+        "Yang-Yin734"
+      ],
+      "status": "verified",
+      "lastVerified": "2026-12-28",
+      "notes": "2026-12-28 批量扩容（专科）：官网·通知公告，实测通过质检（16 条有效通知）；collectOnly=true"
+    },
+    {
+      "id": "4113012352",
+      "name": "河北软件职业技术学院",
+      "city": "保定市",
+      "presets": [
+        "config/schools/4113012352.yaml"
+      ],
+      "sources": 1,
+      "maintainers": [
+        "Yang-Yin734"
+      ],
+      "status": "verified",
+      "lastVerified": "2026-12-28",
+      "notes": "2026-12-28 批量扩容（专科）：官网·通知公告，实测通过质检（3 条有效通知）；collectOnly=true"
+    },
+    {
+      "id": "4113012408",
+      "name": "河北政法职业学院",
+      "city": "石家庄市",
+      "presets": [
+        "config/schools/4113012408.yaml"
+      ],
+      "sources": 1,
+      "maintainers": [
+        "Yang-Yin734"
+      ],
+      "status": "verified",
+      "lastVerified": "2026-12-28",
+      "notes": "2026-12-28 批量扩容（专科）：官网·通知公告，实测通过质检（4 条有效通知）；collectOnly=true"
+    },
+    {
+      "id": "4113012415",
+      "name": "沧州职业技术学院",
+      "city": "沧州市",
+      "presets": [
+        "config/schools/4113012415.yaml"
+      ],
+      "sources": 1,
+      "maintainers": [
+        "Yang-Yin734"
+      ],
+      "status": "verified",
+      "lastVerified": "2026-12-28",
+      "notes": "2026-12-28 批量扩容（专科）：官网·通知公告，实测通过质检（4 条有效通知）；collectOnly=true"
+    },
+    {
+      "id": "4113012786",
+      "name": "衡水职业技术学院",
+      "city": "衡水市",
+      "presets": [
+        "config/schools/4113012786.yaml"
+      ],
+      "sources": 1,
+      "maintainers": [
+        "Yang-Yin734"
+      ],
+      "status": "verified",
+      "lastVerified": "2026-12-28",
+      "notes": "2026-12-28 批量扩容（专科）：官网·通知公告，实测通过质检（9 条有效通知）；collectOnly=true"
+    },
+    {
+      "id": "4113012418",
+      "name": "河北能源职业技术学院",
+      "city": "唐山市",
+      "presets": [
+        "config/schools/4113012418.yaml"
+      ],
+      "sources": 1,
+      "maintainers": [
+        "Yang-Yin734"
+      ],
+      "status": "verified",
+      "lastVerified": "2026-12-28",
+      "notes": "2026-12-28 批量扩容（专科）：教务处·通知公告，实测通过质检（10 条有效通知）；collectOnly=true"
+    },
+    {
+      "id": "4146013577",
+      "name": "海南外国语职业学院",
+      "city": "文昌市",
+      "presets": [
+        "config/schools/4146013577.yaml"
+      ],
+      "sources": 1,
+      "maintainers": [
+        "Yang-Yin734"
+      ],
+      "status": "verified",
+      "lastVerified": "2026-12-28",
+      "notes": "2026-12-28 批量扩容（专科）：官网·通知公告，实测通过质检（5 条有效通知）；collectOnly=true"
+    },
+    {
+      "id": "4113013392",
+      "name": "保定电力职业技术学院",
+      "city": "保定市",
+      "presets": [
+        "config/schools/4113013392.yaml"
+      ],
+      "sources": 1,
+      "maintainers": [
+        "Yang-Yin734"
+      ],
+      "status": "verified",
+      "lastVerified": "2026-12-28",
+      "notes": "2026-12-28 批量扩容（专科）：官网·通知公告，实测通过质检（6 条有效通知）；collectOnly=true"
+    },
+    {
+      "id": "4113012424",
+      "name": "石家庄铁路职业技术学院",
+      "city": "石家庄市",
+      "presets": [
+        "config/schools/4113012424.yaml"
+      ],
+      "sources": 1,
+      "maintainers": [
+        "Yang-Yin734"
+      ],
+      "status": "verified",
+      "lastVerified": "2026-12-28",
+      "notes": "2026-12-28 批量扩容（专科）：官网·通知公告，实测通过质检（9 条有效通知）；collectOnly=true"
+    },
+    {
+      "id": "4141010824",
+      "name": "河南职业技术学院",
+      "city": "郑州市",
+      "presets": [
+        "config/schools/4141010824.yaml"
+      ],
+      "sources": 1,
+      "maintainers": [
+        "Yang-Yin734"
+      ],
+      "status": "verified",
+      "lastVerified": "2026-12-28",
+      "notes": "2026-12-28 批量扩容（专科）：教务处·通知公告，实测通过质检（4 条有效通知）；collectOnly=true"
+    },
+    {
+      "id": "4141011522",
+      "name": "焦作大学",
+      "city": "焦作市",
+      "presets": [
+        "config/schools/4141011522.yaml"
+      ],
+      "sources": 1,
+      "maintainers": [
+        "Yang-Yin734"
+      ],
+      "status": "verified",
+      "lastVerified": "2026-12-28",
+      "notes": "2026-12-28 批量扩容（专科）：官网·通知公告，实测通过质检（6 条有效通知）；collectOnly=true"
+    },
+    {
+      "id": "4141011787",
+      "name": "濮阳职业技术学院",
+      "city": "濮阳市",
+      "presets": [
+        "config/schools/4141011787.yaml"
+      ],
+      "sources": 1,
+      "maintainers": [
+        "Yang-Yin734"
+      ],
+      "status": "verified",
+      "lastVerified": "2026-12-28",
+      "notes": "2026-12-28 批量扩容（专科）：官网·通知公告，实测通过质检（8 条有效通知）；collectOnly=true"
+    },
+    {
+      "id": "4141011828",
+      "name": "郑州电力高等专科学校",
+      "city": "郑州市",
+      "presets": [
+        "config/schools/4141011828.yaml"
+      ],
+      "sources": 1,
+      "maintainers": [
+        "Yang-Yin734"
+      ],
+      "status": "verified",
+      "lastVerified": "2026-12-28",
+      "notes": "2026-12-28 批量扩容（专科）：官网·通知公告，实测通过质检（10 条有效通知）；collectOnly=true"
+    },
+    {
+      "id": "4141012745",
+      "name": "商丘职业技术学院",
+      "city": "商丘市",
+      "presets": [
+        "config/schools/4141012745.yaml"
+      ],
+      "sources": 1,
+      "maintainers": [
+        "Yang-Yin734"
+      ],
+      "status": "verified",
+      "lastVerified": "2026-12-28",
+      "notes": "2026-12-28 批量扩容（专科）：官网·通知公告，实测通过质检（6 条有效通知）；collectOnly=true"
+    },
+    {
+      "id": "4141012748",
+      "name": "平顶山工业职业技术学院",
+      "city": "平顶山市",
+      "presets": [
+        "config/schools/4141012748.yaml"
+      ],
+      "sources": 1,
+      "maintainers": [
+        "Yang-Yin734"
+      ],
+      "status": "verified",
+      "lastVerified": "2026-12-28",
+      "notes": "2026-12-28 批量扩容（专科）：官网·通知公告，实测通过质检（8 条有效通知）；collectOnly=true"
+    },
+    {
+      "id": "4141012067",
+      "name": "许昌职业技术学院",
+      "city": "许昌市",
+      "presets": [
+        "config/schools/4141012067.yaml"
+      ],
+      "sources": 1,
+      "maintainers": [
+        "Yang-Yin734"
+      ],
+      "status": "verified",
+      "lastVerified": "2026-12-28",
+      "notes": "2026-12-28 批量扩容（专科）：教务处·通知公告，实测通过质检（13 条有效通知）；collectOnly=true"
+    },
+    {
+      "id": "4141012793",
+      "name": "鹤壁职业技术学院",
+      "city": "鹤壁市",
+      "presets": [
+        "config/schools/4141012793.yaml"
+      ],
+      "sources": 1,
+      "maintainers": [
+        "Yang-Yin734"
+      ],
+      "status": "verified",
+      "lastVerified": "2026-12-28",
+      "notes": "2026-12-28 批量扩容（专科）：官网·通知公告，实测通过质检（3 条有效通知）；collectOnly=true"
+    },
+    {
+      "id": "4141013781",
+      "name": "南阳医学高等专科学校",
+      "city": "南阳市",
+      "presets": [
+        "config/schools/4141013781.yaml"
+      ],
+      "sources": 1,
+      "maintainers": [
+        "Yang-Yin734"
+      ],
+      "status": "verified",
+      "lastVerified": "2026-12-28",
+      "notes": "2026-12-28 批量扩容（专科）：官网·通知公告，实测通过质检（5 条有效通知）；collectOnly=true"
+    },
+    {
+      "id": "4141013791",
+      "name": "郑州旅游职业学院",
+      "city": "郑州市",
+      "presets": [
+        "config/schools/4141013791.yaml"
+      ],
+      "sources": 1,
+      "maintainers": [
+        "Yang-Yin734"
+      ],
+      "status": "verified",
+      "lastVerified": "2026-12-28",
+      "notes": "2026-12-28 批量扩容（专科）：官网·通知公告，实测通过质检（8 条有效通知）；collectOnly=true"
+    },
+    {
+      "id": "4141014348",
+      "name": "河南机电职业学院",
+      "city": "郑州市",
+      "presets": [
+        "config/schools/4141014348.yaml"
+      ],
+      "sources": 1,
+      "maintainers": [
+        "Yang-Yin734"
+      ],
+      "status": "verified",
+      "lastVerified": "2026-12-28",
+      "notes": "2026-12-28 批量扩容（专科）：官网·通知公告，实测通过质检（8 条有效通知）；collectOnly=true"
+    },
+    {
+      "id": "4141014466",
+      "name": "河南医学高等专科学校",
+      "city": "郑州市",
+      "presets": [
+        "config/schools/4141014466.yaml"
+      ],
+      "sources": 1,
+      "maintainers": [
+        "Yang-Yin734"
+      ],
+      "status": "verified",
+      "lastVerified": "2026-12-28",
+      "notes": "2026-12-28 批量扩容（专科）：教务处·通知公告，实测通过质检（20 条有效通知）；collectOnly=true"
+    },
+    {
+      "id": "4123011449",
+      "name": "黑龙江职业学院",
+      "city": "哈尔滨市",
+      "presets": [
+        "config/schools/4123011449.yaml"
+      ],
+      "sources": 1,
+      "maintainers": [
+        "Yang-Yin734"
+      ],
+      "status": "verified",
+      "lastVerified": "2026-12-28",
+      "notes": "2026-12-28 批量扩容（专科）：官网·通知公告，实测通过质检（5 条有效通知）；collectOnly=true"
+    },
+    {
+      "id": "4123014540",
+      "name": "黑龙江冰雪体育职业学院",
+      "city": "哈尔滨市",
+      "presets": [
+        "config/schools/4123014540.yaml"
+      ],
+      "sources": 1,
+      "maintainers": [
+        "Yang-Yin734"
+      ],
+      "status": "verified",
+      "lastVerified": "2026-12-28",
+      "notes": "2026-12-28 批量扩容（专科）：官网·通知公告，实测通过质检（6 条有效通知）；collectOnly=true"
+    },
+    {
+      "id": "4142010955",
+      "name": "黄冈职业技术学院",
+      "city": "黄冈市",
+      "presets": [
+        "config/schools/4142010955.yaml"
+      ],
+      "sources": 1,
+      "maintainers": [
+        "Yang-Yin734"
+      ],
+      "status": "verified",
+      "lastVerified": "2026-12-28",
+      "notes": "2026-12-28 批量扩容（专科）：官网·通知公告，实测通过质检（12 条有效通知）；collectOnly=true"
+    },
+    {
+      "id": "4142011334",
+      "name": "湖北工业职业技术学院",
+      "city": "十堰市",
+      "presets": [
+        "config/schools/4142011334.yaml"
+      ],
+      "sources": 1,
+      "maintainers": [
+        "Yang-Yin734"
+      ],
+      "status": "verified",
+      "lastVerified": "2026-12-28",
+      "notes": "2026-12-28 批量扩容（专科）：官网·通知公告，实测通过质检（7 条有效通知）；collectOnly=true"
+    },
+    {
+      "id": "4142012051",
+      "name": "湖北职业技术学院",
+      "city": "孝感市",
+      "presets": [
+        "config/schools/4142012051.yaml"
+      ],
+      "sources": 1,
+      "maintainers": [
+        "Yang-Yin734"
+      ],
+      "status": "verified",
+      "lastVerified": "2026-12-28",
+      "notes": "2026-12-28 批量扩容（专科）：官网·通知公告，实测通过质检（9 条有效通知）；collectOnly=true"
+    },
+    {
+      "id": "4142012052",
+      "name": "武汉船舶职业技术学院",
+      "city": "武汉市",
+      "presets": [
+        "config/schools/4142012052.yaml"
+      ],
+      "sources": 1,
+      "maintainers": [
+        "Yang-Yin734"
+      ],
+      "status": "verified",
+      "lastVerified": "2026-12-28",
+      "notes": "2026-12-28 批量扩容（专科）：官网·通知公告，实测通过质检（5 条有效通知）；collectOnly=true"
+    },
+    {
+      "id": "4142012347",
+      "name": "恩施职业技术学院",
+      "city": "恩施土家族苗族自治州",
+      "presets": [
+        "config/schools/4142012347.yaml"
+      ],
+      "sources": 1,
+      "maintainers": [
+        "Yang-Yin734"
+      ],
+      "status": "verified",
+      "lastVerified": "2026-12-28",
+      "notes": "2026-12-28 批量扩容（专科）：官网·通知公告，实测通过质检（7 条有效通知）；collectOnly=true"
+    },
+    {
+      "id": "4142012980",
+      "name": "随州职业技术学院",
+      "city": "随州市",
+      "presets": [
+        "config/schools/4142012980.yaml"
+      ],
+      "sources": 1,
+      "maintainers": [
+        "Yang-Yin734"
+      ],
+      "status": "verified",
+      "lastVerified": "2026-12-28",
+      "notes": "2026-12-28 批量扩容（专科）：官网·通知公告，实测通过质检（4 条有效通知）；collectOnly=true"
+    },
+    {
+      "id": "4142012982",
+      "name": "湖北水利水电职业技术学院",
+      "city": "武汉市",
+      "presets": [
+        "config/schools/4142012982.yaml"
+      ],
+      "sources": 1,
+      "maintainers": [
+        "Yang-Yin734"
+      ],
+      "status": "verified",
+      "lastVerified": "2026-12-28",
+      "notes": "2026-12-28 批量扩容（专科）：教务处·通知公告，实测通过质检（8 条有效通知）；collectOnly=true"
+    },
+    {
+      "id": "4142013265",
+      "name": "咸宁职业技术学院",
+      "city": "咸宁市",
+      "presets": [
+        "config/schools/4142013265.yaml"
+      ],
+      "sources": 1,
+      "maintainers": [
+        "Yang-Yin734"
+      ],
+      "status": "verified",
+      "lastVerified": "2026-12-28",
+      "notes": "2026-12-28 批量扩容（专科）：教务处·通知公告，实测通过质检（18 条有效通知）；collectOnly=true"
+    },
+    {
+      "id": "4142014119",
+      "name": "湖北科技职业学院",
+      "city": "武汉市",
+      "presets": [
+        "config/schools/4142014119.yaml"
+      ],
+      "sources": 1,
+      "maintainers": [
+        "Yang-Yin734"
+      ],
+      "status": "verified",
+      "lastVerified": "2026-12-28",
+      "notes": "2026-12-28 批量扩容（专科）：官网·通知公告，实测通过质检（10 条有效通知）；collectOnly=true"
+    },
+    {
+      "id": "4143010865",
+      "name": "湖南信息职业技术学院",
+      "city": "长沙市",
+      "presets": [
+        "config/schools/4143010865.yaml"
+      ],
+      "sources": 1,
+      "maintainers": [
+        "Yang-Yin734"
+      ],
+      "status": "verified",
+      "lastVerified": "2026-12-28",
+      "notes": "2026-12-28 批量扩容（专科）：官网·通知公告，实测通过质检（7 条有效通知）；collectOnly=true"
+    },
+    {
+      "id": "4142014197",
+      "name": "湖北工程职业学院",
+      "city": "黄石市",
+      "presets": [
+        "config/schools/4142014197.yaml"
+      ],
+      "sources": 1,
+      "maintainers": [
+        "Yang-Yin734"
+      ],
+      "status": "verified",
+      "lastVerified": "2026-12-28",
+      "notes": "2026-12-28 批量扩容（专科）：官网·通知公告，实测通过质检（7 条有效通知）；collectOnly=true"
+    },
+    {
+      "id": "4143012300",
+      "name": "湖南大众传媒职业技术学院",
+      "city": "长沙市",
+      "presets": [
+        "config/schools/4143012300.yaml"
+      ],
+      "sources": 1,
+      "maintainers": [
+        "Yang-Yin734"
+      ],
+      "status": "verified",
+      "lastVerified": "2026-12-28",
+      "notes": "2026-12-28 批量扩容（专科）：教务处·通知公告，实测通过质检（28 条有效通知）；collectOnly=true"
+    },
+    {
+      "id": "4143012397",
+      "name": "湖南交通职业技术学院",
+      "city": "长沙市",
+      "presets": [
+        "config/schools/4143012397.yaml"
+      ],
+      "sources": 1,
+      "maintainers": [
+        "Yang-Yin734"
+      ],
+      "status": "verified",
+      "lastVerified": "2026-12-28",
+      "notes": "2026-12-28 批量扩容（专科）：官网·通知公告，实测通过质检（4 条有效通知）；collectOnly=true"
+    },
+    {
+      "id": "4143012304",
+      "name": "湖南科技职业学院",
+      "city": "长沙市",
+      "presets": [
+        "config/schools/4143012304.yaml"
+      ],
+      "sources": 1,
+      "maintainers": [
+        "Yang-Yin734"
+      ],
+      "status": "verified",
+      "lastVerified": "2026-12-28",
+      "notes": "2026-12-28 批量扩容（专科）：官网·通知公告，实测通过质检（8 条有效通知）；collectOnly=true"
+    },
+    {
+      "id": "4143013031",
+      "name": "长沙环境保护职业技术学院",
+      "city": "长沙市",
+      "presets": [
+        "config/schools/4143013031.yaml"
+      ],
+      "sources": 1,
+      "maintainers": [
+        "Yang-Yin734"
+      ],
+      "status": "verified",
+      "lastVerified": "2026-12-28",
+      "notes": "2026-12-28 批量扩容（专科）：官网·通知公告，实测通过质检（4 条有效通知）；collectOnly=true"
+    },
+    {
+      "id": "4143012739",
+      "name": "湖南环境生物职业技术学院",
+      "city": "衡阳市",
+      "presets": [
+        "config/schools/4143012739.yaml"
+      ],
+      "sources": 1,
+      "maintainers": [
+        "Yang-Yin734"
+      ],
+      "status": "verified",
+      "lastVerified": "2026-12-28",
+      "notes": "2026-12-28 批量扩容（专科）：教务处·通知公告，实测通过质检（17 条有效通知）；collectOnly=true"
+    },
+    {
+      "id": "4143013039",
+      "name": "常德职业技术学院",
+      "city": "常德市",
+      "presets": [
+        "config/schools/4143013039.yaml"
+      ],
+      "sources": 1,
+      "maintainers": [
+        "Yang-Yin734"
+      ],
+      "status": "verified",
+      "lastVerified": "2026-12-28",
+      "notes": "2026-12-28 批量扩容（专科）：官网·通知公告，实测通过质检（15 条有效通知）；collectOnly=true"
+    },
+    {
+      "id": "4143013808",
+      "name": "益阳职业技术学院",
+      "city": "益阳市",
+      "presets": [
+        "config/schools/4143013808.yaml"
+      ],
+      "sources": 1,
+      "maintainers": [
+        "Yang-Yin734"
+      ],
+      "status": "verified",
+      "lastVerified": "2026-12-28",
+      "notes": "2026-12-28 批量扩容（专科）：官网·通知公告，实测通过质检（3 条有效通知）；collectOnly=true"
+    },
+    {
+      "id": "4143013037",
+      "name": "怀化职业技术学院",
+      "city": "怀化市",
+      "presets": [
+        "config/schools/4143013037.yaml"
+      ],
+      "sources": 1,
+      "maintainers": [
+        "Yang-Yin734"
+      ],
+      "status": "verified",
+      "lastVerified": "2026-12-28",
+      "notes": "2026-12-28 批量扩容（专科）：教务处·通知公告，实测通过质检（10 条有效通知）；collectOnly=true"
+    },
+    {
+      "id": "4143014359",
+      "name": "湖南食品药品职业学院",
+      "city": "长沙市",
+      "presets": [
+        "config/schools/4143014359.yaml"
+      ],
+      "sources": 1,
+      "maintainers": [
+        "Yang-Yin734"
+      ],
+      "status": "verified",
+      "lastVerified": "2026-12-28",
+      "notes": "2026-12-28 批量扩容（专科）：官网·通知公告，实测通过质检（14 条有效通知）；collectOnly=true"
+    },
+    {
+      "id": "4143014360",
+      "name": "湖南有色金属职业技术学院",
+      "city": "株洲市",
+      "presets": [
+        "config/schools/4143014360.yaml"
+      ],
+      "sources": 1,
+      "maintainers": [
+        "Yang-Yin734"
+      ],
+      "status": "verified",
+      "lastVerified": "2026-12-28",
+      "notes": "2026-12-28 批量扩容（专科）：官网·通知公告，实测通过质检（4 条有效通知）；collectOnly=true"
+    },
+    {
+      "id": "4122011440",
+      "name": "长春金融高等专科学校",
+      "city": "长春市",
+      "presets": [
+        "config/schools/4122011440.yaml"
+      ],
+      "sources": 1,
+      "maintainers": [
+        "Yang-Yin734"
+      ],
+      "status": "verified",
+      "lastVerified": "2026-12-28",
+      "notes": "2026-12-28 批量扩容（专科）：官网·通知公告，实测通过质检（4 条有效通知）；collectOnly=true"
+    },
+    {
+      "id": "4122012903",
+      "name": "吉林工业职业技术学院",
+      "city": "吉林市",
+      "presets": [
+        "config/schools/4122012903.yaml"
+      ],
+      "sources": 1,
+      "maintainers": [
+        "Yang-Yin734"
+      ],
+      "status": "verified",
+      "lastVerified": "2026-12-28",
+      "notes": "2026-12-28 批量扩容（专科）：官网·通知公告，实测通过质检（10 条有效通知）；collectOnly=true"
+    },
+    {
+      "id": "4122012904",
+      "name": "吉林工程职业学院",
+      "city": "四平市",
+      "presets": [
+        "config/schools/4122012904.yaml"
+      ],
+      "sources": 1,
+      "maintainers": [
+        "Yang-Yin734"
+      ],
+      "status": "verified",
+      "lastVerified": "2026-12-28",
+      "notes": "2026-12-28 批量扩容（专科）：官网·通知公告，实测通过质检（12 条有效通知）；collectOnly=true"
+    },
+    {
+      "id": "4122014190",
+      "name": "长白山职业技术学院",
+      "city": "白山市",
+      "presets": [
+        "config/schools/4122014190.yaml"
+      ],
+      "sources": 1,
+      "maintainers": [
+        "Yang-Yin734"
+      ],
+      "status": "verified",
+      "lastVerified": "2026-12-28",
+      "notes": "2026-12-28 批量扩容（专科）：官网·通知公告，实测通过质检（14 条有效通知）；collectOnly=true"
+    },
+    {
+      "id": "3632000466",
+      "name": "盐城幼儿师范高等专科学校",
+      "city": "盐城市",
+      "presets": [
+        "config/schools/3632000466.yaml"
+      ],
+      "sources": 1,
+      "maintainers": [
+        "Yang-Yin734"
+      ],
+      "status": "verified",
+      "lastVerified": "2026-12-28",
+      "notes": "2026-12-28 批量扩容（专科）：教务处·通知公告，实测通过质检（11 条有效通知）；collectOnly=true"
+    },
+    {
+      "id": "4143014071",
+      "name": "湖南电气职业技术学院",
+      "city": "湘潭市",
+      "presets": [
+        "config/schools/4143014071.yaml"
+      ],
+      "sources": 1,
+      "maintainers": [
+        "Yang-Yin734"
+      ],
+      "status": "verified",
+      "lastVerified": "2026-12-28",
+      "notes": "2026-12-28 批量扩容（专科）：官网·通知公告，实测通过质检（7 条有效通知）；collectOnly=true"
+    },
+    {
+      "id": "4132011051",
+      "name": "镇江市高等专科学校",
+      "city": "镇江市",
+      "presets": [
+        "config/schools/4132011051.yaml"
+      ],
+      "sources": 1,
+      "maintainers": [
+        "Yang-Yin734"
+      ],
+      "status": "verified",
+      "lastVerified": "2026-12-28",
+      "notes": "2026-12-28 批量扩容（专科）：教务处·通知公告，实测通过质检（8 条有效通知）；collectOnly=true"
+    },
+    {
+      "id": "4132011288",
+      "name": "沙洲职业工学院",
+      "city": "苏州市",
+      "presets": [
+        "config/schools/4132011288.yaml"
+      ],
+      "sources": 1,
+      "maintainers": [
+        "Yang-Yin734"
+      ],
+      "status": "verified",
+      "lastVerified": "2026-12-28",
+      "notes": "2026-12-28 批量扩容（专科）：官网·通知公告，实测通过质检（7 条有效通知）；collectOnly=true"
+    },
+    {
+      "id": "4132012106",
+      "name": "泰州职业技术学院",
+      "city": "泰州市",
+      "presets": [
+        "config/schools/4132012106.yaml"
+      ],
+      "sources": 1,
+      "maintainers": [
+        "Yang-Yin734"
+      ],
+      "status": "verified",
+      "lastVerified": "2026-12-28",
+      "notes": "2026-12-28 批量扩容（专科）：官网·通知公告，实测通过质检（4 条有效通知）；collectOnly=true"
+    },
+    {
+      "id": "4132012684",
+      "name": "南通科技职业学院",
+      "city": "南通市",
+      "presets": [
+        "config/schools/4132012684.yaml"
+      ],
+      "sources": 1,
+      "maintainers": [
+        "Yang-Yin734"
+      ],
+      "status": "verified",
+      "lastVerified": "2026-12-28",
+      "notes": "2026-12-28 批量扩容（专科）：官网·通知公告，实测通过质检（3 条有效通知）；collectOnly=true"
+    },
+    {
+      "id": "4132012317",
+      "name": "常州信息职业技术学院",
+      "city": "常州市",
+      "presets": [
+        "config/schools/4132012317.yaml"
+      ],
+      "sources": 1,
+      "maintainers": [
+        "Yang-Yin734"
+      ],
+      "status": "verified",
+      "lastVerified": "2026-12-28",
+      "notes": "2026-12-28 批量扩容（专科）：教务处·通知公告，实测通过质检（8 条有效通知）；collectOnly=true"
+    },
+    {
+      "id": "4132012804",
+      "name": "南京交通职业技术学院",
+      "city": "南京市",
+      "presets": [
+        "config/schools/4132012804.yaml"
+      ],
+      "sources": 1,
+      "maintainers": [
+        "Yang-Yin734"
+      ],
+      "status": "verified",
+      "lastVerified": "2026-12-28",
+      "notes": "2026-12-28 批量扩容（专科）：官网·通知公告，实测通过质检（15 条有效通知）；collectOnly=true"
+    },
+    {
+      "id": "4132012807",
+      "name": "常州纺织服装职业技术学院",
+      "city": "常州市",
+      "presets": [
+        "config/schools/4132012807.yaml"
+      ],
+      "sources": 1,
+      "maintainers": [
+        "Yang-Yin734"
+      ],
+      "status": "verified",
+      "lastVerified": "2026-12-28",
+      "notes": "2026-12-28 批量扩容（专科）：官网·通知公告，实测通过质检（11 条有效通知）；collectOnly=true"
+    },
+    {
+      "id": "4132012809",
+      "name": "苏州工业园区职业技术学院",
+      "city": "苏州市",
+      "presets": [
+        "config/schools/4132012809.yaml"
+      ],
+      "sources": 1,
+      "maintainers": [
+        "Yang-Yin734"
+      ],
+      "status": "verified",
+      "lastVerified": "2026-12-28",
+      "notes": "2026-12-28 批量扩容（专科）：官网·通知公告，实测通过质检（12 条有效通知）；collectOnly=true"
+    },
+    {
+      "id": "4132012920",
+      "name": "南京科技职业学院",
+      "city": "南京市",
+      "presets": [
+        "config/schools/4132012920.yaml"
+      ],
+      "sources": 1,
+      "maintainers": [
+        "Yang-Yin734"
+      ],
+      "status": "verified",
+      "lastVerified": "2026-12-28",
+      "notes": "2026-12-28 批量扩容（专科）：官网·通知公告，实测通过质检（3 条有效通知）；collectOnly=true"
+    },
+    {
+      "id": "4132013103",
+      "name": "江苏农林职业技术学院",
+      "city": "镇江市",
+      "presets": [
+        "config/schools/4132013103.yaml"
+      ],
+      "sources": 1,
+      "maintainers": [
+        "Yang-Yin734"
+      ],
+      "status": "verified",
+      "lastVerified": "2026-12-28",
+      "notes": "2026-12-28 批量扩容（专科）：官网·通知公告，实测通过质检（7 条有效通知）；collectOnly=true"
+    },
+    {
+      "id": "4132013106",
+      "name": "南京铁道职业技术学院",
+      "city": "南京市",
+      "presets": [
+        "config/schools/4132013106.yaml"
+      ],
+      "sources": 1,
+      "maintainers": [
+        "Yang-Yin734"
+      ],
+      "status": "verified",
+      "lastVerified": "2026-12-28",
+      "notes": "2026-12-28 批量扩容（专科）：官网·通知公告，实测通过质检（10 条有效通知）；collectOnly=true"
+    },
+    {
+      "id": "4132013107",
+      "name": "徐州工业职业技术学院",
+      "city": "徐州市",
+      "presets": [
+        "config/schools/4132013107.yaml"
+      ],
+      "sources": 1,
+      "maintainers": [
+        "Yang-Yin734"
+      ],
+      "status": "verified",
+      "lastVerified": "2026-12-28",
+      "notes": "2026-12-28 批量扩容（专科）：官网·通知公告，实测通过质检（6 条有效通知）；collectOnly=true"
+    },
+    {
+      "id": "4132013749",
+      "name": "无锡工艺职业技术学院",
+      "city": "无锡市",
+      "presets": [
+        "config/schools/4132013749.yaml"
+      ],
+      "sources": 1,
+      "maintainers": [
+        "Yang-Yin734"
+      ],
+      "status": "verified",
+      "lastVerified": "2026-12-28",
+      "notes": "2026-12-28 批量扩容（专科）：官网·通知公告，实测通过质检（5 条有效通知）；collectOnly=true"
+    },
+    {
+      "id": "4132013962",
+      "name": "苏州百年职业学院",
+      "city": "苏州市",
+      "presets": [
+        "config/schools/4132013962.yaml"
+      ],
+      "sources": 1,
+      "maintainers": [
+        "Yang-Yin734"
+      ],
+      "status": "verified",
+      "lastVerified": "2026-12-28",
+      "notes": "2026-12-28 批量扩容（专科）：官网·通知公告，实测通过质检（13 条有效通知）；collectOnly=true"
+    },
+    {
+      "id": "4132014329",
+      "name": "徐州幼儿师范高等专科学校",
+      "city": "徐州市",
+      "presets": [
+        "config/schools/4132014329.yaml"
+      ],
+      "sources": 1,
+      "maintainers": [
+        "Yang-Yin734"
+      ],
+      "status": "verified",
+      "lastVerified": "2026-12-28",
+      "notes": "2026-12-28 批量扩容（专科）：官网·通知公告，实测通过质检（4 条有效通知）；collectOnly=true"
+    },
+    {
+      "id": "4132014493",
+      "name": "南通师范高等专科学校",
+      "city": "南通市",
+      "presets": [
+        "config/schools/4132014493.yaml"
+      ],
+      "sources": 1,
+      "maintainers": [
+        "Yang-Yin734"
+      ],
+      "status": "verified",
+      "lastVerified": "2026-12-28",
+      "notes": "2026-12-28 批量扩容（专科）：官网·通知公告，实测通过质检（9 条有效通知）；collectOnly=true"
+    },
+    {
+      "id": "4132014541",
+      "name": "江苏护理职业学院",
+      "city": "淮安市",
+      "presets": [
+        "config/schools/4132014541.yaml"
+      ],
+      "sources": 1,
+      "maintainers": [
+        "Yang-Yin734"
+      ],
+      "status": "verified",
+      "lastVerified": "2026-12-28",
+      "notes": "2026-12-28 批量扩容（专科）：官网·通知公告，实测通过质检（12 条有效通知）；collectOnly=true"
+    },
+    {
+      "id": "4132014542",
+      "name": "江苏财会职业学院",
+      "city": "连云港市",
+      "presets": [
+        "config/schools/4132014542.yaml"
+      ],
+      "sources": 1,
+      "maintainers": [
+        "Yang-Yin734"
+      ],
+      "status": "verified",
+      "lastVerified": "2026-12-28",
+      "notes": "2026-12-28 批量扩容（专科）：官网·通知公告，实测通过质检（4 条有效通知）；collectOnly=true"
+    },
+    {
+      "id": "4136012929",
+      "name": "江西司法警官职业学院",
+      "city": "南昌市",
+      "presets": [
+        "config/schools/4136012929.yaml"
+      ],
+      "sources": 1,
+      "maintainers": [
+        "Yang-Yin734"
+      ],
+      "status": "verified",
+      "lastVerified": "2026-12-28",
+      "notes": "2026-12-28 批量扩容（专科）：官网·通知公告，实测通过质检（6 条有效通知）；collectOnly=true"
+    },
+    {
+      "id": "4136012941",
+      "name": "江西财经职业学院",
+      "city": "九江市",
+      "presets": [
+        "config/schools/4136012941.yaml"
+      ],
+      "sources": 1,
+      "maintainers": [
+        "Yang-Yin734"
+      ],
+      "status": "verified",
+      "lastVerified": "2026-12-28",
+      "notes": "2026-12-28 批量扩容（专科）：官网·通知公告，实测通过质检（14 条有效通知）；collectOnly=true"
+    },
+    {
+      "id": "4136013424",
+      "name": "宜春职业技术学院",
+      "city": "宜春市",
+      "presets": [
+        "config/schools/4136013424.yaml"
+      ],
+      "sources": 1,
+      "maintainers": [
+        "Yang-Yin734"
+      ],
+      "status": "verified",
+      "lastVerified": "2026-12-28",
+      "notes": "2026-12-28 批量扩容（专科）：官网·通知公告，实测通过质检（7 条有效通知）；collectOnly=true"
+    },
+    {
+      "id": "4121010182",
+      "name": "铁岭师范高等专科学校",
+      "city": "铁岭市",
+      "presets": [
+        "config/schools/4121010182.yaml"
+      ],
+      "sources": 1,
+      "maintainers": [
+        "Yang-Yin734"
+      ],
+      "status": "verified",
+      "lastVerified": "2026-12-28",
+      "notes": "2026-12-28 批量扩容（专科）：官网·通知公告，实测通过质检（6 条有效通知）；collectOnly=true"
+    },
+    {
+      "id": "4121011500",
+      "name": "辽宁省交通高等专科学校",
+      "city": "沈阳市",
+      "presets": [
+        "config/schools/4121011500.yaml"
+      ],
+      "sources": 1,
+      "maintainers": [
+        "Yang-Yin734"
+      ],
+      "status": "verified",
+      "lastVerified": "2026-12-28",
+      "notes": "2026-12-28 批量扩容（专科）：官网·通知公告，实测通过质检（3 条有效通知）；collectOnly=true"
+    },
+    {
+      "id": "4121012063",
+      "name": "盘锦职业技术学院",
+      "city": "盘锦市",
+      "presets": [
+        "config/schools/4121012063.yaml"
+      ],
+      "sources": 1,
+      "maintainers": [
+        "Yang-Yin734"
+      ],
+      "status": "verified",
+      "lastVerified": "2026-12-28",
+      "notes": "2026-12-28 批量扩容（专科）：官网·通知公告，实测通过质检（17 条有效通知）；collectOnly=true"
+    },
+    {
+      "id": "4115012673",
+      "name": "内蒙古电子信息职业技术学院",
+      "city": "呼和浩特市",
+      "presets": [
+        "config/schools/4115012673.yaml"
+      ],
+      "sources": 1,
+      "maintainers": [
+        "Yang-Yin734"
+      ],
+      "status": "verified",
+      "lastVerified": "2026-12-28",
+      "notes": "2026-12-28 批量扩容（专科）：官网·通知公告，实测通过质检（3 条有效通知）；collectOnly=true"
+    },
+    {
+      "id": "4115013741",
+      "name": "科尔沁艺术职业学院",
+      "city": "通辽市",
+      "presets": [
+        "config/schools/4115013741.yaml"
+      ],
+      "sources": 1,
+      "maintainers": [
+        "Yang-Yin734"
+      ],
+      "status": "verified",
+      "lastVerified": "2026-12-28",
+      "notes": "2026-12-28 批量扩容（专科）：教务处·通知公告，实测通过质检（15 条有效通知）；collectOnly=true"
+    },
+    {
+      "id": "4115014339",
+      "name": "阿拉善职业技术学院",
+      "city": "阿拉善盟",
+      "presets": [
+        "config/schools/4115014339.yaml"
+      ],
+      "sources": 1,
+      "maintainers": [
+        "Yang-Yin734"
+      ],
+      "status": "verified",
+      "lastVerified": "2026-12-28",
+      "notes": "2026-12-28 批量扩容（专科）：教务处·通知公告，实测通过质检（8 条有效通知）；collectOnly=true"
+    },
+    {
+      "id": "4115014248",
+      "name": "鄂尔多斯职业学院",
+      "city": "鄂尔多斯市",
+      "presets": [
+        "config/schools/4115014248.yaml"
+      ],
+      "sources": 1,
+      "maintainers": [
+        "Yang-Yin734"
+      ],
+      "status": "verified",
+      "lastVerified": "2026-12-28",
+      "notes": "2026-12-28 批量扩容（专科）：官网·通知公告，实测通过质检（7 条有效通知）；collectOnly=true"
+    },
+    {
+      "id": "4164013151",
+      "name": "宁夏建设职业技术学院",
+      "city": "银川市",
+      "presets": [
+        "config/schools/4164013151.yaml"
+      ],
+      "sources": 1,
+      "maintainers": [
+        "Yang-Yin734"
+      ],
+      "status": "verified",
+      "lastVerified": "2026-12-28",
+      "notes": "2026-12-28 批量扩容（专科）：官网·通知公告，实测通过质检（5 条有效通知）；collectOnly=true"
+    },
+    {
+      "id": "4164014377",
+      "name": "宁夏葡萄酒与防沙治沙职业技术学院",
+      "city": "银川市",
+      "presets": [
+        "config/schools/4164014377.yaml"
+      ],
+      "sources": 1,
+      "maintainers": [
+        "Yang-Yin734"
+      ],
+      "status": "verified",
+      "lastVerified": "2026-12-28",
+      "notes": "2026-12-28 批量扩容（专科）：官网·通知公告，实测通过质检（13 条有效通知）；collectOnly=true"
+    },
+    {
+      "id": "4137010444",
+      "name": "菏泽医学专科学校",
+      "city": "菏泽市",
+      "presets": [
+        "config/schools/4137010444.yaml"
+      ],
+      "sources": 1,
+      "maintainers": [
+        "Yang-Yin734"
+      ],
+      "status": "verified",
+      "lastVerified": "2026-12-28",
+      "notes": "2026-12-28 批量扩容（专科）：官网·通知公告，实测通过质检（3 条有效通知）；collectOnly=true"
+    },
+    {
+      "id": "4137012062",
+      "name": "日照职业技术学院",
+      "city": "日照市",
+      "presets": [
+        "config/schools/4137012062.yaml"
+      ],
+      "sources": 1,
+      "maintainers": [
+        "Yang-Yin734"
+      ],
+      "status": "verified",
+      "lastVerified": "2026-12-28",
+      "notes": "2026-12-28 批量扩容（专科）：官网·通知公告，实测通过质检（3 条有效通知）；collectOnly=true"
+    },
+    {
+      "id": "4137012328",
+      "name": "山东职业学院",
+      "city": "济南市",
+      "presets": [
+        "config/schools/4137012328.yaml"
+      ],
+      "sources": 1,
+      "maintainers": [
+        "Yang-Yin734"
+      ],
+      "status": "verified",
+      "lastVerified": "2026-12-28",
+      "notes": "2026-12-28 批量扩容（专科）：官网·通知公告，实测通过质检（6 条有效通知）；collectOnly=true"
+    },
+    {
+      "id": "4137012330",
+      "name": "莱芜职业技术学院",
+      "city": "济南市",
+      "presets": [
+        "config/schools/4137012330.yaml"
+      ],
+      "sources": 1,
+      "maintainers": [
+        "Yang-Yin734"
+      ],
+      "status": "verified",
+      "lastVerified": "2026-12-28",
+      "notes": "2026-12-28 批量扩容（专科）：教务处·通知公告，实测通过质检（15 条有效通知）；collectOnly=true"
+    },
+    {
+      "id": "4137012335",
+      "name": "济宁职业技术学院",
+      "city": "济宁市",
+      "presets": [
+        "config/schools/4137012335.yaml"
+      ],
+      "sources": 1,
+      "maintainers": [
+        "Yang-Yin734"
+      ],
+      "status": "verified",
+      "lastVerified": "2026-12-28",
+      "notes": "2026-12-28 批量扩容（专科）：官网·通知公告，实测通过质检（18 条有效通知）；collectOnly=true"
+    },
+    {
+      "id": "4137012819",
+      "name": "山东科技职业学院",
+      "city": "潍坊市",
+      "presets": [
+        "config/schools/4137012819.yaml"
+      ],
+      "sources": 1,
+      "maintainers": [
+        "Yang-Yin734"
+      ],
+      "status": "verified",
+      "lastVerified": "2026-12-28",
+      "notes": "2026-12-28 批量扩容（专科）：官网·通知公告，实测通过质检（4 条有效通知）；collectOnly=true"
+    },
+    {
+      "id": "4137013010",
+      "name": "山东外贸职业学院",
+      "city": "青岛市",
+      "presets": [
+        "config/schools/4137013010.yaml"
+      ],
+      "sources": 1,
+      "maintainers": [
+        "Yang-Yin734"
+      ],
+      "status": "verified",
+      "lastVerified": "2026-12-28",
+      "notes": "2026-12-28 批量扩容（专科）：教务处·通知公告，实测通过质检（8 条有效通知）；collectOnly=true"
+    },
+    {
+      "id": "4137013777",
+      "name": "淄博师范高等专科学校",
+      "city": "淄博市",
+      "presets": [
+        "config/schools/4137013777.yaml"
+      ],
+      "sources": 1,
+      "maintainers": [
+        "Yang-Yin734"
+      ],
+      "status": "verified",
+      "lastVerified": "2026-12-28",
+      "notes": "2026-12-28 批量扩容（专科）：教务处·通知公告，实测通过质检（6 条有效通知）；collectOnly=true"
+    },
+    {
+      "id": "4137012441",
+      "name": "聊城职业技术学院",
+      "city": "聊城市",
+      "presets": [
+        "config/schools/4137012441.yaml"
+      ],
+      "sources": 1,
+      "maintainers": [
+        "Yang-Yin734"
+      ],
+      "status": "verified",
+      "lastVerified": "2026-12-28",
+      "notes": "2026-12-28 批量扩容（专科）：官网·通知公告，实测通过质检（3 条有效通知）；collectOnly=true"
+    },
+    {
+      "id": "4137014196",
+      "name": "枣庄职业学院",
+      "city": "枣庄市",
+      "presets": [
+        "config/schools/4137014196.yaml"
+      ],
+      "sources": 1,
+      "maintainers": [
+        "Yang-Yin734"
+      ],
+      "status": "verified",
+      "lastVerified": "2026-12-28",
+      "notes": "2026-12-28 批量扩容（专科）：官网·通知公告，实测通过质检（14 条有效通知）；collectOnly=true"
+    },
+    {
+      "id": "4137014081",
+      "name": "烟台汽车工程职业学院",
+      "city": "烟台市",
+      "presets": [
+        "config/schools/4137014081.yaml"
+      ],
+      "sources": 1,
+      "maintainers": [
+        "Yang-Yin734"
+      ],
+      "status": "verified",
+      "lastVerified": "2026-12-28",
+      "notes": "2026-12-28 批量扩容（专科）：官网·通知公告，实测通过质检（15 条有效通知）；collectOnly=true"
+    },
+    {
+      "id": "4114011630",
+      "name": "山西省财政税务专科学校",
+      "city": "太原市",
+      "presets": [
+        "config/schools/4114011630.yaml"
+      ],
+      "sources": 1,
+      "maintainers": [
+        "Yang-Yin734"
+      ],
+      "status": "verified",
+      "lastVerified": "2026-12-28",
+      "notes": "2026-12-28 批量扩容（专科）：官网·通知公告，实测通过质检（11 条有效通知）；collectOnly=true"
+    },
+    {
+      "id": "4114013698",
+      "name": "山西管理职业学院",
+      "city": "临汾市",
+      "presets": [
+        "config/schools/4114013698.yaml"
+      ],
+      "sources": 1,
+      "maintainers": [
+        "Yang-Yin734"
+      ],
+      "status": "verified",
+      "lastVerified": "2026-12-28",
+      "notes": "2026-12-28 批量扩容（专科）：官网·通知公告，实测通过质检（5 条有效通知）；collectOnly=true"
+    },
+    {
+      "id": "4161012828",
+      "name": "西安航空职业技术学院",
+      "city": "西安市",
+      "presets": [
+        "config/schools/4161012828.yaml"
+      ],
+      "sources": 1,
+      "maintainers": [
+        "Yang-Yin734"
+      ],
+      "status": "verified",
+      "lastVerified": "2026-12-28",
+      "notes": "2026-12-28 批量扩容（专科）：官网·通知公告，实测通过质检（12 条有效通知）；collectOnly=true"
+    },
+    {
+      "id": "4161012830",
+      "name": "陕西交通职业技术学院",
+      "city": "西安市",
+      "presets": [
+        "config/schools/4161012830.yaml"
+      ],
+      "sources": 1,
+      "maintainers": [
+        "Yang-Yin734"
+      ],
+      "status": "verified",
+      "lastVerified": "2026-12-28",
+      "notes": "2026-12-28 批量扩容（专科）：官网·通知公告，实测通过质检（7 条有效通知）；collectOnly=true"
+    },
+    {
+      "id": "4161013945",
+      "name": "西安铁路职业技术学院",
+      "city": "西安市",
+      "presets": [
+        "config/schools/4161013945.yaml"
+      ],
+      "sources": 1,
+      "maintainers": [
+        "Yang-Yin734"
+      ],
+      "status": "verified",
+      "lastVerified": "2026-12-28",
+      "notes": "2026-12-28 批量扩容（专科）：官网·通知公告，实测通过质检（8 条有效通知）；collectOnly=true"
+    },
+    {
+      "id": "4161013947",
+      "name": "西安职业技术学院",
+      "city": "西安市",
+      "presets": [
+        "config/schools/4161013947.yaml"
+      ],
+      "sources": 1,
+      "maintainers": [
+        "Yang-Yin734"
+      ],
+      "status": "verified",
+      "lastVerified": "2026-12-28",
+      "notes": "2026-12-28 批量扩容（专科）：官网·通知公告，实测通过质检（5 条有效通知）；collectOnly=true"
+    },
+    {
+      "id": "4161013952",
+      "name": "安康职业技术学院",
+      "city": "安康市",
+      "presets": [
+        "config/schools/4161013952.yaml"
+      ],
+      "sources": 1,
+      "maintainers": [
+        "Yang-Yin734"
+      ],
+      "status": "verified",
+      "lastVerified": "2026-12-28",
+      "notes": "2026-12-28 批量扩容（专科）：官网·通知公告，实测通过质检（3 条有效通知）；collectOnly=true"
+    },
+    {
+      "id": "4161014318",
+      "name": "榆林职业技术学院",
+      "city": "榆林市",
+      "presets": [
+        "config/schools/4161014318.yaml"
+      ],
+      "sources": 1,
+      "maintainers": [
+        "Yang-Yin734"
+      ],
+      "status": "verified",
+      "lastVerified": "2026-12-28",
+      "notes": "2026-12-28 批量扩容（专科）：官网·通知公告，实测通过质检（13 条有效通知）；collectOnly=true"
+    },
+    {
+      "id": "4131010275",
+      "name": "上海旅游高等专科学校",
+      "city": "上海",
+      "presets": [
+        "config/schools/4131010275.yaml"
+      ],
+      "sources": 1,
+      "maintainers": [
+        "Yang-Yin734"
+      ],
+      "status": "verified",
+      "lastVerified": "2026-12-28",
+      "notes": "2026-12-28 批量扩容（专科）：官网·通知公告，实测通过质检（13 条有效通知）；collectOnly=true"
+    },
+    {
+      "id": "4131012588",
+      "name": "上海工艺美术职业学院",
+      "city": "上海",
+      "presets": [
+        "config/schools/4131012588.yaml"
+      ],
+      "sources": 1,
+      "maintainers": [
+        "Yang-Yin734"
+      ],
+      "status": "verified",
+      "lastVerified": "2026-12-28",
+      "notes": "2026-12-28 批量扩容（专科）：官网·通知公告，实测通过质检（6 条有效通知）；collectOnly=true"
+    },
+    {
+      "id": "4131012912",
+      "name": "上海农林职业技术学院",
+      "city": "上海",
+      "presets": [
+        "config/schools/4131012912.yaml"
+      ],
+      "sources": 1,
+      "maintainers": [
+        "Yang-Yin734"
+      ],
+      "status": "verified",
+      "lastVerified": "2026-12-28",
+      "notes": "2026-12-28 批量扩容（专科）：官网·通知公告，实测通过质检（14 条有效通知）；collectOnly=true"
+    },
+    {
+      "id": "4151012640",
+      "name": "内江职业技术学院",
+      "city": "内江市",
+      "presets": [
+        "config/schools/4151012640.yaml"
+      ],
+      "sources": 1,
+      "maintainers": [
+        "Yang-Yin734"
+      ],
+      "status": "verified",
+      "lastVerified": "2026-12-28",
+      "notes": "2026-12-28 批量扩容（专科）：官网·通知公告，实测通过质检（6 条有效通知）；collectOnly=true"
+    },
+    {
+      "id": "4151012637",
+      "name": "四川化工职业技术学院",
+      "city": "泸州市",
+      "presets": [
+        "config/schools/4151012637.yaml"
+      ],
+      "sources": 1,
+      "maintainers": [
+        "Yang-Yin734"
+      ],
+      "status": "verified",
+      "lastVerified": "2026-12-28",
+      "notes": "2026-12-28 批量扩容（专科）：教务处·通知公告，实测通过质检（10 条有效通知）；collectOnly=true"
+    },
+    {
+      "id": "4151012761",
+      "name": "四川交通职业技术学院",
+      "city": "成都市",
+      "presets": [
+        "config/schools/4151012761.yaml"
+      ],
+      "sources": 1,
+      "maintainers": [
+        "Yang-Yin734"
+      ],
+      "status": "verified",
+      "lastVerified": "2026-12-28",
+      "notes": "2026-12-28 批量扩容（专科）：官网·通知公告，实测通过质检（11 条有效通知）；collectOnly=true"
+    },
+    {
+      "id": "4151012767",
+      "name": "达州职业技术学院",
+      "city": "达州市",
+      "presets": [
+        "config/schools/4151012767.yaml"
+      ],
+      "sources": 1,
+      "maintainers": [
+        "Yang-Yin734"
+      ],
+      "status": "verified",
+      "lastVerified": "2026-12-28",
+      "notes": "2026-12-28 批量扩容（专科）：官网·通知公告，实测通过质检（14 条有效通知）；collectOnly=true"
+    },
+    {
+      "id": "4151012967",
+      "name": "泸州职业技术学院",
+      "city": "泸州市",
+      "presets": [
+        "config/schools/4151012967.yaml"
+      ],
+      "sources": 1,
+      "maintainers": [
+        "Yang-Yin734"
+      ],
+      "status": "verified",
+      "lastVerified": "2026-12-28",
+      "notes": "2026-12-28 批量扩容（专科）：官网·通知公告，实测通过质检（5 条有效通知）；collectOnly=true"
+    },
+    {
+      "id": "4151013813",
+      "name": "四川司法警官职业学院",
+      "city": "德阳市",
+      "presets": [
+        "config/schools/4151013813.yaml"
+      ],
+      "sources": 1,
+      "maintainers": [
+        "Yang-Yin734"
+      ],
+      "status": "verified",
+      "lastVerified": "2026-12-28",
+      "notes": "2026-12-28 批量扩容（专科）：官网·通知公告，实测通过质检（3 条有效通知）；collectOnly=true"
+    },
+    {
+      "id": "4151013814",
+      "name": "广安职业技术学院",
+      "city": "广安市",
+      "presets": [
+        "config/schools/4151013814.yaml"
+      ],
+      "sources": 1,
+      "maintainers": [
+        "Yang-Yin734"
+      ],
+      "status": "verified",
+      "lastVerified": "2026-12-28",
+      "notes": "2026-12-28 批量扩容（专科）：官网·通知公告，实测通过质检（15 条有效通知）；collectOnly=true"
+    },
+    {
+      "id": "4151014007",
+      "name": "四川艺术职业学院",
+      "city": "成都市",
+      "presets": [
+        "config/schools/4151014007.yaml"
+      ],
+      "sources": 1,
+      "maintainers": [
+        "Yang-Yin734"
+      ],
+      "status": "verified",
+      "lastVerified": "2026-12-28",
+      "notes": "2026-12-28 批量扩容（专科）：官网·通知公告，实测通过质检（4 条有效通知）；collectOnly=true"
+    },
+    {
+      "id": "4151014086",
+      "name": "四川文化产业职业学院",
+      "city": "成都市",
+      "presets": [
+        "config/schools/4151014086.yaml"
+      ],
+      "sources": 1,
+      "maintainers": [
+        "Yang-Yin734"
+      ],
+      "status": "verified",
+      "lastVerified": "2026-12-28",
+      "notes": "2026-12-28 批量扩容（专科）：教务处·通知公告，实测通过质检（10 条有效通知）；collectOnly=true"
+    },
+    {
+      "id": "4112012721",
+      "name": "天津机电职业技术学院",
+      "city": "天津",
+      "presets": [
+        "config/schools/4112012721.yaml"
+      ],
+      "sources": 1,
+      "maintainers": [
+        "Yang-Yin734"
+      ],
+      "status": "verified",
+      "lastVerified": "2026-12-28",
+      "notes": "2026-12-28 批量扩容（专科）：官网·通知公告，实测通过质检（10 条有效通知）；collectOnly=true"
+    },
+    {
+      "id": "4112012722",
+      "name": "天津现代职业技术学院",
+      "city": "天津",
+      "presets": [
+        "config/schools/4112012722.yaml"
+      ],
+      "sources": 1,
+      "maintainers": [
+        "Yang-Yin734"
+      ],
+      "status": "verified",
+      "lastVerified": "2026-12-28",
+      "notes": "2026-12-28 批量扩容（专科）：官网·通知公告，实测通过质检（6 条有效通知）；collectOnly=true"
+    },
+    {
+      "id": "4112012788",
+      "name": "天津商务职业学院",
+      "city": "天津",
+      "presets": [
+        "config/schools/4112012788.yaml"
+      ],
+      "sources": 1,
+      "maintainers": [
+        "Yang-Yin734"
+      ],
+      "status": "verified",
+      "lastVerified": "2026-12-28",
+      "notes": "2026-12-28 批量扩容（专科）：官网·通知公告，实测通过质检（13 条有效通知）；collectOnly=true"
+    },
+    {
+      "id": "4112012880",
+      "name": "天津医学高等专科学校",
+      "city": "天津",
+      "presets": [
+        "config/schools/4112012880.yaml"
+      ],
+      "sources": 1,
+      "maintainers": [
+        "Yang-Yin734"
+      ],
+      "status": "verified",
+      "lastVerified": "2026-12-28",
+      "notes": "2026-12-28 批量扩容（专科）：官网·通知公告，实测通过质检（6 条有效通知）；collectOnly=true"
+    },
+    {
+      "id": "4112013863",
+      "name": "天津铁道职业技术学院",
+      "city": "天津",
+      "presets": [
+        "config/schools/4112013863.yaml"
+      ],
+      "sources": 1,
+      "maintainers": [
+        "Yang-Yin734"
+      ],
+      "status": "verified",
+      "lastVerified": "2026-12-28",
+      "notes": "2026-12-28 批量扩容（专科）：官网·通知公告，实测通过质检（10 条有效通知）；collectOnly=true"
+    },
+    {
+      "id": "4165014138",
+      "name": "新疆职业大学",
+      "city": "乌鲁木齐市",
+      "presets": [
+        "config/schools/4165014138.yaml"
+      ],
+      "sources": 1,
+      "maintainers": [
+        "Yang-Yin734"
+      ],
+      "status": "verified",
+      "lastVerified": "2026-12-28",
+      "notes": "2026-12-28 批量扩容（专科）：官网·通知公告，实测通过质检（4 条有效通知）；collectOnly=true"
+    },
+    {
+      "id": "4133012647",
+      "name": "浙江同济科技职业学院",
+      "city": "杭州市",
+      "presets": [
+        "config/schools/4133012647.yaml"
+      ],
+      "sources": 1,
+      "maintainers": [
+        "Yang-Yin734"
+      ],
+      "status": "verified",
+      "lastVerified": "2026-12-28",
+      "notes": "2026-12-28 批量扩容（专科）：教务处·通知公告，实测通过质检（20 条有效通知）；collectOnly=true"
+    },
+    {
+      "id": "4133012866",
+      "name": "浙江经济职业技术学院",
+      "city": "杭州市",
+      "presets": [
+        "config/schools/4133012866.yaml"
+      ],
+      "sources": 1,
+      "maintainers": [
+        "Yang-Yin734"
+      ],
+      "status": "verified",
+      "lastVerified": "2026-12-28",
+      "notes": "2026-12-28 批量扩容（专科）：教务处·通知公告，实测通过质检（14 条有效通知）；collectOnly=true"
+    },
+    {
+      "id": "4133013026",
+      "name": "杭州科技职业技术学院",
+      "city": "杭州市",
+      "presets": [
+        "config/schools/4133013026.yaml"
+      ],
+      "sources": 1,
+      "maintainers": [
+        "Yang-Yin734"
+      ],
+      "status": "verified",
+      "lastVerified": "2026-12-28",
+      "notes": "2026-12-28 批量扩容（专科）：官网·通知公告，实测通过质检（6 条有效通知）；collectOnly=true"
+    },
+    {
+      "id": "4133013746",
+      "name": "台州科技职业学院",
+      "city": "台州市",
+      "presets": [
+        "config/schools/4133013746.yaml"
+      ],
+      "sources": 1,
+      "maintainers": [
+        "Yang-Yin734"
+      ],
+      "status": "verified",
+      "lastVerified": "2026-12-28",
+      "notes": "2026-12-28 批量扩容（专科）：官网·通知公告，实测通过质检（19 条有效通知）；collectOnly=true"
+    },
+    {
+      "id": "4133013853",
+      "name": "浙江国际海运职业技术学院",
+      "city": "舟山市",
+      "presets": [
+        "config/schools/4133013853.yaml"
+      ],
+      "sources": 1,
+      "maintainers": [
+        "Yang-Yin734"
+      ],
+      "status": "verified",
+      "lastVerified": "2026-12-28",
+      "notes": "2026-12-28 批量扩容（专科）：教务处·通知公告，实测通过质检（14 条有效通知）；collectOnly=true"
+    },
+    {
+      "id": "4133013854",
+      "name": "浙江体育职业技术学院",
+      "city": "杭州市",
+      "presets": [
+        "config/schools/4133013854.yaml"
+      ],
+      "sources": 1,
+      "maintainers": [
+        "Yang-Yin734"
+      ],
+      "status": "verified",
+      "lastVerified": "2026-12-28",
+      "notes": "2026-12-28 批量扩容（专科）：官网·通知公告，实测通过质检（10 条有效通知）；collectOnly=true"
+    },
+    {
+      "id": "4133014088",
+      "name": "温州科技职业学院",
+      "city": "温州市",
+      "presets": [
+        "config/schools/4133014088.yaml"
+      ],
+      "sources": 1,
+      "maintainers": [
+        "Yang-Yin734"
+      ],
+      "status": "verified",
+      "lastVerified": "2026-12-28",
+      "notes": "2026-12-28 批量扩容（专科）：官网·通知公告，实测通过质检（3 条有效通知）；collectOnly=true"
+    },
+    {
+      "id": "4134014133",
+      "name": "安徽绿海商务职业学院",
+      "city": "合肥市",
+      "presets": [
+        "config/schools/4134014133.yaml"
+      ],
+      "sources": 1,
+      "maintainers": [
+        "Yang-Yin734"
+      ],
+      "status": "verified",
+      "lastVerified": "2026-12-28",
+      "notes": "2026-12-28 批量扩容（专科）：官网·通知公告，实测通过质检（12 条有效通知）；collectOnly=true"
+    },
+    {
+      "id": "4134014210",
+      "name": "安徽现代信息工程职业学院",
+      "city": "淮南市",
+      "presets": [
+        "config/schools/4134014210.yaml"
+      ],
+      "sources": 1,
+      "maintainers": [
+        "Yang-Yin734"
+      ],
+      "status": "verified",
+      "lastVerified": "2026-12-28",
+      "notes": "2026-12-28 批量扩容（专科）：官网·通知公告，实测通过质检（13 条有效通知）；collectOnly=true"
+    },
+    {
+      "id": "4150014173",
+      "name": "重庆科创职业学院",
+      "city": "重庆",
+      "presets": [
+        "config/schools/4150014173.yaml"
+      ],
+      "sources": 1,
+      "maintainers": [
+        "Yang-Yin734"
+      ],
+      "status": "verified",
+      "lastVerified": "2026-12-28",
+      "notes": "2026-12-28 批量扩容（专科）：官网·通知公告，实测通过质检（9 条有效通知）；collectOnly=true"
+    },
+    {
+      "id": "4135011499",
+      "name": "福建华南女子职业学院",
+      "city": "福州市",
+      "presets": [
+        "config/schools/4135011499.yaml"
+      ],
+      "sources": 1,
+      "maintainers": [
+        "Yang-Yin734"
+      ],
+      "status": "verified",
+      "lastVerified": "2026-12-28",
+      "notes": "2026-12-28 批量扩容（专科）：官网·通知公告，实测通过质检（6 条有效通知）；collectOnly=true"
+    },
+    {
+      "id": "4135012927",
+      "name": "泉州华光职业学院",
+      "city": "泉州市",
+      "presets": [
+        "config/schools/4135012927.yaml"
+      ],
+      "sources": 1,
+      "maintainers": [
+        "Yang-Yin734"
+      ],
+      "status": "verified",
+      "lastVerified": "2026-12-28",
+      "notes": "2026-12-28 批量扩容（专科）：官网·通知公告，实测通过质检（7 条有效通知）；collectOnly=true"
+    },
+    {
+      "id": "4113013070",
+      "name": "石家庄财经职业学院",
+      "city": "石家庄市",
+      "presets": [
+        "config/schools/4113013070.yaml"
+      ],
+      "sources": 1,
+      "maintainers": [
+        "Yang-Yin734"
+      ],
+      "status": "verified",
+      "lastVerified": "2026-12-28",
+      "notes": "2026-12-28 批量扩容（专科）：官网·通知公告，实测通过质检（4 条有效通知）；collectOnly=true"
+    },
+    {
+      "id": "4144014268",
+      "name": "广州华夏职业学院",
+      "city": "广州市",
+      "presets": [
+        "config/schools/4144014268.yaml"
+      ],
+      "sources": 1,
+      "maintainers": [
+        "Yang-Yin734"
+      ],
+      "status": "verified",
+      "lastVerified": "2026-12-28",
+      "notes": "2026-12-28 批量扩容（专科）：官网·通知公告，实测通过质检（4 条有效通知）；collectOnly=true"
+    },
+    {
+      "id": "4146012717",
+      "name": "三亚城市职业学院",
+      "city": "三亚市",
+      "presets": [
+        "config/schools/4146012717.yaml"
+      ],
+      "sources": 1,
+      "maintainers": [
+        "Yang-Yin734"
+      ],
+      "status": "verified",
+      "lastVerified": "2026-12-28",
+      "notes": "2026-12-28 批量扩容（专科）：官网·通知公告，实测通过质检（14 条有效通知）；collectOnly=true"
+    },
+    {
+      "id": "4132013017",
+      "name": "江南影视艺术职业学院",
+      "city": "无锡市",
+      "presets": [
+        "config/schools/4132013017.yaml"
+      ],
+      "sources": 1,
+      "maintainers": [
+        "Yang-Yin734"
+      ],
+      "status": "verified",
+      "lastVerified": "2026-12-28",
+      "notes": "2026-12-28 批量扩容（专科）：官网·通知公告，实测通过质检（4 条有效通知）；collectOnly=true"
+    },
+    {
+      "id": "4132012919",
+      "name": "炎黄职业技术学院",
+      "city": "淮安市",
+      "presets": [
+        "config/schools/4132012919.yaml"
+      ],
+      "sources": 1,
+      "maintainers": [
+        "Yang-Yin734"
+      ],
+      "status": "verified",
+      "lastVerified": "2026-12-28",
+      "notes": "2026-12-28 批量扩容（专科）：官网·通知公告，实测通过质检（8 条有效通知）；collectOnly=true"
+    },
+    {
+      "id": "4132014293",
+      "name": "宿迁泽达职业技术学院",
+      "city": "宿迁市",
+      "presets": [
+        "config/schools/4132014293.yaml"
+      ],
+      "sources": 1,
+      "maintainers": [
+        "Yang-Yin734"
+      ],
+      "status": "verified",
+      "lastVerified": "2026-12-28",
+      "notes": "2026-12-28 批量扩容（专科）：官网·通知公告，实测通过质检（10 条有效通知）；collectOnly=true"
+    },
+    {
+      "id": "4115014337",
+      "name": "内蒙古能源职业学院",
+      "city": "呼和浩特市",
+      "presets": [
+        "config/schools/4115014337.yaml"
+      ],
+      "sources": 1,
+      "maintainers": [
+        "Yang-Yin734"
+      ],
+      "status": "verified",
+      "lastVerified": "2026-12-28",
+      "notes": "2026-12-28 批量扩容（专科）：官网·通知公告，实测通过质检（3 条有效通知）；collectOnly=true"
+    },
+    {
+      "id": "4161013122",
+      "name": "西安高新科技职业学院",
+      "city": "西安市",
+      "presets": [
+        "config/schools/4161013122.yaml"
+      ],
+      "sources": 1,
+      "maintainers": [
+        "Yang-Yin734"
+      ],
+      "status": "verified",
+      "lastVerified": "2026-12-28",
+      "notes": "2026-12-28 批量扩容（专科）：官网·通知公告，实测通过质检（8 条有效通知）；collectOnly=true"
+    },
+    {
+      "id": "4131010851",
+      "name": "上海东海职业技术学院",
+      "city": "上海",
+      "presets": [
+        "config/schools/4131010851.yaml"
+      ],
+      "sources": 1,
+      "maintainers": [
+        "Yang-Yin734"
+      ],
+      "status": "verified",
+      "lastVerified": "2026-12-28",
+      "notes": "2026-12-28 批量扩容（专科）：官网·通知公告，实测通过质检（14 条有效通知）；collectOnly=true"
+    },
+    {
+      "id": "4131012584",
+      "name": "上海民远职业技术学院",
+      "city": "上海",
+      "presets": [
+        "config/schools/4131012584.yaml"
+      ],
+      "sources": 1,
+      "maintainers": [
+        "Yang-Yin734"
+      ],
+      "status": "verified",
+      "lastVerified": "2026-12-28",
+      "notes": "2026-12-28 批量扩容（专科）：官网·通知公告，实测通过质检（19 条有效通知）；collectOnly=true"
+    },
+    {
+      "id": "4151012964",
+      "name": "四川国际标榜职业学院",
+      "city": "成都市",
+      "presets": [
+        "config/schools/4151012964.yaml"
+      ],
+      "sources": 1,
+      "maintainers": [
+        "Yang-Yin734"
+      ],
+      "status": "verified",
+      "lastVerified": "2026-12-28",
+      "notes": "2026-12-28 批量扩容（专科）：官网·通知公告，实测通过质检（3 条有效通知）；collectOnly=true"
+    },
+    {
+      "id": "4151014515",
+      "name": "四川西南航空职业学院",
+      "city": "成都市",
+      "presets": [
+        "config/schools/4151014515.yaml"
+      ],
+      "sources": 1,
+      "maintainers": [
+        "Yang-Yin734"
+      ],
+      "status": "verified",
+      "lastVerified": "2026-12-28",
+      "notes": "2026-12-28 批量扩容（专科）：官网·通知公告，实测通过质检（9 条有效通知）；collectOnly=true"
+    },
+    {
+      "id": "4211051161",
+      "name": "国家开放大学",
+      "city": "北京",
+      "presets": [
+        "config/schools/4211051161.yaml"
+      ],
+      "sources": 1,
+      "maintainers": [
+        "Yang-Yin734"
+      ],
+      "status": "verified",
+      "lastVerified": "2026-12-28",
+      "notes": "2026-12-28 批量扩容（成人）：官网·通知公告，实测通过质检（17 条有效通知）；collectOnly=true"
+    },
+    {
+      "id": "4211051160",
+      "name": "北京开放大学",
+      "city": "北京",
+      "presets": [
+        "config/schools/4211051160.yaml"
+      ],
+      "sources": 1,
+      "maintainers": [
+        "Yang-Yin734"
+      ],
+      "status": "verified",
+      "lastVerified": "2026-12-28",
+      "notes": "2026-12-28 批量扩容（成人）：教务处·通知公告，实测通过质检（10 条有效通知）；collectOnly=true"
+    },
+    {
+      "id": "4244051315",
+      "name": "广东开放大学",
+      "city": "广东省",
+      "presets": [
+        "config/schools/4244051315.yaml"
+      ],
+      "sources": 1,
+      "maintainers": [
+        "Yang-Yin734"
+      ],
+      "status": "verified",
+      "lastVerified": "2026-12-28",
+      "notes": "2026-12-28 批量扩容（成人）：官网·通知公告，实测通过质检（6 条有效通知）；collectOnly=true"
+    },
+    {
+      "id": "4213051802",
+      "name": "河北青年管理干部学院",
+      "city": "河北省",
+      "presets": [
+        "config/schools/4213051802.yaml"
+      ],
+      "sources": 1,
+      "maintainers": [
+        "Yang-Yin734"
+      ],
+      "status": "verified",
+      "lastVerified": "2026-12-28",
+      "notes": "2026-12-28 批量扩容（成人）：官网·通知公告，实测通过质检（12 条有效通知）；collectOnly=true"
+    },
+    {
+      "id": "4133013027",
+      "name": "浙江长征职业技术学院",
+      "city": "杭州市",
+      "presets": [
+        "config/schools/4133013027.yaml"
+      ],
+      "sources": 1,
+      "maintainers": [
+        "Yang-Yin734"
+      ],
+      "status": "verified",
+      "lastVerified": "2026-12-28",
+      "notes": "2026-12-28 批量扩容（专科）：教务处·通知公告，实测通过质检（10 条有效通知）；collectOnly=true"
+    },
+    {
+      "id": "4212051171",
+      "name": "天津开放大学",
+      "city": "天津",
+      "presets": [
+        "config/schools/4212051171.yaml"
+      ],
+      "sources": 1,
+      "maintainers": [
+        "Yang-Yin734"
+      ],
+      "status": "verified",
+      "lastVerified": "2026-12-28",
+      "notes": "2026-12-28 批量扩容（成人）：官网·通知公告，实测通过质检（3 条有效通知）；collectOnly=true"
+    },
+    {
+      "id": "4111011415",
+      "name": "中国地质大学（北京）",
+      "city": "北京",
+      "presets": [
+        "config/schools/4111011415.yaml"
+      ],
+      "sources": 1,
+      "maintainers": [
+        "Yang-Yin734"
+      ],
+      "status": "verified",
+      "lastVerified": "2026-12-29",
+      "notes": "2026-12-29 第二轮深挖扩容（双一流/重点）：官网·通知公告，实测通过质检（5 条有效通知）；collectOnly=true"
+    },
+    {
+      "id": "4111011414",
+      "name": "中国石油大学（北京）",
+      "city": "北京",
+      "presets": [
+        "config/schools/4111011414.yaml"
+      ],
+      "sources": 1,
+      "maintainers": [
+        "Yang-Yin734"
+      ],
+      "status": "verified",
+      "lastVerified": "2026-12-29",
+      "notes": "2026-12-29 第二轮深挖扩容（双一流/重点）：官网·通知公告，实测通过质检（6 条有效通知）；collectOnly=true"
+    },
+    {
+      "id": "lzjtu",
+      "name": "兰州交通大学",
+      "city": "兰州市",
+      "presets": [
+        "config/schools/lzjtu.yaml"
+      ],
+      "sources": 1,
+      "maintainers": [
+        "Yang-Yin734"
+      ],
+      "status": "verified",
+      "lastVerified": "2026-12-29",
+      "notes": "2026-12-29 第二轮深挖扩容（双一流/重点）：官网·通知公告，实测通过质检（5 条有效通知）；collectOnly=true"
+    },
+    {
+      "id": "4134010377",
+      "name": "滁州学院",
+      "city": "滁州市",
+      "presets": [
+        "config/schools/4134010377.yaml"
+      ],
+      "sources": 1,
+      "maintainers": [
+        "Yang-Yin734"
+      ],
+      "status": "verified",
+      "lastVerified": "2026-12-29",
+      "notes": "2026-12-29 第二轮深挖扩容（本科）：官网·通知公告，实测通过质检（26 条有效通知）；collectOnly=true"
+    },
+    {
+      "id": "4111010032",
+      "name": "北京语言大学",
+      "city": "北京",
+      "presets": [
+        "config/schools/4111010032.yaml"
+      ],
+      "sources": 1,
+      "maintainers": [
+        "Yang-Yin734"
+      ],
+      "status": "verified",
+      "lastVerified": "2026-12-29",
+      "notes": "2026-12-29 第二轮深挖扩容（本科）：官网·通知公告，实测通过质检（10 条有效通知）；collectOnly=true"
+    },
+    {
+      "id": "4134010878",
+      "name": "安徽建筑大学",
+      "city": "合肥市",
+      "presets": [
+        "config/schools/4134010878.yaml"
+      ],
+      "sources": 1,
+      "maintainers": [
+        "Yang-Yin734"
+      ],
+      "status": "verified",
+      "lastVerified": "2026-12-29",
+      "notes": "2026-12-29 第二轮深挖扩容（本科）：官网·通知公告，实测通过质检（6 条有效通知）；collectOnly=true"
+    },
+    {
+      "id": "4134012926",
+      "name": "亳州学院",
+      "city": "亳州市",
+      "presets": [
+        "config/schools/4134012926.yaml"
+      ],
+      "sources": 1,
+      "maintainers": [
+        "Yang-Yin734"
+      ],
+      "status": "verified",
+      "lastVerified": "2026-12-29",
+      "notes": "2026-12-29 第二轮深挖扩容（本科）：官网·通知公告，实测通过质检（3 条有效通知）；collectOnly=true"
+    },
+    {
+      "id": "4111010049",
+      "name": "中国戏曲学院",
+      "city": "北京",
+      "presets": [
+        "config/schools/4111010049.yaml"
+      ],
+      "sources": 1,
+      "maintainers": [
+        "Yang-Yin734"
+      ],
+      "status": "verified",
+      "lastVerified": "2026-12-29",
+      "notes": "2026-12-29 第二轮深挖扩容（本科）：官网·通知公告，实测通过质检（3 条有效通知）；collectOnly=true"
+    },
+    {
+      "id": "4111012453",
+      "name": "中国劳动关系学院",
+      "city": "北京",
+      "presets": [
+        "config/schools/4111012453.yaml"
+      ],
+      "sources": 1,
+      "maintainers": [
+        "Yang-Yin734"
+      ],
+      "status": "verified",
+      "lastVerified": "2026-12-29",
+      "notes": "2026-12-29 第二轮深挖扩容（本科）：官网·通知公告，实测通过质检（6 条有效通知）；collectOnly=true"
+    },
+    {
+      "id": "4150010650",
+      "name": "四川外国语大学",
+      "city": "重庆",
+      "presets": [
+        "config/schools/4150010650.yaml"
+      ],
+      "sources": 1,
+      "maintainers": [
+        "Yang-Yin734"
+      ],
+      "status": "verified",
+      "lastVerified": "2026-12-29",
+      "notes": "2026-12-29 第二轮深挖扩容（本科）：官网·通知公告，实测通过质检（7 条有效通知）；collectOnly=true"
+    },
+    {
+      "id": "4152010664",
+      "name": "遵义师范学院",
+      "city": "遵义市",
+      "presets": [
+        "config/schools/4152010664.yaml"
+      ],
+      "sources": 1,
+      "maintainers": [
+        "Yang-Yin734"
+      ],
+      "status": "verified",
+      "lastVerified": "2026-12-29",
+      "notes": "2026-12-29 第二轮深挖扩容（本科）：官网·通知公告，实测通过质检（3 条有效通知）；collectOnly=true"
+    },
+    {
+      "id": "4113010086",
+      "name": "河北农业大学",
+      "city": "保定市",
+      "presets": [
+        "config/schools/4113010086.yaml"
+      ],
+      "sources": 1,
+      "maintainers": [
+        "Yang-Yin734"
+      ],
+      "status": "verified",
+      "lastVerified": "2026-12-29",
+      "notes": "2026-12-29 第二轮深挖扩容（本科）：官网·通知公告，实测通过质检（5 条有效通知）；collectOnly=true"
+    },
+    {
+      "id": "4113010105",
+      "name": "沧州师范学院",
+      "city": "沧州市",
+      "presets": [
+        "config/schools/4113010105.yaml"
+      ],
+      "sources": 1,
+      "maintainers": [
+        "Yang-Yin734"
+      ],
+      "status": "verified",
+      "lastVerified": "2026-12-29",
+      "notes": "2026-12-29 第二轮深挖扩容（本科）：官网·通知公告，实测通过质检（3 条有效通知）；collectOnly=true"
+    },
+    {
+      "id": "4141011070",
+      "name": "洛阳理工学院",
+      "city": "洛阳市",
+      "presets": [
+        "config/schools/4141011070.yaml"
+      ],
+      "sources": 1,
+      "maintainers": [
+        "Yang-Yin734"
+      ],
+      "status": "verified",
+      "lastVerified": "2026-12-29",
+      "notes": "2026-12-29 第二轮深挖扩容（本科）：官网·通知公告，实测通过质检（16 条有效通知）；collectOnly=true"
+    },
+    {
+      "id": "4136010417",
+      "name": "宜春学院",
+      "city": "宜春市",
+      "presets": [
+        "config/schools/4136010417.yaml"
+      ],
+      "sources": 1,
+      "maintainers": [
+        "Yang-Yin734"
+      ],
+      "status": "verified",
+      "lastVerified": "2026-12-29",
+      "notes": "2026-12-29 第二轮深挖扩容（本科）：教务处·通知公告，实测通过质检（6 条有效通知）；collectOnly=true"
+    },
+    {
+      "id": "4121010152",
+      "name": "大连工业大学",
+      "city": "大连市",
+      "presets": [
+        "config/schools/4121010152.yaml"
+      ],
+      "sources": 1,
+      "maintainers": [
+        "Yang-Yin734"
+      ],
+      "status": "verified",
+      "lastVerified": "2026-12-29",
+      "notes": "2026-12-29 第二轮深挖扩容（本科）：官网·通知公告，实测通过质检（12 条有效通知）；collectOnly=true"
+    },
+    {
+      "id": "4137010908",
+      "name": "山东工艺美术学院",
+      "city": "济南市",
+      "presets": [
+        "config/schools/4137010908.yaml"
+      ],
+      "sources": 1,
+      "maintainers": [
+        "Yang-Yin734"
+      ],
+      "status": "verified",
+      "lastVerified": "2026-12-29",
+      "notes": "2026-12-29 第二轮深挖扩容（本科）：官网·通知公告，实测通过质检（3 条有效通知）；collectOnly=true"
+    },
+    {
+      "id": "4151010632",
+      "name": "西南医科大学",
+      "city": "泸州市",
+      "presets": [
+        "config/schools/4151010632.yaml"
+      ],
+      "sources": 1,
+      "maintainers": [
+        "Yang-Yin734"
+      ],
+      "status": "verified",
+      "lastVerified": "2026-12-29",
+      "notes": "2026-12-29 第二轮深挖扩容（本科）：官网·通知公告，实测通过质检（5 条有效通知）；collectOnly=true"
+    },
+    {
+      "id": "4161011664",
+      "name": "西安邮电大学",
+      "city": "西安市",
+      "presets": [
+        "config/schools/4161011664.yaml"
+      ],
+      "sources": 1,
+      "maintainers": [
+        "Yang-Yin734"
+      ],
+      "status": "verified",
+      "lastVerified": "2026-12-29",
+      "notes": "2026-12-29 第二轮深挖扩容（本科）：官网·通知公告，实测通过质检（10 条有效通知）；collectOnly=true"
+    },
+    {
+      "id": "4161010727",
+      "name": "西安体育学院",
+      "city": "西安市",
+      "presets": [
+        "config/schools/4161010727.yaml"
+      ],
+      "sources": 1,
+      "maintainers": [
+        "Yang-Yin734"
+      ],
+      "status": "verified",
+      "lastVerified": "2026-12-29",
+      "notes": "2026-12-29 第二轮深挖扩容（本科）：官网·通知公告，实测通过质检（9 条有效通知）；collectOnly=true"
+    },
+    {
+      "id": "4151014389",
+      "name": "成都师范学院",
+      "city": "成都市",
+      "presets": [
+        "config/schools/4151014389.yaml"
+      ],
+      "sources": 1,
+      "maintainers": [
+        "Yang-Yin734"
+      ],
+      "status": "verified",
+      "lastVerified": "2026-12-29",
+      "notes": "2026-12-29 第二轮深挖扩容（本科）：官网·通知公告，实测通过质检（7 条有效通知）；collectOnly=true"
+    },
+    {
+      "id": "4153010678",
+      "name": "昆明医科大学",
+      "city": "昆明市",
+      "presets": [
+        "config/schools/4153010678.yaml"
+      ],
+      "sources": 1,
+      "maintainers": [
+        "Yang-Yin734"
+      ],
+      "status": "verified",
+      "lastVerified": "2026-12-29",
+      "notes": "2026-12-29 第二轮深挖扩容（本科）：官网·通知公告，实测通过质检（8 条有效通知）；collectOnly=true"
+    },
+    {
+      "id": "4150012608",
+      "name": "重庆工程学院",
+      "city": "重庆",
+      "presets": [
+        "config/schools/4150012608.yaml"
+      ],
+      "sources": 1,
+      "maintainers": [
+        "Yang-Yin734"
+      ],
+      "status": "verified",
+      "lastVerified": "2026-12-29",
+      "notes": "2026-12-29 第二轮深挖扩容（本科）：官网·通知公告，实测通过质检（4 条有效通知）；collectOnly=true"
+    },
+    {
+      "id": "4134011061",
+      "name": "芜湖职业技术大学",
+      "city": "芜湖市",
+      "presets": [
+        "config/schools/4134011061.yaml"
+      ],
+      "sources": 1,
+      "maintainers": [
+        "Yang-Yin734"
+      ],
+      "status": "verified",
+      "lastVerified": "2026-12-29",
+      "notes": "2026-12-29 第二轮深挖扩容（本科）：官网·通知公告，实测通过质检（4 条有效通知）；collectOnly=true"
+    },
+    {
+      "id": "4134010367",
+      "name": "蚌埠医科大学",
+      "city": "蚌埠市",
+      "presets": [
+        "config/schools/4134010367.yaml"
+      ],
+      "sources": 1,
+      "maintainers": [
+        "Yang-Yin734"
+      ],
+      "status": "verified",
+      "lastVerified": "2026-12-29",
+      "notes": "2026-12-29 第二轮深挖扩容（本科）：教务处·通知公告，实测通过质检（10 条有效通知）；collectOnly=true"
+    },
+    {
+      "id": "4134012925",
+      "name": "安徽第二医学院",
+      "city": "合肥市",
+      "presets": [
+        "config/schools/4134012925.yaml"
+      ],
+      "sources": 1,
+      "maintainers": [
+        "Yang-Yin734"
+      ],
+      "status": "verified",
+      "lastVerified": "2026-12-29",
+      "notes": "2026-12-29 第二轮深挖扩容（本科）：官网·通知公告，实测通过质检（4 条有效通知）；collectOnly=true"
+    },
+    {
+      "id": "4135014683",
+      "name": "福建技术师范学院",
+      "city": "福州市",
+      "presets": [
+        "config/schools/4135014683.yaml"
+      ],
+      "sources": 1,
+      "maintainers": [
+        "Yang-Yin734"
+      ],
+      "status": "verified",
+      "lastVerified": "2026-12-29",
+      "notes": "2026-12-29 第二轮深挖扩容（本科）：教务处·通知公告，实测通过质检（8 条有效通知）；collectOnly=true"
+    },
+    {
+      "id": "4162012835",
+      "name": "甘肃林业职业技术大学",
+      "city": "天水市",
+      "presets": [
+        "config/schools/4162012835.yaml"
+      ],
+      "sources": 1,
+      "maintainers": [
+        "Yang-Yin734"
+      ],
+      "status": "verified",
+      "lastVerified": "2026-12-29",
+      "notes": "2026-12-29 第二轮深挖扩容（本科）：教务处·通知公告，实测通过质检（13 条有效通知）；collectOnly=true"
+    },
+    {
+      "id": "4111010039",
+      "name": "中国消防救援学院",
+      "city": "北京",
+      "presets": [
+        "config/schools/4111010039.yaml"
+      ],
+      "sources": 1,
+      "maintainers": [
+        "Yang-Yin734"
+      ],
+      "status": "verified",
+      "lastVerified": "2026-12-29",
+      "notes": "2026-12-29 第二轮深挖扩容（本科）：官网·通知公告，实测通过质检（7 条有效通知）；collectOnly=true"
+    },
+    {
+      "id": "4162011806",
+      "name": "陇南师范学院",
+      "city": "陇南市",
+      "presets": [
+        "config/schools/4162011806.yaml"
+      ],
+      "sources": 1,
+      "maintainers": [
+        "Yang-Yin734"
+      ],
+      "status": "verified",
+      "lastVerified": "2026-12-29",
+      "notes": "2026-12-29 第二轮深挖扩容（本科）：官网·通知公告，实测通过质检（15 条有效通知）；collectOnly=true"
+    },
+    {
+      "id": "4146011810",
+      "name": "海南医科大学",
+      "city": "海口市",
+      "presets": [
+        "config/schools/4146011810.yaml"
+      ],
+      "sources": 1,
+      "maintainers": [
+        "Yang-Yin734"
+      ],
+      "status": "verified",
+      "lastVerified": "2026-12-29",
+      "notes": "2026-12-29 第二轮深挖扩容（本科）：官网·通知公告，实测通过质检（3 条有效通知）；collectOnly=true"
+    },
+    {
+      "id": "4145011607",
+      "name": "北部湾大学",
+      "city": "钦州市",
+      "presets": [
+        "config/schools/4145011607.yaml"
+      ],
+      "sources": 1,
+      "maintainers": [
+        "Yang-Yin734"
+      ],
+      "status": "verified",
+      "lastVerified": "2026-12-29",
+      "notes": "2026-12-29 第二轮深挖扩容（本科）：官网·通知公告，实测通过质检（4 条有效通知）；collectOnly=true"
+    },
+    {
+      "id": "4141012058",
+      "name": "黄河水利职业技术大学",
+      "city": "开封市",
+      "presets": [
+        "config/schools/4141012058.yaml"
+      ],
+      "sources": 1,
+      "maintainers": [
+        "Yang-Yin734"
+      ],
+      "status": "verified",
+      "lastVerified": "2026-12-29",
+      "notes": "2026-12-29 第二轮深挖扩容（本科）：官网·通知公告，实测通过质检（3 条有效通知）；collectOnly=true"
+    },
+    {
+      "id": "4132011585",
+      "name": "连云港师范学院",
+      "city": "连云港市",
+      "presets": [
+        "config/schools/4132011585.yaml"
+      ],
+      "sources": 1,
+      "maintainers": [
+        "Yang-Yin734"
+      ],
+      "status": "verified",
+      "lastVerified": "2026-12-29",
+      "notes": "2026-12-29 第二轮深挖扩容（本科）：官网·通知公告，实测通过质检（10 条有效通知）；collectOnly=true"
+    },
+    {
+      "id": "4164013086",
+      "name": "宁夏职业技术大学",
+      "city": "银川市",
+      "presets": [
+        "config/schools/4164013086.yaml"
+      ],
+      "sources": 1,
+      "maintainers": [
+        "Yang-Yin734"
+      ],
+      "status": "verified",
+      "lastVerified": "2026-12-29",
+      "notes": "2026-12-29 第二轮深挖扩容（本科）：官网·通知公告，实测通过质检（3 条有效通知）；collectOnly=true"
+    },
+    {
+      "id": "4137010438",
+      "name": "山东第二医科大学",
+      "city": "潍坊市",
+      "presets": [
+        "config/schools/4137010438.yaml"
+      ],
+      "sources": 1,
+      "maintainers": [
+        "Yang-Yin734"
+      ],
+      "status": "verified",
+      "lastVerified": "2026-12-29",
+      "notes": "2026-12-29 第二轮深挖扩容（本科）：官网·通知公告，实测通过质检（3 条有效通知）；collectOnly=true"
+    },
+    {
+      "id": "4114016201",
+      "name": "山西工程科技职业大学",
+      "city": "太原市",
+      "presets": [
+        "config/schools/4114016201.yaml"
+      ],
+      "sources": 1,
+      "maintainers": [
+        "Yang-Yin734"
+      ],
+      "status": "verified",
+      "lastVerified": "2026-12-29",
+      "notes": "2026-12-29 第二轮深挖扩容（本科）：官网·通知公告，实测通过质检（3 条有效通知）；collectOnly=true"
+    },
+    {
+      "id": "4165013561",
+      "name": "新疆科技学院",
+      "city": "巴音郭楞蒙古自治州",
+      "presets": [
+        "config/schools/4165013561.yaml"
+      ],
+      "sources": 1,
+      "maintainers": [
+        "Yang-Yin734"
+      ],
+      "status": "verified",
+      "lastVerified": "2026-12-29",
+      "notes": "2026-12-29 第二轮深挖扩容（本科）：官网·通知公告，实测通过质检（6 条有效通知）；collectOnly=true"
+    },
+    {
+      "id": "4165013560",
+      "name": "新疆第二医学院",
+      "city": "克拉玛依市",
+      "presets": [
+        "config/schools/4165013560.yaml"
+      ],
+      "sources": 1,
+      "maintainers": [
+        "Yang-Yin734"
+      ],
+      "status": "verified",
+      "lastVerified": "2026-12-29",
+      "notes": "2026-12-29 第二轮深挖扩容（本科）：官网·通知公告，实测通过质检（11 条有效通知）；collectOnly=true"
+    },
+    {
+      "id": "4153014623",
+      "name": "滇西应用技术大学",
+      "city": "大理白族自治州",
+      "presets": [
+        "config/schools/4153014623.yaml"
+      ],
+      "sources": 1,
+      "maintainers": [
+        "Yang-Yin734"
+      ],
+      "status": "verified",
+      "lastVerified": "2026-12-29",
+      "notes": "2026-12-29 第二轮深挖扩容（本科）：官网·通知公告，实测通过质检（12 条有效通知）；collectOnly=true"
+    },
+    {
+      "id": "4133010876",
+      "name": "浙江万里学院",
+      "city": "宁波市",
+      "presets": [
+        "config/schools/4133010876.yaml"
+      ],
+      "sources": 1,
+      "maintainers": [
+        "Yang-Yin734"
+      ],
+      "status": "verified",
+      "lastVerified": "2026-12-29",
+      "notes": "2026-12-29 第二轮深挖扩容（本科）：官网·通知公告，实测通过质检（13 条有效通知）；collectOnly=true"
+    },
+    {
+      "id": "4134013617",
+      "name": "芜湖学院",
+      "city": "芜湖市",
+      "presets": [
+        "config/schools/4134013617.yaml"
+      ],
+      "sources": 1,
+      "maintainers": [
+        "Yang-Yin734"
+      ],
+      "status": "verified",
+      "lastVerified": "2026-12-29",
+      "notes": "2026-12-29 第二轮深挖扩容（本科）：官网·通知公告，实测通过质检（6 条有效通知）；collectOnly=true"
+    },
+    {
+      "id": "4134014203",
+      "name": "皖江工学院",
+      "city": "马鞍山市",
+      "presets": [
+        "config/schools/4134014203.yaml"
+      ],
+      "sources": 1,
+      "maintainers": [
+        "Yang-Yin734"
+      ],
+      "status": "verified",
+      "lastVerified": "2026-12-29",
+      "notes": "2026-12-29 第二轮深挖扩容（本科）：官网·通知公告，实测通过质检（18 条有效通知）；collectOnly=true"
+    },
+    {
+      "id": "4137013009",
+      "name": "淄博职业技术大学",
+      "city": "淄博市",
+      "presets": [
+        "config/schools/4137013009.yaml"
+      ],
+      "sources": 1,
+      "maintainers": [
+        "Yang-Yin734"
+      ],
+      "status": "verified",
+      "lastVerified": "2026-12-29",
+      "notes": "2026-12-29 第三轮补齐域名扩容（本科）：官网·通知公告，实测通过质检（3 条有效通知）；collectOnly=true"
+    },
+    {
+      "id": "4133010863",
+      "name": "宁波职业技术大学",
+      "city": "宁波市",
+      "presets": [
+        "config/schools/4133010863.yaml"
+      ],
+      "sources": 1,
+      "maintainers": [
+        "Yang-Yin734"
+      ],
+      "status": "verified",
+      "lastVerified": "2026-12-29",
+      "notes": "2026-12-29 第三轮补齐域名扩容（本科）：官网·通知公告，实测通过质检（8 条有效通知）；collectOnly=true"
+    },
+    {
+      "id": "4135012928",
+      "name": "泉州职业技术大学",
+      "city": "泉州市",
+      "presets": [
+        "config/schools/4135012928.yaml"
+      ],
+      "sources": 1,
+      "maintainers": [
+        "Yang-Yin734"
+      ],
+      "status": "verified",
+      "lastVerified": "2026-12-29",
+      "notes": "2026-12-29 第三轮补齐域名扩容（本科）：官网·通知公告，实测通过质检（21 条有效通知）；collectOnly=true"
+    },
+    {
+      "id": "4162013515",
+      "name": "兰州信息科技学院",
+      "city": "兰州市",
+      "presets": [
+        "config/schools/4162013515.yaml"
+      ],
+      "sources": 1,
+      "maintainers": [
+        "Yang-Yin734"
+      ],
+      "status": "verified",
+      "lastVerified": "2026-12-29",
+      "notes": "2026-12-29 第三轮补齐域名扩容（本科）：官网·通知公告，实测通过质检（3 条有效通知）；collectOnly=true"
+    },
+    {
+      "id": "4144012618",
+      "name": "广州软件学院",
+      "city": "广州市",
+      "presets": [
+        "config/schools/4144012618.yaml"
+      ],
+      "sources": 1,
+      "maintainers": [
+        "Yang-Yin734"
+      ],
+      "status": "verified",
+      "lastVerified": "2026-12-29",
+      "notes": "2026-12-29 第三轮补齐域名扩容（本科）：官网·通知公告，实测通过质检（8 条有效通知）；collectOnly=true"
+    },
+    {
+      "id": "4144013656",
+      "name": "广州华立学院",
+      "city": "广州市",
+      "presets": [
+        "config/schools/4144013656.yaml"
+      ],
+      "sources": 1,
+      "maintainers": [
+        "Yang-Yin734"
+      ],
+      "status": "verified",
+      "lastVerified": "2026-12-29",
+      "notes": "2026-12-29 第三轮补齐域名扩容（本科）：官网·通知公告，实测通过质检（8 条有效通知）；collectOnly=true"
+    },
+    {
+      "id": "4113014202",
+      "name": "沧州交通学院",
+      "city": "沧州市",
+      "presets": [
+        "config/schools/4113014202.yaml"
+      ],
+      "sources": 1,
+      "maintainers": [
+        "Yang-Yin734"
+      ],
+      "status": "verified",
+      "lastVerified": "2026-12-29",
+      "notes": "2026-12-29 第三轮补齐域名扩容（本科）：教务处·通知公告，实测通过质检（15 条有效通知）；collectOnly=true"
+    },
+    {
+      "id": "4141013502",
+      "name": "中原科技学院",
+      "city": "郑州市",
+      "presets": [
+        "config/schools/4141013502.yaml"
+      ],
+      "sources": 1,
+      "maintainers": [
+        "Yang-Yin734"
+      ],
+      "status": "verified",
+      "lastVerified": "2026-12-29",
+      "notes": "2026-12-29 第三轮补齐域名扩容（本科）：教务处·通知公告，实测通过质检（10 条有效通知）；collectOnly=true"
+    },
+    {
+      "id": "4142013245",
+      "name": "荆州学院",
+      "city": "荆州市",
+      "presets": [
+        "config/schools/4142013245.yaml"
+      ],
+      "sources": 1,
+      "maintainers": [
+        "Yang-Yin734"
+      ],
+      "status": "verified",
+      "lastVerified": "2026-12-29",
+      "notes": "2026-12-29 第三轮补齐域名扩容（本科）：官网·通知公告，实测通过质检（9 条有效通知）；collectOnly=true"
+    },
+    {
+      "id": "4143012651",
+      "name": "湘潭理工学院",
+      "city": "湘潭市",
+      "presets": [
+        "config/schools/4143012651.yaml"
+      ],
+      "sources": 1,
+      "maintainers": [
+        "Yang-Yin734"
+      ],
+      "status": "verified",
+      "lastVerified": "2026-12-29",
+      "notes": "2026-12-29 第三轮补齐域名扩容（本科）：官网·通知公告，实测通过质检（6 条有效通知）；collectOnly=true"
+    },
+    {
+      "id": "4137010825",
+      "name": "齐鲁医药学院",
+      "city": "淄博市",
+      "presets": [
+        "config/schools/4137010825.yaml"
+      ],
+      "sources": 1,
+      "maintainers": [
+        "Yang-Yin734"
+      ],
+      "status": "verified",
+      "lastVerified": "2026-12-29",
+      "notes": "2026-12-29 第三轮补齐域名扩容（本科）：官网·通知公告，实测通过质检（6 条有效通知）；collectOnly=true"
+    },
+    {
+      "id": "4137013874",
+      "name": "山东外事职业大学",
+      "city": "威海市",
+      "presets": [
+        "config/schools/4137013874.yaml"
+      ],
+      "sources": 1,
+      "maintainers": [
+        "Yang-Yin734"
+      ],
+      "status": "verified",
+      "lastVerified": "2026-12-29",
+      "notes": "2026-12-29 第三轮补齐域名扩容（本科）：官网·通知公告，实测通过质检（4 条有效通知）；collectOnly=true"
+    },
+    {
+      "id": "4114013535",
+      "name": "晋中信息学院",
+      "city": "晋中市",
+      "presets": [
+        "config/schools/4114013535.yaml"
+      ],
+      "sources": 1,
+      "maintainers": [
+        "Yang-Yin734"
+      ],
+      "status": "verified",
+      "lastVerified": "2026-12-29",
+      "notes": "2026-12-29 第三轮补齐域名扩容（本科）：官网·通知公告，实测通过质检（6 条有效通知）；collectOnly=true"
+    },
+    {
+      "id": "4114014226",
+      "name": "运城职业技术大学",
+      "city": "运城市",
+      "presets": [
+        "config/schools/4114014226.yaml"
+      ],
+      "sources": 1,
+      "maintainers": [
+        "Yang-Yin734"
+      ],
+      "status": "verified",
+      "lastVerified": "2026-12-29",
+      "notes": "2026-12-29 第三轮补齐域名扩容（本科）：官网·通知公告，实测通过质检（9 条有效通知）；collectOnly=true"
+    },
+    {
+      "id": "4151014045",
+      "name": "绵阳城市学院",
+      "city": "绵阳市",
+      "presets": [
+        "config/schools/4151014045.yaml"
+      ],
+      "sources": 1,
+      "maintainers": [
+        "Yang-Yin734"
+      ],
+      "status": "verified",
+      "lastVerified": "2026-12-29",
+      "notes": "2026-12-29 第三轮补齐域名扩容（本科）：官网·通知公告，实测通过质检（6 条有效通知）；collectOnly=true"
+    },
+    {
+      "id": "4144012772",
+      "name": "河源职业技术学院",
+      "city": "河源市",
+      "presets": [
+        "config/schools/4144012772.yaml"
+      ],
+      "sources": 1,
+      "maintainers": [
+        "Yang-Yin734"
+      ],
+      "status": "verified",
+      "lastVerified": "2026-12-29",
+      "notes": "2026-12-29 第三轮补齐域名扩容（专科）：官网·通知公告，实测通过质检（7 条有效通知）；collectOnly=true"
+    },
+    {
+      "id": "4144011114",
+      "name": "广东南华工商职业学院",
+      "city": "广州市",
+      "presets": [
+        "config/schools/4144011114.yaml"
+      ],
+      "sources": 1,
+      "maintainers": [
+        "Yang-Yin734"
+      ],
+      "status": "verified",
+      "lastVerified": "2026-12-29",
+      "notes": "2026-12-29 第三轮补齐域名扩容（专科）：官网·通知公告，实测通过质检（7 条有效通知）；collectOnly=true"
+    },
+    {
+      "id": "4144013919",
+      "name": "广东理工职业学院",
+      "city": "广州市",
+      "presets": [
+        "config/schools/4144013919.yaml"
+      ],
+      "sources": 1,
+      "maintainers": [
+        "Yang-Yin734"
+      ],
+      "status": "verified",
+      "lastVerified": "2026-12-29",
+      "notes": "2026-12-29 第三轮补齐域名扩容（专科）：官网·通知公告，实测通过质检（8 条有效通知）；collectOnly=true"
+    },
+    {
+      "id": "4144014758",
+      "name": "广东梅州职业技术学院",
+      "city": "梅州市",
+      "presets": [
+        "config/schools/4144014758.yaml"
+      ],
+      "sources": 1,
+      "maintainers": [
+        "Yang-Yin734"
+      ],
+      "status": "verified",
+      "lastVerified": "2026-12-29",
+      "notes": "2026-12-29 第三轮补齐域名扩容（专科）：官网·通知公告，实测通过质检（6 条有效通知）；collectOnly=true"
+    },
+    {
+      "id": "4144012327",
+      "name": "佛山职业技术学院",
+      "city": "佛山市",
+      "presets": [
+        "config/schools/4144012327.yaml"
+      ],
+      "sources": 1,
+      "maintainers": [
+        "Yang-Yin734"
+      ],
+      "status": "verified",
+      "lastVerified": "2026-12-29",
+      "notes": "2026-12-29 第三轮补齐域名扩容（专科）：教务处·通知公告，实测通过质检（13 条有效通知）；collectOnly=true"
+    },
+    {
+      "id": "4144013707",
+      "name": "广东文艺职业学院",
+      "city": "广州市",
+      "presets": [
+        "config/schools/4144013707.yaml"
+      ],
+      "sources": 1,
+      "maintainers": [
+        "Yang-Yin734"
+      ],
+      "status": "verified",
+      "lastVerified": "2026-12-29",
+      "notes": "2026-12-29 第三轮补齐域名扩容（专科）：官网·通知公告，实测通过质检（11 条有效通知）；collectOnly=true"
+    },
+    {
+      "id": "4144014510",
+      "name": "惠州城市职业学院",
+      "city": "惠州市",
+      "presets": [
+        "config/schools/4144014510.yaml"
+      ],
+      "sources": 1,
+      "maintainers": [
+        "Yang-Yin734"
+      ],
+      "status": "verified",
+      "lastVerified": "2026-12-29",
+      "notes": "2026-12-29 第三轮补齐域名扩容（专科）：官网·通知公告，实测通过质检（6 条有效通知）；collectOnly=true"
+    },
+    {
+      "id": "4152013052",
+      "name": "贵州工业职业技术学院",
+      "city": "贵阳市",
+      "presets": [
+        "config/schools/4152013052.yaml"
+      ],
+      "sources": 1,
+      "maintainers": [
+        "Yang-Yin734"
+      ],
+      "status": "verified",
+      "lastVerified": "2026-12-29",
+      "notes": "2026-12-29 第三轮补齐域名扩容（专科）：官网·通知公告，实测通过质检（5 条有效通知）；collectOnly=true"
+    },
+    {
+      "id": "4145012364",
+      "name": "广西工业职业技术学院",
+      "city": "南宁市",
+      "presets": [
+        "config/schools/4145012364.yaml"
+      ],
+      "sources": 1,
+      "maintainers": [
+        "Yang-Yin734"
+      ],
+      "status": "verified",
+      "lastVerified": "2026-12-29",
+      "notes": "2026-12-29 第三轮补齐域名扩容（专科）：官网·通知公告，实测通过质检（5 条有效通知）；collectOnly=true"
+    },
+    {
+      "id": "4113014632",
+      "name": "承德应用技术职业学院",
+      "city": "承德市",
+      "presets": [
+        "config/schools/4113014632.yaml"
+      ],
+      "sources": 1,
+      "maintainers": [
+        "Yang-Yin734"
+      ],
+      "status": "verified",
+      "lastVerified": "2026-12-29",
+      "notes": "2026-12-29 第三轮补齐域名扩容（专科）：官网·通知公告，实测通过质检（3 条有效通知）；collectOnly=true"
+    },
+    {
+      "id": "4113014686",
+      "name": "邯郸幼儿师范高等专科学校",
+      "city": "邯郸市",
+      "presets": [
+        "config/schools/4113014686.yaml"
+      ],
+      "sources": 1,
+      "maintainers": [
+        "Yang-Yin734"
+      ],
+      "status": "verified",
+      "lastVerified": "2026-12-29",
+      "notes": "2026-12-29 第三轮补齐域名扩容（专科）：教务处·通知公告，实测通过质检（16 条有效通知）；collectOnly=true"
+    },
+    {
+      "id": "4241050709",
+      "name": "平顶山职业技术学院",
+      "city": "平顶山市",
+      "presets": [
+        "config/schools/4241050709.yaml"
+      ],
+      "sources": 1,
+      "maintainers": [
+        "Yang-Yin734"
+      ],
+      "status": "verified",
+      "lastVerified": "2026-12-29",
+      "notes": "2026-12-29 第三轮补齐域名扩容（专科）：官网·通知公告，实测通过质检（7 条有效通知）；collectOnly=true"
+    },
+    {
+      "id": "4141013789",
+      "name": "河南交通职业技术学院",
+      "city": "郑州市",
+      "presets": [
+        "config/schools/4141013789.yaml"
+      ],
+      "sources": 1,
+      "maintainers": [
+        "Yang-Yin734"
+      ],
+      "status": "verified",
+      "lastVerified": "2026-12-29",
+      "notes": "2026-12-29 第三轮补齐域名扩容（专科）：官网·通知公告，实测通过质检（18 条有效通知）；collectOnly=true"
+    },
+    {
+      "id": "4141014597",
+      "name": "濮阳医学高等专科学校",
+      "city": "濮阳市",
+      "presets": [
+        "config/schools/4141014597.yaml"
+      ],
+      "sources": 1,
+      "maintainers": [
+        "Yang-Yin734"
+      ],
+      "status": "verified",
+      "lastVerified": "2026-12-29",
+      "notes": "2026-12-29 第三轮补齐域名扩容（专科）：教务处·通知公告，实测通过质检（5 条有效通知）；collectOnly=true"
+    },
+    {
+      "id": "4141014308",
+      "name": "河南艺术职业学院",
+      "city": "郑州市",
+      "presets": [
+        "config/schools/4141014308.yaml"
+      ],
+      "sources": 1,
+      "maintainers": [
+        "Yang-Yin734"
+      ],
+      "status": "verified",
+      "lastVerified": "2026-12-29",
+      "notes": "2026-12-29 第三轮补齐域名扩容（专科）：官网·通知公告，实测通过质检（11 条有效通知）；collectOnly=true"
+    },
+    {
+      "id": "4142014832",
+      "name": "襄阳科技职业学院",
+      "city": "襄阳市",
+      "presets": [
+        "config/schools/4142014832.yaml"
+      ],
+      "sources": 1,
+      "maintainers": [
+        "Yang-Yin734"
+      ],
+      "status": "verified",
+      "lastVerified": "2026-12-29",
+      "notes": "2026-12-29 第三轮补齐域名扩容（专科）：官网·通知公告，实测通过质检（22 条有效通知）；collectOnly=true"
+    },
+    {
+      "id": "4142013264",
+      "name": "武汉交通职业学院",
+      "city": "武汉市",
+      "presets": [
+        "config/schools/4142013264.yaml"
+      ],
+      "sources": 1,
+      "maintainers": [
+        "Yang-Yin734"
+      ],
+      "status": "verified",
+      "lastVerified": "2026-12-29",
+      "notes": "2026-12-29 第三轮补齐域名扩容（专科）：官网·通知公告，实测通过质检（4 条有效通知）；collectOnly=true"
+    },
+    {
+      "id": "4136014807",
+      "name": "吉安幼儿师范高等专科学校",
+      "city": "吉安市",
+      "presets": [
+        "config/schools/4136014807.yaml"
+      ],
+      "sources": 1,
+      "maintainers": [
+        "Yang-Yin734"
+      ],
+      "status": "verified",
+      "lastVerified": "2026-12-29",
+      "notes": "2026-12-29 第三轮补齐域名扩容（专科）：官网·通知公告，实测通过质检（5 条有效通知）；collectOnly=true"
+    },
+    {
+      "id": "4137010442",
+      "name": "山东医学高等专科学校",
+      "city": "临沂市",
+      "presets": [
+        "config/schools/4137010442.yaml"
+      ],
+      "sources": 1,
+      "maintainers": [
+        "Yang-Yin734"
+      ],
+      "status": "verified",
+      "lastVerified": "2026-12-29",
+      "notes": "2026-12-29 第三轮补齐域名扩容（专科）：官网·通知公告，实测通过质检（3 条有效通知）；collectOnly=true"
+    },
+    {
+      "id": "4137011827",
+      "name": "山东电力高等专科学校",
+      "city": "济南市",
+      "presets": [
+        "config/schools/4137011827.yaml"
+      ],
+      "sources": 1,
+      "maintainers": [
+        "Yang-Yin734"
+      ],
+      "status": "verified",
+      "lastVerified": "2026-12-29",
+      "notes": "2026-12-29 第三轮补齐域名扩容（专科）：官网·通知公告，实测通过质检（13 条有效通知）；collectOnly=true"
+    },
+    {
+      "id": "4137013355",
+      "name": "烟台工程职业技术学院",
+      "city": "烟台市",
+      "presets": [
+        "config/schools/4137013355.yaml"
+      ],
+      "sources": 1,
+      "maintainers": [
+        "Yang-Yin734"
+      ],
+      "status": "verified",
+      "lastVerified": "2026-12-29",
+      "notes": "2026-12-29 第三轮补齐域名扩容（专科）：官网·通知公告，实测通过质检（7 条有效通知）；collectOnly=true"
+    },
+    {
+      "id": "4114014777",
+      "name": "吕梁师范高等专科学校",
+      "city": "吕梁市",
+      "presets": [
+        "config/schools/4114014777.yaml"
+      ],
+      "sources": 1,
+      "maintainers": [
+        "Yang-Yin734"
+      ],
+      "status": "verified",
+      "lastVerified": "2026-12-29",
+      "notes": "2026-12-29 第三轮补齐域名扩容（专科）：官网·通知公告，实测通过质检（21 条有效通知）；collectOnly=true"
+    },
+    {
+      "id": "4131014394",
+      "name": "上海民航职业技术学院",
+      "city": "上海",
+      "presets": [
+        "config/schools/4131014394.yaml"
+      ],
+      "sources": 1,
+      "maintainers": [
+        "Yang-Yin734"
+      ],
+      "status": "verified",
+      "lastVerified": "2026-12-29",
+      "notes": "2026-12-29 第三轮补齐域名扩容（专科）：教务处·通知公告，实测通过质检（7 条有效通知）；collectOnly=true"
+    },
+    {
+      "id": "4131012495",
+      "name": "上海城建职业学院",
+      "city": "上海",
+      "presets": [
+        "config/schools/4131012495.yaml"
+      ],
+      "sources": 1,
+      "maintainers": [
+        "Yang-Yin734"
+      ],
+      "status": "verified",
+      "lastVerified": "2026-12-29",
+      "notes": "2026-12-29 第三轮补齐域名扩容（专科）：官网·通知公告，实测通过质检（14 条有效通知）；collectOnly=true"
+    },
+    {
+      "id": "4251051351",
+      "name": "四川体育职业学院",
+      "city": "成都市",
+      "presets": [
+        "config/schools/4251051351.yaml"
+      ],
+      "sources": 1,
+      "maintainers": [
+        "Yang-Yin734"
+      ],
+      "status": "verified",
+      "lastVerified": "2026-12-29",
+      "notes": "2026-12-29 第三轮补齐域名扩容（专科）：官网·通知公告，实测通过质检（5 条有效通知）；collectOnly=true"
+    },
+    {
+      "id": "4151014629",
+      "name": "西昌民族幼儿师范高等专科学校",
+      "city": "凉山彝族自治州",
+      "presets": [
+        "config/schools/4151014629.yaml"
+      ],
+      "sources": 1,
+      "maintainers": [
+        "Yang-Yin734"
+      ],
+      "status": "verified",
+      "lastVerified": "2026-12-29",
+      "notes": "2026-12-29 第三轮补齐域名扩容（专科）：官网·通知公告，实测通过质检（4 条有效通知）；collectOnly=true"
+    },
+    {
+      "id": "4165014660",
+      "name": "铁门关职业技术学院",
+      "city": "铁门关市",
+      "presets": [
+        "config/schools/4165014660.yaml"
+      ],
+      "sources": 1,
+      "maintainers": [
+        "Yang-Yin734"
+      ],
+      "status": "verified",
+      "lastVerified": "2026-12-29",
+      "notes": "2026-12-29 第三轮补齐域名扩容（专科）：官网·通知公告，实测通过质检（3 条有效通知）；collectOnly=true"
+    },
+    {
+      "id": "4165013093",
+      "name": "阿克苏职业技术学院",
+      "city": "阿克苏地区",
+      "presets": [
+        "config/schools/4165013093.yaml"
+      ],
+      "sources": 1,
+      "maintainers": [
+        "Yang-Yin734"
+      ],
+      "status": "verified",
+      "lastVerified": "2026-12-29",
+      "notes": "2026-12-29 第三轮补齐域名扩容（专科）：官网·通知公告，实测通过质检（11 条有效通知）；collectOnly=true"
+    },
+    {
+      "id": "4165014825",
+      "name": "图木舒克职业技术学院",
+      "city": "图木舒克市",
+      "presets": [
+        "config/schools/4165014825.yaml"
+      ],
+      "sources": 1,
+      "maintainers": [
+        "Yang-Yin734"
+      ],
+      "status": "verified",
+      "lastVerified": "2026-12-29",
+      "notes": "2026-12-29 第三轮补齐域名扩容（专科）：官网·通知公告，实测通过质检（7 条有效通知）；collectOnly=true"
+    },
+    {
+      "id": "4133012867",
+      "name": "浙江旅游职业学院",
+      "city": "杭州市",
+      "presets": [
+        "config/schools/4133012867.yaml"
+      ],
+      "sources": 1,
+      "maintainers": [
+        "Yang-Yin734"
+      ],
+      "status": "verified",
+      "lastVerified": "2026-12-29",
+      "notes": "2026-12-29 第三轮补齐域名扩容（专科）：官网·通知公告，实测通过质检（18 条有效通知）；collectOnly=true"
+    },
+    {
+      "id": "4150012820",
+      "name": "重庆建筑科技职业学院",
+      "city": "重庆",
+      "presets": [
+        "config/schools/4150012820.yaml"
+      ],
+      "sources": 1,
+      "maintainers": [
+        "Yang-Yin734"
+      ],
+      "status": "verified",
+      "lastVerified": "2026-12-29",
+      "notes": "2026-12-29 第三轮补齐域名扩容（专科）：官网·通知公告，实测通过质检（6 条有效通知）；collectOnly=true"
+    },
+    {
+      "id": "4213051177",
+      "name": "河北开放大学",
+      "city": "河北省",
+      "presets": [
+        "config/schools/4213051177.yaml"
+      ],
+      "sources": 1,
+      "maintainers": [
+        "Yang-Yin734"
+      ],
+      "status": "verified",
+      "lastVerified": "2026-12-29",
+      "notes": "2026-12-29 第三轮补齐域名扩容（成人）：官网·通知公告，实测通过质检（14 条有效通知）；collectOnly=true"
+    },
+    {
+      "id": "4242050046",
+      "name": "武汉开放大学",
+      "city": "湖北省",
+      "presets": [
+        "config/schools/4242050046.yaml"
+      ],
+      "sources": 1,
+      "maintainers": [
+        "Yang-Yin734"
+      ],
+      "status": "verified",
+      "lastVerified": "2026-12-29",
+      "notes": "2026-12-29 第三轮补齐域名扩容（成人）：官网·通知公告，实测通过质检（6 条有效通知）；collectOnly=true"
+    },
+    {
+      "id": "4242051305",
+      "name": "湖北开放大学",
+      "city": "湖北省",
+      "presets": [
+        "config/schools/4242051305.yaml"
+      ],
+      "sources": 1,
+      "maintainers": [
+        "Yang-Yin734"
+      ],
+      "status": "verified",
+      "lastVerified": "2026-12-29",
+      "notes": "2026-12-29 第三轮补齐域名扩容（成人）：官网·通知公告，实测通过质检（4 条有效通知）；collectOnly=true"
+    },
+    {
+      "id": "4232051396",
+      "name": "南京开放大学",
+      "city": "江苏省",
+      "presets": [
+        "config/schools/4232051396.yaml"
+      ],
+      "sources": 1,
+      "maintainers": [
+        "Yang-Yin734"
+      ],
+      "status": "verified",
+      "lastVerified": "2026-12-29",
+      "notes": "2026-12-29 第三轮补齐域名扩容（成人）：教务处·通知公告，实测通过质检（14 条有效通知）；collectOnly=true"
+    },
+    {
+      "id": "4221051849",
+      "name": "大连开放大学",
+      "city": "辽宁省",
+      "presets": [
+        "config/schools/4221051849.yaml"
+      ],
+      "sources": 1,
+      "maintainers": [
+        "Yang-Yin734"
+      ],
+      "status": "verified",
+      "lastVerified": "2026-12-29",
+      "notes": "2026-12-29 第三轮补齐域名扩容（成人）：官网·通知公告，实测通过质检（13 条有效通知）；collectOnly=true"
+    },
+    {
+      "id": "4264051383",
+      "name": "宁夏开放大学",
+      "city": "宁夏回族自治区",
+      "presets": [
+        "config/schools/4264051383.yaml"
+      ],
+      "sources": 1,
+      "maintainers": [
+        "Yang-Yin734"
+      ],
+      "status": "verified",
+      "lastVerified": "2026-12-29",
+      "notes": "2026-12-29 第三轮补齐域名扩容（成人）：官网·通知公告，实测通过质检（6 条有效通知）；collectOnly=true"
+    },
+    {
+      "id": "4263051382",
+      "name": "青海开放大学",
+      "city": "青海省",
+      "presets": [
+        "config/schools/4263051382.yaml"
+      ],
+      "sources": 1,
+      "maintainers": [
+        "Yang-Yin734"
+      ],
+      "status": "verified",
+      "lastVerified": "2026-12-29",
+      "notes": "2026-12-29 第三轮补齐域名扩容（成人）：教务处·通知公告，实测通过质检（28 条有效通知）；collectOnly=true"
+    },
+    {
+      "id": "4261051370",
+      "name": "陕西开放大学",
+      "city": "陕西省",
+      "presets": [
+        "config/schools/4261051370.yaml"
+      ],
+      "sources": 1,
+      "maintainers": [
+        "Yang-Yin734"
+      ],
+      "status": "verified",
+      "lastVerified": "2026-12-29",
+      "notes": "2026-12-29 第三轮补齐域名扩容（成人）：官网·通知公告，实测通过质检（4 条有效通知）；collectOnly=true"
     }
   ]
 }

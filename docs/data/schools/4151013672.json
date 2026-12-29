@@ -3,15 +3,23 @@
  "name": "四川工商学院",
  "province": "四川省",
  "city": "成都市",
- "generatedAt": "2026-12-26T06:33:38.216Z",
- "total": 0,
- "bySource": [],
+ "generatedAt": "2026-12-29T04:56:30.238Z",
+ "total": 5,
+ "bySource": [
+  {
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "count": 5
+  }
+ ],
  "units": [
   {
    "id": "教务",
    "name": "教务",
-   "sources": [],
-   "count": 0
+   "sources": [
+    "教务·通知公告"
+   ],
+   "count": 5
   }
  ],
  "sourceCatalog": [
@@ -22,6 +30,91 @@
    "unit": "教务"
   }
  ],
- "sourceChecks": {},
- "items": []
+ "sourceChecks": {
+  "jwc-tzgg": {
+   "name": "教务·通知公告",
+   "checkedAt": "2026-12-28T11:24:32.091Z",
+   "lastSuccessAt": "2026-12-28T11:24:32.091Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 6
+  }
+ },
+ "items": [
+  {
+   "id": "1474ac71721fbe73",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4151013672",
+   "title": "四川工商学院（眉山校区考点）（考点代码：5147） 2026年全国硕士研究生招生考试报名信息网上确认通知 10-28",
+   "url": "https://www.stbu.edu.cn/html/news/gonggao/2025/1028/18305.html",
+   "date": "2025-10-28",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T11:24:32.093Z",
+   "unit": "教务"
+  },
+  {
+   "id": "568d8dbad1e0e061",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4151013672",
+   "title": "四川工商学院眉山校区考点 2026年硕士研究生招生考试网上报名公告 10-10",
+   "url": "https://www.stbu.edu.cn/html/news/gonggao/2025/1009/18227.html",
+   "date": "2025-10-09",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T11:24:32.093Z",
+   "unit": "教务"
+  },
+  {
+   "id": "efdadc1b653fd915",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4151013672",
+   "title": "2024-2025学年第一学期学生转专业名单公示 01-16",
+   "url": "https://jw.stbu.edu.cn/info/1091/3311.htm",
+   "date": "2025-01-16",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:24:32.093Z",
+   "unit": "教务"
+  },
+  {
+   "id": "f2469369b6138bb0",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4151013672",
+   "title": "关于2024-2025学年第一学期期末考试安排的通知 12-30",
+   "url": "https://jw.stbu.edu.cn/info/1091/3321.htm",
+   "date": "2024-12-30",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T11:24:32.093Z",
+   "unit": "教务"
+  },
+  {
+   "id": "65feed61e0e541e5",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4151013672",
+   "title": "关于2024-2025-1学期学生转专业工作安排的通知 12-05",
+   "url": "https://jw.stbu.edu.cn/info/1091/3341.htm",
+   "date": "2024-12-05",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:24:32.093Z",
+   "unit": "教务"
+  }
+ ]
 }

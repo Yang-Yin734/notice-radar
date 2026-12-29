@@ -3,10 +3,24 @@
  "name": "天津外国语大学",
  "province": "天津市",
  "city": "",
- "generatedAt": "2026-12-26T06:33:38.216Z",
- "total": 0,
- "bySource": [],
+ "generatedAt": "2026-12-29T04:56:30.238Z",
+ "total": 3,
+ "bySource": [
+  {
+   "sourceId": "jwc-tzgg",
+   "sourceName": "校级·通知公告",
+   "count": 3
+  }
+ ],
  "units": [
+  {
+   "id": "校级",
+   "name": "校级",
+   "sources": [
+    "校级·通知公告"
+   ],
+   "count": 3
+  },
   {
    "id": "马克思主义学院",
    "name": "马克思主义学院",
@@ -34,12 +48,6 @@
   {
    "id": "通识教育学院",
    "name": "通识教育学院",
-   "sources": [],
-   "count": 0
-  },
-  {
-   "id": "校级",
-   "name": "校级",
    "sources": [],
    "count": 0
   }
@@ -82,6 +90,61 @@
    "unit": "求索荣誉学院"
   }
  ],
- "sourceChecks": {},
- "items": []
+ "sourceChecks": {
+  "jwc-tzgg": {
+   "name": "校级·通知公告",
+   "checkedAt": "2026-12-28T11:23:01.733Z",
+   "lastSuccessAt": "2026-12-28T11:23:01.733Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 10
+  }
+ },
+ "items": [
+  {
+   "id": "9441953ff6c81c0a",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "校级·通知公告",
+   "school": "4112010068",
+   "title": "关于2026年专业技术职务评审及拟聘结果的公示",
+   "url": "https://www.tjfsu.edu.cn/2026/1222/c18a13239/page.htm",
+   "date": "2026-12-22",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:23:01.735Z",
+   "unit": "校级"
+  },
+  {
+   "id": "7f5d3599c4d4d891",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "校级·通知公告",
+   "school": "4112010068",
+   "title": "天津外国语大学优秀科研贡献奖评奖结果公示",
+   "url": "https://www.tjfsu.edu.cn/2026/1216/c18a13059/page.htm",
+   "date": "2026-12-16",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:23:01.735Z",
+   "unit": "校级"
+  },
+  {
+   "id": "e2d0c0b058b3a7bb",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "校级·通知公告",
+   "school": "4112010068",
+   "title": "关于全国硕士研究生招生考试期间封楼及关闭网络的通知",
+   "url": "https://www.tjfsu.edu.cn/2026/1214/c18a12876/page.htm",
+   "date": "2026-12-14",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T11:23:01.735Z",
+   "unit": "校级"
+  }
+ ]
 }
