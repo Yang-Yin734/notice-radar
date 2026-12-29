@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//notice-radar//Campus DDL Calendar//ZH
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:广州大学 · DDL 日历
+X-WR-CALDESC:广州大学公开通知截止日期订阅日历（RFC 5545）
+X-WR-TIMEZONE:Asia/Shanghai
+BEGIN:VEVENT
+UID:6a6f9d905c41d4b0@notice-radar
+DTSTART;VALUE=DATE:20260529
+DTEND;VALUE=DATE:20260530
+SUMMARY:【截止】公共管理学院关于2026年度研究生导师任职资格推荐名单的公示
+DESCRIPTION:来源：公共管理学院·通知公告\n原文：http://gupa.gzhu.edu.cn/info/1045/19429.htm
+URL:http://gupa.gzhu.edu.cn/info/1045/19429.htm
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:明天截止：公共管理学院关于2026年度研究生导师任职资格推荐名单的公示
+END:VALARM
+END:VEVENT
+END:VCALENDAR

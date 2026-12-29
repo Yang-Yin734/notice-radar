@@ -7,9 +7,34 @@
  "total": 6,
  "bySource": [
   {
+   "sourceId": "jwc-ksgl",
+   "sourceName": "教务·考试管理",
+   "count": 5
+  },
+  {
+   "sourceId": "marxism-tzgg",
+   "sourceName": "马克思主义学院·通知公告",
+   "count": 9
+  },
+  {
+   "sourceId": "me-tzgg",
+   "sourceName": "机械与动力工程学院·通知公告",
+   "count": 9
+  },
+  {
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·教学运行管理",
    "count": 6
+  },
+  {
+   "sourceId": "env-tzgg",
+   "sourceName": "环境与安全工程学院·通知公告",
+   "count": 6
+  },
+  {
+   "sourceId": "foreign-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "count": 7
   }
  ],
  "units": [
@@ -17,33 +42,42 @@
    "id": "教务",
    "name": "教务",
    "sources": [
+    "教务·考试管理",
     "教务·教学运行管理"
    ],
-   "count": 6
-  },
-  {
-   "id": "环境与安全工程学院",
-   "name": "环境与安全工程学院",
-   "sources": [],
-   "count": 0
+   "count": 11
   },
   {
    "id": "机械与动力工程学院",
    "name": "机械与动力工程学院",
-   "sources": [],
-   "count": 0
+   "sources": [
+    "机械与动力工程学院·通知公告"
+   ],
+   "count": 9
   },
   {
    "id": "马克思主义学院",
    "name": "马克思主义学院",
-   "sources": [],
-   "count": 0
+   "sources": [
+    "马克思主义学院·通知公告"
+   ],
+   "count": 9
   },
   {
    "id": "外国语学院",
    "name": "外国语学院",
-   "sources": [],
-   "count": 0
+   "sources": [
+    "外国语学院·通知公告"
+   ],
+   "count": 7
+  },
+  {
+   "id": "环境与安全工程学院",
+   "name": "环境与安全工程学院",
+   "sources": [
+    "环境与安全工程学院·通知公告"
+   ],
+   "count": 6
   }
  ],
  "sourceCatalog": [
@@ -87,22 +121,265 @@
  "sourceChecks": {
   "jwc-tzgg": {
    "name": "教务·教学运行管理",
-   "checkedAt": "2026-12-14T03:58:40.749Z",
-   "lastSuccessAt": "2026-12-13T23:31:19.568Z",
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-28T01:39:12.701Z",
+   "lastSuccessAt": "2026-12-28T01:39:12.701Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 15
   },
   "jwc-ksgl": {
    "name": "教务·考试管理",
-   "checkedAt": "2026-12-14T03:58:40.749Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-28T01:39:12.701Z",
+   "lastSuccessAt": "2026-12-28T01:39:12.701Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 15
+  },
+  "me-tzgg": {
+   "name": "机械与动力工程学院·通知公告",
+   "checkedAt": "2026-12-28T01:39:11.060Z",
+   "lastSuccessAt": "2026-12-28T01:39:11.060Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 23
+  },
+  "marxism-tzgg": {
+   "name": "马克思主义学院·通知公告",
+   "checkedAt": "2026-12-28T01:39:11.060Z",
+   "lastSuccessAt": "2026-12-28T01:39:11.060Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 40
+  },
+  "env-tzgg": {
+   "name": "环境与安全工程学院·通知公告",
+   "checkedAt": "2026-12-28T01:39:11.060Z",
+   "lastSuccessAt": "2026-12-28T01:39:11.060Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 8
+  },
+  "foreign-tzgg": {
+   "name": "外国语学院·通知公告",
+   "checkedAt": "2026-12-28T01:39:11.060Z",
+   "lastSuccessAt": "2026-12-28T01:39:11.060Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 8
   }
  },
  "items": [
+  {
+   "id": "12d98204f90d30b0",
+   "sourceId": "jwc-ksgl",
+   "sourceName": "教务·考试管理",
+   "school": "4121010149",
+   "title": "关于做好沈阳化工大学2027年上半年全国计算机等级考试报名工作的通知",
+   "url": "https://jiaowu.syuct.edu.cn/info/1090/3254.htm",
+   "date": "2026-12-23",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T01:39:12.723Z",
+   "unit": "教务"
+  },
+  {
+   "id": "3535d7a4d77083ce",
+   "sourceId": "jwc-ksgl",
+   "sourceName": "教务·考试管理",
+   "school": "4121010149",
+   "title": "2026-2027(1)期末考试监考、巡考、考务安排",
+   "url": "https://jiaowu.syuct.edu.cn/info/1090/3253.htm",
+   "date": "2026-12-21",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T01:39:12.723Z",
+   "unit": "教务"
+  },
+  {
+   "id": "e11230260e608290",
+   "sourceId": "jwc-ksgl",
+   "sourceName": "教务·考试管理",
+   "school": "4121010149",
+   "title": "2026-2027（1）期末考试冲突考场安排",
+   "url": "https://jiaowu.syuct.edu.cn/info/1090/3252.htm",
+   "date": "2026-12-21",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T01:39:12.723Z",
+   "unit": "教务"
+  },
+  {
+   "id": "ed7c5d723b29bbc4",
+   "sourceId": "jwc-ksgl",
+   "sourceName": "教务·考试管理",
+   "school": "4121010149",
+   "title": "严肃考风考纪、加强考试管理工作",
+   "url": "https://jiaowu.syuct.edu.cn/info/1090/3250.htm",
+   "date": "2026-12-21",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T01:39:12.723Z",
+   "unit": "教务"
+  },
+  {
+   "id": "2d2fc49f3d005388",
+   "sourceId": "jwc-ksgl",
+   "sourceName": "教务·考试管理",
+   "school": "4121010149",
+   "title": "沈阳化工大学学生考试规范要求",
+   "url": "https://jiaowu.syuct.edu.cn/info/1090/3248.htm",
+   "date": "2026-12-21",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T01:39:12.723Z",
+   "unit": "教务"
+  },
+  {
+   "id": "53e5a748f9ba5958",
+   "sourceId": "marxism-tzgg",
+   "sourceName": "马克思主义学院·通知公告",
+   "school": "4121010149",
+   "title": "马克思主义学院2027届优秀毕业生公示",
+   "url": "https://szb.syuct.edu.cn/info/1033/1919.htm",
+   "date": "2026-12-21",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T01:39:11.083Z",
+   "unit": "马克思主义学院"
+  },
+  {
+   "id": "f3e0dc7f0a14b717",
+   "sourceId": "marxism-tzgg",
+   "sourceName": "马克思主义学院·通知公告",
+   "school": "4121010149",
+   "title": "马克思主义学院2026届优秀毕业生评审结果公示",
+   "url": "https://szb.syuct.edu.cn/info/1033/1841.htm",
+   "date": "2026-12-18",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T01:39:11.083Z",
+   "unit": "马克思主义学院"
+  },
+  {
+   "id": "9409a3dcb1c4545b",
+   "sourceId": "me-tzgg",
+   "sourceName": "机械与动力工程学院·通知公告",
+   "school": "4121010149",
+   "title": "关于机械与动力工程学院2027届毕业生毕业与学位审查标准的公示",
+   "url": "https://hgjixie.syuct.edu.cn/info/1051/2364.htm",
+   "date": "2026-12-14",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T01:39:11.083Z",
+   "unit": "机械与动力工程学院"
+  },
+  {
+   "id": "b2d39b13c1d408dc",
+   "sourceId": "marxism-tzgg",
+   "sourceName": "马克思主义学院·通知公告",
+   "school": "4121010149",
+   "title": "沈阳化工大学马克思主义学院思政教师2026年11月岗位津贴发放情况公示",
+   "url": "https://szb.syuct.edu.cn/info/1033/1914.htm",
+   "date": "2026-11-13",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T01:39:11.083Z",
+   "unit": "马克思主义学院"
+  },
+  {
+   "id": "d41d0584a70ac20e",
+   "sourceId": "marxism-tzgg",
+   "sourceName": "马克思主义学院·通知公告",
+   "school": "4121010149",
+   "title": "马克思主义学院2024-2025学年优秀班集体、优秀研究生、优秀研究生干部评审结果公示",
+   "url": "https://szb.syuct.edu.cn/info/1033/1826.htm",
+   "date": "2026-11-11",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T01:39:11.083Z",
+   "unit": "马克思主义学院"
+  },
+  {
+   "id": "fab2ddd88ca25005",
+   "sourceId": "marxism-tzgg",
+   "sourceName": "马克思主义学院·通知公告",
+   "school": "4121010149",
+   "title": "2026年沈阳化工大学优秀研究生、优秀研究生干部、先进班集体评审结果公示",
+   "url": "https://szb.syuct.edu.cn/info/1033/1913.htm",
+   "date": "2026-11-09",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2026-11-11",
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T01:39:11.083Z",
+   "unit": "马克思主义学院"
+  },
+  {
+   "id": "bc0c02752b4b183c",
+   "sourceId": "marxism-tzgg",
+   "sourceName": "马克思主义学院·通知公告",
+   "school": "4121010149",
+   "title": "马克思主义学院2024-2025学年研究生国家奖学金评审结果公示",
+   "url": "https://szb.syuct.edu.cn/info/1033/1817.htm",
+   "date": "2026-09-22",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T01:39:11.083Z",
+   "unit": "马克思主义学院"
+  },
+  {
+   "id": "c74217422b9df422",
+   "sourceId": "marxism-tzgg",
+   "sourceName": "马克思主义学院·通知公告",
+   "school": "4121010149",
+   "title": "马克思主义学院2025-2026学年研究生国家奖学金评审结果公示",
+   "url": "https://szb.syuct.edu.cn/info/1033/1890.htm",
+   "date": "2026-09-18",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T01:39:11.083Z",
+   "unit": "马克思主义学院"
+  },
+  {
+   "id": "d0a993c8140717a0",
+   "sourceId": "me-tzgg",
+   "sourceName": "机械与动力工程学院·通知公告",
+   "school": "4121010149",
+   "title": "机械与动力工程学院2026年研究生国家奖学金评审细则",
+   "url": "https://hgjixie.syuct.edu.cn/info/1051/2336.htm",
+   "date": "2026-09-15",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T01:39:11.083Z",
+   "unit": "机械与动力工程学院"
+  },
   {
    "id": "f0caf85079f4e2b0",
    "sourceId": "jwc-tzgg",
@@ -136,6 +413,36 @@
    "unit": "教务"
   },
   {
+   "id": "40433c1de4983e7d",
+   "sourceId": "me-tzgg",
+   "sourceName": "机械与动力工程学院·通知公告",
+   "school": "4121010149",
+   "title": "机械与动力工程学院2027年推荐优秀应届本科毕业生免试攻读硕士研究生遴选实施细则",
+   "url": "https://hgjixie.syuct.edu.cn/info/1051/2326.htm",
+   "date": "2026-08-28",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T01:39:11.083Z",
+   "unit": "机械与动力工程学院"
+  },
+  {
+   "id": "6228593e8e17862b",
+   "sourceId": "marxism-tzgg",
+   "sourceName": "马克思主义学院·通知公告",
+   "school": "4121010149",
+   "title": "马克思主义学院2025-2026年研究生学业奖学金评审结果公示",
+   "url": "https://szb.syuct.edu.cn/info/1033/1886.htm",
+   "date": "2026-08-28",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T01:39:11.083Z",
+   "unit": "马克思主义学院"
+  },
+  {
    "id": "a317bb0b62ae73b7",
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·教学运行管理",
@@ -167,6 +474,36 @@
    "unit": "教务"
   },
   {
+   "id": "70364f4d0340442c",
+   "sourceId": "me-tzgg",
+   "sourceName": "机械与动力工程学院·通知公告",
+   "school": "4121010149",
+   "title": "机械与动力工程学院2026年本科生转专业转入实施方案",
+   "url": "https://hgjixie.syuct.edu.cn/info/1051/2319.htm",
+   "date": "2026-08-10",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T01:39:11.083Z",
+   "unit": "机械与动力工程学院"
+  },
+  {
+   "id": "3ecff738dd59fd7c",
+   "sourceId": "marxism-tzgg",
+   "sourceName": "马克思主义学院·通知公告",
+   "school": "4121010149",
+   "title": "沈阳化工大学马克思主义学院思政教师2026年5月岗位津贴发放情况公示",
+   "url": "https://szb.syuct.edu.cn/info/1033/1870.htm",
+   "date": "2026-05-13",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T01:39:11.083Z",
+   "unit": "马克思主义学院"
+  },
+  {
    "id": "6d6fa5752016e3ab",
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·教学运行管理",
@@ -196,6 +533,276 @@
    "tier": "urgent",
    "firstSeenAt": "2026-12-13T23:31:19.576Z",
    "unit": "教务"
+  },
+  {
+   "id": "7c5c245e644c3d88",
+   "sourceId": "me-tzgg",
+   "sourceName": "机械与动力工程学院·通知公告",
+   "school": "4121010149",
+   "title": "2026届毕业生毕业与学位审查标准",
+   "url": "https://hgjixie.syuct.edu.cn/info/1051/2239.htm",
+   "date": "2025-12-15",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T01:39:11.083Z",
+   "unit": "机械与动力工程学院"
+  },
+  {
+   "id": "15bc7182f0340bc5",
+   "sourceId": "me-tzgg",
+   "sourceName": "机械与动力工程学院·通知公告",
+   "school": "4121010149",
+   "title": "机械与动力工程学院研究生学业奖学金评审细则(待学校核定版)",
+   "url": "https://hgjixie.syuct.edu.cn/info/1051/2135.htm",
+   "date": "2025-11-16",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T01:39:11.083Z",
+   "unit": "机械与动力工程学院"
+  },
+  {
+   "id": "ccb9dd6ef43fec70",
+   "sourceId": "me-tzgg",
+   "sourceName": "机械与动力工程学院·通知公告",
+   "school": "4121010149",
+   "title": "机械与动力工程学院研究生国家奖学金评审细则(待学校核定版)",
+   "url": "https://hgjixie.syuct.edu.cn/info/1051/2136.htm",
+   "date": "2025-11-16",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T01:39:11.083Z",
+   "unit": "机械与动力工程学院"
+  },
+  {
+   "id": "999e26c58ff38842",
+   "sourceId": "me-tzgg",
+   "sourceName": "机械与动力工程学院·通知公告",
+   "school": "4121010149",
+   "title": "国际学术会议及学术交流公示",
+   "url": "https://hgjixie.syuct.edu.cn/info/1051/2142.htm",
+   "date": "2025-09-23",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T01:39:11.083Z",
+   "unit": "机械与动力工程学院"
+  },
+  {
+   "id": "769fe66f94af9542",
+   "sourceId": "me-tzgg",
+   "sourceName": "机械与动力工程学院·通知公告",
+   "school": "4121010149",
+   "title": "机械与动力工程学院研究生国家奖学金评审细则",
+   "url": "https://hgjixie.syuct.edu.cn/info/1051/2143.htm",
+   "date": "2025-09-18",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T01:39:11.083Z",
+   "unit": "机械与动力工程学院"
+  },
+  {
+   "id": "147cc51999bc79e2",
+   "sourceId": "env-tzgg",
+   "sourceName": "环境与安全工程学院·通知公告",
+   "school": "4121010149",
+   "title": "环境与安全工程学院2027届优秀毕业生公示",
+   "url": "https://huanjing.syuct.edu.cn/info/1048/2121.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T01:39:11.083Z",
+   "unit": "环境与安全工程学院"
+  },
+  {
+   "id": "4e76f55a4166b03a",
+   "sourceId": "env-tzgg",
+   "sourceName": "环境与安全工程学院·通知公告",
+   "school": "4121010149",
+   "title": "2026年度筑梦奖学金公示",
+   "url": "https://huanjing.syuct.edu.cn/info/1048/2119.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T01:39:11.083Z",
+   "unit": "环境与安全工程学院"
+  },
+  {
+   "id": "e517dd17d33474f1",
+   "sourceId": "env-tzgg",
+   "sourceName": "环境与安全工程学院·通知公告",
+   "school": "4121010149",
+   "title": "环境与安全工程学院2027届毕业生毕业与学位资格审查标准公示",
+   "url": "https://huanjing.syuct.edu.cn/info/1048/2116.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T01:39:11.083Z",
+   "unit": "环境与安全工程学院"
+  },
+  {
+   "id": "17fd0e99bde1e136",
+   "sourceId": "env-tzgg",
+   "sourceName": "环境与安全工程学院·通知公告",
+   "school": "4121010149",
+   "title": "第三届化大环保奖学金评选结果公示",
+   "url": "https://huanjing.syuct.edu.cn/info/1048/2105.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T01:39:11.083Z",
+   "unit": "环境与安全工程学院"
+  },
+  {
+   "id": "53dd9b4001af4aea",
+   "sourceId": "env-tzgg",
+   "sourceName": "环境与安全工程学院·通知公告",
+   "school": "4121010149",
+   "title": "环境与安全工程学院2025-2026学年度希杰励志奖学金评审结果公示",
+   "url": "https://huanjing.syuct.edu.cn/info/1048/2098.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T01:39:11.083Z",
+   "unit": "环境与安全工程学院"
+  },
+  {
+   "id": "336e1372e5759674",
+   "sourceId": "env-tzgg",
+   "sourceName": "环境与安全工程学院·通知公告",
+   "school": "4121010149",
+   "title": "环境与安全工程学院2025-2026学年励志奖学金、2026年度国家助学金评选结果公示",
+   "url": "https://huanjing.syuct.edu.cn/info/1048/2091.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T01:39:11.083Z",
+   "unit": "环境与安全工程学院"
+  },
+  {
+   "id": "d6fff1925e1e3b8c",
+   "sourceId": "foreign-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "school": "4121010149",
+   "title": "公示",
+   "url": "https://waiyu.syuct.edu.cn/info/1049/2128.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T01:39:11.083Z",
+   "unit": "外国语学院"
+  },
+  {
+   "id": "acd1cb6038483d17",
+   "sourceId": "foreign-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "school": "4121010149",
+   "title": "外国语学院2027届毕业生毕业与学位资格审查标准",
+   "url": "https://waiyu.syuct.edu.cn/info/1049/2120.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T01:39:11.083Z",
+   "unit": "外国语学院"
+  },
+  {
+   "id": "23d673c3a61dc619",
+   "sourceId": "foreign-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "school": "4121010149",
+   "title": "沈阳化工大学外国语学院2026年优秀研究生、优秀研究生干部、先进班集体名单公示",
+   "url": "https://waiyu.syuct.edu.cn/info/1049/2084.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T01:39:11.083Z",
+   "unit": "外国语学院"
+  },
+  {
+   "id": "463900721a2fdc47",
+   "sourceId": "foreign-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "school": "4121010149",
+   "title": "外国语学院2026年本科生国家奖学金、辽宁省政府奖学金公示",
+   "url": "https://waiyu.syuct.edu.cn/info/1049/2071.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T01:39:11.083Z",
+   "unit": "外国语学院"
+  },
+  {
+   "id": "0b20026b30857b23",
+   "sourceId": "foreign-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "school": "4121010149",
+   "title": "外国语学院2026年研究生国家奖学金评审结果公示",
+   "url": "https://waiyu.syuct.edu.cn/info/1049/2069.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T01:39:11.083Z",
+   "unit": "外国语学院"
+  },
+  {
+   "id": "43ad97feb3a6acd5",
+   "sourceId": "foreign-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "school": "4121010149",
+   "title": "外国语学院2027年推免生拟推荐名单公示",
+   "url": "https://waiyu.syuct.edu.cn/info/1049/2062.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T01:39:11.083Z",
+   "unit": "外国语学院"
+  },
+  {
+   "id": "ba4ded29a69257d5",
+   "sourceId": "foreign-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "school": "4121010149",
+   "title": "外国语学院2025-2026学年度研究生学业奖学金评审结果公示",
+   "url": "https://waiyu.syuct.edu.cn/info/1049/2061.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T01:39:11.083Z",
+   "unit": "外国语学院"
   }
  ]
 }

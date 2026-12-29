@@ -1,0 +1,35 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//notice-radar//Campus DDL Calendar//ZH
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:西安建筑科技大学 · DDL 日历
+X-WR-CALDESC:西安建筑科技大学公开通知截止日期订阅日历（RFC 5545）
+X-WR-TIMEZONE:Asia/Shanghai
+BEGIN:VEVENT
+UID:51deea97a530f47b@notice-radar
+DTSTART;VALUE=DATE:20270612
+DTEND;VALUE=DATE:20270613
+SUMMARY:【截止】材料科学与工程学院关于2026届毕业生毕业资格审核相关事宜的公告
+DESCRIPTION:来源：材料科学与工程学院·通知公告\n原文：https://clxy.xauat.edu.cn/info/1721/17601.htm
+URL:https://clxy.xauat.edu.cn/info/1721/17601.htm
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:明天截止：材料科学与工程学院关于2026届毕业生毕业资格审核相关事宜的公告
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:7c157fa048d02c39@notice-radar
+DTSTART;VALUE=DATE:20271106
+DTEND;VALUE=DATE:20271107
+SUMMARY:【截止】材料科学与工程学院 2026—2027学年国家助学金拟资助学生名单公示
+DESCRIPTION:来源：材料科学与工程学院·通知公告\n原文：https://clxy.xauat.edu.cn/info/1421/18042.htm
+URL:https://clxy.xauat.edu.cn/info/1421/18042.htm
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:明天截止：材料科学与工程学院 2026—2027学年国家助学金拟资助学生名单公示
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//notice-radar//Campus DDL Calendar//ZH
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:江西农业大学南昌商学院 · DDL 日历
+X-WR-CALDESC:江西农业大学南昌商学院公开通知截止日期订阅日历（RFC 5545）
+X-WR-TIMEZONE:Asia/Shanghai
+BEGIN:VEVENT
+UID:3a3c60fe29093ab9@notice-radar
+DTSTART;VALUE=DATE:20270915
+DTEND;VALUE=DATE:20270916
+SUMMARY:【截止】关于2026年下半年全国大学英语四、六级考试报名工..
+DESCRIPTION:来源：教务·通知公告\n原文：https://jwc.ncbcjxau.edu.cn/news-show-516414815552217088.html
+URL:https://jwc.ncbcjxau.edu.cn/news-show-516414815552217088.html
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:明天截止：关于2026年下半年全国大学英语四、六级考试报名工..
+END:VALARM
+END:VEVENT
+END:VCALENDAR

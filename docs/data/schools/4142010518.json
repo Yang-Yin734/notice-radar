@@ -48,14 +48,16 @@
    "count": 4
   },
   {
-   "id": "教育学院",
-   "name": "教育学院",
-   "sources": [],
-   "count": 0
-  },
-  {
    "id": "生态与环境学院",
    "name": "生态与环境学院",
+   "sources": [
+    "生态与环境学院·通知公告"
+   ],
+   "count": 4
+  },
+  {
+   "id": "教育学院",
+   "name": "教育学院",
    "sources": [],
    "count": 0
   },
@@ -119,7 +121,7 @@
  "sourceChecks": {
   "sports-tzgg": {
    "name": "体育学院·通知公告",
-   "checkedAt": "2026-12-26T06:31:49.439Z",
+   "checkedAt": "2026-12-26T22:50:44.499Z",
    "lastSuccessAt": null,
    "outcome": "network",
    "status": null,
@@ -127,15 +129,15 @@
   },
   "history-tzgg": {
    "name": "历史文化与旅游学院·通知公告",
-   "checkedAt": "2026-12-26T06:31:49.439Z",
+   "checkedAt": "2026-12-26T22:50:44.499Z",
    "lastSuccessAt": "2026-12-26T06:31:49.439Z",
-   "outcome": "ok",
-   "status": 200,
-   "items": 10
+   "outcome": "network",
+   "status": null,
+   "items": 0
   },
   "education-tzgg": {
    "name": "教育学院·通知公告",
-   "checkedAt": "2026-12-26T06:31:49.439Z",
+   "checkedAt": "2026-12-26T22:50:44.499Z",
    "lastSuccessAt": null,
    "outcome": "network",
    "status": null,
@@ -143,7 +145,7 @@
   },
   "art-tzgg": {
    "name": "艺术学院·通知公告",
-   "checkedAt": "2026-12-26T06:31:49.439Z",
+   "checkedAt": "2026-12-26T22:50:44.499Z",
    "lastSuccessAt": null,
    "outcome": "network",
    "status": null,
@@ -151,27 +153,27 @@
   },
   "chem-tzgg": {
    "name": "化学与材料学院·通知公告",
-   "checkedAt": "2026-12-26T06:31:49.439Z",
-   "lastSuccessAt": "2026-12-26T06:31:49.439Z",
+   "checkedAt": "2026-12-26T22:50:44.499Z",
+   "lastSuccessAt": "2026-12-26T22:50:44.499Z",
    "outcome": "ok",
    "status": 200,
    "items": 6
   },
   "env-tzgg": {
    "name": "生态与环境学院·通知公告",
-   "checkedAt": "2026-12-26T06:31:49.439Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-26T22:50:44.499Z",
+   "lastSuccessAt": "2026-12-26T22:50:44.499Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 6
   },
   "jwc-tzgg": {
    "name": "教务·通知公告",
-   "checkedAt": "2026-12-26T06:31:54.466Z",
+   "checkedAt": "2026-12-26T22:50:46.349Z",
    "lastSuccessAt": "2026-12-26T06:31:54.466Z",
-   "outcome": "ok",
-   "status": 200,
-   "items": 20
+   "outcome": "network",
+   "status": null,
+   "items": 0
   }
  },
  "items": [
@@ -324,6 +326,66 @@
    "tier": "digest",
    "firstSeenAt": "2026-12-26T06:31:49.452Z",
    "unit": "历史文化与旅游学院"
+  },
+  {
+   "id": "ec1553a9abb52197",
+   "sourceId": "env-tzgg",
+   "sourceName": "生态与环境学院·通知公告",
+   "school": "4142010518",
+   "title": "关于第十四届全国大学生化学实验竞赛湖北赛区选拔竞赛暨第十一届湖北省普通高校大学生化学实验技能竞赛校级选拔赛获奖名单的公示",
+   "url": "https://see.hjnu.edu.cn/info/1064/3107.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-26T22:50:44.518Z",
+   "unit": "生态与环境学院"
+  },
+  {
+   "id": "850b9ec08ae2ea95",
+   "sourceId": "env-tzgg",
+   "sourceName": "生态与环境学院·通知公告",
+   "school": "4142010518",
+   "title": "关于化学与环境工程学院2026届本科毕业论文（设计）第一次答辩安排的公示",
+   "url": "https://see.hjnu.edu.cn/info/1064/3103.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-26T22:50:44.518Z",
+   "unit": "生态与环境学院"
+  },
+  {
+   "id": "193fe4ca3c7f6a4d",
+   "sourceId": "env-tzgg",
+   "sourceName": "生态与环境学院·通知公告",
+   "school": "4142010518",
+   "title": "关于第九届全国大学生化工实验大赛中南赛区竞赛暨2026年中南地区高校化工原理大赛校级选拔赛获奖名单的公示",
+   "url": "https://see.hjnu.edu.cn/info/1064/3098.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-26T22:50:44.518Z",
+   "unit": "生态与环境学院"
+  },
+  {
+   "id": "8270ec859988b3d7",
+   "sourceId": "env-tzgg",
+   "sourceName": "生态与环境学院·通知公告",
+   "school": "4142010518",
+   "title": "关于丹江口库区水生态环境与健康十堰市重点实验室2025年度开放基金课题立项评审结果的公示",
+   "url": "https://see.hjnu.edu.cn/info/1064/2957.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-26T22:50:44.518Z",
+   "unit": "生态与环境学院"
   },
   {
    "id": "582a311ac071784f",

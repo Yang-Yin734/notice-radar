@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//notice-radar//Campus DDL Calendar//ZH
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:滇西科技师范学院 · DDL 日历
+X-WR-CALDESC:滇西科技师范学院公开通知截止日期订阅日历（RFC 5545）
+X-WR-TIMEZONE:Asia/Shanghai
+BEGIN:VEVENT
+UID:6352aad34b23aea9@notice-radar
+DTSTART;VALUE=DATE:20270615
+DTEND;VALUE=DATE:20270616
+SUMMARY:【截止】滇西科技师范学院拟推荐申报2026年云南省教学成果奖成果的公示
+DESCRIPTION:来源：教务·通知公告\n原文：https://jwc.wynu.edu.cn/info/1181/7122.htm
+URL:https://jwc.wynu.edu.cn/info/1181/7122.htm
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:明天截止：滇西科技师范学院拟推荐申报2026年云南省教学成果奖成果的公示
+END:VALARM
+END:VEVENT
+END:VCALENDAR

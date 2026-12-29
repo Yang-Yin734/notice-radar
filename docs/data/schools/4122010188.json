@@ -10,9 +10,45 @@
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
    "count": 4
+  },
+  {
+   "sourceId": "art-tzgg",
+   "sourceName": "艺术学院·通知公告",
+   "count": 1
+  },
+  {
+   "sourceId": "foreign-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "count": 2
+  },
+  {
+   "sourceId": "econ-tzgg",
+   "sourceName": "经济管理学院·通知公告",
+   "count": 5
+  },
+  {
+   "sourceId": "electrical-tzgg",
+   "sourceName": "电气工程学院·通知公告",
+   "count": 10
   }
  ],
  "units": [
+  {
+   "id": "电气工程学院",
+   "name": "电气工程学院",
+   "sources": [
+    "电气工程学院·通知公告"
+   ],
+   "count": 10
+  },
+  {
+   "id": "经济管理学院",
+   "name": "经济管理学院",
+   "sources": [
+    "经济管理学院·通知公告"
+   ],
+   "count": 5
+  },
   {
    "id": "教务",
    "name": "教务",
@@ -22,28 +58,20 @@
    "count": 4
   },
   {
-   "id": "电气工程学院",
-   "name": "电气工程学院",
-   "sources": [],
-   "count": 0
-  },
-  {
-   "id": "经济管理学院",
-   "name": "经济管理学院",
-   "sources": [],
-   "count": 0
-  },
-  {
    "id": "外国语学院",
    "name": "外国语学院",
-   "sources": [],
-   "count": 0
+   "sources": [
+    "外国语学院·通知公告"
+   ],
+   "count": 2
   },
   {
    "id": "艺术学院",
    "name": "艺术学院",
-   "sources": [],
-   "count": 0
+   "sources": [
+    "艺术学院·通知公告"
+   ],
+   "count": 1
   }
  ],
  "sourceCatalog": [
@@ -81,11 +109,43 @@
  "sourceChecks": {
   "jwc-tzgg": {
    "name": "教务·通知公告",
-   "checkedAt": "2026-12-14T03:59:21.720Z",
-   "lastSuccessAt": "2026-12-14T03:59:21.720Z",
+   "checkedAt": "2026-12-28T01:41:22.726Z",
+   "lastSuccessAt": "2026-12-28T01:41:22.726Z",
    "outcome": "ok",
    "status": 200,
    "items": 30
+  },
+  "electrical-tzgg": {
+   "name": "电气工程学院·通知公告",
+   "checkedAt": "2026-12-28T01:41:21.481Z",
+   "lastSuccessAt": "2026-12-28T01:41:21.481Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 23
+  },
+  "art-tzgg": {
+   "name": "艺术学院·通知公告",
+   "checkedAt": "2026-12-28T01:41:21.481Z",
+   "lastSuccessAt": "2026-12-28T01:41:21.481Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 10
+  },
+  "foreign-tzgg": {
+   "name": "外国语学院·通知公告",
+   "checkedAt": "2026-12-28T01:41:21.481Z",
+   "lastSuccessAt": "2026-12-28T01:41:21.481Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 11
+  },
+  "econ-tzgg": {
+   "name": "经济管理学院·通知公告",
+   "checkedAt": "2026-12-28T01:41:21.481Z",
+   "lastSuccessAt": "2026-12-28T01:41:21.481Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 8
   }
  },
  "items": [
@@ -135,6 +195,21 @@
    "unit": "教务"
   },
   {
+   "id": "9c6afcc9f0de3ef5",
+   "sourceId": "art-tzgg",
+   "sourceName": "艺术学院·通知公告",
+   "school": "4122010188",
+   "title": "艺术学院2026年度研究生导师考核结果公示",
+   "url": "https://art.neepu.edu.cn/info/1088/11571.htm",
+   "date": "2026-12-01",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-26T18:46:10.020Z",
+   "unit": "艺术学院"
+  },
+  {
    "id": "93ad32b55c16ad84",
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
@@ -148,6 +223,262 @@
    "tier": "urgent",
    "firstSeenAt": "2026-12-14T03:59:21.730Z",
    "unit": "教务"
+  },
+  {
+   "id": "e862b8a9928f057b",
+   "sourceId": "foreign-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "school": "4122010188",
+   "title": "2026年度研究生指导教师考核工作结果公示",
+   "url": "https://fld.neepu.edu.cn/info/1003/9813.htm",
+   "date": "2026-11-28",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-26T18:46:10.020Z",
+   "unit": "外国语学院"
+  },
+  {
+   "id": "ddced540204c1f8c",
+   "sourceId": "econ-tzgg",
+   "sourceName": "经济管理学院·通知公告",
+   "school": "4122010188",
+   "title": "经济管理学院2026 年度研究生指导教师考核结果公示",
+   "url": "https://sem.neepu.edu.cn/info/1185/26433.htm",
+   "date": "2026-11-27",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T01:41:21.506Z",
+   "unit": "经济管理学院"
+  },
+  {
+   "id": "fd9c03799ced1468",
+   "sourceId": "electrical-tzgg",
+   "sourceName": "电气工程学院·通知公告",
+   "school": "4122010188",
+   "title": "2026-11-252026年11月研究生论文学位论文答辩工作计划",
+   "url": "https://ee.neepu.edu.cn/info/1055/44117.htm",
+   "date": "2026-11-25",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T01:41:21.506Z",
+   "unit": "电气工程学院"
+  },
+  {
+   "id": "3cc46e2220b11454",
+   "sourceId": "electrical-tzgg",
+   "sourceName": "电气工程学院·通知公告",
+   "school": "4122010188",
+   "title": "电气工程学院2026年度第二批博士研究生指导教师遴选拟推荐名单",
+   "url": "https://ee.neepu.edu.cn/info/1055/44107.htm",
+   "date": "2026-11-24",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T01:41:21.506Z",
+   "unit": "电气工程学院"
+  },
+  {
+   "id": "57653a04e3302ded",
+   "sourceId": "econ-tzgg",
+   "sourceName": "经济管理学院·通知公告",
+   "school": "4122010188",
+   "title": "经济管理学院2026年12月研究生学位论文答辩工作计划",
+   "url": "https://sem.neepu.edu.cn/info/1185/26393.htm",
+   "date": "2026-11-18",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T01:41:21.506Z",
+   "unit": "经济管理学院"
+  },
+  {
+   "id": "60e1fda2f14690d9",
+   "sourceId": "econ-tzgg",
+   "sourceName": "经济管理学院·通知公告",
+   "school": "4122010188",
+   "title": "硕士研究生送审（26.12批次）平台名单公示",
+   "url": "https://sem.neepu.edu.cn/info/1185/26263.htm",
+   "date": "2026-10-28",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T01:41:21.506Z",
+   "unit": "经济管理学院"
+  },
+  {
+   "id": "8a8f13676257522d",
+   "sourceId": "electrical-tzgg",
+   "sourceName": "电气工程学院·通知公告",
+   "school": "4122010188",
+   "title": "电气工程学院2026年研究生国家奖学金评审结果公示",
+   "url": "https://ee.neepu.edu.cn/info/1055/43327.htm",
+   "date": "2026-09-29",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T01:41:21.506Z",
+   "unit": "电气工程学院"
+  },
+  {
+   "id": "ea98bf11ab872bcb",
+   "sourceId": "electrical-tzgg",
+   "sourceName": "电气工程学院·通知公告",
+   "school": "4122010188",
+   "title": "东北电力大学电气工程学院关于组织第二次推免复试的通知",
+   "url": "https://ee.neepu.edu.cn/info/1055/43297.htm",
+   "date": "2026-09-22",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T01:41:21.506Z",
+   "unit": "电气工程学院"
+  },
+  {
+   "id": "598610acb37f3d8a",
+   "sourceId": "electrical-tzgg",
+   "sourceName": "电气工程学院·通知公告",
+   "school": "4122010188",
+   "title": "2026-09-202027年东北电力大学电气工程学院推免生复试名单",
+   "url": "https://ee.neepu.edu.cn/info/1055/43257.htm",
+   "date": "2026-09-20",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T01:41:21.506Z",
+   "unit": "电气工程学院"
+  },
+  {
+   "id": "3dc1130f2aa35821",
+   "sourceId": "electrical-tzgg",
+   "sourceName": "电气工程学院·通知公告",
+   "school": "4122010188",
+   "title": "电气工程学院2027年拟推荐免试攻读硕士学位研究生公示名单",
+   "url": "https://ee.neepu.edu.cn/info/1055/43137.htm",
+   "date": "2026-09-10",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T01:41:21.506Z",
+   "unit": "电气工程学院"
+  },
+  {
+   "id": "ef58ceaf7c3a148c",
+   "sourceId": "electrical-tzgg",
+   "sourceName": "电气工程学院·通知公告",
+   "school": "4122010188",
+   "title": "东北电力大学电气工程学院本研贯通卓越工程师培养计划拟录取名单公示",
+   "url": "https://ee.neepu.edu.cn/info/1055/43127.htm",
+   "date": "2026-09-05",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T01:41:21.506Z",
+   "unit": "电气工程学院"
+  },
+  {
+   "id": "5ef913f92de84657",
+   "sourceId": "electrical-tzgg",
+   "sourceName": "电气工程学院·通知公告",
+   "school": "4122010188",
+   "title": "电气工程学院2027年度推荐优秀应届本科毕业生免试攻读研究生工作实施细则",
+   "url": "https://ee.neepu.edu.cn/info/1055/43087.htm",
+   "date": "2026-09-01",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T01:41:21.506Z",
+   "unit": "电气工程学院"
+  },
+  {
+   "id": "8cd6f65db4c3c0bf",
+   "sourceId": "econ-tzgg",
+   "sourceName": "经济管理学院·通知公告",
+   "school": "4122010188",
+   "title": "经济管理学院2027年度推荐优秀应届本科毕业生免试攻读硕士研究生工作实施细则",
+   "url": "https://sem.neepu.edu.cn/info/1185/25963.htm",
+   "date": "2026-09-01",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T01:41:21.506Z",
+   "unit": "经济管理学院"
+  },
+  {
+   "id": "85314f7fa96f6abd",
+   "sourceId": "electrical-tzgg",
+   "sourceName": "电气工程学院·通知公告",
+   "school": "4122010188",
+   "title": "电气工程学院2026年优秀大学生学术夏令营入选名单",
+   "url": "https://ee.neepu.edu.cn/info/1055/42667.htm",
+   "date": "2026-07-10",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T01:41:21.506Z",
+   "unit": "电气工程学院"
+  },
+  {
+   "id": "aaed2c4337272129",
+   "sourceId": "electrical-tzgg",
+   "sourceName": "电气工程学院·通知公告",
+   "school": "4122010188",
+   "title": "关于做好2026年秋季征兵报名宣传工作的通知",
+   "url": "https://ee.neepu.edu.cn/info/1055/44207.htm",
+   "date": "2026-06-18",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2026-04-01",
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T01:41:21.506Z",
+   "unit": "电气工程学院"
+  },
+  {
+   "id": "0e38a8234bbedf66",
+   "sourceId": "econ-tzgg",
+   "sourceName": "经济管理学院·通知公告",
+   "school": "4122010188",
+   "title": "东北电力大学经济管理学院 2026年硕士研究生招生考试调剂复试工作实施细则",
+   "url": "https://sem.neepu.edu.cn/info/1185/25483.htm",
+   "date": "2026-04-06",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T01:41:21.506Z",
+   "unit": "经济管理学院"
+  },
+  {
+   "id": "24e908ae288b0b75",
+   "sourceId": "foreign-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "school": "4122010188",
+   "title": "“中语智汇杯”第八届全国高校大学生外语水平能力大赛东北电力大学初赛报名章程",
+   "url": "https://fld.neepu.edu.cn/info/1003/7433.htm",
+   "date": "2025-04-12",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-26T18:46:10.020Z",
+   "unit": "外国语学院"
   }
  ]
 }

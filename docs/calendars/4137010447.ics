@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//notice-radar//Campus DDL Calendar//ZH
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:聊城大学 · DDL 日历
+X-WR-CALDESC:聊城大学公开通知截止日期订阅日历（RFC 5545）
+X-WR-TIMEZONE:Asia/Shanghai
+BEGIN:VEVENT
+UID:bf95a16726d99589@notice-radar
+DTSTART;VALUE=DATE:20240510
+DTEND;VALUE=DATE:20240511
+SUMMARY:【截止】国际中文传播教师证书考试报名啦（2024年5月批次）
+DESCRIPTION:来源：外国语学院·通知公告\n原文：https://wgyxy.lcu.edu.cn/xwdt/tzgg/5298ca63f8b94faeaf14aaf780cfa998.htm
+URL:https://wgyxy.lcu.edu.cn/xwdt/tzgg/5298ca63f8b94faeaf14aaf780cfa998.htm
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:明天截止：国际中文传播教师证书考试报名啦（2024年5月批次）
+END:VALARM
+END:VEVENT
+END:VCALENDAR

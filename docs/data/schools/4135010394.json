@@ -9,53 +9,95 @@
   {
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
-   "count": 1
+   "count": 3
+  },
+  {
+   "sourceId": "education-tzgg",
+   "sourceName": "教育学院·通知公告",
+   "count": 7
+  },
+  {
+   "sourceId": "info-tzgg",
+   "sourceName": "光电与信息工程学院·通知公告",
+   "count": 5
+  },
+  {
+   "sourceId": "math-tzgg",
+   "sourceName": "数学与统计学院·通知公告",
+   "count": 5
+  },
+  {
+   "sourceId": "econ-tzgg",
+   "sourceName": "经济学院·通知公告",
+   "count": 5
+  },
+  {
+   "sourceId": "jsjyxy-tzgg",
+   "sourceName": "教师教育学院·通知公告",
+   "count": 6
+  },
+  {
+   "sourceId": "physics-tzgg",
+   "sourceName": "物理与能源学院·通知公告",
+   "count": 13
   }
  ],
  "units": [
+  {
+   "id": "物理与能源学院",
+   "name": "物理与能源学院",
+   "sources": [
+    "物理与能源学院·通知公告"
+   ],
+   "count": 13
+  },
+  {
+   "id": "教育学院",
+   "name": "教育学院",
+   "sources": [
+    "教育学院·通知公告"
+   ],
+   "count": 7
+  },
+  {
+   "id": "教师教育学院",
+   "name": "教师教育学院",
+   "sources": [
+    "教师教育学院·通知公告"
+   ],
+   "count": 6
+  },
+  {
+   "id": "光电与信息工程学院",
+   "name": "光电与信息工程学院",
+   "sources": [
+    "光电与信息工程学院·通知公告"
+   ],
+   "count": 5
+  },
+  {
+   "id": "经济学院",
+   "name": "经济学院",
+   "sources": [
+    "经济学院·通知公告"
+   ],
+   "count": 5
+  },
+  {
+   "id": "数学与统计学院",
+   "name": "数学与统计学院",
+   "sources": [
+    "数学与统计学院·通知公告"
+   ],
+   "count": 5
+  },
   {
    "id": "教务",
    "name": "教务",
    "sources": [
     "教务·通知公告"
    ],
-   "count": 1
-  },
-  {
-   "id": "光电与信息工程学院",
-   "name": "光电与信息工程学院",
-   "sources": [],
-   "count": 0
-  },
-  {
-   "id": "教师教育学院",
-   "name": "教师教育学院",
-   "sources": [],
-   "count": 0
-  },
-  {
-   "id": "教育学院",
-   "name": "教育学院",
-   "sources": [],
-   "count": 0
-  },
-  {
-   "id": "经济学院",
-   "name": "经济学院",
-   "sources": [],
-   "count": 0
-  },
-  {
-   "id": "数学与统计学院",
-   "name": "数学与统计学院",
-   "sources": [],
-   "count": 0
-  },
-  {
-   "id": "物理与能源学院",
-   "name": "物理与能源学院",
-   "sources": [],
-   "count": 0
+   "count": 3
   }
  ],
  "sourceCatalog": [
@@ -105,14 +147,93 @@
  "sourceChecks": {
   "jwc-tzgg": {
    "name": "教务·通知公告",
-   "checkedAt": "2026-12-14T04:03:24.759Z",
-   "lastSuccessAt": "2026-12-14T04:03:24.759Z",
+   "checkedAt": "2026-12-29T03:46:10.978Z",
+   "lastSuccessAt": "2026-12-29T03:46:10.978Z",
    "outcome": "ok",
    "status": 200,
    "items": 16
+  },
+  "education-tzgg": {
+   "name": "教育学院·通知公告",
+   "checkedAt": "2026-12-29T03:46:07.775Z",
+   "lastSuccessAt": "2026-12-29T03:46:07.775Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 30
+  },
+  "info-tzgg": {
+   "name": "光电与信息工程学院·通知公告",
+   "checkedAt": "2026-12-29T03:46:07.775Z",
+   "lastSuccessAt": "2026-12-29T03:46:07.775Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 14
+  },
+  "math-tzgg": {
+   "name": "数学与统计学院·通知公告",
+   "checkedAt": "2026-12-29T03:46:07.775Z",
+   "lastSuccessAt": "2026-12-29T03:46:07.775Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 14
+  },
+  "econ-tzgg": {
+   "name": "经济学院·通知公告",
+   "checkedAt": "2026-12-29T03:46:07.775Z",
+   "lastSuccessAt": "2026-12-29T03:46:07.775Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 22
+  },
+  "jsjyxy-tzgg": {
+   "name": "教师教育学院·通知公告",
+   "checkedAt": "2026-12-29T03:46:07.775Z",
+   "lastSuccessAt": "2026-12-29T03:46:07.775Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 14
+  },
+  "physics-tzgg": {
+   "name": "物理与能源学院·通知公告",
+   "checkedAt": "2026-12-29T03:46:07.775Z",
+   "lastSuccessAt": "2026-12-29T03:46:07.775Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 14
   }
  },
  "items": [
+  {
+   "id": "f3abe3b23e79d461",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4135010394",
+   "title": "关于开展2026-2027学年第二学期全校通识教育选修课选课工作的通知",
+   "url": "https://jwc.fjnu.edu.cn/ff/f1/c9107a458737/page.htm",
+   "date": "2026-12-18",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2026-12-31",
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T20:47:28.999Z",
+   "unit": "教务"
+  },
+  {
+   "id": "c2c1c60c976eb29c",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4135010394",
+   "title": "旗山校区2027年硕士研究生考试期间考生休息室安排",
+   "url": "https://jwc.fjnu.edu.cn/fe/75/c9107a458357/page.htm",
+   "date": "2026-12-14",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T20:47:28.999Z",
+   "unit": "教务"
+  },
   {
    "id": "5bbbc5ef96adeb1c",
    "sourceId": "jwc-tzgg",
@@ -127,6 +248,624 @@
    "tier": "urgent",
    "firstSeenAt": "2026-12-14T00:19:40.053Z",
    "unit": "教务"
+  },
+  {
+   "id": "d2f95d8238a7f12d",
+   "sourceId": "education-tzgg",
+   "sourceName": "教育学院·通知公告",
+   "school": "4135010394",
+   "title": "教育学院2027年学术学位博士研究生招生选拔考核进入面试名单",
+   "url": "https://jyxy.fjnu.edu.cn/02/ee/c10367a459502/page.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T20:47:26.189Z",
+   "unit": "教育学院"
+  },
+  {
+   "id": "d5fc234272fde54f",
+   "sourceId": "education-tzgg",
+   "sourceName": "教育学院·通知公告",
+   "school": "4135010394",
+   "title": "教育学院2027年学术学位博士研究生招生选拔面试考核工作安排",
+   "url": "https://jyxy.fjnu.edu.cn/02/ed/c10367a459501/page.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T20:47:26.189Z",
+   "unit": "教育学院"
+  },
+  {
+   "id": "e76429f7edf4cfa8",
+   "sourceId": "education-tzgg",
+   "sourceName": "教育学院·通知公告",
+   "school": "4135010394",
+   "title": "教育学院2027年学术学位博士研究生通过报考资格审核合格名单",
+   "url": "https://jyxy.fjnu.edu.cn/02/15/c10367a459285/page.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T20:47:26.189Z",
+   "unit": "教育学院"
+  },
+  {
+   "id": "ff3dff11b7a493d0",
+   "sourceId": "education-tzgg",
+   "sourceName": "教育学院·通知公告",
+   "school": "4135010394",
+   "title": "教育学院2027年学术学位博士研究生招生选拔考核实施细则",
+   "url": "https://jyxy.fjnu.edu.cn/f8/09/c10950a456713/page.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T20:47:26.189Z",
+   "unit": "教育学院"
+  },
+  {
+   "id": "5fc5acea7724b7c2",
+   "sourceId": "education-tzgg",
+   "sourceName": "教育学院·通知公告",
+   "school": "4135010394",
+   "title": "教育学院举行2026届毕业生党员廉洁教育座谈会",
+   "url": "https://jyxy.fjnu.edu.cn/ce/5f/c10483a446047/page.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T20:47:26.189Z",
+   "unit": "教育学院"
+  },
+  {
+   "id": "f936646f0244758f",
+   "sourceId": "education-tzgg",
+   "sourceName": "教育学院·通知公告",
+   "school": "4135010394",
+   "title": "喜报｜我院学子在“一‘马’当先”知识竞赛决赛中满载而归",
+   "url": "https://jyxy.fjnu.edu.cn/ce/71/c10483a446065/page.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T20:47:26.189Z",
+   "unit": "教育学院"
+  },
+  {
+   "id": "93bfd96c23891d5d",
+   "sourceId": "education-tzgg",
+   "sourceName": "教育学院·通知公告",
+   "school": "4135010394",
+   "title": "教育学院召开2026届毕业生就业工作推进会",
+   "url": "https://jyxy.fjnu.edu.cn/ce/70/c10483a446064/page.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T20:47:26.189Z",
+   "unit": "教育学院"
+  },
+  {
+   "id": "86aa8175bbf95cdf",
+   "sourceId": "info-tzgg",
+   "sourceName": "光电与信息工程学院·通知公告",
+   "school": "4135010394",
+   "title": "光电与信息工程学院第二十二届“春晖”助学金受助学生名单公示",
+   "url": "https://paee.fjnu.edu.cn/02/ef/c3133a459503/page.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T20:47:26.189Z",
+   "unit": "光电与信息工程学院"
+  },
+  {
+   "id": "ab03c4f6a5cbc607",
+   "sourceId": "info-tzgg",
+   "sourceName": "光电与信息工程学院·通知公告",
+   "school": "4135010394",
+   "title": "关于2026年度“宝琛计划”岗位人选期满考核的公示",
+   "url": "https://paee.fjnu.edu.cn/02/dc/c3133a459484/page.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T20:47:26.189Z",
+   "unit": "光电与信息工程学院"
+  },
+  {
+   "id": "5f8942cfdc6afb7b",
+   "sourceId": "info-tzgg",
+   "sourceName": "光电与信息工程学院·通知公告",
+   "school": "4135010394",
+   "title": "关于光电与信息工程学院2026年研究生相关奖学金推荐人选名单的公示",
+   "url": "https://paee.fjnu.edu.cn/ec/3b/c3133a453691/page.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T20:47:26.189Z",
+   "unit": "光电与信息工程学院"
+  },
+  {
+   "id": "08ad0a6e803774a7",
+   "sourceId": "info-tzgg",
+   "sourceName": "光电与信息工程学院·通知公告",
+   "school": "4135010394",
+   "title": "关于开展我院2026年本科生国家奖学金和国家励志奖学金评审工作的通知",
+   "url": "https://paee.fjnu.edu.cn/e3/47/c3133a451399/page.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2027-09-16",
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T20:47:26.189Z",
+   "unit": "光电与信息工程学院"
+  },
+  {
+   "id": "d7692b101d894b9c",
+   "sourceId": "info-tzgg",
+   "sourceName": "光电与信息工程学院·通知公告",
+   "school": "4135010394",
+   "title": "关于开展我院2026年研究生国家奖学金评审工作的通知",
+   "url": "https://paee.fjnu.edu.cn/e3/2c/c3133a451372/page.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T20:47:26.189Z",
+   "unit": "光电与信息工程学院"
+  },
+  {
+   "id": "c622ef0c80e73563",
+   "sourceId": "math-tzgg",
+   "sourceName": "数学与统计学院·通知公告",
+   "school": "4135010394",
+   "title": "公示",
+   "url": "https://math.fjnu.edu.cn/fe/ad/c14965a458413/page.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T20:47:26.189Z",
+   "unit": "数学与统计学院"
+  },
+  {
+   "id": "cb68b19ce14eac45",
+   "sourceId": "math-tzgg",
+   "sourceName": "数学与统计学院·通知公告",
+   "school": "4135010394",
+   "title": "数学与统计学院2027年接收优秀应届本科毕业生免试攻读研究生（含直博生）工作方案",
+   "url": "https://math.fjnu.edu.cn/e2/38/c14965a451128/page.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T20:47:26.189Z",
+   "unit": "数学与统计学院"
+  },
+  {
+   "id": "6cb39df571725408",
+   "sourceId": "math-tzgg",
+   "sourceName": "数学与统计学院·通知公告",
+   "school": "4135010394",
+   "title": "数学与统计学院关于开展2025年研究生国家奖学金评审工作的通知",
+   "url": "https://math.fjnu.edu.cn/78/bc/c14965a424124/page.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T20:47:26.189Z",
+   "unit": "数学与统计学院"
+  },
+  {
+   "id": "16d37a0188f66045",
+   "sourceId": "math-tzgg",
+   "sourceName": "数学与统计学院·通知公告",
+   "school": "4135010394",
+   "title": "数学与统计学院关于做好2025年本科生国家奖学金国家励志奖学金评审工作的通知",
+   "url": "https://math.fjnu.edu.cn/78/5d/c14965a424029/page.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T20:47:26.189Z",
+   "unit": "数学与统计学院"
+  },
+  {
+   "id": "3e67f7f1ad604973",
+   "sourceId": "math-tzgg",
+   "sourceName": "数学与统计学院·通知公告",
+   "school": "4135010394",
+   "title": "数学与统计学院2026年接收优秀应届本科毕业生免试攻读研究生（含直博生）工作方案",
+   "url": "https://math.fjnu.edu.cn/77/47/c14965a423751/page.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T20:47:26.189Z",
+   "unit": "数学与统计学院"
+  },
+  {
+   "id": "7606e1f516e4366e",
+   "sourceId": "econ-tzgg",
+   "sourceName": "经济学院·通知公告",
+   "school": "4135010394",
+   "title": "经济学院教职工2026年度考核优秀名单公示",
+   "url": "https://jjxy.fjnu.edu.cn/01/2f/c3814a459055/page.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T20:47:26.189Z",
+   "unit": "经济学院"
+  },
+  {
+   "id": "a531b9ec2e3827ba",
+   "sourceId": "econ-tzgg",
+   "sourceName": "经济学院·通知公告",
+   "school": "4135010394",
+   "title": "关于公布2026年福建师范大学企业竞争模拟大赛获奖名单的通知",
+   "url": "https://jjxy.fjnu.edu.cn/f4/35/c3814a455733/page.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T20:47:26.189Z",
+   "unit": "经济学院"
+  },
+  {
+   "id": "800d86f437d4355c",
+   "sourceId": "econ-tzgg",
+   "sourceName": "经济学院·通知公告",
+   "school": "4135010394",
+   "title": "关于举办（2026）福建师范大学企业竞争模拟竞赛的通知",
+   "url": "https://jjxy.fjnu.edu.cn/eb/39/c3814a453433/page.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T20:47:26.189Z",
+   "unit": "经济学院"
+  },
+  {
+   "id": "fae7e463685d0092",
+   "sourceId": "econ-tzgg",
+   "sourceName": "经济学院·通知公告",
+   "school": "4135010394",
+   "title": "关于开展经济学院2026年研究生国家奖学金评审工作的通知",
+   "url": "https://jjxy.fjnu.edu.cn/e3/5b/c3814a451419/page.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2026-09-15",
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T20:47:26.189Z",
+   "unit": "经济学院"
+  },
+  {
+   "id": "9b9ee0bde1c29a64",
+   "sourceId": "econ-tzgg",
+   "sourceName": "经济学院·通知公告",
+   "school": "4135010394",
+   "title": "关于开展经济学院2026年本科生国家奖学金和国家励志奖学金评审工作的通知",
+   "url": "https://jjxy.fjnu.edu.cn/e3/40/c3814a451392/page.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2027-09-16",
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T20:47:26.189Z",
+   "unit": "经济学院"
+  },
+  {
+   "id": "ee14d19e6643a803",
+   "sourceId": "jsjyxy-tzgg",
+   "sourceName": "教师教育学院·通知公告",
+   "school": "4135010394",
+   "title": "教师教育学院关于开展2026年本科生国家奖学金和国家励志奖学金评审工作的通知",
+   "url": "https://jsjyxy.fjnu.edu.cn/e3/1d/c16005a451357/page.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T20:47:26.189Z",
+   "unit": "教师教育学院"
+  },
+  {
+   "id": "c588b1439c26889a",
+   "sourceId": "jsjyxy-tzgg",
+   "sourceName": "教师教育学院·通知公告",
+   "school": "4135010394",
+   "title": "教师教育学院关于开展2026年研究生国家奖学金评审工作的通知",
+   "url": "https://jsjyxy.fjnu.edu.cn/e3/13/c16005a451347/page.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T20:47:26.189Z",
+   "unit": "教师教育学院"
+  },
+  {
+   "id": "e3decdbe36bf74ec",
+   "sourceId": "jsjyxy-tzgg",
+   "sourceName": "教师教育学院·通知公告",
+   "school": "4135010394",
+   "title": "教师教育学院小学教育学专业2026届硕士研究生学位论文夏季答辩公告",
+   "url": "https://jsjyxy.fjnu.edu.cn/bf/83/c16005a442243/page.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T20:47:26.189Z",
+   "unit": "教师教育学院"
+  },
+  {
+   "id": "0b60143dfb48f335",
+   "sourceId": "jsjyxy-tzgg",
+   "sourceName": "教师教育学院·通知公告",
+   "school": "4135010394",
+   "title": "教师教育学院关于做好2026年夏季各类研究生学位论文答辩和学位授予工作的通知",
+   "url": "https://jsjyxy.fjnu.edu.cn/a1/9b/c16005a434587/page.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T20:47:26.189Z",
+   "unit": "教师教育学院"
+  },
+  {
+   "id": "7da35ef2c069bed2",
+   "sourceId": "jsjyxy-tzgg",
+   "sourceName": "教师教育学院·通知公告",
+   "school": "4135010394",
+   "title": "教师教育学院关于做好2025年夏季各类研究生学位论文答辩和学位授予工作的通知",
+   "url": "https://jsjyxy.fjnu.edu.cn/31/fc/c16005a406012/page.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T20:47:26.189Z",
+   "unit": "教师教育学院"
+  },
+  {
+   "id": "e269d42f296278e2",
+   "sourceId": "jsjyxy-tzgg",
+   "sourceName": "教师教育学院·通知公告",
+   "school": "4135010394",
+   "title": "教师教育学院关于做好2023年冬季各类研究生学位论文答辩和学位授予工作的通知",
+   "url": "https://jsjyxy.fjnu.edu.cn/9b/6e/c16005a367470/page.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T20:47:26.189Z",
+   "unit": "教师教育学院"
+  },
+  {
+   "id": "a58e2aa1caa02344",
+   "sourceId": "physics-tzgg",
+   "sourceName": "物理与能源学院·通知公告",
+   "school": "4135010394",
+   "title": "关于2026年博士生指导教师选聘推荐人选的公示",
+   "url": "https://cpe.fjnu.edu.cn/e4/6f/c16508a451695/page.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T20:47:26.189Z",
+   "unit": "物理与能源学院"
+  },
+  {
+   "id": "e9f210223a7c0ab8",
+   "sourceId": "physics-tzgg",
+   "sourceName": "物理与能源学院·通知公告",
+   "school": "4135010394",
+   "title": "物理与能源学院关于做好2026年冬季各类研究生学位论文答辩和学位授予工作的通知",
+   "url": "https://cpe.fjnu.edu.cn/d5/7a/c16508a447866/page.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T20:47:26.189Z",
+   "unit": "物理与能源学院"
+  },
+  {
+   "id": "2a06ef733314602d",
+   "sourceId": "physics-tzgg",
+   "sourceName": "物理与能源学院·通知公告",
+   "school": "4135010394",
+   "title": "福建师范大学物理与能源学院2026年夏季研究生学位论文答辩公告",
+   "url": "https://cpe.fjnu.edu.cn/be/e3/c16508a442083/page.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T20:47:26.189Z",
+   "unit": "物理与能源学院"
+  },
+  {
+   "id": "b51aab704c4c93c3",
+   "sourceId": "physics-tzgg",
+   "sourceName": "物理与能源学院·通知公告",
+   "school": "4135010394",
+   "title": "物理与能源学院关于做好2026年夏季各类研究生学位论文答辩和学位授予工作的通知",
+   "url": "https://cpe.fjnu.edu.cn/a1/15/c16508a434453/page.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T20:47:26.189Z",
+   "unit": "物理与能源学院"
+  },
+  {
+   "id": "ef1222868d29c33f",
+   "sourceId": "physics-tzgg",
+   "sourceName": "物理与能源学院·通知公告",
+   "school": "4135010394",
+   "title": "福建师范大学物理与能源学院2025年冬季研究生学位论文答辩公告",
+   "url": "https://cpe.fjnu.edu.cn/85/33/c16508a427315/page.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T20:47:26.189Z",
+   "unit": "物理与能源学院"
+  },
+  {
+   "id": "7aece881bd86b332",
+   "sourceId": "physics-tzgg",
+   "sourceName": "物理与能源学院·通知公告",
+   "school": "4135010394",
+   "title": "物理与能源学院关于做好2025年冬季各类研究生学位论文答辩和学位授予工作的通知",
+   "url": "https://cpe.fjnu.edu.cn/6c/22/c16508a420898/page.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T20:47:26.189Z",
+   "unit": "物理与能源学院"
+  },
+  {
+   "id": "9cf9d36f10e5e192",
+   "sourceId": "physics-tzgg",
+   "sourceName": "物理与能源学院·通知公告",
+   "school": "4135010394",
+   "title": "福建师范大学物理与能源学院2025年夏季研究生学位论文答辩公告",
+   "url": "https://cpe.fjnu.edu.cn/57/35/c16508a415541/page.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T20:47:26.189Z",
+   "unit": "物理与能源学院"
+  },
+  {
+   "id": "33c6a513046e2aed",
+   "sourceId": "physics-tzgg",
+   "sourceName": "物理与能源学院·通知公告",
+   "school": "4135010394",
+   "title": "关于做好2025年夏季各类研究生学位论文答辩和学位授予工作的通知",
+   "url": "https://cpe.fjnu.edu.cn/33/fc/c16508a406524/page.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T20:47:26.189Z",
+   "unit": "物理与能源学院"
+  },
+  {
+   "id": "8ab2bdd6c5dda7b8",
+   "sourceId": "physics-tzgg",
+   "sourceName": "物理与能源学院·通知公告",
+   "school": "4135010394",
+   "title": "福建师范大学物理与能源学院2024冬季研究生学位论文答辩公告",
+   "url": "https://cpe.fjnu.edu.cn/1a/f3/c16508a400115/page.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T20:47:26.189Z",
+   "unit": "物理与能源学院"
+  },
+  {
+   "id": "a6bf6d1add4c8299",
+   "sourceId": "physics-tzgg",
+   "sourceName": "物理与能源学院·通知公告",
+   "school": "4135010394",
+   "title": "关于做好2024年冬季各类研究生学位论文答辩和学位授予工作的通知",
+   "url": "https://cpe.fjnu.edu.cn/05/3c/c16508a394556/page.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T20:47:26.189Z",
+   "unit": "物理与能源学院"
+  },
+  {
+   "id": "5937b2bb83eec630",
+   "sourceId": "physics-tzgg",
+   "sourceName": "物理与能源学院·通知公告",
+   "school": "4135010394",
+   "title": "福建师范大学物理与能源学院2024届研究生学位论文答辩公告（科研型）",
+   "url": "https://cpe.fjnu.edu.cn/f7/ae/c16508a391086/page.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T20:47:26.189Z",
+   "unit": "物理与能源学院"
+  },
+  {
+   "id": "8dafc2d4c9ad9f7e",
+   "sourceId": "physics-tzgg",
+   "sourceName": "物理与能源学院·通知公告",
+   "school": "4135010394",
+   "title": "福建师范大学物理与能源学院2024届硕士研究生学科教学（物理）学位论文答辩公告",
+   "url": "https://cpe.fjnu.edu.cn/f5/63/c16508a390499/page.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T20:47:26.189Z",
+   "unit": "物理与能源学院"
+  },
+  {
+   "id": "fc9eaeef48d253e2",
+   "sourceId": "physics-tzgg",
+   "sourceName": "物理与能源学院·通知公告",
+   "school": "4135010394",
+   "title": "关于做好2024年夏季各类研究生学位论文答辩和学位授予工作的通知",
+   "url": "https://cpe.fjnu.edu.cn/ca/f9/c16508a379641/page.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T20:47:26.189Z",
+   "unit": "物理与能源学院"
   }
  ]
 }

@@ -1,0 +1,35 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//notice-radar//Campus DDL Calendar//ZH
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:台州学院 · DDL 日历
+X-WR-CALDESC:台州学院公开通知截止日期订阅日历（RFC 5545）
+X-WR-TIMEZONE:Asia/Shanghai
+BEGIN:VEVENT
+UID:2accffe25bed943d@notice-radar
+DTSTART;VALUE=DATE:20260625
+DTEND;VALUE=DATE:20260626
+SUMMARY:【截止】2026-2027-1-生命科学学院教材审核结果公示
+DESCRIPTION:来源：生命科学学院·通知公告\n原文：https://smkx.tzc.edu.cn/info/1115/20157.htm
+URL:https://smkx.tzc.edu.cn/info/1115/20157.htm
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:明天截止：2026-2027-1-生命科学学院教材审核结果公示
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:51f8f23097d4c077@notice-radar
+DTSTART;VALUE=DATE:20261119
+DTEND;VALUE=DATE:20261120
+SUMMARY:【截止】校赛通知关于组织第十三届“广联达杯”BIM毕业设计创新大赛报名的通知
+DESCRIPTION:来源：教务·通知公告\n原文：https://jwc.tzc.edu.cn/info/1140/12439.htm
+URL:https://jwc.tzc.edu.cn/info/1140/12439.htm
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:明天截止：校赛通知关于组织第十三届“广联达杯”BIM毕业设计创新大赛报名的通知
+END:VALARM
+END:VEVENT
+END:VCALENDAR

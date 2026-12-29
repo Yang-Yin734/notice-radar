@@ -1,0 +1,35 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//notice-radar//Campus DDL Calendar//ZH
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:郑州轻工业大学 · DDL 日历
+X-WR-CALDESC:郑州轻工业大学公开通知截止日期订阅日历（RFC 5545）
+X-WR-TIMEZONE:Asia/Shanghai
+BEGIN:VEVENT
+UID:5b66eacc8c20b8d7@notice-radar
+DTSTART;VALUE=DATE:20241011
+DTEND;VALUE=DATE:20241012
+SUMMARY:【截止】经济与管理学院2024年国家助学金评审结果公示
+DESCRIPTION:来源：经济与管理学院·通知公告\n原文：https://jgxy.zzuli.edu.cn/2024/0929/c4873a320373/page.htm
+URL:https://jgxy.zzuli.edu.cn/2024/0929/c4873a320373/page.htm
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:明天截止：经济与管理学院2024年国家助学金评审结果公示
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:5e16ef413ad0fbd8@notice-radar
+DTSTART;VALUE=DATE:20250930
+DTEND;VALUE=DATE:20251001
+SUMMARY:【截止】计算机科学与技术学院2025年国家助学金评审结果公示
+DESCRIPTION:来源：计算机与人工智能学院·通知公告\n原文：https://cs.zzuli.edu.cn/2025/0929/c21495a339246/page.htm
+URL:https://cs.zzuli.edu.cn/2025/0929/c21495a339246/page.htm
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:明天截止：计算机科学与技术学院2025年国家助学金评审结果公示
+END:VALARM
+END:VEVENT
+END:VCALENDAR

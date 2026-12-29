@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//notice-radar//Campus DDL Calendar//ZH
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:大连艺术学院 · DDL 日历
+X-WR-CALDESC:大连艺术学院公开通知截止日期订阅日历（RFC 5545）
+X-WR-TIMEZONE:Asia/Shanghai
+BEGIN:VEVENT
+UID:4bd9b4b0b7a7d2c3@notice-radar
+DTSTART;VALUE=DATE:20240916
+DTEND;VALUE=DATE:20240917
+SUMMARY:【截止】关于 2024 年下半年全国大学英语四、六级考试报名的通知
+DESCRIPTION:来源：服装学院·通知公告\n原文：https://fzxy.dac.edu.cn/detail/2361_97d35d42d0c66e6b051019bcd7df6fc3.html
+URL:https://fzxy.dac.edu.cn/detail/2361_97d35d42d0c66e6b051019bcd7df6fc3.html
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:明天截止：关于 2024 年下半年全国大学英语四、六级考试报名的通知
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -14,6 +14,18 @@
  ],
  "units": [
   {
+   "sourceId": "cs-tzgg",
+   "sourceName": "计算机科学与人工智能学院·通知公告",
+   "count": 4
+  },
+  {
+   "sourceId": "pharm-tzgg",
+   "sourceName": "药学院·通知公告",
+   "count": 4
+  }
+ ],
+ "units": [
+  {
    "id": "教务",
    "name": "教务",
    "sources": [
@@ -28,14 +40,24 @@
    "count": 0
   },
   {
-   "id": "算力微电子学院",
-   "name": "算力微电子学院",
-   "sources": [],
-   "count": 0
+   "id": "计算机科学与人工智能学院",
+   "name": "计算机科学与人工智能学院",
+   "sources": [
+    "计算机科学与人工智能学院·通知公告"
+   ],
+   "count": 4
   },
   {
    "id": "药学院",
    "name": "药学院",
+   "sources": [
+    "药学院·通知公告"
+   ],
+   "count": 4
+  },
+  {
+   "id": "算力微电子学院",
+   "name": "算力微电子学院",
    "sources": [],
    "count": 0
   }

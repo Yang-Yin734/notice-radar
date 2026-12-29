@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//notice-radar//Campus DDL Calendar//ZH
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:鲁东大学 · DDL 日历
+X-WR-CALDESC:鲁东大学公开通知截止日期订阅日历（RFC 5545）
+X-WR-TIMEZONE:Asia/Shanghai
+BEGIN:VEVENT
+UID:ea446a24b2d6c38e@notice-radar
+DTSTART;VALUE=DATE:20270112
+DTEND;VALUE=DATE:20270113
+SUMMARY:【截止】鲁大教字〔2026〕152号关于做好2026-2027学年第二学期学生网上选课工作的通知
+DESCRIPTION:来源：教务·通知公告\n原文：https://jwc.ldu.edu.cn/info/1005/3442.htm
+URL:https://jwc.ldu.edu.cn/info/1005/3442.htm
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:明天截止：鲁大教字〔2026〕152号关于做好2026-2027学年第二学期学生网上选课工作的通知
+END:VALARM
+END:VEVENT
+END:VCALENDAR

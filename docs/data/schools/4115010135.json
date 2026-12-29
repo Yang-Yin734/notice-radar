@@ -7,12 +7,64 @@
  "total": 1,
  "bySource": [
   {
+   "sourceId": "life-tzgg",
+   "sourceName": "生命科学与技术学院·通知公告",
+   "count": 3
+  },
+  {
+   "sourceId": "chem-tzgg",
+   "sourceName": "化学与环境科学学院·通知公告",
+   "count": 11
+  },
+  {
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
    "count": 1
+  },
+  {
+   "sourceId": "geo-tzgg",
+   "sourceName": "地理科学学院·通知公告",
+   "count": 6
+  },
+  {
+   "sourceId": "math-tzgg",
+   "sourceName": "数学科学学院·通知公告",
+   "count": 6
   }
  ],
  "units": [
+  {
+   "id": "化学与环境科学学院",
+   "name": "化学与环境科学学院",
+   "sources": [
+    "化学与环境科学学院·通知公告"
+   ],
+   "count": 11
+  },
+  {
+   "id": "地理科学学院",
+   "name": "地理科学学院",
+   "sources": [
+    "地理科学学院·通知公告"
+   ],
+   "count": 6
+  },
+  {
+   "id": "数学科学学院",
+   "name": "数学科学学院",
+   "sources": [
+    "数学科学学院·通知公告"
+   ],
+   "count": 6
+  },
+  {
+   "id": "生命科学与技术学院",
+   "name": "生命科学与技术学院",
+   "sources": [
+    "生命科学与技术学院·通知公告"
+   ],
+   "count": 3
+  },
   {
    "id": "教务",
    "name": "教务",
@@ -20,30 +72,6 @@
     "教务·通知公告"
    ],
    "count": 1
-  },
-  {
-   "id": "地理科学学院",
-   "name": "地理科学学院",
-   "sources": [],
-   "count": 0
-  },
-  {
-   "id": "化学与环境科学学院",
-   "name": "化学与环境科学学院",
-   "sources": [],
-   "count": 0
-  },
-  {
-   "id": "生命科学与技术学院",
-   "name": "生命科学与技术学院",
-   "sources": [],
-   "count": 0
-  },
-  {
-   "id": "数学科学学院",
-   "name": "数学科学学院",
-   "sources": [],
-   "count": 0
   }
  ],
  "sourceCatalog": [
@@ -81,14 +109,122 @@
  "sourceChecks": {
   "jwc-tzgg": {
    "name": "教务·通知公告",
-   "checkedAt": "2026-12-14T03:58:23.244Z",
-   "lastSuccessAt": "2026-12-14T03:58:23.244Z",
+   "checkedAt": "2026-12-28T01:37:54.385Z",
+   "lastSuccessAt": "2026-12-28T01:37:54.385Z",
    "outcome": "ok",
    "status": 200,
    "items": 6
+  },
+  "chem-tzgg": {
+   "name": "化学与环境科学学院·通知公告",
+   "checkedAt": "2026-12-28T01:37:52.582Z",
+   "lastSuccessAt": "2026-12-28T01:37:52.582Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 26
+  },
+  "geo-tzgg": {
+   "name": "地理科学学院·通知公告",
+   "checkedAt": "2026-12-28T01:37:52.582Z",
+   "lastSuccessAt": "2026-12-28T01:37:52.582Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 81
+  },
+  "math-tzgg": {
+   "name": "数学科学学院·通知公告",
+   "checkedAt": "2026-12-28T01:37:52.582Z",
+   "lastSuccessAt": "2026-12-28T01:37:52.582Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 19
+  },
+  "life-tzgg": {
+   "name": "生命科学与技术学院·通知公告",
+   "checkedAt": "2026-12-28T01:37:52.582Z",
+   "lastSuccessAt": "2026-12-28T01:37:52.582Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 34
   }
  },
  "items": [
+  {
+   "id": "1369320cace16ab4",
+   "sourceId": "life-tzgg",
+   "sourceName": "生命科学与技术学院·通知公告",
+   "school": "4115010135",
+   "title": "预备党员拟转正公示",
+   "url": "https://bio.imnu.edu.cn/info/1098/7290.htm",
+   "date": "2026-11-23",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T01:37:52.604Z",
+   "unit": "生命科学与技术学院"
+  },
+  {
+   "id": "e28efcb5072bce81",
+   "sourceId": "life-tzgg",
+   "sourceName": "生命科学与技术学院·通知公告",
+   "school": "4115010135",
+   "title": "预备党员拟发展人选公示",
+   "url": "https://bio.imnu.edu.cn/info/1098/7280.htm",
+   "date": "2026-11-23",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T01:37:52.604Z",
+   "unit": "生命科学与技术学院"
+  },
+  {
+   "id": "f83128264b08332c",
+   "sourceId": "life-tzgg",
+   "sourceName": "生命科学与技术学院·通知公告",
+   "school": "4115010135",
+   "title": "生命科学与技术学院关于2026年度研究生奖学金初审名单的公示",
+   "url": "https://bio.imnu.edu.cn/info/1098/7220.htm",
+   "date": "2026-10-09",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T01:37:52.604Z",
+   "unit": "生命科学与技术学院"
+  },
+  {
+   "id": "a657ddd93d6c504f",
+   "sourceId": "chem-tzgg",
+   "sourceName": "化学与环境科学学院·通知公告",
+   "school": "4115010135",
+   "title": "化学与环境科学学院2026届本科毕业生毕业审核工作方案",
+   "url": "https://hxxy.imnu.edu.cn/info/1043/5883.htm",
+   "date": "2026-05-07",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2026-05-29",
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T01:37:52.604Z",
+   "unit": "化学与环境科学学院"
+  },
+  {
+   "id": "97ac0c4d3f610a88",
+   "sourceId": "chem-tzgg",
+   "sourceName": "化学与环境科学学院·通知公告",
+   "school": "4115010135",
+   "title": "化学与环境科学学院2026年本科生转专业工作细则",
+   "url": "https://hxxy.imnu.edu.cn/info/1043/5873.htm",
+   "date": "2026-04-23",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T01:37:52.604Z",
+   "unit": "化学与环境科学学院"
+  },
   {
    "id": "64d23551d6d7274d",
    "sourceId": "jwc-tzgg",
@@ -96,13 +232,330 @@
    "school": "4115010135",
    "title": "关于做好2025—2026学年第一学期期末考试工作的通知",
    "url": "https://jwc.imnu.edu.cn/info/1172/1511.htm",
-   "date": "2026-11-14",
+   "date": "2025-11-14",
    "tag": null,
    "category": null,
    "alsoIn": [],
    "tier": "urgent",
    "firstSeenAt": "2026-12-13T17:21:20.584Z",
    "unit": "教务"
+  },
+  {
+   "id": "6be34cab8443a07d",
+   "sourceId": "chem-tzgg",
+   "sourceName": "化学与环境科学学院·通知公告",
+   "school": "4115010135",
+   "title": "化学学位授权点建设年度报告（2024年）",
+   "url": "https://hxxy.imnu.edu.cn/info/1043/4373.htm",
+   "date": "2025-01-31",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T01:37:52.604Z",
+   "unit": "化学与环境科学学院"
+  },
+  {
+   "id": "fa3e5c490a0126b5",
+   "sourceId": "chem-tzgg",
+   "sourceName": "化学与环境科学学院·通知公告",
+   "school": "4115010135",
+   "title": "化学与环境科学学院2024届本科毕业生毕业审核工作方案",
+   "url": "https://hxxy.imnu.edu.cn/info/1043/2922.htm",
+   "date": "2024-04-24",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2024-05-31",
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T01:37:52.604Z",
+   "unit": "化学与环境科学学院"
+  },
+  {
+   "id": "5031bc216c3ffbd2",
+   "sourceId": "chem-tzgg",
+   "sourceName": "化学与环境科学学院·通知公告",
+   "school": "4115010135",
+   "title": "化学学位授权点建设年度报告（2023年）",
+   "url": "https://hxxy.imnu.edu.cn/info/1043/4363.htm",
+   "date": "2024-01-26",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T01:37:52.604Z",
+   "unit": "化学与环境科学学院"
+  },
+  {
+   "id": "0ac53078d380b39b",
+   "sourceId": "chem-tzgg",
+   "sourceName": "化学与环境科学学院·通知公告",
+   "school": "4115010135",
+   "title": "环境科学与工程学位授权点建设年度报告（2023年）",
+   "url": "https://hxxy.imnu.edu.cn/info/1043/3075.htm",
+   "date": "2024-01-16",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T01:37:52.604Z",
+   "unit": "化学与环境科学学院"
+  },
+  {
+   "id": "210c4ef61d042c54",
+   "sourceId": "chem-tzgg",
+   "sourceName": "化学与环境科学学院·通知公告",
+   "school": "4115010135",
+   "title": "化学学位授权点建设年度报告（2022年）",
+   "url": "https://hxxy.imnu.edu.cn/info/1043/4353.htm",
+   "date": "2023-01-27",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T01:37:52.604Z",
+   "unit": "化学与环境科学学院"
+  },
+  {
+   "id": "d56dc3144a827f15",
+   "sourceId": "chem-tzgg",
+   "sourceName": "化学与环境科学学院·通知公告",
+   "school": "4115010135",
+   "title": "环境科学与工程学位授权点建设年度报告（2022年）",
+   "url": "https://hxxy.imnu.edu.cn/info/1043/3074.htm",
+   "date": "2023-01-17",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T01:37:52.604Z",
+   "unit": "化学与环境科学学院"
+  },
+  {
+   "id": "fda40fb6b1ca17ba",
+   "sourceId": "chem-tzgg",
+   "sourceName": "化学与环境科学学院·通知公告",
+   "school": "4115010135",
+   "title": "化学与环境科学学院2022年本科生转专业工作细则",
+   "url": "https://hxxy.imnu.edu.cn/info/1043/1249.htm",
+   "date": "2022-04-15",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T01:37:52.604Z",
+   "unit": "化学与环境科学学院"
+  },
+  {
+   "id": "2b77ac2840b16ee7",
+   "sourceId": "chem-tzgg",
+   "sourceName": "化学与环境科学学院·通知公告",
+   "school": "4115010135",
+   "title": "化学与环境科学学院2022届本科毕业生毕业审核工作方案",
+   "url": "https://hxxy.imnu.edu.cn/info/1043/1250.htm",
+   "date": "2022-04-07",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2022-05-27",
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T01:37:52.604Z",
+   "unit": "化学与环境科学学院"
+  },
+  {
+   "id": "ced52abf72ef084f",
+   "sourceId": "chem-tzgg",
+   "sourceName": "化学与环境科学学院·通知公告",
+   "school": "4115010135",
+   "title": "环境科学与工程学位授权点建设年度报告（2021年）",
+   "url": "https://hxxy.imnu.edu.cn/info/1043/3078.htm",
+   "date": "2022-01-11",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T01:37:52.604Z",
+   "unit": "化学与环境科学学院"
+  },
+  {
+   "id": "4dd6676b5da46d7e",
+   "sourceId": "geo-tzgg",
+   "sourceName": "地理科学学院·通知公告",
+   "school": "4115010135",
+   "title": "我院学科教学（地理）专业硕士研究生在2026年全国“田家炳杯”全日制教育硕士专业学位研究生教学技能大赛中喜获佳绩",
+   "url": "https://geo.imnu.edu.cn/info/1046/5242.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T01:37:52.604Z",
+   "unit": "地理科学学院"
+  },
+  {
+   "id": "17fbaf112f7cd664",
+   "sourceId": "geo-tzgg",
+   "sourceName": "地理科学学院·通知公告",
+   "school": "4115010135",
+   "title": "2026年地理科学学院毕业生审核工作安排",
+   "url": "https://geo.imnu.edu.cn/info/1045/3972.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T01:37:52.604Z",
+   "unit": "地理科学学院"
+  },
+  {
+   "id": "ff3257f171cb76e1",
+   "sourceId": "geo-tzgg",
+   "sourceName": "地理科学学院·通知公告",
+   "school": "4115010135",
+   "title": "地理科学学院毕业审核工作方案",
+   "url": "https://geo.imnu.edu.cn/info/1045/3072.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T01:37:52.604Z",
+   "unit": "地理科学学院"
+  },
+  {
+   "id": "9fbe931302fd70d5",
+   "sourceId": "geo-tzgg",
+   "sourceName": "地理科学学院·通知公告",
+   "school": "4115010135",
+   "title": "2024年地理科学学院丹丹等6名博士研究生申请博士学位科研成果公示",
+   "url": "https://geo.imnu.edu.cn/info/1045/2705.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T01:37:52.604Z",
+   "unit": "地理科学学院"
+  },
+  {
+   "id": "3f6121812e22a43f",
+   "sourceId": "geo-tzgg",
+   "sourceName": "地理科学学院·通知公告",
+   "school": "4115010135",
+   "title": "地理科学学院本科生转专业工作安排",
+   "url": "https://geo.imnu.edu.cn/info/1045/2692.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T01:37:52.604Z",
+   "unit": "地理科学学院"
+  },
+  {
+   "id": "e1979b9aef413b13",
+   "sourceId": "geo-tzgg",
+   "sourceName": "地理科学学院·通知公告",
+   "school": "4115010135",
+   "title": "内蒙古师范大学地理科学学院召开土地资源管理专业毕业生人才培养座谈会",
+   "url": "https://geo.imnu.edu.cn/info/1067/3042.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T01:37:52.604Z",
+   "unit": "地理科学学院"
+  },
+  {
+   "id": "7c88bec440f5e722",
+   "sourceId": "math-tzgg",
+   "sourceName": "数学科学学院·通知公告",
+   "school": "4115010135",
+   "title": "2026年下半年博士研究生毕业论文答辩公示",
+   "url": "https://math.imnu.edu.cn/info/1111/22041.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T01:37:52.604Z",
+   "unit": "数学科学学院"
+  },
+  {
+   "id": "d9045333dbfcc2e6",
+   "sourceId": "math-tzgg",
+   "sourceName": "数学科学学院·通知公告",
+   "school": "4115010135",
+   "title": "内蒙古师范大学数学科学学院 2026届数学专业硕士学位研究生学位论文答辩会",
+   "url": "https://math.imnu.edu.cn/info/1111/7251.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T01:37:52.604Z",
+   "unit": "数学科学学院"
+  },
+  {
+   "id": "ba41dafb19d7efe2",
+   "sourceId": "math-tzgg",
+   "sourceName": "数学科学学院·通知公告",
+   "school": "4115010135",
+   "title": "数学科学学院2026届预计毕业本科生名单（脱敏）",
+   "url": "https://math.imnu.edu.cn/info/1111/7271.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T01:37:52.604Z",
+   "unit": "数学科学学院"
+  },
+  {
+   "id": "855cfc5e8adac39d",
+   "sourceId": "math-tzgg",
+   "sourceName": "数学科学学院·通知公告",
+   "school": "4115010135",
+   "title": "数学科学学院 2026 届毕业生审核工作方案",
+   "url": "https://math.imnu.edu.cn/info/1111/7281.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T01:37:52.604Z",
+   "unit": "数学科学学院"
+  },
+  {
+   "id": "e736888614c83780",
+   "sourceId": "math-tzgg",
+   "sourceName": "数学科学学院·通知公告",
+   "school": "4115010135",
+   "title": "2026届数学教育方向硕士研究生学位论文答辩会",
+   "url": "https://math.imnu.edu.cn/info/1111/7291.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-28T01:37:52.604Z",
+   "unit": "数学科学学院"
+  },
+  {
+   "id": "4874a9f94cc6a6d0",
+   "sourceId": "math-tzgg",
+   "sourceName": "数学科学学院·通知公告",
+   "school": "4115010135",
+   "title": "数学科学学院2026年本科生转专业工作细则及计划名额",
+   "url": "https://math.imnu.edu.cn/info/1111/7301.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T01:37:52.604Z",
+   "unit": "数学科学学院"
   }
  ]
 }

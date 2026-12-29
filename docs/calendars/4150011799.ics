@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//notice-radar//Campus DDL Calendar//ZH
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:重庆工商大学 · DDL 日历
+X-WR-CALDESC:重庆工商大学公开通知截止日期订阅日历（RFC 5545）
+X-WR-TIMEZONE:Asia/Shanghai
+BEGIN:VEVENT
+UID:318aa1648023e6fa@notice-radar
+DTSTART;VALUE=DATE:20270310
+DTEND;VALUE=DATE:20270311
+SUMMARY:【截止】关于2027年全国大学生英语竞赛（NECCS）报名的通知
+DESCRIPTION:来源：外国语学院·通知公告\n原文：https://foreign2014.ctbu.edu.cn/info/1002/11184.htm
+URL:https://foreign2014.ctbu.edu.cn/info/1002/11184.htm
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:明天截止：关于2027年全国大学生英语竞赛（NECCS）报名的通知
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//notice-radar//Campus DDL Calendar//ZH
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:广东石油化工学院 · DDL 日历
+X-WR-CALDESC:广东石油化工学院公开通知截止日期订阅日历（RFC 5545）
+X-WR-TIMEZONE:Asia/Shanghai
+BEGIN:VEVENT
+UID:b5b2bdd811572c8f@notice-radar
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:【截止】关于同意王慧等14名教师申报职称的公示
+DESCRIPTION:来源：化学工程学院·通知公告\n原文：https://gdupt.edu.cn/hxgc/info/1084/4993.htm
+URL:https://gdupt.edu.cn/hxgc/info/1084/4993.htm
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:明天截止：关于同意王慧等14名教师申报职称的公示
+END:VALARM
+END:VEVENT
+END:VCALENDAR

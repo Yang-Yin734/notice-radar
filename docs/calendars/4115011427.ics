@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//notice-radar//Campus DDL Calendar//ZH
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:集宁师范学院 · DDL 日历
+X-WR-CALDESC:集宁师范学院公开通知截止日期订阅日历（RFC 5545）
+X-WR-TIMEZONE:Asia/Shanghai
+BEGIN:VEVENT
+UID:f08ac93c5679ef7d@notice-radar
+DTSTART;VALUE=DATE:20270329
+DTEND;VALUE=DATE:20270330
+SUMMARY:【截止】关于2027年上半年全国计算机等级考试报名的通知
+DESCRIPTION:来源：教务·通知公告\n原文：https://www.jnnu.edu.cn/jwc/info/1011/4331.htm
+URL:https://www.jnnu.edu.cn/jwc/info/1011/4331.htm
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:明天截止：关于2027年上半年全国计算机等级考试报名的通知
+END:VALARM
+END:VEVENT
+END:VCALENDAR

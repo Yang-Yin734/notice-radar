@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//notice-radar//Campus DDL Calendar//ZH
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:大连海事大学 · DDL 日历
+X-WR-CALDESC:大连海事大学公开通知截止日期订阅日历（RFC 5545）
+X-WR-TIMEZONE:Asia/Shanghai
+BEGIN:VEVENT
+UID:2a24dce01f3c9b87@notice-radar
+DTSTART;VALUE=DATE:20261214
+DTEND;VALUE=DATE:20261215
+SUMMARY:【截止】航海学院关于2027年博士研究生招生（第一批）报名及资格审核安排的通知
+DESCRIPTION:来源：航海学院·通知公告\n原文：https://nvc.dlmu.edu.cn/info/1049/13383.htm
+URL:https://nvc.dlmu.edu.cn/info/1049/13383.htm
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:明天截止：航海学院关于2027年博士研究生招生（第一批）报名及资格审核安排的通知
+END:VALARM
+END:VEVENT
+END:VCALENDAR

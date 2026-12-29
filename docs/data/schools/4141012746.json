@@ -14,6 +14,18 @@
  ],
  "units": [
   {
+   "sourceId": "me-tzgg",
+   "sourceName": "机械工程学院·通知公告",
+   "count": 7
+  },
+  {
+   "sourceId": "art-tzgg",
+   "sourceName": "艺术学院·通知公告",
+   "count": 4
+  }
+ ],
+ "units": [
+  {
    "id": "教务",
    "name": "教务",
    "sources": [
@@ -28,14 +40,24 @@
    "count": 0
   },
   {
-   "id": "马克思主义学院",
-   "name": "马克思主义学院",
-   "sources": [],
-   "count": 0
+   "id": "机械工程学院",
+   "name": "机械工程学院",
+   "sources": [
+    "机械工程学院·通知公告"
+   ],
+   "count": 7
   },
   {
    "id": "艺术学院",
    "name": "艺术学院",
+   "sources": [
+    "艺术学院·通知公告"
+   ],
+   "count": 4
+  },
+  {
+   "id": "马克思主义学院",
+   "name": "马克思主义学院",
    "sources": [],
    "count": 0
   }
@@ -69,27 +91,27 @@
  "sourceChecks": {
   "marxism-tzgg": {
    "name": "马克思主义学院·通知公告",
-   "checkedAt": "2026-12-26T06:27:17.722Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-27T21:31:44.760Z",
+   "lastSuccessAt": "2026-12-27T21:31:44.760Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 27
   },
   "me-tzgg": {
    "name": "机械工程学院·通知公告",
-   "checkedAt": "2026-12-26T06:27:17.722Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-27T21:31:44.760Z",
+   "lastSuccessAt": "2026-12-27T21:31:44.760Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 10
   },
   "art-tzgg": {
    "name": "艺术学院·通知公告",
-   "checkedAt": "2026-12-26T06:27:17.722Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-27T21:31:44.760Z",
+   "lastSuccessAt": "2026-12-27T21:31:44.760Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 10
   },
   "jwc-tzgg": {
    "name": "教务·通知公告",

@@ -22,22 +22,53 @@
    "count": 2
   },
   {
+   "sourceId": "literature-tzgg",
+   "sourceName": "人文学院·通知公告",
+   "count": 4
+  },
+  {
+   "sourceId": "marxism-tzgg",
+   "sourceName": "马克思主义学院·通知公告",
+   "count": 4
+  },
+  {
+   "sourceId": "art-tzgg",
+   "sourceName": "艺术学院·通知公告",
+   "count": 2
+  }
+ ],
+ "units": [
+  {
    "id": "马克思主义学院",
    "name": "马克思主义学院",
-   "sources": [],
-   "count": 0
+   "sources": [
+    "马克思主义学院·通知公告"
+   ],
+   "count": 4
   },
   {
    "id": "人文学院",
    "name": "人文学院",
-   "sources": [],
-   "count": 0
+   "sources": [
+    "人文学院·通知公告"
+   ],
+   "count": 4
+  },
+  {
+   "id": "教务",
+   "name": "教务",
+   "sources": [
+    "教务·通知公告"
+   ],
+   "count": 2
   },
   {
    "id": "艺术学院",
    "name": "艺术学院",
-   "sources": [],
-   "count": 0
+   "sources": [
+    "艺术学院·通知公告"
+   ],
+   "count": 2
   }
  ],
  "sourceCatalog": [
@@ -77,27 +108,27 @@
   },
   "marxism-tzgg": {
    "name": "马克思主义学院·通知公告",
-   "checkedAt": "2026-12-26T06:24:56.488Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-28T20:54:27.432Z",
+   "lastSuccessAt": "2026-12-28T20:54:27.432Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 16
   },
   "literature-tzgg": {
    "name": "人文学院·通知公告",
-   "checkedAt": "2026-12-26T06:24:56.488Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-28T20:54:27.432Z",
+   "lastSuccessAt": "2026-12-28T20:54:27.432Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 15
   },
   "art-tzgg": {
    "name": "艺术学院·通知公告",
-   "checkedAt": "2026-12-26T06:24:56.488Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-28T20:54:27.432Z",
+   "lastSuccessAt": "2026-12-28T20:54:27.432Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 15
   }
  },
  "items": [

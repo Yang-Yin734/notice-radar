@@ -1,0 +1,35 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//notice-radar//Campus DDL Calendar//ZH
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:上海电力大学 · DDL 日历
+X-WR-CALDESC:上海电力大学公开通知截止日期订阅日历（RFC 5545）
+X-WR-TIMEZONE:Asia/Shanghai
+BEGIN:VEVENT
+UID:9fbccaff7c36a4c9@notice-radar
+DTSTART;VALUE=DATE:20261223
+DTEND;VALUE=DATE:20261224
+SUMMARY:【截止】2026-2027第1学期“电子信息工程”微专业选课通知
+DESCRIPTION:来源：人工智能学部·通知公告\n原文：https://fai.shiep.edu.cn/59/81/c6515a285057/page.htm
+URL:https://fai.shiep.edu.cn/59/81/c6515a285057/page.htm
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:明天截止：2026-2027第1学期“电子信息工程”微专业选课通知
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fa0a8d948002f611@notice-radar
+DTSTART;VALUE=DATE:20261223
+DTEND;VALUE=DATE:20261224
+SUMMARY:【截止】2026-2027第1学期“计算机科学与技术”微专业选课通知
+DESCRIPTION:来源：人工智能学部·通知公告\n原文：https://fai.shiep.edu.cn/59/80/c6515a285056/page.htm
+URL:https://fai.shiep.edu.cn/59/80/c6515a285056/page.htm
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:明天截止：2026-2027第1学期“计算机科学与技术”微专业选课通知
+END:VALARM
+END:VEVENT
+END:VCALENDAR

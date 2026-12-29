@@ -7,49 +7,84 @@
  "total": 7,
  "bySource": [
   {
+   "sourceId": "foreign-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "count": 9
+  },
+  {
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
-   "count": 7
+   "count": 8
+  },
+  {
+   "sourceId": "econ-tzgg",
+   "sourceName": "经济学院·通知公告",
+   "count": 8
+  },
+  {
+   "sourceId": "accounting-tzgg",
+   "sourceName": "会计学院·通知公告",
+   "count": 10
+  },
+  {
+   "sourceId": "sports-tzgg",
+   "sourceName": "体育学院·通知公告",
+   "count": 6
+  },
+  {
+   "sourceId": "info-tzgg",
+   "sourceName": "信息技术与工程学院·通知公告",
+   "count": 8
   }
  ],
  "units": [
+  {
+   "id": "会计学院",
+   "name": "会计学院",
+   "sources": [
+    "会计学院·通知公告"
+   ],
+   "count": 10
+  },
+  {
+   "id": "外国语学院",
+   "name": "外国语学院",
+   "sources": [
+    "外国语学院·通知公告"
+   ],
+   "count": 9
+  },
   {
    "id": "教务",
    "name": "教务",
    "sources": [
     "教务·通知公告"
    ],
-   "count": 7
-  },
-  {
-   "id": "会计学院",
-   "name": "会计学院",
-   "sources": [],
-   "count": 0
+   "count": 8
   },
   {
    "id": "经济学院",
    "name": "经济学院",
-   "sources": [],
-   "count": 0
-  },
-  {
-   "id": "体育学院",
-   "name": "体育学院",
-   "sources": [],
-   "count": 0
-  },
-  {
-   "id": "外国语学院",
-   "name": "外国语学院",
-   "sources": [],
-   "count": 0
+   "sources": [
+    "经济学院·通知公告"
+   ],
+   "count": 8
   },
   {
    "id": "信息技术与工程学院",
    "name": "信息技术与工程学院",
-   "sources": [],
-   "count": 0
+   "sources": [
+    "信息技术与工程学院·通知公告"
+   ],
+   "count": 8
+  },
+  {
+   "id": "体育学院",
+   "name": "体育学院",
+   "sources": [
+    "体育学院·通知公告"
+   ],
+   "count": 6
   }
  ],
  "sourceCatalog": [
@@ -93,14 +128,84 @@
  "sourceChecks": {
   "jwc-tzgg": {
    "name": "教务·通知公告",
-   "checkedAt": "2026-12-14T04:09:00.896Z",
-   "lastSuccessAt": "2026-12-14T04:09:00.896Z",
+   "checkedAt": "2026-12-28T09:43:08.994Z",
+   "lastSuccessAt": "2026-12-27T09:23:18.669Z",
+   "outcome": "network",
+   "status": null,
+   "items": 0
+  },
+  "foreign-tzgg": {
+   "name": "外国语学院·通知公告",
+   "checkedAt": "2026-12-28T09:43:08.305Z",
+   "lastSuccessAt": "2026-12-28T09:43:08.305Z",
    "outcome": "ok",
    "status": 200,
-   "items": 120
+   "items": 59
+  },
+  "accounting-tzgg": {
+   "name": "会计学院·通知公告",
+   "checkedAt": "2026-12-28T09:43:08.305Z",
+   "lastSuccessAt": "2026-12-28T09:43:08.305Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 34
+  },
+  "econ-tzgg": {
+   "name": "经济学院·通知公告",
+   "checkedAt": "2026-12-28T09:43:08.305Z",
+   "lastSuccessAt": "2026-12-28T09:43:08.305Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 10
+  },
+  "sports-tzgg": {
+   "name": "体育学院·通知公告",
+   "checkedAt": "2026-12-28T09:43:08.305Z",
+   "lastSuccessAt": "2026-12-28T09:43:08.305Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 46
+  },
+  "info-tzgg": {
+   "name": "信息技术与工程学院·通知公告",
+   "checkedAt": "2026-12-28T09:43:08.305Z",
+   "lastSuccessAt": "2026-12-27T09:23:16.325Z",
+   "outcome": "error",
+   "status": null,
+   "items": 0
   }
  },
  "items": [
+  {
+   "id": "2c9357ebc21d20cb",
+   "sourceId": "foreign-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "school": "4144013667",
+   "title": "广州商学院海外考试入校须知",
+   "url": "https://sfl.gcc.edu.cn/tzgg/73545ecd87bc49eb911f67e7ebcf74c0.htm",
+   "date": "2026-12-25",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-27T09:23:16.346Z",
+   "unit": "外国语学院"
+  },
+  {
+   "id": "043e0b520ed1b5c1",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4144013667",
+   "title": "2027年全国硕士研究生招生考试广州商学院考点指引",
+   "url": "https://news.gcc.edu.cn/tzgg/0beff40807134178925179995497230b.htm",
+   "date": "2026-12-14",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-27T09:23:18.689Z",
+   "unit": "教务"
+  },
   {
    "id": "deabbc56fa604ff0",
    "sourceId": "jwc-tzgg",
@@ -115,6 +220,21 @@
    "tier": "urgent",
    "firstSeenAt": "2026-12-14T00:25:11.826Z",
    "unit": "教务"
+  },
+  {
+   "id": "47f908e057caaf7b",
+   "sourceId": "foreign-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "school": "4144013667",
+   "title": "2026年12月日本语能力考试入校指引",
+   "url": "https://sfl.gcc.edu.cn/tzgg/45d732adfe7d48c8ad2058d8f55fcbed.htm",
+   "date": "2026-11-29",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-27T09:23:16.346Z",
+   "unit": "外国语学院"
   },
   {
    "id": "591d052b9ddd7443",
@@ -132,6 +252,216 @@
    "unit": "教务"
   },
   {
+   "id": "c9ee0cdf3b56648e",
+   "sourceId": "econ-tzgg",
+   "sourceName": "经济学院·通知公告",
+   "school": "4144013667",
+   "title": "广州商学院经济学院2026-2027学年第1学期转专业通知",
+   "url": "https://fina.gcc.edu.cn/tzgg/1d3a61ff9c744ad9bbca6730439a8e52.htm",
+   "date": "2026-11-19",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-27T09:23:16.346Z",
+   "unit": "经济学院"
+  },
+  {
+   "id": "7141e4bc477a84fa",
+   "sourceId": "foreign-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "school": "4144013667",
+   "title": "关于外国语学院2025-2026学年国家励志奖学金推荐名单第二批公示",
+   "url": "https://sfl.gcc.edu.cn/tzgg/96857e7f8944451cadb25ba157c0e510.htm",
+   "date": "2026-10-27",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-27T09:23:16.346Z",
+   "unit": "外国语学院"
+  },
+  {
+   "id": "17cb5fa90f779337",
+   "sourceId": "accounting-tzgg",
+   "sourceName": "会计学院·通知公告",
+   "school": "4144013667",
+   "title": "会计学院2025-2026学年国家励志奖学金第三批推荐名单公示",
+   "url": "https://sa.gcc.edu.cn/tzgg/5db6055d71a64e669860dacdcf161a35.htm",
+   "date": "2026-10-27",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-27T09:23:16.346Z",
+   "unit": "会计学院"
+  },
+  {
+   "id": "6948464ac4973eed",
+   "sourceId": "econ-tzgg",
+   "sourceName": "经济学院·通知公告",
+   "school": "4144013667",
+   "title": "广州商学院经济学院2026年国家励志奖学金拟推荐补充名单公示（第三批）",
+   "url": "https://fina.gcc.edu.cn/tzgg/dc1d4dc2612045a38aaeecf3348f1e06.htm",
+   "date": "2026-10-27",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-27T09:23:16.346Z",
+   "unit": "经济学院"
+  },
+  {
+   "id": "f245c21d877d7748",
+   "sourceId": "accounting-tzgg",
+   "sourceName": "会计学院·通知公告",
+   "school": "4144013667",
+   "title": "会计学院2025-2026学年学校奖学金候选人名单公示",
+   "url": "https://sa.gcc.edu.cn/tzgg/965efaea35364c84b2dc63c43464447d.htm",
+   "date": "2026-10-22",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-27T09:23:16.346Z",
+   "unit": "会计学院"
+  },
+  {
+   "id": "6376ff9269446b92",
+   "sourceId": "econ-tzgg",
+   "sourceName": "经济学院·通知公告",
+   "school": "4144013667",
+   "title": "关于经济学院2025-2026学年学校奖学金获奖名单公示",
+   "url": "https://fina.gcc.edu.cn/tzgg/edb592a8f1a94d30914964a91af8bf5c.htm",
+   "date": "2026-10-21",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-27T09:23:16.346Z",
+   "unit": "经济学院"
+  },
+  {
+   "id": "abf8ef7f0e0b779c",
+   "sourceId": "foreign-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "school": "4144013667",
+   "title": "关于外国语学院2025-2026学年学校奖学金获奖名单公示",
+   "url": "https://sfl.gcc.edu.cn/tzgg/60c0ead188654137a0ddb0fccaf2c3f9.htm",
+   "date": "2026-10-19",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-27T09:23:16.346Z",
+   "unit": "外国语学院"
+  },
+  {
+   "id": "e41a8d60bce16fe8",
+   "sourceId": "foreign-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "school": "4144013667",
+   "title": "2026年10月韩国语考试广州商学院考点入校须知",
+   "url": "https://sfl.gcc.edu.cn/tzgg/e0bf6cfbd3274112a832a8dd4003418f.htm",
+   "date": "2026-10-14",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-27T09:23:16.346Z",
+   "unit": "外国语学院"
+  },
+  {
+   "id": "8c42fea24c515954",
+   "sourceId": "accounting-tzgg",
+   "sourceName": "会计学院·通知公告",
+   "school": "4144013667",
+   "title": "会计学院2025-2026学年国家励志奖学金递补推荐名单公示",
+   "url": "https://sa.gcc.edu.cn/tzgg/9cd262f1264e47d2b1ac8cebb2f6954b.htm",
+   "date": "2026-10-14",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-27T09:23:16.346Z",
+   "unit": "会计学院"
+  },
+  {
+   "id": "c21c34351f784a15",
+   "sourceId": "econ-tzgg",
+   "sourceName": "经济学院·通知公告",
+   "school": "4144013667",
+   "title": "广州商学院经济学院2026-2027学年国家助学金候选人名单公示",
+   "url": "https://fina.gcc.edu.cn/tzgg/4abd4312973e4e698a64ccaa72d7790a.htm",
+   "date": "2026-10-10",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-27T09:23:16.346Z",
+   "unit": "经济学院"
+  },
+  {
+   "id": "4ae8890332e8f875",
+   "sourceId": "econ-tzgg",
+   "sourceName": "经济学院·通知公告",
+   "school": "4144013667",
+   "title": "广州商学院经济学院2026年国家励志奖学金拟推荐总名单公示",
+   "url": "https://fina.gcc.edu.cn/tzgg/ae00b190bcc54c529814901253367580.htm",
+   "date": "2026-10-10",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-27T09:23:16.346Z",
+   "unit": "经济学院"
+  },
+  {
+   "id": "f9ce2bce257721ad",
+   "sourceId": "econ-tzgg",
+   "sourceName": "经济学院·通知公告",
+   "school": "4144013667",
+   "title": "广州商学院经济学院2026年国家励志奖学金拟推荐补充名单公示（第二批）",
+   "url": "https://fina.gcc.edu.cn/tzgg/3c49cafcb3c840958d22cee7aec88ecb.htm",
+   "date": "2026-10-10",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-27T09:23:16.346Z",
+   "unit": "经济学院"
+  },
+  {
+   "id": "155ddce0bcaaa6c9",
+   "sourceId": "econ-tzgg",
+   "sourceName": "经济学院·通知公告",
+   "school": "4144013667",
+   "title": "广州商学院经济学院2026-2027学年秋季困难认定名单年级公示(2026级)",
+   "url": "https://fina.gcc.edu.cn/tzgg/e1d1fbb81b4b42669af364f18c2f7a8c.htm",
+   "date": "2026-10-10",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-27T09:23:16.346Z",
+   "unit": "经济学院"
+  },
+  {
+   "id": "da0edb6ea76fa7e8",
+   "sourceId": "econ-tzgg",
+   "sourceName": "经济学院·通知公告",
+   "school": "4144013667",
+   "title": "广州商学院经济学院2026-2027学年秋季家庭经济困难认定公示 (2023-2026级)",
+   "url": "https://fina.gcc.edu.cn/tzgg/6c02d628a57c4a0aae79c6e19a2b56c5.htm",
+   "date": "2026-10-10",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-27T09:23:16.346Z",
+   "unit": "经济学院"
+  },
+  {
    "id": "5b26ba1753304d14",
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
@@ -145,6 +475,96 @@
    "tier": "urgent",
    "firstSeenAt": "2026-12-14T00:25:11.826Z",
    "unit": "教务"
+  },
+  {
+   "id": "fc95aeace9e87078",
+   "sourceId": "accounting-tzgg",
+   "sourceName": "会计学院·通知公告",
+   "school": "4144013667",
+   "title": "会计学院2025-2026学年国家励志奖学金新补推荐名单公示",
+   "url": "https://sa.gcc.edu.cn/tzgg/6ad4aa4491734692bf70fe8deb033c8e.htm",
+   "date": "2026-10-09",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-27T09:23:16.346Z",
+   "unit": "会计学院"
+  },
+  {
+   "id": "4dc15a5cbcf1eb09",
+   "sourceId": "foreign-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "school": "4144013667",
+   "title": "外国语学院2026-2027学年秋季国家助学金名单公示",
+   "url": "https://sfl.gcc.edu.cn/tzgg/cd313d7f95404e7f86f874b14d41306b.htm",
+   "date": "2026-10-08",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-27T09:23:16.346Z",
+   "unit": "外国语学院"
+  },
+  {
+   "id": "9f97346e28d2b113",
+   "sourceId": "sports-tzgg",
+   "sourceName": "体育学院·通知公告",
+   "school": "4144013667",
+   "title": "关于2026—2027学年第1学期《大学体育I》网上选课名单的公示",
+   "url": "https://tyxy.gcc.edu.cn/tzgg/233b1c9b6dd84f3a8aa3848578bd0515.htm",
+   "date": "2026-09-22",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-27T09:23:16.346Z",
+   "unit": "体育学院"
+  },
+  {
+   "id": "3bddfc329f4d1867",
+   "sourceId": "foreign-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "school": "4144013667",
+   "title": "关于外国语学院2025-2026学年国家励志奖学金推荐名单公示",
+   "url": "https://sfl.gcc.edu.cn/tzgg/a627e682a879495e83e7e98b414d3060.htm",
+   "date": "2026-09-20",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-27T09:23:16.346Z",
+   "unit": "外国语学院"
+  },
+  {
+   "id": "8596910436b9e1b7",
+   "sourceId": "accounting-tzgg",
+   "sourceName": "会计学院·通知公告",
+   "school": "4144013667",
+   "title": "会计学院2025-2026学年国家奖学金候选人推荐名单公示",
+   "url": "https://sa.gcc.edu.cn/tzgg/50a73627a47440268664335079810c02.htm",
+   "date": "2026-09-20",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-27T09:23:16.346Z",
+   "unit": "会计学院"
+  },
+  {
+   "id": "bde4c3a2b7be7f9a",
+   "sourceId": "accounting-tzgg",
+   "sourceName": "会计学院·通知公告",
+   "school": "4144013667",
+   "title": "会计学院2025-2026学年国家励志奖学金推荐名单公示",
+   "url": "https://sa.gcc.edu.cn/tzgg/a85f703b157d41c3a4b9d17cbd8b32ae.htm",
+   "date": "2026-09-20",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-27T09:23:16.346Z",
+   "unit": "会计学院"
   },
   {
    "id": "93838d16ddaf705e",
@@ -162,6 +582,130 @@
    "unit": "教务"
   },
   {
+   "id": "d75963c7d2d1bf06",
+   "sourceId": "sports-tzgg",
+   "sourceName": "体育学院·通知公告",
+   "school": "4144013667",
+   "title": "关于2026—2027学年第1学期《大学体育III》网上选课名单的公示",
+   "url": "https://tyxy.gcc.edu.cn/tzgg/e8a4685bfa754f009a7d6fa950587449.htm",
+   "date": "2026-09-03",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2026-09-02",
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-27T09:23:16.346Z",
+   "unit": "体育学院"
+  },
+  {
+   "id": "fb7f055f4da1164f",
+   "sourceId": "info-tzgg",
+   "sourceName": "信息技术与工程学院·通知公告",
+   "school": "4144013667",
+   "title": "广州商学院本科生参加大学生数学建模竞赛预报名通知",
+   "url": "https://site.gcc.edu.cn/jxgl/3946ae31c7f24fb195cc1369829142bb.htm",
+   "date": "2026-06-03",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2025-06-15",
+   "tier": "digest",
+   "firstSeenAt": "2026-12-27T09:23:16.346Z",
+   "unit": "信息技术与工程学院"
+  },
+  {
+   "id": "46c36c30cb8fb2c5",
+   "sourceId": "info-tzgg",
+   "sourceName": "信息技术与工程学院·通知公告",
+   "school": "4144013667",
+   "title": "2025年TI杯广东省大学生电子设计竞赛暨全国大学生电子设计竞赛",
+   "url": "https://site.gcc.edu.cn/jxgl/49898640e0744d489d95273527746ba9.htm",
+   "date": "2026-05-24",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-27T09:23:16.346Z",
+   "unit": "信息技术与工程学院"
+  },
+  {
+   "id": "588bd927810909f6",
+   "sourceId": "info-tzgg",
+   "sourceName": "信息技术与工程学院·通知公告",
+   "school": "4144013667",
+   "title": "关于组织参加“2025年全国大学生物联网设计竞赛”的报名通知",
+   "url": "https://site.gcc.edu.cn/jxgl/c8093e270c7c4c2d871a375b9bc8191b.htm",
+   "date": "2026-05-23",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2026-07-27",
+   "tier": "digest",
+   "firstSeenAt": "2026-12-27T09:23:16.346Z",
+   "unit": "信息技术与工程学院"
+  },
+  {
+   "id": "e1eaefa787eae771",
+   "sourceId": "info-tzgg",
+   "sourceName": "信息技术与工程学院·通知公告",
+   "school": "4144013667",
+   "title": "2025年“远光杯”大湾区珠港澳计算机设计大赛报名通知",
+   "url": "https://site.gcc.edu.cn/jxgl/28c7207a5fa743fcbc785f89133c3173.htm",
+   "date": "2026-05-22",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2025-05-16",
+   "tier": "digest",
+   "firstSeenAt": "2026-12-27T09:23:16.346Z",
+   "unit": "信息技术与工程学院"
+  },
+  {
+   "id": "12ddf527933d500f",
+   "sourceId": "accounting-tzgg",
+   "sourceName": "会计学院·通知公告",
+   "school": "4144013667",
+   "title": "会计学院2026届优秀毕业生拟推荐名单公示",
+   "url": "https://sa.gcc.edu.cn/tzgg/12ea6f2cd5da43a38311248b75eff641.htm",
+   "date": "2026-04-20",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-27T09:23:16.346Z",
+   "unit": "会计学院"
+  },
+  {
+   "id": "26d7e5703dfa57a5",
+   "sourceId": "foreign-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "school": "4144013667",
+   "title": "外国语学院2026届优秀毕业生公示",
+   "url": "https://sfl.gcc.edu.cn/tzgg/d341b9898f404ff1ab8390e1765d3daa.htm",
+   "date": "2026-04-19",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-27T09:23:16.346Z",
+   "unit": "外国语学院"
+  },
+  {
+   "id": "339d409b562ca443",
+   "sourceId": "foreign-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "school": "4144013667",
+   "title": "2026年4月韩国语考试入校指引",
+   "url": "https://sfl.gcc.edu.cn/tzgg/8a9bcfe94ceb4117840930770ffdb249.htm",
+   "date": "2026-04-11",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-27T09:23:16.346Z",
+   "unit": "外国语学院"
+  },
+  {
    "id": "4d922d368c122f9c",
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
@@ -175,6 +719,37 @@
    "tier": "urgent",
    "firstSeenAt": "2026-12-14T00:25:11.826Z",
    "unit": "教务"
+  },
+  {
+   "id": "0cbe4a45fa150159",
+   "sourceId": "sports-tzgg",
+   "sourceName": "体育学院·通知公告",
+   "school": "4144013667",
+   "title": "关于2025—2026学年第2学期《大学体育II》《大学体育IV》网上选课名单的公示",
+   "url": "https://tyxy.gcc.edu.cn/tzgg/f7e53a1909e940b198d681e5e5831883.htm",
+   "date": "2026-01-26",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-27T09:23:16.346Z",
+   "unit": "体育学院"
+  },
+  {
+   "id": "0f19e97465c3c147",
+   "sourceId": "sports-tzgg",
+   "sourceName": "体育学院·通知公告",
+   "school": "4144013667",
+   "title": "关于做好2025—2026学年第2学期《大学体育II》、《大学体育IV》网上选课的通知",
+   "url": "https://tyxy.gcc.edu.cn/tzgg/98661a178a3d4438b215d943ee8484b4.htm",
+   "date": "2026-01-21",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2026-01-26",
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-27T09:23:16.346Z",
+   "unit": "体育学院"
   },
   {
    "id": "4a1f6ba9abebaea8",
@@ -205,6 +780,141 @@
    "tier": "urgent",
    "firstSeenAt": "2026-12-14T00:25:11.826Z",
    "unit": "教务"
+  },
+  {
+   "id": "ccfe773a1f1b33e3",
+   "sourceId": "accounting-tzgg",
+   "sourceName": "会计学院·通知公告",
+   "school": "4144013667",
+   "title": "会计学院2024-2025学年国家励志奖学金新补推荐名单公示",
+   "url": "https://sa.gcc.edu.cn/tzgg/312011bccf3d4052aed8cd2e23e2d02c.htm",
+   "date": "2025-10-16",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-27T09:23:16.346Z",
+   "unit": "会计学院"
+  },
+  {
+   "id": "eeb759308a827fbc",
+   "sourceId": "accounting-tzgg",
+   "sourceName": "会计学院·通知公告",
+   "school": "4144013667",
+   "title": "会计学院2024-2025学年国家奖学金推荐名单公示",
+   "url": "https://sa.gcc.edu.cn/tzgg/20baaf35d6324aa695ed4e270ca5488f.htm",
+   "date": "2025-09-22",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-27T09:23:16.346Z",
+   "unit": "会计学院"
+  },
+  {
+   "id": "8e3fb96faf746d1f",
+   "sourceId": "accounting-tzgg",
+   "sourceName": "会计学院·通知公告",
+   "school": "4144013667",
+   "title": "会计学院2024-2025学年国家励志奖学金推荐名单公示",
+   "url": "https://sa.gcc.edu.cn/tzgg/3c0d47d590fa4415a489fd74e512b6f1.htm",
+   "date": "2025-09-17",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-27T09:23:16.346Z",
+   "unit": "会计学院"
+  },
+  {
+   "id": "6828b5d5c4529b08",
+   "sourceId": "sports-tzgg",
+   "sourceName": "体育学院·通知公告",
+   "school": "4144013667",
+   "title": "优秀毕业生",
+   "url": "https://tyxy.gcc.edu.cn/zsjy/yxbys/index.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-27T09:23:16.346Z",
+   "unit": "体育学院"
+  },
+  {
+   "id": "a11de7d061d27009",
+   "sourceId": "sports-tzgg",
+   "sourceName": "体育学院·通知公告",
+   "school": "4144013667",
+   "title": "毕业生就业去向",
+   "url": "https://tyxy.gcc.edu.cn/zsjy/bysjyqx/index.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-27T09:23:16.346Z",
+   "unit": "体育学院"
+  },
+  {
+   "id": "fe37c757287f2887",
+   "sourceId": "info-tzgg",
+   "sourceName": "信息技术与工程学院·通知公告",
+   "school": "4144013667",
+   "title": "名单公示|信息技术与工程学院第十四届职业规划大赛院赛公示",
+   "url": "https://site.gcc.edu.cn/tzgg/08d886ac6c3d4051a9e5a22b539ca9f8.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-27T09:23:16.346Z",
+   "unit": "信息技术与工程学院"
+  },
+  {
+   "id": "84d336473c5a0ef3",
+   "sourceId": "info-tzgg",
+   "sourceName": "信息技术与工程学院·通知公告",
+   "school": "4144013667",
+   "title": "名单公示|信息技术与工程学院预备党员预审情况的公示",
+   "url": "https://site.gcc.edu.cn/tzgg/4eca3a2cda794f0ea0910245ff2621c3.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-27T09:23:16.346Z",
+   "unit": "信息技术与工程学院"
+  },
+  {
+   "id": "c1936e3618722679",
+   "sourceId": "info-tzgg",
+   "sourceName": "信息技术与工程学院·通知公告",
+   "school": "4144013667",
+   "title": "信息技术与工程学院2026年第二期分党校党课结业考核合格名单公示",
+   "url": "https://site.gcc.edu.cn/tzgg/b75b4f92f16e47ec965ac7ad5609d3a3.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-27T09:23:16.346Z",
+   "unit": "信息技术与工程学院"
+  },
+  {
+   "id": "988eb4fea14fda87",
+   "sourceId": "info-tzgg",
+   "sourceName": "信息技术与工程学院·通知公告",
+   "school": "4144013667",
+   "title": "广州商学院信息技术与工程学院2025-2026学年国家励志奖学金拟推荐名单公示(三轮)",
+   "url": "https://site.gcc.edu.cn/tzgg/bb27ef8c0c454580b5e0ee9aba9cf4b8.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-27T09:23:16.346Z",
+   "unit": "信息技术与工程学院"
   }
  ]
 }

@@ -1,0 +1,35 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//notice-radar//Campus DDL Calendar//ZH
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:浙江工业大学之江学院 · DDL 日历
+X-WR-CALDESC:浙江工业大学之江学院公开通知截止日期订阅日历（RFC 5545）
+X-WR-TIMEZONE:Asia/Shanghai
+BEGIN:VEVENT
+UID:c3bd972f3cd6e8e2@notice-radar
+DTSTART;VALUE=DATE:20260410
+DTEND;VALUE=DATE:20260411
+SUMMARY:【截止】商学院2025年度管理职员等级申报推荐结果公示
+DESCRIPTION:来源：商学院·通知公告\n原文：https://sob.zzjc.edu.cn/info/1003/1664.htm
+URL:https://sob.zzjc.edu.cn/info/1003/1664.htm
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:明天截止：商学院2025年度管理职员等级申报推荐结果公示
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:daf6533b4b985341@notice-radar
+DTSTART;VALUE=DATE:20260717
+DTEND;VALUE=DATE:20260718
+SUMMARY:【截止】浙江工业大学之江学院2026年暑假雅思训练营预报名通知[2026-06-12]
+DESCRIPTION:来源：创业学院·通知公告\n原文：https://cxcy.zzjc.edu.cn/info/1037/2052.htm
+URL:https://cxcy.zzjc.edu.cn/info/1037/2052.htm
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:明天截止：浙江工业大学之江学院2026年暑假雅思训练营预报名通知[2026-06-12]
+END:VALARM
+END:VEVENT
+END:VCALENDAR

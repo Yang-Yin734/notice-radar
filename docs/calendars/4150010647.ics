@@ -1,0 +1,35 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//notice-radar//Campus DDL Calendar//ZH
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:长江师范学院 · DDL 日历
+X-WR-CALDESC:长江师范学院公开通知截止日期订阅日历（RFC 5545）
+X-WR-TIMEZONE:Asia/Shanghai
+BEGIN:VEVENT
+UID:2bdc1f639f6ff957@notice-radar
+DTSTART;VALUE=DATE:20260320
+DTEND;VALUE=DATE:20260321
+SUMMARY:【截止】数学与统计学院2026年教育教学改革研究项目申报推荐名单
+DESCRIPTION:来源：数学与统计学院·通知公告\n原文：https://stxy.yznu.edu.cn/2026/0320/c4782a276070/page.htm
+URL:https://stxy.yznu.edu.cn/2026/0320/c4782a276070/page.htm
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:明天截止：数学与统计学院2026年教育教学改革研究项目申报推荐名单
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:86f28197d093cfc3@notice-radar
+DTSTART;VALUE=DATE:20261016
+DTEND;VALUE=DATE:20261017
+SUMMARY:【截止】关于2026年“双师双能型”教师资格认定及考核结果公示
+DESCRIPTION:来源：数学与统计学院·通知公告\n原文：https://stxy.yznu.edu.cn/2026/1014/c4782a287038/page.htm
+URL:https://stxy.yznu.edu.cn/2026/1014/c4782a287038/page.htm
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:明天截止：关于2026年“双师双能型”教师资格认定及考核结果公示
+END:VALARM
+END:VEVENT
+END:VCALENDAR

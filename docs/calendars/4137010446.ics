@@ -1,0 +1,35 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//notice-radar//Campus DDL Calendar//ZH
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:曲阜师范大学 · DDL 日历
+X-WR-CALDESC:曲阜师范大学公开通知截止日期订阅日历（RFC 5545）
+X-WR-TIMEZONE:Asia/Shanghai
+BEGIN:VEVENT
+UID:e2cee0c2c1581b17@notice-radar
+DTSTART;VALUE=DATE:20261216
+DTEND;VALUE=DATE:20261217
+SUMMARY:【截止】关于举办第十三届全国大学生能源经济学术创意大赛的报名通知
+DESCRIPTION:来源：经济学院·通知公告\n原文：https://jj.qfnu.edu.cn/info/1097/6620.htm
+URL:https://jj.qfnu.edu.cn/info/1097/6620.htm
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:明天截止：关于举办第十三届全国大学生能源经济学术创意大赛的报名通知
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:4b7cec461aa8cdb0@notice-radar
+DTSTART;VALUE=DATE:20270930
+DTEND;VALUE=DATE:20271001
+SUMMARY:【截止】政治与公共管理学院2026年国家奖学金评审结果公示
+DESCRIPTION:来源：政治与公共管理学院·通知公告\n原文：https://zzxy.qfnu.edu.cn/info/1011/6515.htm
+URL:https://zzxy.qfnu.edu.cn/info/1011/6515.htm
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:明天截止：政治与公共管理学院2026年国家奖学金评审结果公示
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -10,9 +10,32 @@
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
    "count": 8
+  },
+  {
+   "sourceId": "econ-tzgg",
+   "sourceName": "经济管理学院·通知公告",
+   "count": 3
+  },
+  {
+   "sourceId": "ai-tzgg",
+   "sourceName": "人工智能学院·通知公告",
+   "count": 3
+  },
+  {
+   "sourceId": "life-tzgg",
+   "sourceName": "食品与生物工程学院·通知公告",
+   "count": 15
   }
  ],
  "units": [
+  {
+   "id": "食品与生物工程学院",
+   "name": "食品与生物工程学院",
+   "sources": [
+    "食品与生物工程学院·通知公告"
+   ],
+   "count": 15
+  },
   {
    "id": "教务",
    "name": "教务",
@@ -24,20 +47,18 @@
   {
    "id": "经济管理学院",
    "name": "经济管理学院",
-   "sources": [],
-   "count": 0
+   "sources": [
+    "经济管理学院·通知公告"
+   ],
+   "count": 3
   },
   {
    "id": "人工智能学院",
    "name": "人工智能学院",
-   "sources": [],
-   "count": 0
-  },
-  {
-   "id": "食品与生物工程学院",
-   "name": "食品与生物工程学院",
-   "sources": [],
-   "count": 0
+   "sources": [
+    "人工智能学院·通知公告"
+   ],
+   "count": 3
   }
  ],
  "sourceCatalog": [
@@ -69,32 +90,32 @@
  "sourceChecks": {
   "life-tzgg": {
    "name": "食品与生物工程学院·通知公告",
-   "checkedAt": "2026-12-26T06:24:07.001Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-28T20:53:44.523Z",
+   "lastSuccessAt": "2026-12-28T20:53:44.523Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 15
   },
   "econ-tzgg": {
    "name": "经济管理学院·通知公告",
-   "checkedAt": "2026-12-26T06:24:07.001Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-28T20:53:44.523Z",
+   "lastSuccessAt": "2026-12-28T20:53:44.523Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 15
   },
   "ai-tzgg": {
    "name": "人工智能学院·通知公告",
-   "checkedAt": "2026-12-26T06:24:07.001Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-28T20:53:44.523Z",
+   "lastSuccessAt": "2026-12-28T20:53:44.523Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 29
   },
   "jwc-tzgg": {
    "name": "教务·通知公告",
-   "checkedAt": "2026-12-26T06:24:12.222Z",
-   "lastSuccessAt": "2026-12-26T06:24:12.222Z",
+   "checkedAt": "2026-12-28T20:53:46.413Z",
+   "lastSuccessAt": "2026-12-28T20:53:46.413Z",
    "outcome": "ok",
    "status": 200,
    "items": 16
@@ -115,6 +136,21 @@
    "tier": "digest",
    "firstSeenAt": "2026-12-26T06:24:12.233Z",
    "unit": "教务"
+  },
+  {
+   "id": "12d9888339f6046a",
+   "sourceId": "econ-tzgg",
+   "sourceName": "经济管理学院·通知公告",
+   "school": "4137013359",
+   "title": "@烟理工学子｜第十七届三创赛报名开启，等你来“创”！",
+   "url": "https://jg.yitsd.edu.cn/info/1085/3735.htm",
+   "date": "2026-12-10",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T20:53:44.552Z",
+   "unit": "经济管理学院"
   },
   {
    "id": "3f1906dc65df74b6",

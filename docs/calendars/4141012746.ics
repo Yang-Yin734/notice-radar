@@ -1,0 +1,35 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//notice-radar//Campus DDL Calendar//ZH
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:郑州科技学院 · DDL 日历
+X-WR-CALDESC:郑州科技学院公开通知截止日期订阅日历（RFC 5545）
+X-WR-TIMEZONE:Asia/Shanghai
+BEGIN:VEVENT
+UID:41e048d2dbeb2133@notice-radar
+DTSTART;VALUE=DATE:20241124
+DTEND;VALUE=DATE:20241125
+SUMMARY:【截止】数控创新知识竞赛开始报名啦！
+DESCRIPTION:来源：机械工程学院·通知公告\n原文：https://jxgcxy.zit.edu.cn/info/1038/3263.htm
+URL:https://jxgcxy.zit.edu.cn/info/1038/3263.htm
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:明天截止：数控创新知识竞赛开始报名啦！
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:4bc0364c1747f68c@notice-radar
+DTSTART;VALUE=DATE:20260401
+DTEND;VALUE=DATE:20260402
+SUMMARY:【截止】机械工程学院关于2026年度河南省社科联调研课题申报结果的公示
+DESCRIPTION:来源：机械工程学院·通知公告\n原文：https://jxgcxy.zit.edu.cn/info/1038/4209.htm
+URL:https://jxgcxy.zit.edu.cn/info/1038/4209.htm
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:明天截止：机械工程学院关于2026年度河南省社科联调研课题申报结果的公示
+END:VALARM
+END:VEVENT
+END:VCALENDAR
