@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//notice-radar//Campus DDL Calendar//ZH
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:广东药科大学 · DDL 日历
+X-WR-CALDESC:广东药科大学公开通知截止日期订阅日历（RFC 5545）
+X-WR-TIMEZONE:Asia/Shanghai
+BEGIN:VEVENT
+UID:4a6f161f2660dffd@notice-radar
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+SUMMARY:【截止】广东药科大学关于拟推荐申报2026年度省级一流本科课程的公示
+DESCRIPTION:来源：教务·通知公告\n原文：https://jwc.gdpu.edu.cn/info/1057/3975.htm
+URL:https://jwc.gdpu.edu.cn/info/1057/3975.htm
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:明天截止：广东药科大学关于拟推荐申报2026年度省级一流本科课程的公示
+END:VALARM
+END:VEVENT
+END:VCALENDAR

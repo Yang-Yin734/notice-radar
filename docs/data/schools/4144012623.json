@@ -3,13 +3,33 @@
  "name": "华南农业大学珠江学院",
  "province": "广东省",
  "city": "广州市",
- "generatedAt": "2026-12-29T05:13:58.594Z",
- "total": 9,
+ "generatedAt": "2026-12-29T12:29:54.926Z",
+ "total": 33,
  "bySource": [
   {
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
    "count": 9
+  },
+  {
+   "sourceId": "dwqys-tzgg",
+   "sourceName": "大湾区影视学院·通知公告",
+   "count": 4
+  },
+  {
+   "sourceId": "art-tzgg",
+   "sourceName": "艺术设计学院·通知公告",
+   "count": 7
+  },
+  {
+   "sourceId": "literature-tzgg",
+   "sourceName": "人文学院·通知公告",
+   "count": 7
+  },
+  {
+   "sourceId": "ai-tzgg",
+   "sourceName": "人工智能学院·通知公告",
+   "count": 6
   }
  ],
  "units": [
@@ -22,32 +42,40 @@
    "count": 9
   },
   {
-   "id": "大湾区影视学院",
-   "name": "大湾区影视学院",
-   "sources": [],
-   "count": 0
-  },
-  {
-   "id": "经济管理学院",
-   "name": "经济管理学院",
-   "sources": [],
-   "count": 0
-  },
-  {
-   "id": "人工智能学院",
-   "name": "人工智能学院",
-   "sources": [],
-   "count": 0
-  },
-  {
    "id": "人文学院",
    "name": "人文学院",
-   "sources": [],
-   "count": 0
+   "sources": [
+    "人文学院·通知公告"
+   ],
+   "count": 7
   },
   {
    "id": "艺术设计学院",
    "name": "艺术设计学院",
+   "sources": [
+    "艺术设计学院·通知公告"
+   ],
+   "count": 7
+  },
+  {
+   "id": "人工智能学院",
+   "name": "人工智能学院",
+   "sources": [
+    "人工智能学院·通知公告"
+   ],
+   "count": 6
+  },
+  {
+   "id": "大湾区影视学院",
+   "name": "大湾区影视学院",
+   "sources": [
+    "大湾区影视学院·通知公告"
+   ],
+   "count": 4
+  },
+  {
+   "id": "经济管理学院",
+   "name": "经济管理学院",
    "sources": [],
    "count": 0
   }
@@ -93,8 +121,48 @@
  "sourceChecks": {
   "jwc-tzgg": {
    "name": "教务·通知公告",
-   "checkedAt": "2026-12-28T11:24:20.800Z",
-   "lastSuccessAt": "2026-12-28T11:24:20.800Z",
+   "checkedAt": "2026-12-29T12:21:47.706Z",
+   "lastSuccessAt": "2026-12-29T12:21:47.706Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 10
+  },
+  "econ-tzgg": {
+   "name": "经济管理学院·通知公告",
+   "checkedAt": "2026-12-29T12:21:45.532Z",
+   "lastSuccessAt": null,
+   "outcome": "network",
+   "status": null,
+   "items": 0
+  },
+  "dwqys-tzgg": {
+   "name": "大湾区影视学院·通知公告",
+   "checkedAt": "2026-12-29T12:21:45.532Z",
+   "lastSuccessAt": "2026-12-29T12:21:45.532Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 10
+  },
+  "literature-tzgg": {
+   "name": "人文学院·通知公告",
+   "checkedAt": "2026-12-29T12:21:45.532Z",
+   "lastSuccessAt": "2026-12-29T12:21:45.532Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 10
+  },
+  "ai-tzgg": {
+   "name": "人工智能学院·通知公告",
+   "checkedAt": "2026-12-29T12:21:45.532Z",
+   "lastSuccessAt": "2026-12-29T12:21:45.532Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 27
+  },
+  "art-tzgg": {
+   "name": "艺术设计学院·通知公告",
+   "checkedAt": "2026-12-29T12:21:45.532Z",
+   "lastSuccessAt": "2026-12-29T12:21:45.532Z",
    "outcome": "ok",
    "status": 200,
    "items": 10
@@ -235,6 +303,381 @@
    "tier": "digest",
    "firstSeenAt": "2026-12-28T11:24:20.802Z",
    "unit": "教务"
+  },
+  {
+   "id": "301e5eb6a375b55b",
+   "sourceId": "dwqys-tzgg",
+   "sourceName": "大湾区影视学院·通知公告",
+   "school": "4144012623",
+   "title": "公示",
+   "url": "https://dwqys.scauzj.edu.cn/tzgg/webinfo/2026/09/1790907732729786.htm",
+   "date": "2026-09-14",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-29T12:21:45.582Z",
+   "unit": "大湾区影视学院"
+  },
+  {
+   "id": "7a280b88606d692b",
+   "sourceId": "art-tzgg",
+   "sourceName": "艺术设计学院·通知公告",
+   "school": "4144012623",
+   "title": "艺术设计学院2026届优秀毕业论文（设计）推荐名单公示",
+   "url": "https://yssj.scauzj.edu.cn/rootfiles/2026/05/15/1780000157509896-1780000157533992.pdf",
+   "date": "2026-05-15",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-29T12:21:45.582Z",
+   "unit": "艺术设计学院"
+  },
+  {
+   "id": "2812b875b2dce272",
+   "sourceId": "dwqys-tzgg",
+   "sourceName": "大湾区影视学院·通知公告",
+   "school": "4144012623",
+   "title": "大湾区影视学院2025年度职称评审（转评/认定）初审结果公示",
+   "url": "https://dwqys.scauzj.edu.cn/tzgg/webinfo/2026/04/1777389539856874.htm",
+   "date": "2026-04-29",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2026-05-09",
+   "attachments": [
+    {
+     "name": "大湾区影视学院2025年度职称评审",
+     "url": "https://dwqys.scauzj.edu.cn/rootfiles/2026/04/29/1777389539856874-1777389540037534.docx"
+    }
+   ],
+   "actionUrl": "http://scauzhujiangjw.yinghuaonline.com/hnnydxzjxy_jsxsd/",
+   "tier": "digest",
+   "firstSeenAt": "2026-12-29T12:21:45.582Z",
+   "unit": "大湾区影视学院"
+  },
+  {
+   "id": "400fb22798088b68",
+   "sourceId": "literature-tzgg",
+   "sourceName": "人文学院·通知公告",
+   "school": "4144012623",
+   "title": "华南农业大学珠江学院人文学院关于2026届优秀毕业生推荐名单的公示",
+   "url": "https://rw.scauzj.edu.cn/tzgg/webinfo/2026/04/1777389465079746.htm",
+   "date": "2026-04-28",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-29T12:21:45.582Z",
+   "unit": "人文学院"
+  },
+  {
+   "id": "3a735c58fe2c0ff9",
+   "sourceId": "dwqys-tzgg",
+   "sourceName": "大湾区影视学院·通知公告",
+   "school": "4144012623",
+   "title": "大湾区影视学院2026届优秀毕业生名单公示",
+   "url": "https://dwqys.scauzj.edu.cn/tzgg/webinfo/2026/04/1777389138769997.htm",
+   "date": "2026-04-25",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-29T12:21:45.582Z",
+   "unit": "大湾区影视学院"
+  },
+  {
+   "id": "ab01de8c78211707",
+   "sourceId": "literature-tzgg",
+   "sourceName": "人文学院·通知公告",
+   "school": "4144012623",
+   "title": "2025年度职称评审（转评/认定）初审结果公示",
+   "url": "https://rw.scauzj.edu.cn/tzgg/webinfo/2026/04/1777388371765897.htm",
+   "date": "2026-04-16",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "actionUrl": "http://scauzhujiangjw.yinghuaonline.com/hnnydxzjxy_jsxsd/",
+   "tier": "digest",
+   "firstSeenAt": "2026-12-29T12:21:45.582Z",
+   "unit": "人文学院"
+  },
+  {
+   "id": "c1e5ae04a3157d30",
+   "sourceId": "literature-tzgg",
+   "sourceName": "人文学院·通知公告",
+   "school": "4144012623",
+   "title": "人文学院2024-2025学年度校内奖学金名单公示",
+   "url": "https://rw.scauzj.edu.cn/rootfiles/2025/09/28/1759924627176889-1759924627210618.pdf",
+   "date": "2025-09-28",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-29T12:21:45.582Z",
+   "unit": "人文学院"
+  },
+  {
+   "id": "f6d7e1babe2a5fcb",
+   "sourceId": "dwqys-tzgg",
+   "sourceName": "大湾区影视学院·通知公告",
+   "school": "4144012623",
+   "title": "预告｜大湾区影视学院2025届毕业典礼暨学位授予仪式",
+   "url": "https://dwqys.scauzj.edu.cn/tzgg/webinfo/2025/06/1751387108893821.htm",
+   "date": "2025-06-16",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-29T12:21:45.582Z",
+   "unit": "大湾区影视学院"
+  },
+  {
+   "id": "64a951a99d158e1a",
+   "sourceId": "ai-tzgg",
+   "sourceName": "人工智能学院·通知公告",
+   "school": "4144012623",
+   "title": "25 2025 02 关于举办华南农业大学珠江学院第十八届“挑战杯”广东大学生课外学术科技作品竞赛校内选拔赛的通知",
+   "url": "https://rgzn.scauzj.edu.cn/xygk/tzgg/webinfo/2025/3/1000000000214507.htm",
+   "date": "2025-02-25",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "attachments": [
+    {
+     "name": "附件1：第十八届“挑战杯”广东大学生课外学术科技作品竞赛申报书（模板）",
+     "url": "https://www.huatangonline.com/document/wp-content/uploads/sites/20/2025/02/附件1：第十八届挑战杯广东大学生课外学术科技作品竞赛申报书（模板）.doc"
+    }
+   ],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-29T12:21:45.582Z",
+   "unit": "人工智能学院"
+  },
+  {
+   "id": "56b73a188d04a33b",
+   "sourceId": "literature-tzgg",
+   "sourceName": "人文学院·通知公告",
+   "school": "4144012623",
+   "title": "第二届世界中华方言大赛华珠校内赛结果公示",
+   "url": "https://mp.weixin.qq.com/s/_STOS11cyDIJKT3SIKrKWw",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-29T12:21:45.582Z",
+   "unit": "人文学院"
+  },
+  {
+   "id": "d9518eeea35d4725",
+   "sourceId": "literature-tzgg",
+   "sourceName": "人文学院·通知公告",
+   "school": "4144012623",
+   "title": "名单公示丨“灯火家国”国庆比赛",
+   "url": "https://mp.weixin.qq.com/s/_QT1CNfpARYFashv64cj9A",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-29T12:21:45.582Z",
+   "unit": "人文学院"
+  },
+  {
+   "id": "bc39322840b03ef8",
+   "sourceId": "literature-tzgg",
+   "sourceName": "人文学院·通知公告",
+   "school": "4144012623",
+   "title": "公示丨人文学院2025—2026学年校内奖学金名单公示",
+   "url": "https://mp.weixin.qq.com/s/cBNg2a9ZgMHnNUTmjiHssw",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-29T12:21:45.582Z",
+   "unit": "人文学院"
+  },
+  {
+   "id": "5ee9ea5518671e54",
+   "sourceId": "literature-tzgg",
+   "sourceName": "人文学院·通知公告",
+   "school": "4144012623",
+   "title": "关于公布第五届“文理杯”诗歌作品大赛校内赛获奖名单的通知",
+   "url": "https://mp.weixin.qq.com/s/x7maHqZldqf3wo49r2AJsg",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-29T12:21:45.582Z",
+   "unit": "人文学院"
+  },
+  {
+   "id": "7d63d3ab6436dc3d",
+   "sourceId": "ai-tzgg",
+   "sourceName": "人工智能学院·通知公告",
+   "school": "4144012623",
+   "title": "14 2024 10 计算机设计大赛校内竞赛通知",
+   "url": "https://rgzn.scauzj.edu.cn/xygk/tzgg/webinfo/2025/3/1000000000214508.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-29T12:21:45.582Z",
+   "unit": "人工智能学院"
+  },
+  {
+   "id": "d071120bc7d9de61",
+   "sourceId": "ai-tzgg",
+   "sourceName": "人工智能学院·通知公告",
+   "school": "4144012623",
+   "title": "30 2023 05 信息工程学院2023届校级优秀毕业论文（设计）推荐名单公示",
+   "url": "https://rgzn.scauzj.edu.cn/xygk/tzgg/webinfo/2025/3/1000000000214510.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-29T12:21:45.582Z",
+   "unit": "人工智能学院"
+  },
+  {
+   "id": "84f2ab7f1e4233bf",
+   "sourceId": "ai-tzgg",
+   "sourceName": "人工智能学院·通知公告",
+   "school": "4144012623",
+   "title": "19 2023 05 信息工程学院2023届优秀毕业生推荐名单公示",
+   "url": "https://rgzn.scauzj.edu.cn/xygk/tzgg/webinfo/2025/3/1000000000214511.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-29T12:21:45.582Z",
+   "unit": "人工智能学院"
+  },
+  {
+   "id": "2d1e1bd6d600db31",
+   "sourceId": "ai-tzgg",
+   "sourceName": "人工智能学院·通知公告",
+   "school": "4144012623",
+   "title": "27 2023 03 2023年华南农业大学珠江学院“粤嵌杯”电子设计竞赛通知",
+   "url": "https://rgzn.scauzj.edu.cn/xygk/tzgg/webinfo/2025/3/1000000000214512.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-29T12:21:45.582Z",
+   "unit": "人工智能学院"
+  },
+  {
+   "id": "89f4cd0611994f25",
+   "sourceId": "ai-tzgg",
+   "sourceName": "人工智能学院·通知公告",
+   "school": "4144012623",
+   "title": "18 2022 07 信息工程学院2021年度职称评审部门初审公示",
+   "url": "https://rgzn.scauzj.edu.cn/xygk/tzgg/webinfo/2025/3/1000000000214515.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-29T12:21:45.582Z",
+   "unit": "人工智能学院"
+  },
+  {
+   "id": "f061218709304ece",
+   "sourceId": "art-tzgg",
+   "sourceName": "艺术设计学院·通知公告",
+   "school": "4144012623",
+   "title": "关于艺术设计学院2025届优秀毕业论文（设计）推荐名单公示",
+   "url": "https://yssj.scauzj.edu.cn/xygk/tzgg/webinfo/2025/05/1749106142036317.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-29T12:21:45.582Z",
+   "unit": "艺术设计学院"
+  },
+  {
+   "id": "521e622ee35d14bd",
+   "sourceId": "art-tzgg",
+   "sourceName": "艺术设计学院·通知公告",
+   "school": "4144012623",
+   "title": "关于艺术设计学院2023-2024学年度“优秀学生奖学金”",
+   "url": "https://yssj.scauzj.edu.cn/xygk/tzgg/webinfo/2025/4/1000000000215860.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-29T12:21:45.582Z",
+   "unit": "艺术设计学院"
+  },
+  {
+   "id": "73cbc09a8795664a",
+   "sourceId": "art-tzgg",
+   "sourceName": "艺术设计学院·通知公告",
+   "school": "4144012623",
+   "title": "设计学院2024届优秀毕业设计名单公示",
+   "url": "https://yssj.scauzj.edu.cn/xygk/tzgg/webinfo/2025/4/1000000000215861.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-29T12:21:45.582Z",
+   "unit": "艺术设计学院"
+  },
+  {
+   "id": "3cf93038aab3b2c3",
+   "sourceId": "art-tzgg",
+   "sourceName": "艺术设计学院·通知公告",
+   "school": "4144012623",
+   "title": "设计学院2023年度职称评审（转评认定）初审结果公示",
+   "url": "https://yssj.scauzj.edu.cn/xygk/tzgg/webinfo/2025/4/1000000000215862.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-29T12:21:45.582Z",
+   "unit": "艺术设计学院"
+  },
+  {
+   "id": "9666273764e0a3c7",
+   "sourceId": "art-tzgg",
+   "sourceName": "艺术设计学院·通知公告",
+   "school": "4144012623",
+   "title": "关于设计学院2022—2023学年国家励志奖学金的公示",
+   "url": "https://yssj.scauzj.edu.cn/xygk/tzgg/webinfo/2025/4/1000000000215863.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-29T12:21:45.582Z",
+   "unit": "艺术设计学院"
+  },
+  {
+   "id": "1f1945f740525975",
+   "sourceId": "art-tzgg",
+   "sourceName": "艺术设计学院·通知公告",
+   "school": "4144012623",
+   "title": "关于设计学院2022—2023学年国家奖学金的公示",
+   "url": "https://yssj.scauzj.edu.cn/xygk/tzgg/webinfo/2025/4/1000000000215864.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-29T12:21:45.582Z",
+   "unit": "艺术设计学院"
   }
  ]
 }

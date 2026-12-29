@@ -3,16 +3,57 @@
  "name": "重庆工业职业技术大学",
  "province": "重庆市",
  "city": "",
- "generatedAt": "2026-12-29T05:13:58.594Z",
- "total": 4,
+ "generatedAt": "2026-12-29T12:29:54.926Z",
+ "total": 21,
  "bySource": [
   {
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
    "count": 4
+  },
+  {
+   "sourceId": "arch-tzgg",
+   "sourceName": "建筑工程学院·通知公告",
+   "count": 3
+  },
+  {
+   "sourceId": "engineering-tzgg",
+   "sourceName": "车辆工程学院·通知公告",
+   "count": 5
+  },
+  {
+   "sourceId": "chem-tzgg",
+   "sourceName": "化学与制药工程学院·通知公告",
+   "count": 4
+  },
+  {
+   "sourceId": "ai-tzgg",
+   "sourceName": "人工智能与大数据学院·通知公告",
+   "count": 4
+  },
+  {
+   "sourceId": "electrical-tzgg",
+   "sourceName": "电气工程学院·通知公告",
+   "count": 1
   }
  ],
  "units": [
+  {
+   "id": "车辆工程学院",
+   "name": "车辆工程学院",
+   "sources": [
+    "车辆工程学院·通知公告"
+   ],
+   "count": 5
+  },
+  {
+   "id": "化学与制药工程学院",
+   "name": "化学与制药工程学院",
+   "sources": [
+    "化学与制药工程学院·通知公告"
+   ],
+   "count": 4
+  },
   {
    "id": "教务",
    "name": "教务",
@@ -22,34 +63,28 @@
    "count": 4
   },
   {
-   "id": "车辆工程学院",
-   "name": "车辆工程学院",
-   "sources": [],
-   "count": 0
-  },
-  {
-   "id": "电气工程学院",
-   "name": "电气工程学院",
-   "sources": [],
-   "count": 0
-  },
-  {
-   "id": "化学与制药工程学院",
-   "name": "化学与制药工程学院",
-   "sources": [],
-   "count": 0
+   "id": "人工智能与大数据学院",
+   "name": "人工智能与大数据学院",
+   "sources": [
+    "人工智能与大数据学院·通知公告"
+   ],
+   "count": 4
   },
   {
    "id": "建筑工程学院",
    "name": "建筑工程学院",
-   "sources": [],
-   "count": 0
+   "sources": [
+    "建筑工程学院·通知公告"
+   ],
+   "count": 3
   },
   {
-   "id": "人工智能与大数据学院",
-   "name": "人工智能与大数据学院",
-   "sources": [],
-   "count": 0
+   "id": "电气工程学院",
+   "name": "电气工程学院",
+   "sources": [
+    "电气工程学院·通知公告"
+   ],
+   "count": 1
   }
  ],
  "sourceCatalog": [
@@ -93,11 +128,51 @@
  "sourceChecks": {
   "jwc-tzgg": {
    "name": "教务·通知公告",
-   "checkedAt": "2026-12-28T11:24:28.837Z",
-   "lastSuccessAt": "2026-12-28T11:24:28.837Z",
+   "checkedAt": "2026-12-29T12:29:12.409Z",
+   "lastSuccessAt": "2026-12-29T12:29:12.409Z",
    "outcome": "ok",
    "status": 200,
    "items": 10
+  },
+  "electrical-tzgg": {
+   "name": "电气工程学院·通知公告",
+   "checkedAt": "2026-12-29T12:29:10.789Z",
+   "lastSuccessAt": "2026-12-29T12:29:10.789Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 42
+  },
+  "engineering-tzgg": {
+   "name": "车辆工程学院·通知公告",
+   "checkedAt": "2026-12-29T12:29:10.789Z",
+   "lastSuccessAt": "2026-12-29T12:29:10.789Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 42
+  },
+  "ai-tzgg": {
+   "name": "人工智能与大数据学院·通知公告",
+   "checkedAt": "2026-12-29T12:29:10.789Z",
+   "lastSuccessAt": "2026-12-29T12:29:10.789Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 46
+  },
+  "chem-tzgg": {
+   "name": "化学与制药工程学院·通知公告",
+   "checkedAt": "2026-12-29T12:29:10.789Z",
+   "lastSuccessAt": "2026-12-29T12:29:10.789Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 42
+  },
+  "arch-tzgg": {
+   "name": "建筑工程学院·通知公告",
+   "checkedAt": "2026-12-29T12:29:10.789Z",
+   "lastSuccessAt": "2026-12-29T12:29:10.789Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 46
   }
  },
  "items": [
@@ -132,6 +207,21 @@
    "unit": "教务"
   },
   {
+   "id": "cf79ec5758b54fe1",
+   "sourceId": "arch-tzgg",
+   "sourceName": "建筑工程学院·通知公告",
+   "school": "4150012215",
+   "title": "【通知】建筑工程学院2026届学期末考试及“毕业设计+岗位实习”安排通知",
+   "url": "https://jzgc.cqipu.edu.cn/info/1144/7349.htm",
+   "date": "2026-12-03",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-29T12:29:10.841Z",
+   "unit": "建筑工程学院"
+  },
+  {
    "id": "af8cdc582abcca81",
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
@@ -147,6 +237,39 @@
    "unit": "教务"
   },
   {
+   "id": "a1c855ce1f7703a8",
+   "sourceId": "engineering-tzgg",
+   "sourceName": "车辆工程学院·通知公告",
+   "school": "4150012215",
+   "title": "【毕业工作】车辆工程学院2027届毕业论文安排及任务书",
+   "url": "https://cl.cqipu.edu.cn/info/1118/7671.htm",
+   "date": "2026-11-16",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "attachments": [
+    {
+     "name": "附件1：毕业论文指导教师安排及联系方法.docx",
+     "url": "https://cl.cqipu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1444029515&wbfileid=64C30A60421B8D61FF50E17FECD109B6"
+    },
+    {
+     "name": "附件2：毕业（设计）论文及任务书.docx",
+     "url": "https://cl.cqipu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1444029515&wbfileid=D338D3ADBA304CC3EF39F8932217DD09"
+    },
+    {
+     "name": "附件3：毕业论文指导纪要.docx",
+     "url": "https://cl.cqipu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1444029515&wbfileid=25603CA22196DB84390A40B3B4AB4ABC"
+    },
+    {
+     "name": "附件4：论文格式模板.docx",
+     "url": "https://cl.cqipu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1444029515&wbfileid=AEA9EBAA764342CA02ABB620C4EC87AE"
+    }
+   ],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-29T12:29:10.841Z",
+   "unit": "车辆工程学院"
+  },
+  {
    "id": "282a4aa60897a0e5",
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
@@ -160,6 +283,260 @@
    "tier": "urgent",
    "firstSeenAt": "2026-12-28T11:24:28.839Z",
    "unit": "教务"
+  },
+  {
+   "id": "de21c745909bc9da",
+   "sourceId": "chem-tzgg",
+   "sourceName": "化学与制药工程学院·通知公告",
+   "school": "4150012215",
+   "title": "关于2026-2027学年化工新材料智能制造微专业录取名单公示",
+   "url": "https://hxzy.cqipu.edu.cn/info/1121/6625.htm",
+   "date": "2026-10-29",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2026-11-03",
+   "tier": "digest",
+   "firstSeenAt": "2026-12-29T12:29:10.841Z",
+   "unit": "化学与制药工程学院"
+  },
+  {
+   "id": "b8096683b0fa7e56",
+   "sourceId": "chem-tzgg",
+   "sourceName": "化学与制药工程学院·通知公告",
+   "school": "4150012215",
+   "title": "化学与制药工程学院关于成立学位评定分委员会及组成人员名单的公示",
+   "url": "https://hxzy.cqipu.edu.cn/info/1121/6598.htm",
+   "date": "2026-10-12",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-29T12:29:10.841Z",
+   "unit": "化学与制药工程学院"
+  },
+  {
+   "id": "929e931df8e4d73f",
+   "sourceId": "arch-tzgg",
+   "sourceName": "建筑工程学院·通知公告",
+   "school": "4150012215",
+   "title": "【培训通知】2026年第1期“住房和城乡建设领域施工现场专业人员”职业培训及测试报名通知",
+   "url": "https://jzgc.cqipu.edu.cn/info/1144/7253.htm",
+   "date": "2026-09-27",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-29T12:29:10.841Z",
+   "unit": "建筑工程学院"
+  },
+  {
+   "id": "a907d84f3ec826fa",
+   "sourceId": "ai-tzgg",
+   "sourceName": "人工智能与大数据学院·通知公告",
+   "school": "4150012215",
+   "title": "人工智能与大数据学院关于2026年度教学质量奖初评结果的公示",
+   "url": "https://xxgc.cqipu.edu.cn/info/1116/4563.htm",
+   "date": "2026-08-17",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-29T12:29:10.841Z",
+   "unit": "人工智能与大数据学院"
+  },
+  {
+   "id": "e5aa3169e59d0fdc",
+   "sourceId": "chem-tzgg",
+   "sourceName": "化学与制药工程学院·通知公告",
+   "school": "4150012215",
+   "title": "化学与制药工程学院关于2026年度教学质量奖初评结果的公示",
+   "url": "https://hxzy.cqipu.edu.cn/info/1121/6569.htm",
+   "date": "2026-08-17",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-29T12:29:10.841Z",
+   "unit": "化学与制药工程学院"
+  },
+  {
+   "id": "f823ab6529485c41",
+   "sourceId": "electrical-tzgg",
+   "sourceName": "电气工程学院·通知公告",
+   "school": "4150012215",
+   "title": "电气工程学院2026年度各类评优评先拟推荐名单公示",
+   "url": "https://glhk.cqipu.edu.cn/info/1086/6329.htm",
+   "date": "2026-07-20",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-29T12:29:10.841Z",
+   "unit": "电气工程学院"
+  },
+  {
+   "id": "b9839fcc729fe135",
+   "sourceId": "engineering-tzgg",
+   "sourceName": "车辆工程学院·通知公告",
+   "school": "4150012215",
+   "title": "【通知公告】关于进一步严肃期末考试考风考纪的通知（2025-2026学年第二学期）",
+   "url": "https://cl.cqipu.edu.cn/info/1118/7391.htm",
+   "date": "2026-07-06",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-29T12:29:10.841Z",
+   "unit": "车辆工程学院"
+  },
+  {
+   "id": "1537c0f0490cbed2",
+   "sourceId": "ai-tzgg",
+   "sourceName": "人工智能与大数据学院·通知公告",
+   "school": "4150012215",
+   "title": "关于举行2026届学生毕业典礼的通知",
+   "url": "https://www.cqipu.edu.cn/info/1183/21247.htm",
+   "date": "2026-06-24",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-29T12:29:10.841Z",
+   "unit": "人工智能与大数据学院"
+  },
+  {
+   "id": "f1a471820841cfc4",
+   "sourceId": "arch-tzgg",
+   "sourceName": "建筑工程学院·通知公告",
+   "school": "4150012215",
+   "title": "【培训通知】关于组织2026届毕业生参加重庆市数字技术工程师免费培训的通知",
+   "url": "https://jzgc.cqipu.edu.cn/info/1144/7100.htm",
+   "date": "2026-05-19",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-29T12:29:10.841Z",
+   "unit": "建筑工程学院"
+  },
+  {
+   "id": "6653e2611bdcb511",
+   "sourceId": "engineering-tzgg",
+   "sourceName": "车辆工程学院·通知公告",
+   "school": "4150012215",
+   "title": "【毕业工作】车辆工程学院2026届毕业论文答辩安排",
+   "url": "https://cl.cqipu.edu.cn/info/1118/7267.htm",
+   "date": "2026-04-20",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "attachments": [
+    {
+     "name": "附件3：2026届毕业答辩记录人员分配表(学生记录员).xlsx",
+     "url": "https://cl.cqipu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1444029515&wbfileid=CE7396F0E9C989E0A558218B6B332DFD"
+    },
+    {
+     "name": "附件1：2026届车辆工程学院毕业论文答辩分组安排表.pdf",
+     "url": "https://cl.cqipu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1444029515&wbfileid=228242964D647114074441D0A14D388D"
+    },
+    {
+     "name": "附件2：毕业论文成绩统计表.xlsx",
+     "url": "https://cl.cqipu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1444029515&wbfileid=8749BEE5E5B5E982202453266C86D473"
+    }
+   ],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-29T12:29:10.841Z",
+   "unit": "车辆工程学院"
+  },
+  {
+   "id": "5daca8fdfed7c5c2",
+   "sourceId": "ai-tzgg",
+   "sourceName": "人工智能与大数据学院·通知公告",
+   "school": "4150012215",
+   "title": "关于开展第十五届“挑战杯”中国大学生创业计划竞赛校内选拔赛的通知",
+   "url": "https://www.cqipu.edu.cn/info/1183/20932.htm",
+   "date": "2026-04-01",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "attachments": [
+    {
+     "name": "附件1：第十五届“挑战杯”中国大学生创业计划竞赛校内选拔赛项目申报表.docx",
+     "url": "https://www.cqipu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1440112873&wbfileid=19CA3D1D42C19DB3BF019DCF55598A7F"
+    },
+    {
+     "name": "附件2：第十五届“挑战杯”中国大学生创业计划竞赛校内选拔赛XX学院项目推荐汇总表.docx",
+     "url": "https://www.cqipu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1440112873&wbfileid=3F0A59F3C875B93B7BEBA253099C9096"
+    },
+    {
+     "name": "附件3：项目自查承诺书.docx",
+     "url": "https://www.cqipu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1440112873&wbfileid=AA1802C5FD6FB92EE8F34B87F00FDCAD"
+    }
+   ],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-29T12:29:10.841Z",
+   "unit": "人工智能与大数据学院"
+  },
+  {
+   "id": "8a1955d1762a7305",
+   "sourceId": "engineering-tzgg",
+   "sourceName": "车辆工程学院·通知公告",
+   "school": "4150012215",
+   "title": "【通知公告】关于第十五届“挑战杯”中国大学生创业计划竞赛校内选拔赛预通知",
+   "url": "https://cl.cqipu.edu.cn/info/1118/7236.htm",
+   "date": "2026-03-20",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-29T12:29:10.841Z",
+   "unit": "车辆工程学院"
+  },
+  {
+   "id": "4f23d3133203b823",
+   "sourceId": "chem-tzgg",
+   "sourceName": "化学与制药工程学院·通知公告",
+   "school": "4150012215",
+   "title": "关于2025-2026学年化工新材料智能制造微专业录取名单公示",
+   "url": "https://hxzy.cqipu.edu.cn/info/1121/6201.htm",
+   "date": "2025-11-19",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-29T12:29:10.841Z",
+   "unit": "化学与制药工程学院"
+  },
+  {
+   "id": "510a869ab865bd05",
+   "sourceId": "ai-tzgg",
+   "sourceName": "人工智能与大数据学院·通知公告",
+   "school": "4150012215",
+   "title": "【通知公告】人工智能与大数据学院2024届毕业生毕业证领取通知",
+   "url": "https://xxgc.cqipu.edu.cn/info/1116/3851.htm",
+   "date": "2024-06-21",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-29T12:29:10.841Z",
+   "unit": "人工智能与大数据学院"
+  },
+  {
+   "id": "84a7089541adcaf9",
+   "sourceId": "engineering-tzgg",
+   "sourceName": "车辆工程学院·通知公告",
+   "school": "4150012215",
+   "title": "学生竞赛",
+   "url": "https://cl.cqipu.edu.cn/zyjs/xsjs.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-29T12:29:10.841Z",
+   "unit": "车辆工程学院"
   }
  ]
 }
