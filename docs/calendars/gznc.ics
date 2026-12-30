@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//notice-radar//Campus DDL Calendar//ZH
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:贵州师范大学 · DDL 日历
+X-WR-CALDESC:贵州师范大学公开通知截止日期订阅日历（RFC 5545）
+X-WR-TIMEZONE:Asia/Shanghai
+BEGIN:VEVENT
+UID:2594301252bd9aff@notice-radar
+DTSTART;VALUE=DATE:20200630
+DTEND;VALUE=DATE:20200701
+SUMMARY:【截止】贵州师范大学关于开展2020年毕业生下基层学费补偿国家助学贷款代偿申报工作的通知
+DESCRIPTION:来源：化学与材料科学学院·通知公告\n原文：https://zzzx.gznu.edu.cn/info/1112/1433.htm
+URL:https://zzzx.gznu.edu.cn/info/1112/1433.htm
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:明天截止：贵州师范大学关于开展2020年毕业生下基层学费补偿国家助学贷款代偿申报工作的通知
+END:VALARM
+END:VEVENT
+END:VCALENDAR

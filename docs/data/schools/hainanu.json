@@ -3,16 +3,57 @@
  "name": "海南师范大学",
  "province": "海南省",
  "city": "海口市",
- "generatedAt": "2026-12-30T09:25:14.031Z",
- "total": 10,
+ "generatedAt": "2026-12-30T17:27:28.644Z",
+ "total": 53,
  "bySource": [
   {
    "sourceId": "jwc-tzgg",
    "sourceName": "教务处·通知公告",
    "count": 10
+  },
+  {
+   "sourceId": "physics-tzgg",
+   "sourceName": "物理与电子工程学院·通知公告",
+   "count": 2
+  },
+  {
+   "sourceId": "life-tzgg",
+   "sourceName": "生命科学学院·通知公告",
+   "count": 11
+  },
+  {
+   "sourceId": "law-tzgg",
+   "sourceName": "法学院·通知公告",
+   "count": 18
+  },
+  {
+   "sourceId": "env-tzgg",
+   "sourceName": "地理与环境科学学院·通知公告",
+   "count": 2
+  },
+  {
+   "sourceId": "foreign-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "count": 10
   }
  ],
  "units": [
+  {
+   "id": "法学院",
+   "name": "法学院",
+   "sources": [
+    "法学院·通知公告"
+   ],
+   "count": 18
+  },
+  {
+   "id": "生命科学学院",
+   "name": "生命科学学院",
+   "sources": [
+    "生命科学学院·通知公告"
+   ],
+   "count": 11
+  },
   {
    "id": "教务处",
    "name": "教务处",
@@ -22,34 +63,28 @@
    "count": 10
   },
   {
-   "id": "地理与环境科学学院",
-   "name": "地理与环境科学学院",
-   "sources": [],
-   "count": 0
-  },
-  {
-   "id": "法学院",
-   "name": "法学院",
-   "sources": [],
-   "count": 0
-  },
-  {
-   "id": "生命科学学院",
-   "name": "生命科学学院",
-   "sources": [],
-   "count": 0
-  },
-  {
    "id": "外国语学院",
    "name": "外国语学院",
-   "sources": [],
-   "count": 0
+   "sources": [
+    "外国语学院·通知公告"
+   ],
+   "count": 10
+  },
+  {
+   "id": "地理与环境科学学院",
+   "name": "地理与环境科学学院",
+   "sources": [
+    "地理与环境科学学院·通知公告"
+   ],
+   "count": 2
   },
   {
    "id": "物理与电子工程学院",
    "name": "物理与电子工程学院",
-   "sources": [],
-   "count": 0
+   "sources": [
+    "物理与电子工程学院·通知公告"
+   ],
+   "count": 2
   }
  ],
  "sourceCatalog": [
@@ -93,11 +128,51 @@
  "sourceChecks": {
   "jwc-tzgg": {
    "name": "教务处·通知公告",
-   "checkedAt": "2026-12-28T11:24:26.679Z",
-   "lastSuccessAt": "2026-12-28T11:24:26.679Z",
+   "checkedAt": "2026-12-30T17:21:31.499Z",
+   "lastSuccessAt": "2026-12-30T17:21:31.499Z",
    "outcome": "ok",
    "status": 200,
    "items": 24
+  },
+  "env-tzgg": {
+   "name": "地理与环境科学学院·通知公告",
+   "checkedAt": "2026-12-30T17:21:29.676Z",
+   "lastSuccessAt": "2026-12-30T17:21:29.676Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 37
+  },
+  "law-tzgg": {
+   "name": "法学院·通知公告",
+   "checkedAt": "2026-12-30T17:21:29.676Z",
+   "lastSuccessAt": "2026-12-30T17:21:29.676Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 66
+  },
+  "foreign-tzgg": {
+   "name": "外国语学院·通知公告",
+   "checkedAt": "2026-12-30T17:21:29.676Z",
+   "lastSuccessAt": "2026-12-30T17:21:29.676Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 52
+  },
+  "physics-tzgg": {
+   "name": "物理与电子工程学院·通知公告",
+   "checkedAt": "2026-12-30T17:21:29.676Z",
+   "lastSuccessAt": "2026-12-30T17:21:29.676Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 9
+  },
+  "life-tzgg": {
+   "name": "生命科学学院·通知公告",
+   "checkedAt": "2026-12-30T17:21:29.676Z",
+   "lastSuccessAt": "2026-12-30T17:21:29.676Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 27
   }
  },
  "items": [
@@ -192,6 +267,21 @@
    "unit": "教务处"
   },
   {
+   "id": "c589cf6cf76fd95c",
+   "sourceId": "physics-tzgg",
+   "sourceName": "物理与电子工程学院·通知公告",
+   "school": "hainanu",
+   "title": "资产处置公示",
+   "url": "https://wdxy.hainnu.edu.cn/2026/1204/c4317a172678/page.htm",
+   "date": "2026-12-04",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:21:29.727Z",
+   "unit": "物理与电子工程学院"
+  },
+  {
    "id": "9b3703296751dfcc",
    "sourceId": "jwc-tzgg",
    "sourceName": "教务处·通知公告",
@@ -205,6 +295,36 @@
    "tier": "digest",
    "firstSeenAt": "2026-12-28T11:24:26.681Z",
    "unit": "教务处"
+  },
+  {
+   "id": "392d2727545c5338",
+   "sourceId": "life-tzgg",
+   "sourceName": "生命科学学院·通知公告",
+   "school": "hainanu",
+   "title": "高性能集群存储容量扩容技术服务购置公示",
+   "url": "https://smxy.hainnu.edu.cn/2026/1203/c3165a172622/page.htm",
+   "date": "2026-12-03",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:21:29.727Z",
+   "unit": "生命科学学院"
+  },
+  {
+   "id": "1a7f8f463dc8a2ed",
+   "sourceId": "life-tzgg",
+   "sourceName": "生命科学学院·通知公告",
+   "school": "hainanu",
+   "title": "设备购置公示（电脑主机）",
+   "url": "https://smxy.hainnu.edu.cn/2026/1203/c3165a172627/page.htm",
+   "date": "2026-12-03",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:21:29.727Z",
+   "unit": "生命科学学院"
   },
   {
    "id": "2f85c21e224376b6",
@@ -222,6 +342,66 @@
    "unit": "教务处"
   },
   {
+   "id": "ac950b7549768ab5",
+   "sourceId": "life-tzgg",
+   "sourceName": "生命科学学院·通知公告",
+   "school": "hainanu",
+   "title": "办公家具等购置公示",
+   "url": "https://smxy.hainnu.edu.cn/2026/1202/c3165a172580/page.htm",
+   "date": "2026-12-02",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:21:29.727Z",
+   "unit": "生命科学学院"
+  },
+  {
+   "id": "5a688d6ee7676fcb",
+   "sourceId": "life-tzgg",
+   "sourceName": "生命科学学院·通知公告",
+   "school": "hainanu",
+   "title": "实验台、货架等购置公示",
+   "url": "https://smxy.hainnu.edu.cn/2026/1202/c3165a172578/page.htm",
+   "date": "2026-12-02",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:21:29.727Z",
+   "unit": "生命科学学院"
+  },
+  {
+   "id": "42a96ae8cb5f9b4e",
+   "sourceId": "law-tzgg",
+   "sourceName": "法学院·通知公告",
+   "school": "hainanu",
+   "title": "关于王帆老师购买书桌、书椅、平板电脑，智慧屏的公示",
+   "url": "https://zfxy.hainnu.edu.cn/2026/1130/c2244a172458/page.htm",
+   "date": "2026-11-30",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:21:29.727Z",
+   "unit": "法学院"
+  },
+  {
+   "id": "7b762bbf60030aa6",
+   "sourceId": "physics-tzgg",
+   "sourceName": "物理与电子工程学院·通知公告",
+   "school": "hainanu",
+   "title": "设备验收公示",
+   "url": "https://wdxy.hainnu.edu.cn/2026/1201/c4317a172490/page.htm",
+   "date": "2026-11-30",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:21:29.727Z",
+   "unit": "物理与电子工程学院"
+  },
+  {
    "id": "19dc12319ff48f17",
    "sourceId": "jwc-tzgg",
    "sourceName": "教务处·通知公告",
@@ -237,6 +417,36 @@
    "unit": "教务处"
   },
   {
+   "id": "cb70ed22c78079f1",
+   "sourceId": "law-tzgg",
+   "sourceName": "法学院·通知公告",
+   "school": "hainanu",
+   "title": "关于吴惠婉老师购买书柜的公示",
+   "url": "https://zfxy.hainnu.edu.cn/2026/1126/c2244a172284/page.htm",
+   "date": "2026-11-26",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:21:29.727Z",
+   "unit": "法学院"
+  },
+  {
+   "id": "a6fd2bfb8ae8663b",
+   "sourceId": "law-tzgg",
+   "sourceName": "法学院·通知公告",
+   "school": "hainanu",
+   "title": "关于吴惠婉老师购买台式电脑主机、台式电脑显示器、平板电脑的公示",
+   "url": "https://zfxy.hainnu.edu.cn/2026/1126/c2244a172283/page.htm",
+   "date": "2026-11-26",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:21:29.727Z",
+   "unit": "法学院"
+  },
+  {
    "id": "3f943d80fd3c2414",
    "sourceId": "jwc-tzgg",
    "sourceName": "教务处·通知公告",
@@ -250,6 +460,528 @@
    "tier": "digest",
    "firstSeenAt": "2026-12-28T11:24:26.681Z",
    "unit": "教务处"
+  },
+  {
+   "id": "845f228d3839e3c5",
+   "sourceId": "life-tzgg",
+   "sourceName": "生命科学学院·通知公告",
+   "school": "hainanu",
+   "title": "设备购置公示（旋转蒸发器等）",
+   "url": "https://smxy.hainnu.edu.cn/2026/1125/c3165a172216/page.htm",
+   "date": "2026-11-25",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:21:29.727Z",
+   "unit": "生命科学学院"
+  },
+  {
+   "id": "99ea2b6988b43a81",
+   "sourceId": "law-tzgg",
+   "sourceName": "法学院·通知公告",
+   "school": "hainanu",
+   "title": "关于余德厚老师购买电脑的公示",
+   "url": "https://zfxy.hainnu.edu.cn/2026/1124/c2244a172171/page.htm",
+   "date": "2026-11-24",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:21:29.727Z",
+   "unit": "法学院"
+  },
+  {
+   "id": "835e7a4c27d48900",
+   "sourceId": "life-tzgg",
+   "sourceName": "生命科学学院·通知公告",
+   "school": "hainanu",
+   "title": "设备购置公示（监控设备、喷灌设备等）",
+   "url": "https://smxy.hainnu.edu.cn/2026/1124/c3165a172167/page.htm",
+   "date": "2026-11-24",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:21:29.727Z",
+   "unit": "生命科学学院"
+  },
+  {
+   "id": "da4e3c186e051b8a",
+   "sourceId": "law-tzgg",
+   "sourceName": "法学院·通知公告",
+   "school": "hainanu",
+   "title": "关于吴惠婉老师购买照相机、照片打印机、笔记本电脑、人体工学椅的公示",
+   "url": "https://zfxy.hainnu.edu.cn/2026/1119/c2244a171974/page.htm",
+   "date": "2026-11-19",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:21:29.727Z",
+   "unit": "法学院"
+  },
+  {
+   "id": "d01288c641c921c6",
+   "sourceId": "life-tzgg",
+   "sourceName": "生命科学学院·通知公告",
+   "school": "hainanu",
+   "title": "设备购置公示（金属浴等）",
+   "url": "https://smxy.hainnu.edu.cn/2026/1119/c3165a171959/page.htm",
+   "date": "2026-11-19",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:21:29.727Z",
+   "unit": "生命科学学院"
+  },
+  {
+   "id": "d4d8a5427460d532",
+   "sourceId": "env-tzgg",
+   "sourceName": "地理与环境科学学院·通知公告",
+   "school": "hainanu",
+   "title": "海南师范大学地理与环境科学学院申请报废资产公示",
+   "url": "https://dlxy.hainnu.edu.cn/2026/1111/c1264a171505/page.htm",
+   "date": "2026-11-10",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:21:29.727Z",
+   "unit": "地理与环境科学学院"
+  },
+  {
+   "id": "87ccb49f84386f67",
+   "sourceId": "env-tzgg",
+   "sourceName": "地理与环境科学学院·通知公告",
+   "school": "hainanu",
+   "title": "海南师范大学地理与环境科学学院申请报废资产公示",
+   "url": "https://dlxy.hainnu.edu.cn/2026/1111/c1264a171548/page.htm",
+   "date": "2026-11-06",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:21:29.727Z",
+   "unit": "地理与环境科学学院"
+  },
+  {
+   "id": "c91b0308ce8f2693",
+   "sourceId": "law-tzgg",
+   "sourceName": "法学院·通知公告",
+   "school": "hainanu",
+   "title": "关于童肖安图老师购买书桌、平板电脑、办公椅的公示",
+   "url": "https://zfxy.hainnu.edu.cn/2026/1104/c2244a171203/page.htm",
+   "date": "2026-11-04",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:21:29.727Z",
+   "unit": "法学院"
+  },
+  {
+   "id": "6b3dd6e5725d3cf3",
+   "sourceId": "law-tzgg",
+   "sourceName": "法学院·通知公告",
+   "school": "hainanu",
+   "title": "关于孟睿偲老师购买笔记本电脑和存储设备的公示",
+   "url": "https://zfxy.hainnu.edu.cn/2026/1022/c2244a170666/page.htm",
+   "date": "2026-10-22",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:21:29.727Z",
+   "unit": "法学院"
+  },
+  {
+   "id": "addf3d9eed28926c",
+   "sourceId": "law-tzgg",
+   "sourceName": "法学院·通知公告",
+   "school": "hainanu",
+   "title": "法学院2026-2027学年第一学期转专业拟转入学生名单公示",
+   "url": "https://zfxy.hainnu.edu.cn/2026/0911/c2244a169322/page.htm",
+   "date": "2026-09-11",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "attachments": [
+    {
+     "name": "法学院2026-2027学年第一学期转专业拟转入学生名单(公示）.docx",
+     "url": "https://zfxy.hainnu.edu.cn/_upload/article/files/58/89/08821709440da4e3bafbfd23a82d/e86d52f0-217d-4648-82a5-34cd36fdf9dc.docx"
+    }
+   ],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:21:29.727Z",
+   "unit": "法学院"
+  },
+  {
+   "id": "hainanu:dc4a4b5a9e2b6df5",
+   "sourceId": "law-tzgg",
+   "sourceName": "法学院·通知公告",
+   "school": "hainanu",
+   "title": "法学院推荐2027年应届优秀本科毕业生免试攻读硕士学位研究生名单公示",
+   "url": "https://zfxy.hainnu.edu.cn/2026/0908/c2244a169151/page.htm",
+   "date": "2026-09-08",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "attachments": [
+    {
+     "name": "海南师范大学推荐免试研究生资格审查情况一览表（2027年）.xls",
+     "url": "https://zfxy.hainnu.edu.cn/_upload/article/files/aa/c0/c91b97b5452bb32a3ccbdc3d1659/4a18fc93-deea-4f31-af30-642a7e05a944.xls"
+    }
+   ],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T17:21:29.727Z",
+   "unit": "法学院"
+  },
+  {
+   "id": "722bdfc326870995",
+   "sourceId": "law-tzgg",
+   "sourceName": "法学院·通知公告",
+   "school": "hainanu",
+   "title": "法学院2026-2027学年第一学期转专业工作方案",
+   "url": "https://zfxy.hainnu.edu.cn/2026/0722/c2244a168464/page.htm",
+   "date": "2026-07-20",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:21:29.727Z",
+   "unit": "法学院"
+  },
+  {
+   "id": "381fd2543144d413",
+   "sourceId": "law-tzgg",
+   "sourceName": "法学院·通知公告",
+   "school": "hainanu",
+   "title": "关于王帆老师购买书架、笔记本电脑、音响的公示",
+   "url": "https://zfxy.hainnu.edu.cn/2026/0703/c2244a166776/page.htm",
+   "date": "2026-07-03",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:21:29.727Z",
+   "unit": "法学院"
+  },
+  {
+   "id": "628d2ab80f5f6094",
+   "sourceId": "life-tzgg",
+   "sourceName": "生命科学学院·通知公告",
+   "school": "hainanu",
+   "title": "2026年博士研究生普通招生考试入学总成绩公示（第二批）",
+   "url": "https://smxy.hainnu.edu.cn/2026/0615/c3207a166157/page.htm",
+   "date": "2026-06-15",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T17:21:29.727Z",
+   "unit": "生命科学学院"
+  },
+  {
+   "id": "75cebd4a7c43866d",
+   "sourceId": "law-tzgg",
+   "sourceName": "法学院·通知公告",
+   "school": "hainanu",
+   "title": "关于顾小娟老师购买电脑显示器的公示",
+   "url": "https://zfxy.hainnu.edu.cn/2026/0612/c2244a166081/page.htm",
+   "date": "2026-06-12",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:21:29.727Z",
+   "unit": "法学院"
+  },
+  {
+   "id": "16bb8f9a61f92209",
+   "sourceId": "law-tzgg",
+   "sourceName": "法学院·通知公告",
+   "school": "hainanu",
+   "title": "关于余德厚老师购买打印机的公示",
+   "url": "https://zfxy.hainnu.edu.cn/2026/0602/c2244a165808/page.htm",
+   "date": "2026-06-02",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:21:29.727Z",
+   "unit": "法学院"
+  },
+  {
+   "id": "5739c2ce879e1df9",
+   "sourceId": "life-tzgg",
+   "sourceName": "生命科学学院·通知公告",
+   "school": "hainanu",
+   "title": "2026年博士研究生招生考试入学总成绩汇总表公示",
+   "url": "https://smxy.hainnu.edu.cn/2026/0519/c3207a165313/page.htm",
+   "date": "2026-05-19",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T17:21:29.727Z",
+   "unit": "生命科学学院"
+  },
+  {
+   "id": "792920b9080099bb",
+   "sourceId": "law-tzgg",
+   "sourceName": "法学院·通知公告",
+   "school": "hainanu",
+   "title": "关于顾小娟老师购买台式电脑的公示",
+   "url": "https://zfxy.hainnu.edu.cn/2026/0511/c2244a165021/page.htm",
+   "date": "2026-05-11",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:21:29.727Z",
+   "unit": "法学院"
+  },
+  {
+   "id": "5bd639acf087a155",
+   "sourceId": "life-tzgg",
+   "sourceName": "生命科学学院·通知公告",
+   "school": "hainanu",
+   "title": "生命科学学院2026年硕士研究生招生考试复试与入学总成绩汇总表公示（第二批调剂）",
+   "url": "https://smxy.hainnu.edu.cn/2026/0417/c3207a164408/page.htm",
+   "date": "2026-04-17",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T17:21:29.727Z",
+   "unit": "生命科学学院"
+  },
+  {
+   "id": "132efa3cf4f1fd25",
+   "sourceId": "life-tzgg",
+   "sourceName": "生命科学学院·通知公告",
+   "school": "hainanu",
+   "title": "海南师范大学生命科学学院2026年硕士研究生招生调剂复试考生名单公示（第二批）",
+   "url": "https://smxy.hainnu.edu.cn/2026/0415/c3207a164308/page.htm",
+   "date": "2026-04-15",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:21:29.727Z",
+   "unit": "生命科学学院"
+  },
+  {
+   "id": "24fbc5c880d1d855",
+   "sourceId": "law-tzgg",
+   "sourceName": "法学院·通知公告",
+   "school": "hainanu",
+   "title": "法学院2025-2026学年第二学期转专业拟转入学生名单公示",
+   "url": "https://zfxy.hainnu.edu.cn/2026/0319/c2244a163510/page.htm",
+   "date": "2026-03-19",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:21:29.727Z",
+   "unit": "法学院"
+  },
+  {
+   "id": "07ad569550c45281",
+   "sourceId": "law-tzgg",
+   "sourceName": "法学院·通知公告",
+   "school": "hainanu",
+   "title": "关于张霞老师购买空调的公示",
+   "url": "https://zfxy.hainnu.edu.cn/2026/0325/c2244a163650/page.htm",
+   "date": "2026-03-18",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:21:29.727Z",
+   "unit": "法学院"
+  },
+  {
+   "id": "88bc864bcefd7572",
+   "sourceId": "law-tzgg",
+   "sourceName": "法学院·通知公告",
+   "school": "hainanu",
+   "title": "关于钱于立老师购买笔记本电脑的公示",
+   "url": "https://zfxy.hainnu.edu.cn/2026/0320/c2244a163538/page.htm",
+   "date": "2026-03-13",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:21:29.727Z",
+   "unit": "法学院"
+  },
+  {
+   "id": "7fa0ab9daf85d8a7",
+   "sourceId": "law-tzgg",
+   "sourceName": "法学院·通知公告",
+   "school": "hainanu",
+   "title": "关于赵越老师购买办公桌的公示",
+   "url": "https://zfxy.hainnu.edu.cn/2026/0309/c2244a163206/page.htm",
+   "date": "2026-03-09",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:21:29.727Z",
+   "unit": "法学院"
+  },
+  {
+   "id": "1bd603cb9ea2ed0f",
+   "sourceId": "foreign-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "school": "hainanu",
+   "title": "海南师范大学外国语学院2025年度高校教师系列专业技术资格评审推荐人员名单公示",
+   "url": "https://wyxy.hainnu.edu.cn/2026/0127/c3055a162978/page.htm",
+   "date": "2026-01-27",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:21:29.727Z",
+   "unit": "外国语学院"
+  },
+  {
+   "id": "bfeb8d939bdcd504",
+   "sourceId": "foreign-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "school": "hainanu",
+   "title": "外国语学院关于开展2025年度高校教师及实验技术系列专业技术资格评审工作的公示",
+   "url": "https://wyxy.hainnu.edu.cn/2026/0119/c3055a162817/page.htm",
+   "date": "2026-01-19",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:21:29.727Z",
+   "unit": "外国语学院"
+  },
+  {
+   "id": "f638281b438aded8",
+   "sourceId": "foreign-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "school": "hainanu",
+   "title": "海南师范大学外国语学院2024年度高校教师系列专业技术资格评审推荐人员名单公示",
+   "url": "https://wyxy.hainnu.edu.cn/2025/0703/c3055a156756/page.htm",
+   "date": "2025-07-03",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:21:29.727Z",
+   "unit": "外国语学院"
+  },
+  {
+   "id": "2a47214a7c979217",
+   "sourceId": "foreign-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "school": "hainanu",
+   "title": "外国语学院2024年度高校教师系列专业资格评审申报情况公示",
+   "url": "https://wyxy.hainnu.edu.cn/2025/0612/c3055a156051/page.htm",
+   "date": "2025-06-13",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:21:29.727Z",
+   "unit": "外国语学院"
+  },
+  {
+   "id": "1c00a5f8d009d2bc",
+   "sourceId": "foreign-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "school": "hainanu",
+   "title": "关于外国语学院报送2025年教师进修培训计划的公示",
+   "url": "https://wyxy.hainnu.edu.cn/2025/0103/c3055a139338/page.htm",
+   "date": "2025-01-03",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:21:29.727Z",
+   "unit": "外国语学院"
+  },
+  {
+   "id": "9d7eb42987e29eab",
+   "sourceId": "foreign-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "school": "hainanu",
+   "title": "关于赴日本兵库交换生推荐申请奖学金学生名单的公示",
+   "url": "https://wyxy.hainnu.edu.cn/2024/0803/c3055a126388/page.htm",
+   "date": "2024-08-03",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T17:21:29.727Z",
+   "unit": "外国语学院"
+  },
+  {
+   "id": "81daffe6d8d611f1",
+   "sourceId": "foreign-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "school": "hainanu",
+   "title": "外国语学院关于调整2024年进修人员的公示及关于我院外出进修人员遴选程序的说明",
+   "url": "https://wyxy.hainnu.edu.cn/2024/0603/c3055a126384/page.htm",
+   "date": "2024-06-03",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:21:29.727Z",
+   "unit": "外国语学院"
+  },
+  {
+   "id": "ca49d706f9cd3b6f",
+   "sourceId": "foreign-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "school": "hainanu",
+   "title": "外国语学院关于2023年年度师德师风考核优秀名单的公示",
+   "url": "https://wyxy.hainnu.edu.cn/2024/0523/c3055a126381/page.htm",
+   "date": "2024-05-23",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:21:29.727Z",
+   "unit": "外国语学院"
+  },
+  {
+   "id": "29528550d6b3955b",
+   "sourceId": "foreign-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "school": "hainanu",
+   "title": "外国语学院/国际语言服务学院第四届学术委员会和教学委员会名单公布",
+   "url": "https://wyxy.hainnu.edu.cn/2024/0509/c3055a126380/page.htm",
+   "date": "2024-05-09",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:21:29.727Z",
+   "unit": "外国语学院"
+  },
+  {
+   "id": "a7586705e4bb446b",
+   "sourceId": "foreign-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "school": "hainanu",
+   "title": "外国语学院关于2023年年度考核优秀名单的公示",
+   "url": "https://wyxy.hainnu.edu.cn/2024/0423/c3055a126375/page.htm",
+   "date": "2024-04-23",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:21:29.727Z",
+   "unit": "外国语学院"
   }
  ]
 }

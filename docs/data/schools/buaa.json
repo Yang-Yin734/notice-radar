@@ -3,18 +3,18 @@
  "name": "北京航空航天大学",
  "province": "北京市",
  "city": "",
- "generatedAt": "2026-12-30T09:25:14.031Z",
- "total": 32,
+ "generatedAt": "2026-12-30T17:27:28.644Z",
+ "total": 35,
  "bySource": [
+  {
+   "sourceId": "econ-tzgg",
+   "sourceName": "经济管理学院·通知公告",
+   "count": 4
+  },
   {
    "sourceId": "math-tzgg",
    "sourceName": "数学科学学院·通知公告",
    "count": 5
-  },
-  {
-   "sourceId": "econ-tzgg",
-   "sourceName": "经济管理学院·通知公告",
-   "count": 1
   },
   {
    "sourceId": "law-tzgg",
@@ -71,7 +71,7 @@
    "sources": [
     "经济管理学院·通知公告"
    ],
-   "count": 1
+   "count": 4
   },
   {
    "id": "电子信息工程学院",
@@ -133,62 +133,107 @@
  "sourceChecks": {
   "jwc-tzgg": {
    "name": "教务处·通知公告",
-   "checkedAt": "2026-12-14T04:13:30.880Z",
+   "checkedAt": "2026-12-30T17:17:00.392Z",
    "lastSuccessAt": "2026-12-14T04:13:30.880Z",
-   "outcome": "ok",
+   "outcome": "empty",
    "status": 200,
-   "items": 10
+   "items": 0
   },
   "econ-tzgg": {
    "name": "经济管理学院·通知公告",
-   "checkedAt": "2026-12-14T04:13:28.904Z",
-   "lastSuccessAt": "2026-12-14T04:13:28.904Z",
+   "checkedAt": "2026-12-30T17:16:59.043Z",
+   "lastSuccessAt": "2026-12-30T17:16:59.043Z",
    "outcome": "ok",
    "status": 200,
    "items": 12
   },
   "ee-tzgg": {
    "name": "电子信息工程学院·通知公告",
-   "checkedAt": "2026-12-14T04:13:28.904Z",
+   "checkedAt": "2026-12-30T17:16:59.043Z",
    "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
+   "outcome": "empty",
+   "status": 200,
    "items": 0
   },
   "cs-tzgg": {
    "name": "计算机学院·通知公告",
-   "checkedAt": "2026-12-14T04:13:28.904Z",
+   "checkedAt": "2026-12-30T17:16:59.043Z",
    "lastSuccessAt": "2026-12-14T04:13:28.904Z",
-   "outcome": "ok",
+   "outcome": "empty",
    "status": 200,
-   "items": 12
+   "items": 0
   },
   "law-tzgg": {
    "name": "法学院·通知公告",
-   "checkedAt": "2026-12-14T04:13:28.904Z",
+   "checkedAt": "2026-12-30T17:16:59.043Z",
    "lastSuccessAt": "2026-12-14T04:13:28.904Z",
-   "outcome": "ok",
+   "outcome": "empty",
    "status": 200,
-   "items": 12
+   "items": 0
   },
   "chem-tzgg": {
    "name": "化学学院·通知公告",
-   "checkedAt": "2026-12-14T04:13:28.904Z",
+   "checkedAt": "2026-12-30T17:16:59.043Z",
    "lastSuccessAt": "2026-12-14T04:13:28.904Z",
-   "outcome": "ok",
+   "outcome": "empty",
    "status": 200,
-   "items": 10
+   "items": 0
   },
   "math-tzgg": {
    "name": "数学科学学院·通知公告",
-   "checkedAt": "2026-12-14T04:13:28.904Z",
+   "checkedAt": "2026-12-30T17:16:59.043Z",
    "lastSuccessAt": "2026-12-14T04:13:28.904Z",
-   "outcome": "ok",
+   "outcome": "empty",
    "status": 200,
-   "items": 6
+   "items": 0
   }
  },
  "items": [
+  {
+   "id": "e67e31e4e74a6b2e",
+   "sourceId": "econ-tzgg",
+   "sourceName": "经济管理学院·通知公告",
+   "school": "buaa",
+   "title": "2027年硕博连读博士研究生招生综合考核成绩公示",
+   "url": "http://sem.buaa.edu.cn/info/1095/23643.htm",
+   "date": "2026-12-20",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:16:59.082Z",
+   "unit": "经济管理学院"
+  },
+  {
+   "id": "184a5c241bdedf42",
+   "sourceId": "econ-tzgg",
+   "sourceName": "经济管理学院·通知公告",
+   "school": "buaa",
+   "title": "经济管理学院关于2026年优秀学生兼职辅导员奖学金评审结果公示",
+   "url": "http://sem.buaa.edu.cn/info/1096/23641.htm",
+   "date": "2026-12-18",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T17:16:59.082Z",
+   "unit": "经济管理学院"
+  },
+  {
+   "id": "f0bd9d5be3650ae6",
+   "sourceId": "econ-tzgg",
+   "sourceName": "经济管理学院·通知公告",
+   "school": "buaa",
+   "title": "2027年硕博连读博士研究生招生材料审核结果公示",
+   "url": "http://sem.buaa.edu.cn/info/1095/23571.htm",
+   "date": "2026-12-14",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:16:59.082Z",
+   "unit": "经济管理学院"
+  },
   {
    "id": "775a2faa68a15740",
    "sourceId": "math-tzgg",

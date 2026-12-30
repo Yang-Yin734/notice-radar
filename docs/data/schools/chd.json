@@ -3,16 +3,86 @@
  "name": "长安大学",
  "province": "陕西省",
  "city": "西安市",
- "generatedAt": "2026-12-30T09:25:14.031Z",
- "total": 1,
+ "generatedAt": "2026-12-30T17:27:28.644Z",
+ "total": 41,
  "bySource": [
+  {
+   "sourceId": "marxism-tzgg",
+   "sourceName": "马克思主义学院·通知公告",
+   "count": 1
+  },
+  {
+   "sourceId": "electrical-tzgg",
+   "sourceName": "能源与电气工程学院·通知公告",
+   "count": 10
+  },
+  {
+   "sourceId": "materials-tzgg",
+   "sourceName": "材料科学与工程学院·通知公告",
+   "count": 5
+  },
+  {
+   "sourceId": "foreign-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "count": 6
+  },
   {
    "sourceId": "jwc-tzgg",
    "sourceName": "教务处·通知公告",
    "count": 1
+  },
+  {
+   "sourceId": "info-tzgg",
+   "sourceName": "信息工程学院·通知公告",
+   "count": 5
+  },
+  {
+   "sourceId": "geology-tzgg",
+   "sourceName": "地质工程与测绘学院·通知公告",
+   "count": 13
   }
  ],
  "units": [
+  {
+   "id": "地质工程与测绘学院",
+   "name": "地质工程与测绘学院",
+   "sources": [
+    "地质工程与测绘学院·通知公告"
+   ],
+   "count": 13
+  },
+  {
+   "id": "能源与电气工程学院",
+   "name": "能源与电气工程学院",
+   "sources": [
+    "能源与电气工程学院·通知公告"
+   ],
+   "count": 10
+  },
+  {
+   "id": "外国语学院",
+   "name": "外国语学院",
+   "sources": [
+    "外国语学院·通知公告"
+   ],
+   "count": 6
+  },
+  {
+   "id": "材料科学与工程学院",
+   "name": "材料科学与工程学院",
+   "sources": [
+    "材料科学与工程学院·通知公告"
+   ],
+   "count": 5
+  },
+  {
+   "id": "信息工程学院",
+   "name": "信息工程学院",
+   "sources": [
+    "信息工程学院·通知公告"
+   ],
+   "count": 5
+  },
   {
    "id": "教务处",
    "name": "教务处",
@@ -22,40 +92,12 @@
    "count": 1
   },
   {
-   "id": "材料科学与工程学院",
-   "name": "材料科学与工程学院",
-   "sources": [],
-   "count": 0
-  },
-  {
-   "id": "地质工程与测绘学院",
-   "name": "地质工程与测绘学院",
-   "sources": [],
-   "count": 0
-  },
-  {
    "id": "马克思主义学院",
    "name": "马克思主义学院",
-   "sources": [],
-   "count": 0
-  },
-  {
-   "id": "能源与电气工程学院",
-   "name": "能源与电气工程学院",
-   "sources": [],
-   "count": 0
-  },
-  {
-   "id": "外国语学院",
-   "name": "外国语学院",
-   "sources": [],
-   "count": 0
-  },
-  {
-   "id": "信息工程学院",
-   "name": "信息工程学院",
-   "sources": [],
-   "count": 0
+   "sources": [
+    "马克思主义学院·通知公告"
+   ],
+   "count": 1
   }
  ],
  "sourceCatalog": [
@@ -105,62 +147,263 @@
  "sourceChecks": {
   "jwc-tzgg": {
    "name": "教务处·通知公告",
-   "checkedAt": "2026-12-14T04:13:48.109Z",
-   "lastSuccessAt": "2026-12-14T04:13:48.109Z",
+   "checkedAt": "2026-12-30T17:17:36.273Z",
+   "lastSuccessAt": "2026-12-30T17:17:36.273Z",
    "outcome": "ok",
    "status": 200,
    "items": 14
   },
   "foreign-tzgg": {
    "name": "外国语学院·通知公告",
-   "checkedAt": "2026-12-14T04:13:46.037Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-30T17:17:34.419Z",
+   "lastSuccessAt": "2026-12-30T17:17:34.419Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 15
   },
   "marxism-tzgg": {
    "name": "马克思主义学院·通知公告",
-   "checkedAt": "2026-12-14T04:13:46.037Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-30T17:17:34.419Z",
+   "lastSuccessAt": "2026-12-30T17:17:34.419Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 10
   },
   "materials-tzgg": {
    "name": "材料科学与工程学院·通知公告",
-   "checkedAt": "2026-12-14T04:13:46.037Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-30T17:17:34.419Z",
+   "lastSuccessAt": "2026-12-30T17:17:34.419Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 21
   },
   "info-tzgg": {
    "name": "信息工程学院·通知公告",
-   "checkedAt": "2026-12-14T04:13:46.037Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-30T17:17:34.419Z",
+   "lastSuccessAt": "2026-12-30T17:17:34.419Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 11
   },
   "electrical-tzgg": {
    "name": "能源与电气工程学院·通知公告",
-   "checkedAt": "2026-12-14T04:13:46.037Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-30T17:17:34.419Z",
+   "lastSuccessAt": "2026-12-30T17:17:34.419Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 49
   },
   "geology-tzgg": {
    "name": "地质工程与测绘学院·通知公告",
-   "checkedAt": "2026-12-14T04:13:46.037Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-30T17:17:34.419Z",
+   "lastSuccessAt": "2026-12-30T17:17:34.419Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 54
   }
  },
  "items": [
+  {
+   "id": "5e27ab513cc797ba",
+   "sourceId": "marxism-tzgg",
+   "sourceName": "马克思主义学院·通知公告",
+   "school": "chd",
+   "title": "马克思主义学院2027年招收攻读博士学位研究生实施细则",
+   "url": "https://mks.chd.edu.cn/info/1119/5606.htm",
+   "date": "2026-12-18",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "attachments": [
+    {
+     "name": "1：长安大学 2027 年博士研究生招生专业目录.pdf",
+     "url": "https://mks.chd.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1043218798&wbfileid=18634727"
+    },
+    {
+     "name": "2：长安大学普通招考攻读博士学位审批表（2027年）.docx",
+     "url": "https://mks.chd.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1043218798&wbfileid=18634728"
+    },
+    {
+     "name": "3：长安大学硕士研究生申请硕博连读攻读博士学位审批表 (2027年).docx",
+     "url": "https://mks.chd.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1043218798&wbfileid=18634729"
+    },
+    {
+     "name": "4：长安大学2027年招收攻读博士学位研究生专家推荐书.docx",
+     "url": "https://mks.chd.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1043218798&wbfileid=18634730"
+    },
+    {
+     "name": "5：导师同意接收函.docx",
+     "url": "https://mks.chd.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1043218798&wbfileid=18634731"
+    }
+   ],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T17:17:34.458Z",
+   "unit": "马克思主义学院"
+  },
+  {
+   "id": "4869ad056fde2bfe",
+   "sourceId": "electrical-tzgg",
+   "sourceName": "能源与电气工程学院·通知公告",
+   "school": "chd",
+   "title": "能源与电气工程学院2026年度筑梦奖学金评审情况公示",
+   "url": "https://ndxy.chd.edu.cn/info/1068/3757.htm",
+   "date": "2026-12-11",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T17:17:34.458Z",
+   "unit": "能源与电气工程学院"
+  },
+  {
+   "id": "a175297cdc4ac9cc",
+   "sourceId": "electrical-tzgg",
+   "sourceName": "能源与电气工程学院·通知公告",
+   "school": "chd",
+   "title": "2026年秋季学期能电学院博士研究生马彦磊学位论文答辩公告",
+   "url": "https://ndxy.chd.edu.cn/info/1068/3699.htm",
+   "date": "2026-11-16",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T17:17:34.458Z",
+   "unit": "能源与电气工程学院"
+  },
+  {
+   "id": "fe3c5a5234ef6979",
+   "sourceId": "electrical-tzgg",
+   "sourceName": "能源与电气工程学院·通知公告",
+   "school": "chd",
+   "title": "2026年秋季学期能电学院博士研究生吉振华学位论文答辩公告",
+   "url": "https://ndxy.chd.edu.cn/info/1068/3698.htm",
+   "date": "2026-11-16",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T17:17:34.458Z",
+   "unit": "能源与电气工程学院"
+  },
+  {
+   "id": "fee66901b4d06d4a",
+   "sourceId": "electrical-tzgg",
+   "sourceName": "能源与电气工程学院·通知公告",
+   "school": "chd",
+   "title": "关于能源与电气工程学院2026-2027学年校园地贷款补充认定家庭经济困难情况的公示",
+   "url": "https://ndxy.chd.edu.cn/info/1068/3683.htm",
+   "date": "2026-11-10",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:17:34.458Z",
+   "unit": "能源与电气工程学院"
+  },
+  {
+   "id": "05f9395c26e7c1cb",
+   "sourceId": "electrical-tzgg",
+   "sourceName": "能源与电气工程学院·通知公告",
+   "school": "chd",
+   "title": "能源与电气工程学院2026年研究生荣誉称号评选情况公示",
+   "url": "https://ndxy.chd.edu.cn/info/1068/3679.htm",
+   "date": "2026-11-10",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:17:34.458Z",
+   "unit": "能源与电气工程学院"
+  },
+  {
+   "id": "e2aa61ae3e0a9ae0",
+   "sourceId": "electrical-tzgg",
+   "sourceName": "能源与电气工程学院·通知公告",
+   "school": "chd",
+   "title": "能源与电气工程学院2026年长安大学齐鲁之星奖学金拟推荐结果公示",
+   "url": "https://ndxy.chd.edu.cn/info/1068/3678.htm",
+   "date": "2026-11-09",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T17:17:34.458Z",
+   "unit": "能源与电气工程学院"
+  },
+  {
+   "id": "07c7b4c42afc8ce8",
+   "sourceId": "electrical-tzgg",
+   "sourceName": "能源与电气工程学院·通知公告",
+   "school": "chd",
+   "title": "能源与电气工程学院2026年长安大学比亚迪奖学金拟推荐结果公示",
+   "url": "https://ndxy.chd.edu.cn/info/1068/3680.htm",
+   "date": "2026-11-09",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T17:17:34.458Z",
+   "unit": "能源与电气工程学院"
+  },
+  {
+   "id": "4ed1c696a19f3172",
+   "sourceId": "materials-tzgg",
+   "sourceName": "材料科学与工程学院·通知公告",
+   "school": "chd",
+   "title": "长安大学材料科学与工程学院2027年接收推荐免试研究生（含直博生）预报名通知",
+   "url": "https://clxy.chd.edu.cn/info/1012/3081.htm",
+   "date": "2026-09-04",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2026-09-15",
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:17:34.458Z",
+   "unit": "材料科学与工程学院"
+  },
+  {
+   "id": "cfbd8e75f429ec4c",
+   "sourceId": "materials-tzgg",
+   "sourceName": "材料科学与工程学院·通知公告",
+   "school": "chd",
+   "title": "长安大学材料科学与工程学院2027年推荐优秀应届本科毕业生免试攻读硕士学位研究生实施细则",
+   "url": "https://clxy.chd.edu.cn/info/1012/3079.htm",
+   "date": "2026-09-01",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "attachments": [
+    {
+     "name": "长安大学材料科学与工程学院2027年推荐优秀应届本科毕业生免试攻读硕士学位研究生实施细则.pdf",
+     "url": "https://clxy.chd.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=2121957674&wbfileid=18222576"
+    }
+   ],
+   "actionUrl": "https://clxy.chd.edu.cn/info/1012/3081.htm",
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T17:17:34.458Z",
+   "unit": "材料科学与工程学院"
+  },
+  {
+   "id": "b641724690667b1b",
+   "sourceId": "foreign-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "school": "chd",
+   "title": "关于印发《长安大学外国语学院推荐优秀应届本科毕业生免试攻读研究生工作实施细则》的通知",
+   "url": "https://sfs.chd.edu.cn/info/1044/4065.htm",
+   "date": "2026-08-31",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "attachments": [
+    {
+     "name": "1.关于印发《长安大学外国语学院推荐优秀应届本科毕业生免试攻读研究生工作实施细则》的通知.pdf",
+     "url": "https://sfs.chd.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=2059430258&wbfileid=18222338"
+    }
+   ],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:17:34.458Z",
+   "unit": "外国语学院"
+  },
   {
    "id": "3881ea93f167f648",
    "sourceId": "jwc-tzgg",
@@ -175,6 +418,474 @@
    "tier": "digest",
    "firstSeenAt": "2026-12-13T07:35:22.292Z",
    "unit": "教务处"
+  },
+  {
+   "id": "e49596fea70613d5",
+   "sourceId": "foreign-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "school": "chd",
+   "title": "长安大学外国语学院2027年接收推荐免试研究生预报名通知",
+   "url": "https://sfs.chd.edu.cn/info/1044/4061.htm",
+   "date": "2026-08-27",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2026-09-15",
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:17:34.458Z",
+   "unit": "外国语学院"
+  },
+  {
+   "id": "3ecb7a1496a0955b",
+   "sourceId": "electrical-tzgg",
+   "sourceName": "能源与电气工程学院·通知公告",
+   "school": "chd",
+   "title": "2027年能电学院推荐优秀应届本科毕业生免试攻读研究生工作实施细则",
+   "url": "https://ndxy.chd.edu.cn/info/1068/3548.htm",
+   "date": "2026-08-24",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:17:34.458Z",
+   "unit": "能源与电气工程学院"
+  },
+  {
+   "id": "f3cf9d0b5e17fb2e",
+   "sourceId": "electrical-tzgg",
+   "sourceName": "能源与电气工程学院·通知公告",
+   "school": "chd",
+   "title": "长安大学能源与电气工程学院2027年接收推荐免试研究生（含直博生）预报名通知",
+   "url": "https://ndxy.chd.edu.cn/info/1068/3539.htm",
+   "date": "2026-07-31",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:17:34.458Z",
+   "unit": "能源与电气工程学院"
+  },
+  {
+   "id": "7b41470554c7a0a8",
+   "sourceId": "electrical-tzgg",
+   "sourceName": "能源与电气工程学院·通知公告",
+   "school": "chd",
+   "title": "长安大学能源与电气工程学院2026年博士研究生拟录取名单公示（第二批次）",
+   "url": "https://ndxy.chd.edu.cn/info/1068/3498.htm",
+   "date": "2026-05-24",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:17:34.458Z",
+   "unit": "能源与电气工程学院"
+  },
+  {
+   "id": "2864dc63b4507454",
+   "sourceId": "materials-tzgg",
+   "sourceName": "材料科学与工程学院·通知公告",
+   "school": "chd",
+   "title": "材料科学与工程学院2026年第二批次招考学术学位博士研究生复试通知",
+   "url": "https://clxy.chd.edu.cn/info/1012/2999.htm",
+   "date": "2026-05-18",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2026-05-20",
+   "attachments": [
+    {
+     "name": "材料学院2026年第二批次招考学术学位博士研究生复试名单.pdf",
+     "url": "https://clxy.chd.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=2121957674&wbfileid=17751586"
+    }
+   ],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T17:17:34.458Z",
+   "unit": "材料科学与工程学院"
+  },
+  {
+   "id": "b8088487c5f1ce92",
+   "sourceId": "foreign-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "school": "chd",
+   "title": "关于举办2026年暑期商业领导力与科技创新力提升赴澳项目宣讲会及报名事宜的通知",
+   "url": "https://sfs.chd.edu.cn/info/1044/3941.htm",
+   "date": "2026-05-11",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2026-07-31",
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:17:34.458Z",
+   "unit": "外国语学院"
+  },
+  {
+   "id": "98adfa1314305bcd",
+   "sourceId": "materials-tzgg",
+   "sourceName": "材料科学与工程学院·通知公告",
+   "school": "chd",
+   "title": "材料科学与工程学院2025级本科生转专业工作通知",
+   "url": "https://clxy.chd.edu.cn/info/1012/2928.htm",
+   "date": "2026-04-09",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "attachments": [
+    {
+     "name": "附件：材料科学与工程学院转专业资格审查表.docx",
+     "url": "https://clxy.chd.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=2121957674&wbfileid=17745014"
+    }
+   ],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:17:34.458Z",
+   "unit": "材料科学与工程学院"
+  },
+  {
+   "id": "aa0ba072f7a4e636",
+   "sourceId": "foreign-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "school": "chd",
+   "title": "关于印发《外国语学院2026年本科生转专业实施细则》的通知",
+   "url": "https://sfs.chd.edu.cn/info/1044/3339.htm",
+   "date": "2026-04-03",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "attachments": [
+    {
+     "name": "关于印发《外国语学院2026年本科生转专业实施细则》的通知.pdf",
+     "url": "https://sfs.chd.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=2059430258&wbfileid=17745015"
+    }
+   ],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:17:34.458Z",
+   "unit": "外国语学院"
+  },
+  {
+   "id": "0c2f59a773f9b071",
+   "sourceId": "materials-tzgg",
+   "sourceName": "材料科学与工程学院·通知公告",
+   "school": "chd",
+   "title": "材料科学与工程学院2025级本科生转专业工作实施细则",
+   "url": "https://clxy.chd.edu.cn/info/1012/2927.htm",
+   "date": "2026-04-03",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "attachments": [
+    {
+     "name": "材料科学与工程学院 2025级本科生转专业实施细则.pdf",
+     "url": "https://clxy.chd.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=2121957674&wbfileid=17744695"
+    }
+   ],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:17:34.458Z",
+   "unit": "材料科学与工程学院"
+  },
+  {
+   "id": "444220be7f59dc61",
+   "sourceId": "foreign-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "school": "chd",
+   "title": "关于开设雅思考试技巧提升公开课的通知",
+   "url": "https://sfs.chd.edu.cn/info/1044/3292.htm",
+   "date": "2026-03-17",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T17:17:34.458Z",
+   "unit": "外国语学院"
+  },
+  {
+   "id": "d7a28488b6460b65",
+   "sourceId": "foreign-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "school": "chd",
+   "title": "关于印发《长安大学外国语学院推荐优秀应届本科毕业生免试攻读研究生工作实施细则》的通知",
+   "url": "https://sfs.chd.edu.cn/info/1044/2948.htm",
+   "date": "2025-07-23",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "attachments": [
+    {
+     "name": "关于印发《长安大学外国语学院推荐优秀应届本科毕业生免试攻读研究生工作实施细则》的通知-正文.pdf",
+     "url": "https://sfs.chd.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=2059430258&wbfileid=16504933"
+    }
+   ],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:17:34.458Z",
+   "unit": "外国语学院"
+  },
+  {
+   "id": "b6080b0d4a50f896",
+   "sourceId": "info-tzgg",
+   "sourceName": "信息工程学院·通知公告",
+   "school": "chd",
+   "title": "2027年春季学期符合送审条件博士学位申请人学术成果汇总公示表",
+   "url": "https://it.chd.edu.cn/info/1013/2014.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T17:17:34.458Z",
+   "unit": "信息工程学院"
+  },
+  {
+   "id": "d585763d9c992bd5",
+   "sourceId": "info-tzgg",
+   "sourceName": "信息工程学院·通知公告",
+   "school": "chd",
+   "title": "第44次CCF CSP认证（2026年12月13日）报名通知",
+   "url": "https://it.chd.edu.cn/info/1013/1980.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:17:34.458Z",
+   "unit": "信息工程学院"
+  },
+  {
+   "id": "34492300c570de56",
+   "sourceId": "info-tzgg",
+   "sourceName": "信息工程学院·通知公告",
+   "school": "chd",
+   "title": "信息工程学院2026年秋季学期博士硕士研究生学位论文答辩公告",
+   "url": "https://it.chd.edu.cn/info/1013/1979.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T17:17:34.458Z",
+   "unit": "信息工程学院"
+  },
+  {
+   "id": "a465c0b399358a1e",
+   "sourceId": "info-tzgg",
+   "sourceName": "信息工程学院·通知公告",
+   "school": "chd",
+   "title": "关于开展长安大学2026年“挑战杯”课外学术科技作品竞赛的通知",
+   "url": "https://it.chd.edu.cn/info/1013/1956.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:17:34.458Z",
+   "unit": "信息工程学院"
+  },
+  {
+   "id": "ca4a5d7aaccbb1ef",
+   "sourceId": "info-tzgg",
+   "sourceName": "信息工程学院·通知公告",
+   "school": "chd",
+   "title": "2026年秋季学期符合送审条件博士学位申请人学术成果汇总表",
+   "url": "https://it.chd.edu.cn/info/1013/1952.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T17:17:34.458Z",
+   "unit": "信息工程学院"
+  },
+  {
+   "id": "5d3b852aa526c11e",
+   "sourceId": "geology-tzgg",
+   "sourceName": "地质工程与测绘学院·通知公告",
+   "school": "chd",
+   "title": "博导名单",
+   "url": "https://dcxy.chd.edu.cn/szdw/bdmd.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:17:34.458Z",
+   "unit": "地质工程与测绘学院"
+  },
+  {
+   "id": "687dd48457eb3111",
+   "sourceId": "geology-tzgg",
+   "sourceName": "地质工程与测绘学院·通知公告",
+   "school": "chd",
+   "title": "硕导名单",
+   "url": "https://dcxy.chd.edu.cn/szdw/sdmd.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:17:34.458Z",
+   "unit": "地质工程与测绘学院"
+  },
+  {
+   "id": "b5ba65e599445710",
+   "sourceId": "geology-tzgg",
+   "sourceName": "地质工程与测绘学院·通知公告",
+   "school": "chd",
+   "title": "毕业生信息",
+   "url": "https://dcxy.chd.edu.cn/xsgz/bysxx.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:17:34.458Z",
+   "unit": "地质工程与测绘学院"
+  },
+  {
+   "id": "2376702be7419487",
+   "sourceId": "geology-tzgg",
+   "sourceName": "地质工程与测绘学院·通知公告",
+   "school": "chd",
+   "title": "【26-27-1学期监考安排（本科）⑤】公共课期末考试周考试监考安排",
+   "url": "https://dcxy.chd.edu.cn/info/1053/8342.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T17:17:34.458Z",
+   "unit": "地质工程与测绘学院"
+  },
+  {
+   "id": "e0af20a406a4aa9a",
+   "sourceId": "geology-tzgg",
+   "sourceName": "地质工程与测绘学院·通知公告",
+   "school": "chd",
+   "title": "地测、资源学院二级党校关于2026年秋季入党积极分子培训班结业考试的通知",
+   "url": "https://dcxy.chd.edu.cn/info/1053/8330.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T17:17:34.458Z",
+   "unit": "地质工程与测绘学院"
+  },
+  {
+   "id": "ca4e37b99fbe756c",
+   "sourceId": "geology-tzgg",
+   "sourceName": "地质工程与测绘学院·通知公告",
+   "school": "chd",
+   "title": "【26-27-1学期监考安排（本科）④】普通化学、线性代数、复变函数与积分变换、电工与电子技术基础-期末考试监考安排",
+   "url": "https://dcxy.chd.edu.cn/info/1053/8329.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T17:17:34.458Z",
+   "unit": "地质工程与测绘学院"
+  },
+  {
+   "id": "6939f55990173a35",
+   "sourceId": "geology-tzgg",
+   "sourceName": "地质工程与测绘学院·通知公告",
+   "school": "chd",
+   "title": "地测学院2026年秋季研究生学位论文集中答辩公示（二）",
+   "url": "https://dcxy.chd.edu.cn/info/1053/8324.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T17:17:34.458Z",
+   "unit": "地质工程与测绘学院"
+  },
+  {
+   "id": "21cbd5c974f6ed9d",
+   "sourceId": "geology-tzgg",
+   "sourceName": "地质工程与测绘学院·通知公告",
+   "school": "chd",
+   "title": "地测学院2026年秋季研究生学位论文集中答辩公示（一）",
+   "url": "https://dcxy.chd.edu.cn/info/1053/8322.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T17:17:34.458Z",
+   "unit": "地质工程与测绘学院"
+  },
+  {
+   "id": "295f11fc64599a3b",
+   "sourceId": "geology-tzgg",
+   "sourceName": "地质工程与测绘学院·通知公告",
+   "school": "chd",
+   "title": "【26-27-1学期监考安排（本科）③】第11周后结课的地测学院开课课程期末考试监考安排",
+   "url": "https://dcxy.chd.edu.cn/info/1053/8299.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T17:17:34.458Z",
+   "unit": "地质工程与测绘学院"
+  },
+  {
+   "id": "d90ada24318bd9cd",
+   "sourceId": "geology-tzgg",
+   "sourceName": "地质工程与测绘学院·通知公告",
+   "school": "chd",
+   "title": "【26-27-1学期监考安排（本科）②】普通化学、高等数学、大学物理-期中考试监考安排",
+   "url": "https://dcxy.chd.edu.cn/info/1053/8262.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T17:17:34.458Z",
+   "unit": "地质工程与测绘学院"
+  },
+  {
+   "id": "a3b768a31aa8e723",
+   "sourceId": "geology-tzgg",
+   "sourceName": "地质工程与测绘学院·通知公告",
+   "school": "chd",
+   "title": "【26-27-1学期监考安排（本科）①】第10周前结课的地测学院开课课程期末考试监考安排",
+   "url": "https://dcxy.chd.edu.cn/info/1053/8255.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T17:17:34.458Z",
+   "unit": "地质工程与测绘学院"
+  },
+  {
+   "id": "e5543f9ddc541961",
+   "sourceId": "geology-tzgg",
+   "sourceName": "地质工程与测绘学院·通知公告",
+   "school": "chd",
+   "title": "地测学院2027年硕士研究生招生考试初试科目备考参考书目公示",
+   "url": "https://dcxy.chd.edu.cn/info/1053/8236.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T17:17:34.458Z",
+   "unit": "地质工程与测绘学院"
+  },
+  {
+   "id": "3e275b89ec273969",
+   "sourceId": "geology-tzgg",
+   "sourceName": "地质工程与测绘学院·通知公告",
+   "school": "chd",
+   "title": "关于2026-2027学年秋季学期地测学院博士研究生申请学位论文答辩学术成果的公示",
+   "url": "https://dcxy.chd.edu.cn/info/1053/8234.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T17:17:34.458Z",
+   "unit": "地质工程与测绘学院"
   }
  ]
 }

@@ -3,33 +3,61 @@
  "name": "集美大学",
  "province": "福建省",
  "city": "厦门市",
- "generatedAt": "2026-12-30T09:25:14.031Z",
- "total": 13,
+ "generatedAt": "2026-12-30T17:27:28.644Z",
+ "total": 45,
  "bySource": [
   {
    "sourceId": "jwc-tzgg",
    "sourceName": "教务处·通知公告",
-   "count": 5
+   "count": 8
+  },
+  {
+   "sourceId": "foreign-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "count": 12
   },
   {
    "sourceId": "cs-tzgg",
    "sourceName": "计算机工程学院·通知公告",
-   "count": 6
+   "count": 7
   },
   {
    "sourceId": "sem-tzgg",
    "sourceName": "工商管理学院·通知公告",
-   "count": 2
+   "count": 4
+  },
+  {
+   "sourceId": "info-tzgg",
+   "sourceName": "海洋信息工程学院·通知公告",
+   "count": 1
+  },
+  {
+   "sourceId": "education-tzgg",
+   "sourceName": "海外教育学院·通知公告",
+   "count": 1
+  },
+  {
+   "sourceId": "law-tzgg",
+   "sourceName": "法学院·通知公告",
+   "count": 12
   }
  ],
  "units": [
   {
-   "id": "计算机工程学院",
-   "name": "计算机工程学院",
+   "id": "法学院",
+   "name": "法学院",
    "sources": [
-    "计算机工程学院·通知公告"
+    "法学院·通知公告"
    ],
-   "count": 6
+   "count": 12
+  },
+  {
+   "id": "外国语学院",
+   "name": "外国语学院",
+   "sources": [
+    "外国语学院·通知公告"
+   ],
+   "count": 12
   },
   {
    "id": "教务处",
@@ -37,7 +65,15 @@
    "sources": [
     "教务处·通知公告"
    ],
-   "count": 5
+   "count": 8
+  },
+  {
+   "id": "计算机工程学院",
+   "name": "计算机工程学院",
+   "sources": [
+    "计算机工程学院·通知公告"
+   ],
+   "count": 7
   },
   {
    "id": "工商管理学院",
@@ -45,31 +81,23 @@
    "sources": [
     "工商管理学院·通知公告"
    ],
-   "count": 2
-  },
-  {
-   "id": "法学院",
-   "name": "法学院",
-   "sources": [],
-   "count": 0
+   "count": 4
   },
   {
    "id": "海外教育学院",
    "name": "海外教育学院",
-   "sources": [],
-   "count": 0
+   "sources": [
+    "海外教育学院·通知公告"
+   ],
+   "count": 1
   },
   {
    "id": "海洋信息工程学院",
    "name": "海洋信息工程学院",
-   "sources": [],
-   "count": 0
-  },
-  {
-   "id": "外国语学院",
-   "name": "外国语学院",
-   "sources": [],
-   "count": 0
+   "sources": [
+    "海洋信息工程学院·通知公告"
+   ],
+   "count": 1
   }
  ],
  "sourceCatalog": [
@@ -119,62 +147,157 @@
  "sourceChecks": {
   "jwc-tzgg": {
    "name": "教务处·通知公告",
-   "checkedAt": "2026-12-26T13:43:18.984Z",
-   "lastSuccessAt": "2026-12-14T04:18:36.556Z",
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-30T17:25:15.646Z",
+   "lastSuccessAt": "2026-12-30T17:25:15.646Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 15
   },
   "cs-tzgg": {
    "name": "计算机工程学院·通知公告",
-   "checkedAt": "2026-12-26T13:43:17.988Z",
-   "lastSuccessAt": "2026-12-14T04:18:33.109Z",
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-30T17:25:12.695Z",
+   "lastSuccessAt": "2026-12-30T17:25:12.695Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 30
   },
   "info-tzgg": {
    "name": "海洋信息工程学院·通知公告",
-   "checkedAt": "2026-12-26T13:43:17.988Z",
-   "lastSuccessAt": "2026-12-14T04:18:33.109Z",
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-30T17:25:12.695Z",
+   "lastSuccessAt": "2026-12-30T17:25:12.695Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 43
   },
   "foreign-tzgg": {
    "name": "外国语学院·通知公告",
-   "checkedAt": "2026-12-26T13:43:17.988Z",
-   "lastSuccessAt": "2026-12-14T04:18:33.109Z",
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-30T17:25:12.695Z",
+   "lastSuccessAt": "2026-12-30T17:25:12.695Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 60
   },
   "education-tzgg": {
    "name": "海外教育学院·通知公告",
-   "checkedAt": "2026-12-26T13:43:17.988Z",
-   "lastSuccessAt": "2026-12-14T04:18:33.109Z",
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-30T17:25:12.695Z",
+   "lastSuccessAt": "2026-12-30T17:25:12.695Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 41
   },
   "sem-tzgg": {
    "name": "工商管理学院·通知公告",
-   "checkedAt": "2026-12-26T13:43:17.988Z",
-   "lastSuccessAt": "2026-12-14T04:18:33.109Z",
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-30T17:25:12.695Z",
+   "lastSuccessAt": "2026-12-30T17:25:12.695Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 41
   },
   "law-tzgg": {
    "name": "法学院·通知公告",
-   "checkedAt": "2026-12-26T13:43:17.988Z",
-   "lastSuccessAt": "2026-12-14T04:18:33.109Z",
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-30T17:25:12.695Z",
+   "lastSuccessAt": "2026-12-30T17:25:12.695Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 18
   }
  },
  "items": [
+  {
+   "id": "70b40820b16c2da3",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务处·通知公告",
+   "school": "jmu",
+   "title": "关于2026-2027学年第一学期通识选修课成绩录入及基本材料上交的通知",
+   "url": "https://jwc.jmu.edu.cn/info/1221/49645.htm",
+   "date": "2026-12-24",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "attachments": [
+    {
+     "name": "2026-2027学年第一学期通识选修成绩单与考勤表上交情况统计表.xlsx",
+     "url": "https://jwc.jmu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=2101527747&wbfileid=993964B8D07C18C05CD7AF5D775BEF6A"
+    }
+   ],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:25:15.691Z",
+   "unit": "教务处"
+  },
+  {
+   "id": "82a2f99839f39c6a",
+   "sourceId": "foreign-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "school": "jmu",
+   "title": "外国语学院关于2026-2027学年第一学期转专业考核结果的公示",
+   "url": "https://sfl.jmu.edu.cn/info/1022/19002.htm",
+   "date": "2026-12-22",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "attachments": [
+    {
+     "name": "外国语学院关于2026-2027学年第一学期转专业学生考核结果的公示.xlsx",
+     "url": "https://sfl.jmu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1632964748&wbfileid=C776E80BD13F26F1345DB3265D973D6E"
+    }
+   ],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:25:12.740Z",
+   "unit": "外国语学院"
+  },
+  {
+   "id": "2fe4e41875c6daf6",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务处·通知公告",
+   "school": "jmu",
+   "title": "关于做好2027年3月福建省全国计算机等级考试（NCRE）报考的通知",
+   "url": "https://jwc.jmu.edu.cn/info/1211/49615.htm",
+   "date": "2026-12-21",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T17:25:15.691Z",
+   "unit": "教务处"
+  },
+  {
+   "id": "c77ef53d6e8dbfb1",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务处·通知公告",
+   "school": "jmu",
+   "title": "关于做好2027年全国大学生英语竞赛报名的通知",
+   "url": "https://jwc.jmu.edu.cn/info/1211/49605.htm",
+   "date": "2026-12-21",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2027-03-15",
+   "attachments": [
+    {
+     "name": "附件：2027年全国大学生英语竞赛参赛者报名流程.pdf",
+     "url": "https://jwc.jmu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=2101527747&wbfileid=29C73BEF3910041CFCC75340249F318F"
+    }
+   ],
+   "actionUrl": "https://jwc.jmu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=2101527747&wbfileid=29C73BEF3910041CFCC75340249F318F",
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:25:15.691Z",
+   "unit": "教务处"
+  },
+  {
+   "id": "f84f34a3376833fa",
+   "sourceId": "cs-tzgg",
+   "sourceName": "计算机工程学院·通知公告",
+   "school": "jmu",
+   "title": "计算机工程学院2026 - 2027学年第二学期研究生教材选用公示",
+   "url": "https://cec.jmu.edu.cn/info/1073/20862.htm",
+   "date": "2026-12-15",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:25:12.740Z",
+   "unit": "计算机工程学院"
+  },
   {
    "id": "8dfa04dfa5e9fdc8",
    "sourceId": "jwc-tzgg",
@@ -370,6 +493,411 @@
    "tier": "digest",
    "firstSeenAt": "2026-12-14T04:18:33.124Z",
    "unit": "工商管理学院"
+  },
+  {
+   "id": "7e241bd9a772e94f",
+   "sourceId": "info-tzgg",
+   "sourceName": "海洋信息工程学院·通知公告",
+   "school": "jmu",
+   "title": "毕业设计",
+   "url": "https://ie.jmu.edu.cn/zlxz/bysj.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:25:12.740Z",
+   "unit": "海洋信息工程学院"
+  },
+  {
+   "id": "jmu:f640d8e8d7abbb37",
+   "sourceId": "foreign-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "school": "jmu",
+   "title": "培养方案",
+   "url": "https://sfl.jmu.edu.cn/bksjy/pyfa.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:25:12.740Z",
+   "unit": "外国语学院"
+  },
+  {
+   "id": "6fde3e0efef1615b",
+   "sourceId": "foreign-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "school": "jmu",
+   "title": "外国语学院关于2026-2027学年第一学期转专业面试名单的公布",
+   "url": "https://sfl.jmu.edu.cn/info/1022/18872.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:25:12.740Z",
+   "unit": "外国语学院"
+  },
+  {
+   "id": "d68dad11fabe2d4f",
+   "sourceId": "foreign-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "school": "jmu",
+   "title": "外国语学院关于2026-2027学年第一学期本科学生申请转专业名单的通知 （含是否需要考试情况）",
+   "url": "https://sfl.jmu.edu.cn/info/1022/18512.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T17:25:12.740Z",
+   "unit": "外国语学院"
+  },
+  {
+   "id": "02cd3b6aa5e1eb22",
+   "sourceId": "foreign-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "school": "jmu",
+   "title": "集美大学外国语学院2026-2027学年第一学期转专业工作细则",
+   "url": "https://sfl.jmu.edu.cn/info/1022/18402.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:25:12.740Z",
+   "unit": "外国语学院"
+  },
+  {
+   "id": "0ebae174b7b1e008",
+   "sourceId": "foreign-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "school": "jmu",
+   "title": "外国语学院关于李郑熙转学的公示",
+   "url": "https://sfl.jmu.edu.cn/info/1022/17272.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:25:12.740Z",
+   "unit": "外国语学院"
+  },
+  {
+   "id": "4c1710a8fbc98cc3",
+   "sourceId": "foreign-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "school": "jmu",
+   "title": "外国语学院关于2025-2026学年第二学期转专业面试成绩及考核结果的公示",
+   "url": "https://sfl.jmu.edu.cn/info/1022/17242.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:25:12.740Z",
+   "unit": "外国语学院"
+  },
+  {
+   "id": "9aff2d90554f3075",
+   "sourceId": "foreign-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "school": "jmu",
+   "title": "2025-2026学年第二学期参加外国语学院转专业面试学生名单公布",
+   "url": "https://sfl.jmu.edu.cn/info/1022/17172.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:25:12.740Z",
+   "unit": "外国语学院"
+  },
+  {
+   "id": "b34835b73618f1bc",
+   "sourceId": "foreign-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "school": "jmu",
+   "title": "外国语学院关于2026届本科毕业生学位授权情况的公示",
+   "url": "https://sfl.jmu.edu.cn/info/1022/17152.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T17:25:12.740Z",
+   "unit": "外国语学院"
+  },
+  {
+   "id": "0d70df30b6c897aa",
+   "sourceId": "foreign-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "school": "jmu",
+   "title": "外国语学院关于2025-2026学年第二学期本科学生申请转专业名单的通知",
+   "url": "https://sfl.jmu.edu.cn/info/1022/16832.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:25:12.740Z",
+   "unit": "外国语学院"
+  },
+  {
+   "id": "e1e8bd06cf88ef6f",
+   "sourceId": "foreign-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "school": "jmu",
+   "title": "关于做好2025-2026学年第二学期本科学生转专业工作的通知",
+   "url": "https://sfl.jmu.edu.cn/info/1022/16772.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:25:12.740Z",
+   "unit": "外国语学院"
+  },
+  {
+   "id": "3f455afb0880f6ad",
+   "sourceId": "foreign-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "school": "jmu",
+   "title": "集美大学外国语学院2025-2026学年第二学期转专业工作方案",
+   "url": "https://sfl.jmu.edu.cn/info/1022/16662.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:25:12.740Z",
+   "unit": "外国语学院"
+  },
+  {
+   "id": "d7d9efb839e07414",
+   "sourceId": "education-tzgg",
+   "sourceName": "海外教育学院·通知公告",
+   "school": "jmu",
+   "title": "课表成绩查询",
+   "url": "https://i.jmu.edu.cn/main.html#/Index",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T17:25:12.740Z",
+   "unit": "海外教育学院"
+  },
+  {
+   "id": "jmu:9e61070ca276cb9e",
+   "sourceId": "sem-tzgg",
+   "sourceName": "工商管理学院·通知公告",
+   "school": "jmu",
+   "title": "培养方案",
+   "url": "https://ms.jmu.edu.cn/bksjy/pyfa.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:25:12.740Z",
+   "unit": "工商管理学院"
+  },
+  {
+   "id": "dd979d357b9dc611",
+   "sourceId": "sem-tzgg",
+   "sourceName": "工商管理学院·通知公告",
+   "school": "jmu",
+   "title": "学位型",
+   "url": "https://ms.jmu.edu.cn/yjsjy/xwx/zyjs.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T17:25:12.740Z",
+   "unit": "工商管理学院"
+  },
+  {
+   "id": "75967ac95407fb4b",
+   "sourceId": "law-tzgg",
+   "sourceName": "法学院·通知公告",
+   "school": "jmu",
+   "title": "关于推荐2026年集美大学诚毅奖教金等人选的公示",
+   "url": "https://soc.jmu.edu.cn/info/1651/3351.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:25:12.740Z",
+   "unit": "法学院"
+  },
+  {
+   "id": "68470999bf75af6c",
+   "sourceId": "law-tzgg",
+   "sourceName": "法学院·通知公告",
+   "school": "jmu",
+   "title": "关于推荐2025年考核优秀人员名单的公示",
+   "url": "https://soc.jmu.edu.cn/info/1651/3361.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:25:12.740Z",
+   "unit": "法学院"
+  },
+  {
+   "id": "a4a0a5f5e70a7870",
+   "sourceId": "law-tzgg",
+   "sourceName": "法学院·通知公告",
+   "school": "jmu",
+   "title": "关于推荐2025年集美大学诚毅奖教金等人选的公示（二）",
+   "url": "https://soc.jmu.edu.cn/info/1651/3391.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:25:12.740Z",
+   "unit": "法学院"
+  },
+  {
+   "id": "c21d0e0d7bcea1ab",
+   "sourceId": "law-tzgg",
+   "sourceName": "法学院·通知公告",
+   "school": "jmu",
+   "title": "关于推荐2025年集美大学诚毅奖教金等人选的公示",
+   "url": "https://soc.jmu.edu.cn/centent.jsp?urltype=news.NewsContentUrl&wbtreeid=1651&wbnewsid=3401",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:25:12.740Z",
+   "unit": "法学院"
+  },
+  {
+   "id": "389e2bd04861a223",
+   "sourceId": "law-tzgg",
+   "sourceName": "法学院·通知公告",
+   "school": "jmu",
+   "title": "海洋文化与法律学院关于2025年本科学生申请转专业名单的公示",
+   "url": "https://soc.jmu.edu.cn/info/1651/3411.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:25:12.740Z",
+   "unit": "法学院"
+  },
+  {
+   "id": "f7209d3263c05f23",
+   "sourceId": "law-tzgg",
+   "sourceName": "法学院·通知公告",
+   "school": "jmu",
+   "title": "海洋文化与法律学院关于2025届拟推荐优秀应届本科毕业生免试攻读硕士学位研究生名单公示（含备选）",
+   "url": "https://soc.jmu.edu.cn/info/1651/3421.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T17:25:12.740Z",
+   "unit": "法学院"
+  },
+  {
+   "id": "2eb92124154c3f59",
+   "sourceId": "law-tzgg",
+   "sourceName": "法学院·通知公告",
+   "school": "jmu",
+   "title": "海洋文化与法律学院关于2024-2025学年第一学期新增教材和选用教材公示（2024级）",
+   "url": "https://soc.jmu.edu.cn/info/1651/3431.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:25:12.740Z",
+   "unit": "法学院"
+  },
+  {
+   "id": "63cfdf0bc2a74b3c",
+   "sourceId": "law-tzgg",
+   "sourceName": "法学院·通知公告",
+   "school": "jmu",
+   "title": "关于2025届海洋文化与法律学院拟推荐优秀应届本科毕业生免试攻读硕士学位研究生申请学生综合成绩排名的公示",
+   "url": "https://soc.jmu.edu.cn/info/1651/3441.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T17:25:12.740Z",
+   "unit": "法学院"
+  },
+  {
+   "id": "8bb61e96e66a3f38",
+   "sourceId": "law-tzgg",
+   "sourceName": "法学院·通知公告",
+   "school": "jmu",
+   "title": "关于方楚滢同学转学的公示",
+   "url": "https://soc.jmu.edu.cn/info/1651/3451.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:25:12.740Z",
+   "unit": "法学院"
+  },
+  {
+   "id": "0b6a3d0c761645cb",
+   "sourceId": "law-tzgg",
+   "sourceName": "法学院·通知公告",
+   "school": "jmu",
+   "title": "关于海洋文化与法律学院2024届参评校级优秀毕业论文评审结果的公示",
+   "url": "https://soc.jmu.edu.cn/info/1651/3461.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:25:12.740Z",
+   "unit": "法学院"
+  },
+  {
+   "id": "cd1b9e57eccdbdfa",
+   "sourceId": "law-tzgg",
+   "sourceName": "法学院·通知公告",
+   "school": "jmu",
+   "title": "关于海洋文化与法律学院2024届毕业生学士学位评审结果的公示",
+   "url": "https://soc.jmu.edu.cn/info/1651/3471.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T17:25:12.740Z",
+   "unit": "法学院"
+  },
+  {
+   "id": "20398d06184def1e",
+   "sourceId": "law-tzgg",
+   "sourceName": "法学院·通知公告",
+   "school": "jmu",
+   "title": "关于2024年集美大学海洋文化与法律学院转专业面试成绩及综合成绩的公布",
+   "url": "https://soc.jmu.edu.cn/info/1651/3481.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:25:12.740Z",
+   "unit": "法学院"
   }
  ]
 }

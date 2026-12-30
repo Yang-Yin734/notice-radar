@@ -3,28 +3,41 @@
  "name": "吉林农业大学",
  "province": "吉林省",
  "city": "长春市",
- "generatedAt": "2026-12-30T09:25:14.031Z",
- "total": 12,
+ "generatedAt": "2026-12-30T17:27:28.644Z",
+ "total": 26,
  "bySource": [
   {
    "sourceId": "jwc-tzgg",
    "sourceName": "教务处·通知公告",
-   "count": 7
+   "count": 9
+  },
+  {
+   "sourceId": "education-tzgg",
+   "sourceName": "国际教育交流学院·通知公告",
+   "count": 10
   },
   {
    "sourceId": "marxism-tzgg",
    "sourceName": "马克思主义学院·通知公告",
-   "count": 5
+   "count": 7
   }
  ],
  "units": [
+  {
+   "id": "国际教育交流学院",
+   "name": "国际教育交流学院",
+   "sources": [
+    "国际教育交流学院·通知公告"
+   ],
+   "count": 10
+  },
   {
    "id": "教务处",
    "name": "教务处",
    "sources": [
     "教务处·通知公告"
    ],
-   "count": 7
+   "count": 9
   },
   {
    "id": "马克思主义学院",
@@ -32,13 +45,7 @@
    "sources": [
     "马克思主义学院·通知公告"
    ],
-   "count": 5
-  },
-  {
-   "id": "国际教育交流学院",
-   "name": "国际教育交流学院",
-   "sources": [],
-   "count": 0
+   "count": 7
   },
   {
    "id": "经济管理学院",
@@ -100,15 +107,15 @@
  "sourceChecks": {
   "jwc-tzgg": {
    "name": "教务处·通知公告",
-   "checkedAt": "2026-12-26T13:43:07.314Z",
-   "lastSuccessAt": "2026-12-13T23:34:21.582Z",
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-30T17:24:58.856Z",
+   "lastSuccessAt": "2026-12-30T17:24:58.856Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 15
   },
   "econ-tzgg": {
    "name": "经济管理学院·通知公告",
-   "checkedAt": "2026-12-26T13:43:04.371Z",
+   "checkedAt": "2026-12-30T17:24:56.183Z",
    "lastSuccessAt": null,
    "outcome": "network",
    "status": null,
@@ -116,15 +123,15 @@
   },
   "marxism-tzgg": {
    "name": "马克思主义学院·通知公告",
-   "checkedAt": "2026-12-26T13:43:04.371Z",
-   "lastSuccessAt": "2026-12-26T13:43:04.371Z",
+   "checkedAt": "2026-12-30T17:24:56.183Z",
+   "lastSuccessAt": "2026-12-30T17:24:56.183Z",
    "outcome": "ok",
    "status": 200,
    "items": 15
   },
   "env-tzgg": {
    "name": "资源与环境学院·通知公告",
-   "checkedAt": "2026-12-26T13:43:04.371Z",
+   "checkedAt": "2026-12-30T17:24:56.183Z",
    "lastSuccessAt": null,
    "outcome": "network",
    "status": null,
@@ -132,15 +139,15 @@
   },
   "education-tzgg": {
    "name": "国际教育交流学院·通知公告",
-   "checkedAt": "2026-12-26T13:43:04.371Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-30T17:24:56.183Z",
+   "lastSuccessAt": "2026-12-30T17:24:56.183Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 50
   },
   "foreign-tzgg": {
    "name": "外国语学院·通知公告",
-   "checkedAt": "2026-12-26T13:43:04.371Z",
+   "checkedAt": "2026-12-30T17:24:56.183Z",
    "lastSuccessAt": null,
    "outcome": "network",
    "status": null,
@@ -148,6 +155,48 @@
   }
  },
  "items": [
+  {
+   "id": "870928c11cabb932",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务处·通知公告",
+   "school": "jlau",
+   "title": "第十二届吉林农业大学大学生生命科学竞赛（2027，科学探究类）结果的公示",
+   "url": "https://jwc.jlau.edu.cn/portal/index/article?id=32849c4d5f594a149fdf408c7f0c7fc5&position=d5eca07682de44eb87e5080c8186a018",
+   "date": "2026-12-22",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "attachments": [
+    {
+     "name": "吉林农业大学大学生生命科学竞赛（2027，科学探究类）拟推荐参加省赛队伍名单.pdf",
+     "url": "https://jwc.jlau.edu.cn/ueditor/jsp/upload/file/202612221797925005766/%E5%90%89%E6%9E%97%E5%86%9C%E4%B8%9A%E5%A4%A7%E5%AD%A6%E5%A4%A7%E5%AD%A6%E7%94%9F%E7%94%9F%E5%91%BD%E7%A7%91%E5%AD%A6%E7%AB%9E%E8%B5%9B%EF%BC%882027%EF%BC%8C%E7%A7%91%E5%AD%A6%E6%8E%A2%E7%A9%B6%E7%B1%BB%EF%BC%89%E6%8B%9F%E6%8E%A8%E8%8D%90%E5%8F%82%E5%8A%A0%E7%9C%81%E8%B5%9B%E9%98%9F%E4%BC%8D%E5%90%8D%E5%8D%95.pdf"
+    }
+   ],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:24:58.901Z",
+   "unit": "教务处"
+  },
+  {
+   "id": "4a32497a972ef37d",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务处·通知公告",
+   "school": "jlau",
+   "title": "关于吉林农业大学2027届本科生免修毕业论文（设计）通过学生名单的公示",
+   "url": "https://jwc.jlau.edu.cn/portal/index/article?id=8d079b31b42b442897fbc4b1e3ec5206&position=d5eca07682de44eb87e5080c8186a018",
+   "date": "2026-12-17",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "attachments": [
+    {
+     "name": "吉林农业大学本科生免修毕业论文（设计）通过学生汇总表.pdf",
+     "url": "https://jwc.jlau.edu.cn/ueditor/jsp/upload/file/202612171797491119852/%E5%90%89%E6%9E%97%E5%86%9C%E4%B8%9A%E5%A4%A7%E5%AD%A6%E6%9C%AC%E7%A7%91%E7%94%9F%E5%85%8D%E4%BF%AE%E6%AF%95%E4%B8%9A%E8%AE%BA%E6%96%87%EF%BC%88%E8%AE%BE%E8%AE%A1%EF%BC%89%E9%80%9A%E8%BF%87%E5%AD%A6%E7%94%9F%E6%B1%87%E6%80%BB%E8%A1%A8.pdf"
+    }
+   ],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:24:58.901Z",
+   "unit": "教务处"
+  },
   {
    "id": "95f0ca86154e3878",
    "sourceId": "jwc-tzgg",
@@ -177,6 +226,21 @@
    "tier": "digest",
    "firstSeenAt": "2026-12-13T23:34:21.592Z",
    "unit": "教务处"
+  },
+  {
+   "id": "ae504d82718fc5cc",
+   "sourceId": "education-tzgg",
+   "sourceName": "国际教育交流学院·通知公告",
+   "school": "jlau",
+   "title": "寻迹辽源铭记历史共话振兴——吉林农业大学组织中国政府奖学金生开展“感知中国”社会实践活动",
+   "url": "https://gjjy.jlau.edu.cn/info/1038/1748.htm",
+   "date": "2026-10-26",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T17:24:56.236Z",
+   "unit": "国际教育交流学院"
   },
   {
    "id": "fb10c0e2b28d0fd3",
@@ -223,6 +287,35 @@
    "tier": "digest",
    "firstSeenAt": "2026-12-13T23:34:21.592Z",
    "unit": "教务处"
+  },
+  {
+   "id": "14192f52acbb7a91",
+   "sourceId": "education-tzgg",
+   "sourceName": "国际教育交流学院·通知公告",
+   "school": "jlau",
+   "title": "吉林农业大学2027/2028学年中国政府奖学金高水平研究生项目招生简章（CSC Type B）",
+   "url": "https://gjjy.jlau.edu.cn/info/1039/1733.htm",
+   "date": "2026-10-15",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "attachments": [
+    {
+     "name": "附件1：专业清单.xls",
+     "url": "https://gjjy.jlau.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1457069960&wbfileid=18270786"
+    },
+    {
+     "name": "附件2：操作流程.pdf",
+     "url": "https://gjjy.jlau.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1457069960&wbfileid=18270787"
+    },
+    {
+     "name": "附件3：材料清单.pdf",
+     "url": "https://gjjy.jlau.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1457069960&wbfileid=18270788"
+    }
+   ],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T17:24:56.236Z",
+   "unit": "国际教育交流学院"
   },
   {
    "id": "071ae82309e2ade8",
@@ -328,6 +421,170 @@
    "tier": "urgent",
    "firstSeenAt": "2026-12-14T04:17:53.990Z",
    "unit": "马克思主义学院"
+  },
+  {
+   "id": "c8c35086721d33fe",
+   "sourceId": "education-tzgg",
+   "sourceName": "国际教育交流学院·通知公告",
+   "school": "jlau",
+   "title": "吉林农业大学2025/2026学年中国政府奖学金高水平研究生项目招生简章（CSC Type B）",
+   "url": "https://gjjy.jlau.edu.cn/info/1040/1654.htm",
+   "date": "2024-12-24",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "attachments": [
+    {
+     "name": "附件1：吉林农业大学来华留学招生专业目录.xls",
+     "url": "https://gjjy.jlau.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1457069960&wbfileid=12122825"
+    },
+    {
+     "name": "附件2-中国政府奖学金申请材料清单.pdf",
+     "url": "https://gjjy.jlau.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1457069960&wbfileid=12122823"
+    },
+    {
+     "name": "附件3-信息系统申请人用户操作说明.pdf",
+     "url": "https://gjjy.jlau.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1457069960&wbfileid=12122824"
+    }
+   ],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T17:24:56.236Z",
+   "unit": "国际教育交流学院"
+  },
+  {
+   "id": "0e37eed126d4771e",
+   "sourceId": "marxism-tzgg",
+   "sourceName": "马克思主义学院·通知公告",
+   "school": "jlau",
+   "title": "马克思主义学院2025年优秀应届本科毕业生攻读硕士学位推免公示",
+   "url": "https://mkszy.jlau.edu.cn/info/1052/2057.htm",
+   "date": "2024-09-18",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T17:24:56.236Z",
+   "unit": "马克思主义学院"
+  },
+  {
+   "id": "ba05e80b02e8e0ad",
+   "sourceId": "marxism-tzgg",
+   "sourceName": "马克思主义学院·通知公告",
+   "school": "jlau",
+   "title": "关于学习贯彻习近平新时代中国特色社会主义思想好课程推荐人选的公示",
+   "url": "https://mkszy.jlau.edu.cn/info/1052/1341.htm",
+   "date": "2019-09-05",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:24:56.236Z",
+   "unit": "马克思主义学院"
+  },
+  {
+   "id": "bfce1af3e52fe627",
+   "sourceId": "education-tzgg",
+   "sourceName": "国际教育交流学院·通知公告",
+   "school": "jlau",
+   "title": "学位项目",
+   "url": "https://gjjy.jlau.edu.cn/zsxm/xwxm.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T17:24:56.236Z",
+   "unit": "国际教育交流学院"
+  },
+  {
+   "id": "d0b7401f04b78344",
+   "sourceId": "education-tzgg",
+   "sourceName": "国际教育交流学院·通知公告",
+   "school": "jlau",
+   "title": "非学位项目",
+   "url": "https://gjjy.jlau.edu.cn/zsxm/fxwxm.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T17:24:56.236Z",
+   "unit": "国际教育交流学院"
+  },
+  {
+   "id": "bdc5343be277e80a",
+   "sourceId": "education-tzgg",
+   "sourceName": "国际教育交流学院·通知公告",
+   "school": "jlau",
+   "title": "奖学金",
+   "url": "https://gjjy.jlau.edu.cn/jxj.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T17:24:56.236Z",
+   "unit": "国际教育交流学院"
+  },
+  {
+   "id": "a71893dc620cfe5f",
+   "sourceId": "education-tzgg",
+   "sourceName": "国际教育交流学院·通知公告",
+   "school": "jlau",
+   "title": "中国政府奖学金",
+   "url": "https://gjjy.jlau.edu.cn/jxj/zgzfjxj.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T17:24:56.236Z",
+   "unit": "国际教育交流学院"
+  },
+  {
+   "id": "7bd209ad4072b9d7",
+   "sourceId": "education-tzgg",
+   "sourceName": "国际教育交流学院·通知公告",
+   "school": "jlau",
+   "title": "吉林省政府奖学金",
+   "url": "https://gjjy.jlau.edu.cn/jxj/jlszfjxj.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T17:24:56.236Z",
+   "unit": "国际教育交流学院"
+  },
+  {
+   "id": "533efa8c84e25016",
+   "sourceId": "education-tzgg",
+   "sourceName": "国际教育交流学院·通知公告",
+   "school": "jlau",
+   "title": "学校奖学金",
+   "url": "https://gjjy.jlau.edu.cn/jxj/xxjxj.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T17:24:56.236Z",
+   "unit": "国际教育交流学院"
+  },
+  {
+   "id": "e10921444a24a401",
+   "sourceId": "education-tzgg",
+   "sourceName": "国际教育交流学院·通知公告",
+   "school": "jlau",
+   "title": "中欧学分生奖学金",
+   "url": "https://gjjy.jlau.edu.cn/jxj/zoxfsjxj.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T17:24:56.236Z",
+   "unit": "国际教育交流学院"
   }
  ]
 }

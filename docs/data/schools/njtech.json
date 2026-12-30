@@ -3,9 +3,24 @@
  "name": "南京工业大学",
  "province": "江苏省",
  "city": "南京市",
- "generatedAt": "2026-12-30T09:25:14.031Z",
- "total": 7,
+ "generatedAt": "2026-12-30T17:27:28.644Z",
+ "total": 27,
  "bySource": [
+  {
+   "sourceId": "pharm-tzgg",
+   "sourceName": "药学院·通知公告",
+   "count": 7
+  },
+  {
+   "sourceId": "english-tzgg",
+   "sourceName": "语言文化学院·通知公告",
+   "count": 7
+  },
+  {
+   "sourceId": "2011college-tzgg",
+   "sourceName": "2011学院·通知公告",
+   "count": 6
+  },
   {
    "sourceId": "jwc-tzgg",
    "sourceName": "教务处·公告通知",
@@ -22,10 +37,28 @@
    "count": 7
   },
   {
+   "id": "药学院",
+   "name": "药学院",
+   "sources": [
+    "药学院·通知公告"
+   ],
+   "count": 7
+  },
+  {
+   "id": "语言文化学院",
+   "name": "语言文化学院",
+   "sources": [
+    "语言文化学院·通知公告"
+   ],
+   "count": 7
+  },
+  {
    "id": "2011学院",
    "name": "2011学院",
-   "sources": [],
-   "count": 0
+   "sources": [
+    "2011学院·通知公告"
+   ],
+   "count": 6
   },
   {
    "id": "法政学院",
@@ -42,18 +75,6 @@
   {
    "id": "体育学院",
    "name": "体育学院",
-   "sources": [],
-   "count": 0
-  },
-  {
-   "id": "药学院",
-   "name": "药学院",
-   "sources": [],
-   "count": 0
-  },
-  {
-   "id": "语言文化学院",
-   "name": "语言文化学院",
    "sources": [],
    "count": 0
   }
@@ -105,14 +126,143 @@
  "sourceChecks": {
   "jwc-tzgg": {
    "name": "教务处·公告通知",
-   "checkedAt": "2026-12-26T13:44:36.580Z",
+   "checkedAt": "2026-12-30T17:26:50.991Z",
    "lastSuccessAt": "2026-12-13T23:34:49.423Z",
+   "outcome": "network",
+   "status": null,
+   "items": 0
+  },
+  "english-tzgg": {
+   "name": "语言文化学院·通知公告",
+   "checkedAt": "2026-12-30T17:26:49.823Z",
+   "lastSuccessAt": "2026-12-30T17:26:49.823Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 15
+  },
+  "pharm-tzgg": {
+   "name": "药学院·通知公告",
+   "checkedAt": "2026-12-30T17:26:49.823Z",
+   "lastSuccessAt": "2026-12-30T17:26:49.823Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 15
+  },
+  "hgy-tzgg": {
+   "name": "化工学院·通知公告",
+   "checkedAt": "2026-12-30T17:26:49.823Z",
+   "lastSuccessAt": "2026-12-30T17:26:49.823Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 33
+  },
+  "2011college-tzgg": {
+   "name": "2011学院·通知公告",
+   "checkedAt": "2026-12-30T17:26:49.823Z",
+   "lastSuccessAt": "2026-12-30T17:26:49.823Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 47
+  },
+  "fzxy-tzgg": {
+   "name": "法政学院·通知公告",
+   "checkedAt": "2026-12-30T17:26:49.823Z",
+   "lastSuccessAt": "2026-12-30T17:26:49.823Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 10
+  },
+  "tyxy-tzgg": {
+   "name": "体育学院·通知公告",
+   "checkedAt": "2026-12-30T17:26:49.823Z",
+   "lastSuccessAt": null,
    "outcome": "network",
    "status": null,
    "items": 0
   }
  },
  "items": [
+  {
+   "id": "8e9c6e3a88847b4c",
+   "sourceId": "pharm-tzgg",
+   "sourceName": "药学院·通知公告",
+   "school": "njtech",
+   "title": "2026-2027学年第1学期学院自排考试安排-3",
+   "url": "https://pharm.njtech.edu.cn/info/1035/3313.htm",
+   "date": "2026-12-25",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T17:26:49.873Z",
+   "unit": "药学院"
+  },
+  {
+   "id": "6e07a49ec6b19ff1",
+   "sourceId": "pharm-tzgg",
+   "sourceName": "药学院·通知公告",
+   "school": "njtech",
+   "title": "2026-2027学年第1学期学院自排考试安排-2",
+   "url": "https://pharm.njtech.edu.cn/info/1035/3312.htm",
+   "date": "2026-12-23",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T17:26:49.873Z",
+   "unit": "药学院"
+  },
+  {
+   "id": "d6d421f6e57ec411",
+   "sourceId": "english-tzgg",
+   "sourceName": "语言文化学院·通知公告",
+   "school": "njtech",
+   "title": "2026-2027学年第1学期学院自排考试信息汇总表",
+   "url": "https://english.njtech.edu.cn/info/1074/3284.htm",
+   "date": "2026-12-22",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "attachments": [
+    {
+     "name": "挂网-语言文化学院-2026-2027学年1学期学院自排考试信息汇总表(2).xlsx",
+     "url": "https://english.njtech.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=2073369011&wbfileid=18221626"
+    }
+   ],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T17:26:49.873Z",
+   "unit": "语言文化学院"
+  },
+  {
+   "id": "f1d4cfc3188ce26c",
+   "sourceId": "pharm-tzgg",
+   "sourceName": "药学院·通知公告",
+   "school": "njtech",
+   "title": "2026-2027学年第1学期学院自排考试安排-1",
+   "url": "https://pharm.njtech.edu.cn/info/1035/3311.htm",
+   "date": "2026-12-22",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T17:26:49.873Z",
+   "unit": "药学院"
+  },
+  {
+   "id": "d431b7fe4970dadb",
+   "sourceId": "2011college-tzgg",
+   "sourceName": "2011学院·通知公告",
+   "school": "njtech",
+   "title": "2011学院（创新创业学院）赴江苏省高校毕业生就业研究中心调研",
+   "url": "https://2011college.njtech.edu.cn/info/1046/3447.htm",
+   "date": "2026-12-15",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:26:49.873Z",
+   "unit": "2011学院"
+  },
   {
    "id": "b360381708236561",
    "sourceId": "jwc-tzgg",
@@ -153,7 +303,9 @@
    "date": "2026-12-08",
    "tag": null,
    "category": null,
-   "alsoIn": [],
+   "alsoIn": [
+    "语言文化学院·通知公告"
+   ],
    "tier": "urgent",
    "firstSeenAt": "2026-12-13T07:36:52.837Z",
    "unit": "教务处"
@@ -217,6 +369,237 @@
    "tier": "digest",
    "firstSeenAt": "2026-12-13T07:36:52.837Z",
    "unit": "教务处"
+  },
+  {
+   "id": "4d088bd1da248818",
+   "sourceId": "2011college-tzgg",
+   "sourceName": "2011学院·通知公告",
+   "school": "njtech",
+   "title": "2025级培养方案",
+   "url": "https://2011college.njtech.edu.cn/info/1020/3165.htm",
+   "date": "2026-09-05",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:26:49.873Z",
+   "unit": "2011学院"
+  },
+  {
+   "id": "31eb2affbbf5729f",
+   "sourceId": "english-tzgg",
+   "sourceName": "语言文化学院·通知公告",
+   "school": "njtech",
+   "title": "语言文化学院2027年推荐优秀应届本科毕业生免试攻读研究生工作实施细...",
+   "url": "https://english.njtech.edu.cn/article.jsp?urltype=news.NewsContentUrl&wbtreeid=1074&wbnewsid=2667",
+   "date": "2026-09-02",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:26:49.873Z",
+   "unit": "语言文化学院"
+  },
+  {
+   "id": "b3cc4dc5dd070c81",
+   "sourceId": "pharm-tzgg",
+   "sourceName": "药学院·通知公告",
+   "school": "njtech",
+   "title": "药学院2027年推荐优秀应届本科毕业生免试攻读研究生工作实施细则",
+   "url": "https://pharm.njtech.edu.cn/article.jsp?urltype=news.NewsContentUrl&wbtreeid=1035&wbnewsid=3256",
+   "date": "2026-09-02",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:26:49.873Z",
+   "unit": "药学院"
+  },
+  {
+   "id": "812cac7a900f5c93",
+   "sourceId": "2011college-tzgg",
+   "sourceName": "2011学院·通知公告",
+   "school": "njtech",
+   "title": "2026级培养方案",
+   "url": "https://2011college.njtech.edu.cn/info/1020/3355.htm",
+   "date": "2026-08-23",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:26:49.873Z",
+   "unit": "2011学院"
+  },
+  {
+   "id": "fe9832dd0619347c",
+   "sourceId": "english-tzgg",
+   "sourceName": "语言文化学院·通知公告",
+   "school": "njtech",
+   "title": "2025-2026学年第2学期学院自排考试信息汇总表",
+   "url": "https://english.njtech.edu.cn/info/1074/2385.htm",
+   "date": "2026-06-17",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "attachments": [
+    {
+     "name": "2025-2026学年第2学期学院自排考试信息汇总表.xlsx",
+     "url": "https://english.njtech.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=2073369011&wbfileid=18199545"
+    }
+   ],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T17:26:49.873Z",
+   "unit": "语言文化学院"
+  },
+  {
+   "id": "a06fef72531c0e26",
+   "sourceId": "english-tzgg",
+   "sourceName": "语言文化学院·通知公告",
+   "school": "njtech",
+   "title": "关于语言文化学院聘任2026-2027学年第一学期外聘教师的公示",
+   "url": "https://english.njtech.edu.cn/info/1074/2386.htm",
+   "date": "2026-06-15",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:26:49.873Z",
+   "unit": "语言文化学院"
+  },
+  {
+   "id": "583d2bc05a807503",
+   "sourceId": "english-tzgg",
+   "sourceName": "语言文化学院·通知公告",
+   "school": "njtech",
+   "title": "关于2026年全国高校英语专业四级考试安排的通知",
+   "url": "https://english.njtech.edu.cn/info/1074/1152.htm",
+   "date": "2026-06-10",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T17:26:49.873Z",
+   "unit": "语言文化学院"
+  },
+  {
+   "id": "976a920dfc2ea2bf",
+   "sourceId": "english-tzgg",
+   "sourceName": "语言文化学院·通知公告",
+   "school": "njtech",
+   "title": "关于2026年全国高校德语专业四级考试安排的通知",
+   "url": "https://english.njtech.edu.cn/info/1074/1153.htm",
+   "date": "2026-06-10",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T17:26:49.873Z",
+   "unit": "语言文化学院"
+  },
+  {
+   "id": "4eb32101e45f5c9a",
+   "sourceId": "english-tzgg",
+   "sourceName": "语言文化学院·通知公告",
+   "school": "njtech",
+   "title": "语言文化学院2026年转专业面试考核成绩公示",
+   "url": "https://english.njtech.edu.cn/info/1074/1154.htm",
+   "date": "2026-06-10",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:26:49.873Z",
+   "unit": "语言文化学院"
+  },
+  {
+   "id": "3251281541c0d634",
+   "sourceId": "pharm-tzgg",
+   "sourceName": "药学院·通知公告",
+   "school": "njtech",
+   "title": "关于做好2026届本科毕业设计（论文）答辩及推优工作的通知",
+   "url": "https://pharm.njtech.edu.cn/info/1035/3219.htm",
+   "date": "2026-05-13",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T17:26:49.873Z",
+   "unit": "药学院"
+  },
+  {
+   "id": "4a329e17134937af",
+   "sourceId": "pharm-tzgg",
+   "sourceName": "药学院·通知公告",
+   "school": "njtech",
+   "title": "药学院2026年转专业面试考核成绩公示",
+   "url": "https://pharm.njtech.edu.cn/info/1035/3216.htm",
+   "date": "2026-05-13",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:26:49.873Z",
+   "unit": "药学院"
+  },
+  {
+   "id": "e959bfd5b81df1c2",
+   "sourceId": "pharm-tzgg",
+   "sourceName": "药学院·通知公告",
+   "school": "njtech",
+   "title": "药学院2026年推荐优秀应届本科毕业生免试攻读硕士研究生工作实施细则",
+   "url": "https://pharm.njtech.edu.cn/info/1035/3113.htm",
+   "date": "2025-09-02",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:26:49.873Z",
+   "unit": "药学院"
+  },
+  {
+   "id": "20ee5fda7a783f6b",
+   "sourceId": "2011college-tzgg",
+   "sourceName": "2011学院·通知公告",
+   "school": "njtech",
+   "title": "2011学院2027年推荐优秀应届本科毕业生免试攻读研究生名...",
+   "url": "https://2011college.njtech.edu.cn/article.jsp?urltype=news.NewsContentUrl&wbtreeid=1047&wbnewsid=3364",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:26:49.873Z",
+   "unit": "2011学院"
+  },
+  {
+   "id": "3af6fd2ddb21d702",
+   "sourceId": "2011college-tzgg",
+   "sourceName": "2011学院·通知公告",
+   "school": "njtech",
+   "title": "2011学院2027年推荐优秀应届本科毕业生免试攻读研究生工...",
+   "url": "https://2011college.njtech.edu.cn/article.jsp?urltype=news.NewsContentUrl&wbtreeid=1047&wbnewsid=3361",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:26:49.873Z",
+   "unit": "2011学院"
+  },
+  {
+   "id": "8d06b3d2d2785cfb",
+   "sourceId": "2011college-tzgg",
+   "sourceName": "2011学院·通知公告",
+   "school": "njtech",
+   "title": "2011学院2026年春季学期退役大学生士兵转专业面试考核成...",
+   "url": "https://2011college.njtech.edu.cn/info/1047/3339.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:26:49.873Z",
+   "unit": "2011学院"
   }
  ]
 }

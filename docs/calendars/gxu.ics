@@ -1,0 +1,35 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//notice-radar//Campus DDL Calendar//ZH
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:广西大学 · DDL 日历
+X-WR-CALDESC:广西大学公开通知截止日期订阅日历（RFC 5545）
+X-WR-TIMEZONE:Asia/Shanghai
+BEGIN:VEVENT
+UID:gxu0456a600fb16da46@notice-radar
+DTSTART;VALUE=DATE:20260922
+DTEND;VALUE=DATE:20260923
+SUMMARY:【截止】关于2026年下半年全国大学英语四、六级考试报名工作的通知
+DESCRIPTION:来源：教务处·通知公告\n原文：https://jwc.gxu.edu.cn/info/1221/3912.htm
+URL:https://jwc.gxu.edu.cn/info/1221/3912.htm
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:明天截止：关于2026年下半年全国大学英语四、六级考试报名工作的通知
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:b5c3241dd301e641@notice-radar
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
+SUMMARY:【截止】关于报名参加2026～2027学年第二学期合作培养交流生的通知
+DESCRIPTION:来源：教务处·通知公告\n原文：https://jwc.gxu.edu.cn/info/1221/3963.htm
+URL:https://jwc.gxu.edu.cn/info/1221/3963.htm
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:明天截止：关于报名参加2026～2027学年第二学期合作培养交流生的通知
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-30T09:25:14.031Z",
+ "generatedAt": "2026-12-30T17:27:28.644Z",
  "source": "教育部《全国高等学校名单》（config/schools/directory.tsv，见 config/schools/README.md）",
  "note": "status=active 表示已有抓取配置（归档条目可能暂时为 0）；pending 只是目录条目，选中会提示尚未接入。接入方法见 docs/add-your-school.md",
  "counts": {
@@ -13,6 +13,1070 @@
   "adult": 248
  },
  "schools": [
+  {
+   "id": "nuaa",
+   "name": "南京航空航天大学",
+   "province": "江苏省",
+   "city": "南京市",
+   "level": "本科",
+   "code": "4132010287",
+   "pinyin": "nanjinghangkonghangtiandaxue",
+   "abbr": "njhkhkhtdx",
+   "featured": true,
+   "tags": [
+    "双一流"
+   ],
+   "status": "active",
+   "file": "nuaa.json",
+   "units": [
+    {
+     "id": "教务处",
+     "name": "教务处",
+     "count": 19
+    },
+    {
+     "id": "自动化学院",
+     "name": "自动化学院",
+     "count": 13
+    },
+    {
+     "id": "电子信息工程学院",
+     "name": "电子信息工程学院",
+     "count": 12
+    },
+    {
+     "id": "航天学院",
+     "name": "航天学院",
+     "count": 11
+    },
+    {
+     "id": "经济与管理学院",
+     "name": "经济与管理学院",
+     "count": 11
+    },
+    {
+     "id": "通用航空与飞行学院",
+     "name": "通用航空与飞行学院",
+     "count": 11
+    },
+    {
+     "id": "材料科学与技术学院",
+     "name": "材料科学与技术学院",
+     "count": 9
+    }
+   ],
+   "total": 86
+  },
+  {
+   "id": "nju",
+   "name": "南京大学",
+   "province": "江苏省",
+   "city": "南京市",
+   "level": "本科",
+   "code": "4132010284",
+   "pinyin": "nanjingdaxue",
+   "abbr": "njdx",
+   "featured": true,
+   "tags": [
+    "双一流",
+    "教育部直属"
+   ],
+   "status": "active",
+   "file": "nju.json",
+   "units": [
+    {
+     "id": "本科生院",
+     "name": "本科生院",
+     "count": 27
+    },
+    {
+     "id": "医学院",
+     "name": "医学院",
+     "count": 8
+    },
+    {
+     "id": "计算机学院",
+     "name": "计算机学院",
+     "count": 5
+    },
+    {
+     "id": "商学院",
+     "name": "商学院",
+     "count": 4
+    },
+    {
+     "id": "法学院",
+     "name": "法学院",
+     "count": 2
+    },
+    {
+     "id": "新闻传播学院",
+     "name": "新闻传播学院",
+     "count": 2
+    },
+    {
+     "id": "电子科学与工程学院",
+     "name": "电子科学与工程学院",
+     "count": 0
+    }
+   ],
+   "total": 48
+  },
+  {
+   "id": "neaucc",
+   "name": "东北师范大学",
+   "province": "吉林省",
+   "city": "长春市",
+   "level": "本科",
+   "code": "4122010200",
+   "pinyin": "dongbeishifandaxue",
+   "abbr": "dbsfdx",
+   "featured": true,
+   "tags": [
+    "双一流",
+    "教育部直属"
+   ],
+   "status": "active",
+   "file": "neaucc.json",
+   "units": [
+    {
+     "id": "文学院",
+     "name": "文学院",
+     "count": 20
+    },
+    {
+     "id": "化学学院",
+     "name": "化学学院",
+     "count": 15
+    },
+    {
+     "id": "经济与管理学院",
+     "name": "经济与管理学院",
+     "count": 11
+    },
+    {
+     "id": "数学与统计学院",
+     "name": "数学与统计学院",
+     "count": 10
+    },
+    {
+     "id": "政法学院",
+     "name": "政法学院",
+     "count": 9
+    },
+    {
+     "id": "教务处",
+     "name": "教务处",
+     "count": 8
+    },
+    {
+     "id": "地理科学学院",
+     "name": "地理科学学院",
+     "count": 6
+    }
+   ],
+   "total": 79
+  },
+  {
+   "id": "lntu",
+   "name": "辽宁工程技术大学",
+   "province": "辽宁省",
+   "city": "阜新市",
+   "level": "本科",
+   "code": "4121010147",
+   "pinyin": "liaoninggongchengjishudaxue",
+   "abbr": "lngcjsdx",
+   "featured": true,
+   "status": "active",
+   "file": "lntu.json",
+   "units": [
+    {
+     "id": "教务",
+     "name": "教务",
+     "count": 17
+    },
+    {
+     "id": "材料科学与工程学院",
+     "name": "材料科学与工程学院",
+     "count": 9
+    },
+    {
+     "id": "电子与信息工程学院",
+     "name": "电子与信息工程学院",
+     "count": 4
+    },
+    {
+     "id": "公共管理与法学院",
+     "name": "公共管理与法学院",
+     "count": 0
+    },
+    {
+     "id": "环境科学与工程学院",
+     "name": "环境科学与工程学院",
+     "count": 0
+    }
+   ],
+   "total": 30
+  },
+  {
+   "id": "jlu",
+   "name": "吉林大学",
+   "province": "吉林省",
+   "city": "长春市",
+   "level": "本科",
+   "code": "4122010183",
+   "pinyin": "jilindaxue",
+   "abbr": "jldx",
+   "featured": true,
+   "tags": [
+    "双一流",
+    "教育部直属"
+   ],
+   "status": "active",
+   "file": "jlu.json",
+   "units": [
+    {
+     "id": "化学学院",
+     "name": "化学学院",
+     "count": 26
+    },
+    {
+     "id": "数学学院",
+     "name": "数学学院",
+     "count": 24
+    },
+    {
+     "id": "生命科学学院",
+     "name": "生命科学学院",
+     "count": 20
+    },
+    {
+     "id": "法学院",
+     "name": "法学院",
+     "count": 15
+    },
+    {
+     "id": "汽车工程学院",
+     "name": "汽车工程学院",
+     "count": 13
+    },
+    {
+     "id": "物理学院",
+     "name": "物理学院",
+     "count": 6
+    },
+    {
+     "id": "教务处",
+     "name": "教务处",
+     "count": 3
+    }
+   ],
+   "total": 107
+  },
+  {
+   "id": "hunnu",
+   "name": "湖南师范大学",
+   "province": "湖南省",
+   "city": "长沙市",
+   "level": "本科",
+   "code": "4143010542",
+   "pinyin": "hunanshifandaxue",
+   "abbr": "hnsfdx",
+   "featured": true,
+   "tags": [
+    "双一流"
+   ],
+   "status": "active",
+   "file": "hunnu.json",
+   "units": [
+    {
+     "id": "文学院",
+     "name": "文学院",
+     "count": 14
+    },
+    {
+     "id": "教务处",
+     "name": "教务处",
+     "count": 12
+    },
+    {
+     "id": "外国语学院",
+     "name": "外国语学院",
+     "count": 10
+    },
+    {
+     "id": "法学院",
+     "name": "法学院",
+     "count": 7
+    },
+    {
+     "id": "医学部",
+     "name": "医学部",
+     "count": 3
+    },
+    {
+     "id": "美术学院",
+     "name": "美术学院",
+     "count": 2
+    },
+    {
+     "id": "旅游学院",
+     "name": "旅游学院",
+     "count": 0
+    }
+   ],
+   "total": 48
+  },
+  {
+   "id": "hrbeu2",
+   "name": "东北林业大学",
+   "province": "黑龙江省",
+   "city": "哈尔滨市",
+   "level": "本科",
+   "code": "4123010225",
+   "pinyin": "dongbeilinyedaxue",
+   "abbr": "dblydx",
+   "featured": true,
+   "tags": [
+    "双一流",
+    "教育部直属"
+   ],
+   "status": "active",
+   "file": "hrbeu2.json",
+   "units": [
+    {
+     "id": "本科生院",
+     "name": "本科生院",
+     "count": 13
+    },
+    {
+     "id": "文法学院",
+     "name": "文法学院",
+     "count": 7
+    },
+    {
+     "id": "马克思主义学院",
+     "name": "马克思主义学院",
+     "count": 5
+    },
+    {
+     "id": "化学化工与资源利用学院",
+     "name": "化学化工与资源利用学院",
+     "count": 3
+    },
+    {
+     "id": "经济管理学院",
+     "name": "经济管理学院",
+     "count": 2
+    },
+    {
+     "id": "林学院",
+     "name": "林学院",
+     "count": 2
+    },
+    {
+     "id": "土木与交通学院",
+     "name": "土木与交通学院",
+     "count": 0
+    }
+   ],
+   "total": 32
+  },
+  {
+   "id": "hpu",
+   "name": "河南理工大学",
+   "province": "河南省",
+   "city": "焦作市",
+   "level": "本科",
+   "code": "4141010460",
+   "pinyin": "henanligongdaxue",
+   "abbr": "hnlgdx",
+   "featured": true,
+   "status": "active",
+   "file": "hpu.json",
+   "units": [
+    {
+     "id": "数学与信息科学学院",
+     "name": "数学与信息科学学院",
+     "count": 25
+    },
+    {
+     "id": "国家安全与应急管理学院",
+     "name": "国家安全与应急管理学院",
+     "count": 20
+    },
+    {
+     "id": "工商管理学院",
+     "name": "工商管理学院",
+     "count": 15
+    },
+    {
+     "id": "教务处",
+     "name": "教务处",
+     "count": 14
+    },
+    {
+     "id": "电气工程与自动化学院",
+     "name": "电气工程与自动化学院",
+     "count": 12
+    },
+    {
+     "id": "计算机科学与技术学院",
+     "name": "计算机科学与技术学院",
+     "count": 0
+    },
+    {
+     "id": "文法学院",
+     "name": "文法学院",
+     "count": 0
+    }
+   ],
+   "total": 86
+  },
+  {
+   "id": "hnu2",
+   "name": "海南大学",
+   "province": "海南省",
+   "city": "海口市",
+   "level": "本科",
+   "code": "4146010589",
+   "pinyin": "hainandaxue",
+   "abbr": "hndx",
+   "featured": true,
+   "tags": [
+    "双一流"
+   ],
+   "status": "active",
+   "file": "hnu2.json",
+   "units": [
+    {
+     "id": "法学院",
+     "name": "法学院",
+     "count": 28
+    },
+    {
+     "id": "材料科学与工程学院",
+     "name": "材料科学与工程学院",
+     "count": 16
+    },
+    {
+     "id": "数学与统计学院",
+     "name": "数学与统计学院",
+     "count": 13
+    },
+    {
+     "id": "国际商学院",
+     "name": "国际商学院",
+     "count": 9
+    },
+    {
+     "id": "计算机科学与技术学院",
+     "name": "计算机科学与技术学院",
+     "count": 7
+    },
+    {
+     "id": "教务",
+     "name": "教务",
+     "count": 7
+    },
+    {
+     "id": "本科生院",
+     "name": "本科生院",
+     "count": 6
+    },
+    {
+     "id": "生命健康学院",
+     "name": "生命健康学院",
+     "count": 0
+    }
+   ],
+   "total": 86
+  },
+  {
+   "id": "hit",
+   "name": "哈尔滨工业大学",
+   "province": "黑龙江省",
+   "city": "哈尔滨市",
+   "level": "本科",
+   "code": "4123010213",
+   "pinyin": "haerbingongyedaxue",
+   "abbr": "hebgydx",
+   "featured": true,
+   "tags": [
+    "双一流"
+   ],
+   "status": "active",
+   "file": "hit.json",
+   "units": [
+    {
+     "id": "数学学院",
+     "name": "数学学院",
+     "count": 17
+    },
+    {
+     "id": "电子与信息工程学院",
+     "name": "电子与信息工程学院",
+     "count": 15
+    },
+    {
+     "id": "机电工程学院",
+     "name": "机电工程学院",
+     "count": 15
+    },
+    {
+     "id": "教务处",
+     "name": "教务处",
+     "count": 12
+    },
+    {
+     "id": "计算学部",
+     "name": "计算学部",
+     "count": 11
+    },
+    {
+     "id": "物理学院",
+     "name": "物理学院",
+     "count": 11
+    },
+    {
+     "id": "化工与化学学院",
+     "name": "化工与化学学院",
+     "count": 5
+    }
+   ],
+   "total": 86
+  },
+  {
+   "id": "hfut",
+   "name": "合肥工业大学",
+   "province": "安徽省",
+   "city": "合肥市",
+   "level": "本科",
+   "code": "4134010359",
+   "pinyin": "hefeigongyedaxue",
+   "abbr": "hfgydx",
+   "featured": true,
+   "tags": [
+    "双一流",
+    "教育部直属"
+   ],
+   "status": "active",
+   "file": "hfut.json",
+   "units": [
+    {
+     "id": "教务处",
+     "name": "教务处",
+     "count": 23
+    },
+    {
+     "id": "资源与环境工程学院",
+     "name": "资源与环境工程学院",
+     "count": 11
+    },
+    {
+     "id": "机械工程学院",
+     "name": "机械工程学院",
+     "count": 9
+    },
+    {
+     "id": "物理学院",
+     "name": "物理学院",
+     "count": 9
+    },
+    {
+     "id": "材料科学与工程学院",
+     "name": "材料科学与工程学院",
+     "count": 8
+    },
+    {
+     "id": "数学学院",
+     "name": "数学学院",
+     "count": 8
+    },
+    {
+     "id": "微电子学院",
+     "name": "微电子学院",
+     "count": 4
+    }
+   ],
+   "total": 72
+  },
+  {
+   "id": "hdu",
+   "name": "杭州电子科技大学",
+   "province": "浙江省",
+   "city": "杭州市",
+   "level": "本科",
+   "code": "4133010336",
+   "pinyin": "hangzhoudianzikejidaxue",
+   "abbr": "hzdzkjdx",
+   "featured": true,
+   "status": "active",
+   "file": "hdu.json",
+   "units": [
+    {
+     "id": "教务处",
+     "name": "教务处",
+     "count": 14
+    },
+    {
+     "id": "管理学院",
+     "name": "管理学院",
+     "count": 10
+    },
+    {
+     "id": "机械工程学院",
+     "name": "机械工程学院",
+     "count": 10
+    },
+    {
+     "id": "会计学院",
+     "name": "会计学院",
+     "count": 8
+    },
+    {
+     "id": "卓越学院",
+     "name": "卓越学院",
+     "count": 8
+    },
+    {
+     "id": "外国语学院",
+     "name": "外国语学院",
+     "count": 7
+    },
+    {
+     "id": "经济学院",
+     "name": "经济学院",
+     "count": 1
+    }
+   ],
+   "total": 58
+  },
+  {
+   "id": "gdut",
+   "name": "广东工业大学",
+   "province": "广东省",
+   "city": "广州市",
+   "level": "本科",
+   "code": "4144011845",
+   "pinyin": "guangdonggongyedaxue",
+   "abbr": "gdgydx",
+   "featured": true,
+   "status": "active",
+   "file": "gdut.json",
+   "units": [
+    {
+     "id": "外国语学院",
+     "name": "外国语学院",
+     "count": 17
+    },
+    {
+     "id": "自动化学院",
+     "name": "自动化学院",
+     "count": 15
+    },
+    {
+     "id": "信息工程学院",
+     "name": "信息工程学院",
+     "count": 12
+    },
+    {
+     "id": "教务处",
+     "name": "教务处",
+     "count": 8
+    },
+    {
+     "id": "管理学院",
+     "name": "管理学院",
+     "count": 1
+    },
+    {
+     "id": "法学院",
+     "name": "法学院",
+     "count": 0
+    },
+    {
+     "id": "集成电路学院",
+     "name": "集成电路学院",
+     "count": 0
+    }
+   ],
+   "total": 53
+  },
+  {
+   "id": "fudan",
+   "name": "复旦大学",
+   "province": "上海市",
+   "level": "本科",
+   "code": "4131010246",
+   "pinyin": "fudandaxue",
+   "abbr": "fddx",
+   "featured": true,
+   "tags": [
+    "双一流",
+    "教育部直属"
+   ],
+   "status": "active",
+   "file": "fudan.json",
+   "units": [
+    {
+     "id": "化学系",
+     "name": "化学系",
+     "count": 5
+    },
+    {
+     "id": "计算与智能创新学院",
+     "name": "计算与智能创新学院",
+     "count": 5
+    },
+    {
+     "id": "生命科学学院",
+     "name": "生命科学学院",
+     "count": 5
+    },
+    {
+     "id": "教务",
+     "name": "教务",
+     "count": 4
+    },
+    {
+     "id": "数学科学学院",
+     "name": "数学科学学院",
+     "count": 3
+    },
+    {
+     "id": "大数据学院",
+     "name": "大数据学院",
+     "count": 1
+    },
+    {
+     "id": "法学院",
+     "name": "法学院",
+     "count": 1
+    }
+   ],
+   "total": 24
+  },
+  {
+   "id": "dlut",
+   "name": "大连理工大学",
+   "province": "辽宁省",
+   "city": "大连市",
+   "level": "本科",
+   "code": "4121010141",
+   "pinyin": "dalianligongdaxue",
+   "abbr": "dllgdx",
+   "featured": true,
+   "tags": [
+    "双一流",
+    "教育部直属"
+   ],
+   "status": "active",
+   "file": "dlut.json",
+   "units": [
+    {
+     "id": "物理学院",
+     "name": "物理学院",
+     "count": 24
+    },
+    {
+     "id": "化学学院",
+     "name": "化学学院",
+     "count": 19
+    },
+    {
+     "id": "经济管理学院",
+     "name": "经济管理学院",
+     "count": 19
+    },
+    {
+     "id": "计算机科学与技术学院",
+     "name": "计算机科学与技术学院",
+     "count": 11
+    },
+    {
+     "id": "机械工程学院",
+     "name": "机械工程学院",
+     "count": 9
+    },
+    {
+     "id": "教务",
+     "name": "教务",
+     "count": 6
+    },
+    {
+     "id": "电气工程学院",
+     "name": "电气工程学院",
+     "count": 4
+    }
+   ],
+   "total": 92
+  },
+  {
+   "id": "dhu",
+   "name": "东华大学",
+   "province": "上海市",
+   "level": "本科",
+   "code": "4131010255",
+   "pinyin": "donghuadaxue",
+   "abbr": "dhdx",
+   "featured": true,
+   "tags": [
+    "双一流",
+    "教育部直属"
+   ],
+   "status": "active",
+   "file": "dhu.json",
+   "units": [
+    {
+     "id": "教务处",
+     "name": "教务处",
+     "count": 12
+    },
+    {
+     "id": "纺织学院",
+     "name": "纺织学院",
+     "count": 10
+    },
+    {
+     "id": "数学与统计学院",
+     "name": "数学与统计学院",
+     "count": 4
+    },
+    {
+     "id": "马克思主义学院",
+     "name": "马克思主义学院",
+     "count": 3
+    },
+    {
+     "id": "材料科学与工程学院",
+     "name": "材料科学与工程学院",
+     "count": 2
+    },
+    {
+     "id": "外语学院",
+     "name": "外语学院",
+     "count": 0
+    },
+    {
+     "id": "物理学院",
+     "name": "物理学院",
+     "count": 0
+    }
+   ],
+   "total": 31
+  },
+  {
+   "id": "cug",
+   "name": "中国地质大学（武汉）",
+   "province": "湖北省",
+   "city": "武汉市",
+   "level": "本科",
+   "code": "4142010491",
+   "pinyin": "zhongguodizhidaxue",
+   "abbr": "zgdzdx",
+   "featured": true,
+   "tags": [
+    "双一流",
+    "教育部直属"
+   ],
+   "status": "active",
+   "file": "cug.json",
+   "units": [
+    {
+     "id": "计算机与智能学院",
+     "name": "计算机与智能学院",
+     "count": 12
+    },
+    {
+     "id": "教务处",
+     "name": "教务处",
+     "count": 10
+    },
+    {
+     "id": "经济管理学院",
+     "name": "经济管理学院",
+     "count": 7
+    },
+    {
+     "id": "机械与电子信息学院",
+     "name": "机械与电子信息学院",
+     "count": 6
+    },
+    {
+     "id": "数学与物理学院",
+     "name": "数学与物理学院",
+     "count": 5
+    },
+    {
+     "id": "材料与化学学院",
+     "name": "材料与化学学院",
+     "count": 2
+    }
+   ],
+   "total": 42
+  },
+  {
+   "id": "csuft",
+   "name": "中南林业科技大学",
+   "province": "湖南省",
+   "city": "长沙市",
+   "level": "本科",
+   "code": "4143010538",
+   "pinyin": "zhongnanlinyekejidaxue",
+   "abbr": "znlykjdx",
+   "featured": true,
+   "status": "active",
+   "file": "csuft.json",
+   "units": [
+    {
+     "id": "本科生院",
+     "name": "本科生院",
+     "count": 22
+    },
+    {
+     "id": "机械与智能制造学院",
+     "name": "机械与智能制造学院",
+     "count": 20
+    },
+    {
+     "id": "经济管理学院",
+     "name": "经济管理学院",
+     "count": 19
+    },
+    {
+     "id": "生命科学与技术学院",
+     "name": "生命科学与技术学院",
+     "count": 19
+    },
+    {
+     "id": "法学院",
+     "name": "法学院",
+     "count": 16
+    },
+    {
+     "id": "电子信息工程学院",
+     "name": "电子信息工程学院",
+     "count": 14
+    },
+    {
+     "id": "低空经济学院",
+     "name": "低空经济学院",
+     "count": 12
+    }
+   ],
+   "total": 122
+  },
+  {
+   "id": "cpu",
+   "name": "中国药科大学",
+   "province": "江苏省",
+   "city": "南京市",
+   "level": "本科",
+   "code": "4132010316",
+   "pinyin": "zhongguoyaokedaxue",
+   "abbr": "zgykdx",
+   "featured": true,
+   "tags": [
+    "双一流",
+    "教育部直属"
+   ],
+   "status": "active",
+   "file": "cpu.json",
+   "units": [
+    {
+     "id": "理学院",
+     "name": "理学院",
+     "count": 12
+    },
+    {
+     "id": "孟目的学院",
+     "name": "孟目的学院",
+     "count": 10
+    },
+    {
+     "id": "生物药物学院",
+     "name": "生物药物学院",
+     "count": 7
+    },
+    {
+     "id": "外国语学院",
+     "name": "外国语学院",
+     "count": 7
+    },
+    {
+     "id": "工学院",
+     "name": "工学院",
+     "count": 5
+    },
+    {
+     "id": "中药学院",
+     "name": "中药学院",
+     "count": 3
+    },
+    {
+     "id": "教务处",
+     "name": "教务处",
+     "count": 0
+    }
+   ],
+   "total": 44
+  },
+  {
+   "id": "bjfu",
+   "name": "北京林业大学",
+   "province": "北京市",
+   "level": "本科",
+   "code": "4111010022",
+   "pinyin": "beijinglinyedaxue",
+   "abbr": "bjlydx",
+   "featured": true,
+   "tags": [
+    "双一流",
+    "教育部直属"
+   ],
+   "status": "active",
+   "file": "bjfu.json",
+   "units": [
+    {
+     "id": "教务处",
+     "name": "教务处",
+     "count": 50
+    },
+    {
+     "id": "北京林业大学环境科学与工程学院",
+     "name": "北京林业大学环境科学与工程学院",
+     "count": 9
+    },
+    {
+     "id": "生物科学与技术学院",
+     "name": "生物科学与技术学院",
+     "count": 8
+    },
+    {
+     "id": "材料科学与技术学院",
+     "name": "材料科学与技术学院",
+     "count": 4
+    }
+   ],
+   "total": 71
+  },
+  {
+   "id": "4264051383",
+   "name": "宁夏开放大学",
+   "province": "宁夏回族自治区",
+   "level": "成人",
+   "status": "active",
+   "file": "4264051383.json",
+   "units": [
+    {
+     "id": "官网",
+     "name": "官网",
+     "count": 8
+    }
+   ],
+   "total": 8
+  },
   {
    "id": "4142013234",
    "name": "湖北大学知行学院",
@@ -249,6 +1313,496 @@
     }
    ],
    "total": 139
+  },
+  {
+   "id": "nmgdx",
+   "name": "内蒙古大学",
+   "province": "内蒙古自治区",
+   "city": "呼和浩特市",
+   "level": "本科",
+   "code": "4115010126",
+   "pinyin": "neimenggudaxue",
+   "abbr": "nmgdx",
+   "featured": true,
+   "tags": [
+    "双一流"
+   ],
+   "status": "active",
+   "file": "nmgdx.json",
+   "units": [
+    {
+     "id": "教务处",
+     "name": "教务处",
+     "count": 6
+    },
+    {
+     "id": "内蒙古大学法学院",
+     "name": "内蒙古大学法学院",
+     "count": 3
+    },
+    {
+     "id": "生态与环境学院",
+     "name": "生态与环境学院",
+     "count": 3
+    },
+    {
+     "id": "内蒙古大学化学化工学院",
+     "name": "内蒙古大学化学化工学院",
+     "count": 1
+    },
+    {
+     "id": "数学科学学院",
+     "name": "数学科学学院",
+     "count": 1
+    },
+    {
+     "id": "体育学院",
+     "name": "体育学院",
+     "count": 1
+    },
+    {
+     "id": "马克思主义学院",
+     "name": "马克思主义学院",
+     "count": 0
+    }
+   ],
+   "total": 15
+  },
+  {
+   "id": "nankai",
+   "name": "南开大学",
+   "province": "天津市",
+   "level": "本科",
+   "code": "4112010055",
+   "pinyin": "nankaidaxue",
+   "abbr": "nkdx",
+   "featured": true,
+   "tags": [
+    "双一流",
+    "教育部直属"
+   ],
+   "status": "active",
+   "file": "nankai.json",
+   "units": [
+    {
+     "id": "教务处",
+     "name": "教务处",
+     "count": 22
+    },
+    {
+     "id": "法学院",
+     "name": "法学院",
+     "count": 15
+    },
+    {
+     "id": "商学院",
+     "name": "商学院",
+     "count": 10
+    },
+    {
+     "id": "物理学院",
+     "name": "物理学院",
+     "count": 8
+    },
+    {
+     "id": "经济学院",
+     "name": "经济学院",
+     "count": 7
+    },
+    {
+     "id": "数学学院",
+     "name": "数学学院",
+     "count": 7
+    },
+    {
+     "id": "化学学院",
+     "name": "化学学院",
+     "count": 6
+    }
+   ],
+   "total": 75
+  },
+  {
+   "id": "hust",
+   "name": "华中科技大学",
+   "province": "湖北省",
+   "city": "武汉市",
+   "level": "本科",
+   "code": "4142010487",
+   "pinyin": "huazhongkejidaxue",
+   "abbr": "hzkjdx",
+   "featured": true,
+   "tags": [
+    "双一流",
+    "教育部直属"
+   ],
+   "status": "active",
+   "file": "hust.json",
+   "units": [
+    {
+     "id": "本科生院",
+     "name": "本科生院",
+     "count": 31
+    },
+    {
+     "id": "生命科学与技术学院",
+     "name": "生命科学与技术学院",
+     "count": 13
+    },
+    {
+     "id": "电子信息与通信学院",
+     "name": "电子信息与通信学院",
+     "count": 11
+    },
+    {
+     "id": "化学与化工学院",
+     "name": "化学与化工学院",
+     "count": 10
+    },
+    {
+     "id": "数学与统计学院",
+     "name": "数学与统计学院",
+     "count": 10
+    },
+    {
+     "id": "人工智能与自动化学院",
+     "name": "人工智能与自动化学院",
+     "count": 9
+    },
+    {
+     "id": "计算机科学与技术学院",
+     "name": "计算机科学与技术学院",
+     "count": 7
+    }
+   ],
+   "total": 91
+  },
+  {
+   "id": "hnu",
+   "name": "湖南大学",
+   "province": "湖南省",
+   "city": "长沙市",
+   "level": "本科",
+   "code": "4143010532",
+   "pinyin": "hunandaxue",
+   "abbr": "hndx",
+   "featured": true,
+   "tags": [
+    "双一流",
+    "教育部直属"
+   ],
+   "status": "active",
+   "file": "hnu.json",
+   "units": [
+    {
+     "id": "教务处",
+     "name": "教务处",
+     "count": 21
+    },
+    {
+     "id": "材料科学与工程学院",
+     "name": "材料科学与工程学院",
+     "count": 16
+    },
+    {
+     "id": "法学院",
+     "name": "法学院",
+     "count": 12
+    },
+    {
+     "id": "数学学院",
+     "name": "数学学院",
+     "count": 12
+    },
+    {
+     "id": "工商管理学院",
+     "name": "工商管理学院",
+     "count": 4
+    },
+    {
+     "id": "建筑与规划学院",
+     "name": "建筑与规划学院",
+     "count": 4
+    },
+    {
+     "id": "经济与贸易学院",
+     "name": "经济与贸易学院",
+     "count": 2
+    }
+   ],
+   "total": 71
+  },
+  {
+   "id": "hfuu",
+   "name": "合肥大学",
+   "province": "安徽省",
+   "city": "合肥市",
+   "level": "本科",
+   "code": "4134011059",
+   "pinyin": "hefeixueyuan",
+   "abbr": "hfxy",
+   "featured": true,
+   "status": "active",
+   "file": "hfuu.json",
+   "units": [
+    {
+     "id": "教务",
+     "name": "教务",
+     "count": 11
+    },
+    {
+     "id": "管理学院",
+     "name": "管理学院",
+     "count": 6
+    },
+    {
+     "id": "经济学院",
+     "name": "经济学院",
+     "count": 6
+    },
+    {
+     "id": "电子信息与自动化学院",
+     "name": "电子信息与自动化学院",
+     "count": 4
+    }
+   ],
+   "total": 27
+  },
+  {
+   "id": "henu",
+   "name": "河南大学",
+   "province": "河南省",
+   "city": "开封市",
+   "level": "本科",
+   "code": "4141010475",
+   "pinyin": "henandaxue",
+   "abbr": "hndx",
+   "featured": true,
+   "tags": [
+    "双一流"
+   ],
+   "status": "active",
+   "file": "henu.json",
+   "units": [
+    {
+     "id": "教务处",
+     "name": "教务处",
+     "count": 7
+    },
+    {
+     "id": "经济学院",
+     "name": "经济学院",
+     "count": 7
+    },
+    {
+     "id": "物理与电子学院",
+     "name": "物理与电子学院",
+     "count": 7
+    },
+    {
+     "id": "哲学与公共管理学院",
+     "name": "哲学与公共管理学院",
+     "count": 6
+    }
+   ],
+   "total": 27
+  },
+  {
+   "id": "fzu",
+   "name": "福州大学",
+   "province": "福建省",
+   "city": "福州市",
+   "level": "本科",
+   "code": "4135010386",
+   "pinyin": "fuzhoudaxue",
+   "abbr": "fzdx",
+   "featured": true,
+   "tags": [
+    "双一流"
+   ],
+   "status": "active",
+   "file": "fzu.json",
+   "units": [
+    {
+     "id": "教务",
+     "name": "教务",
+     "count": 21
+    },
+    {
+     "id": "经济与管理学院",
+     "name": "经济与管理学院",
+     "count": 19
+    },
+    {
+     "id": "土木工程学院",
+     "name": "土木工程学院",
+     "count": 15
+    },
+    {
+     "id": "医学院",
+     "name": "医学院",
+     "count": 15
+    },
+    {
+     "id": "环境与安全工程学院",
+     "name": "环境与安全工程学院",
+     "count": 10
+    },
+    {
+     "id": "电气工程与自动化学院",
+     "name": "电气工程与自动化学院",
+     "count": 6
+    },
+    {
+     "id": "化学学院",
+     "name": "化学学院",
+     "count": 3
+    }
+   ],
+   "total": 89
+  },
+  {
+   "id": "ecust",
+   "name": "华东理工大学",
+   "province": "上海市",
+   "level": "本科",
+   "code": "4131010251",
+   "pinyin": "huadongligongdaxue",
+   "abbr": "hdlgdx",
+   "featured": true,
+   "tags": [
+    "双一流",
+    "教育部直属"
+   ],
+   "status": "active",
+   "file": "ecust.json",
+   "units": [
+    {
+     "id": "教务处",
+     "name": "教务处",
+     "count": 15
+    },
+    {
+     "id": "材料学院",
+     "name": "材料学院",
+     "count": 10
+    },
+    {
+     "id": "华东化工学院",
+     "name": "华东化工学院",
+     "count": 3
+    },
+    {
+     "id": "化学与分子工程学院",
+     "name": "化学与分子工程学院",
+     "count": 0
+    },
+    {
+     "id": "艺术设计与传媒学院",
+     "name": "艺术设计与传媒学院",
+     "count": 0
+    }
+   ],
+   "total": 28
+  },
+  {
+   "id": "cufe",
+   "name": "中央财经大学",
+   "province": "北京市",
+   "level": "本科",
+   "code": "4111010034",
+   "pinyin": "zhongyangcaijingdaxue",
+   "abbr": "zycjdx",
+   "featured": true,
+   "tags": [
+    "双一流",
+    "教育部直属"
+   ],
+   "status": "active",
+   "file": "cufe.json",
+   "units": [
+    {
+     "id": "金融学院",
+     "name": "金融学院",
+     "count": 15
+    },
+    {
+     "id": "创新发展学院",
+     "name": "创新发展学院",
+     "count": 13
+    },
+    {
+     "id": "教务处",
+     "name": "教务处",
+     "count": 10
+    },
+    {
+     "id": "北京学院",
+     "name": "北京学院",
+     "count": 9
+    },
+    {
+     "id": "政府管理学院",
+     "name": "政府管理学院",
+     "count": 7
+    },
+    {
+     "id": "财政税务学院",
+     "name": "财政税务学院",
+     "count": 4
+    }
+   ],
+   "total": 58
+  },
+  {
+   "id": "ccnu",
+   "name": "华中师范大学",
+   "province": "湖北省",
+   "city": "武汉市",
+   "level": "本科",
+   "code": "4142010511",
+   "pinyin": "huazhongshifandaxue",
+   "abbr": "hzsfdx",
+   "featured": true,
+   "tags": [
+    "双一流",
+    "教育部直属"
+   ],
+   "status": "active",
+   "file": "ccnu.json",
+   "units": [
+    {
+     "id": "物理科学与技术学院",
+     "name": "物理科学与技术学院",
+     "count": 18
+    },
+    {
+     "id": "法学院",
+     "name": "法学院",
+     "count": 12
+    },
+    {
+     "id": "教务处",
+     "name": "教务处",
+     "count": 8
+    },
+    {
+     "id": "化学学院",
+     "name": "化学学院",
+     "count": 6
+    },
+    {
+     "id": "计算机学院",
+     "name": "计算机学院",
+     "count": 4
+    },
+    {
+     "id": "数学与统计学学院",
+     "name": "数学与统计学学院",
+     "count": 2
+    }
+   ],
+   "total": 50
   },
   {
    "id": "4142010525",
@@ -942,6 +2496,333 @@
    "total": 8
   },
   {
+   "id": "neau",
+   "name": "东北农业大学",
+   "province": "黑龙江省",
+   "city": "哈尔滨市",
+   "level": "本科",
+   "code": "4123010224",
+   "pinyin": "dongbeinongyedaxue",
+   "abbr": "dbnydx",
+   "featured": true,
+   "tags": [
+    "双一流"
+   ],
+   "status": "active",
+   "file": "neau.json",
+   "units": [
+    {
+     "id": "教务",
+     "name": "教务",
+     "count": 19
+    }
+   ],
+   "total": 19
+  },
+  {
+   "id": "ncu",
+   "name": "南昌大学",
+   "province": "江西省",
+   "city": "南昌市",
+   "level": "本科",
+   "code": "4136010403",
+   "pinyin": "nanchangdaxue",
+   "abbr": "ncdx",
+   "featured": true,
+   "tags": [
+    "双一流"
+   ],
+   "status": "active",
+   "file": "ncu.json",
+   "units": [
+    {
+     "id": "资源与环境学院",
+     "name": "资源与环境学院",
+     "count": 13
+    },
+    {
+     "id": "数学与计算机学院",
+     "name": "数学与计算机学院",
+     "count": 8
+    },
+    {
+     "id": "法学院",
+     "name": "法学院",
+     "count": 7
+    },
+    {
+     "id": "外国语学院",
+     "name": "外国语学院",
+     "count": 6
+    },
+    {
+     "id": "软件学院",
+     "name": "软件学院",
+     "count": 5
+    },
+    {
+     "id": "信息工程学院",
+     "name": "信息工程学院",
+     "count": 5
+    },
+    {
+     "id": "教务处",
+     "name": "教务处",
+     "count": 3
+    }
+   ],
+   "total": 47
+  },
+  {
+   "id": "hbut",
+   "name": "湖北工业大学",
+   "province": "湖北省",
+   "city": "武汉市",
+   "level": "本科",
+   "code": "4142010500",
+   "pinyin": "hubeigongyedaxue",
+   "abbr": "hbgydx",
+   "featured": true,
+   "status": "active",
+   "file": "hbut.json",
+   "units": [
+    {
+     "id": "电气与电子工程学院",
+     "name": "电气与电子工程学院",
+     "count": 18
+    },
+    {
+     "id": "教务处",
+     "name": "教务处",
+     "count": 13
+    },
+    {
+     "id": "经济与管理学院",
+     "name": "经济与管理学院",
+     "count": 11
+    },
+    {
+     "id": "生命科学与健康工程学院",
+     "name": "生命科学与健康工程学院",
+     "count": 8
+    },
+    {
+     "id": "土木建筑与环境学院",
+     "name": "土木建筑与环境学院",
+     "count": 6
+    },
+    {
+     "id": "艺术设计学院",
+     "name": "艺术设计学院",
+     "count": 5
+    },
+    {
+     "id": "马克思主义学院",
+     "name": "马克思主义学院",
+     "count": 4
+    }
+   ],
+   "total": 65
+  },
+  {
+   "id": "gzu",
+   "name": "贵州大学",
+   "province": "贵州省",
+   "city": "贵阳市",
+   "level": "本科",
+   "code": "4152010657",
+   "pinyin": "guizhoudaxue",
+   "abbr": "gzdx",
+   "featured": true,
+   "tags": [
+    "双一流"
+   ],
+   "status": "active",
+   "file": "gzu.json",
+   "units": [
+    {
+     "id": "教务处",
+     "name": "教务处",
+     "count": 11
+    },
+    {
+     "id": "经济学院",
+     "name": "经济学院",
+     "count": 10
+    },
+    {
+     "id": "生命科学学院",
+     "name": "生命科学学院",
+     "count": 10
+    },
+    {
+     "id": "数学与统计学院",
+     "name": "数学与统计学院",
+     "count": 10
+    },
+    {
+     "id": "法学院",
+     "name": "法学院",
+     "count": 7
+    },
+    {
+     "id": "化学与化工学院",
+     "name": "化学与化工学院",
+     "count": 7
+    },
+    {
+     "id": "公共管理学院",
+     "name": "公共管理学院",
+     "count": 6
+    }
+   ],
+   "total": 61
+  },
+  {
+   "id": "gxu",
+   "name": "广西大学",
+   "province": "广西壮族自治区",
+   "city": "南宁市",
+   "level": "本科",
+   "code": "4145010593",
+   "pinyin": "guangxidaxue",
+   "abbr": "gxdx",
+   "featured": true,
+   "tags": [
+    "双一流"
+   ],
+   "status": "active",
+   "file": "gxu.json",
+   "units": [
+    {
+     "id": "工商管理学院",
+     "name": "工商管理学院",
+     "count": 10
+    },
+    {
+     "id": "教务处",
+     "name": "教务处",
+     "count": 8
+    },
+    {
+     "id": "生命科学与技术学院",
+     "name": "生命科学与技术学院",
+     "count": 8
+    },
+    {
+     "id": "电气工程学院",
+     "name": "电气工程学院",
+     "count": 7
+    },
+    {
+     "id": "数学与信息科学学院",
+     "name": "数学与信息科学学院",
+     "count": 5
+    },
+    {
+     "id": "物理科学与工程技术学院",
+     "name": "物理科学与工程技术学院",
+     "count": 2
+    }
+   ],
+   "total": 40
+  },
+  {
+   "id": "ccut",
+   "name": "长春工业大学",
+   "province": "吉林省",
+   "city": "长春市",
+   "level": "本科",
+   "code": "4122010190",
+   "pinyin": "changchungongyedaxue",
+   "abbr": "ccgydx",
+   "featured": true,
+   "status": "active",
+   "file": "ccut.json",
+   "units": [
+    {
+     "id": "电气与电子工程学院",
+     "name": "电气与电子工程学院",
+     "count": 14
+    },
+    {
+     "id": "外国语学院",
+     "name": "外国语学院",
+     "count": 12
+    },
+    {
+     "id": "化学与生命科学学院",
+     "name": "化学与生命科学学院",
+     "count": 11
+    },
+    {
+     "id": "材料科学与工程学院",
+     "name": "材料科学与工程学院",
+     "count": 10
+    },
+    {
+     "id": "教务处",
+     "name": "教务处",
+     "count": 5
+    }
+   ],
+   "total": 52
+  },
+  {
+   "id": "bnu",
+   "name": "北京师范大学",
+   "province": "北京市",
+   "level": "本科",
+   "code": "4111010027",
+   "pinyin": "beijingshifandaxue",
+   "abbr": "bjsfdx",
+   "featured": true,
+   "tags": [
+    "双一流",
+    "教育部直属"
+   ],
+   "status": "active",
+   "file": "bnu.json",
+   "units": [
+    {
+     "id": "教务部",
+     "name": "教务部",
+     "count": 36
+    },
+    {
+     "id": "哲学院",
+     "name": "哲学院",
+     "count": 14
+    },
+    {
+     "id": "心理学部",
+     "name": "心理学部",
+     "count": 13
+    },
+    {
+     "id": "历史学院",
+     "name": "历史学院",
+     "count": 11
+    },
+    {
+     "id": "文学院",
+     "name": "文学院",
+     "count": 5
+    },
+    {
+     "id": "物理学院",
+     "name": "物理学院",
+     "count": 3
+    },
+    {
+     "id": "环境学院",
+     "name": "环境学院",
+     "count": 0
+    }
+   ],
+   "total": 82
+  },
+  {
    "id": "4142010517",
    "name": "湖北民族大学",
    "province": "湖北省",
@@ -1391,22 +3272,6 @@
     }
    ],
    "total": 19
-  },
-  {
-   "id": "4264051383",
-   "name": "宁夏开放大学",
-   "province": "宁夏回族自治区",
-   "level": "成人",
-   "status": "active",
-   "file": "4264051383.json",
-   "units": [
-    {
-     "id": "官网",
-     "name": "官网",
-     "count": 6
-    }
-   ],
-   "total": 6
   },
   {
    "id": "lzjtu",
@@ -3650,6 +5515,57 @@
    "total": 12
   },
   {
+   "id": "njtech",
+   "name": "南京工业大学",
+   "province": "江苏省",
+   "city": "南京市",
+   "level": "本科",
+   "code": "4132010291",
+   "pinyin": "nanjinggongyedaxue",
+   "abbr": "njgydx",
+   "featured": true,
+   "status": "active",
+   "file": "njtech.json",
+   "units": [
+    {
+     "id": "教务处",
+     "name": "教务处",
+     "count": 7
+    },
+    {
+     "id": "药学院",
+     "name": "药学院",
+     "count": 7
+    },
+    {
+     "id": "语言文化学院",
+     "name": "语言文化学院",
+     "count": 7
+    },
+    {
+     "id": "2011学院",
+     "name": "2011学院",
+     "count": 6
+    },
+    {
+     "id": "法政学院",
+     "name": "法政学院",
+     "count": 0
+    },
+    {
+     "id": "化工学院",
+     "name": "化工学院",
+     "count": 0
+    },
+    {
+     "id": "体育学院",
+     "name": "体育学院",
+     "count": 0
+    }
+   ],
+   "total": 27
+  },
+  {
    "id": "4142010507",
    "name": "湖北中医药大学",
    "province": "湖北省",
@@ -4370,61 +6286,6 @@
     }
    ],
    "total": 68
-  },
-  {
-   "id": "cpu",
-   "name": "中国药科大学",
-   "province": "江苏省",
-   "city": "南京市",
-   "level": "本科",
-   "code": "4132010316",
-   "pinyin": "zhongguoyaokedaxue",
-   "abbr": "zgykdx",
-   "featured": true,
-   "tags": [
-    "双一流",
-    "教育部直属"
-   ],
-   "status": "active",
-   "file": "cpu.json",
-   "units": [
-    {
-     "id": "理学院",
-     "name": "理学院",
-     "count": 12
-    },
-    {
-     "id": "孟目的学院",
-     "name": "孟目的学院",
-     "count": 9
-    },
-    {
-     "id": "生物药物学院",
-     "name": "生物药物学院",
-     "count": 7
-    },
-    {
-     "id": "外国语学院",
-     "name": "外国语学院",
-     "count": 7
-    },
-    {
-     "id": "工学院",
-     "name": "工学院",
-     "count": 5
-    },
-    {
-     "id": "中药学院",
-     "name": "中药学院",
-     "count": 3
-    },
-    {
-     "id": "教务处",
-     "name": "教务处",
-     "count": 0
-    }
-   ],
-   "total": 43
   },
   {
    "id": "4131010276",
@@ -5370,6 +7231,167 @@
     }
    ],
    "total": 11
+  },
+  {
+   "id": "njau",
+   "name": "南京农业大学",
+   "province": "江苏省",
+   "city": "南京市",
+   "level": "本科",
+   "code": "4132010307",
+   "pinyin": "nanjingnongyedaxue",
+   "abbr": "njnydx",
+   "featured": true,
+   "tags": [
+    "双一流",
+    "教育部直属"
+   ],
+   "status": "active",
+   "file": "njau.json",
+   "units": [
+    {
+     "id": "教务处",
+     "name": "教务处",
+     "count": 33
+    },
+    {
+     "id": "资源与环境科学学院",
+     "name": "资源与环境科学学院",
+     "count": 14
+    },
+    {
+     "id": "生命科学学院",
+     "name": "生命科学学院",
+     "count": 11
+    },
+    {
+     "id": "信息管理学院",
+     "name": "信息管理学院",
+     "count": 10
+    },
+    {
+     "id": "马克思主义学院",
+     "name": "马克思主义学院",
+     "count": 8
+    },
+    {
+     "id": "经济管理学院",
+     "name": "经济管理学院",
+     "count": 3
+    },
+    {
+     "id": "公共管理学院",
+     "name": "公共管理学院",
+     "count": 0
+    }
+   ],
+   "total": 79
+  },
+  {
+   "id": "jmu",
+   "name": "集美大学",
+   "province": "福建省",
+   "city": "厦门市",
+   "level": "本科",
+   "code": "4135010390",
+   "pinyin": "jimeidaxue",
+   "abbr": "jmdx",
+   "featured": true,
+   "status": "active",
+   "file": "jmu.json",
+   "units": [
+    {
+     "id": "法学院",
+     "name": "法学院",
+     "count": 12
+    },
+    {
+     "id": "外国语学院",
+     "name": "外国语学院",
+     "count": 12
+    },
+    {
+     "id": "教务处",
+     "name": "教务处",
+     "count": 8
+    },
+    {
+     "id": "计算机工程学院",
+     "name": "计算机工程学院",
+     "count": 7
+    },
+    {
+     "id": "工商管理学院",
+     "name": "工商管理学院",
+     "count": 4
+    },
+    {
+     "id": "海外教育学院",
+     "name": "海外教育学院",
+     "count": 1
+    },
+    {
+     "id": "海洋信息工程学院",
+     "name": "海洋信息工程学院",
+     "count": 1
+    }
+   ],
+   "total": 45
+  },
+  {
+   "id": "jiangnan",
+   "name": "江南大学",
+   "province": "江苏省",
+   "city": "无锡市",
+   "level": "本科",
+   "code": "4132010295",
+   "pinyin": "jiangnandaxue",
+   "abbr": "jndx",
+   "featured": true,
+   "tags": [
+    "双一流",
+    "教育部直属"
+   ],
+   "status": "active",
+   "file": "jiangnan.json",
+   "units": [
+    {
+     "id": "生物工程学院",
+     "name": "生物工程学院",
+     "count": 11
+    },
+    {
+     "id": "教务处",
+     "name": "教务处",
+     "count": 10
+    },
+    {
+     "id": "环境与生态学院",
+     "name": "环境与生态学院",
+     "count": 7
+    },
+    {
+     "id": "人工智能与计算机学院",
+     "name": "人工智能与计算机学院",
+     "count": 4
+    },
+    {
+     "id": "人文学院",
+     "name": "人文学院",
+     "count": 3
+    },
+    {
+     "id": "食品学院",
+     "name": "食品学院",
+     "count": 1
+    },
+    {
+     "id": "商学院",
+     "name": "商学院",
+     "count": 0
+    }
+   ],
+   "total": 36
   },
   {
    "id": "4141010078",
@@ -6594,34 +8616,34 @@
    "file": "hznu.json",
    "units": [
     {
+     "id": "数学学院",
+     "name": "数学学院",
+     "count": 18
+    },
+    {
+     "id": "外国语学院",
+     "name": "外国语学院",
+     "count": 14
+    },
+    {
+     "id": "经济学院",
+     "name": "经济学院",
+     "count": 8
+    },
+    {
      "id": "教务处",
      "name": "教务处",
      "count": 6
     },
     {
-     "id": "经济学院",
-     "name": "经济学院",
-     "count": 0
+     "id": "人文学院",
+     "name": "人文学院",
+     "count": 5
     },
     {
      "id": "美术学院",
      "name": "美术学院",
-     "count": 0
-    },
-    {
-     "id": "人文学院",
-     "name": "人文学院",
-     "count": 0
-    },
-    {
-     "id": "数学学院",
-     "name": "数学学院",
-     "count": 0
-    },
-    {
-     "id": "外国语学院",
-     "name": "外国语学院",
-     "count": 0
+     "count": 3
     },
     {
      "id": "物理学院",
@@ -6629,7 +8651,7 @@
      "count": 0
     }
    ],
-   "total": 6
+   "total": 54
   },
   {
    "id": "4132013990",
@@ -6837,6 +8859,47 @@
     }
    ],
    "total": 6
+  },
+  {
+   "id": "dlnu",
+   "name": "大连民族大学",
+   "province": "辽宁省",
+   "city": "大连市",
+   "level": "本科",
+   "code": "4121012026",
+   "pinyin": "dalianminzudaxue",
+   "abbr": "dlmzdx",
+   "featured": true,
+   "status": "active",
+   "file": "dlnu.json",
+   "units": [
+    {
+     "id": "教务处",
+     "name": "教务处",
+     "count": 13
+    },
+    {
+     "id": "数学科学学院、预科教育学院",
+     "name": "数学科学学院、预科教育学院",
+     "count": 3
+    },
+    {
+     "id": "计算机科学与工程学院",
+     "name": "计算机科学与工程学院",
+     "count": 2
+    },
+    {
+     "id": "物理与材料工程学院",
+     "name": "物理与材料工程学院",
+     "count": 2
+    },
+    {
+     "id": "文法学院",
+     "name": "文法学院",
+     "count": 1
+    }
+   ],
+   "total": 21
   },
   {
    "id": "4111014430",
@@ -7553,37 +9616,37 @@
    "file": "hainanu.json",
    "units": [
     {
+     "id": "法学院",
+     "name": "法学院",
+     "count": 18
+    },
+    {
+     "id": "生命科学学院",
+     "name": "生命科学学院",
+     "count": 11
+    },
+    {
      "id": "教务处",
      "name": "教务处",
      "count": 10
     },
     {
-     "id": "地理与环境科学学院",
-     "name": "地理与环境科学学院",
-     "count": 0
-    },
-    {
-     "id": "法学院",
-     "name": "法学院",
-     "count": 0
-    },
-    {
-     "id": "生命科学学院",
-     "name": "生命科学学院",
-     "count": 0
-    },
-    {
      "id": "外国语学院",
      "name": "外国语学院",
-     "count": 0
+     "count": 10
+    },
+    {
+     "id": "地理与环境科学学院",
+     "name": "地理与环境科学学院",
+     "count": 2
     },
     {
      "id": "物理与电子工程学院",
      "name": "物理与电子工程学院",
-     "count": 0
+     "count": 2
     }
    ],
-   "total": 10
+   "total": 53
   },
   {
    "id": "4145010596",
@@ -8376,27 +10439,27 @@
    "file": "hebut.json",
    "units": [
     {
+     "id": "经济管理学院",
+     "name": "经济管理学院",
+     "count": 17
+    },
+    {
      "id": "教务处",
      "name": "教务处",
      "count": 10
     },
     {
-     "id": "经济管理学院",
-     "name": "经济管理学院",
-     "count": 0
-    },
-    {
      "id": "能源与环境工程学院",
      "name": "能源与环境工程学院",
-     "count": 0
+     "count": 9
     },
     {
      "id": "生命科学与健康工程学院",
      "name": "生命科学与健康工程学院",
-     "count": 0
+     "count": 6
     }
    ],
-   "total": 10
+   "total": 42
   },
   {
    "id": "4113010076",
@@ -8531,6 +10594,152 @@
     }
    ],
    "total": 24
+  },
+  {
+   "id": "njupt",
+   "name": "南京邮电大学",
+   "province": "江苏省",
+   "city": "南京市",
+   "level": "本科",
+   "code": "4132010293",
+   "pinyin": "nanjingyoudiandaxue",
+   "abbr": "njyddx",
+   "featured": true,
+   "tags": [
+    "双一流"
+   ],
+   "status": "active",
+   "file": "njupt.json",
+   "units": [
+    {
+     "id": "教务处",
+     "name": "教务处",
+     "count": 13
+    },
+    {
+     "id": "物联网学院",
+     "name": "物联网学院",
+     "count": 5
+    },
+    {
+     "id": "自动化学院",
+     "name": "自动化学院",
+     "count": 3
+    },
+    {
+     "id": "波特兰学院",
+     "name": "波特兰学院",
+     "count": 2
+    },
+    {
+     "id": "经济学院",
+     "name": "经济学院",
+     "count": 2
+    },
+    {
+     "id": "管理学院",
+     "name": "管理学院",
+     "count": 0
+    }
+   ],
+   "total": 25
+  },
+  {
+   "id": "jlau",
+   "name": "吉林农业大学",
+   "province": "吉林省",
+   "city": "长春市",
+   "level": "本科",
+   "code": "4122010193",
+   "pinyin": "jilinnongyedaxue",
+   "abbr": "jlnydx",
+   "featured": true,
+   "status": "active",
+   "file": "jlau.json",
+   "units": [
+    {
+     "id": "国际教育交流学院",
+     "name": "国际教育交流学院",
+     "count": 10
+    },
+    {
+     "id": "教务处",
+     "name": "教务处",
+     "count": 9
+    },
+    {
+     "id": "马克思主义学院",
+     "name": "马克思主义学院",
+     "count": 7
+    },
+    {
+     "id": "经济管理学院",
+     "name": "经济管理学院",
+     "count": 0
+    },
+    {
+     "id": "外国语学院",
+     "name": "外国语学院",
+     "count": 0
+    },
+    {
+     "id": "资源与环境学院",
+     "name": "资源与环境学院",
+     "count": 0
+    }
+   ],
+   "total": 26
+  },
+  {
+   "id": "gdufs",
+   "name": "广东外语外贸大学",
+   "province": "广东省",
+   "city": "广州市",
+   "level": "本科",
+   "code": "4144011846",
+   "pinyin": "guangdongwaiyuwaimaodaxue",
+   "abbr": "gdwywmdx",
+   "featured": true,
+   "status": "active",
+   "file": "gdufs.json",
+   "units": [
+    {
+     "id": "英语语言文化学院",
+     "name": "英语语言文化学院",
+     "count": 10
+    },
+    {
+     "id": "亚非语言文化学院",
+     "name": "亚非语言文化学院",
+     "count": 9
+    },
+    {
+     "id": "社会与公共管理学院",
+     "name": "社会与公共管理学院",
+     "count": 8
+    },
+    {
+     "id": "英语教育学院",
+     "name": "英语教育学院",
+     "count": 5
+    },
+    {
+     "id": "教务",
+     "name": "教务",
+     "count": 4
+    },
+    {
+     "id": "中国语言文化学院",
+     "name": "中国语言文化学院",
+     "count": 4
+    },
+    {
+     "id": "经济贸易学院",
+     "name": "经济贸易学院",
+     "count": 2
+    }
+   ],
+   "total": 42
   },
   {
    "id": "4135010385",
@@ -8908,6 +11117,16 @@
      "count": 12
     },
     {
+     "id": "管理与经济学院",
+     "name": "管理与经济学院",
+     "count": 11
+    },
+    {
+     "id": "马克思主义学院",
+     "name": "马克思主义学院",
+     "count": 2
+    },
+    {
      "id": "电力工程学院",
      "name": "电力工程学院",
      "count": 0
@@ -8918,18 +11137,8 @@
      "count": 0
     },
     {
-     "id": "管理与经济学院",
-     "name": "管理与经济学院",
-     "count": 0
-    },
-    {
      "id": "理学院",
      "name": "理学院",
-     "count": 0
-    },
-    {
-     "id": "马克思主义学院",
-     "name": "马克思主义学院",
      "count": 0
     },
     {
@@ -8938,7 +11147,7 @@
      "count": 0
     }
    ],
-   "total": 12
+   "total": 25
   },
   {
    "id": "gznc",
@@ -8954,32 +11163,32 @@
    "file": "gznc.json",
    "units": [
     {
+     "id": "大数据与计算机科学学院",
+     "name": "大数据与计算机科学学院",
+     "count": 9
+    },
+    {
+     "id": "化学与材料科学学院",
+     "name": "化学与材料科学学院",
+     "count": 7
+    },
+    {
      "id": "教务处",
      "name": "教务处",
      "count": 7
     },
     {
-     "id": "大数据与计算机科学学院",
-     "name": "大数据与计算机科学学院",
-     "count": 0
+     "id": "生命科学学院",
+     "name": "生命科学学院",
+     "count": 6
     },
     {
      "id": "国际旅游文化学院",
      "name": "国际旅游文化学院",
      "count": 0
-    },
-    {
-     "id": "化学与材料科学学院",
-     "name": "化学与材料科学学院",
-     "count": 0
-    },
-    {
-     "id": "生命科学学院",
-     "name": "生命科学学院",
-     "count": 0
     }
    ],
-   "total": 7
+   "total": 29
   },
   {
    "id": "4151013671",
@@ -9532,6 +11741,114 @@
    "total": 45
   },
   {
+   "id": "csu",
+   "name": "中南大学",
+   "province": "湖南省",
+   "city": "长沙市",
+   "level": "本科",
+   "code": "4143010533",
+   "pinyin": "zhongnandaxue",
+   "abbr": "zndx",
+   "featured": true,
+   "tags": [
+    "双一流",
+    "教育部直属"
+   ],
+   "status": "active",
+   "file": "csu.json",
+   "units": [
+    {
+     "id": "法学院",
+     "name": "法学院",
+     "count": 16
+    },
+    {
+     "id": "数学与统计学院",
+     "name": "数学与统计学院",
+     "count": 11
+    },
+    {
+     "id": "自动化学院",
+     "name": "自动化学院",
+     "count": 10
+    },
+    {
+     "id": "公共管理学院",
+     "name": "公共管理学院",
+     "count": 9
+    },
+    {
+     "id": "生命科学学院",
+     "name": "生命科学学院",
+     "count": 8
+    },
+    {
+     "id": "物理学院",
+     "name": "物理学院",
+     "count": 5
+    },
+    {
+     "id": "教务",
+     "name": "教务",
+     "count": 1
+    }
+   ],
+   "total": 60
+  },
+  {
+   "id": "bjut",
+   "name": "北京工业大学",
+   "province": "北京市",
+   "level": "本科",
+   "code": "4111010005",
+   "pinyin": "beijinggongyedaxue",
+   "abbr": "bjgydx",
+   "featured": true,
+   "tags": [
+    "双一流"
+   ],
+   "status": "active",
+   "file": "bjut.json",
+   "units": [
+    {
+     "id": "创新创业学院",
+     "name": "创新创业学院",
+     "count": 8
+    },
+    {
+     "id": "经济与管理学院",
+     "name": "经济与管理学院",
+     "count": 7
+    },
+    {
+     "id": "机械工程学院",
+     "name": "机械工程学院",
+     "count": 6
+    },
+    {
+     "id": "社会学院",
+     "name": "社会学院",
+     "count": 5
+    },
+    {
+     "id": "教务处",
+     "name": "教务处",
+     "count": 3
+    },
+    {
+     "id": "计算机学院",
+     "name": "计算机学院",
+     "count": 2
+    },
+    {
+     "id": "马克思主义学院",
+     "name": "马克思主义学院",
+     "count": 1
+    }
+   ],
+   "total": 32
+  },
+  {
    "id": "4153014623",
    "name": "滇西应用技术大学",
    "province": "云南省",
@@ -10027,27 +12344,27 @@
    "file": "dgut.json",
    "units": [
     {
-     "id": "教务部",
-     "name": "教务部",
-     "count": 4
-    },
-    {
      "id": "电信工程与智能化学院",
      "name": "电信工程与智能化学院",
-     "count": 0
-    },
-    {
-     "id": "经济与管理学院",
-     "name": "经济与管理学院",
-     "count": 0
+     "count": 17
     },
     {
      "id": "生命健康技术学院",
      "name": "生命健康技术学院",
-     "count": 0
+     "count": 15
+    },
+    {
+     "id": "经济与管理学院",
+     "name": "经济与管理学院",
+     "count": 5
+    },
+    {
+     "id": "教务部",
+     "name": "教务部",
+     "count": 4
     }
    ],
-   "total": 4
+   "total": 41
   },
   {
    "id": "4144011349",
@@ -10588,6 +12905,59 @@
    "total": 5
   },
   {
+   "id": "buaa",
+   "name": "北京航空航天大学",
+   "province": "北京市",
+   "level": "本科",
+   "code": "4111010006",
+   "pinyin": "beijinghangkonghangtiandaxue",
+   "abbr": "bjbhhkhtdx",
+   "featured": true,
+   "tags": [
+    "双一流"
+   ],
+   "status": "active",
+   "file": "buaa.json",
+   "units": [
+    {
+     "id": "教务处",
+     "name": "教务处",
+     "count": 14
+    },
+    {
+     "id": "计算机学院",
+     "name": "计算机学院",
+     "count": 7
+    },
+    {
+     "id": "法学院",
+     "name": "法学院",
+     "count": 5
+    },
+    {
+     "id": "数学科学学院",
+     "name": "数学科学学院",
+     "count": 5
+    },
+    {
+     "id": "经济管理学院",
+     "name": "经济管理学院",
+     "count": 4
+    },
+    {
+     "id": "电子信息工程学院",
+     "name": "电子信息工程学院",
+     "count": 0
+    },
+    {
+     "id": "化学学院",
+     "name": "化学学院",
+     "count": 0
+    }
+   ],
+   "total": 35
+  },
+  {
    "id": "4134010369",
    "name": "安徽中医药大学",
    "province": "安徽省",
@@ -10682,6 +13052,102 @@
     }
    ],
    "total": 16
+  },
+  {
+   "id": "fjtcm",
+   "name": "福建中医药大学",
+   "province": "福建省",
+   "city": "福州市",
+   "level": "本科",
+   "code": "4135010393",
+   "pinyin": "fujianzhongyiyaodaxue",
+   "abbr": "fjzyydx",
+   "featured": true,
+   "status": "active",
+   "file": "fjtcm.json",
+   "units": [
+    {
+     "id": "护理学院",
+     "name": "护理学院",
+     "count": 12
+    },
+    {
+     "id": "人文与管理学院",
+     "name": "人文与管理学院",
+     "count": 12
+    },
+    {
+     "id": "针灸推拿学院",
+     "name": "针灸推拿学院",
+     "count": 11
+    },
+    {
+     "id": "马克思主义学院",
+     "name": "马克思主义学院",
+     "count": 10
+    },
+    {
+     "id": "教务处",
+     "name": "教务处",
+     "count": 9
+    }
+   ],
+   "total": 54
+  },
+  {
+   "id": "chd",
+   "name": "长安大学",
+   "province": "陕西省",
+   "city": "西安市",
+   "level": "本科",
+   "code": "4161010710",
+   "pinyin": "changanndaxue",
+   "abbr": "cadx",
+   "featured": true,
+   "tags": [
+    "双一流",
+    "教育部直属"
+   ],
+   "status": "active",
+   "file": "chd.json",
+   "units": [
+    {
+     "id": "地质工程与测绘学院",
+     "name": "地质工程与测绘学院",
+     "count": 13
+    },
+    {
+     "id": "能源与电气工程学院",
+     "name": "能源与电气工程学院",
+     "count": 10
+    },
+    {
+     "id": "外国语学院",
+     "name": "外国语学院",
+     "count": 6
+    },
+    {
+     "id": "材料科学与工程学院",
+     "name": "材料科学与工程学院",
+     "count": 5
+    },
+    {
+     "id": "信息工程学院",
+     "name": "信息工程学院",
+     "count": 5
+    },
+    {
+     "id": "教务处",
+     "name": "教务处",
+     "count": 1
+    },
+    {
+     "id": "马克思主义学院",
+     "name": "马克思主义学院",
+     "count": 1
+    }
+   ],
+   "total": 41
   },
   {
    "id": "zjut",
@@ -12434,6 +14900,57 @@
    "total": 13
   },
   {
+   "id": "hnust",
+   "name": "湖南科技大学",
+   "province": "湖南省",
+   "city": "湘潭市",
+   "level": "本科",
+   "code": "4143010534",
+   "pinyin": "hunankejidaxue",
+   "abbr": "hnkjdx",
+   "featured": true,
+   "status": "active",
+   "file": "hnust.json",
+   "units": [
+    {
+     "id": "机电工程学院",
+     "name": "机电工程学院",
+     "count": 14
+    },
+    {
+     "id": "商学院",
+     "name": "商学院",
+     "count": 13
+    },
+    {
+     "id": "化学化工学院",
+     "name": "化学化工学院",
+     "count": 12
+    },
+    {
+     "id": "外国语学院",
+     "name": "外国语学院",
+     "count": 12
+    },
+    {
+     "id": "创新创业学院",
+     "name": "创新创业学院",
+     "count": 10
+    },
+    {
+     "id": "教务处",
+     "name": "教务处",
+     "count": 10
+    },
+    {
+     "id": "人文学院",
+     "name": "人文学院",
+     "count": 0
+    }
+   ],
+   "total": 71
+  },
+  {
    "id": "4113010798",
    "name": "河北科技师范学院",
    "province": "河北省",
@@ -13382,120 +15899,6 @@
    "total": 57
   },
   {
-   "id": "nju",
-   "name": "南京大学",
-   "province": "江苏省",
-   "city": "南京市",
-   "level": "本科",
-   "code": "4132010284",
-   "pinyin": "nanjingdaxue",
-   "abbr": "njdx",
-   "featured": true,
-   "tags": [
-    "双一流",
-    "教育部直属"
-   ],
-   "status": "active",
-   "file": "nju.json",
-   "units": [
-    {
-     "id": "本科生院",
-     "name": "本科生院",
-     "count": 23
-    },
-    {
-     "id": "医学院",
-     "name": "医学院",
-     "count": 7
-    },
-    {
-     "id": "计算机学院",
-     "name": "计算机学院",
-     "count": 5
-    },
-    {
-     "id": "商学院",
-     "name": "商学院",
-     "count": 4
-    },
-    {
-     "id": "法学院",
-     "name": "法学院",
-     "count": 2
-    },
-    {
-     "id": "新闻传播学院",
-     "name": "新闻传播学院",
-     "count": 1
-    },
-    {
-     "id": "电子科学与工程学院",
-     "name": "电子科学与工程学院",
-     "count": 0
-    }
-   ],
-   "total": 42
-  },
-  {
-   "id": "hnu2",
-   "name": "海南大学",
-   "province": "海南省",
-   "city": "海口市",
-   "level": "本科",
-   "code": "4146010589",
-   "pinyin": "hainandaxue",
-   "abbr": "hndx",
-   "featured": true,
-   "tags": [
-    "双一流"
-   ],
-   "status": "active",
-   "file": "hnu2.json",
-   "units": [
-    {
-     "id": "法学院",
-     "name": "法学院",
-     "count": 22
-    },
-    {
-     "id": "教务",
-     "name": "教务",
-     "count": 7
-    },
-    {
-     "id": "数学与统计学院",
-     "name": "数学与统计学院",
-     "count": 6
-    },
-    {
-     "id": "国际商学院",
-     "name": "国际商学院",
-     "count": 5
-    },
-    {
-     "id": "计算机科学与技术学院",
-     "name": "计算机科学与技术学院",
-     "count": 5
-    },
-    {
-     "id": "本科生院",
-     "name": "本科生院",
-     "count": 3
-    },
-    {
-     "id": "材料科学与工程学院",
-     "name": "材料科学与工程学院",
-     "count": 3
-    },
-    {
-     "id": "生命健康学院",
-     "name": "生命健康学院",
-     "count": 0
-    }
-   ],
-   "total": 51
-  },
-  {
    "id": "4153010689",
    "name": "云南财经大学",
    "province": "云南省",
@@ -13663,110 +16066,6 @@
    "total": 22
   },
   {
-   "id": "ccnu",
-   "name": "华中师范大学",
-   "province": "湖北省",
-   "city": "武汉市",
-   "level": "本科",
-   "code": "4142010511",
-   "pinyin": "huazhongshifandaxue",
-   "abbr": "hzsfdx",
-   "featured": true,
-   "tags": [
-    "双一流",
-    "教育部直属"
-   ],
-   "status": "active",
-   "file": "ccnu.json",
-   "units": [
-    {
-     "id": "物理科学与技术学院",
-     "name": "物理科学与技术学院",
-     "count": 13
-    },
-    {
-     "id": "教务处",
-     "name": "教务处",
-     "count": 7
-    },
-    {
-     "id": "法学院",
-     "name": "法学院",
-     "count": 0
-    },
-    {
-     "id": "化学学院",
-     "name": "化学学院",
-     "count": 0
-    },
-    {
-     "id": "计算机学院",
-     "name": "计算机学院",
-     "count": 0
-    },
-    {
-     "id": "数学与统计学学院",
-     "name": "数学与统计学学院",
-     "count": 0
-    }
-   ],
-   "total": 20
-  },
-  {
-   "id": "bnu",
-   "name": "北京师范大学",
-   "province": "北京市",
-   "level": "本科",
-   "code": "4111010027",
-   "pinyin": "beijingshifandaxue",
-   "abbr": "bjsfdx",
-   "featured": true,
-   "tags": [
-    "双一流",
-    "教育部直属"
-   ],
-   "status": "active",
-   "file": "bnu.json",
-   "units": [
-    {
-     "id": "教务部",
-     "name": "教务部",
-     "count": 36
-    },
-    {
-     "id": "心理学部",
-     "name": "心理学部",
-     "count": 7
-    },
-    {
-     "id": "文学院",
-     "name": "文学院",
-     "count": 5
-    },
-    {
-     "id": "环境学院",
-     "name": "环境学院",
-     "count": 0
-    },
-    {
-     "id": "历史学院",
-     "name": "历史学院",
-     "count": 0
-    },
-    {
-     "id": "物理学院",
-     "name": "物理学院",
-     "count": 0
-    },
-    {
-     "id": "哲学院",
-     "name": "哲学院",
-     "count": 0
-    }
-   ],
-   "total": 48
-  },
-  {
    "id": "4144013721",
    "name": "广东工商职业技术大学",
    "province": "广东省",
@@ -13805,61 +16104,6 @@
     }
    ],
    "total": 9
-  },
-  {
-   "id": "neaucc",
-   "name": "东北师范大学",
-   "province": "吉林省",
-   "city": "长春市",
-   "level": "本科",
-   "code": "4122010200",
-   "pinyin": "dongbeishifandaxue",
-   "abbr": "dbsfdx",
-   "featured": true,
-   "tags": [
-    "双一流",
-    "教育部直属"
-   ],
-   "status": "active",
-   "file": "neaucc.json",
-   "units": [
-    {
-     "id": "经济与管理学院",
-     "name": "经济与管理学院",
-     "count": 9
-    },
-    {
-     "id": "政法学院",
-     "name": "政法学院",
-     "count": 7
-    },
-    {
-     "id": "教务处",
-     "name": "教务处",
-     "count": 3
-    },
-    {
-     "id": "地理科学学院",
-     "name": "地理科学学院",
-     "count": 0
-    },
-    {
-     "id": "化学学院",
-     "name": "化学学院",
-     "count": 0
-    },
-    {
-     "id": "数学与统计学院",
-     "name": "数学与统计学院",
-     "count": 0
-    },
-    {
-     "id": "文学院",
-     "name": "文学院",
-     "count": 0
-    }
-   ],
-   "total": 19
   },
   {
    "id": "szu",
@@ -14190,59 +16434,6 @@
    "total": 10
   },
   {
-   "id": "buaa",
-   "name": "北京航空航天大学",
-   "province": "北京市",
-   "level": "本科",
-   "code": "4111010006",
-   "pinyin": "beijinghangkonghangtiandaxue",
-   "abbr": "bjbhhkhtdx",
-   "featured": true,
-   "tags": [
-    "双一流"
-   ],
-   "status": "active",
-   "file": "buaa.json",
-   "units": [
-    {
-     "id": "教务处",
-     "name": "教务处",
-     "count": 14
-    },
-    {
-     "id": "计算机学院",
-     "name": "计算机学院",
-     "count": 7
-    },
-    {
-     "id": "法学院",
-     "name": "法学院",
-     "count": 5
-    },
-    {
-     "id": "数学科学学院",
-     "name": "数学科学学院",
-     "count": 5
-    },
-    {
-     "id": "经济管理学院",
-     "name": "经济管理学院",
-     "count": 1
-    },
-    {
-     "id": "电子信息工程学院",
-     "name": "电子信息工程学院",
-     "count": 0
-    },
-    {
-     "id": "化学学院",
-     "name": "化学学院",
-     "count": 0
-    }
-   ],
-   "total": 32
-  },
-  {
    "id": "4152014223",
    "name": "贵州师范学院",
    "province": "贵州省",
@@ -14423,115 +16614,6 @@
    "total": 54
   },
   {
-   "id": "nuaa",
-   "name": "南京航空航天大学",
-   "province": "江苏省",
-   "city": "南京市",
-   "level": "本科",
-   "code": "4132010287",
-   "pinyin": "nanjinghangkonghangtiandaxue",
-   "abbr": "njhkhkhtdx",
-   "featured": true,
-   "tags": [
-    "双一流"
-   ],
-   "status": "active",
-   "file": "nuaa.json",
-   "units": [
-    {
-     "id": "电子信息工程学院",
-     "name": "电子信息工程学院",
-     "count": 11
-    },
-    {
-     "id": "通用航空与飞行学院",
-     "name": "通用航空与飞行学院",
-     "count": 11
-    },
-    {
-     "id": "航天学院",
-     "name": "航天学院",
-     "count": 10
-    },
-    {
-     "id": "教务处",
-     "name": "教务处",
-     "count": 10
-    },
-    {
-     "id": "经济与管理学院",
-     "name": "经济与管理学院",
-     "count": 10
-    },
-    {
-     "id": "材料科学与技术学院",
-     "name": "材料科学与技术学院",
-     "count": 9
-    },
-    {
-     "id": "自动化学院",
-     "name": "自动化学院",
-     "count": 5
-    }
-   ],
-   "total": 66
-  },
-  {
-   "id": "hfut",
-   "name": "合肥工业大学",
-   "province": "安徽省",
-   "city": "合肥市",
-   "level": "本科",
-   "code": "4134010359",
-   "pinyin": "hefeigongyedaxue",
-   "abbr": "hfgydx",
-   "featured": true,
-   "tags": [
-    "双一流",
-    "教育部直属"
-   ],
-   "status": "active",
-   "file": "hfut.json",
-   "units": [
-    {
-     "id": "教务处",
-     "name": "教务处",
-     "count": 19
-    },
-    {
-     "id": "资源与环境工程学院",
-     "name": "资源与环境工程学院",
-     "count": 11
-    },
-    {
-     "id": "机械工程学院",
-     "name": "机械工程学院",
-     "count": 9
-    },
-    {
-     "id": "数学学院",
-     "name": "数学学院",
-     "count": 8
-    },
-    {
-     "id": "物理学院",
-     "name": "物理学院",
-     "count": 8
-    },
-    {
-     "id": "微电子学院",
-     "name": "微电子学院",
-     "count": 4
-    },
-    {
-     "id": "材料科学与工程学院",
-     "name": "材料科学与工程学院",
-     "count": 0
-    }
-   ],
-   "total": 59
-  },
-  {
    "id": "4132010313",
    "name": "徐州医科大学",
    "province": "江苏省",
@@ -14579,105 +16661,6 @@
    "total": 5
   },
   {
-   "id": "jlu",
-   "name": "吉林大学",
-   "province": "吉林省",
-   "city": "长春市",
-   "level": "本科",
-   "code": "4122010183",
-   "pinyin": "jilindaxue",
-   "abbr": "jldx",
-   "featured": true,
-   "tags": [
-    "双一流",
-    "教育部直属"
-   ],
-   "status": "active",
-   "file": "jlu.json",
-   "units": [
-    {
-     "id": "生命科学学院",
-     "name": "生命科学学院",
-     "count": 15
-    },
-    {
-     "id": "化学学院",
-     "name": "化学学院",
-     "count": 14
-    },
-    {
-     "id": "汽车工程学院",
-     "name": "汽车工程学院",
-     "count": 12
-    },
-    {
-     "id": "教务处",
-     "name": "教务处",
-     "count": 3
-    },
-    {
-     "id": "法学院",
-     "name": "法学院",
-     "count": 0
-    },
-    {
-     "id": "数学学院",
-     "name": "数学学院",
-     "count": 0
-    },
-    {
-     "id": "物理学院",
-     "name": "物理学院",
-     "count": 0
-    }
-   ],
-   "total": 44
-  },
-  {
-   "id": "ecust",
-   "name": "华东理工大学",
-   "province": "上海市",
-   "level": "本科",
-   "code": "4131010251",
-   "pinyin": "huadongligongdaxue",
-   "abbr": "hdlgdx",
-   "featured": true,
-   "tags": [
-    "双一流",
-    "教育部直属"
-   ],
-   "status": "active",
-   "file": "ecust.json",
-   "units": [
-    {
-     "id": "教务处",
-     "name": "教务处",
-     "count": 11
-    },
-    {
-     "id": "材料学院",
-     "name": "材料学院",
-     "count": 0
-    },
-    {
-     "id": "华东化工学院",
-     "name": "华东化工学院",
-     "count": 0
-    },
-    {
-     "id": "化学与分子工程学院",
-     "name": "化学与分子工程学院",
-     "count": 0
-    },
-    {
-     "id": "艺术设计与传媒学院",
-     "name": "艺术设计与传媒学院",
-     "count": 0
-    }
-   ],
-   "total": 11
-  },
-  {
    "id": "4113010075",
    "name": "河北大学",
    "province": "河北省",
@@ -14723,112 +16706,6 @@
     }
    ],
    "total": 54
-  },
-  {
-   "id": "hust",
-   "name": "华中科技大学",
-   "province": "湖北省",
-   "city": "武汉市",
-   "level": "本科",
-   "code": "4142010487",
-   "pinyin": "huazhongkejidaxue",
-   "abbr": "hzkjdx",
-   "featured": true,
-   "tags": [
-    "双一流",
-    "教育部直属"
-   ],
-   "status": "active",
-   "file": "hust.json",
-   "units": [
-    {
-     "id": "本科生院",
-     "name": "本科生院",
-     "count": 29
-    },
-    {
-     "id": "生命科学与技术学院",
-     "name": "生命科学与技术学院",
-     "count": 12
-    },
-    {
-     "id": "电子信息与通信学院",
-     "name": "电子信息与通信学院",
-     "count": 8
-    },
-    {
-     "id": "人工智能与自动化学院",
-     "name": "人工智能与自动化学院",
-     "count": 6
-    },
-    {
-     "id": "化学与化工学院",
-     "name": "化学与化工学院",
-     "count": 5
-    },
-    {
-     "id": "计算机科学与技术学院",
-     "name": "计算机科学与技术学院",
-     "count": 5
-    },
-    {
-     "id": "数学与统计学院",
-     "name": "数学与统计学院",
-     "count": 2
-    }
-   ],
-   "total": 67
-  },
-  {
-   "id": "jmu",
-   "name": "集美大学",
-   "province": "福建省",
-   "city": "厦门市",
-   "level": "本科",
-   "code": "4135010390",
-   "pinyin": "jimeidaxue",
-   "abbr": "jmdx",
-   "featured": true,
-   "status": "active",
-   "file": "jmu.json",
-   "units": [
-    {
-     "id": "计算机工程学院",
-     "name": "计算机工程学院",
-     "count": 6
-    },
-    {
-     "id": "教务处",
-     "name": "教务处",
-     "count": 5
-    },
-    {
-     "id": "工商管理学院",
-     "name": "工商管理学院",
-     "count": 2
-    },
-    {
-     "id": "法学院",
-     "name": "法学院",
-     "count": 0
-    },
-    {
-     "id": "海外教育学院",
-     "name": "海外教育学院",
-     "count": 0
-    },
-    {
-     "id": "海洋信息工程学院",
-     "name": "海洋信息工程学院",
-     "count": 0
-    },
-    {
-     "id": "外国语学院",
-     "name": "外国语学院",
-     "count": 0
-    }
-   ],
-   "total": 13
   },
   {
    "id": "seu",
@@ -14886,106 +16763,6 @@
    "total": 18
   },
   {
-   "id": "njupt",
-   "name": "南京邮电大学",
-   "province": "江苏省",
-   "city": "南京市",
-   "level": "本科",
-   "code": "4132010293",
-   "pinyin": "nanjingyoudiandaxue",
-   "abbr": "njyddx",
-   "featured": true,
-   "tags": [
-    "双一流"
-   ],
-   "status": "active",
-   "file": "njupt.json",
-   "units": [
-    {
-     "id": "教务处",
-     "name": "教务处",
-     "count": 9
-    },
-    {
-     "id": "波特兰学院",
-     "name": "波特兰学院",
-     "count": 0
-    },
-    {
-     "id": "管理学院",
-     "name": "管理学院",
-     "count": 0
-    },
-    {
-     "id": "经济学院",
-     "name": "经济学院",
-     "count": 0
-    },
-    {
-     "id": "物联网学院",
-     "name": "物联网学院",
-     "count": 0
-    },
-    {
-     "id": "自动化学院",
-     "name": "自动化学院",
-     "count": 0
-    }
-   ],
-   "total": 9
-  },
-  {
-   "id": "njtech",
-   "name": "南京工业大学",
-   "province": "江苏省",
-   "city": "南京市",
-   "level": "本科",
-   "code": "4132010291",
-   "pinyin": "nanjinggongyedaxue",
-   "abbr": "njgydx",
-   "featured": true,
-   "status": "active",
-   "file": "njtech.json",
-   "units": [
-    {
-     "id": "教务处",
-     "name": "教务处",
-     "count": 7
-    },
-    {
-     "id": "2011学院",
-     "name": "2011学院",
-     "count": 0
-    },
-    {
-     "id": "法政学院",
-     "name": "法政学院",
-     "count": 0
-    },
-    {
-     "id": "化工学院",
-     "name": "化工学院",
-     "count": 0
-    },
-    {
-     "id": "体育学院",
-     "name": "体育学院",
-     "count": 0
-    },
-    {
-     "id": "药学院",
-     "name": "药学院",
-     "count": 0
-    },
-    {
-     "id": "语言文化学院",
-     "name": "语言文化学院",
-     "count": 0
-    }
-   ],
-   "total": 7
-  },
-  {
    "id": "hrbeu",
    "name": "哈尔滨工程大学",
    "province": "黑龙江省",
@@ -15038,99 +16815,6 @@
     }
    ],
    "total": 25
-  },
-  {
-   "id": "bjfu",
-   "name": "北京林业大学",
-   "province": "北京市",
-   "level": "本科",
-   "code": "4111010022",
-   "pinyin": "beijinglinyedaxue",
-   "abbr": "bjlydx",
-   "featured": true,
-   "tags": [
-    "双一流",
-    "教育部直属"
-   ],
-   "status": "active",
-   "file": "bjfu.json",
-   "units": [
-    {
-     "id": "教务处",
-     "name": "教务处",
-     "count": 41
-    },
-    {
-     "id": "北京林业大学环境科学与工程学院",
-     "name": "北京林业大学环境科学与工程学院",
-     "count": 0
-    },
-    {
-     "id": "材料科学与技术学院",
-     "name": "材料科学与技术学院",
-     "count": 0
-    },
-    {
-     "id": "生物科学与技术学院",
-     "name": "生物科学与技术学院",
-     "count": 0
-    }
-   ],
-   "total": 41
-  },
-  {
-   "id": "fzu",
-   "name": "福州大学",
-   "province": "福建省",
-   "city": "福州市",
-   "level": "本科",
-   "code": "4135010386",
-   "pinyin": "fuzhoudaxue",
-   "abbr": "fzdx",
-   "featured": true,
-   "tags": [
-    "双一流"
-   ],
-   "status": "active",
-   "file": "fzu.json",
-   "units": [
-    {
-     "id": "教务",
-     "name": "教务",
-     "count": 17
-    },
-    {
-     "id": "电气工程与自动化学院",
-     "name": "电气工程与自动化学院",
-     "count": 0
-    },
-    {
-     "id": "化学学院",
-     "name": "化学学院",
-     "count": 0
-    },
-    {
-     "id": "环境与安全工程学院",
-     "name": "环境与安全工程学院",
-     "count": 0
-    },
-    {
-     "id": "经济与管理学院",
-     "name": "经济与管理学院",
-     "count": 0
-    },
-    {
-     "id": "土木工程学院",
-     "name": "土木工程学院",
-     "count": 0
-    },
-    {
-     "id": "医学院",
-     "name": "医学院",
-     "count": 0
-    }
-   ],
-   "total": 17
   },
   {
    "id": "4161012828",
@@ -15397,108 +17081,6 @@
    "total": 20
   },
   {
-   "id": "hpu",
-   "name": "河南理工大学",
-   "province": "河南省",
-   "city": "焦作市",
-   "level": "本科",
-   "code": "4141010460",
-   "pinyin": "henanligongdaxue",
-   "abbr": "hnlgdx",
-   "featured": true,
-   "status": "active",
-   "file": "hpu.json",
-   "units": [
-    {
-     "id": "工商管理学院",
-     "name": "工商管理学院",
-     "count": 15
-    },
-    {
-     "id": "数学与信息科学学院",
-     "name": "数学与信息科学学院",
-     "count": 14
-    },
-    {
-     "id": "教务处",
-     "name": "教务处",
-     "count": 11
-    },
-    {
-     "id": "国家安全与应急管理学院",
-     "name": "国家安全与应急管理学院",
-     "count": 9
-    },
-    {
-     "id": "电气工程与自动化学院",
-     "name": "电气工程与自动化学院",
-     "count": 0
-    },
-    {
-     "id": "计算机科学与技术学院",
-     "name": "计算机科学与技术学院",
-     "count": 0
-    },
-    {
-     "id": "文法学院",
-     "name": "文法学院",
-     "count": 0
-    }
-   ],
-   "total": 49
-  },
-  {
-   "id": "csuft",
-   "name": "中南林业科技大学",
-   "province": "湖南省",
-   "city": "长沙市",
-   "level": "本科",
-   "code": "4143010538",
-   "pinyin": "zhongnanlinyekejidaxue",
-   "abbr": "znlykjdx",
-   "featured": true,
-   "status": "active",
-   "file": "csuft.json",
-   "units": [
-    {
-     "id": "机械与智能制造学院",
-     "name": "机械与智能制造学院",
-     "count": 20
-    },
-    {
-     "id": "经济管理学院",
-     "name": "经济管理学院",
-     "count": 19
-    },
-    {
-     "id": "本科生院",
-     "name": "本科生院",
-     "count": 16
-    },
-    {
-     "id": "法学院",
-     "name": "法学院",
-     "count": 16
-    },
-    {
-     "id": "电子信息工程学院",
-     "name": "电子信息工程学院",
-     "count": 14
-    },
-    {
-     "id": "低空经济学院",
-     "name": "低空经济学院",
-     "count": 12
-    },
-    {
-     "id": "生命科学与技术学院",
-     "name": "生命科学与技术学院",
-     "count": 0
-    }
-   ],
-   "total": 97
-  },
-  {
    "id": "4123010220",
    "name": "东北石油大学",
    "province": "黑龙江省",
@@ -15744,106 +17326,6 @@
    "total": 22
   },
   {
-   "id": "jlau",
-   "name": "吉林农业大学",
-   "province": "吉林省",
-   "city": "长春市",
-   "level": "本科",
-   "code": "4122010193",
-   "pinyin": "jilinnongyedaxue",
-   "abbr": "jlnydx",
-   "featured": true,
-   "status": "active",
-   "file": "jlau.json",
-   "units": [
-    {
-     "id": "教务处",
-     "name": "教务处",
-     "count": 7
-    },
-    {
-     "id": "马克思主义学院",
-     "name": "马克思主义学院",
-     "count": 5
-    },
-    {
-     "id": "国际教育交流学院",
-     "name": "国际教育交流学院",
-     "count": 0
-    },
-    {
-     "id": "经济管理学院",
-     "name": "经济管理学院",
-     "count": 0
-    },
-    {
-     "id": "外国语学院",
-     "name": "外国语学院",
-     "count": 0
-    },
-    {
-     "id": "资源与环境学院",
-     "name": "资源与环境学院",
-     "count": 0
-    }
-   ],
-   "total": 12
-  },
-  {
-   "id": "hit",
-   "name": "哈尔滨工业大学",
-   "province": "黑龙江省",
-   "city": "哈尔滨市",
-   "level": "本科",
-   "code": "4123010213",
-   "pinyin": "haerbingongyedaxue",
-   "abbr": "hebgydx",
-   "featured": true,
-   "tags": [
-    "双一流"
-   ],
-   "status": "active",
-   "file": "hit.json",
-   "units": [
-    {
-     "id": "数学学院",
-     "name": "数学学院",
-     "count": 14
-    },
-    {
-     "id": "教务处",
-     "name": "教务处",
-     "count": 12
-    },
-    {
-     "id": "电子与信息工程学院",
-     "name": "电子与信息工程学院",
-     "count": 11
-    },
-    {
-     "id": "机电工程学院",
-     "name": "机电工程学院",
-     "count": 9
-    },
-    {
-     "id": "计算学部",
-     "name": "计算学部",
-     "count": 8
-    },
-    {
-     "id": "物理学院",
-     "name": "物理学院",
-     "count": 7
-    },
-    {
-     "id": "化工与化学学院",
-     "name": "化工与化学学院",
-     "count": 2
-    }
-   ],
-   "total": 63
-  },
-  {
    "id": "4115010129",
    "name": "内蒙古农业大学",
    "province": "内蒙古自治区",
@@ -15859,57 +17341,6 @@
     }
    ],
    "total": 3
-  },
-  {
-   "id": "hbut",
-   "name": "湖北工业大学",
-   "province": "湖北省",
-   "city": "武汉市",
-   "level": "本科",
-   "code": "4142010500",
-   "pinyin": "hubeigongyedaxue",
-   "abbr": "hbgydx",
-   "featured": true,
-   "status": "active",
-   "file": "hbut.json",
-   "units": [
-    {
-     "id": "教务处",
-     "name": "教务处",
-     "count": 12
-    },
-    {
-     "id": "电气与电子工程学院",
-     "name": "电气与电子工程学院",
-     "count": 0
-    },
-    {
-     "id": "经济与管理学院",
-     "name": "经济与管理学院",
-     "count": 0
-    },
-    {
-     "id": "马克思主义学院",
-     "name": "马克思主义学院",
-     "count": 0
-    },
-    {
-     "id": "生命科学与健康工程学院",
-     "name": "生命科学与健康工程学院",
-     "count": 0
-    },
-    {
-     "id": "土木建筑与环境学院",
-     "name": "土木建筑与环境学院",
-     "count": 0
-    },
-    {
-     "id": "艺术设计学院",
-     "name": "艺术设计学院",
-     "count": 0
-    }
-   ],
-   "total": 12
   },
   {
    "id": "upc",
@@ -16015,60 +17446,6 @@
     }
    ],
    "total": 14
-  },
-  {
-   "id": "hunnu",
-   "name": "湖南师范大学",
-   "province": "湖南省",
-   "city": "长沙市",
-   "level": "本科",
-   "code": "4143010542",
-   "pinyin": "hunanshifandaxue",
-   "abbr": "hnsfdx",
-   "featured": true,
-   "tags": [
-    "双一流"
-   ],
-   "status": "active",
-   "file": "hunnu.json",
-   "units": [
-    {
-     "id": "教务处",
-     "name": "教务处",
-     "count": 7
-    },
-    {
-     "id": "法学院",
-     "name": "法学院",
-     "count": 0
-    },
-    {
-     "id": "旅游学院",
-     "name": "旅游学院",
-     "count": 0
-    },
-    {
-     "id": "美术学院",
-     "name": "美术学院",
-     "count": 0
-    },
-    {
-     "id": "外国语学院",
-     "name": "外国语学院",
-     "count": 0
-    },
-    {
-     "id": "文学院",
-     "name": "文学院",
-     "count": 0
-    },
-    {
-     "id": "医学部",
-     "name": "医学部",
-     "count": 0
-    }
-   ],
-   "total": 7
   },
   {
    "id": "ouc",
@@ -16179,47 +17556,6 @@
     }
    ],
    "total": 17
-  },
-  {
-   "id": "lntu",
-   "name": "辽宁工程技术大学",
-   "province": "辽宁省",
-   "city": "阜新市",
-   "level": "本科",
-   "code": "4121010147",
-   "pinyin": "liaoninggongchengjishudaxue",
-   "abbr": "lngcjsdx",
-   "featured": true,
-   "status": "active",
-   "file": "lntu.json",
-   "units": [
-    {
-     "id": "教务",
-     "name": "教务",
-     "count": 11
-    },
-    {
-     "id": "材料科学与工程学院",
-     "name": "材料科学与工程学院",
-     "count": 0
-    },
-    {
-     "id": "电子与信息工程学院",
-     "name": "电子与信息工程学院",
-     "count": 0
-    },
-    {
-     "id": "公共管理与法学院",
-     "name": "公共管理与法学院",
-     "count": 0
-    },
-    {
-     "id": "环境科学与工程学院",
-     "name": "环境科学与工程学院",
-     "count": 0
-    }
-   ],
-   "total": 11
   },
   {
    "id": "4151013813",
@@ -16442,61 +17778,6 @@
    "total": 28
   },
   {
-   "id": "dlut",
-   "name": "大连理工大学",
-   "province": "辽宁省",
-   "city": "大连市",
-   "level": "本科",
-   "code": "4121010141",
-   "pinyin": "dalianligongdaxue",
-   "abbr": "dllgdx",
-   "featured": true,
-   "tags": [
-    "双一流",
-    "教育部直属"
-   ],
-   "status": "active",
-   "file": "dlut.json",
-   "units": [
-    {
-     "id": "机械工程学院",
-     "name": "机械工程学院",
-     "count": 6
-    },
-    {
-     "id": "教务",
-     "name": "教务",
-     "count": 2
-    },
-    {
-     "id": "电气工程学院",
-     "name": "电气工程学院",
-     "count": 0
-    },
-    {
-     "id": "化学学院",
-     "name": "化学学院",
-     "count": 0
-    },
-    {
-     "id": "计算机科学与技术学院",
-     "name": "计算机科学与技术学院",
-     "count": 0
-    },
-    {
-     "id": "经济管理学院",
-     "name": "经济管理学院",
-     "count": 0
-    },
-    {
-     "id": "物理学院",
-     "name": "物理学院",
-     "count": 0
-    }
-   ],
-   "total": 8
-  },
-  {
    "id": "4123011230",
    "name": "齐齐哈尔医学院",
    "province": "黑龙江省",
@@ -16698,60 +17979,6 @@
    "total": 4
   },
   {
-   "id": "dhu",
-   "name": "东华大学",
-   "province": "上海市",
-   "level": "本科",
-   "code": "4131010255",
-   "pinyin": "donghuadaxue",
-   "abbr": "dhdx",
-   "featured": true,
-   "tags": [
-    "双一流",
-    "教育部直属"
-   ],
-   "status": "active",
-   "file": "dhu.json",
-   "units": [
-    {
-     "id": "教务处",
-     "name": "教务处",
-     "count": 7
-    },
-    {
-     "id": "材料科学与工程学院",
-     "name": "材料科学与工程学院",
-     "count": 0
-    },
-    {
-     "id": "纺织学院",
-     "name": "纺织学院",
-     "count": 0
-    },
-    {
-     "id": "马克思主义学院",
-     "name": "马克思主义学院",
-     "count": 0
-    },
-    {
-     "id": "数学与统计学院",
-     "name": "数学与统计学院",
-     "count": 0
-    },
-    {
-     "id": "外语学院",
-     "name": "外语学院",
-     "count": 0
-    },
-    {
-     "id": "物理学院",
-     "name": "物理学院",
-     "count": 0
-    }
-   ],
-   "total": 7
-  },
-  {
    "id": "ustc",
    "name": "中国科学技术大学",
    "province": "安徽省",
@@ -16925,45 +18152,6 @@
    "total": 7
   },
   {
-   "id": "henu",
-   "name": "河南大学",
-   "province": "河南省",
-   "city": "开封市",
-   "level": "本科",
-   "code": "4141010475",
-   "pinyin": "henandaxue",
-   "abbr": "hndx",
-   "featured": true,
-   "tags": [
-    "双一流"
-   ],
-   "status": "active",
-   "file": "henu.json",
-   "units": [
-    {
-     "id": "经济学院",
-     "name": "经济学院",
-     "count": 7
-    },
-    {
-     "id": "哲学与公共管理学院",
-     "name": "哲学与公共管理学院",
-     "count": 6
-    },
-    {
-     "id": "教务处",
-     "name": "教务处",
-     "count": 5
-    },
-    {
-     "id": "物理与电子学院",
-     "name": "物理与电子学院",
-     "count": 0
-    }
-   ],
-   "total": 18
-  },
-  {
    "id": "pku",
    "name": "北京大学",
    "province": "北京市",
@@ -17068,55 +18256,6 @@
     }
    ],
    "total": 11
-  },
-  {
-   "id": "cufe",
-   "name": "中央财经大学",
-   "province": "北京市",
-   "level": "本科",
-   "code": "4111010034",
-   "pinyin": "zhongyangcaijingdaxue",
-   "abbr": "zycjdx",
-   "featured": true,
-   "tags": [
-    "双一流",
-    "教育部直属"
-   ],
-   "status": "active",
-   "file": "cufe.json",
-   "units": [
-    {
-     "id": "教务处",
-     "name": "教务处",
-     "count": 9
-    },
-    {
-     "id": "北京学院",
-     "name": "北京学院",
-     "count": 0
-    },
-    {
-     "id": "财政税务学院",
-     "name": "财政税务学院",
-     "count": 0
-    },
-    {
-     "id": "创新发展学院",
-     "name": "创新发展学院",
-     "count": 0
-    },
-    {
-     "id": "金融学院",
-     "name": "金融学院",
-     "count": 0
-    },
-    {
-     "id": "政府管理学院",
-     "name": "政府管理学院",
-     "count": 0
-    }
-   ],
-   "total": 9
   },
   {
    "id": "4132011585",
@@ -17555,47 +18694,6 @@
    "total": 8
   },
   {
-   "id": "dlnu",
-   "name": "大连民族大学",
-   "province": "辽宁省",
-   "city": "大连市",
-   "level": "本科",
-   "code": "4121012026",
-   "pinyin": "dalianminzudaxue",
-   "abbr": "dlmzdx",
-   "featured": true,
-   "status": "active",
-   "file": "dlnu.json",
-   "units": [
-    {
-     "id": "教务处",
-     "name": "教务处",
-     "count": 11
-    },
-    {
-     "id": "计算机科学与工程学院",
-     "name": "计算机科学与工程学院",
-     "count": 0
-    },
-    {
-     "id": "数学科学学院、预科教育学院",
-     "name": "数学科学学院、预科教育学院",
-     "count": 0
-    },
-    {
-     "id": "文法学院",
-     "name": "文法学院",
-     "count": 0
-    },
-    {
-     "id": "物理与材料工程学院",
-     "name": "物理与材料工程学院",
-     "count": 0
-    }
-   ],
-   "total": 11
-  },
-  {
    "id": "4121010146",
    "name": "辽宁科技大学",
    "province": "辽宁省",
@@ -17750,57 +18848,6 @@
    "total": 20
   },
   {
-   "id": "hdu",
-   "name": "杭州电子科技大学",
-   "province": "浙江省",
-   "city": "杭州市",
-   "level": "本科",
-   "code": "4133010336",
-   "pinyin": "hangzhoudianzikejidaxue",
-   "abbr": "hzdzkjdx",
-   "featured": true,
-   "status": "active",
-   "file": "hdu.json",
-   "units": [
-    {
-     "id": "教务处",
-     "name": "教务处",
-     "count": 10
-    },
-    {
-     "id": "管理学院",
-     "name": "管理学院",
-     "count": 0
-    },
-    {
-     "id": "会计学院",
-     "name": "会计学院",
-     "count": 0
-    },
-    {
-     "id": "机械工程学院",
-     "name": "机械工程学院",
-     "count": 0
-    },
-    {
-     "id": "经济学院",
-     "name": "经济学院",
-     "count": 0
-    },
-    {
-     "id": "外国语学院",
-     "name": "外国语学院",
-     "count": 0
-    },
-    {
-     "id": "卓越学院",
-     "name": "卓越学院",
-     "count": 0
-    }
-   ],
-   "total": 10
-  },
-  {
    "id": "shu",
    "name": "上海大学",
    "province": "上海市",
@@ -17943,151 +18990,6 @@
     }
    ],
    "total": 11
-  },
-  {
-   "id": "njau",
-   "name": "南京农业大学",
-   "province": "江苏省",
-   "city": "南京市",
-   "level": "本科",
-   "code": "4132010307",
-   "pinyin": "nanjingnongyedaxue",
-   "abbr": "njnydx",
-   "featured": true,
-   "tags": [
-    "双一流",
-    "教育部直属"
-   ],
-   "status": "active",
-   "file": "njau.json",
-   "units": [
-    {
-     "id": "教务处",
-     "name": "教务处",
-     "count": 30
-    },
-    {
-     "id": "资源与环境科学学院",
-     "name": "资源与环境科学学院",
-     "count": 11
-    },
-    {
-     "id": "生命科学学院",
-     "name": "生命科学学院",
-     "count": 10
-    },
-    {
-     "id": "信息管理学院",
-     "name": "信息管理学院",
-     "count": 10
-    },
-    {
-     "id": "公共管理学院",
-     "name": "公共管理学院",
-     "count": 0
-    },
-    {
-     "id": "经济管理学院",
-     "name": "经济管理学院",
-     "count": 0
-    },
-    {
-     "id": "马克思主义学院",
-     "name": "马克思主义学院",
-     "count": 0
-    }
-   ],
-   "total": 61
-  },
-  {
-   "id": "nankai",
-   "name": "南开大学",
-   "province": "天津市",
-   "level": "本科",
-   "code": "4112010055",
-   "pinyin": "nankaidaxue",
-   "abbr": "nkdx",
-   "featured": true,
-   "tags": [
-    "双一流",
-    "教育部直属"
-   ],
-   "status": "active",
-   "file": "nankai.json",
-   "units": [
-    {
-     "id": "教务处",
-     "name": "教务处",
-     "count": 20
-    },
-    {
-     "id": "法学院",
-     "name": "法学院",
-     "count": 12
-    },
-    {
-     "id": "数学学院",
-     "name": "数学学院",
-     "count": 4
-    },
-    {
-     "id": "化学学院",
-     "name": "化学学院",
-     "count": 0
-    },
-    {
-     "id": "经济学院",
-     "name": "经济学院",
-     "count": 0
-    },
-    {
-     "id": "商学院",
-     "name": "商学院",
-     "count": 0
-    },
-    {
-     "id": "物理学院",
-     "name": "物理学院",
-     "count": 0
-    }
-   ],
-   "total": 36
-  },
-  {
-   "id": "hfuu",
-   "name": "合肥大学",
-   "province": "安徽省",
-   "city": "合肥市",
-   "level": "本科",
-   "code": "4134011059",
-   "pinyin": "hefeixueyuan",
-   "abbr": "hfxy",
-   "featured": true,
-   "status": "active",
-   "file": "hfuu.json",
-   "units": [
-    {
-     "id": "教务",
-     "name": "教务",
-     "count": 5
-    },
-    {
-     "id": "电子信息与自动化学院",
-     "name": "电子信息与自动化学院",
-     "count": 0
-    },
-    {
-     "id": "管理学院",
-     "name": "管理学院",
-     "count": 0
-    },
-    {
-     "id": "经济学院",
-     "name": "经济学院",
-     "count": 0
-    }
-   ],
-   "total": 5
   },
   {
    "id": "qau",
@@ -18513,60 +19415,6 @@
    "total": 8
   },
   {
-   "id": "gzu",
-   "name": "贵州大学",
-   "province": "贵州省",
-   "city": "贵阳市",
-   "level": "本科",
-   "code": "4152010657",
-   "pinyin": "guizhoudaxue",
-   "abbr": "gzdx",
-   "featured": true,
-   "tags": [
-    "双一流"
-   ],
-   "status": "active",
-   "file": "gzu.json",
-   "units": [
-    {
-     "id": "经济学院",
-     "name": "经济学院",
-     "count": 10
-    },
-    {
-     "id": "数学与统计学院",
-     "name": "数学与统计学院",
-     "count": 8
-    },
-    {
-     "id": "法学院",
-     "name": "法学院",
-     "count": 6
-    },
-    {
-     "id": "公共管理学院",
-     "name": "公共管理学院",
-     "count": 4
-    },
-    {
-     "id": "化学与化工学院",
-     "name": "化学与化工学院",
-     "count": 0
-    },
-    {
-     "id": "教务处",
-     "name": "教务处",
-     "count": 0
-    },
-    {
-     "id": "生命科学学院",
-     "name": "生命科学学院",
-     "count": 0
-    }
-   ],
-   "total": 28
-  },
-  {
    "id": "4144013657",
    "name": "广州应用科技学院",
    "province": "广东省",
@@ -18656,56 +19504,6 @@
     }
    ],
    "total": 4
-  },
-  {
-   "id": "cug",
-   "name": "中国地质大学（武汉）",
-   "province": "湖北省",
-   "city": "武汉市",
-   "level": "本科",
-   "code": "4142010491",
-   "pinyin": "zhongguodizhidaxue",
-   "abbr": "zgdzdx",
-   "featured": true,
-   "tags": [
-    "双一流",
-    "教育部直属"
-   ],
-   "status": "active",
-   "file": "cug.json",
-   "units": [
-    {
-     "id": "教务处",
-     "name": "教务处",
-     "count": 10
-    },
-    {
-     "id": "材料与化学学院",
-     "name": "材料与化学学院",
-     "count": 0
-    },
-    {
-     "id": "机械与电子信息学院",
-     "name": "机械与电子信息学院",
-     "count": 0
-    },
-    {
-     "id": "计算机与智能学院",
-     "name": "计算机与智能学院",
-     "count": 0
-    },
-    {
-     "id": "经济管理学院",
-     "name": "经济管理学院",
-     "count": 0
-    },
-    {
-     "id": "数学与物理学院",
-     "name": "数学与物理学院",
-     "count": 0
-    }
-   ],
-   "total": 10
   },
   {
    "id": "4121010163",
@@ -18926,32 +19724,32 @@
    "file": "neu.json",
    "units": [
     {
+     "id": "机器人科学与工程学院",
+     "name": "机器人科学与工程学院",
+     "count": 12
+    },
+    {
+     "id": "江河建筑学院",
+     "name": "江河建筑学院",
+     "count": 11
+    },
+    {
      "id": "教务处",
      "name": "教务处",
      "count": 11
     },
     {
-     "id": "机器人科学与工程学院",
-     "name": "机器人科学与工程学院",
-     "count": 0
-    },
-    {
-     "id": "江河建筑学院",
-     "name": "江河建筑学院",
-     "count": 0
-    },
-    {
      "id": "马克思主义学院",
      "name": "马克思主义学院",
-     "count": 0
+     "count": 8
     },
     {
      "id": "外国语学院",
      "name": "外国语学院",
-     "count": 0
+     "count": 7
     }
    ],
-   "total": 11
+   "total": 49
   },
   {
    "id": "4153010683",
@@ -19234,30 +20032,6 @@
     }
    ],
    "total": 22
-  },
-  {
-   "id": "neau",
-   "name": "东北农业大学",
-   "province": "黑龙江省",
-   "city": "哈尔滨市",
-   "level": "本科",
-   "code": "4123010224",
-   "pinyin": "dongbeinongyedaxue",
-   "abbr": "dbnydx",
-   "featured": true,
-   "tags": [
-    "双一流"
-   ],
-   "status": "active",
-   "file": "neau.json",
-   "units": [
-    {
-     "id": "教务",
-     "name": "教务",
-     "count": 13
-    }
-   ],
-   "total": 13
   },
   {
    "id": "4133010350",
@@ -19932,6 +20706,11 @@
      "count": 6
     },
     {
+     "id": "官网",
+     "name": "官网",
+     "count": 6
+    },
+    {
      "id": "管理学院",
      "name": "管理学院",
      "count": 4
@@ -19939,15 +20718,10 @@
     {
      "id": "物理与光电工程学院",
      "name": "物理与光电工程学院",
-     "count": 3
-    },
-    {
-     "id": "官网",
-     "name": "官网",
-     "count": 2
+     "count": 4
     }
    ],
-   "total": 15
+   "total": 20
   },
   {
    "id": "4113010092",
@@ -20068,57 +20842,6 @@
     }
    ],
    "total": 7
-  },
-  {
-   "id": "hnust",
-   "name": "湖南科技大学",
-   "province": "湖南省",
-   "city": "湘潭市",
-   "level": "本科",
-   "code": "4143010534",
-   "pinyin": "hunankejidaxue",
-   "abbr": "hnkjdx",
-   "featured": true,
-   "status": "active",
-   "file": "hnust.json",
-   "units": [
-    {
-     "id": "教务处",
-     "name": "教务处",
-     "count": 10
-    },
-    {
-     "id": "创新创业学院",
-     "name": "创新创业学院",
-     "count": 0
-    },
-    {
-     "id": "化学化工学院",
-     "name": "化学化工学院",
-     "count": 0
-    },
-    {
-     "id": "机电工程学院",
-     "name": "机电工程学院",
-     "count": 0
-    },
-    {
-     "id": "人文学院",
-     "name": "人文学院",
-     "count": 0
-    },
-    {
-     "id": "商学院",
-     "name": "商学院",
-     "count": 0
-    },
-    {
-     "id": "外国语学院",
-     "name": "外国语学院",
-     "count": 0
-    }
-   ],
-   "total": 10
   },
   {
    "id": "4165013561",
@@ -20585,33 +21308,33 @@
      "count": 19
     },
     {
+     "id": "数学科学学院",
+     "name": "数学科学学院",
+     "count": 16
+    },
+    {
+     "id": "化学与分子工程学院",
+     "name": "化学与分子工程学院",
+     "count": 7
+    },
+    {
+     "id": "教育学部",
+     "name": "教育学部",
+     "count": 6
+    },
+    {
+     "id": "数据科学与工程学院",
+     "name": "数据科学与工程学院",
+     "count": 4
+    },
+    {
      "id": "传播学院",
      "name": "传播学院",
      "count": 0
     },
     {
-     "id": "化学与分子工程学院",
-     "name": "化学与分子工程学院",
-     "count": 0
-    },
-    {
      "id": "计算机科学与技术学院",
      "name": "计算机科学与技术学院",
-     "count": 0
-    },
-    {
-     "id": "教育学部",
-     "name": "教育学部",
-     "count": 0
-    },
-    {
-     "id": "数据科学与工程学院",
-     "name": "数据科学与工程学院",
-     "count": 0
-    },
-    {
-     "id": "数学科学学院",
-     "name": "数学科学学院",
      "count": 0
     },
     {
@@ -20630,62 +21353,7 @@
      "count": 0
     }
    ],
-   "total": 19
-  },
-  {
-   "id": "hnu",
-   "name": "湖南大学",
-   "province": "湖南省",
-   "city": "长沙市",
-   "level": "本科",
-   "code": "4143010532",
-   "pinyin": "hunandaxue",
-   "abbr": "hndx",
-   "featured": true,
-   "tags": [
-    "双一流",
-    "教育部直属"
-   ],
-   "status": "active",
-   "file": "hnu.json",
-   "units": [
-    {
-     "id": "教务处",
-     "name": "教务处",
-     "count": 16
-    },
-    {
-     "id": "数学学院",
-     "name": "数学学院",
-     "count": 12
-    },
-    {
-     "id": "建筑与规划学院",
-     "name": "建筑与规划学院",
-     "count": 4
-    },
-    {
-     "id": "法学院",
-     "name": "法学院",
-     "count": 3
-    },
-    {
-     "id": "材料科学与工程学院",
-     "name": "材料科学与工程学院",
-     "count": 0
-    },
-    {
-     "id": "工商管理学院",
-     "name": "工商管理学院",
-     "count": 0
-    },
-    {
-     "id": "经济与贸易学院",
-     "name": "经济与贸易学院",
-     "count": 0
-    }
-   ],
-   "total": 35
+   "total": 52
   },
   {
    "id": "4142013236",
@@ -20811,55 +21479,6 @@
     }
    ],
    "total": 4
-  },
-  {
-   "id": "gxu",
-   "name": "广西大学",
-   "province": "广西壮族自治区",
-   "city": "南宁市",
-   "level": "本科",
-   "code": "4145010593",
-   "pinyin": "guangxidaxue",
-   "abbr": "gxdx",
-   "featured": true,
-   "tags": [
-    "双一流"
-   ],
-   "status": "active",
-   "file": "gxu.json",
-   "units": [
-    {
-     "id": "电气工程学院",
-     "name": "电气工程学院",
-     "count": 6
-    },
-    {
-     "id": "工商管理学院",
-     "name": "工商管理学院",
-     "count": 0
-    },
-    {
-     "id": "教务处",
-     "name": "教务处",
-     "count": 0
-    },
-    {
-     "id": "生命科学与技术学院",
-     "name": "生命科学与技术学院",
-     "count": 0
-    },
-    {
-     "id": "数学与信息科学学院",
-     "name": "数学与信息科学学院",
-     "count": 0
-    },
-    {
-     "id": "物理科学与工程技术学院",
-     "name": "物理科学与工程技术学院",
-     "count": 0
-    }
-   ],
-   "total": 6
   },
   {
    "id": "4146013811",
@@ -21979,61 +22598,6 @@
    "total": 5
   },
   {
-   "id": "hrbeu2",
-   "name": "东北林业大学",
-   "province": "黑龙江省",
-   "city": "哈尔滨市",
-   "level": "本科",
-   "code": "4123010225",
-   "pinyin": "dongbeilinyedaxue",
-   "abbr": "dblydx",
-   "featured": true,
-   "tags": [
-    "双一流",
-    "教育部直属"
-   ],
-   "status": "active",
-   "file": "hrbeu2.json",
-   "units": [
-    {
-     "id": "本科生院",
-     "name": "本科生院",
-     "count": 10
-    },
-    {
-     "id": "经济管理学院",
-     "name": "经济管理学院",
-     "count": 1
-    },
-    {
-     "id": "化学化工与资源利用学院",
-     "name": "化学化工与资源利用学院",
-     "count": 0
-    },
-    {
-     "id": "林学院",
-     "name": "林学院",
-     "count": 0
-    },
-    {
-     "id": "马克思主义学院",
-     "name": "马克思主义学院",
-     "count": 0
-    },
-    {
-     "id": "土木与交通学院",
-     "name": "土木与交通学院",
-     "count": 0
-    },
-    {
-     "id": "文法学院",
-     "name": "文法学院",
-     "count": 0
-    }
-   ],
-   "total": 11
-  },
-  {
    "id": "4211051160",
    "name": "北京开放大学",
    "province": "北京市",
@@ -22292,19 +22856,19 @@
    "file": "bfsu.json",
    "units": [
     {
-     "id": "欧洲语言文化学院",
-     "name": "欧洲语言文化学院",
-     "count": 9
+     "id": "法语语言文化学院",
+     "name": "法语语言文化学院",
+     "count": 11
     },
     {
      "id": "信息科学技术学院",
      "name": "信息科学技术学院",
-     "count": 8
+     "count": 11
     },
     {
-     "id": "法语语言文化学院",
-     "name": "法语语言文化学院",
-     "count": 7
+     "id": "欧洲语言文化学院",
+     "name": "欧洲语言文化学院",
+     "count": 9
     },
     {
      "id": "教育学院",
@@ -22314,12 +22878,12 @@
     {
      "id": "马克思主义学院",
      "name": "马克思主义学院",
-     "count": 2
+     "count": 5
     },
     {
      "id": "国际商学院",
      "name": "国际商学院",
-     "count": 0
+     "count": 4
     },
     {
      "id": "教务处",
@@ -22327,7 +22891,7 @@
      "count": 0
     }
    ],
-   "total": 32
+   "total": 46
   },
   {
    "id": "ustb",
@@ -22713,58 +23277,55 @@
    "total": 1
   },
   {
-   "id": "nmgdx",
-   "name": "内蒙古大学",
-   "province": "内蒙古自治区",
-   "city": "呼和浩特市",
+   "id": "gzhu",
+   "name": "广州大学",
+   "province": "广东省",
+   "city": "广州市",
    "level": "本科",
-   "code": "4115010126",
-   "pinyin": "neimenggudaxue",
-   "abbr": "nmgdx",
+   "code": "4144011078",
+   "pinyin": "guangzhoudaxue",
+   "abbr": "gzdx",
    "featured": true,
-   "tags": [
-    "双一流"
-   ],
    "status": "active",
-   "file": "nmgdx.json",
+   "file": "gzhu.json",
    "units": [
+    {
+     "id": "外国语学院",
+     "name": "外国语学院",
+     "count": 11
+    },
     {
      "id": "教务处",
      "name": "教务处",
-     "count": 5
+     "count": 6
     },
     {
-     "id": "马克思主义学院",
-     "name": "马克思主义学院",
-     "count": 0
+     "id": "人文学院",
+     "name": "人文学院",
+     "count": 6
     },
     {
-     "id": "内蒙古大学法学院",
-     "name": "内蒙古大学法学院",
-     "count": 0
-    },
-    {
-     "id": "内蒙古大学化学化工学院",
-     "name": "内蒙古大学化学化工学院",
-     "count": 0
-    },
-    {
-     "id": "生态与环境学院",
-     "name": "生态与环境学院",
-     "count": 0
-    },
-    {
-     "id": "数学科学学院",
-     "name": "数学科学学院",
-     "count": 0
+     "id": "生命科学学院",
+     "name": "生命科学学院",
+     "count": 6
     },
     {
      "id": "体育学院",
      "name": "体育学院",
+     "count": 5
+    },
+    {
+     "id": "公共管理学院",
+     "name": "公共管理学院",
+     "count": 0
+    },
+    {
+     "id": "人工智能学院",
+     "name": "人工智能学院",
      "count": 0
     }
    ],
-   "total": 5
+   "total": 34
   },
   {
    "id": "4162010738",
@@ -23225,47 +23786,6 @@
    "total": 10
   },
   {
-   "id": "ccut",
-   "name": "长春工业大学",
-   "province": "吉林省",
-   "city": "长春市",
-   "level": "本科",
-   "code": "4122010190",
-   "pinyin": "changchungongyedaxue",
-   "abbr": "ccgydx",
-   "featured": true,
-   "status": "active",
-   "file": "ccut.json",
-   "units": [
-    {
-     "id": "教务处",
-     "name": "教务处",
-     "count": 3
-    },
-    {
-     "id": "材料科学与工程学院",
-     "name": "材料科学与工程学院",
-     "count": 0
-    },
-    {
-     "id": "电气与电子工程学院",
-     "name": "电气与电子工程学院",
-     "count": 0
-    },
-    {
-     "id": "化学与生命科学学院",
-     "name": "化学与生命科学学院",
-     "count": 0
-    },
-    {
-     "id": "外国语学院",
-     "name": "外国语学院",
-     "count": 0
-    }
-   ],
-   "total": 3
-  },
-  {
    "id": "tongji",
    "name": "同济大学",
    "province": "上海市",
@@ -23548,60 +24068,6 @@
    "total": 4
   },
   {
-   "id": "fudan",
-   "name": "复旦大学",
-   "province": "上海市",
-   "level": "本科",
-   "code": "4131010246",
-   "pinyin": "fudandaxue",
-   "abbr": "fddx",
-   "featured": true,
-   "tags": [
-    "双一流",
-    "教育部直属"
-   ],
-   "status": "active",
-   "file": "fudan.json",
-   "units": [
-    {
-     "id": "生命科学学院",
-     "name": "生命科学学院",
-     "count": 5
-    },
-    {
-     "id": "教务",
-     "name": "教务",
-     "count": 3
-    },
-    {
-     "id": "法学院",
-     "name": "法学院",
-     "count": 1
-    },
-    {
-     "id": "大数据学院",
-     "name": "大数据学院",
-     "count": 0
-    },
-    {
-     "id": "化学系",
-     "name": "化学系",
-     "count": 0
-    },
-    {
-     "id": "计算与智能创新学院",
-     "name": "计算与智能创新学院",
-     "count": 0
-    },
-    {
-     "id": "数学科学学院",
-     "name": "数学科学学院",
-     "count": 0
-    }
-   ],
-   "total": 9
-  },
-  {
    "id": "4133013023",
    "name": "杭州医学院",
    "province": "浙江省",
@@ -23691,47 +24157,6 @@
     }
    ],
    "total": 3
-  },
-  {
-   "id": "fjtcm",
-   "name": "福建中医药大学",
-   "province": "福建省",
-   "city": "福州市",
-   "level": "本科",
-   "code": "4135010393",
-   "pinyin": "fujianzhongyiyaodaxue",
-   "abbr": "fjzyydx",
-   "featured": true,
-   "status": "active",
-   "file": "fjtcm.json",
-   "units": [
-    {
-     "id": "教务处",
-     "name": "教务处",
-     "count": 9
-    },
-    {
-     "id": "护理学院",
-     "name": "护理学院",
-     "count": 0
-    },
-    {
-     "id": "马克思主义学院",
-     "name": "马克思主义学院",
-     "count": 0
-    },
-    {
-     "id": "人文与管理学院",
-     "name": "人文与管理学院",
-     "count": 0
-    },
-    {
-     "id": "针灸推拿学院",
-     "name": "针灸推拿学院",
-     "count": 0
-    }
-   ],
-   "total": 9
   },
   {
    "id": "uibe",
@@ -24585,61 +25010,6 @@
     }
    ],
    "total": 8
-  },
-  {
-   "id": "jiangnan",
-   "name": "江南大学",
-   "province": "江苏省",
-   "city": "无锡市",
-   "level": "本科",
-   "code": "4132010295",
-   "pinyin": "jiangnandaxue",
-   "abbr": "jndx",
-   "featured": true,
-   "tags": [
-    "双一流",
-    "教育部直属"
-   ],
-   "status": "active",
-   "file": "jiangnan.json",
-   "units": [
-    {
-     "id": "教务处",
-     "name": "教务处",
-     "count": 9
-    },
-    {
-     "id": "环境与生态学院",
-     "name": "环境与生态学院",
-     "count": 0
-    },
-    {
-     "id": "人工智能与计算机学院",
-     "name": "人工智能与计算机学院",
-     "count": 0
-    },
-    {
-     "id": "人文学院",
-     "name": "人文学院",
-     "count": 0
-    },
-    {
-     "id": "商学院",
-     "name": "商学院",
-     "count": 0
-    },
-    {
-     "id": "生物工程学院",
-     "name": "生物工程学院",
-     "count": 0
-    },
-    {
-     "id": "食品学院",
-     "name": "食品学院",
-     "count": 0
-    }
-   ],
-   "total": 9
   },
   {
    "id": "4123013296",
@@ -25708,61 +26078,6 @@
    "total": 9
   },
   {
-   "id": "csu",
-   "name": "中南大学",
-   "province": "湖南省",
-   "city": "长沙市",
-   "level": "本科",
-   "code": "4143010533",
-   "pinyin": "zhongnandaxue",
-   "abbr": "zndx",
-   "featured": true,
-   "tags": [
-    "双一流",
-    "教育部直属"
-   ],
-   "status": "active",
-   "file": "csu.json",
-   "units": [
-    {
-     "id": "教务",
-     "name": "教务",
-     "count": 1
-    },
-    {
-     "id": "法学院",
-     "name": "法学院",
-     "count": 0
-    },
-    {
-     "id": "公共管理学院",
-     "name": "公共管理学院",
-     "count": 0
-    },
-    {
-     "id": "生命科学学院",
-     "name": "生命科学学院",
-     "count": 0
-    },
-    {
-     "id": "数学与统计学院",
-     "name": "数学与统计学院",
-     "count": 0
-    },
-    {
-     "id": "物理学院",
-     "name": "物理学院",
-     "count": 0
-    },
-    {
-     "id": "自动化学院",
-     "name": "自动化学院",
-     "count": 0
-    }
-   ],
-   "total": 1
-  },
-  {
    "id": "4161010828",
    "name": "陕西工业职业技术大学",
    "province": "陕西省",
@@ -26091,6 +26406,50 @@
    "total": 4
   },
   {
+   "id": "bucm",
+   "name": "北京中医药大学",
+   "province": "北京市",
+   "level": "本科",
+   "code": "4111010026",
+   "pinyin": "beijingzhongyiyaodaxue",
+   "abbr": "bjzyydx",
+   "featured": true,
+   "tags": [
+    "双一流",
+    "教育部直属"
+   ],
+   "status": "active",
+   "file": "bucm.json",
+   "units": [
+    {
+     "id": "岐黄学院",
+     "name": "岐黄学院",
+     "count": 6
+    },
+    {
+     "id": "中医学院",
+     "name": "中医学院",
+     "count": 4
+    },
+    {
+     "id": "教务",
+     "name": "教务",
+     "count": 1
+    },
+    {
+     "id": "管理学院",
+     "name": "管理学院",
+     "count": 0
+    },
+    {
+     "id": "未来医学学院",
+     "name": "未来医学学院",
+     "count": 0
+    }
+   ],
+   "total": 11
+  },
+  {
    "id": "4134013340",
    "name": "安徽工商职业学院",
    "province": "安徽省",
@@ -26208,57 +26567,6 @@
    "total": 7
   },
   {
-   "id": "gdut",
-   "name": "广东工业大学",
-   "province": "广东省",
-   "city": "广州市",
-   "level": "本科",
-   "code": "4144011845",
-   "pinyin": "guangdonggongyedaxue",
-   "abbr": "gdgydx",
-   "featured": true,
-   "status": "active",
-   "file": "gdut.json",
-   "units": [
-    {
-     "id": "教务处",
-     "name": "教务处",
-     "count": 8
-    },
-    {
-     "id": "法学院",
-     "name": "法学院",
-     "count": 0
-    },
-    {
-     "id": "管理学院",
-     "name": "管理学院",
-     "count": 0
-    },
-    {
-     "id": "集成电路学院",
-     "name": "集成电路学院",
-     "count": 0
-    },
-    {
-     "id": "外国语学院",
-     "name": "外国语学院",
-     "count": 0
-    },
-    {
-     "id": "信息工程学院",
-     "name": "信息工程学院",
-     "count": 0
-    },
-    {
-     "id": "自动化学院",
-     "name": "自动化学院",
-     "count": 0
-    }
-   ],
-   "total": 8
-  },
-  {
    "id": "4142012310",
    "name": "武昌理工学院",
    "province": "湖北省",
@@ -26291,57 +26599,6 @@
      "id": "教务",
      "name": "教务",
      "count": 6
-    }
-   ],
-   "total": 6
-  },
-  {
-   "id": "gzhu",
-   "name": "广州大学",
-   "province": "广东省",
-   "city": "广州市",
-   "level": "本科",
-   "code": "4144011078",
-   "pinyin": "guangzhoudaxue",
-   "abbr": "gzdx",
-   "featured": true,
-   "status": "active",
-   "file": "gzhu.json",
-   "units": [
-    {
-     "id": "教务处",
-     "name": "教务处",
-     "count": 6
-    },
-    {
-     "id": "公共管理学院",
-     "name": "公共管理学院",
-     "count": 0
-    },
-    {
-     "id": "人工智能学院",
-     "name": "人工智能学院",
-     "count": 0
-    },
-    {
-     "id": "人文学院",
-     "name": "人文学院",
-     "count": 0
-    },
-    {
-     "id": "生命科学学院",
-     "name": "生命科学学院",
-     "count": 0
-    },
-    {
-     "id": "体育学院",
-     "name": "体育学院",
-     "count": 0
-    },
-    {
-     "id": "外国语学院",
-     "name": "外国语学院",
-     "count": 0
     }
    ],
    "total": 6
@@ -26452,61 +26709,6 @@
     }
    ],
    "total": 10
-  },
-  {
-   "id": "chd",
-   "name": "长安大学",
-   "province": "陕西省",
-   "city": "西安市",
-   "level": "本科",
-   "code": "4161010710",
-   "pinyin": "changanndaxue",
-   "abbr": "cadx",
-   "featured": true,
-   "tags": [
-    "双一流",
-    "教育部直属"
-   ],
-   "status": "active",
-   "file": "chd.json",
-   "units": [
-    {
-     "id": "教务处",
-     "name": "教务处",
-     "count": 1
-    },
-    {
-     "id": "材料科学与工程学院",
-     "name": "材料科学与工程学院",
-     "count": 0
-    },
-    {
-     "id": "地质工程与测绘学院",
-     "name": "地质工程与测绘学院",
-     "count": 0
-    },
-    {
-     "id": "马克思主义学院",
-     "name": "马克思主义学院",
-     "count": 0
-    },
-    {
-     "id": "能源与电气工程学院",
-     "name": "能源与电气工程学院",
-     "count": 0
-    },
-    {
-     "id": "外国语学院",
-     "name": "外国语学院",
-     "count": 0
-    },
-    {
-     "id": "信息工程学院",
-     "name": "信息工程学院",
-     "count": 0
-    }
-   ],
-   "total": 1
   },
   {
    "id": "4251051351",
@@ -28760,60 +28962,6 @@
    "total": 15
   },
   {
-   "id": "ncu",
-   "name": "南昌大学",
-   "province": "江西省",
-   "city": "南昌市",
-   "level": "本科",
-   "code": "4136010403",
-   "pinyin": "nanchangdaxue",
-   "abbr": "ncdx",
-   "featured": true,
-   "tags": [
-    "双一流"
-   ],
-   "status": "active",
-   "file": "ncu.json",
-   "units": [
-    {
-     "id": "教务处",
-     "name": "教务处",
-     "count": 1
-    },
-    {
-     "id": "法学院",
-     "name": "法学院",
-     "count": 0
-    },
-    {
-     "id": "软件学院",
-     "name": "软件学院",
-     "count": 0
-    },
-    {
-     "id": "数学与计算机学院",
-     "name": "数学与计算机学院",
-     "count": 0
-    },
-    {
-     "id": "外国语学院",
-     "name": "外国语学院",
-     "count": 0
-    },
-    {
-     "id": "信息工程学院",
-     "name": "信息工程学院",
-     "count": 0
-    },
-    {
-     "id": "资源与环境学院",
-     "name": "资源与环境学院",
-     "count": 0
-    }
-   ],
-   "total": 1
-  },
-  {
    "id": "4137012332",
    "name": "烟台南山学院",
    "province": "山东省",
@@ -29319,59 +29467,6 @@
    "total": 5
   },
   {
-   "id": "bjut",
-   "name": "北京工业大学",
-   "province": "北京市",
-   "level": "本科",
-   "code": "4111010005",
-   "pinyin": "beijinggongyedaxue",
-   "abbr": "bjgydx",
-   "featured": true,
-   "tags": [
-    "双一流"
-   ],
-   "status": "active",
-   "file": "bjut.json",
-   "units": [
-    {
-     "id": "教务处",
-     "name": "教务处",
-     "count": 3
-    },
-    {
-     "id": "创新创业学院",
-     "name": "创新创业学院",
-     "count": 0
-    },
-    {
-     "id": "机械工程学院",
-     "name": "机械工程学院",
-     "count": 0
-    },
-    {
-     "id": "计算机学院",
-     "name": "计算机学院",
-     "count": 0
-    },
-    {
-     "id": "经济与管理学院",
-     "name": "经济与管理学院",
-     "count": 0
-    },
-    {
-     "id": "马克思主义学院",
-     "name": "马克思主义学院",
-     "count": 0
-    },
-    {
-     "id": "社会学院",
-     "name": "社会学院",
-     "count": 0
-    }
-   ],
-   "total": 3
-  },
-  {
    "id": "4114010119",
    "name": "太原师范学院",
    "province": "山西省",
@@ -29486,50 +29581,6 @@
     }
    ],
    "total": 7
-  },
-  {
-   "id": "bucm",
-   "name": "北京中医药大学",
-   "province": "北京市",
-   "level": "本科",
-   "code": "4111010026",
-   "pinyin": "beijingzhongyiyaodaxue",
-   "abbr": "bjzyydx",
-   "featured": true,
-   "tags": [
-    "双一流",
-    "教育部直属"
-   ],
-   "status": "active",
-   "file": "bucm.json",
-   "units": [
-    {
-     "id": "教务",
-     "name": "教务",
-     "count": 1
-    },
-    {
-     "id": "管理学院",
-     "name": "管理学院",
-     "count": 0
-    },
-    {
-     "id": "岐黄学院",
-     "name": "岐黄学院",
-     "count": 0
-    },
-    {
-     "id": "未来医学学院",
-     "name": "未来医学学院",
-     "count": 0
-    },
-    {
-     "id": "中医学院",
-     "name": "中医学院",
-     "count": 0
-    }
-   ],
-   "total": 1
   },
   {
    "id": "4145011549",
@@ -30093,57 +30144,6 @@
     }
    ],
    "total": 6
-  },
-  {
-   "id": "gdufs",
-   "name": "广东外语外贸大学",
-   "province": "广东省",
-   "city": "广州市",
-   "level": "本科",
-   "code": "4144011846",
-   "pinyin": "guangdongwaiyuwaimaodaxue",
-   "abbr": "gdwywmdx",
-   "featured": true,
-   "status": "active",
-   "file": "gdufs.json",
-   "units": [
-    {
-     "id": "教务",
-     "name": "教务",
-     "count": 4
-    },
-    {
-     "id": "经济贸易学院",
-     "name": "经济贸易学院",
-     "count": 0
-    },
-    {
-     "id": "社会与公共管理学院",
-     "name": "社会与公共管理学院",
-     "count": 0
-    },
-    {
-     "id": "亚非语言文化学院",
-     "name": "亚非语言文化学院",
-     "count": 0
-    },
-    {
-     "id": "英语教育学院",
-     "name": "英语教育学院",
-     "count": 0
-    },
-    {
-     "id": "英语语言文化学院",
-     "name": "英语语言文化学院",
-     "count": 0
-    },
-    {
-     "id": "中国语言文化学院",
-     "name": "中国语言文化学院",
-     "count": 0
-    }
-   ],
-   "total": 4
   },
   {
    "id": "4161010728",

@@ -3,8 +3,8 @@
  "name": "北京外国语大学",
  "province": "北京市",
  "city": "",
- "generatedAt": "2026-12-30T09:25:14.031Z",
- "total": 32,
+ "generatedAt": "2026-12-30T17:27:28.644Z",
+ "total": 46,
  "bySource": [
   {
    "sourceId": "education-tzgg",
@@ -19,27 +19,32 @@
   {
    "sourceId": "info-tzgg",
    "sourceName": "信息科学技术学院·通知公告",
-   "count": 8
+   "count": 11
   },
   {
    "sourceId": "chem-tzgg",
    "sourceName": "法语语言文化学院·通知公告",
-   "count": 7
+   "count": 11
   },
   {
    "sourceId": "marxism-tzgg",
    "sourceName": "马克思主义学院·通知公告",
-   "count": 2
+   "count": 5
+  },
+  {
+   "sourceId": "sem-tzgg",
+   "sourceName": "国际商学院·通知公告",
+   "count": 4
   }
  ],
  "units": [
   {
-   "id": "欧洲语言文化学院",
-   "name": "欧洲语言文化学院",
+   "id": "法语语言文化学院",
+   "name": "法语语言文化学院",
    "sources": [
-    "欧洲语言文化学院·通知公告"
+    "法语语言文化学院·通知公告"
    ],
-   "count": 9
+   "count": 11
   },
   {
    "id": "信息科学技术学院",
@@ -47,15 +52,15 @@
    "sources": [
     "信息科学技术学院·通知公告"
    ],
-   "count": 8
+   "count": 11
   },
   {
-   "id": "法语语言文化学院",
-   "name": "法语语言文化学院",
+   "id": "欧洲语言文化学院",
+   "name": "欧洲语言文化学院",
    "sources": [
-    "法语语言文化学院·通知公告"
+    "欧洲语言文化学院·通知公告"
    ],
-   "count": 7
+   "count": 9
   },
   {
    "id": "教育学院",
@@ -71,13 +76,15 @@
    "sources": [
     "马克思主义学院·通知公告"
    ],
-   "count": 2
+   "count": 5
   },
   {
    "id": "国际商学院",
    "name": "国际商学院",
-   "sources": [],
-   "count": 0
+   "sources": [
+    "国际商学院·通知公告"
+   ],
+   "count": 4
   },
   {
    "id": "教务处",
@@ -133,56 +140,56 @@
  "sourceChecks": {
   "jwc-tzgg": {
    "name": "教务处·通知公告",
-   "checkedAt": "2026-12-14T04:12:57.237Z",
-   "lastSuccessAt": "2026-12-14T04:12:57.237Z",
+   "checkedAt": "2026-12-30T17:15:54.332Z",
+   "lastSuccessAt": "2026-12-30T17:15:54.332Z",
    "outcome": "ok",
    "status": 200,
    "items": 20
   },
   "info-tzgg": {
    "name": "信息科学技术学院·通知公告",
-   "checkedAt": "2026-12-14T04:12:55.341Z",
-   "lastSuccessAt": "2026-12-14T04:12:55.341Z",
+   "checkedAt": "2026-12-30T17:15:52.588Z",
+   "lastSuccessAt": "2026-12-30T17:15:52.588Z",
    "outcome": "ok",
    "status": 200,
    "items": 15
   },
   "chem-tzgg": {
    "name": "法语语言文化学院·通知公告",
-   "checkedAt": "2026-12-14T04:12:55.341Z",
-   "lastSuccessAt": "2026-12-14T04:12:55.341Z",
+   "checkedAt": "2026-12-30T17:15:52.588Z",
+   "lastSuccessAt": "2026-12-30T17:15:52.588Z",
    "outcome": "ok",
    "status": 200,
    "items": 17
   },
   "chem2-tzgg": {
    "name": "欧洲语言文化学院·通知公告",
-   "checkedAt": "2026-12-14T04:12:55.341Z",
-   "lastSuccessAt": "2026-12-14T04:12:55.341Z",
+   "checkedAt": "2026-12-30T17:15:52.588Z",
+   "lastSuccessAt": "2026-12-30T17:15:52.588Z",
    "outcome": "ok",
    "status": 200,
    "items": 25
   },
   "marxism-tzgg": {
    "name": "马克思主义学院·通知公告",
-   "checkedAt": "2026-12-14T04:12:55.341Z",
-   "lastSuccessAt": "2026-12-14T04:12:55.341Z",
+   "checkedAt": "2026-12-30T17:15:52.588Z",
+   "lastSuccessAt": "2026-12-30T17:15:52.588Z",
    "outcome": "ok",
    "status": 200,
    "items": 26
   },
   "education-tzgg": {
    "name": "教育学院·通知公告",
-   "checkedAt": "2026-12-14T04:12:55.341Z",
-   "lastSuccessAt": "2026-12-14T04:12:55.341Z",
+   "checkedAt": "2026-12-30T17:15:52.588Z",
+   "lastSuccessAt": "2026-12-30T17:15:52.588Z",
    "outcome": "ok",
    "status": 200,
    "items": 26
   },
   "sem-tzgg": {
    "name": "国际商学院·通知公告",
-   "checkedAt": "2026-12-14T04:12:55.341Z",
-   "lastSuccessAt": "2026-12-14T04:12:55.341Z",
+   "checkedAt": "2026-12-30T17:15:52.588Z",
+   "lastSuccessAt": "2026-12-30T17:15:52.588Z",
    "outcome": "ok",
    "status": 200,
    "items": 14
@@ -668,6 +675,216 @@
    "tier": "urgent",
    "firstSeenAt": "2026-12-14T04:12:55.352Z",
    "unit": "教育学院"
+  },
+  {
+   "id": "5f0ece2c4a12799c",
+   "sourceId": "chem-tzgg",
+   "sourceName": "法语语言文化学院·通知公告",
+   "school": "bfsu",
+   "title": "北京外国语大学法语语言文化学院关于接收2026年优秀应届本科毕业生免试攻读硕士学位工作方案",
+   "url": "http://french.bfsu.edu.cn/info/1053/5071.htm",
+   "date": "2025-09-05",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T17:15:52.637Z",
+   "unit": "法语语言文化学院"
+  },
+  {
+   "id": "452e74341204a979",
+   "sourceId": "info-tzgg",
+   "sourceName": "信息科学技术学院·通知公告",
+   "school": "bfsu",
+   "title": "信息科学技术学院2026年接收优秀应届本科毕业生免试攻读硕士研究生工作方案",
+   "url": "http://sist.bfsu.edu.cn/info/1401/4971.htm",
+   "date": "2025-09-04",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:15:52.637Z",
+   "unit": "信息科学技术学院"
+  },
+  {
+   "id": "97080b91f66e873b",
+   "sourceId": "marxism-tzgg",
+   "sourceName": "马克思主义学院·通知公告",
+   "school": "bfsu",
+   "title": "关于变更2026年马克思主义学院硕士研究生入学考试专业统考科目的重要通知",
+   "url": "https://marxism.bfsu.edu.cn/info/1095/8054.htm",
+   "date": "2025-06-25",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T17:15:52.637Z",
+   "unit": "马克思主义学院"
+  },
+  {
+   "id": "e8892488656c7155",
+   "sourceId": "info-tzgg",
+   "sourceName": "信息科学技术学院·通知公告",
+   "school": "bfsu",
+   "title": "北京外国语大学信息科学技术学院2025年硕士招生调剂复试准考名单",
+   "url": "http://sist.bfsu.edu.cn/info/1401/4441.htm",
+   "date": "2025-04-11",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:15:52.637Z",
+   "unit": "信息科学技术学院"
+  },
+  {
+   "id": "2eea5c92e21c6f6d",
+   "sourceId": "info-tzgg",
+   "sourceName": "信息科学技术学院·通知公告",
+   "school": "bfsu",
+   "title": "信息科学技术学院2025年硕士统考复试准考名单",
+   "url": "http://sist.bfsu.edu.cn/info/1401/4471.htm",
+   "date": "2025-03-21",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:15:52.637Z",
+   "unit": "信息科学技术学院"
+  },
+  {
+   "id": "b50aa07987f19393",
+   "sourceId": "chem-tzgg",
+   "sourceName": "法语语言文化学院·通知公告",
+   "school": "bfsu",
+   "title": "北京外国语大学法语语言文化学院2025年硕士统考复试准考名单",
+   "url": "http://french.bfsu.edu.cn/info/1053/4071.htm",
+   "date": "2025-03-21",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:15:52.637Z",
+   "unit": "法语语言文化学院"
+  },
+  {
+   "id": "8e642a608088f10d",
+   "sourceId": "marxism-tzgg",
+   "sourceName": "马克思主义学院·通知公告",
+   "school": "bfsu",
+   "title": "北京外国语大学马克思主义学院2025年硕士统考复试准考名单",
+   "url": "https://marxism.bfsu.edu.cn/info/1095/5994.htm",
+   "date": "2025-03-20",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:15:52.637Z",
+   "unit": "马克思主义学院"
+  },
+  {
+   "id": "7127db3496f20728",
+   "sourceId": "chem-tzgg",
+   "sourceName": "法语语言文化学院·通知公告",
+   "school": "bfsu",
+   "title": "法语语言文化学院2025年接收推免生考试录取结果公示",
+   "url": "http://french.bfsu.edu.cn/info/1053/3211.htm",
+   "date": "2024-09-30",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T17:15:52.637Z",
+   "unit": "法语语言文化学院"
+  },
+  {
+   "id": "3c21b6ef86d58159",
+   "sourceId": "chem-tzgg",
+   "sourceName": "法语语言文化学院·通知公告",
+   "school": "bfsu",
+   "title": "法语语言文化学院2025年接收优秀应届本科生免试攻读硕士学位研究生准考名单",
+   "url": "http://french.bfsu.edu.cn/info/1053/3191.htm",
+   "date": "2024-09-19",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T17:15:52.637Z",
+   "unit": "法语语言文化学院"
+  },
+  {
+   "id": "39b1e3734e0e8e2a",
+   "sourceId": "marxism-tzgg",
+   "sourceName": "马克思主义学院·通知公告",
+   "school": "bfsu",
+   "title": "北京外国语大学马克思主义学院2024年硕士统考复试准考名单",
+   "url": "https://marxism.bfsu.edu.cn/info/1095/3443.htm",
+   "date": "2024-03-25",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:15:52.637Z",
+   "unit": "马克思主义学院"
+  },
+  {
+   "id": "b5ee5a75bfa7a630",
+   "sourceId": "sem-tzgg",
+   "sourceName": "国际商学院·通知公告",
+   "school": "bfsu",
+   "title": "2027年北京外国语大学国际商学院推免考试准考名单公示（专项计划）",
+   "url": "http://ibs.bfsu.edu.cn/info/1491/47901.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T17:15:52.637Z",
+   "unit": "国际商学院"
+  },
+  {
+   "id": "bf64a9744a568be7",
+   "sourceId": "sem-tzgg",
+   "sourceName": "国际商学院·通知公告",
+   "school": "bfsu",
+   "title": "2027年北京外国语大学国际商学院推免考试准考名单公示",
+   "url": "http://ibs.bfsu.edu.cn/info/1491/47891.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T17:15:52.637Z",
+   "unit": "国际商学院"
+  },
+  {
+   "id": "3c05e2a301abde8f",
+   "sourceId": "sem-tzgg",
+   "sourceName": "国际商学院·通知公告",
+   "school": "bfsu",
+   "title": "北京外国语大学国际商学院2027年推免工作方案",
+   "url": "http://ibs.bfsu.edu.cn/info/1491/47771.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T17:15:52.637Z",
+   "unit": "国际商学院"
+  },
+  {
+   "id": "410b0b7bbdbb3797",
+   "sourceId": "sem-tzgg",
+   "sourceName": "国际商学院·通知公告",
+   "school": "bfsu",
+   "title": "2027年国际商学院接收推免生（含直博生）工作方案",
+   "url": "http://ibs.bfsu.edu.cn/info/1491/47761.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T17:15:52.637Z",
+   "unit": "国际商学院"
   }
  ]
 }

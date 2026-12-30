@@ -3,13 +3,33 @@
  "name": "复旦大学",
  "province": "上海市",
  "city": "",
- "generatedAt": "2026-12-30T09:25:14.031Z",
- "total": 9,
+ "generatedAt": "2026-12-30T17:27:28.644Z",
+ "total": 24,
  "bySource": [
+  {
+   "sourceId": "chemistry-tzgg",
+   "sourceName": "化学系·通知公告",
+   "count": 5
+  },
   {
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
+   "count": 4
+  },
+  {
+   "sourceId": "math-tzgg",
+   "sourceName": "数学科学学院·通知公告",
    "count": 3
+  },
+  {
+   "sourceId": "sds-xwgg",
+   "sourceName": "大数据学院·新闻公告",
+   "count": 1
+  },
+  {
+   "sourceId": "cs-zytz",
+   "sourceName": "计算与智能创新学院·重要通知",
+   "count": 5
   },
   {
    "sourceId": "law-tzgg",
@@ -24,6 +44,22 @@
  ],
  "units": [
   {
+   "id": "化学系",
+   "name": "化学系",
+   "sources": [
+    "化学系·通知公告"
+   ],
+   "count": 5
+  },
+  {
+   "id": "计算与智能创新学院",
+   "name": "计算与智能创新学院",
+   "sources": [
+    "计算与智能创新学院·重要通知"
+   ],
+   "count": 5
+  },
+  {
    "id": "生命科学学院",
    "name": "生命科学学院",
    "sources": [
@@ -37,7 +73,23 @@
    "sources": [
     "教务·通知公告"
    ],
+   "count": 4
+  },
+  {
+   "id": "数学科学学院",
+   "name": "数学科学学院",
+   "sources": [
+    "数学科学学院·通知公告"
+   ],
    "count": 3
+  },
+  {
+   "id": "大数据学院",
+   "name": "大数据学院",
+   "sources": [
+    "大数据学院·新闻公告"
+   ],
+   "count": 1
   },
   {
    "id": "法学院",
@@ -46,30 +98,6 @@
     "法学院·通知公告"
    ],
    "count": 1
-  },
-  {
-   "id": "大数据学院",
-   "name": "大数据学院",
-   "sources": [],
-   "count": 0
-  },
-  {
-   "id": "化学系",
-   "name": "化学系",
-   "sources": [],
-   "count": 0
-  },
-  {
-   "id": "计算与智能创新学院",
-   "name": "计算与智能创新学院",
-   "sources": [],
-   "count": 0
-  },
-  {
-   "id": "数学科学学院",
-   "name": "数学科学学院",
-   "sources": [],
-   "count": 0
   }
  ],
  "sourceCatalog": [
@@ -119,62 +147,158 @@
  "sourceChecks": {
   "jwc-tzgg": {
    "name": "教务·通知公告",
-   "checkedAt": "2026-12-14T04:15:02.472Z",
-   "lastSuccessAt": "2026-12-08T15:55:05.240Z",
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-30T17:19:51.653Z",
+   "lastSuccessAt": "2026-12-30T17:19:51.653Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 7
   },
   "cs-zytz": {
    "name": "计算与智能创新学院·重要通知",
-   "checkedAt": "2026-12-14T04:14:59.261Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-30T17:19:46.665Z",
+   "lastSuccessAt": "2026-12-30T17:19:46.665Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 14
   },
   "math-tzgg": {
    "name": "数学科学学院·通知公告",
-   "checkedAt": "2026-12-14T04:14:59.261Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-30T17:19:46.665Z",
+   "lastSuccessAt": "2026-12-30T17:19:46.665Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 14
   },
   "chemistry-tzgg": {
    "name": "化学系·通知公告",
-   "checkedAt": "2026-12-14T04:14:59.261Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-30T17:19:46.665Z",
+   "lastSuccessAt": "2026-12-30T17:19:46.665Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 14
   },
   "life-tzgg": {
    "name": "生命科学学院·通知公告",
-   "checkedAt": "2026-12-14T04:14:59.261Z",
-   "lastSuccessAt": "2026-12-14T04:14:59.261Z",
+   "checkedAt": "2026-12-30T17:19:46.665Z",
+   "lastSuccessAt": "2026-12-30T17:19:46.665Z",
    "outcome": "ok",
    "status": 200,
    "items": 14
   },
   "law-tzgg": {
    "name": "法学院·通知公告",
-   "checkedAt": "2026-12-14T04:14:59.261Z",
-   "lastSuccessAt": "2026-12-14T04:14:59.261Z",
+   "checkedAt": "2026-12-30T17:19:46.665Z",
+   "lastSuccessAt": "2026-12-30T17:19:46.665Z",
    "outcome": "ok",
    "status": 200,
    "items": 14
   },
   "sds-xwgg": {
    "name": "大数据学院·新闻公告",
-   "checkedAt": "2026-12-14T04:14:59.261Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-30T17:19:46.665Z",
+   "lastSuccessAt": "2026-12-30T17:19:46.665Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 14
   }
  },
  "items": [
+  {
+   "id": "eb3ba5cd9ab335c8",
+   "sourceId": "chemistry-tzgg",
+   "sourceName": "化学系·通知公告",
+   "school": "fudan",
+   "title": "关于2026年12月研究生学历、学位证书领取通知",
+   "url": "https://chemistry.fudan.edu.cn/5e/cc/c45208a810700/page.htm",
+   "date": "2026-12-30",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "attachments": [
+    {
+     "name": "附件1：委托书（模板） (1) (1) (1) (1) (1) (1).docx",
+     "url": "https://chemistry.fudan.edu.cn/_upload/article/files/1c/c4/ddfd53014485b96e6dfedf9f6b20/0373aeae-35c0-40b3-9720-08208fa2b885.docx"
+    }
+   ],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T17:19:46.721Z",
+   "unit": "化学系"
+  },
+  {
+   "id": "7ed4cb53f8a25edc",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "fudan",
+   "title": "关于集中开展部分“X+AI”双学士学位复合型人才培养项目遴选工作的通知",
+   "url": "https://jwc.fudan.edu.cn/5a/26/c25325a809510/page.htm",
+   "date": "2026-12-21",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T17:19:51.696Z",
+   "unit": "教务"
+  },
+  {
+   "id": "b38b4846cee3ed12",
+   "sourceId": "math-tzgg",
+   "sourceName": "数学科学学院·通知公告",
+   "school": "fudan",
+   "title": "本科生期末考试安排（2026年秋）",
+   "url": "https://math.fudan.edu.cn/4d/53/c30286a806227/page.htm",
+   "date": "2026-12-10",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T17:19:46.721Z",
+   "unit": "数学科学学院"
+  },
+  {
+   "id": "c748a8243f3c5f7e",
+   "sourceId": "sds-xwgg",
+   "sourceName": "大数据学院·新闻公告",
+   "school": "fudan",
+   "title": "喜报｜大数据学院学子在2026年全国大学生数学建模竞赛中获佳绩",
+   "url": "https://sds.fudan.edu.cn/41/a3/c17412a803235/page.htm",
+   "date": "2026-11-25",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:19:46.721Z",
+   "unit": "大数据学院"
+  },
+  {
+   "id": "a690ec65b3988a4e",
+   "sourceId": "math-tzgg",
+   "sourceName": "数学科学学院·通知公告",
+   "school": "fudan",
+   "title": "复旦大学数学学科学位论文写作和学术道德规范讲座",
+   "url": "https://math.fudan.edu.cn/36/38/c30286a800312/page.htm",
+   "date": "2026-11-20",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T17:19:46.721Z",
+   "unit": "数学科学学院"
+  },
+  {
+   "id": "fca45a68f9ba8fd7",
+   "sourceId": "cs-zytz",
+   "sourceName": "计算与智能创新学院·重要通知",
+   "school": "fudan",
+   "title": "复旦大学计算与智能创新学院新增人工智能英文授课本科学位留学生项目学费收费标准公示",
+   "url": "https://cs.fudan.edu.cn/28/c7/c24257a796871/page.htm",
+   "date": "2026-10-29",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T17:19:46.721Z",
+   "unit": "计算与智能创新学院"
+  },
   {
    "id": "991f5643969f30c8",
    "sourceId": "jwc-tzgg",
@@ -237,6 +361,73 @@
    "unit": "教务"
   },
   {
+   "id": "8bff29ffa5526d28",
+   "sourceId": "cs-zytz",
+   "sourceName": "计算与智能创新学院·重要通知",
+   "school": "fudan",
+   "title": "复旦大学计算与智能创新学院2027年推免生招生选拔（第三轮）工作通知",
+   "url": "https://cs.fudan.edu.cn/1a/fa/c24257a793338/page.htm",
+   "date": "2026-10-08",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T17:19:46.721Z",
+   "unit": "计算与智能创新学院"
+  },
+  {
+   "id": "51f82a05991e3f4f",
+   "sourceId": "cs-zytz",
+   "sourceName": "计算与智能创新学院·重要通知",
+   "school": "fudan",
+   "title": "复旦大学计算与智能创新学院2027年推免生招生选拔（第二轮）工作通知",
+   "url": "https://cs.fudan.edu.cn/18/09/c24257a792585/page.htm",
+   "date": "2026-09-27",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T17:19:46.721Z",
+   "unit": "计算与智能创新学院"
+  },
+  {
+   "id": "ac61dbc697b33ed4",
+   "sourceId": "math-tzgg",
+   "sourceName": "数学科学学院·通知公告",
+   "school": "fudan",
+   "title": "复旦大学数学科学学院2027年部分专业接收推免研究生报名通知",
+   "url": "https://math.fudan.edu.cn/17/eb/c30286a792555/page.htm",
+   "date": "2026-09-25",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "actionUrl": "http://math.fudan.edu.cn/xxgk/list.htm",
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T17:19:46.721Z",
+   "unit": "数学科学学院"
+  },
+  {
+   "id": "d072eb2ecee4913b",
+   "sourceId": "chemistry-tzgg",
+   "sourceName": "化学系·通知公告",
+   "school": "fudan",
+   "title": "关于2026年9月研究生学历、学位证书领取通知",
+   "url": "https://chemistry.fudan.edu.cn/17/a2/c45208a792482/page.htm",
+   "date": "2026-09-24",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "attachments": [
+    {
+     "name": "附件1：委托书（模板） (1) (1) (1) (1) (1) (1).docx",
+     "url": "https://chemistry.fudan.edu.cn/_upload/article/files/68/bf/23c00f7242f1add2b322c3ec379a/acfba8e9-6395-4c9d-9747-75ba7cda564b.docx"
+    }
+   ],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T17:19:46.721Z",
+   "unit": "化学系"
+  },
+  {
    "id": "9b767b89df4acbd3",
    "sourceId": "life-tzgg",
    "sourceName": "生命科学学院·通知公告",
@@ -250,6 +441,50 @@
    "tier": "digest",
    "firstSeenAt": "2026-12-14T04:14:59.272Z",
    "unit": "生命科学学院"
+  },
+  {
+   "id": "18519801e5988f35",
+   "sourceId": "cs-zytz",
+   "sourceName": "计算与智能创新学院·重要通知",
+   "school": "fudan",
+   "title": "复旦大学计算与智能创新学院推荐优秀本科毕业生免试攻读研究生工作实施办法",
+   "url": "https://cs.fudan.edu.cn/0b/2a/c24257a789290/page.htm",
+   "date": "2026-09-01",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:19:46.721Z",
+   "unit": "计算与智能创新学院"
+  },
+  {
+   "id": "7525fd864b86c7cd",
+   "sourceId": "chemistry-tzgg",
+   "sourceName": "化学系·通知公告",
+   "school": "fudan",
+   "title": "复旦大学化学系关于推荐 2027 届优秀本科毕业生免试攻读研究生工作的实施细则",
+   "url": "https://chemistry.fudan.edu.cn/0a/76/c45208a789110/page.htm",
+   "date": "2026-08-31",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "attachments": [
+    {
+     "name": "化学系2027届推荐优秀应届本科毕业生免试攻读研究生工作实施细则.pdf",
+     "url": "https://chemistry.fudan.edu.cn/_upload/article/files/10/8b/82c626b3473a9797465a50ff1370/478b1c74-b97c-41c0-b3c5-7e2cb399447a.pdf"
+    },
+    {
+     "name": "附件2 正在修读课程列表及获得“优秀营员 ”情况.docx",
+     "url": "https://chemistry.fudan.edu.cn/_upload/article/files/10/8b/82c626b3473a9797465a50ff1370/a1fc1ed5-e573-4ebd-a949-6f22d4db13e9.docx"
+    },
+    {
+     "name": "附件3 ”综合发展潜力”评定表.docx",
+     "url": "https://chemistry.fudan.edu.cn/_upload/article/files/10/8b/82c626b3473a9797465a50ff1370/89067f50-63f5-4652-8aed-a36a88fa7874.docx"
+    }
+   ],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:19:46.721Z",
+   "unit": "化学系"
   },
   {
    "id": "ef4b9de735ef3437",
@@ -295,6 +530,57 @@
    "tier": "urgent",
    "firstSeenAt": "2026-12-14T04:14:59.272Z",
    "unit": "生命科学学院"
+  },
+  {
+   "id": "0b04f678815d7601",
+   "sourceId": "chemistry-tzgg",
+   "sourceName": "化学系·通知公告",
+   "school": "fudan",
+   "title": "关于2026年6月研究生学历、学位证书领取通知",
+   "url": "https://chemistry.fudan.edu.cn/f9/a3/c45208a784803/page.htm",
+   "date": "2026-06-30",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "attachments": [
+    {
+     "name": "附件1：委托书（模板） (1) (1) (1) (1) (1) (1).docx",
+     "url": "https://chemistry.fudan.edu.cn/_upload/article/files/f4/d3/635a1dd1462ab15c2236681b62e0/15f7e677-b4af-4e8b-b7b0-69b9287870b8.docx"
+    }
+   ],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T17:19:46.721Z",
+   "unit": "化学系"
+  },
+  {
+   "id": "d5486ac7887d5075",
+   "sourceId": "chemistry-tzgg",
+   "sourceName": "化学系·通知公告",
+   "school": "fudan",
+   "title": "化学系2026年全国优秀大学生夏令营报名通知",
+   "url": "https://chemistry.fudan.edu.cn/f0/f1/c45208a782577/page.htm",
+   "date": "2026-06-09",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:19:46.721Z",
+   "unit": "化学系"
+  },
+  {
+   "id": "b7ca15c5b400f309",
+   "sourceId": "cs-zytz",
+   "sourceName": "计算与智能创新学院·重要通知",
+   "school": "fudan",
+   "title": "复旦大学计算与智能创新学院2025-2026学年第一学期本科生优秀学生奖学金（毕业生奖学金）评定方案",
+   "url": "https://cs.fudan.edu.cn/d8/dc/c24257a776412/page.htm",
+   "date": "2026-04-15",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T17:19:46.721Z",
+   "unit": "计算与智能创新学院"
   },
   {
    "id": "ddcbd8306edf7ec3",

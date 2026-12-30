@@ -3,13 +3,33 @@
  "name": "大连民族大学",
  "province": "辽宁省",
  "city": "大连市",
- "generatedAt": "2026-12-30T09:25:14.031Z",
- "total": 11,
+ "generatedAt": "2026-12-30T17:27:28.644Z",
+ "total": 21,
  "bySource": [
   {
    "sourceId": "jwc-tzgg",
    "sourceName": "教务处·重要通知",
-   "count": 11
+   "count": 13
+  },
+  {
+   "sourceId": "cs-tzgg",
+   "sourceName": "计算机科学与工程学院·通知公告",
+   "count": 2
+  },
+  {
+   "sourceId": "math-tzgg",
+   "sourceName": "数学科学学院、预科教育学院·通知公告",
+   "count": 3
+  },
+  {
+   "sourceId": "physics-tzgg",
+   "sourceName": "物理与材料工程学院·通知公告",
+   "count": 2
+  },
+  {
+   "sourceId": "law-tzgg",
+   "sourceName": "文法学院·通知公告",
+   "count": 1
   }
  ],
  "units": [
@@ -19,31 +39,39 @@
    "sources": [
     "教务处·重要通知"
    ],
-   "count": 11
-  },
-  {
-   "id": "计算机科学与工程学院",
-   "name": "计算机科学与工程学院",
-   "sources": [],
-   "count": 0
+   "count": 13
   },
   {
    "id": "数学科学学院、预科教育学院",
    "name": "数学科学学院、预科教育学院",
-   "sources": [],
-   "count": 0
+   "sources": [
+    "数学科学学院、预科教育学院·通知公告"
+   ],
+   "count": 3
   },
   {
-   "id": "文法学院",
-   "name": "文法学院",
-   "sources": [],
-   "count": 0
+   "id": "计算机科学与工程学院",
+   "name": "计算机科学与工程学院",
+   "sources": [
+    "计算机科学与工程学院·通知公告"
+   ],
+   "count": 2
   },
   {
    "id": "物理与材料工程学院",
    "name": "物理与材料工程学院",
-   "sources": [],
-   "count": 0
+   "sources": [
+    "物理与材料工程学院·通知公告"
+   ],
+   "count": 2
+  },
+  {
+   "id": "文法学院",
+   "name": "文法学院",
+   "sources": [
+    "文法学院·通知公告"
+   ],
+   "count": 1
   }
  ],
  "sourceCatalog": [
@@ -81,14 +109,135 @@
  "sourceChecks": {
   "jwc-tzgg": {
    "name": "教务处·重要通知",
-   "checkedAt": "2026-12-14T04:14:31.484Z",
-   "lastSuccessAt": "2026-12-13T23:32:40.226Z",
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-30T17:18:48.786Z",
+   "lastSuccessAt": "2026-12-30T17:18:48.786Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 20
+  },
+  "math-tzgg": {
+   "name": "数学科学学院、预科教育学院·通知公告",
+   "checkedAt": "2026-12-30T17:18:46.743Z",
+   "lastSuccessAt": "2026-12-30T17:18:46.743Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 20
+  },
+  "law-tzgg": {
+   "name": "文法学院·通知公告",
+   "checkedAt": "2026-12-30T17:18:46.743Z",
+   "lastSuccessAt": "2026-12-30T17:18:46.743Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 41
+  },
+  "cs-tzgg": {
+   "name": "计算机科学与工程学院·通知公告",
+   "checkedAt": "2026-12-30T17:18:46.743Z",
+   "lastSuccessAt": "2026-12-30T17:18:46.743Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 44
+  },
+  "physics-tzgg": {
+   "name": "物理与材料工程学院·通知公告",
+   "checkedAt": "2026-12-30T17:18:46.743Z",
+   "lastSuccessAt": "2026-12-30T17:18:46.743Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 15
   }
  },
  "items": [
+  {
+   "id": "10e9465706dff220",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务处·重要通知",
+   "school": "dlnu",
+   "title": "关于做好2027年3月全国计算机等级考试（NCRE）报名工作的通知",
+   "url": "https://jw.dlnu.edu.cn/info/1007/2223.htm",
+   "date": "2026-12-23",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2027-03-08",
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T17:18:48.829Z",
+   "unit": "教务处"
+  },
+  {
+   "id": "63c4683c951a6c27",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务处·重要通知",
+   "school": "dlnu",
+   "title": "关于做好2027届本科毕业设计（论文）工作的通知",
+   "url": "https://jw.dlnu.edu.cn/info/1007/2222.htm",
+   "date": "2026-12-21",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "attachments": [
+    {
+     "name": "附件1.本科毕业设计（论文）资格审查未通过学生名单.doc",
+     "url": "https://jw.dlnu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=2075885146&wbfileid=17559678"
+    },
+    {
+     "name": "附件3.大连民族大学优秀毕业设计（论文）撰写规范.docx",
+     "url": "https://jw.dlnu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=2075885146&wbfileid=17559679"
+    },
+    {
+     "name": "附件2.辽宁省本科毕业论文（设计）抽检工作实施细则（试行）.pdf",
+     "url": "https://jw.dlnu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=2075885146&wbfileid=17559680"
+    },
+    {
+     "name": "附件4-拟题汇总表.xlsx",
+     "url": "https://jw.dlnu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=2075885146&wbfileid=17559681"
+    }
+   ],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:18:48.829Z",
+   "unit": "教务处"
+  },
+  {
+   "id": "e029d8a011abb0d9",
+   "sourceId": "cs-tzgg",
+   "sourceName": "计算机科学与工程学院·通知公告",
+   "school": "dlnu",
+   "title": "关于2027年全国硕士研究生招生考试（初试）考点部分楼宇封闭的通知",
+   "url": "https://new.dlnu.edu.cn/info/1046/35330.htm",
+   "date": "2026-12-15",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T17:18:46.782Z",
+   "unit": "计算机科学与工程学院"
+  },
+  {
+   "id": "ed69642902a94af4",
+   "sourceId": "cs-tzgg",
+   "sourceName": "计算机科学与工程学院·通知公告",
+   "school": "dlnu",
+   "title": "2027年全国硕士研究生招生考试（初试）大连民族大学考点考前提示（一）",
+   "url": "https://new.dlnu.edu.cn/info/1046/35327.htm",
+   "date": "2026-12-15",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "attachments": [
+    {
+     "name": "1.2027年全国硕士研究生招生考试考场规则.docx",
+     "url": "https://new.dlnu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1774605320&wbfileid=17559450"
+    },
+    {
+     "name": "2.考生诚信考试承诺书.docx",
+     "url": "https://new.dlnu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1774605320&wbfileid=17559451"
+    }
+   ],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T17:18:46.782Z",
+   "unit": "计算机科学与工程学院"
+  },
   {
    "id": "9ec3a69b5e1225eb",
    "sourceId": "jwc-tzgg",
@@ -253,6 +402,109 @@
    "tier": "urgent",
    "firstSeenAt": "2026-12-13T23:32:40.234Z",
    "unit": "教务处"
+  },
+  {
+   "id": "024a9e7811fb5be2",
+   "sourceId": "math-tzgg",
+   "sourceName": "数学科学学院、预科教育学院·通知公告",
+   "school": "dlnu",
+   "title": "我院学生团队在2024年全国大学生数学建模竞赛（辽宁赛区）中荣获佳绩",
+   "url": "https://math.dlnu.edu.cn/info/1034/2357.htm",
+   "date": "2024-10-17",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:18:46.782Z",
+   "unit": "数学科学学院、预科教育学院"
+  },
+  {
+   "id": "07ab51d896f8d283",
+   "sourceId": "math-tzgg",
+   "sourceName": "数学科学学院、预科教育学院·通知公告",
+   "school": "dlnu",
+   "title": "2024高教社杯全国大学生数学建模报名及校内选拔赛通知",
+   "url": "https://math.dlnu.edu.cn/info/1034/2330.htm",
+   "date": "2024-06-20",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2024-06-30",
+   "attachments": [
+    {
+     "name": "2024年“高教社”杯全国大学生数学建模竞赛校内选拔赛通知 .doc",
+     "url": "https://math.dlnu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1569886694&wbfileid=11991022"
+    }
+   ],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:18:46.782Z",
+   "unit": "数学科学学院、预科教育学院"
+  },
+  {
+   "id": "21b3fd2c7cdab60d",
+   "sourceId": "math-tzgg",
+   "sourceName": "数学科学学院、预科教育学院·通知公告",
+   "school": "dlnu",
+   "title": "关于组织开展2024年“挑战杯”辽宁省大学生课外学术科技作品竞赛校内选拔赛的通知",
+   "url": "https://new.dlnu.edu.cn/cxcyjyxy/info/1018/1138.htm",
+   "date": "2024-04-17",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "attachments": [
+    {
+     "name": "附件1 项目初审排序表.xls",
+     "url": "https://new.dlnu.edu.cn/__local/F/DE/7A/E1C248340057E6D5B47EE9F02FF_3BC3D13B_4C00.xls?e=.xls"
+    }
+   ],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:18:46.782Z",
+   "unit": "数学科学学院、预科教育学院"
+  },
+  {
+   "id": "bab4b5cbc1a65f78",
+   "sourceId": "physics-tzgg",
+   "sourceName": "物理与材料工程学院·通知公告",
+   "school": "dlnu",
+   "title": "关于做好2024届本科毕业设计（论文）工作的通知",
+   "url": "https://new.dlnu.edu.cn/wucai/info/1012/1174.htm",
+   "date": "2023-12-20",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:18:46.782Z",
+   "unit": "物理与材料工程学院"
+  },
+  {
+   "id": "a6adc94b84acb13d",
+   "sourceId": "physics-tzgg",
+   "sourceName": "物理与材料工程学院·通知公告",
+   "school": "dlnu",
+   "title": "关于做好2023年教育部本科毕业论文（设计） 抽检工作的通知",
+   "url": "https://new.dlnu.edu.cn/wucai/info/1012/1177.htm",
+   "date": "2023-09-06",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:18:46.782Z",
+   "unit": "物理与材料工程学院"
+  },
+  {
+   "id": "dlnu:af1c4ae5fb3f0f65",
+   "sourceId": "law-tzgg",
+   "sourceName": "文法学院·通知公告",
+   "school": "dlnu",
+   "title": "培养方案",
+   "url": "https://wenfa.dlnu.edu.cn/bksjy/pyfa.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:18:46.782Z",
+   "unit": "文法学院"
   }
  ]
 }

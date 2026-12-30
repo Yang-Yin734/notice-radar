@@ -3,18 +3,23 @@
  "name": "南京航空航天大学",
  "province": "江苏省",
  "city": "南京市",
- "generatedAt": "2026-12-30T09:25:14.031Z",
- "total": 66,
+ "generatedAt": "2026-12-30T17:27:28.644Z",
+ "total": 86,
  "bySource": [
   {
-   "sourceId": "econ-tzgg",
-   "sourceName": "经济与管理学院·通知公告",
-   "count": 10
+   "sourceId": "ee-tzgg",
+   "sourceName": "电子信息工程学院·通知公告",
+   "count": 12
   },
   {
    "sourceId": "aao-tzgg",
    "sourceName": "教务处·通知公告",
-   "count": 10
+   "count": 19
+  },
+  {
+   "sourceId": "econ-tzgg",
+   "sourceName": "经济与管理学院·通知公告",
+   "count": 11
   },
   {
    "sourceId": "aero-tzgg",
@@ -24,7 +29,7 @@
   {
    "sourceId": "astro-tzgg",
    "sourceName": "航天学院·通知公告",
-   "count": 10
+   "count": 11
   },
   {
    "sourceId": "materials-tzgg",
@@ -32,22 +37,49 @@
    "count": 9
   },
   {
-   "sourceId": "ee-tzgg",
-   "sourceName": "电子信息工程学院·通知公告",
-   "count": 11
-  },
-  {
    "sourceId": "auto-tzgg",
    "sourceName": "自动化学院·通知公告",
-   "count": 5
+   "count": 13
   }
  ],
  "units": [
+  {
+   "id": "教务处",
+   "name": "教务处",
+   "sources": [
+    "教务处·通知公告"
+   ],
+   "count": 19
+  },
+  {
+   "id": "自动化学院",
+   "name": "自动化学院",
+   "sources": [
+    "自动化学院·通知公告"
+   ],
+   "count": 13
+  },
   {
    "id": "电子信息工程学院",
    "name": "电子信息工程学院",
    "sources": [
     "电子信息工程学院·通知公告"
+   ],
+   "count": 12
+  },
+  {
+   "id": "航天学院",
+   "name": "航天学院",
+   "sources": [
+    "航天学院·通知公告"
+   ],
+   "count": 11
+  },
+  {
+   "id": "经济与管理学院",
+   "name": "经济与管理学院",
+   "sources": [
+    "经济与管理学院·通知公告"
    ],
    "count": 11
   },
@@ -60,44 +92,12 @@
    "count": 11
   },
   {
-   "id": "航天学院",
-   "name": "航天学院",
-   "sources": [
-    "航天学院·通知公告"
-   ],
-   "count": 10
-  },
-  {
-   "id": "教务处",
-   "name": "教务处",
-   "sources": [
-    "教务处·通知公告"
-   ],
-   "count": 10
-  },
-  {
-   "id": "经济与管理学院",
-   "name": "经济与管理学院",
-   "sources": [
-    "经济与管理学院·通知公告"
-   ],
-   "count": 10
-  },
-  {
    "id": "材料科学与技术学院",
    "name": "材料科学与技术学院",
    "sources": [
     "材料科学与技术学院·通知公告"
    ],
    "count": 9
-  },
-  {
-   "id": "自动化学院",
-   "name": "自动化学院",
-   "sources": [
-    "自动化学院·通知公告"
-   ],
-   "count": 5
   }
  ],
  "sourceCatalog": [
@@ -147,62 +147,258 @@
  "sourceChecks": {
   "aao-tzgg": {
    "name": "教务处·通知公告",
-   "checkedAt": "2026-12-26T13:44:58.432Z",
-   "lastSuccessAt": "2026-12-14T04:19:46.008Z",
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-30T17:27:28.120Z",
+   "lastSuccessAt": "2026-12-30T17:27:28.120Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 12
   },
   "materials-tzgg": {
    "name": "材料科学与技术学院·通知公告",
-   "checkedAt": "2026-12-26T13:44:57.380Z",
-   "lastSuccessAt": "2026-12-26T13:44:57.380Z",
+   "checkedAt": "2026-12-30T17:27:25.146Z",
+   "lastSuccessAt": "2026-12-30T17:27:25.146Z",
    "outcome": "ok",
    "status": 200,
    "items": 24
   },
   "auto-tzgg": {
    "name": "自动化学院·通知公告",
-   "checkedAt": "2026-12-26T13:44:57.380Z",
-   "lastSuccessAt": "2026-12-14T04:19:44.414Z",
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-30T17:27:25.146Z",
+   "lastSuccessAt": "2026-12-30T17:27:25.146Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 18
   },
   "aero-tzgg": {
    "name": "通用航空与飞行学院·通知公告",
-   "checkedAt": "2026-12-26T13:44:57.380Z",
-   "lastSuccessAt": "2026-12-26T13:44:57.380Z",
+   "checkedAt": "2026-12-30T17:27:25.146Z",
+   "lastSuccessAt": "2026-12-30T17:27:25.146Z",
    "outcome": "ok",
    "status": 200,
    "items": 13
   },
   "astro-tzgg": {
    "name": "航天学院·通知公告",
-   "checkedAt": "2026-12-26T13:44:57.380Z",
-   "lastSuccessAt": "2026-12-26T13:44:57.380Z",
+   "checkedAt": "2026-12-30T17:27:25.146Z",
+   "lastSuccessAt": "2026-12-30T17:27:25.146Z",
    "outcome": "ok",
    "status": 200,
    "items": 24
   },
   "ee-tzgg": {
    "name": "电子信息工程学院·通知公告",
-   "checkedAt": "2026-12-26T13:44:57.380Z",
-   "lastSuccessAt": "2026-12-26T13:44:57.380Z",
+   "checkedAt": "2026-12-30T17:27:25.146Z",
+   "lastSuccessAt": "2026-12-30T17:27:25.146Z",
    "outcome": "ok",
    "status": 200,
    "items": 14
   },
   "econ-tzgg": {
    "name": "经济与管理学院·通知公告",
-   "checkedAt": "2026-12-26T13:44:57.380Z",
-   "lastSuccessAt": "2026-12-14T04:19:44.414Z",
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-30T17:27:25.146Z",
+   "lastSuccessAt": "2026-12-30T17:27:25.146Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 14
   }
  },
  "items": [
+  {
+   "id": "c1c314f1fbdf8e18",
+   "sourceId": "ee-tzgg",
+   "sourceName": "电子信息工程学院·通知公告",
+   "school": "nuaa",
+   "title": "2025年院级科创项目结题结果公示",
+   "url": "http://ceie.nuaa.edu.cn/2026/1230/c11527a421764/page.htm",
+   "date": "2026-12-30",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:27:25.194Z",
+   "unit": "电子信息工程学院"
+  },
+  {
+   "id": "9eec3676b06946cc",
+   "sourceId": "aao-tzgg",
+   "sourceName": "教务处·通知公告",
+   "school": "nuaa",
+   "title": "关于2026年“长江育心班”入选学生名单的公示",
+   "url": "https://aao.nuaa.edu.cn/2026/1228/c8222a421530/page.htm",
+   "date": "2026-12-28",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "attachments": [
+    {
+     "name": "2026年南航-中国航发“长江育心班”入选学生名单.xlsx",
+     "url": "https://aao.nuaa.edu.cn/_upload/article/files/03/10/0514bafe445ca032b0b2793d5134/9b3f95b5-99e9-4f9a-b061-af0c72e16144.xlsx"
+    }
+   ],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:27:28.165Z",
+   "unit": "教务处"
+  },
+  {
+   "id": "4c98beaaab18c341",
+   "sourceId": "aao-tzgg",
+   "sourceName": "教务处·通知公告",
+   "school": "nuaa",
+   "title": "关于做好2026-2027学年第一学期课程成绩录入及发布工作的通知",
+   "url": "https://aao.nuaa.edu.cn/2026/1228/c8222a421478/page.htm",
+   "date": "2026-12-28",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:27:28.165Z",
+   "unit": "教务处"
+  },
+  {
+   "id": "2c49d638e098e3d5",
+   "sourceId": "aao-tzgg",
+   "sourceName": "教务处·通知公告",
+   "school": "nuaa",
+   "title": "关于2026年校级培优班入选学生名单的公示",
+   "url": "https://aao.nuaa.edu.cn/2026/1228/c8222a421495/page.htm",
+   "date": "2026-12-28",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "attachments": [
+    {
+     "name": "2026年校级培优班入选学生名单.xls",
+     "url": "https://aao.nuaa.edu.cn/_upload/article/files/28/8a/2359eae045d1b17b9fe15902f2f5/d331ec8d-9391-4c10-a689-13b2a6de701b.xls"
+    }
+   ],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:27:28.165Z",
+   "unit": "教务处"
+  },
+  {
+   "id": "a8306c0ae051635c",
+   "sourceId": "aao-tzgg",
+   "sourceName": "教务处·通知公告",
+   "school": "nuaa",
+   "title": "关于授予部分优秀学生本硕（博）连读培养资格的公示",
+   "url": "https://aao.nuaa.edu.cn/2026/1228/c8222a421494/page.htm",
+   "date": "2026-12-28",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "attachments": [
+    {
+     "name": "2026年本硕（博）连读培养资格授予学生名单.xls",
+     "url": "https://aao.nuaa.edu.cn/_upload/article/files/c8/eb/c8e6ca7a43838ff998ff9c6f4e8e/4a940c16-44eb-4cd5-bc7e-fc916dde5d53.xls"
+    }
+   ],
+   "actionUrl": "http://aao-eas.nuaa.edu.cn/eams/login.action",
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:27:28.165Z",
+   "unit": "教务处"
+  },
+  {
+   "id": "ffe8799966224ceb",
+   "sourceId": "aao-tzgg",
+   "sourceName": "教务处·通知公告",
+   "school": "nuaa",
+   "title": "关于公布“本科实验能力认证计划”认定课程名单的通知",
+   "url": "https://aao.nuaa.edu.cn/2026/1225/c8222a421325/page.htm",
+   "date": "2026-12-25",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "attachments": [
+    {
+     "name": "附件：“实验能力认证计划”课程认定清单.xlsx",
+     "url": "https://aao.nuaa.edu.cn/_upload/article/files/fe/a9/9652543948bab14f7d01ba3e5c17/f1ae63f2-788f-4644-9365-6336c54baa30.xlsx"
+    }
+   ],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:27:28.165Z",
+   "unit": "教务处"
+  },
+  {
+   "id": "ef124b46d7f20ffc",
+   "sourceId": "aao-tzgg",
+   "sourceName": "教务处·通知公告",
+   "school": "nuaa",
+   "title": "教务部全体职工师德师风和意识形态考核结果公示",
+   "url": "https://aao.nuaa.edu.cn/2026/1225/c8222a421370/page.htm",
+   "date": "2026-12-25",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:27:28.165Z",
+   "unit": "教务处"
+  },
+  {
+   "id": "b93d212e06fb5b30",
+   "sourceId": "aao-tzgg",
+   "sourceName": "教务处·通知公告",
+   "school": "nuaa",
+   "title": "关于2026-2027学年第二学期本科生教材选用的公示",
+   "url": "https://aao.nuaa.edu.cn/2026/1224/c8222a421240/page.htm",
+   "date": "2026-12-24",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "attachments": [
+    {
+     "name": "附件：2026-2027-2学期教材计划.pdf",
+     "url": "https://aao.nuaa.edu.cn/_upload/article/files/5e/61/e6bab98047f6a68732391dbba2d5/116b26d0-9652-451a-abbb-581020a390c6.pdf"
+    }
+   ],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:27:28.165Z",
+   "unit": "教务处"
+  },
+  {
+   "id": "4f69240dfcf2773b",
+   "sourceId": "aao-tzgg",
+   "sourceName": "教务处·通知公告",
+   "school": "nuaa",
+   "title": "2025-2026学年实践指导优秀奖拟获奖名单公示",
+   "url": "https://aao.nuaa.edu.cn/2026/1224/c8222a421270/page.htm",
+   "date": "2026-12-24",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:27:28.165Z",
+   "unit": "教务处"
+  },
+  {
+   "id": "8f91df8db6058d54",
+   "sourceId": "aao-tzgg",
+   "sourceName": "教务处·通知公告",
+   "school": "nuaa",
+   "title": "2025-2026学年教学管理先进个人拟获奖名单公示",
+   "url": "https://aao.nuaa.edu.cn/2026/1223/c8222a421172/page.htm",
+   "date": "2026-12-23",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:27:28.165Z",
+   "unit": "教务处"
+  },
+  {
+   "id": "7e95a6c9fb09b53b",
+   "sourceId": "econ-tzgg",
+   "sourceName": "经济与管理学院·通知公告",
+   "school": "nuaa",
+   "title": "【硕导选聘】经济与管理学院 2026 年第二批次硕导选聘公示",
+   "url": "http://cem.nuaa.edu.cn/2026/1214/c3621a420229/page.htm",
+   "date": "2026-12-14",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:27:25.194Z",
+   "unit": "经济与管理学院"
+  },
   {
    "id": "19ae14c9ef8f1786",
    "sourceId": "econ-tzgg",
@@ -1194,6 +1390,141 @@
    "tier": "digest",
    "firstSeenAt": "2026-12-14T03:49:30.091Z",
    "unit": "材料科学与技术学院"
+  },
+  {
+   "id": "291d28966c95ea7f",
+   "sourceId": "astro-tzgg",
+   "sourceName": "航天学院·通知公告",
+   "school": "nuaa",
+   "title": "航天学院2025年常规类型转专业工作实施方案",
+   "url": "http://astro.nuaa.edu.cn/2025/0418/c2095a373008/page.htm",
+   "date": "2025-04-18",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:27:25.194Z",
+   "unit": "航天学院"
+  },
+  {
+   "id": "4e9291d43b7badb0",
+   "sourceId": "auto-tzgg",
+   "sourceName": "自动化学院·通知公告",
+   "school": "nuaa",
+   "title": "【研究生国奖】自动化学院2022年研究生国家奖学金申报材料公示",
+   "url": "http://cae.nuaa.edu.cn/2022/1005/c13641a294492/page.htm",
+   "date": "2022-10-05",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T17:27:25.194Z",
+   "unit": "自动化学院"
+  },
+  {
+   "id": "31b6bd742b5decee",
+   "sourceId": "auto-tzgg",
+   "sourceName": "自动化学院·通知公告",
+   "school": "nuaa",
+   "title": "【研究生国家奖学金】关于开展自动化学院2022年研究生国家奖学金评选的通知",
+   "url": "http://cae.nuaa.edu.cn/2022/0923/c13641a293223/page.htm",
+   "date": "2022-09-23",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T17:27:25.194Z",
+   "unit": "自动化学院"
+  },
+  {
+   "id": "56e07436c20cb0ed",
+   "sourceId": "auto-tzgg",
+   "sourceName": "自动化学院·通知公告",
+   "school": "nuaa",
+   "title": "【2021届毕业答辩】自动化学院关于做好2021年毕业硕士研究生学位论文评审、答辩和学位审核工作的通知",
+   "url": "http://cae.nuaa.edu.cn/2020/1116/c13641a221833/page.htm",
+   "date": "2020-11-16",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T17:27:25.194Z",
+   "unit": "自动化学院"
+  },
+  {
+   "id": "b6efde96225c4490",
+   "sourceId": "auto-tzgg",
+   "sourceName": "自动化学院·通知公告",
+   "school": "nuaa",
+   "title": "【学业奖学金】自动化学院2020级研究生学业奖学金入学评定公示",
+   "url": "http://cae.nuaa.edu.cn/2020/1028/c13641a219832/page.htm",
+   "date": "2020-10-28",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T17:27:25.194Z",
+   "unit": "自动化学院"
+  },
+  {
+   "id": "c779dc0c2934dc34",
+   "sourceId": "auto-tzgg",
+   "sourceName": "自动化学院·通知公告",
+   "school": "nuaa",
+   "title": "【创新实验竞赛】关于申报2020年度“研究生创新实验竞赛”培育项目的通知",
+   "url": "http://cae.nuaa.edu.cn/2020/1027/c13641a219724/page.htm",
+   "date": "2020-10-27",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:27:25.194Z",
+   "unit": "自动化学院"
+  },
+  {
+   "id": "d3701e4cf71916b0",
+   "sourceId": "auto-tzgg",
+   "sourceName": "自动化学院·通知公告",
+   "school": "nuaa",
+   "title": "【学业奖学金】自动化学院2020级硕士研究生学业奖学金入学评定办法",
+   "url": "http://cae.nuaa.edu.cn/2020/1022/c13641a219726/page.htm",
+   "date": "2020-10-22",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T17:27:25.194Z",
+   "unit": "自动化学院"
+  },
+  {
+   "id": "7f221d47fde857aa",
+   "sourceId": "auto-tzgg",
+   "sourceName": "自动化学院·通知公告",
+   "school": "nuaa",
+   "title": "【特别奖学金】自动化学院2020年研究生新生特别奖学金初评公示",
+   "url": "http://cae.nuaa.edu.cn/2020/1010/c13641a219728/page.htm",
+   "date": "2020-10-10",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T17:27:25.194Z",
+   "unit": "自动化学院"
+  },
+  {
+   "id": "5d2c86b383477989",
+   "sourceId": "auto-tzgg",
+   "sourceName": "自动化学院·通知公告",
+   "school": "nuaa",
+   "title": "自动化学院博士生相关毕业流程",
+   "url": "http://cae.nuaa.edu.cn/2019/1218/c13641a190168/page.htm",
+   "date": "2019-12-18",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:27:25.194Z",
+   "unit": "自动化学院"
   }
  ]
 }

@@ -3,13 +3,28 @@
  "name": "北京林业大学",
  "province": "北京市",
  "city": "",
- "generatedAt": "2026-12-30T09:25:14.031Z",
- "total": 41,
+ "generatedAt": "2026-12-30T17:27:28.644Z",
+ "total": 71,
  "bySource": [
   {
    "sourceId": "jwc-tzgg",
    "sourceName": "教务处·通知公告",
-   "count": 41
+   "count": 50
+  },
+  {
+   "sourceId": "biology-tzgg",
+   "sourceName": "生物科学与技术学院·通知公告",
+   "count": 8
+  },
+  {
+   "sourceId": "clxy-tzgg",
+   "sourceName": "材料科学与技术学院·通知公告",
+   "count": 4
+  },
+  {
+   "sourceId": "hjxy-tzgg",
+   "sourceName": "北京林业大学环境科学与工程学院·通知公告",
+   "count": 9
   }
  ],
  "units": [
@@ -19,25 +34,31 @@
    "sources": [
     "教务处·通知公告"
    ],
-   "count": 41
+   "count": 50
   },
   {
    "id": "北京林业大学环境科学与工程学院",
    "name": "北京林业大学环境科学与工程学院",
-   "sources": [],
-   "count": 0
-  },
-  {
-   "id": "材料科学与技术学院",
-   "name": "材料科学与技术学院",
-   "sources": [],
-   "count": 0
+   "sources": [
+    "北京林业大学环境科学与工程学院·通知公告"
+   ],
+   "count": 9
   },
   {
    "id": "生物科学与技术学院",
    "name": "生物科学与技术学院",
-   "sources": [],
-   "count": 0
+   "sources": [
+    "生物科学与技术学院·通知公告"
+   ],
+   "count": 8
+  },
+  {
+   "id": "材料科学与技术学院",
+   "name": "材料科学与技术学院",
+   "sources": [
+    "材料科学与技术学院·通知公告"
+   ],
+   "count": 4
   }
  ],
  "sourceCatalog": [
@@ -69,14 +90,176 @@
  "sourceChecks": {
   "jwc-tzgg": {
    "name": "教务处·通知公告",
-   "checkedAt": "2026-12-14T04:13:07.490Z",
-   "lastSuccessAt": "2026-12-13T23:32:11.791Z",
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-30T17:16:06.251Z",
+   "lastSuccessAt": "2026-12-30T17:16:06.251Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 48
+  },
+  "hjxy-tzgg": {
+   "name": "北京林业大学环境科学与工程学院·通知公告",
+   "checkedAt": "2026-12-30T17:16:03.402Z",
+   "lastSuccessAt": "2026-12-30T17:16:03.402Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 20
+  },
+  "biology-tzgg": {
+   "name": "生物科学与技术学院·通知公告",
+   "checkedAt": "2026-12-30T17:16:03.402Z",
+   "lastSuccessAt": "2026-12-30T17:16:03.402Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 20
+  },
+  "clxy-tzgg": {
+   "name": "材料科学与技术学院·通知公告",
+   "checkedAt": "2026-12-30T17:16:03.402Z",
+   "lastSuccessAt": "2026-12-30T17:16:03.402Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 60
   }
  },
  "items": [
+  {
+   "id": "e0a9e58f076889a6",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务处·通知公告",
+   "school": "bjfu",
+   "title": "2026-2027学年第一学期《运筹学》期末考试通知",
+   "url": "https://jwc.bjfu.edu.cn/ksxx/7ab3a5bb59ce40ceaf8eb07e7ef7a872.html",
+   "date": "2026-12-30",
+   "tag": null,
+   "category": "教务",
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T17:16:06.289Z",
+   "unit": "教务处"
+  },
+  {
+   "id": "743218737ad104b7",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务处·通知公告",
+   "school": "bjfu",
+   "title": "2026-2027学年第一学期模拟电子技术A期末考试安排",
+   "url": "https://jwc.bjfu.edu.cn/ksxx/7c3f144de9b54916ad5e7607743408f4.html",
+   "date": "2026-12-25",
+   "tag": null,
+   "category": "教务",
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T17:16:06.289Z",
+   "unit": "教务处"
+  },
+  {
+   "id": "7ce31e6b78c748b1",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务处·通知公告",
+   "school": "bjfu",
+   "title": "《数字电子技术B》考试通知",
+   "url": "https://jwc.bjfu.edu.cn/ksxx/9cbab27224cc44e0a6e3e3882fe570da.html",
+   "date": "2026-12-25",
+   "tag": null,
+   "category": "教务",
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T17:16:06.289Z",
+   "unit": "教务处"
+  },
+  {
+   "id": "a2bb26f5b6dabf5e",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务处·通知公告",
+   "school": "bjfu",
+   "title": "《电工电子技术A》考试通知",
+   "url": "https://jwc.bjfu.edu.cn/ksxx/e29fe24a1fe24b38a3626f739a95af60.html",
+   "date": "2026-12-23",
+   "tag": null,
+   "category": "教务",
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T17:16:06.289Z",
+   "unit": "教务处"
+  },
+  {
+   "id": "db5bc0a8d2757965",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务处·通知公告",
+   "school": "bjfu",
+   "title": "关于《中国古代文化英语》课程期末考试的通知",
+   "url": "https://jwc.bjfu.edu.cn/ksxx/b5837091e1ff40a6b6442d4502b7501f.html",
+   "date": "2026-12-23",
+   "tag": null,
+   "category": "教务",
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T17:16:06.289Z",
+   "unit": "教务处"
+  },
+  {
+   "id": "51e8b234e7e88090",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务处·通知公告",
+   "school": "bjfu",
+   "title": "关于评选北京林业大学第十三届（2026年）“教学名师奖”的通知",
+   "url": "https://jwc.bjfu.edu.cn/jgdt/6d149fb32aed459a8bb0bdc39f0a416b.html",
+   "date": "2026-12-22",
+   "tag": null,
+   "category": "教务",
+   "alsoIn": [],
+   "attachments": [
+    {
+     "name": "附件1-5.rar",
+     "url": "https://jwc.bjfu.edu.cn/docs//2026-12/4bfcd92e89a2401e8f2684d0256dffcb.rar"
+    }
+   ],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:16:06.289Z",
+   "unit": "教务处"
+  },
+  {
+   "id": "fd261a53d2ef7156",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务处·通知公告",
+   "school": "bjfu",
+   "title": "关于开展2026年北京市高校教学名师激励项目推荐工作的通知",
+   "url": "https://jwc.bjfu.edu.cn/jgdt/06ee932a53b14c2199d6606038d02c2e.html",
+   "date": "2026-12-17",
+   "tag": null,
+   "category": "教务",
+   "alsoIn": [],
+   "attachments": [
+    {
+     "name": "附件1-5.rar",
+     "url": "https://jwc.bjfu.edu.cn/docs//2026-12/1d2fec990a5f4745856f69301c85e250.rar"
+    }
+   ],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:16:06.289Z",
+   "unit": "教务处"
+  },
+  {
+   "id": "600f0a5c031c63fa",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务处·通知公告",
+   "school": "bjfu",
+   "title": "关于公布2026年“项目式教学”改革与研究项目立项名单的通知",
+   "url": "https://jwc.bjfu.edu.cn/jgdt/2f2e9a7e36434c078caf6d909cb02283.html",
+   "date": "2026-12-14",
+   "tag": null,
+   "category": "教务",
+   "alsoIn": [],
+   "attachments": [
+    {
+     "name": "附件-2026年“项目式教学”改革与研究项目立项名单.xlsx",
+     "url": "https://jwc.bjfu.edu.cn/docs//2026-12/600aff5e5a5d4e34ab982f47d3761009.xlsx"
+    }
+   ],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:16:06.289Z",
+   "unit": "教务处"
+  },
   {
    "id": "1f434e70013992bd",
    "sourceId": "jwc-tzgg",
@@ -558,6 +741,42 @@
    "unit": "教务处"
   },
   {
+   "id": "db10b4bd74a0b7b5",
+   "sourceId": "biology-tzgg",
+   "sourceName": "生物科学与技术学院·通知公告",
+   "school": "bjfu",
+   "title": "【研究生评奖评优】生物学院关于开展2025-2026学年研究生国家奖学金评定工作的通知",
+   "url": "https://biology.bjfu.edu.cn/tzgg/85a71e243aa24077bf165482230d0d37.htm",
+   "date": "2026-10-08",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "attachments": [
+    {
+     "name": "25-26学年研究生国家奖学金申报材料",
+     "url": "https://biology.bjfu.edu.cn/docs/2026-10/47c15deda2864c38ba938421fc5b28cb.zip"
+    }
+   ],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T17:16:03.444Z",
+   "unit": "生物科学与技术学院"
+  },
+  {
+   "id": "19ecd9dba66acf06",
+   "sourceId": "biology-tzgg",
+   "sourceName": "生物科学与技术学院·通知公告",
+   "school": "bjfu",
+   "title": "【研究生评奖评优】生物科学与技术学院2025-2026学年研究生国家奖学金评定方案",
+   "url": "https://biology.bjfu.edu.cn/tzgg/730905d388db4b15be52bf8b918b3a12.htm",
+   "date": "2026-10-08",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T17:16:03.444Z",
+   "unit": "生物科学与技术学院"
+  },
+  {
    "id": "907fa67c35f801ea",
    "sourceId": "jwc-tzgg",
    "sourceName": "教务处·通知公告",
@@ -571,6 +790,21 @@
    "tier": "digest",
    "firstSeenAt": "2026-11-08T22:45:57.389Z",
    "unit": "教务处"
+  },
+  {
+   "id": "04194810694d85a3",
+   "sourceId": "clxy-tzgg",
+   "sourceName": "材料科学与技术学院·通知公告",
+   "school": "bjfu",
+   "title": "材料学院2027年推免生接收实施办法（第三批）",
+   "url": "https://clxy.bjfu.edu.cn/rcpy/ae6ea4d91e0e4b22ba3b1cd99ee5a0db.html",
+   "date": "2026-09-24",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T17:16:03.444Z",
+   "unit": "材料科学与技术学院"
   },
   {
    "id": "ebdeb2a3a03405e2",
@@ -604,6 +838,123 @@
    "unit": "教务处"
   },
   {
+   "id": "12871c8c89aa967f",
+   "sourceId": "clxy-tzgg",
+   "sourceName": "材料科学与技术学院·通知公告",
+   "school": "bjfu",
+   "title": "我校学子在第九届全国大学生化工实验大赛华北赛区竞赛中创佳绩",
+   "url": "https://news.bjfu.edu.cn/lsxy/806b3cffeb3247fb9fc54f9fa3d7b5ab.html",
+   "date": "2026-09-14",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:16:03.444Z",
+   "unit": "材料科学与技术学院"
+  },
+  {
+   "id": "6adcd99c88e13b07",
+   "sourceId": "clxy-tzgg",
+   "sourceName": "材料科学与技术学院·通知公告",
+   "school": "bjfu",
+   "title": "材料学院2027年接收优秀应届本科毕业生免试攻读研究生（第二批）实施办法",
+   "url": "https://clxy.bjfu.edu.cn/rcpy/acecaba166184e7c954c1461227ca9d0.html",
+   "date": "2026-09-11",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:16:03.444Z",
+   "unit": "材料科学与技术学院"
+  },
+  {
+   "id": "d6cc40fe257b3277",
+   "sourceId": "biology-tzgg",
+   "sourceName": "生物科学与技术学院·通知公告",
+   "school": "bjfu",
+   "title": "【推免招生】生物学院2027年接收优秀应届本科毕业生推荐免试攻读研究生复试方案",
+   "url": "https://biology.bjfu.edu.cn/tzgg/d628a3773cc843dfa9cf57d11651cd81.htm",
+   "date": "2026-09-10",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "attachments": [
+    {
+     "name": "各学科及招生方向复试办法.zip",
+     "url": "https://biology.bjfu.edu.cn/docs//2026-09/9debac48f68a49259472fe321a36e5a4.zip"
+    },
+    {
+     "name": "体检表.doc",
+     "url": "https://biology.bjfu.edu.cn/docs//2026-09/1d8ad07232f248438a4a4b5dfe7f15bd.doc"
+    },
+    {
+     "name": "用户缴费流程及操作手册.docx",
+     "url": "https://biology.bjfu.edu.cn/docs//2026-09/4c28daa6fa4d4227af594c7fdd1bb56d.docx"
+    }
+   ],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T17:16:03.444Z",
+   "unit": "生物科学与技术学院"
+  },
+  {
+   "id": "e420e5e96bb88efc",
+   "sourceId": "hjxy-tzgg",
+   "sourceName": "北京林业大学环境科学与工程学院·通知公告",
+   "school": "bjfu",
+   "title": "环境科学与工程学院推荐2027届本科毕业生免试攻读研究生工作方案",
+   "url": "https://hjxy.bjfu.edu.cn/tzgg2/2221466a319d40059c399f3e0061763b.htm",
+   "date": "2026-09-08",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "attachments": [
+    {
+     "name": "附件1 北京林业大学2027届推免工作日程表.doc",
+     "url": "https://hjxy.bjfu.edu.cn/docs//2026-09/4520da305553462fb80922c0d8cac389.doc"
+    },
+    {
+     "name": "附件2 北京林业大学推荐免试研究生申请表（第一轮）.doc",
+     "url": "https://hjxy.bjfu.edu.cn/docs//2026-09/f21d4af0869e49ee80acc1a19bdf24ff.doc"
+    },
+    {
+     "name": "附件3 北京林业大学推荐免试研究生申请表（第二轮）.doc",
+     "url": "https://hjxy.bjfu.edu.cn/docs//2026-09/ecaca80ce97a4ed48cc75f146e12794e.doc"
+    }
+   ],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:16:03.444Z",
+   "unit": "北京林业大学环境科学与工程学院"
+  },
+  {
+   "id": "8ca4f9939e300c52",
+   "sourceId": "hjxy-tzgg",
+   "sourceName": "北京林业大学环境科学与工程学院·通知公告",
+   "school": "bjfu",
+   "title": "环境学院关于开展2026-2027学年第一学期本科生转专业工作的通知",
+   "url": "https://hjxy.bjfu.edu.cn/tzgg2/6454064ab3254fee894cb27be62dbbee.htm",
+   "date": "2026-09-04",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "attachments": [
+    {
+     "name": "附件1-环境学院2026-2027学年第一学期转专业接收专业目录.docx",
+     "url": "https://hjxy.bjfu.edu.cn/docs//2026-09/05887f85942a4553852da5618183e568.docx"
+    },
+    {
+     "name": "附件2-2026-2027学年第一学期本科生转专业工作日程安排.docx",
+     "url": "https://hjxy.bjfu.edu.cn/docs//2026-09/4a235a98771c48e8b9041719df993d58.docx"
+    },
+    {
+     "name": "附件3-教务系统学生端转专业申请和确认操作说明.docx",
+     "url": "https://hjxy.bjfu.edu.cn/docs//2026-09/6026db430e6d46209287dbfb78bf539b.docx"
+    }
+   ],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:16:03.444Z",
+   "unit": "北京林业大学环境科学与工程学院"
+  },
+  {
    "id": "d04204845c72e90a",
    "sourceId": "jwc-tzgg",
    "sourceName": "教务处·通知公告",
@@ -618,6 +969,21 @@
    "tier": "urgent",
    "firstSeenAt": "2026-11-08T22:45:57.389Z",
    "unit": "教务处"
+  },
+  {
+   "id": "056ccc8598b528fe",
+   "sourceId": "biology-tzgg",
+   "sourceName": "生物科学与技术学院·通知公告",
+   "school": "bjfu",
+   "title": "2026年北京林业大学食品科学与工程辅修专业（学位）招生简章",
+   "url": "https://biology.bjfu.edu.cn/tzgg/57a7fe6e199b4278b70b43126faf1779.htm",
+   "date": "2026-05-29",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T17:16:03.444Z",
+   "unit": "生物科学与技术学院"
   },
   {
    "id": "bed8e4fa7b87550e",
@@ -650,6 +1016,76 @@
    "unit": "教务处"
   },
   {
+   "id": "007a8f7c799f8ca6",
+   "sourceId": "biology-tzgg",
+   "sourceName": "生物科学与技术学院·通知公告",
+   "school": "bjfu",
+   "title": "生物学院2026年招收博士研究生第三批复试安排及复试名单",
+   "url": "https://biology.bjfu.edu.cn/tzgg/168065097565462da72e2e278fb29f95.htm",
+   "date": "2026-05-18",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:16:03.444Z",
+   "unit": "生物科学与技术学院"
+  },
+  {
+   "id": "e43cc427c4c66840",
+   "sourceId": "biology-tzgg",
+   "sourceName": "生物科学与技术学院·通知公告",
+   "school": "bjfu",
+   "title": "生物学院2026年招收博士研究生第二次复试安排及复试名单",
+   "url": "https://biology.bjfu.edu.cn/tzgg/6c2c27bfd3bf46f7a275b82f98d3c084.htm",
+   "date": "2026-04-27",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:16:03.444Z",
+   "unit": "生物科学与技术学院"
+  },
+  {
+   "id": "3fdd6ab63054c921",
+   "sourceId": "hjxy-tzgg",
+   "sourceName": "北京林业大学环境科学与工程学院·通知公告",
+   "school": "bjfu",
+   "title": "《北京林业大学2026年第二批次博士研究生网上报名的通知》",
+   "url": "http://graduate.bjfu.edu.cn/zsgl/bszs/a1c49e1ebf0f4daca23731ea73bc9a20.html",
+   "date": "2026-04-20",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:16:03.444Z",
+   "unit": "北京林业大学环境科学与工程学院"
+  },
+  {
+   "id": "9c45beec73a32540",
+   "sourceId": "hjxy-tzgg",
+   "sourceName": "北京林业大学环境科学与工程学院·通知公告",
+   "school": "bjfu",
+   "title": "环境科学与工程学院2026年硕士研究生复试分数线及名单公示",
+   "url": "https://hjxy.bjfu.edu.cn/tzgg2/d4609df8a8f543128d24d12c6b3f7baf.htm",
+   "date": "2026-03-25",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "attachments": [
+    {
+     "name": "附件1：环境科学与工程（083000）复试名单.pdf",
+     "url": "https://hjxy.bjfu.edu.cn/docs//2026-03/116b467ba04648008e9474fd5b4e6c51.pdf"
+    },
+    {
+     "name": "附件2：资源与环境（085700）复试名单.pdf",
+     "url": "https://hjxy.bjfu.edu.cn/docs//2026-03/7d4b5c6075b542fb87d06ad8c4f1267a.pdf"
+    }
+   ],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:16:03.444Z",
+   "unit": "北京林业大学环境科学与工程学院"
+  },
+  {
    "id": "109df5adf0cda720",
    "sourceId": "jwc-tzgg",
    "sourceName": "教务处·通知公告",
@@ -663,6 +1099,117 @@
    "tier": "urgent",
    "firstSeenAt": "2026-11-08T22:45:57.389Z",
    "unit": "教务处"
+  },
+  {
+   "id": "066eabab5732d610",
+   "sourceId": "biology-tzgg",
+   "sourceName": "生物科学与技术学院·通知公告",
+   "school": "bjfu",
+   "title": "生物科学与技术学院2025-2026学年第二学期转专业工作方案",
+   "url": "https://biology.bjfu.edu.cn/tzgg/5bac54494b37488088123be458a54883.htm",
+   "date": "2026-03-07",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:16:03.444Z",
+   "unit": "生物科学与技术学院"
+  },
+  {
+   "id": "7d453c915f1f5ab4",
+   "sourceId": "hjxy-tzgg",
+   "sourceName": "北京林业大学环境科学与工程学院·通知公告",
+   "school": "bjfu",
+   "title": "环境学院关于开展2025-2026学年第二学期本科生转专业工作的通知",
+   "url": "https://hjxy.bjfu.edu.cn/tzgg2/c5b8f43dcd3e4e08a1b4522d10bdb913.htm",
+   "date": "2026-03-06",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "attachments": [
+    {
+     "name": "附件1 环境学院2025-2026学年第二学期转专业接收专业目录.docx",
+     "url": "https://hjxy.bjfu.edu.cn/docs//2026-03/67ae5ad22721476e80b5c0417682859e.docx"
+    },
+    {
+     "name": "附件2 2025-2026学年第二学期本科生转专业工作日程安排.xlsx",
+     "url": "https://hjxy.bjfu.edu.cn/docs//2026-03/851a57643bf04446a760980a63d8f8ae.xlsx"
+    },
+    {
+     "name": "附件3 教务系统学生端转专业申请和确认操作说明.docx.docx",
+     "url": "https://hjxy.bjfu.edu.cn/docs//2026-03/769a12f365864d099b1c712b48bdc6b0.docx"
+    }
+   ],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:16:03.444Z",
+   "unit": "北京林业大学环境科学与工程学院"
+  },
+  {
+   "id": "84940ac0c1ef6e91",
+   "sourceId": "hjxy-tzgg",
+   "sourceName": "北京林业大学环境科学与工程学院·通知公告",
+   "school": "bjfu",
+   "title": "环境学院关于启动2025年度比亚迪奖学金评审工作的通知",
+   "url": "https://hjxy.bjfu.edu.cn/tzgg2/a978f477c129468dafbc3a1aaecb7146.htm",
+   "date": "2025-12-06",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2025-12-11",
+   "attachments": [
+    {
+     "name": "附件1：2025年度比亚迪奖学金申请表.docx",
+     "url": "https://hjxy.bjfu.edu.cn/docs//2025-12/d2ac6c217ab6423e8c782020d332296a.docx"
+    },
+    {
+     "name": "附件2：申报人支撑材料清单.docx",
+     "url": "https://hjxy.bjfu.edu.cn/docs//2025-12/6891c7006897490fb4bba751f0679d45.docx"
+    },
+    {
+     "name": "附件3：汇总表.xlsx",
+     "url": "https://hjxy.bjfu.edu.cn/docs//2025-12/50bd320f38e74db2a6fb054a2e5cbf6d.xlsx"
+    }
+   ],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T17:16:03.444Z",
+   "unit": "北京林业大学环境科学与工程学院"
+  },
+  {
+   "id": "7359054e464f8385",
+   "sourceId": "hjxy-tzgg",
+   "sourceName": "北京林业大学环境科学与工程学院·通知公告",
+   "school": "bjfu",
+   "title": "环境科学与工程学院本研贯通导师遴选及学生报名工作实施方案",
+   "url": "https://hjxy.bjfu.edu.cn/tzgg2/03ec24f1ce43412487b389d24283d472.htm",
+   "date": "2025-10-20",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2025-10-22",
+   "attachments": [
+    {
+     "name": "北京林业大学本研贯通制培养实施办法.pdf",
+     "url": "https://hjxy.bjfu.edu.cn/docs//2025-10/9b31008ea8554b7bbd2aee50cea9ed3b.pdf"
+    }
+   ],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:16:03.444Z",
+   "unit": "北京林业大学环境科学与工程学院"
+  },
+  {
+   "id": "3be7f9e68aa44c50",
+   "sourceId": "clxy-tzgg",
+   "sourceName": "材料科学与技术学院·通知公告",
+   "school": "bjfu",
+   "title": "学生-实验室安全培训与考试操作说明书",
+   "url": "https://lingyizhilian.feishu.cn/docx/TqO5dQOezoY8DtxQsRNcG6oynzg",
+   "date": "2025-09-19",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T17:16:03.444Z",
+   "unit": "材料科学与技术学院"
   },
   {
    "id": "d95c72261b42a2dd",
@@ -692,6 +1239,80 @@
    "alsoIn": [],
    "tier": "digest",
    "firstSeenAt": "2026-11-08T22:45:57.389Z",
+   "unit": "教务处"
+  },
+  {
+   "id": "fc2cc64b46b6b48c",
+   "sourceId": "biology-tzgg",
+   "sourceName": "生物科学与技术学院·通知公告",
+   "school": "bjfu",
+   "title": "生物学院2026年接收优秀应届本科毕业生推荐免试攻读研究生复试方案",
+   "url": "https://biology.bjfu.edu.cn/tzgg/e234340a8d3a47ba9398e8e0506a91f2.htm",
+   "date": "2025-09-10",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:16:03.444Z",
+   "unit": "生物科学与技术学院"
+  },
+  {
+   "id": "639670ba82ba4f45",
+   "sourceId": "hjxy-tzgg",
+   "sourceName": "北京林业大学环境科学与工程学院·通知公告",
+   "school": "bjfu",
+   "title": "北京林业大学环境科学与工程学院2026年接收优秀应届本科毕业生推荐免试攻读研究生工作方案",
+   "url": "https://hjxy.bjfu.edu.cn/tzgg2/582125264a2c43c3a5131a46e981d3c7.htm",
+   "date": "2025-09-09",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:16:03.444Z",
+   "unit": "北京林业大学环境科学与工程学院"
+  },
+  {
+   "id": "03b3e874add1da40",
+   "sourceId": "hjxy-tzgg",
+   "sourceName": "北京林业大学环境科学与工程学院·通知公告",
+   "school": "bjfu",
+   "title": "环境科学与工程学院推荐2026届本科毕业生免试攻读研究生工作方案",
+   "url": "https://hjxy.bjfu.edu.cn/tzgg2/62d35b3f42b04d61a09dc9f9540fe665.htm",
+   "date": "2025-09-09",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "attachments": [
+    {
+     "name": "附件1：北京林业大学2026届推免工作日程表.doc",
+     "url": "https://hjxy.bjfu.edu.cn/docs//2025-09/b0f67ab492c54af484c02b819d2ac202.doc"
+    },
+    {
+     "name": "附件2：北京林业大学推荐免试研究生申请表（第一轮）.doc",
+     "url": "https://hjxy.bjfu.edu.cn/docs//2025-09/bd663ba8e7574b11af399341e7112649.doc"
+    },
+    {
+     "name": "附件3：北京林业大学推荐免试研究生申请表（第二轮）.doc",
+     "url": "https://hjxy.bjfu.edu.cn/docs//2025-09/04862a368ece4b18892ec9ae9f79f034.doc"
+    }
+   ],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:16:03.444Z",
+   "unit": "北京林业大学环境科学与工程学院"
+  },
+  {
+   "id": "9a271e06110fedf6",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务处·通知公告",
+   "school": "bjfu",
+   "title": "教学视频管理系统查看、拷贝申请",
+   "url": "https://jwc.bjfu.edu.cn/xzzq/7bae8391ff2448068692be7995300e96.html",
+   "date": "2024-12-19",
+   "tag": null,
+   "category": "教务",
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:16:06.289Z",
    "unit": "教务处"
   }
  ]

@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//notice-radar//Campus DDL Calendar//ZH
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:昆明理工大学 · DDL 日历
+X-WR-CALDESC:昆明理工大学公开通知截止日期订阅日历（RFC 5545）
+X-WR-TIMEZONE:Asia/Shanghai
+BEGIN:VEVENT
+UID:9d3eb4ff6454fb45@notice-radar
+DTSTART;VALUE=DATE:20230620
+DTEND;VALUE=DATE:20230621
+SUMMARY:【截止】第十九届中韩双边质量国际会议第一轮会议通知（预报名）
+DESCRIPTION:来源：管理与经济学院·通知公告\n原文：http://mef.kmust.edu.cn/info/1259/2025.htm
+URL:http://mef.kmust.edu.cn/info/1259/2025.htm
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:明天截止：第十九届中韩双边质量国际会议第一轮会议通知（预报名）
+END:VALARM
+END:VEVENT
+END:VCALENDAR

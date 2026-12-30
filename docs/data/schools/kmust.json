@@ -3,13 +3,23 @@
  "name": "昆明理工大学",
  "province": "云南省",
  "city": "昆明市",
- "generatedAt": "2026-12-30T09:25:14.031Z",
- "total": 12,
+ "generatedAt": "2026-12-30T17:27:28.644Z",
+ "total": 25,
  "bySource": [
   {
    "sourceId": "jwc-tzgg",
    "sourceName": "教务处·教务通知",
    "count": 12
+  },
+  {
+   "sourceId": "mef-tzgg",
+   "sourceName": "管理与经济学院·通知公告",
+   "count": 11
+  },
+  {
+   "sourceId": "marx-tzgg",
+   "sourceName": "马克思主义学院·通知公告",
+   "count": 2
   }
  ],
  "units": [
@@ -20,6 +30,22 @@
     "教务处·教务通知"
    ],
    "count": 12
+  },
+  {
+   "id": "管理与经济学院",
+   "name": "管理与经济学院",
+   "sources": [
+    "管理与经济学院·通知公告"
+   ],
+   "count": 11
+  },
+  {
+   "id": "马克思主义学院",
+   "name": "马克思主义学院",
+   "sources": [
+    "马克思主义学院·通知公告"
+   ],
+   "count": 2
   },
   {
    "id": "电力工程学院",
@@ -34,20 +60,8 @@
    "count": 0
   },
   {
-   "id": "管理与经济学院",
-   "name": "管理与经济学院",
-   "sources": [],
-   "count": 0
-  },
-  {
    "id": "理学院",
    "name": "理学院",
-   "sources": [],
-   "count": 0
-  },
-  {
-   "id": "马克思主义学院",
-   "name": "马克思主义学院",
    "sources": [],
    "count": 0
   },
@@ -105,11 +119,59 @@
  "sourceChecks": {
   "jwc-tzgg": {
    "name": "教务处·教务通知",
-   "checkedAt": "2026-12-28T11:24:36.672Z",
-   "lastSuccessAt": "2026-12-28T11:24:36.672Z",
+   "checkedAt": "2026-12-30T17:25:30.849Z",
+   "lastSuccessAt": "2026-12-30T17:25:30.849Z",
    "outcome": "ok",
    "status": 200,
    "items": 15
+  },
+  "mef-tzgg": {
+   "name": "管理与经济学院·通知公告",
+   "checkedAt": "2026-12-30T17:25:29.301Z",
+   "lastSuccessAt": "2026-12-30T17:25:29.301Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 20
+  },
+  "fflc-tzgg": {
+   "name": "外国语言文化学院·通知公告",
+   "checkedAt": "2026-12-30T17:25:29.301Z",
+   "lastSuccessAt": null,
+   "outcome": "network",
+   "status": null,
+   "items": 0
+  },
+  "pwee-tzgg": {
+   "name": "电力工程学院·通知公告",
+   "checkedAt": "2026-12-30T17:25:29.301Z",
+   "lastSuccessAt": null,
+   "outcome": "network",
+   "status": null,
+   "items": 0
+  },
+  "marx-tzgg": {
+   "name": "马克思主义学院·通知公告",
+   "checkedAt": "2026-12-30T17:25:29.301Z",
+   "lastSuccessAt": "2026-12-30T17:25:29.301Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 15
+  },
+  "law-tzgg": {
+   "name": "法学院·通知公告",
+   "checkedAt": "2026-12-30T17:25:29.301Z",
+   "lastSuccessAt": "2026-12-30T17:25:29.301Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 24
+  },
+  "lxy-tzgg": {
+   "name": "理学院·通知公告",
+   "checkedAt": "2026-12-30T17:25:29.301Z",
+   "lastSuccessAt": null,
+   "outcome": "network",
+   "status": null,
+   "items": 0
   }
  },
  "items": [
@@ -159,6 +221,21 @@
    "unit": "教务处"
   },
   {
+   "id": "a7f93c6fe995d105",
+   "sourceId": "mef-tzgg",
+   "sourceName": "管理与经济学院·通知公告",
+   "school": "kmust",
+   "title": "关于研究生学籍清理工作的公告",
+   "url": "http://mef.kmust.edu.cn/info/1259/2640.htm",
+   "date": "2026-11-05",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T17:25:29.345Z",
+   "unit": "管理与经济学院"
+  },
+  {
    "id": "61742e36e2f7ea4a",
    "sourceId": "jwc-tzgg",
    "sourceName": "教务处·教务通知",
@@ -204,6 +281,21 @@
    "unit": "教务处"
   },
   {
+   "id": "ebf5606d682c7f42",
+   "sourceId": "mef-tzgg",
+   "sourceName": "管理与经济学院·通知公告",
+   "school": "kmust",
+   "title": "关于研究生学籍清理工作的公告",
+   "url": "http://mef.kmust.edu.cn/info/1259/2460.htm",
+   "date": "2026-04-01",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T17:25:29.345Z",
+   "unit": "管理与经济学院"
+  },
+  {
    "id": "62743d8a10ef3d7b",
    "sourceId": "jwc-tzgg",
    "sourceName": "教务处·教务通知",
@@ -217,6 +309,63 @@
    "tier": "urgent",
    "firstSeenAt": "2026-12-28T11:24:36.676Z",
    "unit": "教务处"
+  },
+  {
+   "id": "cf366d8fad170131",
+   "sourceId": "mef-tzgg",
+   "sourceName": "管理与经济学院·通知公告",
+   "school": "kmust",
+   "title": "关于研究生学籍清理工作的公告",
+   "url": "http://mef.kmust.edu.cn/info/1259/2441.htm",
+   "date": "2025-12-19",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T17:25:29.345Z",
+   "unit": "管理与经济学院"
+  },
+  {
+   "id": "34f98b8fa6eb1b36",
+   "sourceId": "mef-tzgg",
+   "sourceName": "管理与经济学院·通知公告",
+   "school": "kmust",
+   "title": "首届全国人工智能应用创新大赛云南赛区区域赛晋级名单公示",
+   "url": "http://mef.kmust.edu.cn/info/1259/2374.htm",
+   "date": "2025-05-27",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "attachments": [
+    {
+     "name": "首届全国人工智能应用创新大赛云南赛区区域赛晋级名单公示.pdf",
+     "url": "http://mef.kmust.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1745287578&wbfileid=14393162"
+    }
+   ],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:25:29.345Z",
+   "unit": "管理与经济学院"
+  },
+  {
+   "id": "4d3e10d2a23aafd5",
+   "sourceId": "mef-tzgg",
+   "sourceName": "管理与经济学院·通知公告",
+   "school": "kmust",
+   "title": "首届全国人工智能应用创新大赛昆明理工大学校赛晋级名单公示",
+   "url": "http://mef.kmust.edu.cn/info/1259/2362.htm",
+   "date": "2025-05-13",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "attachments": [
+    {
+     "name": "首届全国人工智能应用创新大赛昆明理工大学校赛晋级名单公示.pdf",
+     "url": "http://mef.kmust.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1745287578&wbfileid=14391180"
+    }
+   ],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:25:29.345Z",
+   "unit": "管理与经济学院"
   },
   {
    "id": "fc7e300534e9ab16",
@@ -292,6 +441,145 @@
    "tier": "urgent",
    "firstSeenAt": "2026-12-28T11:24:36.676Z",
    "unit": "教务处"
+  },
+  {
+   "id": "656e598045798f25",
+   "sourceId": "mef-tzgg",
+   "sourceName": "管理与经济学院·通知公告",
+   "school": "kmust",
+   "title": "管经院2024年硕士研究生调剂一批次复试名单",
+   "url": "http://mef.kmust.edu.cn/info/1259/2161.htm",
+   "date": "2024-04-15",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:25:29.345Z",
+   "unit": "管理与经济学院"
+  },
+  {
+   "id": "3c1f441918850dbf",
+   "sourceId": "mef-tzgg",
+   "sourceName": "管理与经济学院·通知公告",
+   "school": "kmust",
+   "title": "管理与经济学院全日制研究生奖学金评选细则",
+   "url": "http://mef.kmust.edu.cn/info/1259/2127.htm",
+   "date": "2023-12-25",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "attachments": [
+    {
+     "name": "管理与经济学院奖学金评选细则（2023年12月修订）.pdf",
+     "url": "http://mef.kmust.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1745287578&wbfileid=14324257"
+    }
+   ],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T17:25:29.345Z",
+   "unit": "管理与经济学院"
+  },
+  {
+   "id": "9d3eb4ff6454fb45",
+   "sourceId": "mef-tzgg",
+   "sourceName": "管理与经济学院·通知公告",
+   "school": "kmust",
+   "title": "第十九届中韩双边质量国际会议第一轮会议通知（预报名）",
+   "url": "http://mef.kmust.edu.cn/info/1259/2025.htm",
+   "date": "2023-05-29",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2023-06-20",
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:25:29.345Z",
+   "unit": "管理与经济学院"
+  },
+  {
+   "id": "d58ef8b61110cc39",
+   "sourceId": "mef-tzgg",
+   "sourceName": "管理与经济学院·通知公告",
+   "school": "kmust",
+   "title": "管理与经济学院调剂名单",
+   "url": "http://mef.kmust.edu.cn/info/1259/2021.htm",
+   "date": "2023-04-16",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "attachments": [
+    {
+     "name": "管理与经济学院调剂名单.pdf",
+     "url": "http://mef.kmust.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1745287578&wbfileid=7626904"
+    }
+   ],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:25:29.345Z",
+   "unit": "管理与经济学院"
+  },
+  {
+   "id": "4051f5a3e0914b9a",
+   "sourceId": "mef-tzgg",
+   "sourceName": "管理与经济学院·通知公告",
+   "school": "kmust",
+   "title": "管理与经济学院全日制研究生奖学金评选细则",
+   "url": "http://mef.kmust.edu.cn/info/1259/2016.htm",
+   "date": "2023-04-04",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T17:25:29.345Z",
+   "unit": "管理与经济学院"
+  },
+  {
+   "id": "4f7fbbb397eb8c6b",
+   "sourceId": "marx-tzgg",
+   "sourceName": "马克思主义学院·通知公告",
+   "school": "kmust",
+   "title": "马克思主义学院2021-2022学年研究生优质课程名单",
+   "url": "http://marx.kmust.edu.cn/info/1150/2591.htm",
+   "date": "2022-10-28",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:25:29.345Z",
+   "unit": "马克思主义学院"
+  },
+  {
+   "id": "1222a574d620e473",
+   "sourceId": "marx-tzgg",
+   "sourceName": "马克思主义学院·通知公告",
+   "school": "kmust",
+   "title": "马克思主义学院研究生奖学金综合评定实施细则",
+   "url": "http://marx.kmust.edu.cn/info/1150/2231.htm",
+   "date": "2022-05-13",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T17:25:29.345Z",
+   "unit": "马克思主义学院"
+  },
+  {
+   "id": "d22b62d4f51c03f4",
+   "sourceId": "mef-tzgg",
+   "sourceName": "管理与经济学院·通知公告",
+   "school": "kmust",
+   "title": "管理与经济学院2022年硕士研究生调剂考生复试名单",
+   "url": "http://mef.kmust.edu.cn/info/1259/1853.htm",
+   "date": "2022-04-14",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "attachments": [
+    {
+     "name": "昆明理工大学2022年硕士研究生调剂考生复试名单公布-管理与经济学院 .pdf",
+     "url": "http://mef.kmust.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1745287578&wbfileid=7588429"
+    }
+   ],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:25:29.345Z",
+   "unit": "管理与经济学院"
   }
  ]
 }

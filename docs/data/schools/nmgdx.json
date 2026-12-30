@@ -3,13 +3,38 @@
  "name": "内蒙古大学",
  "province": "内蒙古自治区",
  "city": "呼和浩特市",
- "generatedAt": "2026-12-30T09:25:14.031Z",
- "total": 5,
+ "generatedAt": "2026-12-30T17:27:28.644Z",
+ "total": 15,
  "bySource": [
   {
    "sourceId": "jwc-tzgg",
    "sourceName": "教务处·通知公告",
-   "count": 5
+   "count": 6
+  },
+  {
+   "sourceId": "see-tzgg",
+   "sourceName": "生态与环境学院·通知公告",
+   "count": 3
+  },
+  {
+   "sourceId": "law-tzgg",
+   "sourceName": "内蒙古大学法学院·通知公告",
+   "count": 3
+  },
+  {
+   "sourceId": "chem-tzgg",
+   "sourceName": "内蒙古大学化学化工学院·通知公告",
+   "count": 1
+  },
+  {
+   "sourceId": "tyxy-tzgg",
+   "sourceName": "体育学院·通知公告",
+   "count": 1
+  },
+  {
+   "sourceId": "math-tzgg",
+   "sourceName": "数学科学学院·通知公告",
+   "count": 1
   }
  ],
  "units": [
@@ -19,41 +44,51 @@
    "sources": [
     "教务处·通知公告"
    ],
-   "count": 5
-  },
-  {
-   "id": "马克思主义学院",
-   "name": "马克思主义学院",
-   "sources": [],
-   "count": 0
+   "count": 6
   },
   {
    "id": "内蒙古大学法学院",
    "name": "内蒙古大学法学院",
-   "sources": [],
-   "count": 0
-  },
-  {
-   "id": "内蒙古大学化学化工学院",
-   "name": "内蒙古大学化学化工学院",
-   "sources": [],
-   "count": 0
+   "sources": [
+    "内蒙古大学法学院·通知公告"
+   ],
+   "count": 3
   },
   {
    "id": "生态与环境学院",
    "name": "生态与环境学院",
-   "sources": [],
-   "count": 0
+   "sources": [
+    "生态与环境学院·通知公告"
+   ],
+   "count": 3
+  },
+  {
+   "id": "内蒙古大学化学化工学院",
+   "name": "内蒙古大学化学化工学院",
+   "sources": [
+    "内蒙古大学化学化工学院·通知公告"
+   ],
+   "count": 1
   },
   {
    "id": "数学科学学院",
    "name": "数学科学学院",
-   "sources": [],
-   "count": 0
+   "sources": [
+    "数学科学学院·通知公告"
+   ],
+   "count": 1
   },
   {
    "id": "体育学院",
    "name": "体育学院",
+   "sources": [
+    "体育学院·通知公告"
+   ],
+   "count": 1
+  },
+  {
+   "id": "马克思主义学院",
+   "name": "马克思主义学院",
    "sources": [],
    "count": 0
   }
@@ -105,14 +140,92 @@
  "sourceChecks": {
   "jwc-tzgg": {
    "name": "教务处·通知公告",
-   "checkedAt": "2026-12-26T13:44:52.782Z",
-   "lastSuccessAt": "2026-12-13T23:34:57.199Z",
-   "outcome": "network",
-   "status": null,
+   "checkedAt": "2026-12-30T17:27:21.120Z",
+   "lastSuccessAt": "2026-12-30T17:27:21.120Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 10
+  },
+  "tyxy-tzgg": {
+   "name": "体育学院·通知公告",
+   "checkedAt": "2026-12-30T17:27:18.314Z",
+   "lastSuccessAt": "2026-12-30T17:27:18.314Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 15
+  },
+  "marxism-tzgg": {
+   "name": "马克思主义学院·通知公告",
+   "checkedAt": "2026-12-30T17:27:18.314Z",
+   "lastSuccessAt": null,
+   "outcome": "empty",
+   "status": 200,
    "items": 0
+  },
+  "chem-tzgg": {
+   "name": "内蒙古大学化学化工学院·通知公告",
+   "checkedAt": "2026-12-30T17:27:18.314Z",
+   "lastSuccessAt": "2026-12-30T17:27:18.314Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 48
+  },
+  "see-tzgg": {
+   "name": "生态与环境学院·通知公告",
+   "checkedAt": "2026-12-30T17:27:18.314Z",
+   "lastSuccessAt": "2026-12-30T17:27:18.314Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 10
+  },
+  "law-tzgg": {
+   "name": "内蒙古大学法学院·通知公告",
+   "checkedAt": "2026-12-30T17:27:18.314Z",
+   "lastSuccessAt": "2026-12-30T17:27:18.314Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 10
+  },
+  "math-tzgg": {
+   "name": "数学科学学院·通知公告",
+   "checkedAt": "2026-12-30T17:27:18.314Z",
+   "lastSuccessAt": "2026-12-30T17:27:18.314Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 9
   }
  },
  "items": [
+  {
+   "id": "b431bb5ad029a903",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务处·通知公告",
+   "school": "nmgdx",
+   "title": "关于对2026年拟获本科生聚祥奖学金学生名单进行公示的公告",
+   "url": "https://uaa.imu.edu.cn/info/1031/2896.htm",
+   "date": "2026-12-29",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T17:27:21.167Z",
+   "unit": "教务处"
+  },
+  {
+   "id": "164bcfb25b69aae4",
+   "sourceId": "see-tzgg",
+   "sourceName": "生态与环境学院·通知公告",
+   "school": "nmgdx",
+   "title": "内蒙古大学生态与环境学院2027年本科生转专业工作实施细则",
+   "url": "https://see.imu.edu.cn/info/1042/2926.htm",
+   "date": "2026-12-23",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:27:18.358Z",
+   "unit": "生态与环境学院"
+  },
   {
    "id": "c9db309a4df4e937",
    "sourceId": "jwc-tzgg",
@@ -159,6 +272,36 @@
    "unit": "教务处"
   },
   {
+   "id": "a7acdcd26b3cb46b",
+   "sourceId": "law-tzgg",
+   "sourceName": "内蒙古大学法学院·通知公告",
+   "school": "nmgdx",
+   "title": "法学院2027年接收推荐免试攻读硕士学位研究生复试工作方案",
+   "url": "https://law.imu.edu.cn/info/1036/3475.htm",
+   "date": "2026-09-20",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T17:27:18.358Z",
+   "unit": "内蒙古大学法学院"
+  },
+  {
+   "id": "e7085ebb17c885ee",
+   "sourceId": "law-tzgg",
+   "sourceName": "内蒙古大学法学院·通知公告",
+   "school": "nmgdx",
+   "title": "法学院2027年推荐优秀应届本科毕业生免试攻读研究生平均学分绩点加分公示",
+   "url": "https://law.imu.edu.cn/info/1036/3464.htm",
+   "date": "2026-09-05",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:27:18.358Z",
+   "unit": "内蒙古大学法学院"
+  },
+  {
    "id": "a145ddf394f46b64",
    "sourceId": "jwc-tzgg",
    "sourceName": "教务处·通知公告",
@@ -188,6 +331,118 @@
    "tier": "urgent",
    "firstSeenAt": "2026-12-13T07:37:01.985Z",
    "unit": "教务处"
+  },
+  {
+   "id": "431a9c3547899bde",
+   "sourceId": "chem-tzgg",
+   "sourceName": "内蒙古大学化学化工学院·通知公告",
+   "school": "nmgdx",
+   "title": "化学化工学院调剂复试考生名单公示(材料与化工专业)",
+   "url": "https://chem.imu.edu.cn/info/1194/3204.htm",
+   "date": "2026-04-09",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:27:18.358Z",
+   "unit": "内蒙古大学化学化工学院"
+  },
+  {
+   "id": "220df11a92e65762",
+   "sourceId": "law-tzgg",
+   "sourceName": "内蒙古大学法学院·通知公告",
+   "school": "nmgdx",
+   "title": "法学院2026年研究生入学考试成绩公示",
+   "url": "https://law.imu.edu.cn/info/1036/3285.htm",
+   "date": "2026-04-03",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "attachments": [
+    {
+     "name": "法学院一志愿复试成绩公示-全日制法律（非法学）.pdf",
+     "url": "https://law.imu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=2139541911&wbfileid=42EF4B757158D47FD253062034D7B3E1"
+    },
+    {
+     "name": "法学院一志愿复试成绩公示-全日制法律（法学）.pdf",
+     "url": "https://law.imu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=2139541911&wbfileid=947BFB071BD85DF1F97AF1367FEE61CD"
+    },
+    {
+     "name": "法学院一志愿复试成绩公示-法学.pdf",
+     "url": "https://law.imu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=2139541911&wbfileid=4EF4DE42C67E26D9917B626022D3AB6C"
+    },
+    {
+     "name": "法学院一志愿复试成绩公示-非全日制法律（法学）.pdf",
+     "url": "https://law.imu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=2139541911&wbfileid=1667342BCFC94A58BFC4E780F8EE2160"
+    },
+    {
+     "name": "法学院一志愿复试成绩公示-非全日制法律（非法学）.pdf",
+     "url": "https://law.imu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=2139541911&wbfileid=81A6347E877EE74DBD5FDAD53D9A73D5"
+    }
+   ],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T17:27:18.358Z",
+   "unit": "内蒙古大学法学院"
+  },
+  {
+   "id": "99a27ad6b60517a8",
+   "sourceId": "see-tzgg",
+   "sourceName": "生态与环境学院·通知公告",
+   "school": "nmgdx",
+   "title": "《生态与环境基础》考试大纲",
+   "url": "https://see.imu.edu.cn/info/1042/2319.htm",
+   "date": "2026-01-13",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T17:27:18.358Z",
+   "unit": "生态与环境学院"
+  },
+  {
+   "id": "2300b7d98f64a8c1",
+   "sourceId": "see-tzgg",
+   "sourceName": "生态与环境学院·通知公告",
+   "school": "nmgdx",
+   "title": "内蒙古大学生态与环境学院2026年本科生转专业工作实施细则",
+   "url": "https://see.imu.edu.cn/info/1042/2318.htm",
+   "date": "2026-01-13",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:27:18.358Z",
+   "unit": "生态与环境学院"
+  },
+  {
+   "id": "7043953eb59075b7",
+   "sourceId": "tyxy-tzgg",
+   "sourceName": "体育学院·通知公告",
+   "school": "nmgdx",
+   "title": "2019-03-122018学年体质健康测试成绩开放查询的通知",
+   "url": "https://tyxy.imu.edu.cn/info/1097/1046.htm",
+   "date": "2019-03-12",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:27:18.358Z",
+   "unit": "体育学院"
+  },
+  {
+   "id": "d37d87209203c563",
+   "sourceId": "math-tzgg",
+   "sourceName": "数学科学学院·通知公告",
+   "school": "nmgdx",
+   "title": "数学科学学院举行数学学位授权点合格评估会议",
+   "url": "http://news.imu.edu.cn/info/1003/19349.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T17:27:18.358Z",
+   "unit": "数学科学学院"
   }
  ]
 }

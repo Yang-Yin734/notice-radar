@@ -3,13 +3,18 @@
  "name": "北京师范大学",
  "province": "北京市",
  "city": "",
- "generatedAt": "2026-12-30T09:25:14.031Z",
- "total": 48,
+ "generatedAt": "2026-12-30T17:27:28.644Z",
+ "total": 82,
  "bySource": [
   {
    "sourceId": "psych-tzgg",
    "sourceName": "心理学部·通知公告",
-   "count": 7
+   "count": 13
+  },
+  {
+   "sourceId": "history-tzgg",
+   "sourceName": "历史学院·通知公告",
+   "count": 11
   },
   {
    "sourceId": "jwb-tzgg",
@@ -20,6 +25,16 @@
    "sourceId": "literature-tzgg",
    "sourceName": "文学院·通知公告",
    "count": 5
+  },
+  {
+   "sourceId": "philosophy-tzgg",
+   "sourceName": "哲学院·通知公告",
+   "count": 14
+  },
+  {
+   "sourceId": "physics-tzgg",
+   "sourceName": "物理学院·通知公告",
+   "count": 3
   }
  ],
  "units": [
@@ -32,12 +47,28 @@
    "count": 36
   },
   {
+   "id": "哲学院",
+   "name": "哲学院",
+   "sources": [
+    "哲学院·通知公告"
+   ],
+   "count": 14
+  },
+  {
    "id": "心理学部",
    "name": "心理学部",
    "sources": [
     "心理学部·通知公告"
    ],
-   "count": 7
+   "count": 13
+  },
+  {
+   "id": "历史学院",
+   "name": "历史学院",
+   "sources": [
+    "历史学院·通知公告"
+   ],
+   "count": 11
   },
   {
    "id": "文学院",
@@ -48,26 +79,16 @@
    "count": 5
   },
   {
-   "id": "环境学院",
-   "name": "环境学院",
-   "sources": [],
-   "count": 0
-  },
-  {
-   "id": "历史学院",
-   "name": "历史学院",
-   "sources": [],
-   "count": 0
-  },
-  {
    "id": "物理学院",
    "name": "物理学院",
-   "sources": [],
-   "count": 0
+   "sources": [
+    "物理学院·通知公告"
+   ],
+   "count": 3
   },
   {
-   "id": "哲学院",
-   "name": "哲学院",
+   "id": "环境学院",
+   "name": "环境学院",
    "sources": [],
    "count": 0
   }
@@ -127,54 +148,183 @@
   },
   "literature-tzgg": {
    "name": "文学院·通知公告",
-   "checkedAt": "2026-12-14T04:13:17.876Z",
-   "lastSuccessAt": "2026-12-14T04:13:17.876Z",
+   "checkedAt": "2026-12-30T17:16:28.841Z",
+   "lastSuccessAt": "2026-12-30T17:16:28.841Z",
    "outcome": "ok",
    "status": 200,
    "items": 20
   },
   "psych-tzgg": {
    "name": "心理学部·通知公告",
-   "checkedAt": "2026-12-14T04:13:17.876Z",
-   "lastSuccessAt": "2026-12-14T04:13:17.876Z",
+   "checkedAt": "2026-12-30T17:16:28.841Z",
+   "lastSuccessAt": "2026-12-30T17:16:28.841Z",
    "outcome": "ok",
    "status": 200,
    "items": 37
   },
   "philosophy-tzgg": {
    "name": "哲学院·通知公告",
-   "checkedAt": "2026-12-14T04:13:17.876Z",
-   "lastSuccessAt": "2026-12-14T04:13:17.876Z",
+   "checkedAt": "2026-12-30T17:16:28.841Z",
+   "lastSuccessAt": "2026-12-30T17:16:28.841Z",
    "outcome": "ok",
    "status": 200,
    "items": 31
   },
   "env-tzgg": {
    "name": "环境学院·通知公告",
-   "checkedAt": "2026-12-14T04:13:17.876Z",
-   "lastSuccessAt": "2026-12-14T04:13:17.876Z",
+   "checkedAt": "2026-12-30T17:16:28.841Z",
+   "lastSuccessAt": "2026-12-30T17:16:28.841Z",
    "outcome": "ok",
    "status": 200,
    "items": 25
   },
   "history-tzgg": {
    "name": "历史学院·通知公告",
-   "checkedAt": "2026-12-14T04:13:17.876Z",
-   "lastSuccessAt": "2026-12-14T04:13:17.876Z",
+   "checkedAt": "2026-12-30T17:16:28.841Z",
+   "lastSuccessAt": "2026-12-30T17:16:28.841Z",
    "outcome": "ok",
    "status": 200,
    "items": 19
   },
   "physics-tzgg": {
    "name": "物理学院·通知公告",
-   "checkedAt": "2026-12-14T04:13:17.876Z",
-   "lastSuccessAt": "2026-12-14T04:13:17.876Z",
+   "checkedAt": "2026-12-30T17:16:28.841Z",
+   "lastSuccessAt": "2026-12-30T17:16:28.841Z",
    "outcome": "ok",
    "status": 200,
    "items": 27
   }
  },
  "items": [
+  {
+   "id": "ffbf42c66ae436de",
+   "sourceId": "psych-tzgg",
+   "sourceName": "心理学部·通知公告",
+   "school": "bnu",
+   "title": "【通知】北京师范大学心理学部2027年学术学位博士研究生招生复试通知",
+   "url": "https://psych.bnu.edu.cn/xwzx/tzgg/a0b968de78ae4399ad4701fc21bfb341.htm",
+   "date": "2026-12-28",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T17:16:28.880Z",
+   "unit": "心理学部"
+  },
+  {
+   "id": "05e5dd39eabca987",
+   "sourceId": "psych-tzgg",
+   "sourceName": "心理学部·通知公告",
+   "school": "bnu",
+   "title": "【公示】心理学部2026年“华为奖学金”拟推荐人选公示",
+   "url": "https://psych.bnu.edu.cn/xwzx/tzgg/6470945dac11429c950cbc6471aa7a0b.htm",
+   "date": "2026-12-24",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T17:16:28.880Z",
+   "unit": "心理学部"
+  },
+  {
+   "id": "089163fe4ce7e6b6",
+   "sourceId": "psych-tzgg",
+   "sourceName": "心理学部·通知公告",
+   "school": "bnu",
+   "title": "【通知】心理学部2027年学术学位博士研究生招生复试考核名单",
+   "url": "https://psych.bnu.edu.cn/xwzx/tzgg/7a68188fd94a4414827b1c57133b5675.htm",
+   "date": "2026-12-22",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T17:16:28.880Z",
+   "unit": "心理学部"
+  },
+  {
+   "id": "2a6b1c9c32470d91",
+   "sourceId": "psych-tzgg",
+   "sourceName": "心理学部·通知公告",
+   "school": "bnu",
+   "title": "【本研】关于开展北京师范大学2026年“华为奖学金”评选工作的通知",
+   "url": "https://psych.bnu.edu.cn/xwzx/tzgg/0ddbd02d222541e2bc23811d152dd9f5.htm",
+   "date": "2026-12-21",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "attachments": [
+    {
+     "name": "附件1：“华为奖学金”汇总表（本科生）.xlsx",
+     "url": "https://psych.bnu.edu.cn/docs/2026-12/383e34ac9aaa4be99c3c2a9afe334a18.xlsx"
+    },
+    {
+     "name": "附件2：“华为奖学金”汇总表（研究生）.xlsx",
+     "url": "https://psych.bnu.edu.cn/docs/2026-12/269cca5be1a44fd2be088679ec0b01f3.xlsx"
+    },
+    {
+     "name": "附件3：“华为奖学金”申请表（本科生）.doc",
+     "url": "https://psych.bnu.edu.cn/docs/2026-12/111b376c491944ee9357fa95bf5b28e3.doc"
+    },
+    {
+     "name": "附件4：“华为奖学金”申请表（研究生）.doc",
+     "url": "https://psych.bnu.edu.cn/docs/2026-12/8276a0c79dcc406b8392d1399a25b1d4.doc"
+    },
+    {
+     "name": "附件5：2026年华为奖学金成果汇总（本科生）",
+     "url": "https://psych.bnu.edu.cn/docs/2026-12/c07e43e90dd8439e99e35822a2068d30.xlsx"
+    }
+   ],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T17:16:28.880Z",
+   "unit": "心理学部"
+  },
+  {
+   "id": "0873b65b31198d52",
+   "sourceId": "psych-tzgg",
+   "sourceName": "心理学部·通知公告",
+   "school": "bnu",
+   "title": "【通知】关于心理学部2027年校级寒假返乡立项递补公示的通知",
+   "url": "https://psych.bnu.edu.cn/xwzx/tzgg/9e882a36180e41529576e392a22cc631.htm",
+   "date": "2026-12-19",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:16:28.880Z",
+   "unit": "心理学部"
+  },
+  {
+   "id": "8891a55e74c13601",
+   "sourceId": "psych-tzgg",
+   "sourceName": "心理学部·通知公告",
+   "school": "bnu",
+   "title": "【公示】2026-2027学年第一学期寒假前心理学部勤工助学拟录用人员公示",
+   "url": "https://psych.bnu.edu.cn/xwzx/tzgg/77e095aeb00b4ae9b36eb1045aaac89c.htm",
+   "date": "2026-12-16",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:16:28.880Z",
+   "unit": "心理学部"
+  },
+  {
+   "id": "f2c063bddca107cf",
+   "sourceId": "history-tzgg",
+   "sourceName": "历史学院·通知公告",
+   "school": "bnu",
+   "title": "2027年历史学院学术学位博士研究生“申请-考核”信息",
+   "url": "https://history.bnu.edu.cn/tzgg/1a389a3a9463410f84d3b32f958f84e5.htm",
+   "date": "2026-12-14",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2026-12-27",
+   "actionUrl": "http://172.16.212.57:8080/publish/lishixueyuan/",
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T17:16:28.880Z",
+   "unit": "历史学院"
+  },
   {
    "id": "d327e3b09c4a7fbc",
    "sourceId": "psych-tzgg",
@@ -848,6 +998,412 @@
    "tier": "urgent",
    "firstSeenAt": "2026-12-14T00:28:44.657Z",
    "unit": "文学院"
+  },
+  {
+   "id": "d4835f513449a32e",
+   "sourceId": "philosophy-tzgg",
+   "sourceName": "哲学院·通知公告",
+   "school": "bnu",
+   "title": "2027年哲学学院学术型博士研究生招生外语能力考查合格名单及复试名单公示",
+   "url": "https://phil.bnu.edu.cn/tzgg/index.html",
+   "date": "2026-06-15",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:16:28.880Z",
+   "unit": "哲学院"
+  },
+  {
+   "id": "760f418f15475df2",
+   "sourceId": "philosophy-tzgg",
+   "sourceName": "哲学院·通知公告",
+   "school": "bnu",
+   "title": "哲学学院2027年学术型博士研究生“申请-考核”制招生进入外语能力考查名单（公示）",
+   "url": "https://phil.bnu.edu.cn/tzgg/index.html",
+   "date": "2026-06-15",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "actionUrl": "https://phil.bnu.edu.cn/tzgg/e90997a5f1f4422088d590e9487e7120.html",
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:16:28.880Z",
+   "unit": "哲学院"
+  },
+  {
+   "id": "8653525a0f811b85",
+   "sourceId": "philosophy-tzgg",
+   "sourceName": "哲学院·通知公告",
+   "school": "bnu",
+   "title": "哲学学院2026届毕业生党员组织关系转出安排",
+   "url": "https://phil.bnu.edu.cn/tzgg/index.html",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:16:28.880Z",
+   "unit": "哲学院"
+  },
+  {
+   "id": "b45c46e9e5359022",
+   "sourceId": "philosophy-tzgg",
+   "sourceName": "哲学院·通知公告",
+   "school": "bnu",
+   "title": "北京师范大学哲学学院2027年研究生推荐免试综合考核名单（第二批）",
+   "url": "https://phil.bnu.edu.cn/tzgg/index.html",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:16:28.880Z",
+   "unit": "哲学院"
+  },
+  {
+   "id": "c4cdba113dbcc1d1",
+   "sourceId": "philosophy-tzgg",
+   "sourceName": "哲学院·通知公告",
+   "school": "bnu",
+   "title": "北京师范大学哲学学院关于2027年推荐免试学术学位硕士研究生招生（第二批）的通知",
+   "url": "https://phil.bnu.edu.cn/tzgg/index.html",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T17:16:28.880Z",
+   "unit": "哲学院"
+  },
+  {
+   "id": "beebba29711a5fae",
+   "sourceId": "philosophy-tzgg",
+   "sourceName": "哲学院·通知公告",
+   "school": "bnu",
+   "title": "关于2027年预推免系统二次报名的通知",
+   "url": "https://phil.bnu.edu.cn/tzgg/index.html",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T17:16:28.880Z",
+   "unit": "哲学院"
+  },
+  {
+   "id": "0f886e520c201769",
+   "sourceId": "philosophy-tzgg",
+   "sourceName": "哲学院·通知公告",
+   "school": "bnu",
+   "title": "哲学学院2026年9月和2026年12月批次研究生学位申请、审核时间安排",
+   "url": "https://phil.bnu.edu.cn/tzgg/index.html",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T17:16:28.880Z",
+   "unit": "哲学院"
+  },
+  {
+   "id": "b81ad09873d1f56a",
+   "sourceId": "philosophy-tzgg",
+   "sourceName": "哲学院·通知公告",
+   "school": "bnu",
+   "title": "哲学学院2026年硕士研究生招生二次复试名单",
+   "url": "https://phil.bnu.edu.cn/tzgg/index.html",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:16:28.880Z",
+   "unit": "哲学院"
+  },
+  {
+   "id": "cd13252101ecfb34",
+   "sourceId": "philosophy-tzgg",
+   "sourceName": "哲学院·通知公告",
+   "school": "bnu",
+   "title": "北京师范大学哲学学院2026年硕士研究生招生复试方案、复试名单公示",
+   "url": "https://phil.bnu.edu.cn/tzgg/index.html",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:16:28.880Z",
+   "unit": "哲学院"
+  },
+  {
+   "id": "f6fa337aec237724",
+   "sourceId": "philosophy-tzgg",
+   "sourceName": "哲学院·通知公告",
+   "school": "bnu",
+   "title": "2026年6月批次研究生学位申请、审核时间安排",
+   "url": "https://phil.bnu.edu.cn/tzgg/index.html",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T17:16:28.880Z",
+   "unit": "哲学院"
+  },
+  {
+   "id": "1c0f34883563312e",
+   "sourceId": "philosophy-tzgg",
+   "sourceName": "哲学院·通知公告",
+   "school": "bnu",
+   "title": "哲学学院2026年博士研究生招生复试成绩公示",
+   "url": "https://phil.bnu.edu.cn/tzgg/index.html",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:16:28.880Z",
+   "unit": "哲学院"
+  },
+  {
+   "id": "3cb0e81397a2bb52",
+   "sourceId": "philosophy-tzgg",
+   "sourceName": "哲学院·通知公告",
+   "school": "bnu",
+   "title": "2026年哲学学院学术型博士研究生招生外语能力考查合格名单及复试名单公示",
+   "url": "https://phil.bnu.edu.cn/tzgg/index.html",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:16:28.880Z",
+   "unit": "哲学院"
+  },
+  {
+   "id": "d7a3646f42fc4e4b",
+   "sourceId": "philosophy-tzgg",
+   "sourceName": "哲学院·通知公告",
+   "school": "bnu",
+   "title": "哲学学院2026年学术型博士研究生“申请-考核”制招生进入外语能力考查名单公示",
+   "url": "https://phil.bnu.edu.cn/tzgg/index.html",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:16:28.880Z",
+   "unit": "哲学院"
+  },
+  {
+   "id": "fd30dfc35f28fea1",
+   "sourceId": "philosophy-tzgg",
+   "sourceName": "哲学院·通知公告",
+   "school": "bnu",
+   "title": "2026年3月批次研究生学位申请、审核时间安排",
+   "url": "https://phil.bnu.edu.cn/tzgg/index.html",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T17:16:28.880Z",
+   "unit": "哲学院"
+  },
+  {
+   "id": "f36b9a11792dd1b5",
+   "sourceId": "history-tzgg",
+   "sourceName": "历史学院·通知公告",
+   "school": "bnu",
+   "title": "第五届“励耘”全国历史学研究生论文竞赛征稿启事",
+   "url": "https://history.bnu.edu.cn/tzgg/106b8b2cfc4944268781a8315c08a7ee.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:16:28.880Z",
+   "unit": "历史学院"
+  },
+  {
+   "id": "87921452f4a0e62b",
+   "sourceId": "history-tzgg",
+   "sourceName": "历史学院·通知公告",
+   "school": "bnu",
+   "title": "历史学院2027年学术学位博士研究生招生“申请-考核”制复试考核名单（更正）",
+   "url": "https://history.bnu.edu.cn/docs/2026-12/641a287c5e5043ad823b9a0b88e4fa27.pdf",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T17:16:28.880Z",
+   "unit": "历史学院"
+  },
+  {
+   "id": "3ba7df2b995f216d",
+   "sourceId": "history-tzgg",
+   "sourceName": "历史学院·通知公告",
+   "school": "bnu",
+   "title": "历史学院2027年学术学位博士研究生招生“申请-考核”制复试考核名单",
+   "url": "https://history.bnu.edu.cn/docs/2026-12/37a72e07adf44284a65f9d4e8c006e00.pdf",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T17:16:28.880Z",
+   "unit": "历史学院"
+  },
+  {
+   "id": "c12a10b1be190029",
+   "sourceId": "history-tzgg",
+   "sourceName": "历史学院·通知公告",
+   "school": "bnu",
+   "title": "纪念长征胜利90周年革命文物研究专项课题立项公示",
+   "url": "https://history.bnu.edu.cn/tzgg/fdee769ffa99490a974dfcd4bf6fc216.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:16:28.880Z",
+   "unit": "历史学院"
+  },
+  {
+   "id": "181ef4664134b43c",
+   "sourceId": "history-tzgg",
+   "sourceName": "历史学院·通知公告",
+   "school": "bnu",
+   "title": "2027年北京师范大学历史学院推免硕士研究生综合考核复试面试名单",
+   "url": "https://history.bnu.edu.cn/docs/2026-09/f3ebc805c8684e8090bfac9b68c0f955.pdf",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T17:16:28.880Z",
+   "unit": "历史学院"
+  },
+  {
+   "id": "c956635b9ad97a21",
+   "sourceId": "history-tzgg",
+   "sourceName": "历史学院·通知公告",
+   "school": "bnu",
+   "title": "2026年北京师范大学历史学院考古文博系优秀大学生夏令营营员递补名单",
+   "url": "https://history.bnu.edu.cn/tzgg/6369eeed55d44cfba1202f88576ec998.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:16:28.880Z",
+   "unit": "历史学院"
+  },
+  {
+   "id": "e5f272ad6708032b",
+   "sourceId": "history-tzgg",
+   "sourceName": "历史学院·通知公告",
+   "school": "bnu",
+   "title": "2026年北京师范大学历史学院考古文博系全国优秀大学生夏令营入营名单",
+   "url": "https://history.bnu.edu.cn/tzgg/9f4d0bf544594c2a9ee5cde43bc19caa.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:16:28.880Z",
+   "unit": "历史学院"
+  },
+  {
+   "id": "abab0aac6848de36",
+   "sourceId": "history-tzgg",
+   "sourceName": "历史学院·通知公告",
+   "school": "bnu",
+   "title": "世界史 --专门史（影像史学）二次复试名单",
+   "url": "https://history.bnu.edu.cn/docs/2026-03/533c27f8232846fea2a3f45a2cb73e23.pdf",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:16:28.880Z",
+   "unit": "历史学院"
+  },
+  {
+   "id": "99c87fd7d495e3fc",
+   "sourceId": "history-tzgg",
+   "sourceName": "历史学院·通知公告",
+   "school": "bnu",
+   "title": "中国史 --专门史（非物质文化遗产）二次复试名单",
+   "url": "https://history.bnu.edu.cn/docs/2026-03/5adf7609158b4738b9f03e1afea519b2.pdf",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:16:28.880Z",
+   "unit": "历史学院"
+  },
+  {
+   "id": "784bccede44b4f23",
+   "sourceId": "history-tzgg",
+   "sourceName": "历史学院·通知公告",
+   "school": "bnu",
+   "title": "中国历史文献学二次复试名单",
+   "url": "https://history.bnu.edu.cn/docs/2026-03/b2221dfb98c94e67ac5091b0b545b0a2.pdf",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:16:28.880Z",
+   "unit": "历史学院"
+  },
+  {
+   "id": "cb15144ecedb3b5d",
+   "sourceId": "physics-tzgg",
+   "sourceName": "物理学院·通知公告",
+   "school": "bnu",
+   "title": "严大东教授课题组 | 安宁博士学位论文答辩",
+   "url": "https://physics.bnu.edu.cn/lwdb/96292e0949df4ed6bcc84a600a1038d9.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T17:16:28.880Z",
+   "unit": "物理学院"
+  },
+  {
+   "id": "ede71d5f41726769",
+   "sourceId": "physics-tzgg",
+   "sourceName": "物理学院·通知公告",
+   "school": "bnu",
+   "title": "涂展春教授课题组 | 王雅婷博士学位论文答辩",
+   "url": "https://physics.bnu.edu.cn/lwdb/18cc30e165414843b8ce750860b13cb3.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T17:16:28.880Z",
+   "unit": "物理学院"
+  },
+  {
+   "id": "34224f3bcb160bd9",
+   "sourceId": "physics-tzgg",
+   "sourceName": "物理学院·通知公告",
+   "school": "bnu",
+   "title": "何林教授课题组 | 2025届博士学位论文答辩",
+   "url": "https://physics.bnu.edu.cn/docs/2025-05/0b475cb0fe404508839d41b9fd8f32a9.pdf",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T17:16:28.880Z",
+   "unit": "物理学院"
   }
  ]
 }

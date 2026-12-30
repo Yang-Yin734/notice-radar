@@ -3,18 +3,28 @@
  "name": "贵州大学",
  "province": "贵州省",
  "city": "贵阳市",
- "generatedAt": "2026-12-30T09:25:14.031Z",
- "total": 28,
+ "generatedAt": "2026-12-30T17:27:28.644Z",
+ "total": 61,
  "bySource": [
   {
    "sourceId": "law-tzgg",
    "sourceName": "法学院·通知公告",
-   "count": 6
+   "count": 7
   },
   {
    "sourceId": "math-tzgg",
    "sourceName": "数学与统计学院·通知公告",
-   "count": 8
+   "count": 10
+  },
+  {
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务处·通知公告",
+   "count": 11
+  },
+  {
+   "sourceId": "life-tzgg",
+   "sourceName": "生命科学学院·通知公告",
+   "count": 10
   },
   {
    "sourceId": "econ-tzgg",
@@ -24,10 +34,23 @@
   {
    "sourceId": "public-admin-tzgg",
    "sourceName": "公共管理学院·通知公告",
-   "count": 4
+   "count": 6
+  },
+  {
+   "sourceId": "chemeng-tzgg",
+   "sourceName": "化学与化工学院·通知公告",
+   "count": 7
   }
  ],
  "units": [
+  {
+   "id": "教务处",
+   "name": "教务处",
+   "sources": [
+    "教务处·通知公告"
+   ],
+   "count": 11
+  },
   {
    "id": "经济学院",
    "name": "经济学院",
@@ -37,12 +60,20 @@
    "count": 10
   },
   {
+   "id": "生命科学学院",
+   "name": "生命科学学院",
+   "sources": [
+    "生命科学学院·通知公告"
+   ],
+   "count": 10
+  },
+  {
    "id": "数学与统计学院",
    "name": "数学与统计学院",
    "sources": [
     "数学与统计学院·通知公告"
    ],
-   "count": 8
+   "count": 10
   },
   {
    "id": "法学院",
@@ -50,7 +81,15 @@
    "sources": [
     "法学院·通知公告"
    ],
-   "count": 6
+   "count": 7
+  },
+  {
+   "id": "化学与化工学院",
+   "name": "化学与化工学院",
+   "sources": [
+    "化学与化工学院·通知公告"
+   ],
+   "count": 7
   },
   {
    "id": "公共管理学院",
@@ -58,25 +97,7 @@
    "sources": [
     "公共管理学院·通知公告"
    ],
-   "count": 4
-  },
-  {
-   "id": "化学与化工学院",
-   "name": "化学与化工学院",
-   "sources": [],
-   "count": 0
-  },
-  {
-   "id": "教务处",
-   "name": "教务处",
-   "sources": [],
-   "count": 0
-  },
-  {
-   "id": "生命科学学院",
-   "name": "生命科学学院",
-   "sources": [],
-   "count": 0
+   "count": 6
   }
  ],
  "sourceCatalog": [
@@ -126,62 +147,164 @@
  "sourceChecks": {
   "jwc-tzgg": {
    "name": "教务处·通知公告",
-   "checkedAt": "2026-12-26T13:40:34.918Z",
-   "lastSuccessAt": "2026-12-13T23:33:21.599Z",
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-30T17:21:22.231Z",
+   "lastSuccessAt": "2026-12-30T17:21:22.231Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 14
   },
   "law-tzgg": {
    "name": "法学院·通知公告",
-   "checkedAt": "2026-12-26T13:40:33.827Z",
-   "lastSuccessAt": "2026-12-14T03:46:30.455Z",
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-30T17:21:18.007Z",
+   "lastSuccessAt": "2026-12-30T17:21:18.007Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 6
   },
   "chemeng-tzgg": {
    "name": "化学与化工学院·通知公告",
-   "checkedAt": "2026-12-26T13:40:33.827Z",
-   "lastSuccessAt": "2026-12-14T03:46:30.455Z",
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-30T17:21:18.007Z",
+   "lastSuccessAt": "2026-12-30T17:21:18.007Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 7
   },
   "math-tzgg": {
    "name": "数学与统计学院·通知公告",
-   "checkedAt": "2026-12-26T13:40:33.827Z",
-   "lastSuccessAt": "2026-12-14T03:46:30.455Z",
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-30T17:21:18.007Z",
+   "lastSuccessAt": "2026-12-30T17:21:18.007Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 13
   },
   "public-admin-tzgg": {
    "name": "公共管理学院·通知公告",
-   "checkedAt": "2026-12-26T13:40:33.827Z",
-   "lastSuccessAt": "2026-12-14T03:46:30.455Z",
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-30T17:21:18.007Z",
+   "lastSuccessAt": "2026-12-30T17:21:18.007Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 14
   },
   "life-tzgg": {
    "name": "生命科学学院·通知公告",
-   "checkedAt": "2026-12-26T13:40:33.827Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-30T17:21:18.007Z",
+   "lastSuccessAt": "2026-12-30T17:21:18.007Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 14
   },
   "econ-tzgg": {
    "name": "经济学院·通知公告",
-   "checkedAt": "2026-12-26T13:40:33.827Z",
-   "lastSuccessAt": "2026-12-14T03:46:30.455Z",
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-30T17:21:18.007Z",
+   "lastSuccessAt": "2026-12-30T17:21:18.007Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 14
   }
  },
  "items": [
+  {
+   "id": "b9a45969fe10cc61",
+   "sourceId": "law-tzgg",
+   "sourceName": "法学院·通知公告",
+   "school": "gzu",
+   "title": "贵州大学法学院2026年度优秀教师、2025-2026学年度先进班集体及优秀学生拟表彰名单公示",
+   "url": "https://law.gzu.edu.cn/2026/1228/c2874a284535/page.htm",
+   "date": "2026-12-28",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "attachments": [
+    {
+     "name": "附件1：贵州大学法学院2026年度优秀教学工作者、科研标兵、优秀社会服务工作者、优秀管理工作者名单(1).pdf",
+     "url": "https://law.gzu.edu.cn/_upload/article/files/ea/f7/4f59b0c64bc8b08bde108b0013f8/ec7365af-5629-4223-bb61-00be1302f586.pdf"
+    },
+    {
+     "name": "附件2：贵州大学法学院2025-2026学年度先进集体及优秀个人名单(1).pdf",
+     "url": "https://law.gzu.edu.cn/_upload/article/files/ea/f7/4f59b0c64bc8b08bde108b0013f8/5ae78e15-1bad-4b6b-9f5b-43edc3fe92b6.pdf"
+    }
+   ],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:21:18.058Z",
+   "unit": "法学院"
+  },
+  {
+   "id": "ac95f33b1af79fe9",
+   "sourceId": "math-tzgg",
+   "sourceName": "数学与统计学院·通知公告",
+   "school": "gzu",
+   "title": "贵州大学数学与统计学院关于成立期末考试工作领导小组的通知",
+   "url": "https://math.gzu.edu.cn/2026/1224/c9533a284456/page.htm",
+   "date": "2026-12-24",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T17:21:18.058Z",
+   "unit": "数学与统计学院"
+  },
+  {
+   "id": "b23ee97e386e70f9",
+   "sourceId": "math-tzgg",
+   "sourceName": "数学与统计学院·通知公告",
+   "school": "gzu",
+   "title": "数学与统计学院关于做好2026-2027学年度第一学期期末考试工作安排的通知",
+   "url": "https://math.gzu.edu.cn/2026/1222/c9533a284276/page.htm",
+   "date": "2026-12-22",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T17:21:18.058Z",
+   "unit": "数学与统计学院"
+  },
+  {
+   "id": "de13d9e8a034feeb",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务处·通知公告",
+   "school": "gzu",
+   "title": "关于2026-2027学年第二学期选课的通知",
+   "url": "https://aa.gzu.edu.cn/2026/1218/c19631a284174/page.htm",
+   "date": "2026-12-18",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2026-12-25",
+   "actionUrl": "http://jw.gzu.edu.cn/",
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T17:21:22.274Z",
+   "unit": "教务处"
+  },
+  {
+   "id": "24f15f8a5dff46dd",
+   "sourceId": "life-tzgg",
+   "sourceName": "生命科学学院·通知公告",
+   "school": "gzu",
+   "title": "2027年硕博连读研究生选拔考核成绩公示",
+   "url": "https://life.gzu.edu.cn/2026/1215/c2959a283970/page.htm",
+   "date": "2026-12-15",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:21:18.058Z",
+   "unit": "生命科学学院"
+  },
+  {
+   "id": "b2b0dd4119515dc6",
+   "sourceId": "life-tzgg",
+   "sourceName": "生命科学学院·通知公告",
+   "school": "gzu",
+   "title": "生命科学学院2027年硕博连读选拔资格审查通过名单公示",
+   "url": "https://life.gzu.edu.cn/2026/1211/c2959a283785/page.htm",
+   "date": "2026-12-11",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:21:18.058Z",
+   "unit": "生命科学学院"
+  },
   {
    "id": "a36b6cba7ed027a5",
    "sourceId": "law-tzgg",
@@ -303,6 +426,51 @@
    "unit": "法学院"
   },
   {
+   "id": "3d082771cbe25792",
+   "sourceId": "life-tzgg",
+   "sourceName": "生命科学学院·通知公告",
+   "school": "gzu",
+   "title": "生命科学学院2027年度博导年审公示2",
+   "url": "https://life.gzu.edu.cn/2026/1103/c2959a281732/page.htm",
+   "date": "2026-11-03",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:21:18.058Z",
+   "unit": "生命科学学院"
+  },
+  {
+   "id": "aeb4826bd235bea6",
+   "sourceId": "life-tzgg",
+   "sourceName": "生命科学学院·通知公告",
+   "school": "gzu",
+   "title": "贵州大学高层次人才引进人员面试成绩公告（生命科学学院）",
+   "url": "https://life.gzu.edu.cn/2026/1028/c2959a281379/page.htm",
+   "date": "2026-10-28",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:21:18.058Z",
+   "unit": "生命科学学院"
+  },
+  {
+   "id": "eec4efe00d8f55c5",
+   "sourceId": "life-tzgg",
+   "sourceName": "生命科学学院·通知公告",
+   "school": "gzu",
+   "title": "贵州大学高层次人才引进人员面试成绩公告（生命科学学院）",
+   "url": "https://life.gzu.edu.cn/2026/1023/c2959a281137/page.htm",
+   "date": "2026-10-23",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:21:18.058Z",
+   "unit": "生命科学学院"
+  },
+  {
    "id": "061638887d50f67a",
    "sourceId": "law-tzgg",
    "sourceName": "法学院·通知公告",
@@ -316,6 +484,21 @@
    "tier": "urgent",
    "firstSeenAt": "2026-12-14T03:16:00.061Z",
    "unit": "法学院"
+  },
+  {
+   "id": "87dfc81274dce6bf",
+   "sourceId": "life-tzgg",
+   "sourceName": "生命科学学院·通知公告",
+   "school": "gzu",
+   "title": "贵州大学生命科学学院2027年拟录取推荐免试硕士研究生名单",
+   "url": "https://life.gzu.edu.cn/2026/1012/c2959a280459/page.htm",
+   "date": "2026-10-12",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:21:18.058Z",
+   "unit": "生命科学学院"
   },
   {
    "id": "b226719c352f8a5a",
@@ -348,6 +531,21 @@
    "unit": "经济学院"
   },
   {
+   "id": "3b19e1076aa86279",
+   "sourceId": "life-tzgg",
+   "sourceName": "生命科学学院·通知公告",
+   "school": "gzu",
+   "title": "生命科学学院2027年招收推免生面试成绩公示",
+   "url": "https://life.gzu.edu.cn/2026/0929/c2959a280071/page.htm",
+   "date": "2026-09-29",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T17:21:18.058Z",
+   "unit": "生命科学学院"
+  },
+  {
    "id": "4603011e0dd80979",
    "sourceId": "math-tzgg",
    "sourceName": "数学与统计学院·通知公告",
@@ -363,6 +561,21 @@
    "unit": "数学与统计学院"
   },
   {
+   "id": "acb133ca23c438ff",
+   "sourceId": "life-tzgg",
+   "sourceName": "生命科学学院·通知公告",
+   "school": "gzu",
+   "title": "生命科学学院2027年招收免试攻读硕士学位研究生细则",
+   "url": "https://life.gzu.edu.cn/2026/0920/c2959a279657/page.htm",
+   "date": "2026-09-20",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T17:21:18.058Z",
+   "unit": "生命科学学院"
+  },
+  {
    "id": "77e8f5769c92feec",
    "sourceId": "econ-tzgg",
    "sourceName": "经济学院·通知公告",
@@ -376,6 +589,47 @@
    "tier": "urgent",
    "firstSeenAt": "2026-12-14T03:46:30.473Z",
    "unit": "经济学院"
+  },
+  {
+   "id": "92dab85e5158fb34",
+   "sourceId": "life-tzgg",
+   "sourceName": "生命科学学院·通知公告",
+   "school": "gzu",
+   "title": "贵州大学高层次人才引进人员面试成绩公告（生命科学学院）",
+   "url": "https://life.gzu.edu.cn/2026/0916/c2959a279502/page.htm",
+   "date": "2026-09-16",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:21:18.058Z",
+   "unit": "生命科学学院"
+  },
+  {
+   "id": "e202db43a3c50eb3",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务处·通知公告",
+   "school": "gzu",
+   "title": "关于做好2026年下半年全国大学英语四、六级考试报名工作的通知",
+   "url": "https://aa.gzu.edu.cn/2026/0907/c19631a279243/page.htm",
+   "date": "2026-09-07",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "attachments": [
+    {
+     "name": "附件1.《网上报名操作手册》.docx",
+     "url": "https://aa.gzu.edu.cn/_upload/article/files/01/de/ffcb777c4880a596eadaa5ad0e1c/a484ec4e-3e28-4ba7-ada2-188d44cb66fc.docx"
+    },
+    {
+     "name": "附件2.贵州大学2026年下半年CET考试报名摄像安排表.docx",
+     "url": "https://aa.gzu.edu.cn/_upload/article/files/01/de/ffcb777c4880a596eadaa5ad0e1c/1d28f57d-6d49-4a18-8137-3b29554d5f81.docx"
+    }
+   ],
+   "actionUrl": "http://jw.gzu.edu.cn/",
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T17:21:22.274Z",
+   "unit": "教务处"
   },
   {
    "id": "b5f7e1d592950bd0",
@@ -423,6 +677,21 @@
    "unit": "经济学院"
   },
   {
+   "id": "2c7c90ea5974ccb0",
+   "sourceId": "life-tzgg",
+   "sourceName": "生命科学学院·通知公告",
+   "school": "gzu",
+   "title": "生命科学学院2026年教师评优奖励拟推荐人选公示",
+   "url": "https://life.gzu.edu.cn/2026/0714/c2959a277149/page.htm",
+   "date": "2026-07-14",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T17:21:18.058Z",
+   "unit": "生命科学学院"
+  },
+  {
    "id": "2ffa49944ad16618",
    "sourceId": "math-tzgg",
    "sourceName": "数学与统计学院·通知公告",
@@ -453,6 +722,23 @@
    "unit": "经济学院"
   },
   {
+   "id": "61b1534ba69de8ff",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务处·通知公告",
+   "school": "gzu",
+   "title": "关于2026-2027学年第一学期选课的通知",
+   "url": "https://aa.gzu.edu.cn/2026/0703/c19631a276529/page.htm",
+   "date": "2026-07-03",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2026-07-10",
+   "actionUrl": "http://jw.gzu.edu.cn/",
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T17:21:22.274Z",
+   "unit": "教务处"
+  },
+  {
    "id": "ac9e5f6e5571fbe5",
    "sourceId": "math-tzgg",
    "sourceName": "数学与统计学院·通知公告",
@@ -466,6 +752,31 @@
    "tier": "urgent",
    "firstSeenAt": "2026-12-14T03:46:30.473Z",
    "unit": "数学与统计学院"
+  },
+  {
+   "id": "c090639337c5ecc9",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务处·通知公告",
+   "school": "gzu",
+   "title": "关于做好2026年下半年全国计算机等级考试工作的通知",
+   "url": "https://aa.gzu.edu.cn/2026/0616/c19631a275765/page.htm",
+   "date": "2026-06-16",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "attachments": [
+    {
+     "name": "附件1：2022年全国计算机等级考试考试大纲目录.docx",
+     "url": "https://aa.gzu.edu.cn/_upload/article/files/54/c5/d19b7b2646309e3c7a4fb95b4247/30b0870f-acf1-44b6-a05c-1cf360ec7a21.docx"
+    },
+    {
+     "name": "附件2：2021年全国计算机等级考试教材目录.docx",
+     "url": "https://aa.gzu.edu.cn/_upload/article/files/54/c5/d19b7b2646309e3c7a4fb95b4247/7eb2b5c9-0bc6-4593-96ef-a30c7441b1ce.docx"
+    }
+   ],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T17:21:22.274Z",
+   "unit": "教务处"
   },
   {
    "id": "3c6ef830f35c079a",
@@ -573,6 +884,29 @@
    "unit": "经济学院"
   },
   {
+   "id": "f05042a92c0abcdd",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务处·通知公告",
+   "school": "gzu",
+   "title": "关于新增学士学位通过审核预评估的公示",
+   "url": "https://aa.gzu.edu.cn/2026/0416/c19631a269139/page.htm",
+   "date": "2026-04-16",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2026-04-22",
+   "attachments": [
+    {
+     "name": "附件：审核程序与审核结果.zip",
+     "url": "https://aa.gzu.edu.cn/_upload/article/files/5f/52/c1dabcae4a65bd0640364da889b9/11c6bf99-3df5-4121-b59d-97e3afafae11.zip"
+    }
+   ],
+   "actionUrl": "http://jw.gzu.edu.cn/",
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T17:21:22.274Z",
+   "unit": "教务处"
+  },
+  {
    "id": "4485e0bc153c5037",
    "sourceId": "public-admin-tzgg",
    "sourceName": "公共管理学院·通知公告",
@@ -588,6 +922,124 @@
    "unit": "公共管理学院"
   },
   {
+   "id": "gzu:6ac79589c22bc46f",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务处·通知公告",
+   "school": "gzu",
+   "title": "关于做好2026年上半年全国大学英语四、六级考试报名工作的通知",
+   "url": "https://aa.gzu.edu.cn/2026/0317/c19631a265874/page.htm",
+   "date": "2026-03-17",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2026-05-24",
+   "attachments": [
+    {
+     "name": "附件.网上报名操作手册.pdf",
+     "url": "https://aa.gzu.edu.cn/_upload/article/files/34/3a/5fa64bbb42e3957b425ba292c14a/b60d5bab-1ca0-4b5d-b962-afcfed00aab4.pdf"
+    }
+   ],
+   "actionUrl": "http://jw.gzu.edu.cn/",
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T17:21:22.274Z",
+   "unit": "教务处"
+  },
+  {
+   "id": "7bec73ab9454be67",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务处·通知公告",
+   "school": "gzu",
+   "title": "关于2025-2026学年第二学期选课的通知",
+   "url": "https://aa.gzu.edu.cn/2025/1222/c19631a263467/page.htm",
+   "date": "2025-12-22",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2025-12-31",
+   "actionUrl": "http://jw.gzu.edu.cn/",
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T17:21:22.274Z",
+   "unit": "教务处"
+  },
+  {
+   "id": "69f091bf0540c0db",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务处·通知公告",
+   "school": "gzu",
+   "title": "关于做好2026年上半年全国计算机等级考试工作的通知",
+   "url": "https://aa.gzu.edu.cn/2025/1218/c19631a263342/page.htm",
+   "date": "2025-12-18",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "attachments": [
+    {
+     "name": "附件1：2025年全国计算机等级考试考试大纲目录.docx",
+     "url": "https://aa.gzu.edu.cn/_upload/article/files/13/36/825154804881813d3f7258aaa77a/2ae063ee-813f-4e25-8fbd-cc97ad44720a.docx"
+    },
+    {
+     "name": "附件2：全国计算机等级考试教材目录.docx",
+     "url": "https://aa.gzu.edu.cn/_upload/article/files/13/36/825154804881813d3f7258aaa77a/edfc2b58-1162-4f31-84fe-4e4594adb7f9.docx"
+    }
+   ],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T17:21:22.274Z",
+   "unit": "教务处"
+  },
+  {
+   "id": "20fbe7e4aaa1bf92",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务处·通知公告",
+   "school": "gzu",
+   "title": "关于开展2025年秋季学期微专业招生报名工作的通知",
+   "url": "https://aa.gzu.edu.cn/2025/1022/c19631a259630/page.htm",
+   "date": "2025-10-22",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "attachments": [
+    {
+     "name": "附件1：人工智能（计算机科学与技术学院）.docx",
+     "url": "https://aa.gzu.edu.cn/_upload/article/files/46/04/541cae9845efb3ffaf51ebd3eca8/d05901cd-0f76-40ba-87aa-1be6b706c7da.docx"
+    },
+    {
+     "name": "附件2：智能制造（机械工程学院）.docx",
+     "url": "https://aa.gzu.edu.cn/_upload/article/files/46/04/541cae9845efb3ffaf51ebd3eca8/199736b0-339d-4260-abbc-00b9cf3706cb.docx"
+    },
+    {
+     "name": "附件3：智慧农业（农学院）.docx",
+     "url": "https://aa.gzu.edu.cn/_upload/article/files/46/04/541cae9845efb3ffaf51ebd3eca8/3dda0a69-62a9-4750-a22c-dafc178f68ac.docx"
+    },
+    {
+     "name": "附件4：生物育种（生命科学学院）.docx",
+     "url": "https://aa.gzu.edu.cn/_upload/article/files/46/04/541cae9845efb3ffaf51ebd3eca8/efc52ef4-9a6e-4f78-a044-d4abbbefce07.docx"
+    },
+    {
+     "name": "附件5：资源智能开发（矿业学院）.docx",
+     "url": "https://aa.gzu.edu.cn/_upload/article/files/46/04/541cae9845efb3ffaf51ebd3eca8/d5fa6159-3243-4ed2-97e5-15bc61128aed.docx"
+    }
+   ],
+   "actionUrl": "http://jw.gzu.edu.cn/",
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:21:22.274Z",
+   "unit": "教务处"
+  },
+  {
+   "id": "84126c36c1eff50b",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务处·通知公告",
+   "school": "gzu",
+   "title": "关于张贵钦同学转学的公示",
+   "url": "https://aa.gzu.edu.cn/2025/0930/c19631a258795/page.htm",
+   "date": "2025-09-30",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:21:22.274Z",
+   "unit": "教务处"
+  },
+  {
    "id": "9b01f356ac0321a6",
    "sourceId": "public-admin-tzgg",
    "sourceName": "公共管理学院·通知公告",
@@ -601,6 +1053,168 @@
    "tier": "digest",
    "firstSeenAt": "2026-12-14T03:46:30.473Z",
    "unit": "公共管理学院"
+  },
+  {
+   "id": "385671c35c1110b0",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务处·通知公告",
+   "school": "gzu",
+   "title": "关于做好2025年下半年全国大学英语四、六级考试报名工作的通知",
+   "url": "https://aa.gzu.edu.cn/2025/0909/c19631a257612/page.htm",
+   "date": "2025-09-09",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2025-11-23",
+   "attachments": [
+    {
+     "name": "附件1.网上报名操作手册.pdf",
+     "url": "https://aa.gzu.edu.cn/_upload/article/files/d7/c5/ea3a1dac420b9233a2cc96b6072a/38847d41-9726-49c8-9747-d3b743f6e0e9.pdf"
+    },
+    {
+     "name": "附件2.贵州大学2025年下半年CET考试报名摄像安排表.docx",
+     "url": "https://aa.gzu.edu.cn/_upload/article/files/d7/c5/ea3a1dac420b9233a2cc96b6072a/2bb927e1-37c8-45fa-9a6a-7ad65f21c926.docx"
+    }
+   ],
+   "actionUrl": "http://jw.gzu.edu.cn/",
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T17:21:22.274Z",
+   "unit": "教务处"
+  },
+  {
+   "id": "fea372d4d7eadfc0",
+   "sourceId": "public-admin-tzgg",
+   "sourceName": "公共管理学院·通知公告",
+   "school": "gzu",
+   "title": "公共管理学院关于推荐2026届优秀应届本科毕业生免试攻读硕士学位研究生工作实施细则",
+   "url": "https://spa.gzu.edu.cn/2025/0903/c8643a257166/page.htm",
+   "date": "2025-09-03",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T17:21:18.058Z",
+   "unit": "公共管理学院"
+  },
+  {
+   "id": "b32103fbfd3ed93b",
+   "sourceId": "public-admin-tzgg",
+   "sourceName": "公共管理学院·通知公告",
+   "school": "gzu",
+   "title": "贵州大学2023-2024学年研究生学业奖学金（第二批次）评定信息公示",
+   "url": "https://spa.gzu.edu.cn/2025/0408/c8643a247925/page.htm",
+   "date": "2025-04-08",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T17:21:18.058Z",
+   "unit": "公共管理学院"
+  },
+  {
+   "id": "67b1361d3950dc62",
+   "sourceId": "chemeng-tzgg",
+   "sourceName": "化学与化工学院·通知公告",
+   "school": "gzu",
+   "title": "贵州大学第三届学习之星推荐人选公示",
+   "url": "https://cc.gzu.edu.cn/2023/1225/c13771a211192/page.htm",
+   "date": "2023-12-25",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:21:18.058Z",
+   "unit": "化学与化工学院"
+  },
+  {
+   "id": "915274a037c62d72",
+   "sourceId": "chemeng-tzgg",
+   "sourceName": "化学与化工学院·通知公告",
+   "school": "gzu",
+   "title": "2023年大北农助学金推荐名单公示",
+   "url": "https://cc.gzu.edu.cn/2023/1225/c13771a211208/page.htm",
+   "date": "2023-12-25",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T17:21:18.058Z",
+   "unit": "化学与化工学院"
+  },
+  {
+   "id": "3d400edc507bf229",
+   "sourceId": "chemeng-tzgg",
+   "sourceName": "化学与化工学院·通知公告",
+   "school": "gzu",
+   "title": "2022-2023年度省级学生评优评奖推荐名单公示",
+   "url": "https://cc.gzu.edu.cn/2023/1225/c13771a211209/page.htm",
+   "date": "2023-12-25",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T17:21:18.058Z",
+   "unit": "化学与化工学院"
+  },
+  {
+   "id": "77ff29bb3fcf3382",
+   "sourceId": "chemeng-tzgg",
+   "sourceName": "化学与化工学院·通知公告",
+   "school": "gzu",
+   "title": "2022-2023学年国家励志奖学金的公示",
+   "url": "https://cc.gzu.edu.cn/2023/1225/c13771a211183/page.htm",
+   "date": "2023-12-25",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T17:21:18.058Z",
+   "unit": "化学与化工学院"
+  },
+  {
+   "id": "68e36ddc0d1754d4",
+   "sourceId": "chemeng-tzgg",
+   "sourceName": "化学与化工学院·通知公告",
+   "school": "gzu",
+   "title": "2022-2023学年本科生国家奖学金推荐名单公示",
+   "url": "https://cc.gzu.edu.cn/2023/1225/c13771a211190/page.htm",
+   "date": "2023-12-25",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T17:21:18.058Z",
+   "unit": "化学与化工学院"
+  },
+  {
+   "id": "97aaaa73d6f4b15f",
+   "sourceId": "chemeng-tzgg",
+   "sourceName": "化学与化工学院·通知公告",
+   "school": "gzu",
+   "title": "2023年宝钢优秀学生奖推荐名单公示",
+   "url": "https://cc.gzu.edu.cn/2023/1225/c13771a211186/page.htm",
+   "date": "2023-12-25",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:21:18.058Z",
+   "unit": "化学与化工学院"
+  },
+  {
+   "id": "2a0a2198dd626968",
+   "sourceId": "chemeng-tzgg",
+   "sourceName": "化学与化工学院·通知公告",
+   "school": "gzu",
+   "title": "化学与化工学院关于贵州大学2023—2024学年度家庭经济困难学生住宿费减（免）的公示",
+   "url": "https://cc.gzu.edu.cn/2023/0508/c13771a189162/page.htm",
+   "date": "2023-05-08",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:21:18.058Z",
+   "unit": "化学与化工学院"
   }
  ]
 }

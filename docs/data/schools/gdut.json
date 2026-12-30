@@ -3,16 +3,60 @@
  "name": "广东工业大学",
  "province": "广东省",
  "city": "广州市",
- "generatedAt": "2026-12-30T09:25:14.031Z",
- "total": 8,
+ "generatedAt": "2026-12-30T17:27:28.644Z",
+ "total": 53,
  "bySource": [
+  {
+   "sourceId": "wgyxy-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "count": 17
+  },
+  {
+   "sourceId": "automation-tzgg",
+   "sourceName": "自动化学院·通知公告",
+   "count": 15
+  },
+  {
+   "sourceId": "xxgcxy-tzgg",
+   "sourceName": "信息工程学院·通知公告",
+   "count": 12
+  },
   {
    "sourceId": "jwc-tzgg",
    "sourceName": "教务处·通知公告",
    "count": 8
+  },
+  {
+   "sourceId": "glxy-tzgg",
+   "sourceName": "管理学院·通知公告",
+   "count": 1
   }
  ],
  "units": [
+  {
+   "id": "外国语学院",
+   "name": "外国语学院",
+   "sources": [
+    "外国语学院·通知公告"
+   ],
+   "count": 17
+  },
+  {
+   "id": "自动化学院",
+   "name": "自动化学院",
+   "sources": [
+    "自动化学院·通知公告"
+   ],
+   "count": 15
+  },
+  {
+   "id": "信息工程学院",
+   "name": "信息工程学院",
+   "sources": [
+    "信息工程学院·通知公告"
+   ],
+   "count": 12
+  },
   {
    "id": "教务处",
    "name": "教务处",
@@ -22,38 +66,22 @@
    "count": 8
   },
   {
+   "id": "管理学院",
+   "name": "管理学院",
+   "sources": [
+    "管理学院·通知公告"
+   ],
+   "count": 1
+  },
+  {
    "id": "法学院",
    "name": "法学院",
    "sources": [],
    "count": 0
   },
   {
-   "id": "管理学院",
-   "name": "管理学院",
-   "sources": [],
-   "count": 0
-  },
-  {
    "id": "集成电路学院",
    "name": "集成电路学院",
-   "sources": [],
-   "count": 0
-  },
-  {
-   "id": "外国语学院",
-   "name": "外国语学院",
-   "sources": [],
-   "count": 0
-  },
-  {
-   "id": "信息工程学院",
-   "name": "信息工程学院",
-   "sources": [],
-   "count": 0
-  },
-  {
-   "id": "自动化学院",
-   "name": "自动化学院",
    "sources": [],
    "count": 0
   }
@@ -105,14 +133,553 @@
  "sourceChecks": {
   "jwc-tzgg": {
    "name": "教务处·通知公告",
-   "checkedAt": "2026-12-26T13:39:55.558Z",
-   "lastSuccessAt": "2026-12-26T13:39:55.558Z",
+   "checkedAt": "2026-12-30T17:20:22.309Z",
+   "lastSuccessAt": "2026-12-30T17:20:22.309Z",
    "outcome": "ok",
    "status": 200,
    "items": 15
+  },
+  "wgyxy-tzgg": {
+   "name": "外国语学院·通知公告",
+   "checkedAt": "2026-12-30T17:20:20.554Z",
+   "lastSuccessAt": "2026-12-30T17:20:20.554Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 20
+  },
+  "automation-tzgg": {
+   "name": "自动化学院·通知公告",
+   "checkedAt": "2026-12-30T17:20:20.554Z",
+   "lastSuccessAt": "2026-12-30T17:20:20.554Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 20
+  },
+  "glxy-tzgg": {
+   "name": "管理学院·通知公告",
+   "checkedAt": "2026-12-30T17:20:20.554Z",
+   "lastSuccessAt": "2026-12-30T17:20:20.554Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 17
+  },
+  "sme-tzgg": {
+   "name": "集成电路学院·通知公告",
+   "checkedAt": "2026-12-30T17:20:20.554Z",
+   "lastSuccessAt": null,
+   "outcome": "network",
+   "status": null,
+   "items": 0
+  },
+  "law-tzgg": {
+   "name": "法学院·通知公告",
+   "checkedAt": "2026-12-30T17:20:20.554Z",
+   "lastSuccessAt": "2026-12-30T17:20:20.554Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 6
+  },
+  "xxgcxy-tzgg": {
+   "name": "信息工程学院·通知公告",
+   "checkedAt": "2026-12-30T17:20:20.554Z",
+   "lastSuccessAt": "2026-12-30T17:20:20.554Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 14
   }
  },
  "items": [
+  {
+   "id": "8d8caab1a8387176",
+   "sourceId": "wgyxy-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "school": "gdut",
+   "title": "外国语学院关于2027春季本科教材选用的公示",
+   "url": "https://wgyxy.gdut.edu.cn/info/1009/3834.htm",
+   "date": "2026-12-30",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "attachments": [
+    {
+     "name": "27春外国语学院学生用书汇总表.xls",
+     "url": "https://wgyxy.gdut.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1928771442&wbfileid=17700630"
+    },
+    {
+     "name": "27春外国语学院教师用书汇总表.xls",
+     "url": "https://wgyxy.gdut.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1928771442&wbfileid=17700629"
+    }
+   ],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:20:20.600Z",
+   "unit": "外国语学院"
+  },
+  {
+   "id": "c251560e48e56260",
+   "sourceId": "wgyxy-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "school": "gdut",
+   "title": "关于成立外国语学院学院教科研团队的公示",
+   "url": "https://wgyxy.gdut.edu.cn/info/1009/3833.htm",
+   "date": "2026-12-30",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:20:20.600Z",
+   "unit": "外国语学院"
+  },
+  {
+   "id": "6049a04639ed43b2",
+   "sourceId": "wgyxy-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "school": "gdut",
+   "title": "外国语学院关于第140届广交会馆内优秀志愿者名单的公示",
+   "url": "https://wgyxy.gdut.edu.cn/info/1009/3827.htm",
+   "date": "2026-12-18",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:20:20.600Z",
+   "unit": "外国语学院"
+  },
+  {
+   "id": "b7fec78537260353",
+   "sourceId": "wgyxy-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "school": "gdut",
+   "title": "关于广东工业大学2027年“大学生寒假回访母校”招生宣传活动外国语学院队伍名单的...",
+   "url": "https://wgyxy.gdut.edu.cn/info/1009/3825.htm",
+   "date": "2026-12-18",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "attachments": [
+    {
+     "name": "《广东工业大学2027年“大学生寒假回访母校”招生宣传活动外国语学院队伍名单》.pdf",
+     "url": "https://wgyxy.gdut.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1928771442&wbfileid=17700063"
+    }
+   ],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:20:20.600Z",
+   "unit": "外国语学院"
+  },
+  {
+   "id": "d7fff9c06edfa6dd",
+   "sourceId": "wgyxy-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "school": "gdut",
+   "title": "外国语学院2027年1月本科生国家助学金受助学生名单公示",
+   "url": "https://wgyxy.gdut.edu.cn/info/1009/3823.htm",
+   "date": "2026-12-16",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "attachments": [
+    {
+     "name": "（公示）附件3.外国语学院2027年1月本科生国家助学金受助学生名单.pdf",
+     "url": "https://wgyxy.gdut.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1928771442&wbfileid=17699938"
+    }
+   ],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T17:20:20.600Z",
+   "unit": "外国语学院"
+  },
+  {
+   "id": "d2d6942c4a84910a",
+   "sourceId": "wgyxy-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "school": "gdut",
+   "title": "外国语学院2027年筑梦成长营学员候选人拟推荐名单公示",
+   "url": "https://wgyxy.gdut.edu.cn/info/1009/3822.htm",
+   "date": "2026-12-14",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:20:20.600Z",
+   "unit": "外国语学院"
+  },
+  {
+   "id": "d9aaca82501e579e",
+   "sourceId": "automation-tzgg",
+   "sourceName": "自动化学院·通知公告",
+   "school": "gdut",
+   "title": "关于自动化学院2027届毕业生一次性求职补贴申请初审通过学生名单的公示（11月）",
+   "url": "https://automation.gdut.edu.cn/info/1081/10784.htm",
+   "date": "2026-12-08",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:20:20.600Z",
+   "unit": "自动化学院"
+  },
+  {
+   "id": "144a13d1d95a5186",
+   "sourceId": "wgyxy-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "school": "gdut",
+   "title": "外国语学院2027年硕士研究生校内指导教师招生资格名单公示",
+   "url": "https://wgyxy.gdut.edu.cn/content.jsp?urltype=news.NewsContentUrl&wbtreeid=1009&wbnewsid=3804",
+   "date": "2026-12-04",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:20:20.600Z",
+   "unit": "外国语学院"
+  },
+  {
+   "id": "e0871f745971608a",
+   "sourceId": "xxgcxy-tzgg",
+   "sourceName": "信息工程学院·通知公告",
+   "school": "gdut",
+   "title": "信息工程学院2027年校级大学生创新训练计划项目立项公示",
+   "url": "https://xxgcxy.gdut.edu.cn/info/1209/8854.htm",
+   "date": "2026-12-02",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:20:20.600Z",
+   "unit": "信息工程学院"
+  },
+  {
+   "id": "f55a1e20a13ad003",
+   "sourceId": "automation-tzgg",
+   "sourceName": "自动化学院·通知公告",
+   "school": "gdut",
+   "title": "2026年度优秀导师和优秀导师团队申请名单公示",
+   "url": "https://automation.gdut.edu.cn/info/1081/10776.htm",
+   "date": "2026-12-01",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:20:20.600Z",
+   "unit": "自动化学院"
+  },
+  {
+   "id": "64ecba0bd879c6fc",
+   "sourceId": "automation-tzgg",
+   "sourceName": "自动化学院·通知公告",
+   "school": "gdut",
+   "title": "2027年新增校内硕导及新增校外硕导招生资格初审公示",
+   "url": "https://automation.gdut.edu.cn/info/1081/10775.htm",
+   "date": "2026-12-01",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:20:20.600Z",
+   "unit": "自动化学院"
+  },
+  {
+   "id": "b1e306eb1b35c88d",
+   "sourceId": "wgyxy-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "school": "gdut",
+   "title": "外国语学院2027年校外兼任硕士生导师招生资格初审公示",
+   "url": "https://wgyxy.gdut.edu.cn/content.jsp?urltype=news.NewsContentUrl&wbtreeid=1009&wbnewsid=3801",
+   "date": "2026-11-27",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:20:20.600Z",
+   "unit": "外国语学院"
+  },
+  {
+   "id": "80c148a8b81b7c86",
+   "sourceId": "wgyxy-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "school": "gdut",
+   "title": "2026年度优秀研究生导师推荐公示",
+   "url": "https://wgyxy.gdut.edu.cn/content.jsp?urltype=news.NewsContentUrl&wbtreeid=1009&wbnewsid=3800",
+   "date": "2026-11-27",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:20:20.600Z",
+   "unit": "外国语学院"
+  },
+  {
+   "id": "e12b5b594a943e51",
+   "sourceId": "wgyxy-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "school": "gdut",
+   "title": "关于2027年全国高等学校英语专业四、八级考试（TEM）报考的通知",
+   "url": "https://wgyxy.gdut.edu.cn/info/1009/3799.htm",
+   "date": "2026-11-27",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "attachments": [
+    {
+     "name": "附件：校园统一支付平台使用说明（缴费人员）.doc",
+     "url": "https://wgyxy.gdut.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1928771442&wbfileid=17699193"
+    }
+   ],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T17:20:20.600Z",
+   "unit": "外国语学院"
+  },
+  {
+   "id": "42d1ac3cc20bd440",
+   "sourceId": "xxgcxy-tzgg",
+   "sourceName": "信息工程学院·通知公告",
+   "school": "gdut",
+   "title": "2027年新增校内硕导及新增校外硕导招生资格初审公示",
+   "url": "https://xxgcxy.gdut.edu.cn/info/1209/8851.htm",
+   "date": "2026-11-27",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:20:20.600Z",
+   "unit": "信息工程学院"
+  },
+  {
+   "id": "33b234e1784af18b",
+   "sourceId": "xxgcxy-tzgg",
+   "sourceName": "信息工程学院·通知公告",
+   "school": "gdut",
+   "title": "2026年度优秀导师和优秀导师团队资格初审公示",
+   "url": "https://xxgcxy.gdut.edu.cn/info/1209/8850.htm",
+   "date": "2026-11-27",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:20:20.600Z",
+   "unit": "信息工程学院"
+  },
+  {
+   "id": "1b0f54f09cc3d85a",
+   "sourceId": "wgyxy-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "school": "gdut",
+   "title": "外国语学院2026年度研究生“卓越计划”培养对象考核结果公示",
+   "url": "https://wgyxy.gdut.edu.cn/info/1009/3786.htm",
+   "date": "2026-11-11",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "attachments": [
+    {
+     "name": "公示-附件4 研究生卓越应用型人才培育计划考核成果汇总表.pdf",
+     "url": "https://wgyxy.gdut.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1928771442&wbfileid=17698093"
+    }
+   ],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:20:20.600Z",
+   "unit": "外国语学院"
+  },
+  {
+   "id": "53b8ee4649ec6b9b",
+   "sourceId": "wgyxy-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "school": "gdut",
+   "title": "关于外国语学院2027届毕业生一次性求职补贴申请名单的公示",
+   "url": "https://wgyxy.gdut.edu.cn/info/1009/3784.htm",
+   "date": "2026-11-09",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2026-11-11",
+   "attachments": [
+    {
+     "name": "外国语学院2027届毕业生一次性求职补贴申请名单.pdf",
+     "url": "https://wgyxy.gdut.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1928771442&wbfileid=17697996"
+    }
+   ],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:20:20.600Z",
+   "unit": "外国语学院"
+  },
+  {
+   "id": "c85464434b416ba1",
+   "sourceId": "wgyxy-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "school": "gdut",
+   "title": "外国语学院2026-2027学年本科生国家助学金拟推荐名单公示",
+   "url": "https://wgyxy.gdut.edu.cn/info/1009/3781.htm",
+   "date": "2026-11-09",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T17:20:20.600Z",
+   "unit": "外国语学院"
+  },
+  {
+   "id": "e213e0165513fc84",
+   "sourceId": "automation-tzgg",
+   "sourceName": "自动化学院·通知公告",
+   "school": "gdut",
+   "title": "关于自动化学院2027届毕业生一次性求职补贴申请初审通过学生名单的公示（10月）",
+   "url": "https://automation.gdut.edu.cn/info/1081/10759.htm",
+   "date": "2026-11-09",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:20:20.600Z",
+   "unit": "自动化学院"
+  },
+  {
+   "id": "955cb14dfd08ed93",
+   "sourceId": "xxgcxy-tzgg",
+   "sourceName": "信息工程学院·通知公告",
+   "school": "gdut",
+   "title": "2027年研究生“拔尖人才”和“卓越人才”选拔排名公示",
+   "url": "https://xxgcxy.gdut.edu.cn/info/1209/8840.htm",
+   "date": "2026-11-05",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:20:20.600Z",
+   "unit": "信息工程学院"
+  },
+  {
+   "id": "3a9c8103366f058a",
+   "sourceId": "xxgcxy-tzgg",
+   "sourceName": "信息工程学院·通知公告",
+   "school": "gdut",
+   "title": "2026年广东工业大学“拔尖创新人才”、“卓越应用型人才”考核成果公示",
+   "url": "https://xxgcxy.gdut.edu.cn/info/1209/8838.htm",
+   "date": "2026-11-02",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:20:20.600Z",
+   "unit": "信息工程学院"
+  },
+  {
+   "id": "54229b044d1b0dad",
+   "sourceId": "wgyxy-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "school": "gdut",
+   "title": "外国语学院关于2026-2027学年秋季学期本科生家庭经济困难认定结果的补充公示",
+   "url": "https://wgyxy.gdut.edu.cn/info/1009/3771.htm",
+   "date": "2026-10-23",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:20:20.600Z",
+   "unit": "外国语学院"
+  },
+  {
+   "id": "faa79ea2129756c9",
+   "sourceId": "wgyxy-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "school": "gdut",
+   "title": "外国语学院2026年下半年拟确定为党员发展对象名单公示",
+   "url": "https://wgyxy.gdut.edu.cn/info/1009/3770.htm",
+   "date": "2026-10-21",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:20:20.600Z",
+   "unit": "外国语学院"
+  },
+  {
+   "id": "1ff3e1f0d073c1e7",
+   "sourceId": "wgyxy-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "school": "gdut",
+   "title": "外国语学院2026-2027学年秋季家庭经济困难认定结果公示（研究生）",
+   "url": "https://wgyxy.gdut.edu.cn/info/1009/3769.htm",
+   "date": "2026-10-20",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:20:20.600Z",
+   "unit": "外国语学院"
+  },
+  {
+   "id": "b844d316739b8827",
+   "sourceId": "wgyxy-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "school": "gdut",
+   "title": "外国语学院2026年度仲明大学生助学金拟推荐名单",
+   "url": "https://wgyxy.gdut.edu.cn/info/1009/3768.htm",
+   "date": "2026-10-19",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T17:20:20.600Z",
+   "unit": "外国语学院"
+  },
+  {
+   "id": "fc6ed8e8e8067bfa",
+   "sourceId": "automation-tzgg",
+   "sourceName": "自动化学院·通知公告",
+   "school": "gdut",
+   "title": "关于举办2026年自动化学院青年教师教学竞赛的通知",
+   "url": "https://automation.gdut.edu.cn/info/1081/10751.htm",
+   "date": "2026-10-11",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:20:20.600Z",
+   "unit": "自动化学院"
+  },
+  {
+   "id": "2ab72cd332810bcc",
+   "sourceId": "xxgcxy-tzgg",
+   "sourceName": "信息工程学院·通知公告",
+   "school": "gdut",
+   "title": "信息工程学院2027年博士研究生指导教师招生资格公示",
+   "url": "https://xxgcxy.gdut.edu.cn/info/1209/8822.htm",
+   "date": "2026-09-30",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:20:20.600Z",
+   "unit": "信息工程学院"
+  },
+  {
+   "id": "af4d714d8d360926",
+   "sourceId": "automation-tzgg",
+   "sourceName": "自动化学院·通知公告",
+   "school": "gdut",
+   "title": "自动化学院2027年接收推荐免试攻读研究生复试结果公示（第二批）",
+   "url": "https://automation.gdut.edu.cn/info/1081/10750.htm",
+   "date": "2026-09-24",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:20:20.600Z",
+   "unit": "自动化学院"
+  },
+  {
+   "id": "885463c7c0d55be0",
+   "sourceId": "xxgcxy-tzgg",
+   "sourceName": "信息工程学院·通知公告",
+   "school": "gdut",
+   "title": "信息工程学院2027年推免生遴选名单公示",
+   "url": "https://xxgcxy.gdut.edu.cn/info/1452/8813.htm",
+   "date": "2026-09-11",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T17:20:20.600Z",
+   "unit": "信息工程学院"
+  },
   {
    "id": "39279bc947036392",
    "sourceId": "jwc-tzgg",
@@ -145,6 +712,21 @@
    "unit": "教务处"
   },
   {
+   "id": "d77fa912259b197a",
+   "sourceId": "automation-tzgg",
+   "sourceName": "自动化学院·通知公告",
+   "school": "gdut",
+   "title": "关于拟聘任康嘉文等同志为院长助理的公示",
+   "url": "https://automation.gdut.edu.cn/info/1081/10633.htm",
+   "date": "2026-07-10",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:20:20.600Z",
+   "unit": "自动化学院"
+  },
+  {
    "id": "52a86e7d9fbf089f",
    "sourceId": "jwc-tzgg",
    "sourceName": "教务处·通知公告",
@@ -173,6 +755,126 @@
    "tier": "digest",
    "firstSeenAt": "2026-12-13T07:35:40.343Z",
    "unit": "教务处"
+  },
+  {
+   "id": "088bbf6e91c79297",
+   "sourceId": "automation-tzgg",
+   "sourceName": "自动化学院·通知公告",
+   "school": "gdut",
+   "title": "自动化学院2026年博士研究生复试结果公示（三）",
+   "url": "https://automation.gdut.edu.cn/info/1081/10619.htm",
+   "date": "2026-06-15",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:20:20.600Z",
+   "unit": "自动化学院"
+  },
+  {
+   "id": "500092569af8322f",
+   "sourceId": "automation-tzgg",
+   "sourceName": "自动化学院·通知公告",
+   "school": "gdut",
+   "title": "2026年自动化学院报考博士研究生通过学院资格初审名单公示（五）",
+   "url": "https://automation.gdut.edu.cn/info/1081/10614.htm",
+   "date": "2026-06-12",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:20:20.600Z",
+   "unit": "自动化学院"
+  },
+  {
+   "id": "ad3ffa0eddb74c2b",
+   "sourceId": "automation-tzgg",
+   "sourceName": "自动化学院·通知公告",
+   "school": "gdut",
+   "title": "关于第三次开放自动化学院2026年博士研究生招生报名的通知",
+   "url": "https://automation.gdut.edu.cn/info/1081/10613.htm",
+   "date": "2026-06-10",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:20:20.600Z",
+   "unit": "自动化学院"
+  },
+  {
+   "id": "f8ce6bac5fd312b3",
+   "sourceId": "automation-tzgg",
+   "sourceName": "自动化学院·通知公告",
+   "school": "gdut",
+   "title": "自动化学院2026年博士研究生复试结果公示（二）",
+   "url": "https://automation.gdut.edu.cn/info/1081/10611.htm",
+   "date": "2026-06-09",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:20:20.600Z",
+   "unit": "自动化学院"
+  },
+  {
+   "id": "b2152833d5cd79c9",
+   "sourceId": "automation-tzgg",
+   "sourceName": "自动化学院·通知公告",
+   "school": "gdut",
+   "title": "2026年自动化学院报考博士研究生通过学院资格初审名单公示（四）",
+   "url": "https://automation.gdut.edu.cn/info/1081/10610.htm",
+   "date": "2026-06-09",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:20:20.600Z",
+   "unit": "自动化学院"
+  },
+  {
+   "id": "90717607cc877dd4",
+   "sourceId": "automation-tzgg",
+   "sourceName": "自动化学院·通知公告",
+   "school": "gdut",
+   "title": "关于第二次开放自动化学院2026年博士研究生招生报名的通知",
+   "url": "https://automation.gdut.edu.cn/info/1081/10604.htm",
+   "date": "2026-06-01",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:20:20.600Z",
+   "unit": "自动化学院"
+  },
+  {
+   "id": "45068a1dae75e245",
+   "sourceId": "automation-tzgg",
+   "sourceName": "自动化学院·通知公告",
+   "school": "gdut",
+   "title": "自动化学院2026年博士研究生复试结果公示（一）",
+   "url": "https://automation.gdut.edu.cn/info/1081/10603.htm",
+   "date": "2026-05-30",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:20:20.600Z",
+   "unit": "自动化学院"
+  },
+  {
+   "id": "2ffed430b7e3467d",
+   "sourceId": "automation-tzgg",
+   "sourceName": "自动化学院·通知公告",
+   "school": "gdut",
+   "title": "2026年自动化学院报考博士研究生通过学院资格初审名单公示（三）",
+   "url": "https://automation.gdut.edu.cn/info/1081/10602.htm",
+   "date": "2026-05-29",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:20:20.600Z",
+   "unit": "自动化学院"
   },
   {
    "id": "e31db7be3ee483d2",
@@ -233,6 +935,96 @@
    "tier": "digest",
    "firstSeenAt": "2026-12-13T07:35:40.343Z",
    "unit": "教务处"
+  },
+  {
+   "id": "56fbfc2269d30caa",
+   "sourceId": "xxgcxy-tzgg",
+   "sourceName": "信息工程学院·通知公告",
+   "school": "gdut",
+   "title": "信息工程学院2026年推免生（思政专项类别二）遴选名单公示",
+   "url": "https://xxgcxy.gdut.edu.cn/info/1452/8541.htm",
+   "date": "2025-09-15",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T17:20:20.600Z",
+   "unit": "信息工程学院"
+  },
+  {
+   "id": "88894568fc1b3406",
+   "sourceId": "xxgcxy-tzgg",
+   "sourceName": "信息工程学院·通知公告",
+   "school": "gdut",
+   "title": "信息工程学院2026年推免生（思政专项类别一）遴选名单公示",
+   "url": "https://xxgcxy.gdut.edu.cn/info/1452/8540.htm",
+   "date": "2025-09-12",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T17:20:20.600Z",
+   "unit": "信息工程学院"
+  },
+  {
+   "id": "fe3e1be4f636bcdf",
+   "sourceId": "xxgcxy-tzgg",
+   "sourceName": "信息工程学院·通知公告",
+   "school": "gdut",
+   "title": "信息工程学院第三届“敦泰杯·信研博学”研究生学术论坛获奖名单公布",
+   "url": "https://xxgcxy.gdut.edu.cn/info/1452/8351.htm",
+   "date": "2024-12-02",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:20:20.600Z",
+   "unit": "信息工程学院"
+  },
+  {
+   "id": "ebea296e3173fb27",
+   "sourceId": "xxgcxy-tzgg",
+   "sourceName": "信息工程学院·通知公告",
+   "school": "gdut",
+   "title": "信息工程学院2025年推免生遴选名单公示",
+   "url": "https://xxgcxy.gdut.edu.cn/info/1452/8315.htm",
+   "date": "2024-09-18",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T17:20:20.600Z",
+   "unit": "信息工程学院"
+  },
+  {
+   "id": "e46ade5e30cec1ce",
+   "sourceId": "xxgcxy-tzgg",
+   "sourceName": "信息工程学院·通知公告",
+   "school": "gdut",
+   "title": "学生获得已授权发明专利证书公示",
+   "url": "https://xxgcxy.gdut.edu.cn/info/1452/8303.htm",
+   "date": "2024-07-24",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:20:20.600Z",
+   "unit": "信息工程学院"
+  },
+  {
+   "id": "87410d361d6bb06a",
+   "sourceId": "glxy-tzgg",
+   "sourceName": "管理学院·通知公告",
+   "school": "gdut",
+   "title": "公示公告",
+   "url": "https://glxy.gdut.edu.cn/kxyj/tzgg/gsgg.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:20:20.600Z",
+   "unit": "管理学院"
   }
  ]
 }

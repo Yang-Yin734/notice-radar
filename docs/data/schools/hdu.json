@@ -3,13 +3,43 @@
  "name": "杭州电子科技大学",
  "province": "浙江省",
  "city": "杭州市",
- "generatedAt": "2026-12-30T09:25:14.031Z",
- "total": 10,
+ "generatedAt": "2026-12-30T17:27:28.644Z",
+ "total": 58,
  "bySource": [
   {
    "sourceId": "jwc-tzgg",
    "sourceName": "教务处·通知公告",
+   "count": 14
+  },
+  {
+   "sourceId": "mgmt-tzgg",
+   "sourceName": "管理学院·通知公告",
    "count": 10
+  },
+  {
+   "sourceId": "acc-tzgg",
+   "sourceName": "会计学院·通知公告",
+   "count": 8
+  },
+  {
+   "sourceId": "me-tzgg",
+   "sourceName": "机械工程学院·通知公告",
+   "count": 10
+  },
+  {
+   "sourceId": "honor-tzgg",
+   "sourceName": "卓越学院·通知公告",
+   "count": 8
+  },
+  {
+   "sourceId": "eco-tzgg",
+   "sourceName": "经济学院·通知公告",
+   "count": 1
+  },
+  {
+   "sourceId": "forstu-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "count": 7
   }
  ],
  "units": [
@@ -19,43 +49,55 @@
    "sources": [
     "教务处·通知公告"
    ],
-   "count": 10
+   "count": 14
   },
   {
    "id": "管理学院",
    "name": "管理学院",
-   "sources": [],
-   "count": 0
-  },
-  {
-   "id": "会计学院",
-   "name": "会计学院",
-   "sources": [],
-   "count": 0
+   "sources": [
+    "管理学院·通知公告"
+   ],
+   "count": 10
   },
   {
    "id": "机械工程学院",
    "name": "机械工程学院",
-   "sources": [],
-   "count": 0
+   "sources": [
+    "机械工程学院·通知公告"
+   ],
+   "count": 10
   },
   {
-   "id": "经济学院",
-   "name": "经济学院",
-   "sources": [],
-   "count": 0
-  },
-  {
-   "id": "外国语学院",
-   "name": "外国语学院",
-   "sources": [],
-   "count": 0
+   "id": "会计学院",
+   "name": "会计学院",
+   "sources": [
+    "会计学院·通知公告"
+   ],
+   "count": 8
   },
   {
    "id": "卓越学院",
    "name": "卓越学院",
-   "sources": [],
-   "count": 0
+   "sources": [
+    "卓越学院·通知公告"
+   ],
+   "count": 8
+  },
+  {
+   "id": "外国语学院",
+   "name": "外国语学院",
+   "sources": [
+    "外国语学院·通知公告"
+   ],
+   "count": 7
+  },
+  {
+   "id": "经济学院",
+   "name": "经济学院",
+   "sources": [
+    "经济学院·通知公告"
+   ],
+   "count": 1
   }
  ],
  "sourceCatalog": [
@@ -105,14 +147,164 @@
  "sourceChecks": {
   "jwc-tzgg": {
    "name": "教务处·通知公告",
-   "checkedAt": "2026-12-26T13:40:55.784Z",
-   "lastSuccessAt": "2026-12-14T04:15:57.834Z",
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-30T17:21:53.659Z",
+   "lastSuccessAt": "2026-12-30T17:21:53.659Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 14
+  },
+  "acc-tzgg": {
+   "name": "会计学院·通知公告",
+   "checkedAt": "2026-12-30T17:21:51.004Z",
+   "lastSuccessAt": "2026-12-30T17:21:51.004Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 14
+  },
+  "mgmt-tzgg": {
+   "name": "管理学院·通知公告",
+   "checkedAt": "2026-12-30T17:21:51.004Z",
+   "lastSuccessAt": "2026-12-30T17:21:51.004Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 14
+  },
+  "eco-tzgg": {
+   "name": "经济学院·通知公告",
+   "checkedAt": "2026-12-30T17:21:51.004Z",
+   "lastSuccessAt": "2026-12-30T17:21:51.004Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 14
+  },
+  "honor-tzgg": {
+   "name": "卓越学院·通知公告",
+   "checkedAt": "2026-12-30T17:21:51.004Z",
+   "lastSuccessAt": "2026-12-30T17:21:51.004Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 14
+  },
+  "forstu-tzgg": {
+   "name": "外国语学院·通知公告",
+   "checkedAt": "2026-12-30T17:21:51.004Z",
+   "lastSuccessAt": "2026-12-30T17:21:51.004Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 14
+  },
+  "me-tzgg": {
+   "name": "机械工程学院·通知公告",
+   "checkedAt": "2026-12-30T17:21:51.004Z",
+   "lastSuccessAt": "2026-12-30T17:21:51.004Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 14
   }
  },
  "items": [
+  {
+   "id": "962b28fd5ec1f6ae",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务处·通知公告",
+   "school": "hdu",
+   "title": "关于2026-2027学年第一学期成绩报送工作的通知",
+   "url": "https://jwc.hdu.edu.cn/2026/1230/c13022a304205/page.htm",
+   "date": "2026-12-30",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "attachments": [
+    {
+     "name": "教务系统成绩录入界面成绩导入操作指南.doc",
+     "url": "https://jwc.hdu.edu.cn/_upload/article/files/6a/80/df18956147bf902e4481c0d76399/3af630ee-440e-4183-ac39-5bbb1aacd8b3.doc"
+    }
+   ],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:21:53.708Z",
+   "unit": "教务处"
+  },
+  {
+   "id": "9b189217cdd92289",
+   "sourceId": "mgmt-tzgg",
+   "sourceName": "管理学院·通知公告",
+   "school": "hdu",
+   "title": "2026-2027-1学期管理学院符合普通类转专业转入资格学生名单公示",
+   "url": "https://mgmt.hdu.edu.cn/2026/1228/c12261a304116/page.htm",
+   "date": "2026-12-28",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:21:51.052Z",
+   "unit": "管理学院"
+  },
+  {
+   "id": "330c174e0df4a756",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务处·通知公告",
+   "school": "hdu",
+   "title": "关于2026-2027-2学期课表公示通知",
+   "url": "https://jwc.hdu.edu.cn/2026/1224/c13022a304057/page.htm",
+   "date": "2026-12-24",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:21:53.708Z",
+   "unit": "教务处"
+  },
+  {
+   "id": "8078c253f4ce6bbf",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务处·通知公告",
+   "school": "hdu",
+   "title": "关于2027年寒假出国成绩单及证明办理事宜安排通知",
+   "url": "https://jwc.hdu.edu.cn/2026/1222/c13022a304004/page.htm",
+   "date": "2026-12-22",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:21:53.708Z",
+   "unit": "教务处"
+  },
+  {
+   "id": "cc505b51633dda96",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务处·通知公告",
+   "school": "hdu",
+   "title": "2026年下半年省计算机等级考试成绩公布通知",
+   "url": "https://jwc.hdu.edu.cn/2026/1221/c13022a303944/page.htm",
+   "date": "2026-12-21",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "attachments": [
+    {
+     "name": "2026年下半年省计算机等级考试成绩公布通知.docx",
+     "url": "https://jwc.hdu.edu.cn/_upload/article/files/7d/f2/6c157aad4051b51a81f382e2a9c4/969195c0-8602-441f-9480-f32ed218f78f.docx"
+    }
+   ],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T17:21:53.708Z",
+   "unit": "教务处"
+  },
+  {
+   "id": "ad2e5f4efd53451a",
+   "sourceId": "acc-tzgg",
+   "sourceName": "会计学院·通知公告",
+   "school": "hdu",
+   "title": "关于会计学院教职工校外兼职情况公示的通知",
+   "url": "https://acc.hdu.edu.cn/2026/1215/c12448a303781/page.htm",
+   "date": "2026-12-15",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:21:51.052Z",
+   "unit": "会计学院"
+  },
   {
    "id": "b77b5629c8e8e387",
    "sourceId": "jwc-tzgg",
@@ -129,6 +321,21 @@
    "unit": "教务处"
   },
   {
+   "id": "303d8b91298d6292",
+   "sourceId": "acc-tzgg",
+   "sourceName": "会计学院·通知公告",
+   "school": "hdu",
+   "title": "关于会计学院教职工校外兼职情况公示的通知",
+   "url": "https://acc.hdu.edu.cn/2026/1207/c12448a303544/page.htm",
+   "date": "2026-12-07",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:21:51.052Z",
+   "unit": "会计学院"
+  },
+  {
    "id": "3f3909f18f695c4f",
    "sourceId": "jwc-tzgg",
    "sourceName": "教务处·通知公告",
@@ -142,6 +349,21 @@
    "tier": "digest",
    "firstSeenAt": "2026-12-13T07:35:51.829Z",
    "unit": "教务处"
+  },
+  {
+   "id": "99b42f9bfb8aa72c",
+   "sourceId": "acc-tzgg",
+   "sourceName": "会计学院·通知公告",
+   "school": "hdu",
+   "title": "关于会计学院教职工校外兼职情况公示的通知",
+   "url": "https://acc.hdu.edu.cn/2026/1124/c12448a303136/page.htm",
+   "date": "2026-11-24",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:21:51.052Z",
+   "unit": "会计学院"
   },
   {
    "id": "c326ef61b45d95d1",
@@ -173,6 +395,21 @@
    "tier": "digest",
    "firstSeenAt": "2026-12-13T07:35:51.829Z",
    "unit": "教务处"
+  },
+  {
+   "id": "c00be093d6f8a601",
+   "sourceId": "acc-tzgg",
+   "sourceName": "会计学院·通知公告",
+   "school": "hdu",
+   "title": "关于会计学院教职工校外兼职情况公示的通知",
+   "url": "https://acc.hdu.edu.cn/2026/1117/c12448a302922/page.htm",
+   "date": "2026-11-17",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:21:51.052Z",
+   "unit": "会计学院"
   },
   {
    "id": "60ed9dc21785c623",
@@ -220,6 +457,36 @@
    "unit": "教务处"
   },
   {
+   "id": "a06845598b12063d",
+   "sourceId": "acc-tzgg",
+   "sourceName": "会计学院·通知公告",
+   "school": "hdu",
+   "title": "关于会计学院教职工校外兼职情况公示的通知",
+   "url": "https://acc.hdu.edu.cn/2026/1103/c12448a302550/page.htm",
+   "date": "2026-11-03",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:21:51.052Z",
+   "unit": "会计学院"
+  },
+  {
+   "id": "3257d5ce4b4d45f2",
+   "sourceId": "me-tzgg",
+   "sourceName": "机械工程学院·通知公告",
+   "school": "hdu",
+   "title": "机械工程学院2026-2027学年国家助学金评审结果公示",
+   "url": "https://me.hdu.edu.cn/2026/1214/c12685a303749/page.htm",
+   "date": "2026-11-03",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T17:21:51.052Z",
+   "unit": "机械工程学院"
+  },
+  {
    "id": "4e67e7c71cda15e3",
    "sourceId": "jwc-tzgg",
    "sourceName": "教务处·通知公告",
@@ -234,6 +501,21 @@
    "tier": "urgent",
    "firstSeenAt": "2026-12-13T07:35:51.829Z",
    "unit": "教务处"
+  },
+  {
+   "id": "ac34ec270304485a",
+   "sourceId": "me-tzgg",
+   "sourceName": "机械工程学院·通知公告",
+   "school": "hdu",
+   "title": "机械工程学院2025-2026学年院先进班级体评选结果公示",
+   "url": "https://me.hdu.edu.cn/2026/1214/c12685a303762/page.htm",
+   "date": "2026-10-29",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:21:51.052Z",
+   "unit": "机械工程学院"
   },
   {
    "id": "b15217a733a02578",
@@ -264,6 +546,572 @@
    "tier": "digest",
    "firstSeenAt": "2026-12-13T07:35:51.829Z",
    "unit": "教务处"
+  },
+  {
+   "id": "55acdee3d54b52ff",
+   "sourceId": "me-tzgg",
+   "sourceName": "机械工程学院·通知公告",
+   "school": "hdu",
+   "title": "机械工程学院2025-2026学年本科生国家奖学金评审结果公示",
+   "url": "https://me.hdu.edu.cn/2026/1012/c12685a301367/page.htm",
+   "date": "2026-10-27",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T17:21:51.052Z",
+   "unit": "机械工程学院"
+  },
+  {
+   "id": "d49cb9549b5bfd41",
+   "sourceId": "me-tzgg",
+   "sourceName": "机械工程学院·通知公告",
+   "school": "hdu",
+   "title": "机械工程学院2026-2027学年资助对象认定名单公示",
+   "url": "https://me.hdu.edu.cn/2026/1211/c12685a303714/page.htm",
+   "date": "2026-10-20",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:21:51.052Z",
+   "unit": "机械工程学院"
+  },
+  {
+   "id": "0f3d8e0737b8f45f",
+   "sourceId": "honor-tzgg",
+   "sourceName": "卓越学院·通知公告",
+   "school": "hdu",
+   "title": "关于卓越学院2025-2026学年国家奖学金拟获奖名单的公示",
+   "url": "https://honor.hdu.edu.cn/2026/1013/c12326a301401/page.htm",
+   "date": "2026-10-13",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T17:21:51.052Z",
+   "unit": "卓越学院"
+  },
+  {
+   "id": "e1beda56af08a399",
+   "sourceId": "me-tzgg",
+   "sourceName": "机械工程学院·通知公告",
+   "school": "hdu",
+   "title": "2026年机械工程学院研究生国家奖学金评审结果公示",
+   "url": "https://me.hdu.edu.cn/2026/1013/c12685a301434/page.htm",
+   "date": "2026-10-13",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T17:21:51.052Z",
+   "unit": "机械工程学院"
+  },
+  {
+   "id": "fb8f54b75b3729fa",
+   "sourceId": "me-tzgg",
+   "sourceName": "机械工程学院·通知公告",
+   "school": "hdu",
+   "title": "机械工程学院2025-2026学年本科生国家奖学金评审结果公示",
+   "url": "https://me.hdu.edu.cn/2026/1012/c12685a301369/page.htm",
+   "date": "2026-10-12",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T17:21:51.052Z",
+   "unit": "机械工程学院"
+  },
+  {
+   "id": "a0e059094501a8ae",
+   "sourceId": "eco-tzgg",
+   "sourceName": "经济学院·通知公告",
+   "school": "hdu",
+   "title": "经济学院第四届“学术新人”论文大赛获奖名单公示",
+   "url": "https://eco.hdu.edu.cn/2026/0928/c12427a300976/page.htm",
+   "date": "2026-09-28",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:21:51.052Z",
+   "unit": "经济学院"
+  },
+  {
+   "id": "352ea4c9e8dba4ab",
+   "sourceId": "forstu-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "school": "hdu",
+   "title": "杭州电子科技大学外国语学院2027年硕士研究生推免生复试工作通知",
+   "url": "https://forstu.hdu.edu.cn/2026/0922/c12757a300582/page.htm",
+   "date": "2026-09-22",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T17:21:51.052Z",
+   "unit": "外国语学院"
+  },
+  {
+   "id": "af6399596fe8d850",
+   "sourceId": "acc-tzgg",
+   "sourceName": "会计学院·通知公告",
+   "school": "hdu",
+   "title": "杭州电子科技大学会计学院 2027年硕士研究生推免生复试工作通知",
+   "url": "https://acc.hdu.edu.cn/2026/0918/c12448a300480/page.htm",
+   "date": "2026-09-18",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T17:21:51.052Z",
+   "unit": "会计学院"
+  },
+  {
+   "id": "706317e0eb137bd4",
+   "sourceId": "mgmt-tzgg",
+   "sourceName": "管理学院·通知公告",
+   "school": "hdu",
+   "title": "管理学院2027年研究生推免生复试工作的通知",
+   "url": "https://mgmt.hdu.edu.cn/2026/0918/c12261a300466/page.htm",
+   "date": "2026-09-18",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T17:21:51.052Z",
+   "unit": "管理学院"
+  },
+  {
+   "id": "130a6c6ad7f98863",
+   "sourceId": "mgmt-tzgg",
+   "sourceName": "管理学院·通知公告",
+   "school": "hdu",
+   "title": "管理学院2026级复合型双学位校内选拔细则",
+   "url": "https://mgmt.hdu.edu.cn/2026/0916/c12261a300391/page.htm",
+   "date": "2026-09-16",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "attachments": [
+    {
+     "name": "关于印发《安全技术与数智化管理（保密管理信息安全）双学士学位培养项目选拔实施细则（试行）（2026年修订）》的通知202",
+     "url": "https://mgmt.hdu.edu.cn/_upload/article/files/60/ba/bb554c294bd185d56bfc9998c162/d971b41f-3fe4-45e2-8e70-a08aa7705521.pdf"
+    },
+    {
+     "name": "关于印发《工业智能与决策管理（工业工程计算机科学与技术）双学士学位培养项目学生选拔实施细则（试行）》的通知202614.",
+     "url": "https://mgmt.hdu.edu.cn/_upload/article/files/60/ba/bb554c294bd185d56bfc9998c162/4f33b836-9dea-44ed-b80c-d977fb3414d4.pdf"
+    }
+   ],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T17:21:51.052Z",
+   "unit": "管理学院"
+  },
+  {
+   "id": "15f440746600014e",
+   "sourceId": "mgmt-tzgg",
+   "sourceName": "管理学院·通知公告",
+   "school": "hdu",
+   "title": "管理学院2026级本科生普通类转专业（类）转入实施细则",
+   "url": "https://mgmt.hdu.edu.cn/2026/0915/c12261a300349/page.htm",
+   "date": "2026-09-15",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "attachments": [
+    {
+     "name": "管理学院2026级本科生普通类转专业（类）转入实施细则.pdf",
+     "url": "https://mgmt.hdu.edu.cn/_upload/article/files/1b/48/61068ebf4de8b147cd69d9f2929e/36b4b30a-7d03-4f20-a5fe-20ce0c5ff273.pdf"
+    }
+   ],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:21:51.052Z",
+   "unit": "管理学院"
+  },
+  {
+   "id": "f823ffe72dd75a2c",
+   "sourceId": "mgmt-tzgg",
+   "sourceName": "管理学院·通知公告",
+   "school": "hdu",
+   "title": "管理学院2027级本硕博一体化推免结果公示",
+   "url": "https://mgmt.hdu.edu.cn/2026/0909/c12261a300189/page.htm",
+   "date": "2026-09-10",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T17:21:51.052Z",
+   "unit": "管理学院"
+  },
+  {
+   "id": "d1e62b06517c13d9",
+   "sourceId": "mgmt-tzgg",
+   "sourceName": "管理学院·通知公告",
+   "school": "hdu",
+   "title": "管理学院2027年研究生推免排名公示",
+   "url": "https://mgmt.hdu.edu.cn/2026/0906/c12261a300083/page.htm",
+   "date": "2026-09-06",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T17:21:51.052Z",
+   "unit": "管理学院"
+  },
+  {
+   "id": "1bfbef47f70ba305",
+   "sourceId": "forstu-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "school": "hdu",
+   "title": "外国语学院推荐优秀应届本科毕业生免试攻读硕士研究生结果公示",
+   "url": "https://forstu.hdu.edu.cn/2026/0904/c12757a300061/page.htm",
+   "date": "2026-09-04",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:21:51.052Z",
+   "unit": "外国语学院"
+  },
+  {
+   "id": "742e01d488dc3a2b",
+   "sourceId": "forstu-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "school": "hdu",
+   "title": "外国语学院关于 2027 年推荐优秀应届本科毕业生免试攻读硕士学位研究生申报的通知",
+   "url": "https://forstu.hdu.edu.cn/2026/0830/c12757a299827/page.htm",
+   "date": "2026-08-30",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T17:21:51.052Z",
+   "unit": "外国语学院"
+  },
+  {
+   "id": "993a6fb2e59ecd7b",
+   "sourceId": "mgmt-tzgg",
+   "sourceName": "管理学院·通知公告",
+   "school": "hdu",
+   "title": "管理学院关于2027年推荐优秀应届本科毕业生免试攻读硕士学位研究生的通知",
+   "url": "https://mgmt.hdu.edu.cn/2026/0828/c12261a299817/page.htm",
+   "date": "2026-08-28",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T17:21:51.052Z",
+   "unit": "管理学院"
+  },
+  {
+   "id": "1d235910fc70314f",
+   "sourceId": "honor-tzgg",
+   "sourceName": "卓越学院·通知公告",
+   "school": "hdu",
+   "title": "2026年卓越学院拔尖创新人才实验班新生选拔拟录取名单公示",
+   "url": "https://honor.hdu.edu.cn/2026/0815/c12326a299544/page.htm",
+   "date": "2026-08-15",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:21:51.052Z",
+   "unit": "卓越学院"
+  },
+  {
+   "id": "898155c4d4d948b1",
+   "sourceId": "honor-tzgg",
+   "sourceName": "卓越学院·通知公告",
+   "school": "hdu",
+   "title": "关于公布2026年卓越学院拔尖创新人才实验班新生选拔入围面试名单的通知",
+   "url": "https://honor.hdu.edu.cn/2026/0811/c12326a299353/page.htm",
+   "date": "2026-08-11",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:21:51.052Z",
+   "unit": "卓越学院"
+  },
+  {
+   "id": "d8ab201a152e4e5b",
+   "sourceId": "me-tzgg",
+   "sourceName": "机械工程学院·通知公告",
+   "school": "hdu",
+   "title": "杭州电子科技大学-马来西亚国立大学研究生国际交流项目录取名单公示",
+   "url": "https://me.hdu.edu.cn/2026/0713/c12685a298879/page.htm",
+   "date": "2026-07-13",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:21:51.052Z",
+   "unit": "机械工程学院"
+  },
+  {
+   "id": "3d58bc00848b089c",
+   "sourceId": "honor-tzgg",
+   "sourceName": "卓越学院·通知公告",
+   "school": "hdu",
+   "title": "2026年卓越学院拔尖创新人才实验班选拔网上申请报名流程及注意事项",
+   "url": "https://honor.hdu.edu.cn/2026/0709/c12326a298791/page.htm",
+   "date": "2026-07-09",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:21:51.052Z",
+   "unit": "卓越学院"
+  },
+  {
+   "id": "6deb5f5afa4db359",
+   "sourceId": "me-tzgg",
+   "sourceName": "机械工程学院·通知公告",
+   "school": "hdu",
+   "title": "杭州电子科技大学-马来西亚国立大学研究生国际交流项目报名通知",
+   "url": "https://me.hdu.edu.cn/2026/0629/c12685a298158/page.htm",
+   "date": "2026-06-29",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:21:51.052Z",
+   "unit": "机械工程学院"
+  },
+  {
+   "id": "3e2c387be374c62b",
+   "sourceId": "mgmt-tzgg",
+   "sourceName": "管理学院·通知公告",
+   "school": "hdu",
+   "title": "2025-2026-2学期管理学院普通类转专业拟录取结果公布",
+   "url": "https://mgmt.hdu.edu.cn/2026/0623/c12261a297972/page.htm",
+   "date": "2026-06-23",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:21:51.052Z",
+   "unit": "管理学院"
+  },
+  {
+   "id": "3807eca9a29f65b4",
+   "sourceId": "mgmt-tzgg",
+   "sourceName": "管理学院·通知公告",
+   "school": "hdu",
+   "title": "2025-2026-2学期管理学院普通类转专业拟录取结果公示",
+   "url": "https://mgmt.hdu.edu.cn/2026/0618/c12261a297893/page.htm",
+   "date": "2026-06-18",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:21:51.052Z",
+   "unit": "管理学院"
+  },
+  {
+   "id": "265c9f5d7179eea3",
+   "sourceId": "mgmt-tzgg",
+   "sourceName": "管理学院·通知公告",
+   "school": "hdu",
+   "title": "管理学院关于拟调整硕士研究生入学考试初试科目的情况说明",
+   "url": "https://mgmt.hdu.edu.cn/2026/0611/c12261a297416/page.htm",
+   "date": "2026-06-11",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T17:21:51.052Z",
+   "unit": "管理学院"
+  },
+  {
+   "id": "82b1b3844d0e434a",
+   "sourceId": "me-tzgg",
+   "sourceName": "机械工程学院·通知公告",
+   "school": "hdu",
+   "title": "杭州电子科技大学-马来西亚国立大学本科生国际交流项目录取名单公示",
+   "url": "https://me.hdu.edu.cn/2026/0611/c12685a297417/page.htm",
+   "date": "2026-06-11",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:21:51.052Z",
+   "unit": "机械工程学院"
+  },
+  {
+   "id": "4a730e2c3dd5b02d",
+   "sourceId": "acc-tzgg",
+   "sourceName": "会计学院·通知公告",
+   "school": "hdu",
+   "title": "关于选拔第23届省财会信息化竞赛指导老师的通知",
+   "url": "https://acc.hdu.edu.cn/2026/0414/c12448a291223/page.htm",
+   "date": "2026-04-14",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "attachments": [
+    {
+     "name": "附件1 第23届“天平杯”传统赛指导老师报名表.docx",
+     "url": "https://acc.hdu.edu.cn/_upload/article/files/70/43/827c72304dc2b3b8d8aa7c9d1bba/fbd181cd-1625-4790-b214-200f2c259d92.docx"
+    },
+    {
+     "name": "附件2 第23届”天平杯“案例赛指导老师报名表.docx",
+     "url": "https://acc.hdu.edu.cn/_upload/article/files/70/43/827c72304dc2b3b8d8aa7c9d1bba/47cf8fb9-f841-4106-929e-7f345c624ee8.docx"
+    }
+   ],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:21:51.052Z",
+   "unit": "会计学院"
+  },
+  {
+   "id": "6ec5f6e1798f652f",
+   "sourceId": "forstu-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "school": "hdu",
+   "title": "外国语言文学和翻译调剂复试名单（第二轮）",
+   "url": "https://forstu.hdu.edu.cn/2026/0412/c12757a291148/page.htm",
+   "date": "2026-04-12",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:21:51.052Z",
+   "unit": "外国语学院"
+  },
+  {
+   "id": "3a1fd7f43cfacbd1",
+   "sourceId": "acc-tzgg",
+   "sourceName": "会计学院·通知公告",
+   "school": "hdu",
+   "title": "2026年杭电非全日制MPAcc招生：重磅奖学金全新发布，助力财会精英成长",
+   "url": "https://acc.hdu.edu.cn/2026/0402/c12448a290877/page.htm",
+   "date": "2026-04-02",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T17:21:51.052Z",
+   "unit": "会计学院"
+  },
+  {
+   "id": "77a9a6a4592c41c3",
+   "sourceId": "me-tzgg",
+   "sourceName": "机械工程学院·通知公告",
+   "school": "hdu",
+   "title": "关于机械工程学院2026年 “勤工助学先进个人” 拟评定名单的公示",
+   "url": "https://me.hdu.edu.cn/2026/0401/c12685a290825/page.htm",
+   "date": "2026-04-01",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:21:51.052Z",
+   "unit": "机械工程学院"
+  },
+  {
+   "id": "0818c610ff213e7f",
+   "sourceId": "honor-tzgg",
+   "sourceName": "卓越学院·通知公告",
+   "school": "hdu",
+   "title": "关于卓越学院2024-2025学年国家奖学金拟获奖名单的公示",
+   "url": "https://honor.hdu.edu.cn/2025/1011/c12326a286427/page.htm",
+   "date": "2025-10-11",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T17:21:51.052Z",
+   "unit": "卓越学院"
+  },
+  {
+   "id": "668cd08e029f5b55",
+   "sourceId": "forstu-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "school": "hdu",
+   "title": "外国语学院2025级本科生普通类转专业（类）转入实施细则",
+   "url": "https://forstu.hdu.edu.cn/2025/0912/c12757a285594/page.htm",
+   "date": "2025-09-12",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:21:51.052Z",
+   "unit": "外国语学院"
+  },
+  {
+   "id": "e9c218d115aff0c7",
+   "sourceId": "forstu-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "school": "hdu",
+   "title": "外国语学院关于2026年推荐优秀应届本科毕业生免试攻读硕士学位研究生申报的通知",
+   "url": "https://forstu.hdu.edu.cn/2025/0830/c12757a285077/page.htm",
+   "date": "2025-08-30",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T17:21:51.052Z",
+   "unit": "外国语学院"
+  },
+  {
+   "id": "7955b671c69c2098",
+   "sourceId": "honor-tzgg",
+   "sourceName": "卓越学院·通知公告",
+   "school": "hdu",
+   "title": "卓越学院关于2026年推荐优秀应届本科毕业生免试攻读研究生的通知",
+   "url": "https://honor.hdu.edu.cn/2025/0829/c12326a285067/page.htm",
+   "date": "2025-08-29",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:21:51.052Z",
+   "unit": "卓越学院"
+  },
+  {
+   "id": "948563dec372deae",
+   "sourceId": "honor-tzgg",
+   "sourceName": "卓越学院·通知公告",
+   "school": "hdu",
+   "title": "2025年卓越学院拔尖创新人才实验班新生选拔拟录取名单公示",
+   "url": "https://honor.hdu.edu.cn/2025/0812/c12326a284812/page.htm",
+   "date": "2025-08-12",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:21:51.052Z",
+   "unit": "卓越学院"
+  },
+  {
+   "id": "b969d8e740b3d64c",
+   "sourceId": "honor-tzgg",
+   "sourceName": "卓越学院·通知公告",
+   "school": "hdu",
+   "title": "关于公布2025年卓越学院拔尖创新人才实验班新生选拔入围面试名单的通知",
+   "url": "https://honor.hdu.edu.cn/2025/0809/c12326a284754/page.htm",
+   "date": "2025-08-09",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:21:51.052Z",
+   "unit": "卓越学院"
+  },
+  {
+   "id": "5ab1ca4cd0741bad",
+   "sourceId": "forstu-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "school": "hdu",
+   "title": "外国语学院2025年翻译专业硕士研究生招生考试调剂考生复试名单",
+   "url": "https://forstu.hdu.edu.cn/2025/0409/c12757a277288/page.htm",
+   "date": "2025-04-09",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T17:21:51.052Z",
+   "unit": "外国语学院"
   }
  ]
 }

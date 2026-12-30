@@ -3,46 +3,77 @@
  "name": "吉林大学",
  "province": "吉林省",
  "city": "长春市",
- "generatedAt": "2026-12-30T09:25:14.031Z",
- "total": 44,
+ "generatedAt": "2026-12-30T17:27:28.644Z",
+ "total": 107,
  "bySource": [
-  {
-   "sourceId": "life-tzgg",
-   "sourceName": "生命科学学院·通知公告",
-   "count": 15
-  },
   {
    "sourceId": "chem-tzgg",
    "sourceName": "化学学院·通知公告",
-   "count": 14
+   "count": 26
+  },
+  {
+   "sourceId": "math-xxgg",
+   "sourceName": "数学学院·信息公告",
+   "count": 24
+  },
+  {
+   "sourceId": "life-tzgg",
+   "sourceName": "生命科学学院·通知公告",
+   "count": 20
   },
   {
    "sourceId": "auto-jxtz",
    "sourceName": "汽车工程学院·教学通知",
-   "count": 12
+   "count": 13
   },
   {
    "sourceId": "jwc-tzgg",
    "sourceName": "教务处·通知公告",
    "count": 3
+  },
+  {
+   "sourceId": "phy-tzgg",
+   "sourceName": "物理学院·通知公告",
+   "count": 6
+  },
+  {
+   "sourceId": "law-tzgg",
+   "sourceName": "法学院·通知公告",
+   "count": 15
   }
  ],
  "units": [
-  {
-   "id": "生命科学学院",
-   "name": "生命科学学院",
-   "sources": [
-    "生命科学学院·通知公告"
-   ],
-   "count": 15
-  },
   {
    "id": "化学学院",
    "name": "化学学院",
    "sources": [
     "化学学院·通知公告"
    ],
-   "count": 14
+   "count": 26
+  },
+  {
+   "id": "数学学院",
+   "name": "数学学院",
+   "sources": [
+    "数学学院·信息公告"
+   ],
+   "count": 24
+  },
+  {
+   "id": "生命科学学院",
+   "name": "生命科学学院",
+   "sources": [
+    "生命科学学院·通知公告"
+   ],
+   "count": 20
+  },
+  {
+   "id": "法学院",
+   "name": "法学院",
+   "sources": [
+    "法学院·通知公告"
+   ],
+   "count": 15
   },
   {
    "id": "汽车工程学院",
@@ -50,7 +81,15 @@
    "sources": [
     "汽车工程学院·教学通知"
    ],
-   "count": 12
+   "count": 13
+  },
+  {
+   "id": "物理学院",
+   "name": "物理学院",
+   "sources": [
+    "物理学院·通知公告"
+   ],
+   "count": 6
   },
   {
    "id": "教务处",
@@ -59,24 +98,6 @@
     "教务处·通知公告"
    ],
    "count": 3
-  },
-  {
-   "id": "法学院",
-   "name": "法学院",
-   "sources": [],
-   "count": 0
-  },
-  {
-   "id": "数学学院",
-   "name": "数学学院",
-   "sources": [],
-   "count": 0
-  },
-  {
-   "id": "物理学院",
-   "name": "物理学院",
-   "sources": [],
-   "count": 0
   }
  ],
  "sourceCatalog": [
@@ -126,62 +147,374 @@
  "sourceChecks": {
   "jwc-tzgg": {
    "name": "教务处·通知公告",
-   "checkedAt": "2026-12-26T13:43:12.292Z",
-   "lastSuccessAt": "2026-12-13T23:34:30.897Z",
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-30T17:25:07.053Z",
+   "lastSuccessAt": "2026-12-30T17:25:07.053Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 15
   },
   "math-xxgg": {
    "name": "数学学院·信息公告",
-   "checkedAt": "2026-12-26T13:43:11.334Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-30T17:25:05.388Z",
+   "lastSuccessAt": "2026-12-30T17:25:05.388Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 25
   },
   "phy-tzgg": {
    "name": "物理学院·通知公告",
-   "checkedAt": "2026-12-26T13:43:11.334Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-30T17:25:05.388Z",
+   "lastSuccessAt": "2026-12-30T17:25:05.388Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 10
   },
   "chem-tzgg": {
    "name": "化学学院·通知公告",
-   "checkedAt": "2026-12-26T13:43:11.334Z",
-   "lastSuccessAt": "2026-12-13T23:34:29.109Z",
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-30T17:25:05.388Z",
+   "lastSuccessAt": "2026-12-30T17:25:05.388Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 15
   },
   "life-tzgg": {
    "name": "生命科学学院·通知公告",
-   "checkedAt": "2026-12-26T13:43:11.334Z",
-   "lastSuccessAt": "2026-12-13T23:34:29.109Z",
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-30T17:25:05.388Z",
+   "lastSuccessAt": "2026-12-30T17:25:05.388Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 15
   },
   "law-tzgg": {
    "name": "法学院·通知公告",
-   "checkedAt": "2026-12-26T13:43:11.334Z",
-   "lastSuccessAt": "2026-12-13T23:34:29.109Z",
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-30T17:25:05.388Z",
+   "lastSuccessAt": "2026-12-30T17:25:05.388Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 16
   },
   "auto-jxtz": {
    "name": "汽车工程学院·教学通知",
-   "checkedAt": "2026-12-26T13:43:11.334Z",
-   "lastSuccessAt": "2026-12-14T04:18:20.921Z",
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-30T17:25:05.388Z",
+   "lastSuccessAt": "2026-12-30T17:25:05.388Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 14
   }
  },
  "items": [
+  {
+   "id": "32412f3f6c095cf9",
+   "sourceId": "chem-tzgg",
+   "sourceName": "化学学院·通知公告",
+   "school": "jlu",
+   "title": "关于确定李想等115名同志为2027年计划发展对象的公示",
+   "url": "https://chem.jlu.edu.cn/info/1008/18877.htm",
+   "date": "2026-12-30",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:25:05.439Z",
+   "unit": "化学学院"
+  },
+  {
+   "id": "a065b6bf76b9437a",
+   "sourceId": "chem-tzgg",
+   "sourceName": "化学学院·通知公告",
+   "school": "jlu",
+   "title": "化学学院2026年度吉林大学研究生 “燕宝奖学金”拟推荐人员名单公示",
+   "url": "https://chem.jlu.edu.cn/info/1008/18875.htm",
+   "date": "2026-12-29",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T17:25:05.439Z",
+   "unit": "化学学院"
+  },
+  {
+   "id": "8f2a791e9659897b",
+   "sourceId": "chem-tzgg",
+   "sourceName": "化学学院·通知公告",
+   "school": "jlu",
+   "title": "化学学院2027年申请考核和硕博连读博士研究生报名工作通知（第二批）",
+   "url": "https://chem.jlu.edu.cn/info/1008/18870.htm",
+   "date": "2026-12-28",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:25:05.439Z",
+   "unit": "化学学院"
+  },
+  {
+   "id": "d20fda3b418deaf8",
+   "sourceId": "math-xxgg",
+   "sourceName": "数学学院·信息公告",
+   "school": "jlu",
+   "title": "关于拟将俞韧等10名同志转为中共正式党员的公示",
+   "url": "https://math.jlu.edu.cn/info/1483/17571.htm",
+   "date": "2026-12-24",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "attachments": [
+    {
+     "name": "预备党员转正审批呈报表.docx",
+     "url": "https://math.jlu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1645085926&wbfileid=036CC69E7968240AABA715FA58B6FC48"
+    }
+   ],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:25:05.439Z",
+   "unit": "数学学院"
+  },
+  {
+   "id": "d23a3ee8aafe30cc",
+   "sourceId": "chem-tzgg",
+   "sourceName": "化学学院·通知公告",
+   "school": "jlu",
+   "title": "2026年度吉林大学研究生“燕宝奖学金”评选工作的通知",
+   "url": "https://chem.jlu.edu.cn/info/1008/18859.htm",
+   "date": "2026-12-23",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T17:25:05.439Z",
+   "unit": "化学学院"
+  },
+  {
+   "id": "a3743d899a54347b",
+   "sourceId": "life-tzgg",
+   "sourceName": "生命科学学院·通知公告",
+   "school": "jlu",
+   "title": "关于2026年度吉林大学长春新区“励志奖学金”（研究生）生命科学学院拟推荐人选的公示",
+   "url": "https://life.jlu.edu.cn/info/1088/6458.htm",
+   "date": "2026-12-23",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T17:25:05.439Z",
+   "unit": "生命科学学院"
+  },
+  {
+   "id": "aff40a634cfbdcdf",
+   "sourceId": "auto-jxtz",
+   "sourceName": "汽车工程学院·教学通知",
+   "school": "jlu",
+   "title": "关于汽车工程学院2027年本科生集中考核转专业工作实施细则的公示",
+   "url": "https://auto.jlu.edu.cn/info/1568/8955.htm",
+   "date": "2026-12-23",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:25:05.439Z",
+   "unit": "汽车工程学院"
+  },
+  {
+   "id": "56be55aec8f25998",
+   "sourceId": "life-tzgg",
+   "sourceName": "生命科学学院·通知公告",
+   "school": "jlu",
+   "title": "关于公示2026年度“东荣奖学金”拟推荐人选的通知",
+   "url": "https://life.jlu.edu.cn/info/1090/6456.htm",
+   "date": "2026-12-22",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T17:25:05.439Z",
+   "unit": "生命科学学院"
+  },
+  {
+   "id": "429e49b268aa948d",
+   "sourceId": "math-xxgg",
+   "sourceName": "数学学院·信息公告",
+   "school": "jlu",
+   "title": "关于拟接收于子轩等5名同志为中共预备党员的公示",
+   "url": "https://math.jlu.edu.cn/info/1483/17567.htm",
+   "date": "2026-12-21",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "attachments": [
+    {
+     "name": "吉林大学预备党员审批呈报表.docx",
+     "url": "https://math.jlu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1645085926&wbfileid=E4EC124586EE74F7752720DCB8CC98F2"
+    }
+   ],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:25:05.439Z",
+   "unit": "数学学院"
+  },
+  {
+   "id": "47fa05cc59f2bc77",
+   "sourceId": "chem-tzgg",
+   "sourceName": "化学学院·通知公告",
+   "school": "jlu",
+   "title": "化学学院2026年度吉林大学长春新区 “励志奖学金”拟推荐人员名单公示",
+   "url": "https://chem.jlu.edu.cn/info/1008/18851.htm",
+   "date": "2026-12-21",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T17:25:05.439Z",
+   "unit": "化学学院"
+  },
+  {
+   "id": "7b87ab656b55d223",
+   "sourceId": "chem-tzgg",
+   "sourceName": "化学学院·通知公告",
+   "school": "jlu",
+   "title": "关于拟将王充烨等8位同志转为中共正式党员的公示",
+   "url": "https://chem.jlu.edu.cn/info/1008/18864.htm",
+   "date": "2026-12-21",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:25:05.439Z",
+   "unit": "化学学院"
+  },
+  {
+   "id": "3fbbb9415369ec9b",
+   "sourceId": "chem-tzgg",
+   "sourceName": "化学学院·通知公告",
+   "school": "jlu",
+   "title": "关于拟接收裴振威等10名同志为中共预备党员的公示",
+   "url": "https://chem.jlu.edu.cn/info/1008/18847.htm",
+   "date": "2026-12-18",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:25:05.439Z",
+   "unit": "化学学院"
+  },
+  {
+   "id": "7489dcbcb293972e",
+   "sourceId": "life-tzgg",
+   "sourceName": "生命科学学院·通知公告",
+   "school": "jlu",
+   "title": "关于公示2026年度“长春新区励志奖学金”拟推荐人选的通知",
+   "url": "https://life.jlu.edu.cn/info/1090/6454.htm",
+   "date": "2026-12-18",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T17:25:05.439Z",
+   "unit": "生命科学学院"
+  },
+  {
+   "id": "ea274ef2b89c6bf0",
+   "sourceId": "life-tzgg",
+   "sourceName": "生命科学学院·通知公告",
+   "school": "jlu",
+   "title": "关于拟将李泽村等同志转为中共正式党员的公示",
+   "url": "https://life.jlu.edu.cn/info/1090/6453.htm",
+   "date": "2026-12-18",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:25:05.439Z",
+   "unit": "生命科学学院"
+  },
+  {
+   "id": "6a35339dac56dbd1",
+   "sourceId": "life-tzgg",
+   "sourceName": "生命科学学院·通知公告",
+   "school": "jlu",
+   "title": "关于拟接收熊奕杰等同志为中共预备党员的公示",
+   "url": "https://life.jlu.edu.cn/info/1090/6452.htm",
+   "date": "2026-12-18",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:25:05.439Z",
+   "unit": "生命科学学院"
+  },
+  {
+   "id": "dbc631bad792d4c0",
+   "sourceId": "chem-tzgg",
+   "sourceName": "化学学院·通知公告",
+   "school": "jlu",
+   "title": "化学学院2027年硕博连读拟录取学生名单（一）公示",
+   "url": "https://chem.jlu.edu.cn/info/1008/18844.htm",
+   "date": "2026-12-17",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:25:05.439Z",
+   "unit": "化学学院"
+  },
+  {
+   "id": "3f14c1a18b73f421",
+   "sourceId": "chem-tzgg",
+   "sourceName": "化学学院·通知公告",
+   "school": "jlu",
+   "title": "2026年度吉林大学“工程硕博士专项”奖学金拟推荐获奖研究生名单公示",
+   "url": "https://chem.jlu.edu.cn/info/1008/18842.htm",
+   "date": "2026-12-16",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T17:25:05.439Z",
+   "unit": "化学学院"
+  },
+  {
+   "id": "25755b48f791a011",
+   "sourceId": "chem-tzgg",
+   "sourceName": "化学学院·通知公告",
+   "school": "jlu",
+   "title": "关于化学学院2027年3月申请答辩的博士研究生学术成果公示",
+   "url": "https://chem.jlu.edu.cn/info/1008/18838.htm",
+   "date": "2026-12-16",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T17:25:05.439Z",
+   "unit": "化学学院"
+  },
+  {
+   "id": "01daff51bc6d3e14",
+   "sourceId": "chem-tzgg",
+   "sourceName": "化学学院·通知公告",
+   "school": "jlu",
+   "title": "2026年度吉林大学长春新区 “励志奖学金”（研究生）评选工作的通知",
+   "url": "https://chem.jlu.edu.cn/info/1008/18835.htm",
+   "date": "2026-12-15",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T17:25:05.439Z",
+   "unit": "化学学院"
+  },
+  {
+   "id": "d4eac1dabc768405",
+   "sourceId": "chem-tzgg",
+   "sourceName": "化学学院·通知公告",
+   "school": "jlu",
+   "title": "2026年度“庞文琴奖学金”获奖人员名单公示",
+   "url": "https://chem.jlu.edu.cn/info/1008/18828.htm",
+   "date": "2026-12-14",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T17:25:05.439Z",
+   "unit": "化学学院"
+  },
   {
    "id": "a01a31117b0d1458",
    "sourceId": "life-tzgg",
@@ -259,6 +592,27 @@
    "unit": "生命科学学院"
   },
   {
+   "id": "f3495ecf0b0d485e",
+   "sourceId": "math-xxgg",
+   "sourceName": "数学学院·信息公告",
+   "school": "jlu",
+   "title": "关于拟确定于子轩等3名同志为发展对象的公示",
+   "url": "https://math.jlu.edu.cn/info/1483/17539.htm",
+   "date": "2026-11-30",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "attachments": [
+    {
+     "name": "发展对象备案表（于子轩等3人）.xlsx",
+     "url": "https://math.jlu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1645085926&wbfileid=2F52BE85695D77706354795ACE46E939"
+    }
+   ],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:25:05.439Z",
+   "unit": "数学学院"
+  },
+  {
    "id": "dccdd38e6c723869",
    "sourceId": "chem-tzgg",
    "sourceName": "化学学院·通知公告",
@@ -303,6 +657,21 @@
    "tier": "urgent",
    "firstSeenAt": "2026-12-13T23:34:29.118Z",
    "unit": "生命科学学院"
+  },
+  {
+   "id": "0577d4d731f83d80",
+   "sourceId": "math-xxgg",
+   "sourceName": "数学学院·信息公告",
+   "school": "jlu",
+   "title": "数学学院2026年度“王湘浩奖学金”推荐人选公示",
+   "url": "https://math.jlu.edu.cn/info/1483/17512.htm",
+   "date": "2026-11-25",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T17:25:05.439Z",
+   "unit": "数学学院"
   },
   {
    "id": "a6468e47594fd05c",
@@ -425,6 +794,27 @@
    "unit": "生命科学学院"
   },
   {
+   "id": "b35d3a3c324d465a",
+   "sourceId": "math-xxgg",
+   "sourceName": "数学学院·信息公告",
+   "school": "jlu",
+   "title": "关于拟将徐琬茗等6名同志转为中共正式党员的公示",
+   "url": "https://math.jlu.edu.cn/info/1483/17537.htm",
+   "date": "2026-11-20",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "attachments": [
+    {
+     "name": "预备党员转正审批呈报表（徐琬茗等6人）.xlsx",
+     "url": "https://math.jlu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1645085926&wbfileid=E09ACA413DD60A8EFBDE39E5767A1F40"
+    }
+   ],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:25:05.439Z",
+   "unit": "数学学院"
+  },
+  {
    "id": "2d8e5336e6866ad4",
    "sourceId": "life-tzgg",
    "sourceName": "生命科学学院·通知公告",
@@ -500,6 +890,21 @@
    "unit": "生命科学学院"
   },
   {
+   "id": "eb68c3f3376cad65",
+   "sourceId": "math-xxgg",
+   "sourceName": "数学学院·信息公告",
+   "school": "jlu",
+   "title": "数学学院2026年度吉林大学“十佳班级”候选班级、“十佳大学生”候选人及“自强自立大学生”候选人公示",
+   "url": "https://math.jlu.edu.cn/info/1483/17449.htm",
+   "date": "2026-11-06",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:25:05.439Z",
+   "unit": "数学学院"
+  },
+  {
    "id": "0d55f0783879d1a7",
    "sourceId": "life-tzgg",
    "sourceName": "生命科学学院·通知公告",
@@ -528,6 +933,21 @@
    "tier": "digest",
    "firstSeenAt": "2026-12-13T23:34:29.118Z",
    "unit": "汽车工程学院"
+  },
+  {
+   "id": "85f633e9f7d3e1db",
+   "sourceId": "math-xxgg",
+   "sourceName": "数学学院·信息公告",
+   "school": "jlu",
+   "title": "数学学院2026年度赵悦奖学金拟获奖名单公示",
+   "url": "https://math.jlu.edu.cn/info/1483/17434.htm",
+   "date": "2026-11-04",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T17:25:05.439Z",
+   "unit": "数学学院"
   },
   {
    "id": "0c3e7a25551325f7",
@@ -635,6 +1055,27 @@
    "unit": "生命科学学院"
   },
   {
+   "id": "e79b0f28dca4eced",
+   "sourceId": "math-xxgg",
+   "sourceName": "数学学院·信息公告",
+   "school": "jlu",
+   "title": "关于拟接收孟靖媛等32名同志为中共预备党员的公示",
+   "url": "https://math.jlu.edu.cn/info/1483/17536.htm",
+   "date": "2026-10-12",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "attachments": [
+    {
+     "name": "发展对象备案表（本专科生）.xlsx",
+     "url": "https://math.jlu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1645085926&wbfileid=A4579FDA1ACAA86F8075F21087BF863F"
+    }
+   ],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:25:05.439Z",
+   "unit": "数学学院"
+  },
+  {
    "id": "4ec27a95974b84ec",
    "sourceId": "life-tzgg",
    "sourceName": "生命科学学院·通知公告",
@@ -648,6 +1089,93 @@
    "tier": "urgent",
    "firstSeenAt": "2026-12-13T23:34:29.118Z",
    "unit": "生命科学学院"
+  },
+  {
+   "id": "a2530791a26d6ef0",
+   "sourceId": "math-xxgg",
+   "sourceName": "数学学院·信息公告",
+   "school": "jlu",
+   "title": "2025-2026学年奖学金、单项奖学金、优秀学生和优秀学生干部评选结果公示",
+   "url": "https://math.jlu.edu.cn/info/1483/17369.htm",
+   "date": "2026-10-10",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "attachments": [
+    {
+     "name": "数学学院2025-2026学年奖学金获得者名单（公示版）.xls",
+     "url": "https://math.jlu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1645085926&wbfileid=F0864E2921BB3D01B2E5E5EE9CA941B9"
+    }
+   ],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T17:25:05.439Z",
+   "unit": "数学学院"
+  },
+  {
+   "id": "f0e0667c2a33b3a9",
+   "sourceId": "math-xxgg",
+   "sourceName": "数学学院·信息公告",
+   "school": "jlu",
+   "title": "数学学院2026年“国家助学金”推荐名单公示",
+   "url": "https://math.jlu.edu.cn/info/1483/17407.htm",
+   "date": "2026-10-09",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "attachments": [
+    {
+     "name": "国家助学金公示.xlsx",
+     "url": "https://math.jlu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1645085926&wbfileid=D2C14532B92AB7F426828347AA1C07B9"
+    }
+   ],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T17:25:05.439Z",
+   "unit": "数学学院"
+  },
+  {
+   "id": "d1cf3d0187eee988",
+   "sourceId": "math-xxgg",
+   "sourceName": "数学学院·信息公告",
+   "school": "jlu",
+   "title": "数学学院2026年“吉林大学助学金”推荐名单公示",
+   "url": "https://math.jlu.edu.cn/info/1483/17365.htm",
+   "date": "2026-10-09",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T17:25:05.439Z",
+   "unit": "数学学院"
+  },
+  {
+   "id": "d0979d3a613ac370",
+   "sourceId": "math-xxgg",
+   "sourceName": "数学学院·信息公告",
+   "school": "jlu",
+   "title": "数学学院2025—2026学年国家励志奖学金推荐名单公示",
+   "url": "https://math.jlu.edu.cn/info/1483/17352.htm",
+   "date": "2026-10-08",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T17:25:05.439Z",
+   "unit": "数学学院"
+  },
+  {
+   "id": "2c42562aa0018874",
+   "sourceId": "math-xxgg",
+   "sourceName": "数学学院·信息公告",
+   "school": "jlu",
+   "title": "数学学院2025—2026学年国家奖学金推荐名单公示",
+   "url": "https://math.jlu.edu.cn/info/1483/17341.htm",
+   "date": "2026-10-08",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T17:25:05.439Z",
+   "unit": "数学学院"
   },
   {
    "id": "a22cc7bbdfd5c922",
@@ -665,6 +1193,36 @@
    "unit": "汽车工程学院"
   },
   {
+   "id": "40556afb4f04407b",
+   "sourceId": "math-xxgg",
+   "sourceName": "数学学院·信息公告",
+   "school": "jlu",
+   "title": "关于开展数学学院2025-2026学年奖学金、 优秀学生和优秀学生干部评选工作的通知",
+   "url": "https://math.jlu.edu.cn/info/1483/17313.htm",
+   "date": "2026-09-21",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T17:25:05.439Z",
+   "unit": "数学学院"
+  },
+  {
+   "id": "95f153631e07af12",
+   "sourceId": "math-xxgg",
+   "sourceName": "数学学院·信息公告",
+   "school": "jlu",
+   "title": "数学学院2026-2027学年本科生经济关注对象名单公示",
+   "url": "https://math.jlu.edu.cn/info/1483/17342.htm",
+   "date": "2026-09-19",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:25:05.439Z",
+   "unit": "数学学院"
+  },
+  {
    "id": "c2c8eeeb08d7c12d",
    "sourceId": "auto-jxtz",
    "sourceName": "汽车工程学院·教学通知",
@@ -678,6 +1236,51 @@
    "tier": "digest",
    "firstSeenAt": "2026-12-13T23:34:29.118Z",
    "unit": "汽车工程学院"
+  },
+  {
+   "id": "03d7a625e607a33d",
+   "sourceId": "math-xxgg",
+   "sourceName": "数学学院·信息公告",
+   "school": "jlu",
+   "title": "数学学院2026—2027学年辅导员助理拟选聘人员公示",
+   "url": "https://math.jlu.edu.cn/info/1483/17297.htm",
+   "date": "2026-09-14",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:25:05.439Z",
+   "unit": "数学学院"
+  },
+  {
+   "id": "cb573ead80b9be51",
+   "sourceId": "math-xxgg",
+   "sourceName": "数学学院·信息公告",
+   "school": "jlu",
+   "title": "关于将孟靖媛等34名同志拟列为发展对象的公示",
+   "url": "https://math.jlu.edu.cn/info/1483/17505.htm",
+   "date": "2026-09-07",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:25:05.439Z",
+   "unit": "数学学院"
+  },
+  {
+   "id": "d1a4a5fba390f32b",
+   "sourceId": "math-xxgg",
+   "sourceName": "数学学院·信息公告",
+   "school": "jlu",
+   "title": "数学学院2026-2027学年经济关注对象认定小组名单公示",
+   "url": "https://math.jlu.edu.cn/info/1483/17291.htm",
+   "date": "2026-09-07",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:25:05.439Z",
+   "unit": "数学学院"
   },
   {
    "id": "7513ce97051943e5",
@@ -843,6 +1446,411 @@
    "tier": "urgent",
    "firstSeenAt": "2026-12-13T07:36:34.468Z",
    "unit": "教务处"
+  },
+  {
+   "id": "cb212137b41474ec",
+   "sourceId": "math-xxgg",
+   "sourceName": "数学学院·信息公告",
+   "school": "jlu",
+   "title": "数学学院2025-2026学年经济关注对象认定小组名单公示",
+   "url": "https://math.jlu.edu.cn/info/1483/16294.htm",
+   "date": "2025-08-28",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:25:05.439Z",
+   "unit": "数学学院"
+  },
+  {
+   "id": "6b7e6bb33ab0bc8b",
+   "sourceId": "math-xxgg",
+   "sourceName": "数学学院·信息公告",
+   "school": "jlu",
+   "title": "关于拟将张源等同志转为中共正式党员的公示",
+   "url": "https://math.jlu.edu.cn/info/1483/16165.htm",
+   "date": "2025-06-09",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:25:05.439Z",
+   "unit": "数学学院"
+  },
+  {
+   "id": "9ba545a0d7afe172",
+   "sourceId": "math-xxgg",
+   "sourceName": "数学学院·信息公告",
+   "school": "jlu",
+   "title": "数学学院2025届吉林大学优秀本科毕业生推荐名单公示",
+   "url": "https://math.jlu.edu.cn/info/1483/16079.htm",
+   "date": "2025-05-19",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:25:05.439Z",
+   "unit": "数学学院"
+  },
+  {
+   "id": "6cfa69fd83add416",
+   "sourceId": "math-xxgg",
+   "sourceName": "数学学院·信息公告",
+   "school": "jlu",
+   "title": "关于开展数学学院2025届毕业生学年奖学金、 优秀学生和优秀学生干部评选工作的通知",
+   "url": "https://math.jlu.edu.cn/info/1483/16067.htm",
+   "date": "2025-05-14",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T17:25:05.439Z",
+   "unit": "数学学院"
+  },
+  {
+   "id": "bbd7de81842d0bbd",
+   "sourceId": "math-xxgg",
+   "sourceName": "数学学院·信息公告",
+   "school": "jlu",
+   "title": "数学学院2024年度“王湘浩奖学金”推荐人选公示",
+   "url": "https://math.jlu.edu.cn/info/1483/16034.htm",
+   "date": "2025-04-15",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T17:25:05.439Z",
+   "unit": "数学学院"
+  },
+  {
+   "id": "6b4a80d971d75a67",
+   "sourceId": "math-xxgg",
+   "sourceName": "数学学院·信息公告",
+   "school": "jlu",
+   "title": "数学学院2024年度吉林大学“泉阳泉奖学金”推荐人选公示",
+   "url": "https://math.jlu.edu.cn/info/1483/15992.htm",
+   "date": "2025-03-03",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T17:25:05.439Z",
+   "unit": "数学学院"
+  },
+  {
+   "id": "1a307529f02d009c",
+   "sourceId": "phy-tzgg",
+   "sourceName": "物理学院·通知公告",
+   "school": "jlu",
+   "title": "关于公示物理学院2025级硕士研究生硕博连读拟选拔名单（一）的通知",
+   "url": "https://phy.jlu.edu.cn/info/1052/7523.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:25:05.439Z",
+   "unit": "物理学院"
+  },
+  {
+   "id": "9e8bcd2db1b63745",
+   "sourceId": "phy-tzgg",
+   "sourceName": "物理学院·通知公告",
+   "school": "jlu",
+   "title": "关于公示物理学院2027年博士研究生申请考核制招生拟录取名单（一）的通知",
+   "url": "https://phy.jlu.edu.cn/info/1052/7521.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:25:05.439Z",
+   "unit": "物理学院"
+  },
+  {
+   "id": "7d3d31366112610f",
+   "sourceId": "phy-tzgg",
+   "sourceName": "物理学院·通知公告",
+   "school": "jlu",
+   "title": "关于开展超期国际学生学历生学籍清理工作的通知",
+   "url": "https://phy.jlu.edu.cn/info/1052/7513.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T17:25:05.439Z",
+   "unit": "物理学院"
+  },
+  {
+   "id": "e5763411d309a679",
+   "sourceId": "phy-tzgg",
+   "sourceName": "物理学院·通知公告",
+   "school": "jlu",
+   "title": "关于公示物理学院2027年博士研究生申请考核制招生资格审查通过名单的通知（一）",
+   "url": "https://phy.jlu.edu.cn/info/1052/7480.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:25:05.439Z",
+   "unit": "物理学院"
+  },
+  {
+   "id": "8fd6849140a6c9d0",
+   "sourceId": "phy-tzgg",
+   "sourceName": "物理学院·通知公告",
+   "school": "jlu",
+   "title": "关于物理学院2026年度“有组织科研专项”拟资助人选的公示",
+   "url": "https://phy.jlu.edu.cn/info/1052/7421.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:25:05.439Z",
+   "unit": "物理学院"
+  },
+  {
+   "id": "394907eebbc9ee80",
+   "sourceId": "phy-tzgg",
+   "sourceName": "物理学院·通知公告",
+   "school": "jlu",
+   "title": "关于王启亮同志列为2026年发展对象的公示",
+   "url": "https://phy.jlu.edu.cn/info/1052/7405.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:25:05.439Z",
+   "unit": "物理学院"
+  },
+  {
+   "id": "888f766d1e57cf5d",
+   "sourceId": "law-tzgg",
+   "sourceName": "法学院·通知公告",
+   "school": "jlu",
+   "title": "关于2023级本科生毕业论文工作的通知",
+   "url": "https://law.jlu.edu.cn/info/1087/25838.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:25:05.439Z",
+   "unit": "法学院"
+  },
+  {
+   "id": "eaa4ff8f02783d8d",
+   "sourceId": "law-tzgg",
+   "sourceName": "法学院·通知公告",
+   "school": "jlu",
+   "title": "关于法学院2023级刘迅同学外国宪法课程成绩更正的公示",
+   "url": "https://law.jlu.edu.cn/info/1087/25685.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:25:05.439Z",
+   "unit": "法学院"
+  },
+  {
+   "id": "00c615ab5e11490f",
+   "sourceId": "law-tzgg",
+   "sourceName": "法学院·通知公告",
+   "school": "jlu",
+   "title": "关于法学院2025级林佳蕾同学民法学I课程成绩更正的公示",
+   "url": "https://law.jlu.edu.cn/info/1087/25684.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:25:05.439Z",
+   "unit": "法学院"
+  },
+  {
+   "id": "4dc6156807273660",
+   "sourceId": "law-tzgg",
+   "sourceName": "法学院·通知公告",
+   "school": "jlu",
+   "title": "关于法学院2025级王祎诺同学形势与政策Ⅱ课程成绩更正的公示",
+   "url": "https://law.jlu.edu.cn/info/1087/25673.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:25:05.439Z",
+   "unit": "法学院"
+  },
+  {
+   "id": "d6e1e5a76c165129",
+   "sourceId": "law-tzgg",
+   "sourceName": "法学院·通知公告",
+   "school": "jlu",
+   "title": "关于法学院2025级赖星云同学中国近现代史纲要课程成绩更正的公示",
+   "url": "https://law.jlu.edu.cn/info/1087/25547.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:25:05.439Z",
+   "unit": "法学院"
+  },
+  {
+   "id": "2ad6dd98ae5c4194",
+   "sourceId": "law-tzgg",
+   "sourceName": "法学院·通知公告",
+   "school": "jlu",
+   "title": "关于法学院2024级陈琪同学思想政治理论课实践教学课程成绩更正的公示",
+   "url": "https://law.jlu.edu.cn/info/1087/25543.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:25:05.439Z",
+   "unit": "法学院"
+  },
+  {
+   "id": "0c8a49f20c43de16",
+   "sourceId": "law-tzgg",
+   "sourceName": "法学院·通知公告",
+   "school": "jlu",
+   "title": "关于法学院2025级孙宇星同学形势与政策Ⅱ课程成绩更正的公示",
+   "url": "https://law.jlu.edu.cn/info/1087/25530.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:25:05.439Z",
+   "unit": "法学院"
+  },
+  {
+   "id": "de990b76a693ea98",
+   "sourceId": "law-tzgg",
+   "sourceName": "法学院·通知公告",
+   "school": "jlu",
+   "title": "关于法学院2024级宫书睿同学思想政治理论课实践教学课程成绩更正的公示",
+   "url": "https://law.jlu.edu.cn/info/1087/25528.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:25:05.439Z",
+   "unit": "法学院"
+  },
+  {
+   "id": "fc88927c8cfec204",
+   "sourceId": "law-tzgg",
+   "sourceName": "法学院·通知公告",
+   "school": "jlu",
+   "title": "关于法学院2024级刘涵同学思想政治理论课实践教学课程成绩更正的公示",
+   "url": "https://law.jlu.edu.cn/info/1087/25527.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:25:05.439Z",
+   "unit": "法学院"
+  },
+  {
+   "id": "293812ae0d6ee236",
+   "sourceId": "law-tzgg",
+   "sourceName": "法学院·通知公告",
+   "school": "jlu",
+   "title": "关于公示法学院2027年拟推荐优秀应届本科毕业生免试攻读研究生名单的通知",
+   "url": "https://law.jlu.edu.cn/info/1087/25456.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:25:05.439Z",
+   "unit": "法学院"
+  },
+  {
+   "id": "89f24679dbf2d7e4",
+   "sourceId": "law-tzgg",
+   "sourceName": "法学院·通知公告",
+   "school": "jlu",
+   "title": "关于公示法学院2027年推荐优秀应届本科毕业生免试攻读研究生综合排名的通知",
+   "url": "https://law.jlu.edu.cn/info/1087/25437.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:25:05.439Z",
+   "unit": "法学院"
+  },
+  {
+   "id": "f5f6a125943b56e7",
+   "sourceId": "law-tzgg",
+   "sourceName": "法学院·通知公告",
+   "school": "jlu",
+   "title": "关于公示法学院2027年推荐优秀应届本科毕业生免试攻读研究生素质类项目加分名单的通知",
+   "url": "https://law.jlu.edu.cn/info/1087/25432.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:25:05.439Z",
+   "unit": "法学院"
+  },
+  {
+   "id": "c7a60e39e182d068",
+   "sourceId": "law-tzgg",
+   "sourceName": "法学院·通知公告",
+   "school": "jlu",
+   "title": "关于公示法学院2027年推荐优秀应届本科毕业生免试攻读研究生学业成绩排名的通知",
+   "url": "https://law.jlu.edu.cn/info/1087/25426.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:25:05.439Z",
+   "unit": "法学院"
+  },
+  {
+   "id": "a7b95334e429f891",
+   "sourceId": "law-tzgg",
+   "sourceName": "法学院·通知公告",
+   "school": "jlu",
+   "title": "关于公示法学院2023级本科生推免成绩中限定选修课程的通知",
+   "url": "https://law.jlu.edu.cn/info/1087/25425.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T17:25:05.439Z",
+   "unit": "法学院"
+  },
+  {
+   "id": "5f902427ff708de5",
+   "sourceId": "law-tzgg",
+   "sourceName": "法学院·通知公告",
+   "school": "jlu",
+   "title": "法学院2027年推荐优秀应届本科毕业生免试攻读研究生工作实施细则及素质类项目加分标准",
+   "url": "https://law.jlu.edu.cn/info/1087/25424.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:25:05.439Z",
+   "unit": "法学院"
   }
  ]
 }

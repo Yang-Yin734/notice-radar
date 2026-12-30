@@ -3,13 +3,28 @@
  "name": "合肥大学",
  "province": "安徽省",
  "city": "合肥市",
- "generatedAt": "2026-12-30T09:25:14.031Z",
- "total": 5,
+ "generatedAt": "2026-12-30T17:27:28.644Z",
+ "total": 27,
  "bySource": [
   {
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
-   "count": 5
+   "count": 11
+  },
+  {
+   "sourceId": "sem-tzgg",
+   "sourceName": "管理学院·通知公告",
+   "count": 6
+  },
+  {
+   "sourceId": "econ-tzgg",
+   "sourceName": "经济学院·通知公告",
+   "count": 6
+  },
+  {
+   "sourceId": "ee-tzgg",
+   "sourceName": "电子信息与自动化学院·通知公告",
+   "count": 4
   }
  ],
  "units": [
@@ -19,25 +34,31 @@
    "sources": [
     "教务·通知公告"
    ],
-   "count": 5
-  },
-  {
-   "id": "电子信息与自动化学院",
-   "name": "电子信息与自动化学院",
-   "sources": [],
-   "count": 0
+   "count": 11
   },
   {
    "id": "管理学院",
    "name": "管理学院",
-   "sources": [],
-   "count": 0
+   "sources": [
+    "管理学院·通知公告"
+   ],
+   "count": 6
   },
   {
    "id": "经济学院",
    "name": "经济学院",
-   "sources": [],
-   "count": 0
+   "sources": [
+    "经济学院·通知公告"
+   ],
+   "count": 6
+  },
+  {
+   "id": "电子信息与自动化学院",
+   "name": "电子信息与自动化学院",
+   "sources": [
+    "电子信息与自动化学院·通知公告"
+   ],
+   "count": 4
   }
  ],
  "sourceCatalog": [
@@ -69,14 +90,125 @@
  "sourceChecks": {
   "jwc-tzgg": {
    "name": "教务·通知公告",
-   "checkedAt": "2026-12-26T13:41:19.230Z",
-   "lastSuccessAt": "2026-12-13T17:24:07.767Z",
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-30T17:22:20.706Z",
+   "lastSuccessAt": "2026-12-30T17:22:20.706Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 16
+  },
+  "econ-tzgg": {
+   "name": "经济学院·通知公告",
+   "checkedAt": "2026-12-30T17:22:18.576Z",
+   "lastSuccessAt": "2026-12-30T17:22:18.576Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 14
+  },
+  "sem-tzgg": {
+   "name": "管理学院·通知公告",
+   "checkedAt": "2026-12-30T17:22:18.576Z",
+   "lastSuccessAt": "2026-12-30T17:22:18.576Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 14
+  },
+  "ee-tzgg": {
+   "name": "电子信息与自动化学院·通知公告",
+   "checkedAt": "2026-12-30T17:22:18.576Z",
+   "lastSuccessAt": "2026-12-30T17:22:18.576Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 8
   }
  },
  "items": [
+  {
+   "id": "4849e81bdb26baa9",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "hfuu",
+   "title": "2027年全国硕士研究生招生考试合肥大学考点考试工作顺利完成",
+   "url": "https://www.hfuu.edu.cn/jwc/8c/af/c7704a167087/page.htm",
+   "date": "2026-12-29",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T17:22:20.749Z",
+   "unit": "教务"
+  },
+  {
+   "id": "04e0558f2902d41d",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "hfuu",
+   "title": "关于开展超过最长学习年限本科生学籍清理工作的通知",
+   "url": "https://www.hfuu.edu.cn/jwc/8c/75/c7705a167029/page.htm",
+   "date": "2026-12-28",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "attachments": [
+    {
+     "name": "附件1.zip",
+     "url": "https://www.hfuu.edu.cn/_upload/article/files/f1/fe/eda886fd4507988dc55b16569ad5/665ce8a8-4c07-41a6-b1f4-3af3983b6ff3.zip"
+    }
+   ],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T17:22:20.749Z",
+   "unit": "教务"
+  },
+  {
+   "id": "d75f930fd21abc30",
+   "sourceId": "sem-tzgg",
+   "sourceName": "管理学院·通知公告",
+   "school": "hfuu",
+   "title": "管理学院关于2025-2026学年“上海德环奖助学金”的公示",
+   "url": "https://www.hfuu.edu.cn/glxy/8a/39/c11348a166457/page.htm",
+   "date": "2026-12-16",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "attachments": [
+    {
+     "name": "管理学院关于2025-2026学年“上海德环奖助学金”的公示.docx",
+     "url": "https://www.hfuu.edu.cn/_upload/article/files/01/c7/a612a439409585c8880b77b1359f/3f18aab3-aa45-4998-8d92-47f53c27b3a0.docx"
+    }
+   ],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T17:22:18.618Z",
+   "unit": "管理学院"
+  },
+  {
+   "id": "2403b193297dd00f",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "hfuu",
+   "title": "学校启动2027年全国硕士研究生招生考试工作",
+   "url": "https://www.hfuu.edu.cn/jwc/89/cd/c7704a166349/page.htm",
+   "date": "2026-12-14",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T17:22:20.749Z",
+   "unit": "教务"
+  },
+  {
+   "id": "909f89e235ae1761",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "hfuu",
+   "title": "2027年安徽省硕士研究生招生考试（初试）考前须知",
+   "url": "https://www.hfuu.edu.cn/jwc/89/ca/c7705a166346/page.htm",
+   "date": "2026-12-14",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T17:22:20.749Z",
+   "unit": "教务"
+  },
   {
    "id": "1a3b24064f96832f",
    "sourceId": "jwc-tzgg",
@@ -139,6 +271,36 @@
    "unit": "教务"
   },
   {
+   "id": "4255a99ab54ff792",
+   "sourceId": "sem-tzgg",
+   "sourceName": "管理学院·通知公告",
+   "school": "hfuu",
+   "title": "关于合肥大学管理学院第十二届“挑战杯”大学生课外学术科技作品竞赛结果的公示",
+   "url": "https://www.hfuu.edu.cn/glxy/8c/26/c11348a166950/page.htm",
+   "date": "2026-10-27",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:22:18.618Z",
+   "unit": "管理学院"
+  },
+  {
+   "id": "f14dedddea17ad20",
+   "sourceId": "econ-tzgg",
+   "sourceName": "经济学院·通知公告",
+   "school": "hfuu",
+   "title": "经济学院关于第十二届“挑战杯”大学生课外学术科技作品竞赛院赛获奖名单的公示",
+   "url": "https://www.hfuu.edu.cn/jjxy/7e/f5/c11408a163573/page.htm",
+   "date": "2026-10-26",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:22:18.618Z",
+   "unit": "经济学院"
+  },
+  {
    "id": "894d9dee45d363b8",
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
@@ -152,6 +314,253 @@
    "tier": "digest",
    "firstSeenAt": "2026-11-08T14:29:09.039Z",
    "unit": "教务"
+  },
+  {
+   "id": "9d0cca456808b623",
+   "sourceId": "sem-tzgg",
+   "sourceName": "管理学院·通知公告",
+   "school": "hfuu",
+   "title": "关于举办合肥大学管理学院第十二届“挑战杯”大学生课外学术科技作品竞赛的通知",
+   "url": "https://www.hfuu.edu.cn/glxy/8c/25/c11348a166949/page.htm",
+   "date": "2026-06-20",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "attachments": [
+    {
+     "name": "附件1：“挑战杯”全国大学生课外学术科技作品竞赛章程（试行）.pdf",
+     "url": "https://www.hfuu.edu.cn/_upload/article/files/ce/8c/5ebd4a87434ebd7af37f7b693a2c/fc5c55b5-1255-44a9-a847-309b4e5e950a.pdf"
+    },
+    {
+     "name": "附件2：“挑战杯”全国大学生课外学术科技作品竞赛评审规则.pdf",
+     "url": "https://www.hfuu.edu.cn/_upload/article/files/ce/8c/5ebd4a87434ebd7af37f7b693a2c/a1c598c6-0022-45d9-a998-6f8ab9e62a66.pdf"
+    },
+    {
+     "name": "附件3：合肥大学第十二届“挑战杯”大学生课外学术科技作品申报书（模版）.doc",
+     "url": "https://www.hfuu.edu.cn/_upload/article/files/ce/8c/5ebd4a87434ebd7af37f7b693a2c/fe26e8d2-ae73-485d-a1fa-79958a20936e.doc"
+    },
+    {
+     "name": "附件4：”挑战杯“报名系统使用方法.doc",
+     "url": "https://www.hfuu.edu.cn/_upload/article/files/ce/8c/5ebd4a87434ebd7af37f7b693a2c/b44bdefb-a87d-4f41-b05f-2eb287e55e32.doc"
+    },
+    {
+     "name": "附件5：合肥大学“挑战杯”竞赛指导教师诚信承诺书.docx",
+     "url": "https://www.hfuu.edu.cn/_upload/article/files/ce/8c/5ebd4a87434ebd7af37f7b693a2c/22ddbb51-c993-49b0-aef8-ed55f7dae0c1.docx"
+    }
+   ],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:22:18.618Z",
+   "unit": "管理学院"
+  },
+  {
+   "id": "1745073aea73facd",
+   "sourceId": "econ-tzgg",
+   "sourceName": "经济学院·通知公告",
+   "school": "hfuu",
+   "title": "合肥大学经济学院2026年硕士研究生复试调剂综合成绩公示",
+   "url": "https://www.hfuu.edu.cn/jjxy/60/fc/c11408a155900/page.htm",
+   "date": "2026-04-09",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:22:18.618Z",
+   "unit": "经济学院"
+  },
+  {
+   "id": "a5cdcefed6e3f0a0",
+   "sourceId": "econ-tzgg",
+   "sourceName": "经济学院·通知公告",
+   "school": "hfuu",
+   "title": "2026年经济学院金融专业硕士研究生调剂复试递补名单",
+   "url": "https://www.hfuu.edu.cn/jjxy/60/b2/c11408a155826/page.htm",
+   "date": "2026-04-08",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:22:18.618Z",
+   "unit": "经济学院"
+  },
+  {
+   "id": "a39b4a6f897cbe13",
+   "sourceId": "econ-tzgg",
+   "sourceName": "经济学院·通知公告",
+   "school": "hfuu",
+   "title": "2026年经济学院金融专业硕士研究生复试名单 （调剂）",
+   "url": "https://www.hfuu.edu.cn/jjxy/60/a5/c11408a155813/page.htm",
+   "date": "2026-04-08",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:22:18.618Z",
+   "unit": "经济学院"
+  },
+  {
+   "id": "853ea2e36fb993c6",
+   "sourceId": "sem-tzgg",
+   "sourceName": "管理学院·通知公告",
+   "school": "hfuu",
+   "title": "2026年合肥大学管理学院会计专硕第一志愿递补拟录取情况公示",
+   "url": "https://www.hfuu.edu.cn/glxy/60/7f/c11348a155775/page.htm",
+   "date": "2026-04-07",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:22:18.618Z",
+   "unit": "管理学院"
+  },
+  {
+   "id": "63780a3eb2897888",
+   "sourceId": "sem-tzgg",
+   "sourceName": "管理学院·通知公告",
+   "school": "hfuu",
+   "title": "管理学院2026年招收硕士研究生复试第一志愿（会计专硕）综合成绩公示",
+   "url": "https://www.hfuu.edu.cn/glxy/5f/eb/c11348a155627/page.htm",
+   "date": "2026-04-03",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:22:18.618Z",
+   "unit": "管理学院"
+  },
+  {
+   "id": "d6ee696e70847dfa",
+   "sourceId": "econ-tzgg",
+   "sourceName": "经济学院·通知公告",
+   "school": "hfuu",
+   "title": "经济学院2026年招收硕士研究生复试第一志愿（金融专硕）综合成绩公示",
+   "url": "https://www.hfuu.edu.cn/jjxy/5f/a6/c11408a155558/page.htm",
+   "date": "2026-03-31",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:22:18.618Z",
+   "unit": "经济学院"
+  },
+  {
+   "id": "005d2c264c5f27ad",
+   "sourceId": "econ-tzgg",
+   "sourceName": "经济学院·通知公告",
+   "school": "hfuu",
+   "title": "2026年经济学院金融专业硕士研究生复试名单（一志愿）",
+   "url": "https://www.hfuu.edu.cn/jjxy/5e/82/c11408a155266/page.htm",
+   "date": "2026-03-27",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:22:18.618Z",
+   "unit": "经济学院"
+  },
+  {
+   "id": "8706bdcb4377ef03",
+   "sourceId": "sem-tzgg",
+   "sourceName": "管理学院·通知公告",
+   "school": "hfuu",
+   "title": "管理学院2026年会计专硕一志愿复试名单",
+   "url": "https://www.hfuu.edu.cn/glxy/5e/89/c11348a155273/page.htm",
+   "date": "2026-03-27",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:22:18.618Z",
+   "unit": "管理学院"
+  },
+  {
+   "id": "0d0a91bfe172a408",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "hfuu",
+   "title": "学校召开2026-2027学年第一学期教学工作会议",
+   "url": "https://www.hfuu.edu.cn/jwc/85/df/c7704a165343/page.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:22:20.749Z",
+   "unit": "教务"
+  },
+  {
+   "id": "7074f5f9cf754f51",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "hfuu",
+   "title": "学校全面开展新学期期初教学检查",
+   "url": "https://www.hfuu.edu.cn/jwc/78/41/c7704a161857/page.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:22:20.749Z",
+   "unit": "教务"
+  },
+  {
+   "id": "e90e5412bea93191",
+   "sourceId": "ee-tzgg",
+   "sourceName": "电子信息与自动化学院·通知公告",
+   "school": "hfuu",
+   "title": "合肥大学电子信息与自动化学院2026年硕士研究生复试调剂综合成绩公示",
+   "url": "https://www.hfuu.edu.cn/dzxy/60/f8/c11452a155896/page.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:22:18.618Z",
+   "unit": "电子信息与自动化学院"
+  },
+  {
+   "id": "6e11a7c010de733d",
+   "sourceId": "ee-tzgg",
+   "sourceName": "电子信息与自动化学院·通知公告",
+   "school": "hfuu",
+   "title": "电子信息与自动化学院2026年硕士研究生复试考生名单（调剂）",
+   "url": "https://www.hfuu.edu.cn/dzxy/60/a4/c11452a155812/page.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:22:18.618Z",
+   "unit": "电子信息与自动化学院"
+  },
+  {
+   "id": "38d8a0209b356869",
+   "sourceId": "ee-tzgg",
+   "sourceName": "电子信息与自动化学院·通知公告",
+   "school": "hfuu",
+   "title": "电子信息与自动化学院2026年招收硕士研究生复试第一志愿（电子信息专硕）综合成绩公示",
+   "url": "https://www.hfuu.edu.cn/dzxy/5f/4f/c11452a155471/page.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:22:18.618Z",
+   "unit": "电子信息与自动化学院"
+  },
+  {
+   "id": "e3c1d4ec39f1f9f8",
+   "sourceId": "ee-tzgg",
+   "sourceName": "电子信息与自动化学院·通知公告",
+   "school": "hfuu",
+   "title": "电子信息与自动化学院2026年硕士研究生复试考生名单（一志愿）",
+   "url": "https://www.hfuu.edu.cn/dzxy/5e/64/c11452a155236/page.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:22:18.618Z",
+   "unit": "电子信息与自动化学院"
   }
  ]
 }

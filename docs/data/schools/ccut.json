@@ -3,47 +3,75 @@
  "name": "长春工业大学",
  "province": "吉林省",
  "city": "长春市",
- "generatedAt": "2026-12-30T09:25:14.031Z",
- "total": 3,
+ "generatedAt": "2026-12-30T17:27:28.644Z",
+ "total": 52,
  "bySource": [
   {
    "sourceId": "jwc-tzgg",
    "sourceName": "教务处·通知公告",
-   "count": 3
+   "count": 5
+  },
+  {
+   "sourceId": "ee-tzgg",
+   "sourceName": "电气与电子工程学院·通知公告",
+   "count": 14
+  },
+  {
+   "sourceId": "materials-tzgg",
+   "sourceName": "材料科学与工程学院·通知公告",
+   "count": 10
+  },
+  {
+   "sourceId": "foreign-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "count": 12
+  },
+  {
+   "sourceId": "chem-tzgg",
+   "sourceName": "化学与生命科学学院·通知公告",
+   "count": 11
   }
  ],
  "units": [
+  {
+   "id": "电气与电子工程学院",
+   "name": "电气与电子工程学院",
+   "sources": [
+    "电气与电子工程学院·通知公告"
+   ],
+   "count": 14
+  },
+  {
+   "id": "外国语学院",
+   "name": "外国语学院",
+   "sources": [
+    "外国语学院·通知公告"
+   ],
+   "count": 12
+  },
+  {
+   "id": "化学与生命科学学院",
+   "name": "化学与生命科学学院",
+   "sources": [
+    "化学与生命科学学院·通知公告"
+   ],
+   "count": 11
+  },
+  {
+   "id": "材料科学与工程学院",
+   "name": "材料科学与工程学院",
+   "sources": [
+    "材料科学与工程学院·通知公告"
+   ],
+   "count": 10
+  },
   {
    "id": "教务处",
    "name": "教务处",
    "sources": [
     "教务处·通知公告"
    ],
-   "count": 3
-  },
-  {
-   "id": "材料科学与工程学院",
-   "name": "材料科学与工程学院",
-   "sources": [],
-   "count": 0
-  },
-  {
-   "id": "电气与电子工程学院",
-   "name": "电气与电子工程学院",
-   "sources": [],
-   "count": 0
-  },
-  {
-   "id": "化学与生命科学学院",
-   "name": "化学与生命科学学院",
-   "sources": [],
-   "count": 0
-  },
-  {
-   "id": "外国语学院",
-   "name": "外国语学院",
-   "sources": [],
-   "count": 0
+   "count": 5
   }
  ],
  "sourceCatalog": [
@@ -81,46 +109,148 @@
  "sourceChecks": {
   "jwc-tzgg": {
    "name": "教务处·通知公告",
-   "checkedAt": "2026-12-14T04:13:42.778Z",
-   "lastSuccessAt": "2026-12-13T23:32:23.419Z",
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-30T17:17:26.719Z",
+   "lastSuccessAt": "2026-12-30T17:17:26.719Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 15
   },
   "ee-tzgg": {
    "name": "电气与电子工程学院·通知公告",
-   "checkedAt": "2026-12-14T04:13:41.953Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-30T17:17:24.135Z",
+   "lastSuccessAt": "2026-12-30T17:17:24.135Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 18
   },
   "materials-tzgg": {
    "name": "材料科学与工程学院·通知公告",
-   "checkedAt": "2026-12-14T04:13:41.953Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-30T17:17:24.135Z",
+   "lastSuccessAt": "2026-12-30T17:17:24.135Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 10
   },
   "foreign-tzgg": {
    "name": "外国语学院·通知公告",
-   "checkedAt": "2026-12-14T04:13:41.953Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-30T17:17:24.135Z",
+   "lastSuccessAt": "2026-12-30T17:17:24.135Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 60
   },
   "chem-tzgg": {
    "name": "化学与生命科学学院·通知公告",
-   "checkedAt": "2026-12-14T04:13:41.953Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-30T17:17:24.135Z",
+   "lastSuccessAt": "2026-12-30T17:17:24.135Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 69
   }
  },
  "items": [
+  {
+   "id": "ace23daea776c1e1",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务处·通知公告",
+   "school": "ccut",
+   "title": "关于对长春工业大学2026年优秀基层教学组织评选结果的公示",
+   "url": "https://jwc.ccut.edu.cn/info/1031/4134.htm",
+   "date": "2026-12-28",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "attachments": [
+    {
+     "name": "附件.docx",
+     "url": "https://jwc.ccut.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1753532253&wbfileid=17874817"
+    }
+   ],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:17:26.763Z",
+   "unit": "教务处"
+  },
+  {
+   "id": "7148eb624c221448",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务处·通知公告",
+   "school": "ccut",
+   "title": "关于下发《2026-2027学年第一学期重修考试日程表（理论课+实验实践课）》的通知",
+   "url": "https://jwc.ccut.edu.cn/info/1033/4115.htm",
+   "date": "2026-12-17",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "attachments": [
+    {
+     "name": "2026-2027学年第一学期重修考试日程表（理论课+实验实践课）.xlsx",
+     "url": "https://jwc.ccut.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1753532253&wbfileid=17871263"
+    }
+   ],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T17:17:26.763Z",
+   "unit": "教务处"
+  },
+  {
+   "id": "1ec0707f6973ab1a",
+   "sourceId": "ee-tzgg",
+   "sourceName": "电气与电子工程学院·通知公告",
+   "school": "ccut",
+   "title": "2026年度教师师风师德考核结果公示",
+   "url": "http://dqxy.ccut.edu.cn/info/1111/8211.htm",
+   "date": "2026-12-11",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:17:24.174Z",
+   "unit": "电气与电子工程学院"
+  },
+  {
+   "id": "2ea1c02ec742b67e",
+   "sourceId": "ee-tzgg",
+   "sourceName": "电气与电子工程学院·通知公告",
+   "school": "ccut",
+   "title": "电气与电子工程学院2026年度吉林省筑梦奖学金名单公示",
+   "url": "http://dqxy.ccut.edu.cn/info/1111/8179.htm",
+   "date": "2026-12-04",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T17:17:24.174Z",
+   "unit": "电气与电子工程学院"
+  },
+  {
+   "id": "2923a67ec21126c9",
+   "sourceId": "materials-tzgg",
+   "sourceName": "材料科学与工程学院·通知公告",
+   "school": "ccut",
+   "title": "公示｜关于2026年下半年新发展团员名单的公示",
+   "url": "http://clkxgcxy.ccut.edu.cn/info/1122/11876.htm",
+   "date": "2026-11-17",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:17:24.174Z",
+   "unit": "材料科学与工程学院"
+  },
+  {
+   "id": "5bb373a76f99dac9",
+   "sourceId": "ee-tzgg",
+   "sourceName": "电气与电子工程学院·通知公告",
+   "school": "ccut",
+   "title": "2026年下半年电气与电子工程学院发展团员公示",
+   "url": "http://dqxy.ccut.edu.cn/info/1111/8149.htm",
+   "date": "2026-11-16",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:17:24.174Z",
+   "unit": "电气与电子工程学院"
+  },
   {
    "id": "bc367b49f97feace",
    "sourceId": "jwc-tzgg",
@@ -166,6 +296,703 @@
    "tier": "urgent",
    "firstSeenAt": "2026-12-13T23:32:23.427Z",
    "unit": "教务处"
+  },
+  {
+   "id": "a704e899e80900ba",
+   "sourceId": "materials-tzgg",
+   "sourceName": "材料科学与工程学院·通知公告",
+   "school": "ccut",
+   "title": "关于我院参加长春工业大学第十七次学生代表大会正式代表名单的公示",
+   "url": "http://clkxgcxy.ccut.edu.cn/info/1122/11855.htm",
+   "date": "2026-10-22",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:17:24.174Z",
+   "unit": "材料科学与工程学院"
+  },
+  {
+   "id": "5ff48b1f672816ac",
+   "sourceId": "ee-tzgg",
+   "sourceName": "电气与电子工程学院·通知公告",
+   "school": "ccut",
+   "title": "关于电气与电子工程学院参加长春工业大学第十七次学生代表大会正式代表名单的公示",
+   "url": "http://dqxy.ccut.edu.cn/info/1111/8105.htm",
+   "date": "2026-10-21",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "attachments": [
+    {
+     "name": "长春工业大学电气与电子工程学院第17届学生代表大会正式代表名单.xlsx",
+     "url": "http://dqxy.ccut.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1729197270&wbfileid=17836284"
+    }
+   ],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:17:24.174Z",
+   "unit": "电气与电子工程学院"
+  },
+  {
+   "id": "13c57401d4c30fd9",
+   "sourceId": "ee-tzgg",
+   "sourceName": "电气与电子工程学院·通知公告",
+   "school": "ccut",
+   "title": "电气与电子工程学院2026年国家奖学金、国家励志奖学金、国家助学金、吉林省政府奖学金名单公示",
+   "url": "http://dqxy.ccut.edu.cn/info/1111/8100.htm",
+   "date": "2026-10-16",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "attachments": [
+    {
+     "name": "电气与电子工程学院2026年国家奖学金、国家励志奖学金，国家助学金、省政府奖学金.xlsx",
+     "url": "http://dqxy.ccut.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1729197270&wbfileid=17835720"
+    }
+   ],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T17:17:24.174Z",
+   "unit": "电气与电子工程学院"
+  },
+  {
+   "id": "6be851eea404ce1a",
+   "sourceId": "ee-tzgg",
+   "sourceName": "电气与电子工程学院·通知公告",
+   "school": "ccut",
+   "title": "关于《电气与电子工程学院专任教师五至九级岗位考核实施办法》的公示",
+   "url": "http://dqxy.ccut.edu.cn/info/1111/8090.htm",
+   "date": "2026-10-12",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "attachments": [
+    {
+     "name": "4 教学单位专任教师岗位考核实施办法（2025-2028年） - 公示.pdf",
+     "url": "http://dqxy.ccut.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1729197270&wbfileid=17833934"
+    }
+   ],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:17:24.174Z",
+   "unit": "电气与电子工程学院"
+  },
+  {
+   "id": "08f553997d963a93",
+   "sourceId": "materials-tzgg",
+   "sourceName": "材料科学与工程学院·通知公告",
+   "school": "ccut",
+   "title": "关于对2027年度申请博士和硕士研究生指导教师岗位聘任基本情况进行公示的通知",
+   "url": "http://clkxgcxy.ccut.edu.cn/info/1122/11834.htm",
+   "date": "2026-10-08",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:17:24.174Z",
+   "unit": "材料科学与工程学院"
+  },
+  {
+   "id": "c96c42788e3ab4d1",
+   "sourceId": "materials-tzgg",
+   "sourceName": "材料科学与工程学院·通知公告",
+   "school": "ccut",
+   "title": "材料科学与工程学院 2026-2027学年家庭经济困难认定学生名单公示",
+   "url": "http://clkxgcxy.ccut.edu.cn/info/1122/11833.htm",
+   "date": "2026-09-23",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:17:24.174Z",
+   "unit": "材料科学与工程学院"
+  },
+  {
+   "id": "c144fb3fe6f88a01",
+   "sourceId": "ee-tzgg",
+   "sourceName": "电气与电子工程学院·通知公告",
+   "school": "ccut",
+   "title": "电气与电子工程学院2026-2027学年家庭经济困难认定学生名单公示",
+   "url": "http://dqxy.ccut.edu.cn/info/1111/8078.htm",
+   "date": "2026-09-22",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "attachments": [
+    {
+     "name": "电气学院2026-2027学年家庭经济困难学生认定汇总表公示 (1).xlsx",
+     "url": "http://dqxy.ccut.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1729197270&wbfileid=17833326"
+    }
+   ],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:17:24.174Z",
+   "unit": "电气与电子工程学院"
+  },
+  {
+   "id": "8cb3f1f6d2918653",
+   "sourceId": "ee-tzgg",
+   "sourceName": "电气与电子工程学院·通知公告",
+   "school": "ccut",
+   "title": "关于对电气与电子工程学院2026年研究生学业奖学金拟推荐获奖名单进行公示的通知",
+   "url": "http://dqxy.ccut.edu.cn/info/1111/8070.htm",
+   "date": "2026-09-20",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "attachments": [
+    {
+     "name": "电气与电子工程学院拟推荐获奖人选名单及等级.xls",
+     "url": "http://dqxy.ccut.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1729197270&wbfileid=17831679"
+    }
+   ],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T17:17:24.174Z",
+   "unit": "电气与电子工程学院"
+  },
+  {
+   "id": "03b438e06abfafab",
+   "sourceId": "ee-tzgg",
+   "sourceName": "电气与电子工程学院·通知公告",
+   "school": "ccut",
+   "title": "关于对电气与电子工程学院2026年研究生国家奖学金拟推荐获奖名单进行公示的通知",
+   "url": "http://dqxy.ccut.edu.cn/info/1111/8071.htm",
+   "date": "2026-09-20",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "attachments": [
+    {
+     "name": "附件1：拟推荐人员的排序名单及加权平均成绩.xlsx",
+     "url": "http://dqxy.ccut.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1729197270&wbfileid=17830996"
+    },
+    {
+     "name": "公开发表科研成果.xls",
+     "url": "http://dqxy.ccut.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1729197270&wbfileid=17830899"
+    }
+   ],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T17:17:24.174Z",
+   "unit": "电气与电子工程学院"
+  },
+  {
+   "id": "9e267dcd4fc92cee",
+   "sourceId": "materials-tzgg",
+   "sourceName": "材料科学与工程学院·通知公告",
+   "school": "ccut",
+   "title": "关于对2026年研究生国家奖学金拟推荐获奖名单进行公示的通知",
+   "url": "http://clkxgcxy.ccut.edu.cn/info/1122/11832.htm",
+   "date": "2026-09-18",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T17:17:24.174Z",
+   "unit": "材料科学与工程学院"
+  },
+  {
+   "id": "f003d57e2135e2c9",
+   "sourceId": "materials-tzgg",
+   "sourceName": "材料科学与工程学院·通知公告",
+   "school": "ccut",
+   "title": "关于对2026年研究生学业奖学金拟推荐获奖名单进行公示的通知",
+   "url": "http://clkxgcxy.ccut.edu.cn/info/1122/11831.htm",
+   "date": "2026-09-18",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T17:17:24.174Z",
+   "unit": "材料科学与工程学院"
+  },
+  {
+   "id": "b9ca030cda273ac5",
+   "sourceId": "ee-tzgg",
+   "sourceName": "电气与电子工程学院·通知公告",
+   "school": "ccut",
+   "title": "电气与电子工程学院2026年拟推荐国家奖学金候选人公示",
+   "url": "http://dqxy.ccut.edu.cn/info/1111/8069.htm",
+   "date": "2026-09-17",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T17:17:24.174Z",
+   "unit": "电气与电子工程学院"
+  },
+  {
+   "id": "d2cd36f6d57ced65",
+   "sourceId": "ee-tzgg",
+   "sourceName": "电气与电子工程学院·通知公告",
+   "school": "ccut",
+   "title": "关于2025-2026学年“三好学生”、“三好学生标兵”评选结果的公示",
+   "url": "http://dqxy.ccut.edu.cn/info/1111/8068.htm",
+   "date": "2026-09-14",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "attachments": [
+    {
+     "name": "电气：三好学生和三好学生标兵公示名单.doc",
+     "url": "http://dqxy.ccut.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1729197270&wbfileid=17829665"
+    }
+   ],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:17:24.174Z",
+   "unit": "电气与电子工程学院"
+  },
+  {
+   "id": "3cd8cf68a2a63704",
+   "sourceId": "ee-tzgg",
+   "sourceName": "电气与电子工程学院·通知公告",
+   "school": "ccut",
+   "title": "关于对2025-2026学年第二学期本专科优秀学生奖学金获奖名单进行公示的通知",
+   "url": "http://dqxy.ccut.edu.cn/info/1111/8067.htm",
+   "date": "2026-09-14",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "attachments": [
+    {
+     "name": "本科学业奖学金明细表.xlsx",
+     "url": "http://dqxy.ccut.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1729197270&wbfileid=17829663"
+    }
+   ],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T17:17:24.174Z",
+   "unit": "电气与电子工程学院"
+  },
+  {
+   "id": "1a50f393f2e64e2f",
+   "sourceId": "ee-tzgg",
+   "sourceName": "电气与电子工程学院·通知公告",
+   "school": "ccut",
+   "title": "关于公示电气与电子工程学院 2027 年推免生候选人名单的通知",
+   "url": "http://dqxy.ccut.edu.cn/info/1111/8061.htm",
+   "date": "2026-09-12",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T17:17:24.174Z",
+   "unit": "电气与电子工程学院"
+  },
+  {
+   "id": "87fe0ae5b6923070",
+   "sourceId": "ee-tzgg",
+   "sourceName": "电气与电子工程学院·通知公告",
+   "school": "ccut",
+   "title": "电气与电子工程学院推荐优秀应届本科毕业生（卓越工程类）免试攻读2027年硕士学位研究生工作细则",
+   "url": "http://dqxy.ccut.edu.cn/info/1111/8060.htm",
+   "date": "2026-09-12",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T17:17:24.174Z",
+   "unit": "电气与电子工程学院"
+  },
+  {
+   "id": "db02231b6e95cab7",
+   "sourceId": "materials-tzgg",
+   "sourceName": "材料科学与工程学院·通知公告",
+   "school": "ccut",
+   "title": "关于材料科学与工程学院2026年秋季学期教材选用的公示",
+   "url": "http://clkxgcxy.ccut.edu.cn/info/1122/11748.htm",
+   "date": "2026-07-08",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:17:24.174Z",
+   "unit": "材料科学与工程学院"
+  },
+  {
+   "id": "7a60b4a3c7f5e44b",
+   "sourceId": "materials-tzgg",
+   "sourceName": "材料科学与工程学院·通知公告",
+   "school": "ccut",
+   "title": "材料科学与工程学院 2026-2027学年家庭经济困难学生学费减免名单公示",
+   "url": "http://clkxgcxy.ccut.edu.cn/info/1122/11725.htm",
+   "date": "2026-05-25",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:17:24.174Z",
+   "unit": "材料科学与工程学院"
+  },
+  {
+   "id": "597209b0874d2f4a",
+   "sourceId": "materials-tzgg",
+   "sourceName": "材料科学与工程学院·通知公告",
+   "school": "ccut",
+   "title": "关于2025年度本科生“十佳标兵团支部”和“十佳标兵团支书”拟推荐人选名单公示",
+   "url": "http://clkxgcxy.ccut.edu.cn/info/1122/11663.htm",
+   "date": "2026-03-29",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:17:24.174Z",
+   "unit": "材料科学与工程学院"
+  },
+  {
+   "id": "dcfe4bb6e5dd0a10",
+   "sourceId": "materials-tzgg",
+   "sourceName": "材料科学与工程学院·通知公告",
+   "school": "ccut",
+   "title": "关于2025年度本科生“三文明两优秀一先进”拟推荐人选名单公示",
+   "url": "http://clkxgcxy.ccut.edu.cn/info/1122/11651.htm",
+   "date": "2026-03-16",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:17:24.174Z",
+   "unit": "材料科学与工程学院"
+  },
+  {
+   "id": "ccut:f640d8e8d7abbb37",
+   "sourceId": "foreign-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "school": "ccut",
+   "title": "培养方案",
+   "url": "http://wgy.ccut.edu.cn/yjsjy/pyfa.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:17:24.174Z",
+   "unit": "外国语学院"
+  },
+  {
+   "id": "1362bfbb31f0ba2e",
+   "sourceId": "foreign-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "school": "ccut",
+   "title": "毕业影像",
+   "url": "http://wgy.ccut.edu.cn/xydt/byyx.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:17:24.174Z",
+   "unit": "外国语学院"
+  },
+  {
+   "id": "394468ba18087496",
+   "sourceId": "foreign-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "school": "ccut",
+   "title": "关于拟将赵杨等7名同志转为中共正式党员的公示",
+   "url": "http://wgy.ccut.edu.cn/info/1049/3581.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:17:24.174Z",
+   "unit": "外国语学院"
+  },
+  {
+   "id": "cc9ed5edb97fdd9b",
+   "sourceId": "foreign-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "school": "ccut",
+   "title": "关于拟接收刘晓冉等8名同志为中共预备党员的公示",
+   "url": "http://wgy.ccut.edu.cn/info/1049/3557.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:17:24.174Z",
+   "unit": "外国语学院"
+  },
+  {
+   "id": "33f64f29acc0d0bc",
+   "sourceId": "foreign-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "school": "ccut",
+   "title": "关于确定王柯菲等5名同志为发展对象的公示",
+   "url": "http://wgy.ccut.edu.cn/info/1049/3516.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:17:24.174Z",
+   "unit": "外国语学院"
+  },
+  {
+   "id": "a4ec8f2eac5646eb",
+   "sourceId": "foreign-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "school": "ccut",
+   "title": "关于拟将赵子鹏等9名同志转为中共正式党员的公示",
+   "url": "http://wgy.ccut.edu.cn/info/1049/3424.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:17:24.174Z",
+   "unit": "外国语学院"
+  },
+  {
+   "id": "0b03348fcc78685c",
+   "sourceId": "foreign-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "school": "ccut",
+   "title": "关于拟接收林瑛等2名同志为中共预备党员的公示",
+   "url": "http://wgy.ccut.edu.cn/info/1049/3365.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:17:24.174Z",
+   "unit": "外国语学院"
+  },
+  {
+   "id": "dc4fe7d11c9fc5b3",
+   "sourceId": "foreign-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "school": "ccut",
+   "title": "关于拟接收李雪等11名同志为中共预备党员的公示",
+   "url": "http://wgy.ccut.edu.cn/info/1049/3352.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:17:24.174Z",
+   "unit": "外国语学院"
+  },
+  {
+   "id": "dc41b579a9c48fb4",
+   "sourceId": "foreign-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "school": "ccut",
+   "title": "关于确定林瑛等21名同志为发展对象的公示",
+   "url": "http://wgy.ccut.edu.cn/info/1049/3517.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:17:24.174Z",
+   "unit": "外国语学院"
+  },
+  {
+   "id": "c610120f7d47121c",
+   "sourceId": "foreign-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "school": "ccut",
+   "title": "关于拟将张艺琼等7名同志转为中共正式党员的公示",
+   "url": "http://wgy.ccut.edu.cn/info/1049/3234.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:17:24.174Z",
+   "unit": "外国语学院"
+  },
+  {
+   "id": "e6fdb85d4b09029e",
+   "sourceId": "foreign-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "school": "ccut",
+   "title": "关于拟接收蔡心雨等9名同志为中共预备党员的公示",
+   "url": "http://wgy.ccut.edu.cn/info/1049/3202.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:17:24.174Z",
+   "unit": "外国语学院"
+  },
+  {
+   "id": "0c9f6a2d7f6391c3",
+   "sourceId": "foreign-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "school": "ccut",
+   "title": "关于确定李琪等12名同志为发展对象的公示",
+   "url": "http://wgy.ccut.edu.cn/info/1049/3103.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:17:24.174Z",
+   "unit": "外国语学院"
+  },
+  {
+   "id": "7d375984e72dfdb7",
+   "sourceId": "chem-tzgg",
+   "sourceName": "化学与生命科学学院·通知公告",
+   "school": "ccut",
+   "title": "培养方案与大纲",
+   "url": "http://hxsmxy.ccut.edu.cn/bkjy/pyfaydg.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:17:24.174Z",
+   "unit": "化学与生命科学学院"
+  },
+  {
+   "id": "2e4715558d6ebfc3",
+   "sourceId": "chem-tzgg",
+   "sourceName": "化学与生命科学学院·通知公告",
+   "school": "ccut",
+   "title": "学位管理",
+   "url": "http://hxsmxy.ccut.edu.cn/yjspy/xwgl.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T17:17:24.174Z",
+   "unit": "化学与生命科学学院"
+  },
+  {
+   "id": "73152091c49aef13",
+   "sourceId": "chem-tzgg",
+   "sourceName": "化学与生命科学学院·通知公告",
+   "school": "ccut",
+   "title": "第二十三届分析化学实验竞赛获奖名单公示",
+   "url": "http://hxsmxy.ccut.edu.cn/info/1016/2599.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:17:24.174Z",
+   "unit": "化学与生命科学学院"
+  },
+  {
+   "id": "5a2af2ed55879f91",
+   "sourceId": "chem-tzgg",
+   "sourceName": "化学与生命科学学院·通知公告",
+   "school": "ccut",
+   "title": "关于化学与生命科学学院2026年度吉林省筑梦奖学金评审结果的公示",
+   "url": "http://hxsmxy.ccut.edu.cn/info/1016/2592.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T17:17:24.174Z",
+   "unit": "化学与生命科学学院"
+  },
+  {
+   "id": "5837e91f453baa37",
+   "sourceId": "chem-tzgg",
+   "sourceName": "化学与生命科学学院·通知公告",
+   "school": "ccut",
+   "title": "关于化学与生命科学学院2026-2027学年家庭经济困难学生申请学费减免结果的公示",
+   "url": "http://hxsmxy.ccut.edu.cn/info/1016/2591.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:17:24.174Z",
+   "unit": "化学与生命科学学院"
+  },
+  {
+   "id": "fcc5cd7ccd03d39d",
+   "sourceId": "chem-tzgg",
+   "sourceName": "化学与生命科学学院·通知公告",
+   "school": "ccut",
+   "title": "2026年下半年拟发展团员名单公示",
+   "url": "http://hxsmxy.ccut.edu.cn/info/1016/2526.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:17:24.174Z",
+   "unit": "化学与生命科学学院"
+  },
+  {
+   "id": "e36b2bdc68f1d453",
+   "sourceId": "chem-tzgg",
+   "sourceName": "化学与生命科学学院·通知公告",
+   "school": "ccut",
+   "title": "长春工业大学第二十三届分析化学实验竞赛通知",
+   "url": "http://hxsmxy.ccut.edu.cn/info/1016/2362.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:17:24.174Z",
+   "unit": "化学与生命科学学院"
+  },
+  {
+   "id": "85923d881d0f5554",
+   "sourceId": "chem-tzgg",
+   "sourceName": "化学与生命科学学院·通知公告",
+   "school": "ccut",
+   "title": "关于化学与生命科学学院参加长春工业大学第十七次学生代表大会正式代表名单的公示",
+   "url": "http://hxsmxy.ccut.edu.cn/info/1016/2309.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:17:24.174Z",
+   "unit": "化学与生命科学学院"
+  },
+  {
+   "id": "bf7f71d65305af63",
+   "sourceId": "chem-tzgg",
+   "sourceName": "化学与生命科学学院·通知公告",
+   "school": "ccut",
+   "title": "关于对2026年化学与生命科学学院研究生优秀学位论文评选名单进行公示的通知",
+   "url": "http://hxsmxy.ccut.edu.cn/info/1016/1569.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T17:17:24.174Z",
+   "unit": "化学与生命科学学院"
+  },
+  {
+   "id": "c01be1b39d7ebbec",
+   "sourceId": "chem-tzgg",
+   "sourceName": "化学与生命科学学院·通知公告",
+   "school": "ccut",
+   "title": "关于对2026年化学与生命科学学院研究生富生之星奖学金拟推荐获奖名单进行公示的通知",
+   "url": "http://hxsmxy.ccut.edu.cn/info/1016/1571.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T17:17:24.174Z",
+   "unit": "化学与生命科学学院"
+  },
+  {
+   "id": "6350ed465cf3289b",
+   "sourceId": "chem-tzgg",
+   "sourceName": "化学与生命科学学院·通知公告",
+   "school": "ccut",
+   "title": "关于2026-2027学年学生学费减免名单的公示",
+   "url": "http://hxsmxy.ccut.edu.cn/info/1016/1572.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:17:24.174Z",
+   "unit": "化学与生命科学学院"
   }
  ]
 }

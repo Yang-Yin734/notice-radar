@@ -3,9 +3,39 @@
  "name": "北京工业大学",
  "province": "北京市",
  "city": "",
- "generatedAt": "2026-12-30T09:25:14.031Z",
- "total": 3,
+ "generatedAt": "2026-12-30T17:27:28.644Z",
+ "total": 32,
  "bySource": [
+  {
+   "sourceId": "marx-tzgg",
+   "sourceName": "马克思主义学院·通知公告",
+   "count": 1
+  },
+  {
+   "sourceId": "jxny-tzgg",
+   "sourceName": "机械工程学院·通知公告",
+   "count": 6
+  },
+  {
+   "sourceId": "cie-tzgg",
+   "sourceName": "创新创业学院·通知公告",
+   "count": 8
+  },
+  {
+   "sourceId": "cs-tzgg",
+   "sourceName": "计算机学院·通知公告",
+   "count": 2
+  },
+  {
+   "sourceId": "jjyglxy-tzgg",
+   "sourceName": "经济与管理学院·通知公告",
+   "count": 7
+  },
+  {
+   "sourceId": "fhss-tzgg",
+   "sourceName": "社会学院·通知公告",
+   "count": 5
+  },
   {
    "sourceId": "jwc-jxtz",
    "sourceName": "教务处·教学通知",
@@ -13,6 +43,38 @@
   }
  ],
  "units": [
+  {
+   "id": "创新创业学院",
+   "name": "创新创业学院",
+   "sources": [
+    "创新创业学院·通知公告"
+   ],
+   "count": 8
+  },
+  {
+   "id": "经济与管理学院",
+   "name": "经济与管理学院",
+   "sources": [
+    "经济与管理学院·通知公告"
+   ],
+   "count": 7
+  },
+  {
+   "id": "机械工程学院",
+   "name": "机械工程学院",
+   "sources": [
+    "机械工程学院·通知公告"
+   ],
+   "count": 6
+  },
+  {
+   "id": "社会学院",
+   "name": "社会学院",
+   "sources": [
+    "社会学院·通知公告"
+   ],
+   "count": 5
+  },
   {
    "id": "教务处",
    "name": "教务处",
@@ -22,40 +84,20 @@
    "count": 3
   },
   {
-   "id": "创新创业学院",
-   "name": "创新创业学院",
-   "sources": [],
-   "count": 0
-  },
-  {
-   "id": "机械工程学院",
-   "name": "机械工程学院",
-   "sources": [],
-   "count": 0
-  },
-  {
    "id": "计算机学院",
    "name": "计算机学院",
-   "sources": [],
-   "count": 0
-  },
-  {
-   "id": "经济与管理学院",
-   "name": "经济与管理学院",
-   "sources": [],
-   "count": 0
+   "sources": [
+    "计算机学院·通知公告"
+   ],
+   "count": 2
   },
   {
    "id": "马克思主义学院",
    "name": "马克思主义学院",
-   "sources": [],
-   "count": 0
-  },
-  {
-   "id": "社会学院",
-   "name": "社会学院",
-   "sources": [],
-   "count": 0
+   "sources": [
+    "马克思主义学院·通知公告"
+   ],
+   "count": 1
   }
  ],
  "sourceCatalog": [
@@ -105,14 +147,532 @@
  "sourceChecks": {
   "jwc-jxtz": {
    "name": "教务处·教学通知",
-   "checkedAt": "2026-12-14T04:13:09.615Z",
-   "lastSuccessAt": "2026-12-14T04:13:09.615Z",
+   "checkedAt": "2026-12-30T17:16:20.683Z",
+   "lastSuccessAt": "2026-12-30T17:16:20.683Z",
    "outcome": "ok",
    "status": 200,
    "items": 7
+  },
+  "fhss-tzgg": {
+   "name": "社会学院·通知公告",
+   "checkedAt": "2026-12-30T17:16:18.461Z",
+   "lastSuccessAt": "2026-12-30T17:16:18.461Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 14
+  },
+  "marx-tzgg": {
+   "name": "马克思主义学院·通知公告",
+   "checkedAt": "2026-12-30T17:16:18.461Z",
+   "lastSuccessAt": "2026-12-30T17:16:18.461Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 63
+  },
+  "cie-tzgg": {
+   "name": "创新创业学院·通知公告",
+   "checkedAt": "2026-12-30T17:16:18.461Z",
+   "lastSuccessAt": "2026-12-30T17:16:18.461Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 10
+  },
+  "jjyglxy-tzgg": {
+   "name": "经济与管理学院·通知公告",
+   "checkedAt": "2026-12-30T17:16:18.461Z",
+   "lastSuccessAt": "2026-12-30T17:16:18.461Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 10
+  },
+  "cs-tzgg": {
+   "name": "计算机学院·通知公告",
+   "checkedAt": "2026-12-30T17:16:18.461Z",
+   "lastSuccessAt": "2026-12-30T17:16:18.461Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 18
+  },
+  "jxny-tzgg": {
+   "name": "机械工程学院·通知公告",
+   "checkedAt": "2026-12-30T17:16:18.461Z",
+   "lastSuccessAt": "2026-12-30T17:16:18.461Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 6
   }
  },
  "items": [
+  {
+   "id": "21eb0e8a987cc327",
+   "sourceId": "marx-tzgg",
+   "sourceName": "马克思主义学院·通知公告",
+   "school": "bjut",
+   "title": "【马院|就业】马克思主义学院开展2027届毕业生面试能力提升专...",
+   "url": "https://marx.bjut.edu.cn/info/1051/3507.htm",
+   "date": "2026-12-21",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:16:18.503Z",
+   "unit": "马克思主义学院"
+  },
+  {
+   "id": "7661d3e762d5d54a",
+   "sourceId": "jxny-tzgg",
+   "sourceName": "机械工程学院·通知公告",
+   "school": "bjut",
+   "title": "【机械|竞赛】2027年（A2817112-F-中国大学生机械工程创新创意大赛-毕业设计赛）竞赛通知",
+   "url": "https://jxny.bjut.edu.cn/info/1049/3350.htm",
+   "date": "2026-12-16",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:16:18.503Z",
+   "unit": "机械工程学院"
+  },
+  {
+   "id": "428bd9fe9720ebff",
+   "sourceId": "cie-tzgg",
+   "sourceName": "创新创业学院·通知公告",
+   "school": "bjut",
+   "title": "创新创业学院2026-2027学年第2学期本科教材和在线开放课程选用审查情况公示",
+   "url": "https://cie.bjut.edu.cn/info/1019/1967.htm",
+   "date": "2026-12-09",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "attachments": [
+    {
+     "name": "附件3- 创新创业学院2026-2027学年第2学期本科教材和在线开放课程选用审查情况汇总表.xls",
+     "url": "https://cie.bjut.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1827002015&wbfileid=FCFF1851E356E9812078195B4E4262E9"
+    }
+   ],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:16:18.503Z",
+   "unit": "创新创业学院"
+  },
+  {
+   "id": "377175874f94682c",
+   "sourceId": "cs-tzgg",
+   "sourceName": "计算机学院·通知公告",
+   "school": "bjut",
+   "title": "【计算机丨竞赛】计算机学院学生在2026年度中国青年科技创新“揭榜挂帅”擂台赛人工智能领域主擂台赛获得国家特等奖、全国第二名！",
+   "url": "https://cs.bjut.edu.cn/info/1074/4515.htm",
+   "date": "2026-12-01",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:16:18.503Z",
+   "unit": "计算机学院"
+  },
+  {
+   "id": "b6ec4ddab8f0bff6",
+   "sourceId": "cie-tzgg",
+   "sourceName": "创新创业学院·通知公告",
+   "school": "bjut",
+   "title": "【本科生科技竞赛】【研究生科技竞赛】关于开展第十七届全国大学生电子商务“创新...",
+   "url": "https://cie.bjut.edu.cn/info/1019/1962.htm",
+   "date": "2026-11-24",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "attachments": [
+    {
+     "name": "第十七届三创赛报名通知.pdf",
+     "url": "https://cie.bjut.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1827002015&wbfileid=EE192D4DBE042A88F7F5C7224629F21A"
+    },
+    {
+     "name": "第十七届三创赛竞赛规则.pdf",
+     "url": "https://cie.bjut.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1827002015&wbfileid=1DDE7E5911EA0699224042D9D93E4E5B"
+    }
+   ],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:16:18.503Z",
+   "unit": "创新创业学院"
+  },
+  {
+   "id": "6ebee167d7ee23a8",
+   "sourceId": "cs-tzgg",
+   "sourceName": "计算机学院·通知公告",
+   "school": "bjut",
+   "title": "【计算机|科技竞赛】计算机学子在“华为杯”第51届 ICPC 国际大学生程序设计竞赛中荣获金奖",
+   "url": "https://cs.bjut.edu.cn/info/1074/4486.htm",
+   "date": "2026-11-24",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:16:18.503Z",
+   "unit": "计算机学院"
+  },
+  {
+   "id": "a595d18b438358c0",
+   "sourceId": "cie-tzgg",
+   "sourceName": "创新创业学院·通知公告",
+   "school": "bjut",
+   "title": "关于报名参加北京工业大学“SwanLab AI 实训营”的通知",
+   "url": "https://cie.bjut.edu.cn/info/1019/1961.htm",
+   "date": "2026-11-19",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2026-11-27",
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:16:18.503Z",
+   "unit": "创新创业学院"
+  },
+  {
+   "id": "b473c796e32b66e9",
+   "sourceId": "jjyglxy-tzgg",
+   "sourceName": "经济与管理学院·通知公告",
+   "school": "bjut",
+   "title": "【经管 | 本科生研究生竞赛】关于举办第十三届全国大学生能源经济学术创意大赛的报名通知",
+   "url": "https://jjyglxy.bjut.edu.cn/info/1222/5227.htm",
+   "date": "2026-11-03",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:16:18.503Z",
+   "unit": "经济与管理学院"
+  },
+  {
+   "id": "1ff7a64aaa1d877b",
+   "sourceId": "jxny-tzgg",
+   "sourceName": "机械工程学院·通知公告",
+   "school": "bjut",
+   "title": "【机械|竞赛】2027年第十四届北京市大学生工程实践与创新能力竞赛暨第十届中国大学生工程...",
+   "url": "https://jxny.bjut.edu.cn/info/1049/3318.htm",
+   "date": "2026-10-19",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:16:18.503Z",
+   "unit": "机械工程学院"
+  },
+  {
+   "id": "a0d4f2b6c6732b33",
+   "sourceId": "jjyglxy-tzgg",
+   "sourceName": "经济与管理学院·通知公告",
+   "school": "bjut",
+   "title": "【本科生科技竞赛】【研究生科技竞赛】2026年全国大学生市场调查与分析大赛报名通知",
+   "url": "https://jjyglxy.bjut.edu.cn/info/1222/4901.htm",
+   "date": "2026-09-30",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:16:18.503Z",
+   "unit": "经济与管理学院"
+  },
+  {
+   "id": "5cdbdf0411d3d27e",
+   "sourceId": "jjyglxy-tzgg",
+   "sourceName": "经济与管理学院·通知公告",
+   "school": "bjut",
+   "title": "【经管学院|科技竞赛】关于举办北京工业大学第十八届模拟法庭竞赛的通知",
+   "url": "https://jjyglxy.bjut.edu.cn/info/1222/4900.htm",
+   "date": "2026-09-28",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:16:18.503Z",
+   "unit": "经济与管理学院"
+  },
+  {
+   "id": "4d3270318e210eb6",
+   "sourceId": "jjyglxy-tzgg",
+   "sourceName": "经济与管理学院·通知公告",
+   "school": "bjut",
+   "title": "北京工业大学本科教材编写人员公示",
+   "url": "https://jjyglxy.bjut.edu.cn/info/1223/4898.htm",
+   "date": "2026-09-28",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:16:18.503Z",
+   "unit": "经济与管理学院"
+  },
+  {
+   "id": "ad8b451235a9fbac",
+   "sourceId": "jxny-tzgg",
+   "sourceName": "机械工程学院·通知公告",
+   "school": "bjut",
+   "title": "机械工程学院2025年校级教育教学项目结题情况公示",
+   "url": "https://jxny.bjut.edu.cn/info/1049/3312.htm",
+   "date": "2026-09-28",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:16:18.503Z",
+   "unit": "机械工程学院"
+  },
+  {
+   "id": "7f796c4bca1eab6c",
+   "sourceId": "jxny-tzgg",
+   "sourceName": "机械工程学院·通知公告",
+   "school": "bjut",
+   "title": "机械工程学院2024年校级教育教学项目结题情况公示",
+   "url": "https://jxny.bjut.edu.cn/info/1049/3311.htm",
+   "date": "2026-09-28",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:16:18.503Z",
+   "unit": "机械工程学院"
+  },
+  {
+   "id": "6edcd1de9660bcf3",
+   "sourceId": "fhss-tzgg",
+   "sourceName": "社会学院·通知公告",
+   "school": "bjut",
+   "title": "社会学院2027年推荐免试研究生复试成绩公示",
+   "url": "https://fhss.bjut.edu.cn/info/1014/3845.htm",
+   "date": "2026-09-23",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:16:18.503Z",
+   "unit": "社会学院"
+  },
+  {
+   "id": "9c37ad1819ad12a8",
+   "sourceId": "jjyglxy-tzgg",
+   "sourceName": "经济与管理学院·通知公告",
+   "school": "bjut",
+   "title": "经济与管理学院2027年推荐免试研究生复试结果公示",
+   "url": "https://jjyglxy.bjut.edu.cn/info/1223/4889.htm",
+   "date": "2026-09-23",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:16:18.503Z",
+   "unit": "经济与管理学院"
+  },
+  {
+   "id": "df2a62f0c5552f16",
+   "sourceId": "cie-tzgg",
+   "sourceName": "创新创业学院·通知公告",
+   "school": "bjut",
+   "title": "关于报名参加北京工业大学产品训练营（第五期）的通知",
+   "url": "https://cie.bjut.edu.cn/info/1019/1936.htm",
+   "date": "2026-09-17",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2026-10-11",
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:16:18.503Z",
+   "unit": "创新创业学院"
+  },
+  {
+   "id": "b2fd6052c5bc6ec0",
+   "sourceId": "jxny-tzgg",
+   "sourceName": "机械工程学院·通知公告",
+   "school": "bjut",
+   "title": "【机械|竞赛】2027年中国大学生工程实践与创新能力大赛(A2319107)报名通知",
+   "url": "https://jxny.bjut.edu.cn/info/1049/3298.htm",
+   "date": "2026-09-10",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:16:18.503Z",
+   "unit": "机械工程学院"
+  },
+  {
+   "id": "540cbf4c1abcb127",
+   "sourceId": "cie-tzgg",
+   "sourceName": "创新创业学院·通知公告",
+   "school": "bjut",
+   "title": "关于报名参加北京工业大学“精益创业训练营（第八期）”的通知",
+   "url": "https://cie.bjut.edu.cn/info/1019/1931.htm",
+   "date": "2026-09-08",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:16:18.503Z",
+   "unit": "创新创业学院"
+  },
+  {
+   "id": "b658caa6dbe053eb",
+   "sourceId": "jxny-tzgg",
+   "sourceName": "机械工程学院·通知公告",
+   "school": "bjut",
+   "title": "【机械|竞赛】2026年北京市大学生工程设计表达竞赛暨“高教杯”全国大学生先进成图技术与...",
+   "url": "https://jxny.bjut.edu.cn/info/1049/3295.htm",
+   "date": "2026-09-08",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:16:18.503Z",
+   "unit": "机械工程学院"
+  },
+  {
+   "id": "8e4403eb23d26e5f",
+   "sourceId": "jjyglxy-tzgg",
+   "sourceName": "经济与管理学院·通知公告",
+   "school": "bjut",
+   "title": "【报奖公示】-合作申报2026年中国水资源战略研究会科学技术奖项目公示（嵇灵）",
+   "url": "https://jjyglxy.bjut.edu.cn/info/1223/4847.htm",
+   "date": "2026-09-07",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:16:18.503Z",
+   "unit": "经济与管理学院"
+  },
+  {
+   "id": "400483daa25898d0",
+   "sourceId": "jjyglxy-tzgg",
+   "sourceName": "经济与管理学院·通知公告",
+   "school": "bjut",
+   "title": "【报奖公示】-合作申报2026年大禹水利科学技术奖科技进步奖项目公示（嵇灵）",
+   "url": "https://jjyglxy.bjut.edu.cn/info/1223/4846.htm",
+   "date": "2026-09-07",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:16:18.503Z",
+   "unit": "经济与管理学院"
+  },
+  {
+   "id": "fc77d00fc887cffe",
+   "sourceId": "cie-tzgg",
+   "sourceName": "创新创业学院·通知公告",
+   "school": "bjut",
+   "title": "【本科生/研究生科技竞赛】北京工业大学第九届“工大杯”创新创业大赛暨中国国际大...",
+   "url": "https://cie.bjut.edu.cn/info/1019/1922.htm",
+   "date": "2026-06-02",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "attachments": [
+    {
+     "name": "附件1.中国国际大学生创新大赛（2026）学院项目初评结果汇总-XX学院.xls",
+     "url": "https://cie.bjut.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1827002015&wbfileid=1F940E9BBA72649A640F100DEDCB3B0F"
+    },
+    {
+     "name": "附件2.《北京工业大学学生高水平创新创业竞赛激励办法》工大发〔2026〕11号.pdf",
+     "url": "https://cie.bjut.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1827002015&wbfileid=F8630ED3FCB06750804271E1F7AA120B"
+    },
+    {
+     "name": "附件3.中国国际大学生创新大赛（2026）参赛项目计划书（word版）参考模板.docx",
+     "url": "https://cie.bjut.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1827002015&wbfileid=47F2100BC67EDFC0418FB67BBFA3386B"
+    }
+   ],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:16:18.503Z",
+   "unit": "创新创业学院"
+  },
+  {
+   "id": "53c84c1d33829e52",
+   "sourceId": "cie-tzgg",
+   "sourceName": "创新创业学院·通知公告",
+   "school": "bjut",
+   "title": "“创新创业实践与实战”微专业第五期招生报名开始啦！",
+   "url": "https://cie.bjut.edu.cn/info/1019/1917.htm",
+   "date": "2026-05-08",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:16:18.503Z",
+   "unit": "创新创业学院"
+  },
+  {
+   "id": "f8c0b064e5530551",
+   "sourceId": "cie-tzgg",
+   "sourceName": "创新创业学院·通知公告",
+   "school": "bjut",
+   "title": "关于报名参加北京工业大学“精益创业训练营（第七期）”的通知",
+   "url": "https://cie.bjut.edu.cn/info/1019/1916.htm",
+   "date": "2026-05-06",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:16:18.503Z",
+   "unit": "创新创业学院"
+  },
+  {
+   "id": "11efe44f1ce0deb8",
+   "sourceId": "fhss-tzgg",
+   "sourceName": "社会学院·通知公告",
+   "school": "bjut",
+   "title": "【本科生科技竞赛】2026年第十八届中国社会工作大学生论坛校内选拔报名通知",
+   "url": "https://fhss.bjut.edu.cn/info/1014/3772.htm",
+   "date": "2026-04-23",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2026-06-09",
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:16:18.503Z",
+   "unit": "社会学院"
+  },
+  {
+   "id": "cc7d79f764652cd8",
+   "sourceId": "fhss-tzgg",
+   "sourceName": "社会学院·通知公告",
+   "school": "bjut",
+   "title": "北京工业大学社会学院2026年博士研究生招生考试申请考核制科研基础审核、外语水平考核公示",
+   "url": "https://fhss.bjut.edu.cn/info/1014/3761.htm",
+   "date": "2026-04-20",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "actionUrl": "https://fhss.bjut.edu.cn/info/1014/3772.htm",
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T17:16:18.503Z",
+   "unit": "社会学院"
+  },
+  {
+   "id": "23d64d87a2e4c54b",
+   "sourceId": "fhss-tzgg",
+   "sourceName": "社会学院·通知公告",
+   "school": "bjut",
+   "title": "【本科生科技竞赛】2026北京市大学生人文知识竞赛校内选拔赛（C4012059）报名通知",
+   "url": "https://fhss.bjut.edu.cn/info/1014/3756.htm",
+   "date": "2026-04-14",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2026-05-10",
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:16:18.503Z",
+   "unit": "社会学院"
+  },
+  {
+   "id": "8e1cddb9d5717329",
+   "sourceId": "fhss-tzgg",
+   "sourceName": "社会学院·通知公告",
+   "school": "bjut",
+   "title": "社会学院2026年硕士研究生招生复试结果公示（二）",
+   "url": "https://fhss.bjut.edu.cn/info/1014/3743.htm",
+   "date": "2026-04-03",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:16:18.503Z",
+   "unit": "社会学院"
+  },
   {
    "id": "77fea9b9d04b54fc",
    "sourceId": "jwc-jxtz",

@@ -3,13 +3,23 @@
  "name": "华东理工大学",
  "province": "上海市",
  "city": "",
- "generatedAt": "2026-12-30T09:25:14.031Z",
- "total": 11,
+ "generatedAt": "2026-12-30T17:27:28.644Z",
+ "total": 28,
  "bySource": [
+  {
+   "sourceId": "chemeng-tzgg",
+   "sourceName": "华东化工学院·通知公告",
+   "count": 3
+  },
   {
    "sourceId": "jwc-tzgg",
    "sourceName": "教务处·通知公告",
-   "count": 11
+   "count": 15
+  },
+  {
+   "sourceId": "clxy-tzgg",
+   "sourceName": "材料学院·通知公告",
+   "count": 10
   }
  ],
  "units": [
@@ -19,19 +29,23 @@
    "sources": [
     "教务处·通知公告"
    ],
-   "count": 11
+   "count": 15
   },
   {
    "id": "材料学院",
    "name": "材料学院",
-   "sources": [],
-   "count": 0
+   "sources": [
+    "材料学院·通知公告"
+   ],
+   "count": 10
   },
   {
    "id": "华东化工学院",
    "name": "华东化工学院",
-   "sources": [],
-   "count": 0
+   "sources": [
+    "华东化工学院·通知公告"
+   ],
+   "count": 3
   },
   {
    "id": "化学与分子工程学院",
@@ -81,14 +95,137 @@
  "sourceChecks": {
   "jwc-tzgg": {
    "name": "教务处·通知公告",
-   "checkedAt": "2026-12-14T04:14:48.611Z",
-   "lastSuccessAt": "2026-12-13T23:32:46.556Z",
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-30T17:19:26.838Z",
+   "lastSuccessAt": "2026-12-30T17:19:26.838Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 14
+  },
+  "chemeng-tzgg": {
+   "name": "华东化工学院·通知公告",
+   "checkedAt": "2026-12-30T17:19:24.279Z",
+   "lastSuccessAt": "2026-12-30T17:19:24.279Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 48
+  },
+  "clxy-tzgg": {
+   "name": "材料学院·通知公告",
+   "checkedAt": "2026-12-30T17:19:24.279Z",
+   "lastSuccessAt": "2026-12-30T17:19:24.279Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 20
+  },
+  "art-tzgg": {
+   "name": "艺术设计与传媒学院·通知公告",
+   "checkedAt": "2026-12-30T17:19:24.279Z",
+   "lastSuccessAt": "2026-12-30T17:19:24.279Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 6
+  },
+  "chem-tzgg": {
+   "name": "化学与分子工程学院·通知公告",
+   "checkedAt": "2026-12-30T17:19:24.279Z",
+   "lastSuccessAt": "2026-12-30T17:19:24.279Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 16
   }
  },
  "items": [
+  {
+   "id": "8a80a1ad611b3a81",
+   "sourceId": "chemeng-tzgg",
+   "sourceName": "华东化工学院·通知公告",
+   "school": "ecust",
+   "title": "物理学院召开2027届本科毕业生就业动员会",
+   "url": "http://news.ecust.edu.cn/2026/1229/c18a206255/page.htm",
+   "date": "2026-12-29",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:19:24.324Z",
+   "unit": "华东化工学院"
+  },
+  {
+   "id": "5438bd673c62fed7",
+   "sourceId": "chemeng-tzgg",
+   "sourceName": "华东化工学院·通知公告",
+   "school": "ecust",
+   "title": "华东理工大学关于组织参加第二十届“挑战杯”全国大学生课外学术科技作品竞赛暨校内选拔赛的通知",
+   "url": "http://news.ecust.edu.cn/_s4/2026/1229/c16a206275/page.psp",
+   "date": "2026-12-29",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:19:24.324Z",
+   "unit": "华东化工学院"
+  },
+  {
+   "id": "8a56394df115a6a2",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务处·通知公告",
+   "school": "ecust",
+   "title": "2027年本科生双向选择转专业工作预告",
+   "url": "https://jwc.ecust.edu.cn/2026/1223/c3938a197362/page.htm",
+   "date": "2026-12-23",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:19:26.878Z",
+   "unit": "教务处"
+  },
+  {
+   "id": "1dbed7a64eb33148",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务处·通知公告",
+   "school": "ecust",
+   "title": "2026年秋季学期校外平台通识选修课成绩认定通知",
+   "url": "https://jwc.ecust.edu.cn/2026/1215/c3938a197055/page.htm",
+   "date": "2026-12-15",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:19:26.878Z",
+   "unit": "教务处"
+  },
+  {
+   "id": "50187c4f43d92f19",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务处·通知公告",
+   "school": "ecust",
+   "title": "关于2026年秋季学期期末考试的通知",
+   "url": "https://jwc.ecust.edu.cn/2026/1213/c3938a196976/page.htm",
+   "date": "2026-12-14",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T17:19:26.878Z",
+   "unit": "教务处"
+  },
+  {
+   "id": "d2987bd6d3645a46",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务处·通知公告",
+   "school": "ecust",
+   "title": "关于组织各年级学生开展2027年春季学期课程选课的通知",
+   "url": "https://jwc.ecust.edu.cn/2026/1214/c3938a196983/page.htm",
+   "date": "2026-12-14",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "actionUrl": "https://inquiry.ecust.edu.cn/jsxsd/",
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T17:19:26.878Z",
+   "unit": "教务处"
+  },
   {
    "id": "d2819f80bb0839fb",
    "sourceId": "jwc-tzgg",
@@ -254,6 +391,189 @@
    "tier": "urgent",
    "firstSeenAt": "2026-12-13T23:32:46.564Z",
    "unit": "教务处"
+  },
+  {
+   "id": "52e46a7b2962acfe",
+   "sourceId": "clxy-tzgg",
+   "sourceName": "材料学院·通知公告",
+   "school": "ecust",
+   "title": "材料科学与工程学院2027届推荐优秀本科毕业生免试攻读研究生工作实施方案",
+   "url": "https://clxy.ecust.edu.cn/2026/0825/c13600a192833/page.htm",
+   "date": "2026-08-25",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "actionUrl": "https://clxy.ecust.edu.cn/4679/list.htm",
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:19:24.324Z",
+   "unit": "材料学院"
+  },
+  {
+   "id": "1e543b2a1d831205",
+   "sourceId": "clxy-tzgg",
+   "sourceName": "材料学院·通知公告",
+   "school": "ecust",
+   "title": "关于组织各年级学生开展2026年秋季学期课程选课的通知",
+   "url": "https://clxy.ecust.edu.cn/2026/0605/c13600a190991/page.htm",
+   "date": "2026-06-05",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "actionUrl": "https://clxy.ecust.edu.cn/4679/list.htm",
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T17:19:24.324Z",
+   "unit": "材料学院"
+  },
+  {
+   "id": "cb5bc5404e72ea55",
+   "sourceId": "clxy-tzgg",
+   "sourceName": "材料学院·通知公告",
+   "school": "ecust",
+   "title": "华东理工大学关于印发《推荐优秀本科毕业生免试攻读研究生工作实施方案》的通知",
+   "url": "https://clxy.ecust.edu.cn/2025/0905/c13600a181757/page.htm",
+   "date": "2025-09-05",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:19:24.324Z",
+   "unit": "材料学院"
+  },
+  {
+   "id": "e9c266dd0922b042",
+   "sourceId": "clxy-tzgg",
+   "sourceName": "材料学院·通知公告",
+   "school": "ecust",
+   "title": "材料科学与工程学院推荐优秀本科毕业生免试攻读研究生工作实施方案",
+   "url": "https://clxy.ecust.edu.cn/2025/0903/c13600a181711/page.htm",
+   "date": "2025-09-03",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "actionUrl": "https://clxy.ecust.edu.cn/4679/list.htm",
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:19:24.324Z",
+   "unit": "材料学院"
+  },
+  {
+   "id": "1fc3f8f5ed182e25",
+   "sourceId": "clxy-tzgg",
+   "sourceName": "材料学院·通知公告",
+   "school": "ecust",
+   "title": "2025年春季学期本科生放假、补考和新学期开学通知",
+   "url": "https://clxy.ecust.edu.cn/2025/0703/c13600a180500/page.htm",
+   "date": "2025-07-03",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T17:19:24.324Z",
+   "unit": "材料学院"
+  },
+  {
+   "id": "6319206418cf05f1",
+   "sourceId": "clxy-tzgg",
+   "sourceName": "材料学院·通知公告",
+   "school": "ecust",
+   "title": "关于组织各年级学生开展2025年秋季学期课程选课的通知",
+   "url": "https://clxy.ecust.edu.cn/2025/0603/c13600a179452/page.htm",
+   "date": "2025-06-03",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "attachments": [
+    {
+     "name": "关于组织各年级学生开展2025年秋季学期课程选课的通知.pdf",
+     "url": "https://clxy.ecust.edu.cn/_upload/article/files/08/00/e7c93eff4737bd9b9540e1f061ba/f2283386-298e-49ca-98b5-aec8f18f2537.pdf"
+    }
+   ],
+   "actionUrl": "https://clxy.ecust.edu.cn/4679/list.htm",
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T17:19:24.324Z",
+   "unit": "材料学院"
+  },
+  {
+   "id": "35f4d76d4726ed21",
+   "sourceId": "clxy-tzgg",
+   "sourceName": "材料学院·通知公告",
+   "school": "ecust",
+   "title": "2024年秋季学期本科生放假、补考（缓考）和新学期开学通知",
+   "url": "https://clxy.ecust.edu.cn/2025/0108/c13600a174964/page.htm",
+   "date": "2025-01-08",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T17:19:24.324Z",
+   "unit": "材料学院"
+  },
+  {
+   "id": "25eed48dbb9ca5e0",
+   "sourceId": "clxy-tzgg",
+   "sourceName": "材料学院·通知公告",
+   "school": "ecust",
+   "title": "关于组织各年级学生开展2025年春季学期课程选课的通知",
+   "url": "https://clxy.ecust.edu.cn/2024/1210/c13600a174189/page.htm",
+   "date": "2024-12-10",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "attachments": [
+    {
+     "name": "关于组织各年级学生开展2025年春季学期课程选课的通知.pdf",
+     "url": "https://clxy.ecust.edu.cn/_upload/article/files/32/c1/df2788ca47f58cfc991d6d53e2b4/f76b78a2-7915-47d3-bac5-9726fd8b6000.pdf"
+    }
+   ],
+   "actionUrl": "https://clxy.ecust.edu.cn/4679/list.htm",
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T17:19:24.324Z",
+   "unit": "材料学院"
+  },
+  {
+   "id": "732ad7eced9fe4d1",
+   "sourceId": "clxy-tzgg",
+   "sourceName": "材料学院·通知公告",
+   "school": "ecust",
+   "title": "材料科学与工程学院推荐优秀本科毕业生免试攻读研究生工作实施方案",
+   "url": "https://clxy.ecust.edu.cn/2024/0902/c13600a170340/page.htm",
+   "date": "2024-09-02",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "actionUrl": "https://clxy.ecust.edu.cn/4679/list.htm",
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:19:24.324Z",
+   "unit": "材料学院"
+  },
+  {
+   "id": "0e3c13d507d62048",
+   "sourceId": "clxy-tzgg",
+   "sourceName": "材料学院·通知公告",
+   "school": "ecust",
+   "title": "关于组织各年级学生开展2024年秋季学期课程选课的通知",
+   "url": "https://clxy.ecust.edu.cn/2024/0617/c13600a168622/page.htm",
+   "date": "2024-06-17",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T17:19:24.324Z",
+   "unit": "材料学院"
+  },
+  {
+   "id": "ebd28f26fed1a8b9",
+   "sourceId": "chemeng-tzgg",
+   "sourceName": "华东化工学院·通知公告",
+   "school": "ecust",
+   "title": "选课系统",
+   "url": "http://inquiry.ecust.edu.cn/jsxsd/",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T17:19:24.324Z",
+   "unit": "华东化工学院"
   }
  ]
 }

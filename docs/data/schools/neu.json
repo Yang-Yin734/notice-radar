@@ -3,16 +3,52 @@
  "name": "东北大学",
  "province": "辽宁省",
  "city": "沈阳市",
- "generatedAt": "2026-12-30T09:25:14.031Z",
- "total": 11,
+ "generatedAt": "2026-12-30T17:27:28.644Z",
+ "total": 49,
  "bySource": [
   {
    "sourceId": "aao-tzgg",
    "sourceName": "教务处·通知公告",
    "count": 11
+  },
+  {
+   "sourceId": "fsc-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "count": 7
+  },
+  {
+   "sourceId": "jz-tzgg",
+   "sourceName": "江河建筑学院·通知公告",
+   "count": 11
+  },
+  {
+   "sourceId": "rse-tzgg",
+   "sourceName": "机器人科学与工程学院·通知公告",
+   "count": 12
+  },
+  {
+   "sourceId": "marx-tzgg",
+   "sourceName": "马克思主义学院·通知公告",
+   "count": 8
   }
  ],
  "units": [
+  {
+   "id": "机器人科学与工程学院",
+   "name": "机器人科学与工程学院",
+   "sources": [
+    "机器人科学与工程学院·通知公告"
+   ],
+   "count": 12
+  },
+  {
+   "id": "江河建筑学院",
+   "name": "江河建筑学院",
+   "sources": [
+    "江河建筑学院·通知公告"
+   ],
+   "count": 11
+  },
   {
    "id": "教务处",
    "name": "教务处",
@@ -22,28 +58,20 @@
    "count": 11
   },
   {
-   "id": "机器人科学与工程学院",
-   "name": "机器人科学与工程学院",
-   "sources": [],
-   "count": 0
-  },
-  {
-   "id": "江河建筑学院",
-   "name": "江河建筑学院",
-   "sources": [],
-   "count": 0
-  },
-  {
    "id": "马克思主义学院",
    "name": "马克思主义学院",
-   "sources": [],
-   "count": 0
+   "sources": [
+    "马克思主义学院·通知公告"
+   ],
+   "count": 8
   },
   {
    "id": "外国语学院",
    "name": "外国语学院",
-   "sources": [],
-   "count": 0
+   "sources": [
+    "外国语学院·通知公告"
+   ],
+   "count": 7
   }
  ],
  "sourceCatalog": [
@@ -81,43 +109,43 @@
  "sourceChecks": {
   "aao-tzgg": {
    "name": "教务处·通知公告",
-   "checkedAt": "2026-12-26T13:44:25.425Z",
-   "lastSuccessAt": "2026-12-13T23:34:45.376Z",
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-30T17:26:26.797Z",
+   "lastSuccessAt": "2026-12-30T17:26:26.797Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 10
   },
   "rse-tzgg": {
    "name": "机器人科学与工程学院·通知公告",
-   "checkedAt": "2026-12-26T13:44:24.452Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-30T17:26:25.323Z",
+   "lastSuccessAt": "2026-12-30T17:26:25.323Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 14
   },
   "fsc-tzgg": {
    "name": "外国语学院·通知公告",
-   "checkedAt": "2026-12-26T13:44:24.452Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-30T17:26:25.323Z",
+   "lastSuccessAt": "2026-12-30T17:26:25.323Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 9
   },
   "jz-tzgg": {
    "name": "江河建筑学院·通知公告",
-   "checkedAt": "2026-12-26T13:44:24.452Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-30T17:26:25.323Z",
+   "lastSuccessAt": "2026-12-30T17:26:25.323Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 14
   },
   "marx-tzgg": {
    "name": "马克思主义学院·通知公告",
-   "checkedAt": "2026-12-26T13:44:24.452Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-30T17:26:25.323Z",
+   "lastSuccessAt": "2026-12-30T17:26:25.323Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 14
   }
  },
  "items": [
@@ -227,6 +255,66 @@
    "unit": "教务处"
   },
   {
+   "id": "0c81c212c23ee501",
+   "sourceId": "fsc-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "school": "neu",
+   "title": "外国语学院2027年推荐免试攻读研究生名单公示",
+   "url": "http://www.fsc.neu.edu.cn/2026/0910/c10398a463590/page.htm",
+   "date": "2026-09-10",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:26:25.370Z",
+   "unit": "外国语学院"
+  },
+  {
+   "id": "e34ce927a3a03dfd",
+   "sourceId": "fsc-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "school": "neu",
+   "title": "外国语学院关于2027年推荐优秀应届本科毕业生免试攻读研究生名额增补的公示",
+   "url": "http://www.fsc.neu.edu.cn/2026/0910/c10398a463589/page.htm",
+   "date": "2026-09-10",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:26:25.370Z",
+   "unit": "外国语学院"
+  },
+  {
+   "id": "0beaa9914de39ad8",
+   "sourceId": "fsc-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "school": "neu",
+   "title": "外国语学院2027年推荐免试攻读研究生成绩公示",
+   "url": "http://www.fsc.neu.edu.cn/2026/0910/c10398a463588/page.htm",
+   "date": "2026-09-10",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:26:25.370Z",
+   "unit": "外国语学院"
+  },
+  {
+   "id": "8de027de9e164260",
+   "sourceId": "jz-tzgg",
+   "sourceName": "江河建筑学院·通知公告",
+   "school": "neu",
+   "title": "江河建筑学院2027年拟推荐优秀应届本科毕业生免试攻读研究生新增普通类名额公示",
+   "url": "http://www.jz.neu.edu.cn/2026/0910/c9164a463595/page.htm",
+   "date": "2026-09-10",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:26:25.370Z",
+   "unit": "江河建筑学院"
+  },
+  {
    "id": "9fda6b2925cc2d59",
    "sourceId": "aao-tzgg",
    "sourceName": "教务处·通知公告",
@@ -241,6 +329,21 @@
    "tier": "urgent",
    "firstSeenAt": "2026-11-30T13:28:20.930Z",
    "unit": "教务处"
+  },
+  {
+   "id": "ac78b2fc34010592",
+   "sourceId": "jz-tzgg",
+   "sourceName": "江河建筑学院·通知公告",
+   "school": "neu",
+   "title": "江河建筑学院2022级普通类推免生综合考核结果公示",
+   "url": "http://www.jz.neu.edu.cn/2026/0909/c9164a463483/page.htm",
+   "date": "2026-09-09",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T17:26:25.370Z",
+   "unit": "江河建筑学院"
   },
   {
    "id": "08561a55a08d5cc2",
@@ -258,6 +361,147 @@
    "unit": "教务处"
   },
   {
+   "id": "6e1003f81e1a4667",
+   "sourceId": "fsc-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "school": "neu",
+   "title": "外国语学院2027年推荐优秀应届本科毕业生免试攻读研究生工作实施细则",
+   "url": "http://www.fsc.neu.edu.cn/2026/0905/c10398a463283/page.htm",
+   "date": "2026-09-05",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:26:25.370Z",
+   "unit": "外国语学院"
+  },
+  {
+   "id": "5714ad13c80f91ad",
+   "sourceId": "jz-tzgg",
+   "sourceName": "江河建筑学院·通知公告",
+   "school": "neu",
+   "title": "江河建筑学院2027年推荐优秀应届本科毕业生免试攻读研究生工作细则",
+   "url": "http://www.jz.neu.edu.cn/2026/0905/c9164a463291/page.htm",
+   "date": "2026-09-05",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:26:25.370Z",
+   "unit": "江河建筑学院"
+  },
+  {
+   "id": "d31d078d4519e835",
+   "sourceId": "jz-tzgg",
+   "sourceName": "江河建筑学院·通知公告",
+   "school": "neu",
+   "title": "江河建筑学院2022级本科生绩点成绩公示",
+   "url": "http://www.jz.neu.edu.cn/2026/0901/c9164a461785/page.htm",
+   "date": "2026-09-01",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:26:25.370Z",
+   "unit": "江河建筑学院"
+  },
+  {
+   "id": "299f91d090ce5016",
+   "sourceId": "fsc-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "school": "neu",
+   "title": "外国语学院2026年大类招生专业分流结果公示",
+   "url": "http://www.fsc.neu.edu.cn/2026/0828/c10398a460335/page.htm",
+   "date": "2026-08-28",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:26:25.370Z",
+   "unit": "外国语学院"
+  },
+  {
+   "id": "8fcd06fcc4746c2e",
+   "sourceId": "fsc-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "school": "neu",
+   "title": "“计算语言学”专业预申报材料公示",
+   "url": "http://www.fsc.neu.edu.cn/2026/0825/c10398a460267/page.htm",
+   "date": "2026-08-25",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:26:25.370Z",
+   "unit": "外国语学院"
+  },
+  {
+   "id": "3dbc69336624b369",
+   "sourceId": "rse-tzgg",
+   "sourceName": "机器人科学与工程学院·通知公告",
+   "school": "neu",
+   "title": "【公示】机器人科学与工程学院2025级普通类转专业本科生拟录取结果公示",
+   "url": "http://www.rse.neu.edu.cn/2026/0805/c2110a458692/page.htm",
+   "date": "2026-08-05",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "attachments": [
+    {
+     "name": "机器人科学与工程学院2025级普通类转专业本科生拟录取结果公示.pdf",
+     "url": "http://www.rse.neu.edu.cn/_upload/article/files/e0/57/e929f5e24dfbb56fb437fc6d8731/12a614a7-31ed-4ad2-a811-338aca00c981.pdf"
+    }
+   ],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:26:25.370Z",
+   "unit": "机器人科学与工程学院"
+  },
+  {
+   "id": "372e1eb64fb3ea5a",
+   "sourceId": "fsc-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "school": "neu",
+   "title": "公示",
+   "url": "http://www.fsc.neu.edu.cn/2026/0805/c10398a458663/page.htm",
+   "date": "2026-08-05",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:26:25.370Z",
+   "unit": "外国语学院"
+  },
+  {
+   "id": "89ec51f12fc19232",
+   "sourceId": "jz-tzgg",
+   "sourceName": "江河建筑学院·通知公告",
+   "school": "neu",
+   "title": "江河建筑学院2025级普通类转专业本科生拟录取结果公示",
+   "url": "http://www.jz.neu.edu.cn/2026/0805/c9164a458687/page.htm",
+   "date": "2026-08-05",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:26:25.370Z",
+   "unit": "江河建筑学院"
+  },
+  {
+   "id": "1d7f7f8696111d4c",
+   "sourceId": "jz-tzgg",
+   "sourceName": "江河建筑学院·通知公告",
+   "school": "neu",
+   "title": "江河建筑学院2024级学科专长类转专业申请转出结果公示",
+   "url": "http://www.jz.neu.edu.cn/2026/0802/c9164a458502/page.htm",
+   "date": "2026-08-02",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:26:25.370Z",
+   "unit": "江河建筑学院"
+  },
+  {
    "id": "c005f5edc87d6f4d",
    "sourceId": "aao-tzgg",
    "sourceName": "教务处·通知公告",
@@ -273,6 +517,102 @@
    "unit": "教务处"
   },
   {
+   "id": "b174839b2c4c66fe",
+   "sourceId": "rse-tzgg",
+   "sourceName": "机器人科学与工程学院·通知公告",
+   "school": "neu",
+   "title": "【公示】机器人工程专业2025级本科生成绩绩点排名公示",
+   "url": "http://www.rse.neu.edu.cn/2026/0730/c2110a458414/page.htm",
+   "date": "2026-07-30",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:26:25.370Z",
+   "unit": "机器人科学与工程学院"
+  },
+  {
+   "id": "85285dcb6e4ad97e",
+   "sourceId": "jz-tzgg",
+   "sourceName": "江河建筑学院·通知公告",
+   "school": "neu",
+   "title": "江河建筑学院2024级本科生绩点成绩公示",
+   "url": "http://www.jz.neu.edu.cn/2026/0730/c9164a458447/page.htm",
+   "date": "2026-07-30",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:26:25.370Z",
+   "unit": "江河建筑学院"
+  },
+  {
+   "id": "c775851390edc606",
+   "sourceId": "jz-tzgg",
+   "sourceName": "江河建筑学院·通知公告",
+   "school": "neu",
+   "title": "江河建筑学院2025级本科生绩点成绩公示",
+   "url": "http://www.jz.neu.edu.cn/2026/0730/c9164a458422/page.htm",
+   "date": "2026-07-30",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:26:25.370Z",
+   "unit": "江河建筑学院"
+  },
+  {
+   "id": "e01b7280ac24b0f3",
+   "sourceId": "rse-tzgg",
+   "sourceName": "机器人科学与工程学院·通知公告",
+   "school": "neu",
+   "title": "机器人科学与工程学院2025级转专业接收方案",
+   "url": "http://www.rse.neu.edu.cn/2026/0726/c2110a458328/page.htm",
+   "date": "2026-07-26",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "attachments": [
+    {
+     "name": "2025机器人工程 .docx",
+     "url": "http://www.rse.neu.edu.cn/_upload/article/files/cc/05/cf42714f42daaf24546d8ce2f6ac/7f291d5e-5542-40dd-a41f-cc1bd0b9e566.docx"
+    }
+   ],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:26:25.370Z",
+   "unit": "机器人科学与工程学院"
+  },
+  {
+   "id": "686ce2dcc8500284",
+   "sourceId": "jz-tzgg",
+   "sourceName": "江河建筑学院·通知公告",
+   "school": "neu",
+   "title": "江河建筑学院2025级本科专业培养方案",
+   "url": "http://www.jz.neu.edu.cn/2026/0726/c9164a458310/page.htm",
+   "date": "2026-07-26",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:26:25.370Z",
+   "unit": "江河建筑学院"
+  },
+  {
+   "id": "88e465954866f56e",
+   "sourceId": "jz-tzgg",
+   "sourceName": "江河建筑学院·通知公告",
+   "school": "neu",
+   "title": "江河建筑学院2025级转专业接收方案",
+   "url": "http://www.jz.neu.edu.cn/2026/0726/c9164a458308/page.htm",
+   "date": "2026-07-26",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:26:25.370Z",
+   "unit": "江河建筑学院"
+  },
+  {
    "id": "15683b6a1d257779",
    "sourceId": "aao-tzgg",
    "sourceName": "教务处·通知公告",
@@ -286,6 +626,276 @@
    "tier": "digest",
    "firstSeenAt": "2026-11-30T13:28:20.930Z",
    "unit": "教务处"
+  },
+  {
+   "id": "95abdc4f0b6a2e1d",
+   "sourceId": "marx-tzgg",
+   "sourceName": "马克思主义学院·通知公告",
+   "school": "neu",
+   "title": "马克思主义学院2025级大类招生本科生专业分流结果公示",
+   "url": "http://www.marx.neu.edu.cn/2026/0420/c1868a452727/page.htm",
+   "date": "2026-04-20",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:26:25.370Z",
+   "unit": "马克思主义学院"
+  },
+  {
+   "id": "7f7b1565a08626c1",
+   "sourceId": "jz-tzgg",
+   "sourceName": "江河建筑学院·通知公告",
+   "school": "neu",
+   "title": "东北大学江河建筑学院2026年硕士研究生招生考试拟录取名单",
+   "url": "http://www.jz.neu.edu.cn/2026/0402/c9164a451880/page.htm",
+   "date": "2026-04-02",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T17:26:25.370Z",
+   "unit": "江河建筑学院"
+  },
+  {
+   "id": "afef2c18d5f8fb68",
+   "sourceId": "marx-tzgg",
+   "sourceName": "马克思主义学院·通知公告",
+   "school": "neu",
+   "title": "马克思主义学院2026年推荐优秀应届本科毕业生免试攻读研究生名单公示",
+   "url": "http://www.marx.neu.edu.cn/2025/1103/c1868a294721/page.htm",
+   "date": "2025-11-03",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:26:25.370Z",
+   "unit": "马克思主义学院"
+  },
+  {
+   "id": "4e4a263e1d13e398",
+   "sourceId": "marx-tzgg",
+   "sourceName": "马克思主义学院·通知公告",
+   "school": "neu",
+   "title": "马克思主义学院2026年推荐优秀应届本科毕业生免试攻读研究生专业综合排名成绩公示",
+   "url": "http://www.marx.neu.edu.cn/2025/1103/c1868a294720/page.htm",
+   "date": "2025-11-03",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:26:25.370Z",
+   "unit": "马克思主义学院"
+  },
+  {
+   "id": "a45cdaa4a331e632",
+   "sourceId": "marx-tzgg",
+   "sourceName": "马克思主义学院·通知公告",
+   "school": "neu",
+   "title": "马克思主义学院2026年推荐优秀应届本科毕业生免试攻读研究生综合考核人员名单公布",
+   "url": "http://www.marx.neu.edu.cn/2025/1103/c1868a294718/page.htm",
+   "date": "2025-11-03",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:26:25.370Z",
+   "unit": "马克思主义学院"
+  },
+  {
+   "id": "771fb3d8f4f83871",
+   "sourceId": "marx-tzgg",
+   "sourceName": "马克思主义学院·通知公告",
+   "school": "neu",
+   "title": "马克思主义学院2026年推荐优秀应届本科毕业生免试攻读研究生工作实施细则",
+   "url": "http://www.marx.neu.edu.cn/2025/1103/c1868a294717/page.htm",
+   "date": "2025-11-03",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:26:25.370Z",
+   "unit": "马克思主义学院"
+  },
+  {
+   "id": "a3b7b0312083c310",
+   "sourceId": "marx-tzgg",
+   "sourceName": "马克思主义学院·通知公告",
+   "school": "neu",
+   "title": "克思主义学院2024级大类招生本科生专业分流结果公示",
+   "url": "http://www.marx.neu.edu.cn/2025/1103/c1868a294715/page.htm",
+   "date": "2025-11-03",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:26:25.370Z",
+   "unit": "马克思主义学院"
+  },
+  {
+   "id": "748c735376e666ad",
+   "sourceId": "marx-tzgg",
+   "sourceName": "马克思主义学院·通知公告",
+   "school": "neu",
+   "title": "马克思主义学院2024级本科生转专业名单公示",
+   "url": "http://www.marx.neu.edu.cn/2025/1103/c1868a294714/page.htm",
+   "date": "2025-11-03",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:26:25.370Z",
+   "unit": "马克思主义学院"
+  },
+  {
+   "id": "d37a9043464b8076",
+   "sourceId": "marx-tzgg",
+   "sourceName": "马克思主义学院·通知公告",
+   "school": "neu",
+   "title": "马克思主义学院2024级本科生转专业工作实施方案",
+   "url": "http://www.marx.neu.edu.cn/2025/1103/c1868a294694/page.htm",
+   "date": "2025-11-03",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:26:25.370Z",
+   "unit": "马克思主义学院"
+  },
+  {
+   "id": "ca0bb292a4bfa1be",
+   "sourceId": "rse-tzgg",
+   "sourceName": "机器人科学与工程学院·通知公告",
+   "school": "neu",
+   "title": "【通知】机器人学院2023级本科生转专业工作实施方案",
+   "url": "http://www.rse.neu.edu.cn/2024/0723/c2110a266767/page.htm",
+   "date": "2024-07-23",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:26:25.370Z",
+   "unit": "机器人科学与工程学院"
+  },
+  {
+   "id": "20830faebd44ceda",
+   "sourceId": "rse-tzgg",
+   "sourceName": "机器人科学与工程学院·通知公告",
+   "school": "neu",
+   "title": "【通知】机器人学院2022级学生转专业工作实施方案",
+   "url": "http://www.rse.neu.edu.cn/2023/0704/c2110a233000/page.htm",
+   "date": "2023-07-04",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:26:25.370Z",
+   "unit": "机器人科学与工程学院"
+  },
+  {
+   "id": "a3cdd2d6ed50f4a8",
+   "sourceId": "rse-tzgg",
+   "sourceName": "机器人科学与工程学院·通知公告",
+   "school": "neu",
+   "title": "【通知】机器人学院2021级学生转专业工作实施方案",
+   "url": "http://www.rse.neu.edu.cn/2022/0718/c2110a216818/page.htm",
+   "date": "2022-07-18",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:26:25.370Z",
+   "unit": "机器人科学与工程学院"
+  },
+  {
+   "id": "225a0d6cefba8634",
+   "sourceId": "rse-tzgg",
+   "sourceName": "机器人科学与工程学院·通知公告",
+   "school": "neu",
+   "title": "【通知】机器人学院2020级学生转专业工作实施方案",
+   "url": "http://www.rse.neu.edu.cn/2021/0705/c2110a199939/page.htm",
+   "date": "2021-07-05",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:26:25.370Z",
+   "unit": "机器人科学与工程学院"
+  },
+  {
+   "id": "0329bf4387955f8d",
+   "sourceId": "rse-tzgg",
+   "sourceName": "机器人科学与工程学院·通知公告",
+   "school": "neu",
+   "title": "【通知】机器人学院2019级学生转专业工作实施方案",
+   "url": "http://www.rse.neu.edu.cn/2020/0703/c2110a175199/page.htm",
+   "date": "2020-07-03",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:26:25.370Z",
+   "unit": "机器人科学与工程学院"
+  },
+  {
+   "id": "7dc3027165f962ad",
+   "sourceId": "rse-tzgg",
+   "sourceName": "机器人科学与工程学院·通知公告",
+   "school": "neu",
+   "title": "机器人学院2018级学生转专业工作实施方案",
+   "url": "http://www.rse.neu.edu.cn/2019/0708/c2110a137201/page.htm",
+   "date": "2019-07-08",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:26:25.370Z",
+   "unit": "机器人科学与工程学院"
+  },
+  {
+   "id": "f04aeb93f27ee8eb",
+   "sourceId": "rse-tzgg",
+   "sourceName": "机器人科学与工程学院·通知公告",
+   "school": "neu",
+   "title": "机器人学院本科生2018-2019春季学期转专业工作实施方案",
+   "url": "http://www.rse.neu.edu.cn/2019/0322/c2110a85203/page.htm",
+   "date": "2019-03-21",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:26:25.370Z",
+   "unit": "机器人科学与工程学院"
+  },
+  {
+   "id": "725ffcb135db8495",
+   "sourceId": "rse-tzgg",
+   "sourceName": "机器人科学与工程学院·通知公告",
+   "school": "neu",
+   "title": "【本科转专业】机器人学院2017级学生转专业工作实施方案",
+   "url": "http://www.rse.neu.edu.cn/2018/0620/c2110a31751/page.htm",
+   "date": "2018-06-20",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:26:25.370Z",
+   "unit": "机器人科学与工程学院"
+  },
+  {
+   "id": "8ea544a2d5aa141f",
+   "sourceId": "rse-tzgg",
+   "sourceName": "机器人科学与工程学院·通知公告",
+   "school": "neu",
+   "title": "【重要会议通知】“机器人——让科技梦想照进现实”专题报告会暨机器人学院转专业说明会",
+   "url": "http://www.rse.neu.edu.cn/2017/0626/c2110a31750/page.htm",
+   "date": "2017-06-26",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:26:25.370Z",
+   "unit": "机器人科学与工程学院"
   }
  ]
 }

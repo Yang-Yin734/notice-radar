@@ -1,0 +1,35 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//notice-radar//Campus DDL Calendar//ZH
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:大连民族大学 · DDL 日历
+X-WR-CALDESC:大连民族大学公开通知截止日期订阅日历（RFC 5545）
+X-WR-TIMEZONE:Asia/Shanghai
+BEGIN:VEVENT
+UID:07ab51d896f8d283@notice-radar
+DTSTART;VALUE=DATE:20240630
+DTEND;VALUE=DATE:20240701
+SUMMARY:【截止】2024高教社杯全国大学生数学建模报名及校内选拔赛通知
+DESCRIPTION:来源：数学科学学院、预科教育学院·通知公告\n原文：https://math.dlnu.edu.cn/info/1034/2330.htm
+URL:https://math.dlnu.edu.cn/info/1034/2330.htm
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:明天截止：2024高教社杯全国大学生数学建模报名及校内选拔赛通知
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:10e9465706dff220@notice-radar
+DTSTART;VALUE=DATE:20270308
+DTEND;VALUE=DATE:20270309
+SUMMARY:【截止】关于做好2027年3月全国计算机等级考试（NCRE）报名工作的通知
+DESCRIPTION:来源：教务处·重要通知\n原文：https://jw.dlnu.edu.cn/info/1007/2223.htm
+URL:https://jw.dlnu.edu.cn/info/1007/2223.htm
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:明天截止：关于做好2027年3月全国计算机等级考试（NCRE）报名工作的通知
+END:VALARM
+END:VEVENT
+END:VCALENDAR

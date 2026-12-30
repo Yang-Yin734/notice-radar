@@ -3,16 +3,49 @@
  "name": "中国地质大学（武汉）",
  "province": "湖北省",
  "city": "武汉市",
- "generatedAt": "2026-12-30T09:25:14.031Z",
- "total": 10,
+ "generatedAt": "2026-12-30T17:27:28.644Z",
+ "total": 42,
  "bySource": [
+  {
+   "sourceId": "math-tzgg",
+   "sourceName": "数学与物理学院·通知公告",
+   "count": 5
+  },
+  {
+   "sourceId": "econ-tzgg",
+   "sourceName": "经济管理学院·通知公告",
+   "count": 7
+  },
+  {
+   "sourceId": "ee-tzgg",
+   "sourceName": "机械与电子信息学院·通知公告",
+   "count": 6
+  },
+  {
+   "sourceId": "cs-tzgg",
+   "sourceName": "计算机与智能学院·通知公告",
+   "count": 12
+  },
   {
    "sourceId": "jwc-tzgg",
    "sourceName": "教务处·通知公告",
    "count": 10
+  },
+  {
+   "sourceId": "chem-tzgg",
+   "sourceName": "材料与化学学院·通知公告",
+   "count": 2
   }
  ],
  "units": [
+  {
+   "id": "计算机与智能学院",
+   "name": "计算机与智能学院",
+   "sources": [
+    "计算机与智能学院·通知公告"
+   ],
+   "count": 12
+  },
   {
    "id": "教务处",
    "name": "教务处",
@@ -22,34 +55,36 @@
    "count": 10
   },
   {
-   "id": "材料与化学学院",
-   "name": "材料与化学学院",
-   "sources": [],
-   "count": 0
+   "id": "经济管理学院",
+   "name": "经济管理学院",
+   "sources": [
+    "经济管理学院·通知公告"
+   ],
+   "count": 7
   },
   {
    "id": "机械与电子信息学院",
    "name": "机械与电子信息学院",
-   "sources": [],
-   "count": 0
-  },
-  {
-   "id": "计算机与智能学院",
-   "name": "计算机与智能学院",
-   "sources": [],
-   "count": 0
-  },
-  {
-   "id": "经济管理学院",
-   "name": "经济管理学院",
-   "sources": [],
-   "count": 0
+   "sources": [
+    "机械与电子信息学院·通知公告"
+   ],
+   "count": 6
   },
   {
    "id": "数学与物理学院",
    "name": "数学与物理学院",
-   "sources": [],
-   "count": 0
+   "sources": [
+    "数学与物理学院·通知公告"
+   ],
+   "count": 5
+  },
+  {
+   "id": "材料与化学学院",
+   "name": "材料与化学学院",
+   "sources": [
+    "材料与化学学院·通知公告"
+   ],
+   "count": 2
   }
  ],
  "sourceCatalog": [
@@ -93,7 +128,7 @@
  "sourceChecks": {
   "jwc-tzgg": {
    "name": "教务处·通知公告",
-   "checkedAt": "2026-12-14T04:14:24.866Z",
+   "checkedAt": "2026-12-30T17:18:18.699Z",
    "lastSuccessAt": "2026-12-13T23:32:34.733Z",
    "outcome": "network",
    "status": null,
@@ -101,46 +136,112 @@
   },
   "cs-tzgg": {
    "name": "计算机与智能学院·通知公告",
-   "checkedAt": "2026-12-14T04:14:23.847Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-30T17:18:17.789Z",
+   "lastSuccessAt": "2026-12-30T17:18:17.789Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 15
   },
   "math-tzgg": {
    "name": "数学与物理学院·通知公告",
-   "checkedAt": "2026-12-14T04:14:23.847Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-30T17:18:17.789Z",
+   "lastSuccessAt": "2026-12-30T17:18:17.789Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 15
   },
   "chem-tzgg": {
    "name": "材料与化学学院·通知公告",
-   "checkedAt": "2026-12-14T04:14:23.847Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-30T17:18:17.789Z",
+   "lastSuccessAt": "2026-12-30T17:18:17.789Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 15
   },
   "econ-tzgg": {
    "name": "经济管理学院·通知公告",
-   "checkedAt": "2026-12-14T04:14:23.847Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-30T17:18:17.789Z",
+   "lastSuccessAt": "2026-12-30T17:18:17.789Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 15
   },
   "ee-tzgg": {
    "name": "机械与电子信息学院·通知公告",
-   "checkedAt": "2026-12-14T04:14:23.847Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-30T17:18:17.789Z",
+   "lastSuccessAt": "2026-12-30T17:18:17.789Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 15
   }
  },
  "items": [
+  {
+   "id": "d2f69272d0537c10",
+   "sourceId": "math-tzgg",
+   "sourceName": "数学与物理学院·通知公告",
+   "school": "cug",
+   "title": "数学与物理学院2027年博士研究生复试成绩和拟录取名单公示",
+   "url": "https://slxy.cug.edu.cn/info/1017/15559.htm",
+   "date": "2026-12-30",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:18:17.828Z",
+   "unit": "数学与物理学院"
+  },
+  {
+   "id": "3854fcee91cdba2d",
+   "sourceId": "econ-tzgg",
+   "sourceName": "经济管理学院·通知公告",
+   "school": "cug",
+   "title": "经济管理学院2027年博士研究生招生复试成绩及拟录取名单公示",
+   "url": "https://jgxy.cug.edu.cn/info/1133/21204.htm",
+   "date": "2026-12-30",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:18:17.828Z",
+   "unit": "经济管理学院"
+  },
+  {
+   "id": "1abbafc37e6bb6ce",
+   "sourceId": "ee-tzgg",
+   "sourceName": "机械与电子信息学院·通知公告",
+   "school": "cug",
+   "title": "机械与电子信息学院2027年博士研究生复试成绩及拟录取名单公示",
+   "url": "https://jidian.cug.edu.cn/info/1046/38791.htm",
+   "date": "2026-12-28",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:18:17.828Z",
+   "unit": "机械与电子信息学院"
+  },
+  {
+   "id": "77b17d5ba6085b56",
+   "sourceId": "cs-tzgg",
+   "sourceName": "计算机与智能学院·通知公告",
+   "school": "cug",
+   "title": "计算机与智能学院关于2025—2026学年本科生先进集体与优秀个人评选拟推荐名单的公示",
+   "url": "https://cs.cug.edu.cn/info/1073/13531.htm",
+   "date": "2026-12-14",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "attachments": [
+    {
+     "name": "计算机与智能学院关于2025—2026学年本科生先进集体与优秀个人评选拟推荐名单的公示.pdf",
+     "url": "https://cs.cug.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1366153777&wbfileid=EF26731EEA4D1F3467C29E30C4EDFEEF"
+    }
+   ],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:18:17.828Z",
+   "unit": "计算机与智能学院"
+  },
   {
    "id": "a9d7e2af71ac33e1",
    "sourceId": "jwc-tzgg",
@@ -173,6 +274,36 @@
    "unit": "教务处"
   },
   {
+   "id": "4217893e0e226fc1",
+   "sourceId": "math-tzgg",
+   "sourceName": "数学与物理学院·通知公告",
+   "school": "cug",
+   "title": "关于“QCD强子化性质与核结构研究”项目外协分析测试合同的公示",
+   "url": "https://slxy.cug.edu.cn/info/1017/14869.htm",
+   "date": "2026-12-01",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:18:17.828Z",
+   "unit": "数学与物理学院"
+  },
+  {
+   "id": "6d919af11db43ea7",
+   "sourceId": "econ-tzgg",
+   "sourceName": "经济管理学院·通知公告",
+   "school": "cug",
+   "title": "关于延长2027年博士研究生报名时间的通知",
+   "url": "https://jgxy.cug.edu.cn/info/1133/20884.htm",
+   "date": "2026-11-25",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T17:18:17.828Z",
+   "unit": "经济管理学院"
+  },
+  {
    "id": "98d830292b4fc2d3",
    "sourceId": "jwc-tzgg",
    "sourceName": "教务处·通知公告",
@@ -187,6 +318,156 @@
    "tier": "digest",
    "firstSeenAt": "2026-12-13T23:32:34.740Z",
    "unit": "教务处"
+  },
+  {
+   "id": "cc1457d0b528e06a",
+   "sourceId": "cs-tzgg",
+   "sourceName": "计算机与智能学院·通知公告",
+   "school": "cug",
+   "title": "计算机与智能学院2025—2026学年奖学金拟推荐人选补充公示",
+   "url": "https://cs.cug.edu.cn/info/1073/13111.htm",
+   "date": "2026-11-04",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T17:18:17.828Z",
+   "unit": "计算机与智能学院"
+  },
+  {
+   "id": "de2e9c04b2aec78c",
+   "sourceId": "cs-tzgg",
+   "sourceName": "计算机与智能学院·通知公告",
+   "school": "cug",
+   "title": "计算机与智能学院2025—2026学年校设奖学金拟推荐人选公示",
+   "url": "https://cs.cug.edu.cn/info/1073/13071.htm",
+   "date": "2026-11-03",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T17:18:17.828Z",
+   "unit": "计算机与智能学院"
+  },
+  {
+   "id": "546608dfb3e6bd45",
+   "sourceId": "cs-tzgg",
+   "sourceName": "计算机与智能学院·通知公告",
+   "school": "cug",
+   "title": "计算机与智能学院2025—2026学年社会类奖学金拟推荐人选公示",
+   "url": "https://cs.cug.edu.cn/info/1073/13061.htm",
+   "date": "2026-11-03",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T17:18:17.828Z",
+   "unit": "计算机与智能学院"
+  },
+  {
+   "id": "2f8ccb017ea9766e",
+   "sourceId": "math-tzgg",
+   "sourceName": "数学与物理学院·通知公告",
+   "school": "cug",
+   "title": "数学与物理学院2027年博士报名申请材料提交须知",
+   "url": "https://slxy.cug.edu.cn/info/1017/14069.htm",
+   "date": "2026-11-03",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:18:17.828Z",
+   "unit": "数学与物理学院"
+  },
+  {
+   "id": "9628e54cadbe1ea9",
+   "sourceId": "ee-tzgg",
+   "sourceName": "机械与电子信息学院·通知公告",
+   "school": "cug",
+   "title": "中国地质大学（武汉）2027年博士研究生招生网上报名公告",
+   "url": "https://yz.cug.edu.cn/page/detail/PVKZRL/665/66324",
+   "date": "2026-11-02",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:18:17.828Z",
+   "unit": "机械与电子信息学院"
+  },
+  {
+   "id": "71b0e7bb7c3b7cc7",
+   "sourceId": "cs-tzgg",
+   "sourceName": "计算机与智能学院·通知公告",
+   "school": "cug",
+   "title": "计算机与智能学院关于“百琦奖学金”拟推荐人选的公示",
+   "url": "https://cs.cug.edu.cn/info/1073/12991.htm",
+   "date": "2026-10-28",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T17:18:17.828Z",
+   "unit": "计算机与智能学院"
+  },
+  {
+   "id": "66b2caa7d6057d01",
+   "sourceId": "cs-tzgg",
+   "sourceName": "计算机与智能学院·通知公告",
+   "school": "cug",
+   "title": "计算机与智能学院关于2026年同心奖学金拟推荐人选的公示",
+   "url": "https://cs.cug.edu.cn/info/1073/12981.htm",
+   "date": "2026-10-27",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T17:18:17.828Z",
+   "unit": "计算机与智能学院"
+  },
+  {
+   "id": "cea2766e0bd8488c",
+   "sourceId": "cs-tzgg",
+   "sourceName": "计算机与智能学院·通知公告",
+   "school": "cug",
+   "title": "计算机与智能学院关于2026-2027学年中海油助学金拟推荐人选的公示",
+   "url": "https://cs.cug.edu.cn/info/1073/12901.htm",
+   "date": "2026-10-19",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T17:18:17.828Z",
+   "unit": "计算机与智能学院"
+  },
+  {
+   "id": "39272412ede6f6da",
+   "sourceId": "cs-tzgg",
+   "sourceName": "计算机与智能学院·通知公告",
+   "school": "cug",
+   "title": "计算机与智能学院关于第九届感恩中国近现代科学家奖助学金拟推荐人选的公示",
+   "url": "https://cs.cug.edu.cn/info/1073/12871.htm",
+   "date": "2026-10-13",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T17:18:17.828Z",
+   "unit": "计算机与智能学院"
+  },
+  {
+   "id": "cfbc462fcab8edbf",
+   "sourceId": "econ-tzgg",
+   "sourceName": "经济管理学院·通知公告",
+   "school": "cug",
+   "title": "2027年中外合作办学资源产业经济专业及外国硕士学位项目招生简章",
+   "url": "https://jgxy.cug.edu.cn/info/1133/20344.htm",
+   "date": "2026-10-10",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T17:18:17.828Z",
+   "unit": "经济管理学院"
   },
   {
    "id": "1f2b697938a4137e",
@@ -204,6 +485,66 @@
    "unit": "教务处"
   },
   {
+   "id": "a73ad6886ee1775a",
+   "sourceId": "cs-tzgg",
+   "sourceName": "计算机与智能学院·通知公告",
+   "school": "cug",
+   "title": "计算机学院关于2025-2026学年度国家奖学金、国家励志奖学金评审结果的公示",
+   "url": "https://cs.cug.edu.cn/info/1073/12801.htm",
+   "date": "2026-09-30",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T17:18:17.828Z",
+   "unit": "计算机与智能学院"
+  },
+  {
+   "id": "3ae99bb20188dcd5",
+   "sourceId": "ee-tzgg",
+   "sourceName": "机械与电子信息学院·通知公告",
+   "school": "cug",
+   "title": "中国地质大学（武汉）机械与电子信息学院2027年第二批接收推免生复试的公告",
+   "url": "https://jidian.cug.edu.cn/info/1046/37531.htm",
+   "date": "2026-09-24",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T17:18:17.828Z",
+   "unit": "机械与电子信息学院"
+  },
+  {
+   "id": "25fd18dcad1b4534",
+   "sourceId": "econ-tzgg",
+   "sourceName": "经济管理学院·通知公告",
+   "school": "cug",
+   "title": "【会计专硕】经济管理学院2027年会计专业硕士推免复试成绩公示",
+   "url": "https://jgxy.cug.edu.cn/info/1133/20014.htm",
+   "date": "2026-09-23",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T17:18:17.828Z",
+   "unit": "经济管理学院"
+  },
+  {
+   "id": "e70aca749e379567",
+   "sourceId": "econ-tzgg",
+   "sourceName": "经济管理学院·通知公告",
+   "school": "cug",
+   "title": "经济管理学院接收2027年推免生复试名单公示（第一批）",
+   "url": "https://jgxy.cug.edu.cn/info/1133/20024.htm",
+   "date": "2026-09-22",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T17:18:17.828Z",
+   "unit": "经济管理学院"
+  },
+  {
    "id": "460ff62a3e17a9bf",
    "sourceId": "jwc-tzgg",
    "sourceName": "教务处·通知公告",
@@ -219,6 +560,36 @@
    "unit": "教务处"
   },
   {
+   "id": "1c9f7afd03485d66",
+   "sourceId": "econ-tzgg",
+   "sourceName": "经济管理学院·通知公告",
+   "school": "cug",
+   "title": "关于开展经济管理学院2025-2026学年本科生国家奖学金答辩工作的通知",
+   "url": "https://jgxy.cug.edu.cn/info/1133/19914.htm",
+   "date": "2026-09-18",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T17:18:17.828Z",
+   "unit": "经济管理学院"
+  },
+  {
+   "id": "f10bb7cc2067154e",
+   "sourceId": "econ-tzgg",
+   "sourceName": "经济管理学院·通知公告",
+   "school": "cug",
+   "title": "经济管理学院关于组织开展第九届感恩中国近现代科学家奖助学金评选工作的通知",
+   "url": "https://jgxy.cug.edu.cn/info/1133/19894.htm",
+   "date": "2026-09-18",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T17:18:17.828Z",
+   "unit": "经济管理学院"
+  },
+  {
    "id": "35cce363554d2743",
    "sourceId": "jwc-tzgg",
    "sourceName": "教务处·通知公告",
@@ -232,6 +603,36 @@
    "tier": "urgent",
    "firstSeenAt": "2026-12-13T23:32:34.740Z",
    "unit": "教务处"
+  },
+  {
+   "id": "86e8c3182626ab65",
+   "sourceId": "ee-tzgg",
+   "sourceName": "机械与电子信息学院·通知公告",
+   "school": "cug",
+   "title": "机械与电子信息学院2027年接收推免生招生录取工作办法",
+   "url": "https://jidian.cug.edu.cn/info/1046/37411.htm",
+   "date": "2026-09-17",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T17:18:17.828Z",
+   "unit": "机械与电子信息学院"
+  },
+  {
+   "id": "876d1066c44a73a6",
+   "sourceId": "math-tzgg",
+   "sourceName": "数学与物理学院·通知公告",
+   "school": "cug",
+   "title": "数学与物理学院2027年接收推免生招生录取工作办法",
+   "url": "https://slxy.cug.edu.cn/info/1017/13519.htm",
+   "date": "2026-09-16",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T17:18:17.828Z",
+   "unit": "数学与物理学院"
   },
   {
    "id": "b99e601a3de26ca3",
@@ -294,6 +695,126 @@
    "tier": "urgent",
    "firstSeenAt": "2026-12-13T23:32:34.740Z",
    "unit": "教务处"
+  },
+  {
+   "id": "d1d01bcd1b49a28c",
+   "sourceId": "cs-tzgg",
+   "sourceName": "计算机与智能学院·通知公告",
+   "school": "cug",
+   "title": "计算机学院关于2025-2026学年“金山社会实践助学金”拟推荐人选的公示",
+   "url": "https://cs.cug.edu.cn/info/1073/12061.htm",
+   "date": "2026-06-25",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T17:18:17.828Z",
+   "unit": "计算机与智能学院"
+  },
+  {
+   "id": "9e9924daf93c3245",
+   "sourceId": "cs-tzgg",
+   "sourceName": "计算机与智能学院·通知公告",
+   "school": "cug",
+   "title": "2025年度“信息拔尖人才”奖学金拟推荐名单公示",
+   "url": "https://cs.cug.edu.cn/info/1073/12051.htm",
+   "date": "2026-06-25",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T17:18:17.828Z",
+   "unit": "计算机与智能学院"
+  },
+  {
+   "id": "df6c85d18c218c30",
+   "sourceId": "cs-tzgg",
+   "sourceName": "计算机与智能学院·通知公告",
+   "school": "cug",
+   "title": "计算机学院关于2025-2026学年“金山社会实践助学金” 入围名单公示",
+   "url": "https://cs.cug.edu.cn/info/1073/11881.htm",
+   "date": "2026-06-16",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T17:18:17.828Z",
+   "unit": "计算机与智能学院"
+  },
+  {
+   "id": "58261d5afc1821a9",
+   "sourceId": "math-tzgg",
+   "sourceName": "数学与物理学院·通知公告",
+   "school": "cug",
+   "title": "关于调整2027年硕士研究生招生入学考试部分专业初试科目的公告",
+   "url": "https://slxy.cug.edu.cn/info/1017/12479.htm",
+   "date": "2026-05-12",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T17:18:17.828Z",
+   "unit": "数学与物理学院"
+  },
+  {
+   "id": "724ef99e00e7e510",
+   "sourceId": "chem-tzgg",
+   "sourceName": "材料与化学学院·通知公告",
+   "school": "cug",
+   "title": "中国地质大学（武汉）材料与化学学院2026年硕士研究生调剂复试名单公示",
+   "url": "https://chxy.cug.edu.cn/info/1116/35431.htm",
+   "date": "2026-04-08",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:18:17.828Z",
+   "unit": "材料与化学学院"
+  },
+  {
+   "id": "e68ae8a183c1827d",
+   "sourceId": "chem-tzgg",
+   "sourceName": "材料与化学学院·通知公告",
+   "school": "cug",
+   "title": "2025年度材料与化学学院劳务派遣制工作人员拟聘用人员公示",
+   "url": "https://chxy.cug.edu.cn/info/1116/32971.htm",
+   "date": "2025-07-12",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:18:17.828Z",
+   "unit": "材料与化学学院"
+  },
+  {
+   "id": "afde95bd3a8059ba",
+   "sourceId": "ee-tzgg",
+   "sourceName": "机械与电子信息学院·通知公告",
+   "school": "cug",
+   "title": "关于调整2025年硕士研究生招生入学考试机械类专业初试科目考试大纲的公告",
+   "url": "https://jidian.cug.edu.cn/info/2111/26531.htm",
+   "date": "2024-07-04",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T17:18:17.828Z",
+   "unit": "机械与电子信息学院"
+  },
+  {
+   "id": "fcf02748c8900ec1",
+   "sourceId": "ee-tzgg",
+   "sourceName": "机械与电子信息学院·通知公告",
+   "school": "cug",
+   "title": "机电学院硕士研究生考试大纲",
+   "url": "https://jidian.cug.edu.cn/info/2111/26521.htm",
+   "date": "2019-12-30",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T17:18:17.828Z",
+   "unit": "机械与电子信息学院"
   }
  ]
 }

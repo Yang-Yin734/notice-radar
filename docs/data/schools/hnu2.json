@@ -3,38 +3,38 @@
  "name": "海南大学",
  "province": "海南省",
  "city": "海口市",
- "generatedAt": "2026-12-30T09:25:14.031Z",
- "total": 51,
+ "generatedAt": "2026-12-30T17:27:28.644Z",
+ "total": 86,
  "bySource": [
   {
-   "sourceId": "cs-tzgg",
-   "sourceName": "计算机科学与技术学院·通知公告",
-   "count": 5
-  },
-  {
-   "sourceId": "jwc-tzgg",
-   "sourceName": "本科生院·通知公告",
-   "count": 10
-  },
-  {
-   "sourceId": "sem-tzgg",
-   "sourceName": "国际商学院·通知公告",
-   "count": 5
+   "sourceId": "materials-tzgg",
+   "sourceName": "材料科学与工程学院·通知公告",
+   "count": 16
   },
   {
    "sourceId": "math-tzgg",
    "sourceName": "数学与统计学院·通知公告",
-   "count": 6
+   "count": 13
   },
   {
    "sourceId": "law-tzgg",
    "sourceName": "法学院·通知公告",
-   "count": 22
+   "count": 28
   },
   {
-   "sourceId": "materials-tzgg",
-   "sourceName": "材料科学与工程学院·通知公告",
-   "count": 3
+   "sourceId": "sem-tzgg",
+   "sourceName": "国际商学院·通知公告",
+   "count": 9
+  },
+  {
+   "sourceId": "cs-tzgg",
+   "sourceName": "计算机科学与技术学院·通知公告",
+   "count": 7
+  },
+  {
+   "sourceId": "jwc-tzgg",
+   "sourceName": "本科生院·通知公告",
+   "count": 13
   }
  ],
  "units": [
@@ -44,7 +44,39 @@
    "sources": [
     "法学院·通知公告"
    ],
-   "count": 22
+   "count": 28
+  },
+  {
+   "id": "材料科学与工程学院",
+   "name": "材料科学与工程学院",
+   "sources": [
+    "材料科学与工程学院·通知公告"
+   ],
+   "count": 16
+  },
+  {
+   "id": "数学与统计学院",
+   "name": "数学与统计学院",
+   "sources": [
+    "数学与统计学院·通知公告"
+   ],
+   "count": 13
+  },
+  {
+   "id": "国际商学院",
+   "name": "国际商学院",
+   "sources": [
+    "国际商学院·通知公告"
+   ],
+   "count": 9
+  },
+  {
+   "id": "计算机科学与技术学院",
+   "name": "计算机科学与技术学院",
+   "sources": [
+    "计算机科学与技术学院·通知公告"
+   ],
+   "count": 7
   },
   {
    "id": "教务",
@@ -55,44 +87,12 @@
    "count": 7
   },
   {
-   "id": "数学与统计学院",
-   "name": "数学与统计学院",
-   "sources": [
-    "数学与统计学院·通知公告"
-   ],
-   "count": 6
-  },
-  {
-   "id": "国际商学院",
-   "name": "国际商学院",
-   "sources": [
-    "国际商学院·通知公告"
-   ],
-   "count": 5
-  },
-  {
-   "id": "计算机科学与技术学院",
-   "name": "计算机科学与技术学院",
-   "sources": [
-    "计算机科学与技术学院·通知公告"
-   ],
-   "count": 5
-  },
-  {
    "id": "本科生院",
    "name": "本科生院",
    "sources": [
     "本科生院·通知公告"
    ],
-   "count": 3
-  },
-  {
-   "id": "材料科学与工程学院",
-   "name": "材料科学与工程学院",
-   "sources": [
-    "材料科学与工程学院·通知公告"
-   ],
-   "count": 3
+   "count": 6
   },
   {
    "id": "生命健康学院",
@@ -148,62 +148,495 @@
  "sourceChecks": {
   "jwc-tzgg": {
    "name": "本科生院·通知公告",
-   "checkedAt": "2026-12-26T13:41:54.809Z",
-   "lastSuccessAt": "2026-12-14T03:47:33.269Z",
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-30T17:23:29.100Z",
+   "lastSuccessAt": "2026-12-30T17:23:29.100Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 10
   },
   "law-tzgg": {
    "name": "法学院·通知公告",
-   "checkedAt": "2026-12-26T13:41:53.440Z",
-   "lastSuccessAt": "2026-12-14T04:16:49.330Z",
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-30T17:23:26.795Z",
+   "lastSuccessAt": "2026-12-30T17:23:26.795Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 29
   },
   "materials-tzgg": {
    "name": "材料科学与工程学院·通知公告",
-   "checkedAt": "2026-12-26T13:41:53.440Z",
-   "lastSuccessAt": "2026-12-26T13:41:53.440Z",
+   "checkedAt": "2026-12-30T17:23:26.795Z",
+   "lastSuccessAt": "2026-12-30T17:23:26.795Z",
    "outcome": "ok",
    "status": 200,
    "items": 41
   },
   "sem-tzgg": {
    "name": "国际商学院·通知公告",
-   "checkedAt": "2026-12-26T13:41:53.440Z",
-   "lastSuccessAt": "2026-12-14T04:16:49.330Z",
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-30T17:23:26.795Z",
+   "lastSuccessAt": "2026-12-30T17:23:26.795Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 10
   },
   "cs-tzgg": {
    "name": "计算机科学与技术学院·通知公告",
-   "checkedAt": "2026-12-26T13:41:53.440Z",
-   "lastSuccessAt": "2026-12-26T13:41:53.440Z",
+   "checkedAt": "2026-12-30T17:23:26.795Z",
+   "lastSuccessAt": "2026-12-30T17:23:26.795Z",
    "outcome": "ok",
    "status": 200,
    "items": 35
   },
   "math-tzgg": {
    "name": "数学与统计学院·通知公告",
-   "checkedAt": "2026-12-26T13:41:53.440Z",
-   "lastSuccessAt": "2026-12-14T04:16:49.330Z",
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-30T17:23:26.795Z",
+   "lastSuccessAt": "2026-12-30T17:23:26.795Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 55
   },
   "life-tzgg": {
    "name": "生命健康学院·通知公告",
-   "checkedAt": "2026-12-26T13:41:53.440Z",
+   "checkedAt": "2026-12-30T17:23:26.795Z",
    "lastSuccessAt": "2026-12-26T13:41:53.440Z",
-   "outcome": "ok",
-   "status": 200,
-   "items": 24
+   "outcome": "network",
+   "status": null,
+   "items": 0
   }
  },
  "items": [
+  {
+   "id": "0628b35139cbcae9",
+   "sourceId": "materials-tzgg",
+   "sourceName": "材料科学与工程学院·通知公告",
+   "school": "hnu2",
+   "title": "材料科学与工程学院关于开展高层次人才2026年度考核、聘期届中（届满）考核工作结果公示",
+   "url": "https://mse.hainanu.edu.cn/info/1013/15713.htm",
+   "date": "2026-12-30",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:23:26.837Z",
+   "unit": "材料科学与工程学院"
+  },
+  {
+   "id": "17fcf3d9c0ff7daa",
+   "sourceId": "materials-tzgg",
+   "sourceName": "材料科学与工程学院·通知公告",
+   "school": "hnu2",
+   "title": "材料科学与工程学院 2026-2027学年第1学期本科生自主转专业拟录取名单公示",
+   "url": "https://mse.hainanu.edu.cn/info/1015/15723.htm",
+   "date": "2026-12-30",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "attachments": [
+    {
+     "name": "材料科学与工程学院2026年12月本科学生自主选择专业拟录取名单.xlsx",
+     "url": "https://mse.hainanu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1641690160&wbfileid=03E6AF7440DA3A967A8B234D13AEFD7E"
+    }
+   ],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:23:26.837Z",
+   "unit": "材料科学与工程学院"
+  },
+  {
+   "id": "5fb5c1787c70648f",
+   "sourceId": "math-tzgg",
+   "sourceName": "数学与统计学院·通知公告",
+   "school": "hnu2",
+   "title": "海南大学数学与统计学院 2028 届推免生奖励加分细则",
+   "url": "https://sms.hainanu.edu.cn/info/1431/9281.htm",
+   "date": "2026-12-30",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T17:23:26.837Z",
+   "unit": "数学与统计学院"
+  },
+  {
+   "id": "45aa70e0bbf8db1b",
+   "sourceId": "math-tzgg",
+   "sourceName": "数学与统计学院·通知公告",
+   "school": "hnu2",
+   "title": "数学与统计学院高层次人才2026年度考核、聘期届满考核结果公示",
+   "url": "https://sms.hainanu.edu.cn/info/1431/9271.htm",
+   "date": "2026-12-29",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:23:26.837Z",
+   "unit": "数学与统计学院"
+  },
+  {
+   "id": "b21cf3a5ce680015",
+   "sourceId": "math-tzgg",
+   "sourceName": "数学与统计学院·通知公告",
+   "school": "hnu2",
+   "title": "海南大学数学与统计学院2026年度专业技术资格评审基层推荐委员会评议结果公示",
+   "url": "https://sms.hainanu.edu.cn/info/1431/9261.htm",
+   "date": "2026-12-28",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:23:26.837Z",
+   "unit": "数学与统计学院"
+  },
+  {
+   "id": "a0e66f6a627c21c2",
+   "sourceId": "law-tzgg",
+   "sourceName": "法学院·通知公告",
+   "school": "hnu2",
+   "title": "法学院2026年12月本科学生自主选择专业拟录取及候补名单公示",
+   "url": "https://law.hainanu.edu.cn/info/1081/21597.htm",
+   "date": "2026-12-27",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "attachments": [
+    {
+     "name": "法学院2026年12月本科学生自主选择专业拟录取及候补名单公示表.xlsx",
+     "url": "https://law.hainanu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1638155881&wbfileid=4CCB0738C3C359A23453F3590456AF7C"
+    }
+   ],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:23:26.837Z",
+   "unit": "法学院"
+  },
+  {
+   "id": "6e77a9e47bd91e27",
+   "sourceId": "math-tzgg",
+   "sourceName": "数学与统计学院·通知公告",
+   "school": "hnu2",
+   "title": "数学与统计学院拟录取2026级自主选择专业学生名单公示",
+   "url": "https://sms.hainanu.edu.cn/info/1431/9251.htm",
+   "date": "2026-12-26",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:23:26.837Z",
+   "unit": "数学与统计学院"
+  },
+  {
+   "id": "9ac1022fc954dc10",
+   "sourceId": "law-tzgg",
+   "sourceName": "法学院·通知公告",
+   "school": "hnu2",
+   "title": "法学院2026-2027学年第1学期自主选择专业复试面试名单通知",
+   "url": "https://law.hainanu.edu.cn/info/1081/21587.htm",
+   "date": "2026-12-25",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "attachments": [
+    {
+     "name": "2026-2027学年第1学期2026级本科生申请自主选择专业复试面试名单汇总表.xlsx",
+     "url": "https://law.hainanu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1638155881&wbfileid=051A290318322B5A93C4E41A9C350A9C"
+    }
+   ],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:23:26.837Z",
+   "unit": "法学院"
+  },
+  {
+   "id": "3f3de841b79c3050",
+   "sourceId": "law-tzgg",
+   "sourceName": "法学院·通知公告",
+   "school": "hnu2",
+   "title": "海南大学法学院2026年度专业技术资格评审基层推荐委员会评议结果公示",
+   "url": "https://law.hainanu.edu.cn/info/1081/21577.htm",
+   "date": "2026-12-25",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:23:26.837Z",
+   "unit": "法学院"
+  },
+  {
+   "id": "d3b50225707c9c6d",
+   "sourceId": "materials-tzgg",
+   "sourceName": "材料科学与工程学院·通知公告",
+   "school": "hnu2",
+   "title": "材料科学与工程学院关于2026年度专业技术资格评审基层推荐委员会推荐结果公示",
+   "url": "https://mse.hainanu.edu.cn/info/1013/15693.htm",
+   "date": "2026-12-25",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:23:26.837Z",
+   "unit": "材料科学与工程学院"
+  },
+  {
+   "id": "4c5f167c7b735742",
+   "sourceId": "sem-tzgg",
+   "sourceName": "国际商学院·通知公告",
+   "school": "hnu2",
+   "title": "海南大学国际商学院2026年度专业技术资格评审基层推荐委员会评议结果公示",
+   "url": "https://ibs.hainanu.edu.cn/info/1016/26051.htm",
+   "date": "2026-12-25",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2026-12-29",
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:23:26.837Z",
+   "unit": "国际商学院"
+  },
+  {
+   "id": "082683ac44932846",
+   "sourceId": "sem-tzgg",
+   "sourceName": "国际商学院·通知公告",
+   "school": "hnu2",
+   "title": "国际商学院2026年12月本科学生自主选择专业拟录取名单公示",
+   "url": "https://ibs.hainanu.edu.cn/info/1016/26041.htm",
+   "date": "2026-12-25",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "attachments": [
+    {
+     "name": "附件1：海南大学国际商学院2026级自主选择专业复试成绩总表.xls",
+     "url": "https://ibs.hainanu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1641691844&wbfileid=EF669A594D914B55B902AEB665253D37"
+    }
+   ],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:23:26.837Z",
+   "unit": "国际商学院"
+  },
+  {
+   "id": "895b6c61e0d15ec3",
+   "sourceId": "sem-tzgg",
+   "sourceName": "国际商学院·通知公告",
+   "school": "hnu2",
+   "title": "海南大学国际商学院关于尚子琦等25位老师的高层次人才届中届满或年度考核结果公示",
+   "url": "https://ibs.hainanu.edu.cn/info/1016/26011.htm",
+   "date": "2026-12-24",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:23:26.837Z",
+   "unit": "国际商学院"
+  },
+  {
+   "id": "91d385fbf40a0ecf",
+   "sourceId": "law-tzgg",
+   "sourceName": "法学院·通知公告",
+   "school": "hnu2",
+   "title": "法学院2026-2027学年第1学期自主选择专业符合参加复试条件名单公示",
+   "url": "https://law.hainanu.edu.cn/info/1081/21537.htm",
+   "date": "2026-12-23",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "attachments": [
+    {
+     "name": "2026-2027学年第1学期2026级本科生申请自主选择专业符合参加复试条件名单汇总表.xlsx",
+     "url": "https://law.hainanu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1638155881&wbfileid=57FBCD60CFD1EBCA9F62D936692A2F8A"
+    }
+   ],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:23:26.837Z",
+   "unit": "法学院"
+  },
+  {
+   "id": "fa080c2d5b525686",
+   "sourceId": "math-tzgg",
+   "sourceName": "数学与统计学院·通知公告",
+   "school": "hnu2",
+   "title": "海南大学数学与统计学院2026年度专业技术资格评审教授会评议结果公示",
+   "url": "https://sms.hainanu.edu.cn/info/1431/9221.htm",
+   "date": "2026-12-23",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:23:26.837Z",
+   "unit": "数学与统计学院"
+  },
+  {
+   "id": "6b0c95494d87cb1d",
+   "sourceId": "materials-tzgg",
+   "sourceName": "材料科学与工程学院·通知公告",
+   "school": "hnu2",
+   "title": "海南大学材料学院关于2026年度专业技术资格评审教授委员会评议结果公示",
+   "url": "https://mse.hainanu.edu.cn/info/1013/15663.htm",
+   "date": "2026-12-22",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:23:26.837Z",
+   "unit": "材料科学与工程学院"
+  },
+  {
+   "id": "b3b7a64570791a2e",
+   "sourceId": "cs-tzgg",
+   "sourceName": "计算机科学与技术学院·通知公告",
+   "school": "hnu2",
+   "title": "计算机科学与技术学院2026年度专业技术资格评审基层推荐委员会评议结果公示",
+   "url": "https://cs.hainanu.edu.cn/info/1036/14760.htm",
+   "date": "2026-12-21",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:23:26.837Z",
+   "unit": "计算机科学与技术学院"
+  },
+  {
+   "id": "09f2507a284a6939",
+   "sourceId": "law-tzgg",
+   "sourceName": "法学院·通知公告",
+   "school": "hnu2",
+   "title": "海南大学法学院关于 2026 年度专业技术资格评审教授会评议结果的公示",
+   "url": "https://law.hainanu.edu.cn/info/1081/21467.htm",
+   "date": "2026-12-18",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2026-12-23",
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:23:26.837Z",
+   "unit": "法学院"
+  },
+  {
+   "id": "134bcc8efccb875c",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "本科生院·通知公告",
+   "school": "hnu2",
+   "title": "本科生院关于2026—2027学年第二学期选课的通知",
+   "url": "https://ugs.hainanu.edu.cn/info/1032/31875.htm",
+   "date": "2026-12-17",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "attachments": [
+    {
+     "name": "附件1 人文通识经典类、科学精神与职业素养类通识课和公共艺术类通识课修课说明.docx",
+     "url": "https://ugs.hainanu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1640148680&wbfileid=31999E996FEAE22FED2F4B897BBB28C9"
+    },
+    {
+     "name": "附件2 智慧树知到网络课程学生学习手册.docx",
+     "url": "https://ugs.hainanu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1640148680&wbfileid=69A797F5B7F348B4C932D9BB6AC9E3EE"
+    },
+    {
+     "name": "附件3 劳动教育实践课修课说明.docx",
+     "url": "https://ugs.hainanu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1640148680&wbfileid=8AFF7F9F3D634FAE44CBCCF3AA5AE8EB"
+    },
+    {
+     "name": "附件4 美育实践课修课说明.docx",
+     "url": "https://ugs.hainanu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1640148680&wbfileid=657C00B55DDFDB7C36AEB29839643CD6"
+    }
+   ],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T17:23:29.146Z",
+   "unit": "本科生院"
+  },
+  {
+   "id": "62302012a124806f",
+   "sourceId": "math-tzgg",
+   "sourceName": "数学与统计学院·通知公告",
+   "school": "hnu2",
+   "title": "海南大学数学与统计学院2026年度专业技术资格评审基层推荐委员会条件审核结果公示",
+   "url": "https://sms.hainanu.edu.cn/info/1431/9211.htm",
+   "date": "2026-12-17",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:23:26.837Z",
+   "unit": "数学与统计学院"
+  },
+  {
+   "id": "a32e3408ffb89ef4",
+   "sourceId": "sem-tzgg",
+   "sourceName": "国际商学院·通知公告",
+   "school": "hnu2",
+   "title": "海南大学国际商学院2026年度专业技术资格评审教授会评议结果公示",
+   "url": "https://ibs.hainanu.edu.cn/info/1016/25811.htm",
+   "date": "2026-12-16",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2026-12-18",
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:23:26.837Z",
+   "unit": "国际商学院"
+  },
+  {
+   "id": "3ff6c953ae15b9bd",
+   "sourceId": "law-tzgg",
+   "sourceName": "法学院·通知公告",
+   "school": "hnu2",
+   "title": "法学院2026年度专业技术资格申报基层推荐委员会条件审核结果公示",
+   "url": "https://law.hainanu.edu.cn/info/1081/21437.htm",
+   "date": "2026-12-15",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2026-12-15",
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:23:26.837Z",
+   "unit": "法学院"
+  },
+  {
+   "id": "ec459e6436e201cd",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "本科生院·通知公告",
+   "school": "hnu2",
+   "title": "关于2027年度海南省高等学校教育教学改革研究推荐项目评审结果的公示",
+   "url": "https://ugs.hainanu.edu.cn/info/1032/31795.htm",
+   "date": "2026-12-14",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "attachments": [
+    {
+     "name": "2027年度海南省高等学校教育教学改革研究项目拟推荐名单——海南大学.xlsx",
+     "url": "https://ugs.hainanu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1640148680&wbfileid=4C6388BAA28DE5F570F0E55B7A88FBF7"
+    }
+   ],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:23:29.146Z",
+   "unit": "本科生院"
+  },
+  {
+   "id": "774c253facffa6e9",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "本科生院·通知公告",
+   "school": "hnu2",
+   "title": "关于2026年海南大学教学名师、优秀教学团队、创新创业教育优秀个人、创新创业教育优秀集体评选结果的公示",
+   "url": "https://ugs.hainanu.edu.cn/info/1032/31755.htm",
+   "date": "2026-12-14",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:23:29.146Z",
+   "unit": "本科生院"
+  },
+  {
+   "id": "1444501e55d9275f",
+   "sourceId": "materials-tzgg",
+   "sourceName": "材料科学与工程学院·通知公告",
+   "school": "hnu2",
+   "title": "材料科学与工程学院关于2026年专业技术资格评审材料真实性公示",
+   "url": "https://mse.hainanu.edu.cn/info/1013/15653.htm",
+   "date": "2026-12-14",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:23:26.837Z",
+   "unit": "材料科学与工程学院"
+  },
   {
    "id": "725a47aa025262b3",
    "sourceId": "cs-tzgg",
@@ -974,6 +1407,156 @@
    "tier": "digest",
    "firstSeenAt": "2026-12-14T00:31:37.757Z",
    "unit": "计算机科学与技术学院"
+  },
+  {
+   "id": "955f093cbe7d1c4f",
+   "sourceId": "materials-tzgg",
+   "sourceName": "材料科学与工程学院·通知公告",
+   "school": "hnu2",
+   "title": "海南大学材料科学与工程学院自主选择专业第二轮拟录取学生名单公示",
+   "url": "https://mse.hainanu.edu.cn/info/1015/15253.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:23:26.837Z",
+   "unit": "材料科学与工程学院"
+  },
+  {
+   "id": "ecb85cf448f2f5be",
+   "sourceId": "materials-tzgg",
+   "sourceName": "材料科学与工程学院·通知公告",
+   "school": "hnu2",
+   "title": "材料科学与工程学院2027年拟推荐免试攻读硕士学位研究生追加名单公示",
+   "url": "https://mse.hainanu.edu.cn/info/1015/15033.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T17:23:26.837Z",
+   "unit": "材料科学与工程学院"
+  },
+  {
+   "id": "eb726f887c996be5",
+   "sourceId": "materials-tzgg",
+   "sourceName": "材料科学与工程学院·通知公告",
+   "school": "hnu2",
+   "title": "海南大学材料科学与工程学院2027年接收推荐免试攻读硕士/博士学位研究生考核工作细则",
+   "url": "https://mse.hainanu.edu.cn/info/1032/15263.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T17:23:26.837Z",
+   "unit": "材料科学与工程学院"
+  },
+  {
+   "id": "30de1c49a4d8892c",
+   "sourceId": "materials-tzgg",
+   "sourceName": "材料科学与工程学院·通知公告",
+   "school": "hnu2",
+   "title": "海南大学材料科学与工程学院学位预警公告",
+   "url": "https://mse.hainanu.edu.cn/info/1032/14713.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T17:23:26.837Z",
+   "unit": "材料科学与工程学院"
+  },
+  {
+   "id": "4f57236c69c51462",
+   "sourceId": "materials-tzgg",
+   "sourceName": "材料科学与工程学院·通知公告",
+   "school": "hnu2",
+   "title": "海南大学材料科学与工程学院2026年8月毕业批次硕士/博士研究生学位论文答辩公告（三）",
+   "url": "https://mse.hainanu.edu.cn/info/1032/14693.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T17:23:26.837Z",
+   "unit": "材料科学与工程学院"
+  },
+  {
+   "id": "d857e6493d306365",
+   "sourceId": "materials-tzgg",
+   "sourceName": "材料科学与工程学院·通知公告",
+   "school": "hnu2",
+   "title": "海南大学材料科学与工程学院2026年8月毕业批次硕士/博士研究生学位论文答辩公告（二）",
+   "url": "https://mse.hainanu.edu.cn/info/1032/14683.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T17:23:26.837Z",
+   "unit": "材料科学与工程学院"
+  },
+  {
+   "id": "21ca9d2cd15704ac",
+   "sourceId": "materials-tzgg",
+   "sourceName": "材料科学与工程学院·通知公告",
+   "school": "hnu2",
+   "title": "海南大学材料科学与工程学院接收2027级推免研究生公告",
+   "url": "https://mse.hainanu.edu.cn/info/1041/14933.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T17:23:26.837Z",
+   "unit": "材料科学与工程学院"
+  },
+  {
+   "id": "1d0da9fe00222d38",
+   "sourceId": "materials-tzgg",
+   "sourceName": "材料科学与工程学院·通知公告",
+   "school": "hnu2",
+   "title": "海南大学2026年博士研究生第一批次招生拟录取名单公示",
+   "url": "https://gs.hainanu.edu.cn/info/1023/8332.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:23:26.837Z",
+   "unit": "材料科学与工程学院"
+  },
+  {
+   "id": "c07fbf2600edad26",
+   "sourceId": "cs-tzgg",
+   "sourceName": "计算机科学与技术学院·通知公告",
+   "school": "hnu2",
+   "title": "在线报名",
+   "url": "https://cs.hainanu.edu.cn/index/zxbm.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:23:26.837Z",
+   "unit": "计算机科学与技术学院"
+  },
+  {
+   "id": "aeb4890260ad992c",
+   "sourceId": "math-tzgg",
+   "sourceName": "数学与统计学院·通知公告",
+   "school": "hnu2",
+   "title": "培养方案",
+   "url": "https://sms.hainanu.edu.cn/bksjy/pyfa.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:23:26.837Z",
+   "unit": "数学与统计学院"
   }
  ]
 }

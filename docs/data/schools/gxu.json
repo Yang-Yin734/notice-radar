@@ -3,53 +3,88 @@
  "name": "广西大学",
  "province": "广西壮族自治区",
  "city": "南宁市",
- "generatedAt": "2026-12-30T09:25:14.031Z",
- "total": 6,
+ "generatedAt": "2026-12-30T17:27:28.644Z",
+ "total": 40,
  "bySource": [
+  {
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务处·通知公告",
+   "count": 8
+  },
   {
    "sourceId": "ee-tzgg",
    "sourceName": "电气工程学院·通知公告",
-   "count": 6
+   "count": 7
+  },
+  {
+   "sourceId": "life-tzgg",
+   "sourceName": "生命科学与技术学院·通知公告",
+   "count": 8
+  },
+  {
+   "sourceId": "physics-tzgg",
+   "sourceName": "物理科学与工程技术学院·通知公告",
+   "count": 2
+  },
+  {
+   "sourceId": "math-tzgg",
+   "sourceName": "数学与信息科学学院·通知公告",
+   "count": 5
+  },
+  {
+   "sourceId": "econ-tzgg",
+   "sourceName": "工商管理学院·通知公告",
+   "count": 10
   }
  ],
  "units": [
+  {
+   "id": "工商管理学院",
+   "name": "工商管理学院",
+   "sources": [
+    "工商管理学院·通知公告"
+   ],
+   "count": 10
+  },
+  {
+   "id": "教务处",
+   "name": "教务处",
+   "sources": [
+    "教务处·通知公告"
+   ],
+   "count": 8
+  },
+  {
+   "id": "生命科学与技术学院",
+   "name": "生命科学与技术学院",
+   "sources": [
+    "生命科学与技术学院·通知公告"
+   ],
+   "count": 8
+  },
   {
    "id": "电气工程学院",
    "name": "电气工程学院",
    "sources": [
     "电气工程学院·通知公告"
    ],
-   "count": 6
-  },
-  {
-   "id": "工商管理学院",
-   "name": "工商管理学院",
-   "sources": [],
-   "count": 0
-  },
-  {
-   "id": "教务处",
-   "name": "教务处",
-   "sources": [],
-   "count": 0
-  },
-  {
-   "id": "生命科学与技术学院",
-   "name": "生命科学与技术学院",
-   "sources": [],
-   "count": 0
+   "count": 7
   },
   {
    "id": "数学与信息科学学院",
    "name": "数学与信息科学学院",
-   "sources": [],
-   "count": 0
+   "sources": [
+    "数学与信息科学学院·通知公告"
+   ],
+   "count": 5
   },
   {
    "id": "物理科学与工程技术学院",
    "name": "物理科学与工程技术学院",
-   "sources": [],
-   "count": 0
+   "sources": [
+    "物理科学与工程技术学院·通知公告"
+   ],
+   "count": 2
   }
  ],
  "sourceCatalog": [
@@ -93,54 +128,153 @@
  "sourceChecks": {
   "jwc-tzgg": {
    "name": "教务处·通知公告",
-   "checkedAt": "2026-12-26T13:40:12.355Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-30T17:20:36.730Z",
+   "lastSuccessAt": "2026-12-30T17:20:36.730Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 10
   },
   "math-tzgg": {
    "name": "数学与信息科学学院·通知公告",
-   "checkedAt": "2026-12-26T13:40:10.971Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-30T17:20:34.339Z",
+   "lastSuccessAt": "2026-12-30T17:20:34.339Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 10
   },
   "physics-tzgg": {
    "name": "物理科学与工程技术学院·通知公告",
-   "checkedAt": "2026-12-26T13:40:10.971Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-30T17:20:34.339Z",
+   "lastSuccessAt": "2026-12-30T17:20:34.339Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 12
   },
   "life-tzgg": {
    "name": "生命科学与技术学院·通知公告",
-   "checkedAt": "2026-12-26T13:40:10.971Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-30T17:20:34.339Z",
+   "lastSuccessAt": "2026-12-30T17:20:34.339Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 15
   },
   "econ-tzgg": {
    "name": "工商管理学院·通知公告",
-   "checkedAt": "2026-12-26T13:40:10.971Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-30T17:20:34.339Z",
+   "lastSuccessAt": "2026-12-30T17:20:34.339Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 10
   },
   "ee-tzgg": {
    "name": "电气工程学院·通知公告",
-   "checkedAt": "2026-12-26T13:40:10.971Z",
-   "lastSuccessAt": "2026-12-14T04:15:30.446Z",
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-30T17:20:34.339Z",
+   "lastSuccessAt": "2026-12-30T17:20:34.339Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 10
   }
  },
  "items": [
+  {
+   "id": "b5c3241dd301e641",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务处·通知公告",
+   "school": "gxu",
+   "title": "关于报名参加2026～2027学年第二学期合作培养交流生的通知",
+   "url": "https://jwc.gxu.edu.cn/info/1221/3963.htm",
+   "date": "2026-12-28",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2027-01-08",
+   "attachments": [
+    {
+     "name": "1.郑州大学、南昌大学、贵州大学专业一览表.xlsx",
+     "url": "https://jwc.gxu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1962901410&wbfileid=18253545"
+    },
+    {
+     "name": "2. 2026～2027学年第二学期交流生推荐专业表.doc",
+     "url": "https://jwc.gxu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1962901410&wbfileid=18253546"
+    },
+    {
+     "name": "3.广西大学境内本科交流生申请表.doc",
+     "url": "https://jwc.gxu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1962901410&wbfileid=18253544"
+    },
+    {
+     "name": "4.学生国（境）内交流学习知情同意书.docx",
+     "url": "https://jwc.gxu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1962901410&wbfileid=18253548"
+    },
+    {
+     "name": "5.广西大学境内本科交流生申请汇总表.doc",
+     "url": "https://jwc.gxu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1962901410&wbfileid=18253547"
+    }
+   ],
+   "actionUrl": "https://jwc.gxu.edu.cn/child/bgxz.jsp?urltype=tree.TreeTempUrl&wbtreeid=1422",
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:20:36.774Z",
+   "unit": "教务处"
+  },
+  {
+   "id": "af1fdeaeb4190cf7",
+   "sourceId": "ee-tzgg",
+   "sourceName": "电气工程学院·通知公告",
+   "school": "gxu",
+   "title": "关于进行2027届毕业设计（论文）动员大会的通知",
+   "url": "https://dqgc.gxu.edu.cn/info/1015/5011.htm",
+   "date": "2026-12-19",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:20:34.381Z",
+   "unit": "电气工程学院"
+  },
+  {
+   "id": "3dddac9c5f50e7c3",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务处·通知公告",
+   "school": "gxu",
+   "title": "关于加强全国大学英语四、六级考试通信设备管理的通知",
+   "url": "https://jwc.gxu.edu.cn/info/1221/3942.htm",
+   "date": "2026-12-11",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T17:20:36.774Z",
+   "unit": "教务处"
+  },
+  {
+   "id": "f98de690d84a6814",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务处·通知公告",
+   "school": "gxu",
+   "title": "关于开展2026年下半年全国大学英语四、六级考试考务人员网上培训工作的通知",
+   "url": "https://jwc.gxu.edu.cn/info/1221/3940.htm",
+   "date": "2026-12-03",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T17:20:36.774Z",
+   "unit": "教务处"
+  },
+  {
+   "id": "a14a7850928f7ad5",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务处·通知公告",
+   "school": "gxu",
+   "title": "关于2026年下半年全国大学英语四、六级考试准考证打印及听力设备测试的通知",
+   "url": "https://jwc.gxu.edu.cn/info/1221/3939.htm",
+   "date": "2026-11-30",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T17:20:36.774Z",
+   "unit": "教务处"
+  },
   {
    "id": "43f2cc9837ea5b9b",
    "sourceId": "ee-tzgg",
@@ -157,6 +291,43 @@
    "unit": "电气工程学院"
   },
   {
+   "id": "d159cedbb42b8d05",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务处·通知公告",
+   "school": "gxu",
+   "title": "关于做好2026-2027学年第一学期本科课程期末考试工作的通知",
+   "url": "https://jwc.gxu.edu.cn/info/1221/3932.htm",
+   "date": "2026-11-09",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "attachments": [
+    {
+     "name": "1.广西大学课程平时成绩计分表（方式一、含考勤登记表和平时作业登记表）.xls",
+     "url": "https://jwc.gxu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1962901410&wbfileid=18238137"
+    },
+    {
+     "name": "2.广西大学课程平时成绩计分表（方式二、含考勤登记表和平时作业登记表）.xlsx",
+     "url": "https://jwc.gxu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1962901410&wbfileid=18238138"
+    },
+    {
+     "name": "3.广西大学课程目标达成情况分析表（方式一，对应《广西大学课程平时成绩计分表（方式一》）.xlsx",
+     "url": "https://jwc.gxu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1962901410&wbfileid=18238139"
+    },
+    {
+     "name": "4.广西大学课程目标达成情况分析表（方式二、对应《广西大学课程平时成绩计划表（方式二》）.xlsx",
+     "url": "https://jwc.gxu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1962901410&wbfileid=18238142"
+    },
+    {
+     "name": "5.广西大学普通本科生课程缓考申请表(2024版).doc",
+     "url": "https://jwc.gxu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1962901410&wbfileid=18238140"
+    }
+   ],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T17:20:36.774Z",
+   "unit": "教务处"
+  },
+  {
    "id": "5623104df06df5df",
    "sourceId": "ee-tzgg",
    "sourceName": "电气工程学院·通知公告",
@@ -170,6 +341,57 @@
    "tier": "digest",
    "firstSeenAt": "2026-12-14T04:15:30.456Z",
    "unit": "电气工程学院"
+  },
+  {
+   "id": "6908bd602622877b",
+   "sourceId": "life-tzgg",
+   "sourceName": "生命科学与技术学院·通知公告",
+   "school": "gxu",
+   "title": "2026-10-152027年接收推荐免试硕士研究生复试成绩公示（第二批）",
+   "url": "https://lst.gxu.edu.cn/info/1007/5105.htm",
+   "date": "2026-10-15",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:20:34.381Z",
+   "unit": "生命科学与技术学院"
+  },
+  {
+   "id": "764e0e359753594d",
+   "sourceId": "life-tzgg",
+   "sourceName": "生命科学与技术学院·通知公告",
+   "school": "gxu",
+   "title": "2026-10-152027年研究生入学考试自命题科目考试大纲",
+   "url": "https://lst.gxu.edu.cn/info/1007/5103.htm",
+   "date": "2026-10-15",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "attachments": [
+    {
+     "name": "PDF 文件",
+     "url": "https://lst.gxu.edu.cn/__local/A/B9/65/2FB05FE98ED858357EC0097A4B3_593A54F8_26F96.pdf"
+    }
+   ],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T17:20:34.381Z",
+   "unit": "生命科学与技术学院"
+  },
+  {
+   "id": "e7e3943fcab44e14",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务处·通知公告",
+   "school": "gxu",
+   "title": "关于开展2025-2026学年本科课程成绩分析工作的通知",
+   "url": "https://jwc.gxu.edu.cn/info/1221/3921.htm",
+   "date": "2026-10-13",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:20:36.774Z",
+   "unit": "教务处"
   },
   {
    "id": "ff72f9ca84384492",
@@ -217,6 +439,21 @@
    "unit": "电气工程学院"
   },
   {
+   "id": "6b7d104f3f2c6682",
+   "sourceId": "life-tzgg",
+   "sourceName": "生命科学与技术学院·通知公告",
+   "school": "gxu",
+   "title": "2026-09-282027年接收推荐免试硕士研究生复试成绩公示（第一批）",
+   "url": "https://lst.gxu.edu.cn/info/1007/5080.htm",
+   "date": "2026-09-28",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:20:34.381Z",
+   "unit": "生命科学与技术学院"
+  },
+  {
    "id": "839dd2c2cb5d9da6",
    "sourceId": "ee-tzgg",
    "sourceName": "电气工程学院·通知公告",
@@ -230,6 +467,411 @@
    "tier": "digest",
    "firstSeenAt": "2026-12-14T04:15:30.456Z",
    "unit": "电气工程学院"
+  },
+  {
+   "id": "46b385e40bd42398",
+   "sourceId": "physics-tzgg",
+   "sourceName": "物理科学与工程技术学院·通知公告",
+   "school": "gxu",
+   "title": "16/2026-09 广西大学物理科学与工程技术学院科研助理拟聘用人员公示",
+   "url": "https://physics.gxu.edu.cn/info/1010/3010.htm",
+   "date": "2026-09-16",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:20:34.381Z",
+   "unit": "物理科学与工程技术学院"
+  },
+  {
+   "id": "32ffd25f1990188d",
+   "sourceId": "math-tzgg",
+   "sourceName": "数学与信息科学学院·通知公告",
+   "school": "gxu",
+   "title": "数学学院关于2027年应届普通本科毕业生推荐免试攻读研究生情况的公示",
+   "url": "https://mi.gxu.edu.cn/info/1166/6130.htm",
+   "date": "2026-09-15",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "attachments": [
+    {
+     "name": "广西大学数学学院2027年应届普通本科毕业生推荐免试硕士学位研究生情况汇总表(类型：普通推免).xlsx",
+     "url": "https://mi.gxu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1211070604&wbfileid=18227511"
+    },
+    {
+     "name": "广西大学数学学院2027年应届普通本科毕业生推荐免试硕士学位研究生情况汇总表(类型：硕师计划).xlsx",
+     "url": "https://mi.gxu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1211070604&wbfileid=18227510"
+    }
+   ],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:20:34.381Z",
+   "unit": "数学与信息科学学院"
+  },
+  {
+   "id": "gxu:0456a600fb16da46",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务处·通知公告",
+   "school": "gxu",
+   "title": "关于2026年下半年全国大学英语四、六级考试报名工作的通知",
+   "url": "https://jwc.gxu.edu.cn/info/1221/3912.htm",
+   "date": "2026-09-11",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2026-09-22",
+   "attachments": [
+    {
+     "name": "附件1：2026年下半年大学英语四、六级考试残疾考生合理便利申请表.docx",
+     "url": "https://jwc.gxu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1962901410&wbfileid=18225762"
+    }
+   ],
+   "actionUrl": "https://jwc.gxu.edu.cn/child/bgxz.jsp?urltype=tree.TreeTempUrl&wbtreeid=1422",
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T17:20:36.774Z",
+   "unit": "教务处"
+  },
+  {
+   "id": "998e0ab036120ada",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务处·通知公告",
+   "school": "gxu",
+   "title": "关于做好2026-2027学年第一学期2026级本科新生选课工作的通知",
+   "url": "https://jwc.gxu.edu.cn/info/1221/3911.htm",
+   "date": "2026-09-11",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "attachments": [
+    {
+     "name": "PDF 文件",
+     "url": "https://jwc.gxu.edu.cn/__local/0/9D/9B/CA0AB2487E05EE48B1E0D87A563_6E558017_817D0.pdf"
+    }
+   ],
+   "actionUrl": "https://jwc.gxu.edu.cn/child/bgxz.jsp?urltype=tree.TreeTempUrl&wbtreeid=1422",
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T17:20:36.774Z",
+   "unit": "教务处"
+  },
+  {
+   "id": "63526695be46ec25",
+   "sourceId": "math-tzgg",
+   "sourceName": "数学与信息科学学院·通知公告",
+   "school": "gxu",
+   "title": "数学学院2026年转专业审核结果公示",
+   "url": "https://mi.gxu.edu.cn/info/1166/6120.htm",
+   "date": "2026-09-06",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:20:34.381Z",
+   "unit": "数学与信息科学学院"
+  },
+  {
+   "id": "e2eaee0541d138f0",
+   "sourceId": "physics-tzgg",
+   "sourceName": "物理科学与工程技术学院·通知公告",
+   "school": "gxu",
+   "title": "10/2026-08 物理科学与工程技术学院2026年普通本科学生转专业考核安排通知",
+   "url": "https://physics.gxu.edu.cn/info/1010/2949.htm",
+   "date": "2026-08-10",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:20:34.381Z",
+   "unit": "物理科学与工程技术学院"
+  },
+  {
+   "id": "434a4adddfd8a2a6",
+   "sourceId": "life-tzgg",
+   "sourceName": "生命科学与技术学院·通知公告",
+   "school": "gxu",
+   "title": "生命科学与技术学院2026年第二批次博士研究生招生复试成绩公示",
+   "url": "https://lst.gxu.edu.cn/info/1007/4980.htm",
+   "date": "2026-05-29",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:20:34.381Z",
+   "unit": "生命科学与技术学院"
+  },
+  {
+   "id": "051925d1a80ebfea",
+   "sourceId": "life-tzgg",
+   "sourceName": "生命科学与技术学院·通知公告",
+   "school": "gxu",
+   "title": "生命科学与技术学院2026年第二批次博士研究生招生拟复试考生名单公示",
+   "url": "https://lst.gxu.edu.cn/info/1007/4977.htm",
+   "date": "2026-05-26",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:20:34.381Z",
+   "unit": "生命科学与技术学院"
+  },
+  {
+   "id": "dbac897df01ecf23",
+   "sourceId": "math-tzgg",
+   "sourceName": "数学与信息科学学院·通知公告",
+   "school": "gxu",
+   "title": "数学学院2024级创培班学生分流审核结果公示表",
+   "url": "https://mi.gxu.edu.cn/info/1166/6018.htm",
+   "date": "2026-04-16",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:20:34.381Z",
+   "unit": "数学与信息科学学院"
+  },
+  {
+   "id": "eaa03d2af7d55e2a",
+   "sourceId": "math-tzgg",
+   "sourceName": "数学与信息科学学院·通知公告",
+   "school": "gxu",
+   "title": "关于2024级数学类普通本科生大类招生专业分流情况的公示",
+   "url": "https://mi.gxu.edu.cn/info/1166/6016.htm",
+   "date": "2026-04-10",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "attachments": [
+    {
+     "name": "关于2024级数学类普通本科生大类招生专业分流情况的公示.pdf",
+     "url": "https://mi.gxu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1211070604&wbfileid=17916249"
+    }
+   ],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:20:34.381Z",
+   "unit": "数学与信息科学学院"
+  },
+  {
+   "id": "8079cd252d8dc9d8",
+   "sourceId": "life-tzgg",
+   "sourceName": "生命科学与技术学院·通知公告",
+   "school": "gxu",
+   "title": "生命科学与技术学院2026年硕士招生调剂复试成绩公示",
+   "url": "https://lst.gxu.edu.cn/info/1007/4901.htm",
+   "date": "2026-04-10",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:20:34.381Z",
+   "unit": "生命科学与技术学院"
+  },
+  {
+   "id": "cc0cb9c36bae9089",
+   "sourceId": "life-tzgg",
+   "sourceName": "生命科学与技术学院·通知公告",
+   "school": "gxu",
+   "title": "生命科学与技术学院2026年硕士研究生招生拟复试名单公示（调剂）",
+   "url": "https://lst.gxu.edu.cn/info/1007/4898.htm",
+   "date": "2026-04-09",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:20:34.381Z",
+   "unit": "生命科学与技术学院"
+  },
+  {
+   "id": "b90dbae528f19a8e",
+   "sourceId": "math-tzgg",
+   "sourceName": "数学与信息科学学院·通知公告",
+   "school": "gxu",
+   "title": "数学学院关于开展2026年普通本科生转专业工作的通知",
+   "url": "https://mi.gxu.edu.cn/info/1166/6014.htm",
+   "date": "2026-03-30",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "attachments": [
+    {
+     "name": "附件1.关于开展2026年普通本科生转专业工作的通知.rar",
+     "url": "https://mi.gxu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1211070604&wbfileid=17915577"
+    },
+    {
+     "name": "附件2.广西大学本科学生转专业实施办法.docx",
+     "url": "https://mi.gxu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1211070604&wbfileid=17915579"
+    },
+    {
+     "name": "附件3.数学学院关于本科学生转专业工作细则.docx",
+     "url": "https://mi.gxu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1211070604&wbfileid=17915578"
+    }
+   ],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:20:34.381Z",
+   "unit": "数学与信息科学学院"
+  },
+  {
+   "id": "3c156c20a0fb519f",
+   "sourceId": "life-tzgg",
+   "sourceName": "生命科学与技术学院·通知公告",
+   "school": "gxu",
+   "title": "生命科学与技术学院2026年第一批硕士研究生复试成绩公示",
+   "url": "https://lst.gxu.edu.cn/info/1007/4882.htm",
+   "date": "2026-03-30",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:20:34.381Z",
+   "unit": "生命科学与技术学院"
+  },
+  {
+   "id": "e2dac34e9f4e8f2c",
+   "sourceId": "econ-tzgg",
+   "sourceName": "工商管理学院·通知公告",
+   "school": "gxu",
+   "title": "132026-08 工商管理学院2026年转专业考核工作安排",
+   "url": "https://bs.gxu.edu.cn/info/1065/4920.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:20:34.381Z",
+   "unit": "工商管理学院"
+  },
+  {
+   "id": "ee1666c5bc4237e8",
+   "sourceId": "econ-tzgg",
+   "sourceName": "工商管理学院·通知公告",
+   "school": "gxu",
+   "title": "132026-05 广西大学工商管理学院2026年本科生转专业审核结果公示表（2026年第一轮）",
+   "url": "https://bs.gxu.edu.cn/info/1065/4676.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:20:34.381Z",
+   "unit": "工商管理学院"
+  },
+  {
+   "id": "a21110a898549b69",
+   "sourceId": "econ-tzgg",
+   "sourceName": "工商管理学院·通知公告",
+   "school": "gxu",
+   "title": "022026-04 广西大学工商管理学院2026年本科学生转专业工作细则",
+   "url": "https://bs.gxu.edu.cn/info/1065/4617.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:20:34.381Z",
+   "unit": "工商管理学院"
+  },
+  {
+   "id": "eca94f7bf5952149",
+   "sourceId": "econ-tzgg",
+   "sourceName": "工商管理学院·通知公告",
+   "school": "gxu",
+   "title": "082025-09 广西大学工商管理学院推荐2026年优秀应届本科毕业生免试攻读硕士学位研究生工作实施细则",
+   "url": "https://bs.gxu.edu.cn/info/1065/4146.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T17:20:34.381Z",
+   "unit": "工商管理学院"
+  },
+  {
+   "id": "f2de437f884571ab",
+   "sourceId": "econ-tzgg",
+   "sourceName": "工商管理学院·通知公告",
+   "school": "gxu",
+   "title": "082025-09 广西大学工商管理学院2025年本科生转专业审核结果公示表",
+   "url": "https://bs.gxu.edu.cn/info/1065/4143.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:20:34.381Z",
+   "unit": "工商管理学院"
+  },
+  {
+   "id": "f267afbcba4e4d2f",
+   "sourceId": "econ-tzgg",
+   "sourceName": "工商管理学院·通知公告",
+   "school": "gxu",
+   "title": "052025-09 工商管理学院2025年转专业考核工作安排",
+   "url": "https://bs.gxu.edu.cn/info/1065/4137.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:20:34.381Z",
+   "unit": "工商管理学院"
+  },
+  {
+   "id": "2250d9fdd0464a5c",
+   "sourceId": "econ-tzgg",
+   "sourceName": "工商管理学院·通知公告",
+   "school": "gxu",
+   "title": "142025-04 广西大学工商管理学院2025年本科学生转专业工作细则",
+   "url": "https://bs.gxu.edu.cn/info/1065/3959.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:20:34.381Z",
+   "unit": "工商管理学院"
+  },
+  {
+   "id": "f2dda6aafed4915c",
+   "sourceId": "econ-tzgg",
+   "sourceName": "工商管理学院·通知公告",
+   "school": "gxu",
+   "title": "222024-10 关于对达到最长修业年限普通本科生拟作退学处理的公示",
+   "url": "https://bs.gxu.edu.cn/info/1065/2922.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:20:34.381Z",
+   "unit": "工商管理学院"
+  },
+  {
+   "id": "759241eea19b46da",
+   "sourceId": "econ-tzgg",
+   "sourceName": "工商管理学院·通知公告",
+   "school": "gxu",
+   "title": "142024-09 广西大学工商管理学院推荐2025年优秀应届本科毕业生免试攻读硕士学位研究生工作实施细则",
+   "url": "https://bs.gxu.edu.cn/info/1065/2923.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T17:20:34.381Z",
+   "unit": "工商管理学院"
+  },
+  {
+   "id": "28e9e68fb31bf199",
+   "sourceId": "econ-tzgg",
+   "sourceName": "工商管理学院·通知公告",
+   "school": "gxu",
+   "title": "062024-09 广西大学工商管理学院2024年本科生转专业公示",
+   "url": "https://bs.gxu.edu.cn/info/1065/2924.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T17:20:34.381Z",
+   "unit": "工商管理学院"
   }
  ]
 }

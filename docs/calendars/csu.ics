@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//notice-radar//Campus DDL Calendar//ZH
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:中南大学 · DDL 日历
+X-WR-CALDESC:中南大学公开通知截止日期订阅日历（RFC 5545）
+X-WR-TIMEZONE:Asia/Shanghai
+BEGIN:VEVENT
+UID:1a3373ac65fc2664@notice-radar
+DTSTART;VALUE=DATE:20261020
+DTEND;VALUE=DATE:20261021
+SUMMARY:【截止】中南大学数学与统计学院2027年度研究生导师资格认定拟推荐名单公示
+DESCRIPTION:来源：数学与统计学院·通知公告\n原文：https://math.csu.edu.cn/info/1730/14047.htm
+URL:https://math.csu.edu.cn/info/1730/14047.htm
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:明天截止：中南大学数学与统计学院2027年度研究生导师资格认定拟推荐名单公示
+END:VALARM
+END:VEVENT
+END:VCALENDAR
