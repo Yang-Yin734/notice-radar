@@ -3,13 +3,43 @@
  "name": "大连医科大学",
  "province": "辽宁省",
  "city": "大连市",
- "generatedAt": "2026-12-30T17:27:28.644Z",
- "total": 79,
+ "generatedAt": "2026-12-30T23:07:01.983Z",
+ "total": 120,
  "bySource": [
   {
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
-   "count": 79
+   "count": 80
+  },
+  {
+   "sourceId": "marxism-tzgg",
+   "sourceName": "马克思主义学院·通知公告",
+   "count": 8
+  },
+  {
+   "sourceId": "med-tzgg",
+   "sourceName": "基础医学院·通知公告",
+   "count": 10
+  },
+  {
+   "sourceId": "pharm-tzgg",
+   "sourceName": "药学院·通知公告",
+   "count": 3
+  },
+  {
+   "sourceId": "imaging-tzgg",
+   "sourceName": "医学影像学院·通知公告",
+   "count": 5
+  },
+  {
+   "sourceId": "kyxy-tzgg",
+   "sourceName": "康养学院·通知公告",
+   "count": 6
+  },
+  {
+   "sourceId": "jianyan-tzgg",
+   "sourceName": "检验医学院·通知公告",
+   "count": 8
   }
  ],
  "units": [
@@ -19,43 +49,55 @@
    "sources": [
     "教务·通知公告"
    ],
-   "count": 79
+   "count": 80
   },
   {
    "id": "基础医学院",
    "name": "基础医学院",
-   "sources": [],
-   "count": 0
+   "sources": [
+    "基础医学院·通知公告"
+   ],
+   "count": 10
   },
   {
    "id": "检验医学院",
    "name": "检验医学院",
-   "sources": [],
-   "count": 0
-  },
-  {
-   "id": "康养学院",
-   "name": "康养学院",
-   "sources": [],
-   "count": 0
+   "sources": [
+    "检验医学院·通知公告"
+   ],
+   "count": 8
   },
   {
    "id": "马克思主义学院",
    "name": "马克思主义学院",
-   "sources": [],
-   "count": 0
+   "sources": [
+    "马克思主义学院·通知公告"
+   ],
+   "count": 8
   },
   {
-   "id": "药学院",
-   "name": "药学院",
-   "sources": [],
-   "count": 0
+   "id": "康养学院",
+   "name": "康养学院",
+   "sources": [
+    "康养学院·通知公告"
+   ],
+   "count": 6
   },
   {
    "id": "医学影像学院",
    "name": "医学影像学院",
-   "sources": [],
-   "count": 0
+   "sources": [
+    "医学影像学院·通知公告"
+   ],
+   "count": 5
+  },
+  {
+   "id": "药学院",
+   "name": "药学院",
+   "sources": [
+    "药学院·通知公告"
+   ],
+   "count": 3
   }
  ],
  "sourceCatalog": [
@@ -105,59 +147,59 @@
  "sourceChecks": {
   "jwc-tzgg": {
    "name": "教务·通知公告",
-   "checkedAt": "2026-12-30T01:39:50.044Z",
-   "lastSuccessAt": "2026-12-28T11:23:17.598Z",
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-30T23:00:17.142Z",
+   "lastSuccessAt": "2026-12-30T23:00:17.142Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 240
   },
   "med-tzgg": {
    "name": "基础医学院·通知公告",
-   "checkedAt": "2026-12-30T01:39:49.192Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-30T23:00:13.244Z",
+   "lastSuccessAt": "2026-12-30T23:00:13.244Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 10
   },
   "pharm-tzgg": {
    "name": "药学院·通知公告",
-   "checkedAt": "2026-12-30T01:39:49.192Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-30T23:00:13.244Z",
+   "lastSuccessAt": "2026-12-30T23:00:13.244Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 9
   },
   "marxism-tzgg": {
    "name": "马克思主义学院·通知公告",
-   "checkedAt": "2026-12-30T01:39:49.192Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-30T23:00:13.244Z",
+   "lastSuccessAt": "2026-12-30T23:00:13.244Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 10
   },
   "imaging-tzgg": {
    "name": "医学影像学院·通知公告",
-   "checkedAt": "2026-12-30T01:39:49.192Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-30T23:00:13.244Z",
+   "lastSuccessAt": "2026-12-30T23:00:13.244Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 5
   },
   "kyxy-tzgg": {
    "name": "康养学院·通知公告",
-   "checkedAt": "2026-12-30T01:39:49.192Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-30T23:00:13.244Z",
+   "lastSuccessAt": "2026-12-30T23:00:13.244Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 10
   },
   "jianyan-tzgg": {
    "name": "检验医学院·通知公告",
-   "checkedAt": "2026-12-30T01:39:49.192Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-30T23:00:13.244Z",
+   "lastSuccessAt": "2026-12-30T23:00:13.244Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 11
   }
  },
  "items": [
@@ -175,6 +217,714 @@
    "tier": "urgent",
    "firstSeenAt": "2026-12-28T11:23:17.601Z",
    "unit": "教务"
+  },
+  {
+   "id": "d31a16d71d4b157e",
+   "sourceId": "marxism-tzgg",
+   "sourceName": "马克思主义学院·通知公告",
+   "school": "4121010161",
+   "title": "马克思主义学院关于2026年度研究生国家奖学金评审结果公示",
+   "url": "https://marx.dmu.edu.cn/info/1006/1491.htm",
+   "date": "2026-09-14",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T23:00:13.301Z",
+   "unit": "马克思主义学院"
+  },
+  {
+   "id": "2001121f0a318011",
+   "sourceId": "marxism-tzgg",
+   "sourceName": "马克思主义学院·通知公告",
+   "school": "4121010161",
+   "title": "大连医科大学2026届马克思主义理论硕士研究生毕业论文答辩会（二）",
+   "url": "https://marx.dmu.edu.cn/info/1006/1207.htm",
+   "date": "2026-05-19",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T23:00:13.301Z",
+   "unit": "马克思主义学院"
+  },
+  {
+   "id": "9528a4fdf0ded93e",
+   "sourceId": "marxism-tzgg",
+   "sourceName": "马克思主义学院·通知公告",
+   "school": "4121010161",
+   "title": "马克思主义学院导师遴选业绩公示",
+   "url": "https://marx.dmu.edu.cn/info/1006/1204.htm",
+   "date": "2026-05-18",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T23:00:13.301Z",
+   "unit": "马克思主义学院"
+  },
+  {
+   "id": "024dceb1a503991c",
+   "sourceId": "marxism-tzgg",
+   "sourceName": "马克思主义学院·通知公告",
+   "school": "4121010161",
+   "title": "马克思主义学院关于2025年度研究生国家奖学金评审结果公示",
+   "url": "https://marx.dmu.edu.cn/info/1006/1211.htm",
+   "date": "2025-09-22",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T23:00:13.301Z",
+   "unit": "马克思主义学院"
+  },
+  {
+   "id": "84d9e7b891c4cec9",
+   "sourceId": "marxism-tzgg",
+   "sourceName": "马克思主义学院·通知公告",
+   "school": "4121010161",
+   "title": "大连医科大学2025届马克思主义理论硕士研究生毕业论文答辩会",
+   "url": "https://marx.dmu.edu.cn/info/1006/1210.htm",
+   "date": "2025-05-19",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T23:00:13.301Z",
+   "unit": "马克思主义学院"
+  },
+  {
+   "id": "d71f7de713dee8e4",
+   "sourceId": "marxism-tzgg",
+   "sourceName": "马克思主义学院·通知公告",
+   "school": "4121010161",
+   "title": "关于2024级1名硕士研究生自然辩证法课程成绩更正的公示",
+   "url": "https://marx.dmu.edu.cn/info/1006/1208.htm",
+   "date": "2025-04-22",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T23:00:13.301Z",
+   "unit": "马克思主义学院"
+  },
+  {
+   "id": "3dccbf5382d016b7",
+   "sourceId": "marxism-tzgg",
+   "sourceName": "马克思主义学院·通知公告",
+   "school": "4121010161",
+   "title": "马克思主义学院导师遴选业绩公示",
+   "url": "https://marx.dmu.edu.cn/info/1006/1199.htm",
+   "date": "2024-12-16",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T23:00:13.301Z",
+   "unit": "马克思主义学院"
+  },
+  {
+   "id": "350cbd6c7bc2be70",
+   "sourceId": "marxism-tzgg",
+   "sourceName": "马克思主义学院·通知公告",
+   "school": "4121010161",
+   "title": "马克思主义学院关于2024年度研究生国家奖学金（第二批）评审结果公示",
+   "url": "https://marx.dmu.edu.cn/info/1006/1209.htm",
+   "date": "2024-11-12",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T23:00:13.301Z",
+   "unit": "马克思主义学院"
+  },
+  {
+   "id": "897a7d09d7bcab2d",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4121010161",
+   "title": "关于2026-2027学年第1学期处级干部参加本科生期末考试巡考督查工作的通知",
+   "url": "https://jwc.dmu.edu.cn/info/1064/5228.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "attachments": [
+    {
+     "name": "附件1.大连医科大学教师监考守则.doc",
+     "url": "https://jwc.dmu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1372117337&wbfileid=14790589"
+    },
+    {
+     "name": "附件2.大连医科大学学生考场守则.doc",
+     "url": "https://jwc.dmu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1372117337&wbfileid=14790590"
+    },
+    {
+     "name": "附件3.2026-2027学年第1学期期末考试处级干部巡考督查任务一览表.xlsx",
+     "url": "https://jwc.dmu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1372117337&wbfileid=14790588"
+    },
+    {
+     "name": "附件4.巡考督查记录单.doc",
+     "url": "https://jwc.dmu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1372117337&wbfileid=14790591"
+    }
+   ],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T23:00:17.194Z",
+   "unit": "教务"
+  },
+  {
+   "id": "6b71826417e56f97",
+   "sourceId": "med-tzgg",
+   "sourceName": "基础医学院·通知公告",
+   "school": "4121010161",
+   "title": "关于2026年度研究生国家奖学金评审结果公示",
+   "url": "https://jcyxy.dmu.edu.cn/info/1013/1834.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2027-09-20",
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T23:00:13.301Z",
+   "unit": "基础医学院"
+  },
+  {
+   "id": "fa0612a6246ccca6",
+   "sourceId": "med-tzgg",
+   "sourceName": "基础医学院·通知公告",
+   "school": "4121010161",
+   "title": "基础医学院关于2026年研究生国家奖学金评审工作的通知",
+   "url": "https://jcyxy.dmu.edu.cn/info/1013/1832.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2027-09-11",
+   "attachments": [
+    {
+     "name": "附件.zip",
+     "url": "https://jcyxy.dmu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=2075952571&wbfileid=14780966"
+    }
+   ],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T23:00:13.301Z",
+   "unit": "基础医学院"
+  },
+  {
+   "id": "f9e780c902edd8f3",
+   "sourceId": "med-tzgg",
+   "sourceName": "基础医学院·通知公告",
+   "school": "4121010161",
+   "title": "基础医学院2027年推荐优秀本科毕业生免试攻读研究生业绩材料的公示",
+   "url": "https://jcyxy.dmu.edu.cn/info/1013/1830.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2027-09-04",
+   "attachments": [
+    {
+     "name": "基础医学院推免成绩公示.rar",
+     "url": "https://jcyxy.dmu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=2075952571&wbfileid=14780212"
+    }
+   ],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T23:00:13.301Z",
+   "unit": "基础医学院"
+  },
+  {
+   "id": "fb381fcce10c54e8",
+   "sourceId": "med-tzgg",
+   "sourceName": "基础医学院·通知公告",
+   "school": "4121010161",
+   "title": "基础医学院关于2026年硕士研究生导师复审业绩公示",
+   "url": "https://jcyxy.dmu.edu.cn/info/1013/1828.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "attachments": [
+    {
+     "name": "导师复审材料汇总.xls",
+     "url": "https://jcyxy.dmu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=2075952571&wbfileid=14779863"
+    }
+   ],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T23:00:13.301Z",
+   "unit": "基础医学院"
+  },
+  {
+   "id": "113d3609d233c279",
+   "sourceId": "med-tzgg",
+   "sourceName": "基础医学院·通知公告",
+   "school": "4121010161",
+   "title": "基础医学院2026年硕士研究生招生考试第二批调剂复试成绩公布",
+   "url": "https://jcyxy.dmu.edu.cn/info/1013/1004.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "attachments": [
+    {
+     "name": "附件：基础医学院2026年硕士研究生招生考试第二批调剂复试成绩.xlsx",
+     "url": "https://jcyxy.dmu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=2075952571&wbfileid=2722743"
+    }
+   ],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T23:00:13.301Z",
+   "unit": "基础医学院"
+  },
+  {
+   "id": "287b014d295e7d87",
+   "sourceId": "med-tzgg",
+   "sourceName": "基础医学院·通知公告",
+   "school": "4121010161",
+   "title": "基础医学院2026年硕士研究生招生考试第二批调剂复试名单公示",
+   "url": "https://jcyxy.dmu.edu.cn/info/1013/1021.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "attachments": [
+    {
+     "name": "大连医科大学2026年硕士研究生招生考试第二批调剂复试名单.xlsx",
+     "url": "https://jcyxy.dmu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=2075952571&wbfileid=2722778"
+    }
+   ],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T23:00:13.301Z",
+   "unit": "基础医学院"
+  },
+  {
+   "id": "04754a4e18bf79e1",
+   "sourceId": "med-tzgg",
+   "sourceName": "基础医学院·通知公告",
+   "school": "4121010161",
+   "title": "基础医学院2026年硕士研究生招生考试第二批调剂工作公告",
+   "url": "https://jcyxy.dmu.edu.cn/info/1013/1002.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "attachments": [
+    {
+     "name": "附件4《诚信复试承诺书》.docx",
+     "url": "https://jcyxy.dmu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=2075952571&wbfileid=2722741"
+    },
+    {
+     "name": "附件2大连医科大学硕士研究生招生考试考生网络远程复试保密承诺书.docx",
+     "url": "https://jcyxy.dmu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=2075952571&wbfileid=2722740"
+    },
+    {
+     "name": "附件3《思想政治素质和品德考核表》.docx",
+     "url": "https://jcyxy.dmu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=2075952571&wbfileid=2722739"
+    },
+    {
+     "name": "附件1大连医科大学硕士研究生招生考试考生网络远程复试考场规则.docx",
+     "url": "https://jcyxy.dmu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=2075952571&wbfileid=2722738"
+    }
+   ],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T23:00:13.301Z",
+   "unit": "基础医学院"
+  },
+  {
+   "id": "779c4542a1757c07",
+   "sourceId": "med-tzgg",
+   "sourceName": "基础医学院·通知公告",
+   "school": "4121010161",
+   "title": "基础医学院2026年硕士研究生招生考试第一批调剂复试成绩公布（二）",
+   "url": "https://jcyxy.dmu.edu.cn/info/1013/1023.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "attachments": [
+    {
+     "name": "附件：基础医学院2026年硕士研究生招生考试第一批调剂复试成绩（二）.xlsx",
+     "url": "https://jcyxy.dmu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=2075952571&wbfileid=2722780"
+    }
+   ],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T23:00:13.301Z",
+   "unit": "基础医学院"
+  },
+  {
+   "id": "051b37078698d75d",
+   "sourceId": "med-tzgg",
+   "sourceName": "基础医学院·通知公告",
+   "school": "4121010161",
+   "title": "基础医学院2026年硕士研究生招生考试第一批调剂复试成绩公布（一）",
+   "url": "https://jcyxy.dmu.edu.cn/info/1013/1017.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "attachments": [
+    {
+     "name": "附件：基础医学院2026年硕士研究生招生考试第一批调剂复试成绩（一）.xlsx",
+     "url": "https://jcyxy.dmu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=2075952571&wbfileid=2722774"
+    }
+   ],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T23:00:13.301Z",
+   "unit": "基础医学院"
+  },
+  {
+   "id": "2ab7916d7f1bc83d",
+   "sourceId": "med-tzgg",
+   "sourceName": "基础医学院·通知公告",
+   "school": "4121010161",
+   "title": "基础医学院2026年硕士研究生招生考试第一批调剂复试名单公示",
+   "url": "https://jcyxy.dmu.edu.cn/info/1013/1016.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "attachments": [
+    {
+     "name": "大连医科大学2026年硕士研究生招生考试第一批调剂复试名单.xlsx",
+     "url": "https://jcyxy.dmu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=2075952571&wbfileid=2722773"
+    }
+   ],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T23:00:13.301Z",
+   "unit": "基础医学院"
+  },
+  {
+   "id": "9ae0e7d828aff406",
+   "sourceId": "pharm-tzgg",
+   "sourceName": "药学院·通知公告",
+   "school": "4121010161",
+   "title": "药学院2027年接收推荐优秀本科毕业生免试攻读研究生复试成绩公布",
+   "url": "https://yaoxue.dmu.edu.cn/info/1053/1323.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "attachments": [
+    {
+     "name": "药学院2027年接收推荐优秀本科毕业生免试攻读研究生复试成绩.xlsx",
+     "url": "https://yaoxue.dmu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=2061395417&wbfileid=14786068"
+    }
+   ],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T23:00:13.301Z",
+   "unit": "药学院"
+  },
+  {
+   "id": "abd79222d43acf15",
+   "sourceId": "pharm-tzgg",
+   "sourceName": "药学院·通知公告",
+   "school": "4121010161",
+   "title": "药学院关于2026年“研究生国家奖学金”拟推荐名单公示",
+   "url": "https://yaoxue.dmu.edu.cn/info/1053/1322.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T23:00:13.301Z",
+   "unit": "药学院"
+  },
+  {
+   "id": "8affe320386359a2",
+   "sourceId": "pharm-tzgg",
+   "sourceName": "药学院·通知公告",
+   "school": "4121010161",
+   "title": "药学院2026年研究生学业奖学金获奖情况公示",
+   "url": "https://yaoxue.dmu.edu.cn/info/1053/1003.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T23:00:13.301Z",
+   "unit": "药学院"
+  },
+  {
+   "id": "b11f14924b6e35f5",
+   "sourceId": "imaging-tzgg",
+   "sourceName": "医学影像学院·通知公告",
+   "school": "4121010161",
+   "title": "医学影像学院2027年接收推荐优秀本科毕业生免试攻读研究生复试成绩公布",
+   "url": "https://imaging.dmu.edu.cn/info/1033/1412.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T23:00:13.301Z",
+   "unit": "医学影像学院"
+  },
+  {
+   "id": "4db23d693fc8a0ad",
+   "sourceId": "imaging-tzgg",
+   "sourceName": "医学影像学院·通知公告",
+   "school": "4121010161",
+   "title": "医学影像学院2026年硕士研究生（第一批调剂）招生考试复试成绩公布",
+   "url": "https://imaging.dmu.edu.cn/info/1033/1327.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T23:00:13.301Z",
+   "unit": "医学影像学院"
+  },
+  {
+   "id": "f8858980c3cabeab",
+   "sourceId": "imaging-tzgg",
+   "sourceName": "医学影像学院·通知公告",
+   "school": "4121010161",
+   "title": "大连医科大学医学影像学院2026年硕士研究生招生考试第一批调剂复试名单公示",
+   "url": "https://imaging.dmu.edu.cn/info/1033/1328.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T23:00:13.301Z",
+   "unit": "医学影像学院"
+  },
+  {
+   "id": "91bb580a9e5fb71d",
+   "sourceId": "imaging-tzgg",
+   "sourceName": "医学影像学院·通知公告",
+   "school": "4121010161",
+   "title": "医学影像学院2026年硕士研究生招生考试第一批调剂复试工作实施细则",
+   "url": "https://imaging.dmu.edu.cn/info/1033/1329.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T23:00:13.301Z",
+   "unit": "医学影像学院"
+  },
+  {
+   "id": "49f6aac78cb6b69e",
+   "sourceId": "imaging-tzgg",
+   "sourceName": "医学影像学院·通知公告",
+   "school": "4121010161",
+   "title": "医学影像学院2026年硕士研究生（一志愿）招生考试复试成绩公布",
+   "url": "https://imaging.dmu.edu.cn/info/1033/1330.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T23:00:13.301Z",
+   "unit": "医学影像学院"
+  },
+  {
+   "id": "980ac20e535ac8c7",
+   "sourceId": "kyxy-tzgg",
+   "sourceName": "康养学院·通知公告",
+   "school": "4121010161",
+   "title": "康养学院2027年接收推荐优秀本科毕业生免试攻读研究生复试成绩公布（第一批）",
+   "url": "https://kyxy.dmu.edu.cn/info/1012/1506.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T23:00:13.301Z",
+   "unit": "康养学院"
+  },
+  {
+   "id": "4f0bd89d05c7d212",
+   "sourceId": "kyxy-tzgg",
+   "sourceName": "康养学院·通知公告",
+   "school": "4121010161",
+   "title": "康养学院2026年硕士研究生招生考试第二批调剂复试成绩公布",
+   "url": "https://kyxy.dmu.edu.cn/info/1012/1437.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T23:00:13.301Z",
+   "unit": "康养学院"
+  },
+  {
+   "id": "2d12648e414092d0",
+   "sourceId": "kyxy-tzgg",
+   "sourceName": "康养学院·通知公告",
+   "school": "4121010161",
+   "title": "大连医科大学康养学院2026年硕士研究生招生考试第二批调剂复试名单",
+   "url": "https://kyxy.dmu.edu.cn/info/1012/1436.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T23:00:13.301Z",
+   "unit": "康养学院"
+  },
+  {
+   "id": "6843f30e96c5cf80",
+   "sourceId": "kyxy-tzgg",
+   "sourceName": "康养学院·通知公告",
+   "school": "4121010161",
+   "title": "康养学院2026年硕士研究生招生考试第一批调剂复试成绩公布",
+   "url": "https://kyxy.dmu.edu.cn/info/1012/1432.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T23:00:13.301Z",
+   "unit": "康养学院"
+  },
+  {
+   "id": "1fb7757a64176c60",
+   "sourceId": "kyxy-tzgg",
+   "sourceName": "康养学院·通知公告",
+   "school": "4121010161",
+   "title": "大连医科大学康养学院2026年硕士研究生招生考试第一批调剂复试名单",
+   "url": "https://kyxy.dmu.edu.cn/info/1012/1431.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T23:00:13.301Z",
+   "unit": "康养学院"
+  },
+  {
+   "id": "c6d6f6829665e866",
+   "sourceId": "kyxy-tzgg",
+   "sourceName": "康养学院·通知公告",
+   "school": "4121010161",
+   "title": "康养学院2026年硕士研究生（一志愿）招生考试复试成绩公布",
+   "url": "https://kyxy.dmu.edu.cn/info/1012/1422.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T23:00:13.301Z",
+   "unit": "康养学院"
+  },
+  {
+   "id": "90cacb56b693f67e",
+   "sourceId": "jianyan-tzgg",
+   "sourceName": "检验医学院·通知公告",
+   "school": "4121010161",
+   "title": "检验医学院2027年接收推荐优秀本科毕业生免试攻读研究生复试成绩公布",
+   "url": "https://jianyan.dmu.edu.cn/info/1001/4648.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T23:00:13.301Z",
+   "unit": "检验医学院"
+  },
+  {
+   "id": "56e6c0ccab49579b",
+   "sourceId": "jianyan-tzgg",
+   "sourceName": "检验医学院·通知公告",
+   "school": "4121010161",
+   "title": "检验医学院2026年招收攻读硕士学位研究生复试工作实施细则",
+   "url": "https://jianyan.dmu.edu.cn/info/1001/4617.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T23:00:13.301Z",
+   "unit": "检验医学院"
+  },
+  {
+   "id": "5fbf9fa01987223b",
+   "sourceId": "jianyan-tzgg",
+   "sourceName": "检验医学院·通知公告",
+   "school": "4121010161",
+   "title": "检验医学院2026年“申请-考核”制博士研究生（含硕博连读研究生）综合考核成绩公布",
+   "url": "https://jianyan.dmu.edu.cn/info/1001/4611.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T23:00:13.301Z",
+   "unit": "检验医学院"
+  },
+  {
+   "id": "e604d593b9352c73",
+   "sourceId": "jianyan-tzgg",
+   "sourceName": "检验医学院·通知公告",
+   "school": "4121010161",
+   "title": "关于检验医学院2026年博士研究生“申请-考核”制招生初审结果的公示及综合考核的通知",
+   "url": "https://jianyan.dmu.edu.cn/info/1001/4608.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T23:00:13.301Z",
+   "unit": "检验医学院"
+  },
+  {
+   "id": "2987ac270a32a201",
+   "sourceId": "jianyan-tzgg",
+   "sourceName": "检验医学院·通知公告",
+   "school": "4121010161",
+   "title": "关于推荐梁晓华、刘牟林同志参评大连医科大学研究生联合培养基地管理先进个人的公示",
+   "url": "https://jianyan.dmu.edu.cn/info/1001/4602.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T23:00:13.301Z",
+   "unit": "检验医学院"
+  },
+  {
+   "id": "205384d6789c9943",
+   "sourceId": "jianyan-tzgg",
+   "sourceName": "检验医学院·通知公告",
+   "school": "4121010161",
+   "title": "关于检验医学院2025年硕士研究生国家奖学金评审拟推荐结果的公示",
+   "url": "https://jianyan.dmu.edu.cn/info/1001/4540.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T23:00:13.301Z",
+   "unit": "检验医学院"
+  },
+  {
+   "id": "8b54b479b883ed4a",
+   "sourceId": "jianyan-tzgg",
+   "sourceName": "检验医学院·通知公告",
+   "school": "4121010161",
+   "title": "检验医学院关于推荐2026年优秀本科毕业生免试攻读研究生排名公示",
+   "url": "https://jianyan.dmu.edu.cn/info/1001/4532.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T23:00:13.301Z",
+   "unit": "检验医学院"
+  },
+  {
+   "id": "807dd911d77f9d55",
+   "sourceId": "jianyan-tzgg",
+   "sourceName": "检验医学院·通知公告",
+   "school": "4121010161",
+   "title": "关于检验医学院2025年硕士研究生学业奖学金评审结果的公示",
+   "url": "https://jianyan.dmu.edu.cn/info/1001/4472.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T23:00:13.301Z",
+   "unit": "检验医学院"
   },
   {
    "id": "31ddda6607f4df60",

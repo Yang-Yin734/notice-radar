@@ -3,13 +3,38 @@
  "name": "辽宁师范大学",
  "province": "辽宁省",
  "city": "大连市",
- "generatedAt": "2026-12-30T17:27:28.644Z",
- "total": 7,
+ "generatedAt": "2026-12-30T23:07:01.983Z",
+ "total": 31,
  "bySource": [
   {
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
    "count": 7
+  },
+  {
+   "sourceId": "chem-tzgg",
+   "sourceName": "历史文化学院·通知公告",
+   "count": 5
+  },
+  {
+   "sourceId": "foreign-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "count": 5
+  },
+  {
+   "sourceId": "math-tzgg",
+   "sourceName": "数学学院·通知公告",
+   "count": 4
+  },
+  {
+   "sourceId": "sem-tzgg",
+   "sourceName": "国际商学院·通知公告",
+   "count": 5
+  },
+  {
+   "sourceId": "life-tzgg",
+   "sourceName": "生命科学学院·通知公告",
+   "count": 5
   }
  ],
  "units": [
@@ -24,32 +49,42 @@
   {
    "id": "国际商学院",
    "name": "国际商学院",
-   "sources": [],
-   "count": 0
+   "sources": [
+    "国际商学院·通知公告"
+   ],
+   "count": 5
   },
   {
    "id": "历史文化学院",
    "name": "历史文化学院",
-   "sources": [],
-   "count": 0
+   "sources": [
+    "历史文化学院·通知公告"
+   ],
+   "count": 5
   },
   {
    "id": "生命科学学院",
    "name": "生命科学学院",
-   "sources": [],
-   "count": 0
-  },
-  {
-   "id": "数学学院",
-   "name": "数学学院",
-   "sources": [],
-   "count": 0
+   "sources": [
+    "生命科学学院·通知公告"
+   ],
+   "count": 5
   },
   {
    "id": "外国语学院",
    "name": "外国语学院",
-   "sources": [],
-   "count": 0
+   "sources": [
+    "外国语学院·通知公告"
+   ],
+   "count": 5
+  },
+  {
+   "id": "数学学院",
+   "name": "数学学院",
+   "sources": [
+    "数学学院·通知公告"
+   ],
+   "count": 4
   }
  ],
  "sourceCatalog": [
@@ -93,51 +128,51 @@
  "sourceChecks": {
   "jwc-tzgg": {
    "name": "教务·通知公告",
-   "checkedAt": "2026-12-30T01:39:59.505Z",
-   "lastSuccessAt": "2026-12-28T11:23:17.615Z",
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-30T23:00:33.446Z",
+   "lastSuccessAt": "2026-12-30T23:00:33.446Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 20
   },
   "chem-tzgg": {
    "name": "历史文化学院·通知公告",
-   "checkedAt": "2026-12-30T01:39:58.641Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-30T23:00:31.541Z",
+   "lastSuccessAt": "2026-12-30T23:00:31.541Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 10
   },
   "foreign-tzgg": {
    "name": "外国语学院·通知公告",
-   "checkedAt": "2026-12-30T01:39:58.641Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-30T23:00:31.541Z",
+   "lastSuccessAt": "2026-12-30T23:00:31.541Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 9
   },
   "math-tzgg": {
    "name": "数学学院·通知公告",
-   "checkedAt": "2026-12-30T01:39:58.641Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-30T23:00:31.541Z",
+   "lastSuccessAt": "2026-12-30T23:00:31.541Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 9
   },
   "sem-tzgg": {
    "name": "国际商学院·通知公告",
-   "checkedAt": "2026-12-30T01:39:58.641Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-30T23:00:31.541Z",
+   "lastSuccessAt": "2026-12-30T23:00:31.541Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 10
   },
   "life-tzgg": {
    "name": "生命科学学院·通知公告",
-   "checkedAt": "2026-12-30T01:39:58.641Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-30T23:00:31.541Z",
+   "lastSuccessAt": "2026-12-30T23:00:31.541Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 5
   }
  },
  "items": [
@@ -185,6 +220,93 @@
    "tier": "urgent",
    "firstSeenAt": "2026-12-28T11:23:17.619Z",
    "unit": "教务"
+  },
+  {
+   "id": "a98a19807a7df193",
+   "sourceId": "chem-tzgg",
+   "sourceName": "历史文化学院·通知公告",
+   "school": "4121010165",
+   "title": "历史文化学院2026年专业技术岗位晋级推荐排序情况公示",
+   "url": "https://lishi.lnnu.edu.cn/info/1060/2028.htm",
+   "date": "2026-12-01",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "attachments": [
+    {
+     "name": "历史文化学院2026年专业技术岗位晋级申报表.zip",
+     "url": "https://lishi.lnnu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1978841348&wbfileid=11540350"
+    }
+   ],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T23:00:31.588Z",
+   "unit": "历史文化学院"
+  },
+  {
+   "id": "94f86414cd9be82a",
+   "sourceId": "chem-tzgg",
+   "sourceName": "历史文化学院·通知公告",
+   "school": "4121010165",
+   "title": "历史文化学院2026年职称评审推荐排序情况公示",
+   "url": "https://lishi.lnnu.edu.cn/info/1060/2027.htm",
+   "date": "2026-11-30",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2026-12-03",
+   "attachments": [
+    {
+     "name": "历史文化学院.zip",
+     "url": "https://lishi.lnnu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1978841348&wbfileid=11540192"
+    }
+   ],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T23:00:31.588Z",
+   "unit": "历史文化学院"
+  },
+  {
+   "id": "ff0cff16393d91a2",
+   "sourceId": "chem-tzgg",
+   "sourceName": "历史文化学院·通知公告",
+   "school": "4121010165",
+   "title": "历史文化学院2026年参加职称评审人员代表性成果公示",
+   "url": "https://lishi.lnnu.edu.cn/info/1060/2025.htm",
+   "date": "2026-11-25",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "attachments": [
+    {
+     "name": "历史文化学院2026年参加职称评审人员代表性成果推荐表.zip",
+     "url": "https://lishi.lnnu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1978841348&wbfileid=11539719"
+    }
+   ],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T23:00:31.588Z",
+   "unit": "历史文化学院"
+  },
+  {
+   "id": "58eadb411d6de69d",
+   "sourceId": "chem-tzgg",
+   "sourceName": "历史文化学院·通知公告",
+   "school": "4121010165",
+   "title": "历史文化学院2026年专业技术岗位晋级材料公示",
+   "url": "https://lishi.lnnu.edu.cn/info/1060/2023.htm",
+   "date": "2026-11-25",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2026-11-28",
+   "attachments": [
+    {
+     "name": "历史文化学院2026年专业技术岗位晋级申报表.zip",
+     "url": "https://lishi.lnnu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1978841348&wbfileid=11539715"
+    }
+   ],
+   "actionUrl": "https://lishi.lnnu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1978841348&wbfileid=11539715",
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T23:00:31.588Z",
+   "unit": "历史文化学院"
   },
   {
    "id": "56ccf147dd8fe9d2",
@@ -245,6 +367,359 @@
    "tier": "urgent",
    "firstSeenAt": "2026-12-28T11:23:17.619Z",
    "unit": "教务"
+  },
+  {
+   "id": "7e47fbbc4e76eeff",
+   "sourceId": "chem-tzgg",
+   "sourceName": "历史文化学院·通知公告",
+   "school": "4121010165",
+   "title": "辽宁师范大学历史文化学院2025-2026年度研究生学业奖学金评选公示",
+   "url": "https://lishi.lnnu.edu.cn/info/1060/1962.htm",
+   "date": "2026-04-20",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "attachments": [
+    {
+     "name": "历史文化学院2025-2026年度研究生学业奖学金名单公示.pdf",
+     "url": "https://lishi.lnnu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1978841348&wbfileid=11507355"
+    }
+   ],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T23:00:31.588Z",
+   "unit": "历史文化学院"
+  },
+  {
+   "id": "8a0f09c4e829a79f",
+   "sourceId": "foreign-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "school": "4121010165",
+   "title": "092026-12 外国语学院2026年专业技术人员晋升岗位级别评审推荐排序情况公示",
+   "url": "https://fl.lnnu.edu.cn/info/1025/1525.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2026-12-12",
+   "attachments": [
+    {
+     "name": "外国语学院第二轮成果公示.zip",
+     "url": "https://fl.lnnu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=2085965651&wbfileid=11544319"
+    }
+   ],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T23:00:31.588Z",
+   "unit": "外国语学院"
+  },
+  {
+   "id": "6a82dc21b6dc4221",
+   "sourceId": "foreign-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "school": "4121010165",
+   "title": "012026-12 外国语学院2026年职称评审推荐排序情况公示",
+   "url": "https://fl.lnnu.edu.cn/info/1025/1521.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2026-12-04",
+   "attachments": [
+    {
+     "name": "郭家瑞基本情况.docx",
+     "url": "https://fl.lnnu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=2085965651&wbfileid=11540308"
+    }
+   ],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T23:00:31.588Z",
+   "unit": "外国语学院"
+  },
+  {
+   "id": "1daa93389ffb9ab4",
+   "sourceId": "foreign-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "school": "4121010165",
+   "title": "252026-11 外国语学院2026年参加专业技术岗位晋级人员代表性成果公示",
+   "url": "https://fl.lnnu.edu.cn/info/1025/1514.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "attachments": [
+    {
+     "name": "外国语学院2026年参加专业技术岗位晋级人员代表性成果公示.rar",
+     "url": "https://fl.lnnu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=2085965651&wbfileid=11539826"
+    }
+   ],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T23:00:31.588Z",
+   "unit": "外国语学院"
+  },
+  {
+   "id": "4884acbafd4af36a",
+   "sourceId": "foreign-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "school": "4121010165",
+   "title": "242026-11 外国语学院2026年参加职称评审人员代表性成果公示2",
+   "url": "https://fl.lnnu.edu.cn/info/1025/1513.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2027-11-27",
+   "attachments": [
+    {
+     "name": "郭家瑞 基本情况.docx",
+     "url": "https://fl.lnnu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=2085965651&wbfileid=11539669"
+    }
+   ],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T23:00:31.588Z",
+   "unit": "外国语学院"
+  },
+  {
+   "id": "694ad6acf7493a12",
+   "sourceId": "foreign-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "school": "4121010165",
+   "title": "242026-11 外国语学院2026年参加职称评审人员代表性成果公示",
+   "url": "https://fl.lnnu.edu.cn/info/1025/1512.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2027-11-27",
+   "attachments": [
+    {
+     "name": "副教授-教学科研型-赵东方-外国语学院代表性成果推荐表.xlsx",
+     "url": "https://fl.lnnu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=2085965651&wbfileid=11539646"
+    }
+   ],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T23:00:31.588Z",
+   "unit": "外国语学院"
+  },
+  {
+   "id": "a26a217a46a3bcb7",
+   "sourceId": "math-tzgg",
+   "sourceName": "数学学院·通知公告",
+   "school": "4121010165",
+   "title": "数学学院2026年专业技术岗位晋级推荐排序情况公示",
+   "url": "https://shuxue.lnnu.edu.cn/info/1043/2400.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "attachments": [
+    {
+     "name": "数学学院.zip",
+     "url": "https://shuxue.lnnu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1906444309&wbfileid=11543297"
+    }
+   ],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T23:00:31.588Z",
+   "unit": "数学学院"
+  },
+  {
+   "id": "8e9211cc25f0fea2",
+   "sourceId": "math-tzgg",
+   "sourceName": "数学学院·通知公告",
+   "school": "4121010165",
+   "title": "数学学院2026年职称评审推荐排序情况公示",
+   "url": "https://shuxue.lnnu.edu.cn/info/1043/2395.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2026-12-05",
+   "attachments": [
+    {
+     "name": "数学学院.zip",
+     "url": "https://shuxue.lnnu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1906444309&wbfileid=11540491"
+    }
+   ],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T23:00:31.588Z",
+   "unit": "数学学院"
+  },
+  {
+   "id": "dd6a74114b07b677",
+   "sourceId": "math-tzgg",
+   "sourceName": "数学学院·通知公告",
+   "school": "4121010165",
+   "title": "数学学院 2026年专业技术岗位晋级材料公示",
+   "url": "https://shuxue.lnnu.edu.cn/info/1043/2377.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T23:00:31.588Z",
+   "unit": "数学学院"
+  },
+  {
+   "id": "f6177ae43e596f47",
+   "sourceId": "math-tzgg",
+   "sourceName": "数学学院·通知公告",
+   "school": "4121010165",
+   "title": "数学学院2026年参加职称评审人员代表性成果公示",
+   "url": "https://shuxue.lnnu.edu.cn/info/1043/2371.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T23:00:31.588Z",
+   "unit": "数学学院"
+  },
+  {
+   "id": "8bab30e93ff31fbb",
+   "sourceId": "sem-tzgg",
+   "sourceName": "国际商学院·通知公告",
+   "school": "4121010165",
+   "title": "热烈祝贺我院学子在学创杯全国大学生创业综合模拟大赛中取得优异成绩！",
+   "url": "https://lnu-msu.lnnu.edu.cn/info/1053/1848.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T23:00:31.588Z",
+   "unit": "国际商学院"
+  },
+  {
+   "id": "f5cf27716702ceff",
+   "sourceId": "sem-tzgg",
+   "sourceName": "国际商学院·通知公告",
+   "school": "4121010165",
+   "title": "国际商学院2026年专业技术人员晋升岗位级别评审推荐排序情况公示",
+   "url": "https://lnu-msu.lnnu.edu.cn/info/1055/1854.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T23:00:31.588Z",
+   "unit": "国际商学院"
+  },
+  {
+   "id": "6a7407f024eb66f5",
+   "sourceId": "sem-tzgg",
+   "sourceName": "国际商学院·通知公告",
+   "school": "4121010165",
+   "title": "国际商学院2026年参加专业技术人员晋升岗位级别评审人员代表性成果公示",
+   "url": "https://lnu-msu.lnnu.edu.cn/info/1055/1852.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T23:00:31.588Z",
+   "unit": "国际商学院"
+  },
+  {
+   "id": "da00cd8b7f39ea5d",
+   "sourceId": "sem-tzgg",
+   "sourceName": "国际商学院·通知公告",
+   "school": "4121010165",
+   "title": "国际商学院拟报废固定资产公示",
+   "url": "https://lnu-msu.lnnu.edu.cn/info/1055/1849.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T23:00:31.588Z",
+   "unit": "国际商学院"
+  },
+  {
+   "id": "d26b1aa1f8e9e1a8",
+   "sourceId": "sem-tzgg",
+   "sourceName": "国际商学院·通知公告",
+   "school": "4121010165",
+   "title": "辽宁师范大学国际商学院推荐2027年免试攻读硕士研究生名单公示",
+   "url": "https://lnu-msu.lnnu.edu.cn/info/1055/1830.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T23:00:31.588Z",
+   "unit": "国际商学院"
+  },
+  {
+   "id": "3e9f0c60bc23afe8",
+   "sourceId": "life-tzgg",
+   "sourceName": "生命科学学院·通知公告",
+   "school": "4121010165",
+   "title": "生命科学学院推荐优秀应届本科毕业生免试攻读硕士研究生实施细则",
+   "url": "https://smkx.lnnu.edu.cn/info/1051/1634.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T23:00:31.588Z",
+   "unit": "生命科学学院"
+  },
+  {
+   "id": "276958b9eadecb7b",
+   "sourceId": "life-tzgg",
+   "sourceName": "生命科学学院·通知公告",
+   "school": "4121010165",
+   "title": "生命科学学院2026年专业技术岗位晋级推荐排序情况公示",
+   "url": "https://smkx.lnnu.edu.cn/info/1051/1632.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T23:00:31.588Z",
+   "unit": "生命科学学院"
+  },
+  {
+   "id": "71a9caee49bbf9c1",
+   "sourceId": "life-tzgg",
+   "sourceName": "生命科学学院·通知公告",
+   "school": "4121010165",
+   "title": "生命科学学院2026年非教师系列专业技术职务评审申报人员公示",
+   "url": "https://smkx.lnnu.edu.cn/info/1051/1630.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T23:00:31.588Z",
+   "unit": "生命科学学院"
+  },
+  {
+   "id": "41501bec3af2281c",
+   "sourceId": "life-tzgg",
+   "sourceName": "生命科学学院·通知公告",
+   "school": "4121010165",
+   "title": "生命科学学院2026年专业技术岗位晋级材料公示",
+   "url": "https://smkx.lnnu.edu.cn/info/1051/1628.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T23:00:31.588Z",
+   "unit": "生命科学学院"
+  },
+  {
+   "id": "d7ca81e9c20dce47",
+   "sourceId": "life-tzgg",
+   "sourceName": "生命科学学院·通知公告",
+   "school": "4121010165",
+   "title": "生命科学学院2026年职称评审推荐排序情况公示",
+   "url": "https://smkx.lnnu.edu.cn/info/1051/1626.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T23:00:31.588Z",
+   "unit": "生命科学学院"
   }
  ]
 }

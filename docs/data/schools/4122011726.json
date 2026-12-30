@@ -3,13 +3,18 @@
  "name": "长春大学",
  "province": "吉林省",
  "city": "长春市",
- "generatedAt": "2026-12-30T17:27:28.644Z",
- "total": 35,
+ "generatedAt": "2026-12-30T23:07:01.983Z",
+ "total": 40,
  "bySource": [
   {
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
    "count": 9
+  },
+  {
+   "sourceId": "cs-tzgg",
+   "sourceName": "计算机科学技术学院、网络安全学院·通知公告",
+   "count": 5
   },
   {
    "sourceId": "sem-tzgg",
@@ -58,6 +63,14 @@
    "count": 8
   },
   {
+   "id": "计算机科学技术学院、网络安全学院",
+   "name": "计算机科学技术学院、网络安全学院",
+   "sources": [
+    "计算机科学技术学院、网络安全学院·通知公告"
+   ],
+   "count": 5
+  },
+  {
    "id": "机械与车辆工程学院",
    "name": "机械与车辆工程学院",
    "sources": [
@@ -72,12 +85,6 @@
     "外国语学院·通知公告"
    ],
    "count": 4
-  },
-  {
-   "id": "计算机科学技术学院、网络安全学院",
-   "name": "计算机科学技术学院、网络安全学院",
-   "sources": [],
-   "count": 0
   }
  ],
  "sourceCatalog": [
@@ -121,48 +128,48 @@
  "sourceChecks": {
   "jwc-tzgg": {
    "name": "教务·通知公告",
-   "checkedAt": "2026-12-30T01:43:32.054Z",
+   "checkedAt": "2026-12-30T23:03:57.237Z",
    "lastSuccessAt": "2026-12-30T01:43:32.054Z",
-   "outcome": "ok",
-   "status": 200,
-   "items": 10
+   "outcome": "network",
+   "status": null,
+   "items": 0
   },
   "sem-tzgg": {
    "name": "管理学院·通知公告",
-   "checkedAt": "2026-12-30T01:43:30.158Z",
-   "lastSuccessAt": "2026-12-30T01:43:30.158Z",
+   "checkedAt": "2026-12-30T23:03:53.460Z",
+   "lastSuccessAt": "2026-12-30T23:03:53.460Z",
    "outcome": "ok",
    "status": 200,
    "items": 18
   },
   "cs-tzgg": {
    "name": "计算机科学技术学院、网络安全学院·通知公告",
-   "checkedAt": "2026-12-30T01:43:30.158Z",
-   "lastSuccessAt": null,
+   "checkedAt": "2026-12-30T23:03:53.460Z",
+   "lastSuccessAt": "2026-12-30T23:03:53.460Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 20
+  },
+  "ee-tzgg": {
+   "name": "电子信息工程学院·通知公告",
+   "checkedAt": "2026-12-30T23:03:53.460Z",
+   "lastSuccessAt": "2026-12-30T01:43:30.158Z",
    "outcome": "network",
    "status": null,
    "items": 0
   },
-  "ee-tzgg": {
-   "name": "电子信息工程学院·通知公告",
-   "checkedAt": "2026-12-30T01:43:30.158Z",
-   "lastSuccessAt": "2026-12-30T01:43:30.158Z",
-   "outcome": "ok",
-   "status": 200,
-   "items": 10
-  },
   "foreign-tzgg": {
    "name": "外国语学院·通知公告",
-   "checkedAt": "2026-12-30T01:43:30.158Z",
-   "lastSuccessAt": "2026-12-30T01:43:30.158Z",
+   "checkedAt": "2026-12-30T23:03:53.460Z",
+   "lastSuccessAt": "2026-12-30T23:03:53.460Z",
    "outcome": "ok",
    "status": 200,
    "items": 8
   },
   "me-tzgg": {
    "name": "机械与车辆工程学院·通知公告",
-   "checkedAt": "2026-12-30T01:43:30.158Z",
-   "lastSuccessAt": "2026-12-30T01:43:30.158Z",
+   "checkedAt": "2026-12-30T23:03:53.460Z",
+   "lastSuccessAt": "2026-12-30T23:03:53.460Z",
    "outcome": "ok",
    "status": 200,
    "items": 23
@@ -230,6 +237,21 @@
    "unit": "教务"
   },
   {
+   "id": "de401bd0eb26b955",
+   "sourceId": "cs-tzgg",
+   "sourceName": "计算机科学技术学院、网络安全学院·通知公告",
+   "school": "4122011726",
+   "title": "2027年转专业情况简介",
+   "url": "https://cst.ccu.edu.cn/info/1035/7944.htm",
+   "date": "2026-12-04",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T23:03:53.518Z",
+   "unit": "计算机科学技术学院、网络安全学院"
+  },
+  {
    "id": "91d63cad539858e4",
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
@@ -268,6 +290,21 @@
    "tier": "digest",
    "firstSeenAt": "2026-12-30T01:43:30.211Z",
    "unit": "管理学院"
+  },
+  {
+   "id": "ca25dd5538449863",
+   "sourceId": "cs-tzgg",
+   "sourceName": "计算机科学技术学院、网络安全学院·通知公告",
+   "school": "4122011726",
+   "title": "2026-2027-1计算机科学技术学院学分认定信息公示",
+   "url": "https://cst.ccu.edu.cn/info/1035/7854.htm",
+   "date": "2026-11-17",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T23:03:53.518Z",
+   "unit": "计算机科学技术学院、网络安全学院"
   },
   {
    "id": "96fed90e864bb8d5",
@@ -316,6 +353,51 @@
    "tier": "digest",
    "firstSeenAt": "2026-12-14T00:16:58.052Z",
    "unit": "教务"
+  },
+  {
+   "id": "795fa06756313c8c",
+   "sourceId": "cs-tzgg",
+   "sourceName": "计算机科学技术学院、网络安全学院·通知公告",
+   "school": "4122011726",
+   "title": "促就业 | 学院召开 2027 届毕业生就业工作推进会",
+   "url": "https://cst.ccu.edu.cn/info/1011/7834.htm",
+   "date": "2026-11-11",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T23:03:53.518Z",
+   "unit": "计算机科学技术学院、网络安全学院"
+  },
+  {
+   "id": "d452a3ced97b2f85",
+   "sourceId": "cs-tzgg",
+   "sourceName": "计算机科学技术学院、网络安全学院·通知公告",
+   "school": "4122011726",
+   "title": "计算机科学技术学院申请补办学生证学生信息公示",
+   "url": "https://cst.ccu.edu.cn/info/1035/7644.htm",
+   "date": "2026-09-14",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T23:03:53.518Z",
+   "unit": "计算机科学技术学院、网络安全学院"
+  },
+  {
+   "id": "4ada10a5e53aa676",
+   "sourceId": "cs-tzgg",
+   "sourceName": "计算机科学技术学院、网络安全学院·通知公告",
+   "school": "4122011726",
+   "title": "计算机科学技术学院2026年转专业预科生审核结果公示",
+   "url": "https://cst.ccu.edu.cn/info/1035/7504.htm",
+   "date": "2026-07-16",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T23:03:53.518Z",
+   "unit": "计算机科学技术学院、网络安全学院"
   },
   {
    "id": "3d8ed207aad1f265",

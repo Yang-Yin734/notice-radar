@@ -3,9 +3,14 @@
  "name": "锦州医科大学",
  "province": "辽宁省",
  "city": "锦州市",
- "generatedAt": "2026-12-30T17:27:28.644Z",
- "total": 15,
+ "generatedAt": "2026-12-30T23:07:01.983Z",
+ "total": 16,
  "bySource": [
+  {
+   "sourceId": "pharm-tzgg",
+   "sourceName": "药学院·通知公告",
+   "count": 3
+  },
   {
    "sourceId": "food-tzgg",
    "sourceName": "食品与健康学院·通知公告",
@@ -20,11 +25,6 @@
    "sourceId": "med-tzgg",
    "sourceName": "智能医学学院·通知公告",
    "count": 6
-  },
-  {
-   "sourceId": "pharm-tzgg",
-   "sourceName": "药学院·通知公告",
-   "count": 2
   },
   {
    "sourceId": "jzmu2h-tzgg",
@@ -50,18 +50,18 @@
    "count": 4
   },
   {
-   "id": "教务",
-   "name": "教务",
-   "sources": [
-    "教务·通知公告"
-   ],
-   "count": 2
-  },
-  {
    "id": "药学院",
    "name": "药学院",
    "sources": [
     "药学院·通知公告"
+   ],
+   "count": 3
+  },
+  {
+   "id": "教务",
+   "name": "教务",
+   "sources": [
+    "教务·通知公告"
    ],
    "count": 2
   },
@@ -133,7 +133,7 @@
  "sourceChecks": {
   "jwc-tzgg": {
    "name": "教务·通知公告",
-   "checkedAt": "2026-12-30T01:39:45.990Z",
+   "checkedAt": "2026-12-30T23:00:05.032Z",
    "lastSuccessAt": "2026-12-28T01:39:55.325Z",
    "outcome": "network",
    "status": null,
@@ -141,23 +141,23 @@
   },
   "med-tzgg": {
    "name": "智能医学学院·通知公告",
-   "checkedAt": "2026-12-30T01:39:44.902Z",
-   "lastSuccessAt": "2026-12-30T01:39:44.902Z",
+   "checkedAt": "2026-12-30T23:00:03.596Z",
+   "lastSuccessAt": "2026-12-30T23:00:03.596Z",
    "outcome": "ok",
    "status": 200,
    "items": 27
   },
   "pharm-tzgg": {
    "name": "药学院·通知公告",
-   "checkedAt": "2026-12-30T01:39:44.902Z",
-   "lastSuccessAt": "2026-12-30T01:39:44.902Z",
+   "checkedAt": "2026-12-30T23:00:03.596Z",
+   "lastSuccessAt": "2026-12-30T23:00:03.596Z",
    "outcome": "ok",
    "status": 200,
    "items": 37
   },
   "jzmu2h-tzgg": {
    "name": "口腔医学院·通知公告",
-   "checkedAt": "2026-12-30T01:39:44.902Z",
+   "checkedAt": "2026-12-30T23:00:03.596Z",
    "lastSuccessAt": null,
    "outcome": "network",
    "status": null,
@@ -165,7 +165,7 @@
   },
   "nursing-tzgg": {
    "name": "护理学院·通知公告",
-   "checkedAt": "2026-12-30T01:39:44.902Z",
+   "checkedAt": "2026-12-30T23:00:03.596Z",
    "lastSuccessAt": null,
    "outcome": "network",
    "status": null,
@@ -173,22 +173,44 @@
   },
   "jcxy-tzgg": {
    "name": "基础医学院·通知公告",
-   "checkedAt": "2026-12-30T01:39:44.902Z",
-   "lastSuccessAt": "2026-12-30T01:39:44.902Z",
+   "checkedAt": "2026-12-30T23:00:03.596Z",
+   "lastSuccessAt": "2026-12-30T23:00:03.596Z",
    "outcome": "ok",
    "status": 200,
    "items": 15
   },
   "food-tzgg": {
    "name": "食品与健康学院·通知公告",
-   "checkedAt": "2026-12-30T01:39:44.902Z",
-   "lastSuccessAt": "2026-12-30T01:39:44.902Z",
+   "checkedAt": "2026-12-30T23:00:03.596Z",
+   "lastSuccessAt": "2026-12-30T23:00:03.596Z",
    "outcome": "ok",
    "status": 200,
    "items": 15
   }
  },
  "items": [
+  {
+   "id": "ba137dec8c4daeaa",
+   "sourceId": "pharm-tzgg",
+   "sourceName": "药学院·通知公告",
+   "school": "4121010160",
+   "title": "关于学校2027年辽宁省选调生推荐报名人选的公示",
+   "url": "https://yxy.jzmu.edu.cn/info/1073/2877.htm",
+   "date": "2026-12-29",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "attachments": [
+    {
+     "name": "锦州医科大学2027年辽宁省选调生推荐报名人选情况汇总表.pdf",
+     "url": "https://yxy.jzmu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1837655705&wbfileid=3765491"
+    }
+   ],
+   "actionUrl": "https://yxy.jzmu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1837655705&wbfileid=3765491",
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T23:00:03.655Z",
+   "unit": "药学院"
+  },
   {
    "id": "d936e5e3858c08e9",
    "sourceId": "food-tzgg",

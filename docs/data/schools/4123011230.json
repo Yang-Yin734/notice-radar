@@ -3,16 +3,55 @@
  "name": "齐齐哈尔医学院",
  "province": "黑龙江省",
  "city": "齐齐哈尔市",
- "generatedAt": "2026-12-30T17:27:28.644Z",
- "total": 4,
+ "generatedAt": "2026-12-30T23:07:01.983Z",
+ "total": 32,
  "bySource": [
+  {
+   "sourceId": "nursing-tzgg",
+   "sourceName": "护理学院·通知公告",
+   "count": 8
+  },
+  {
+   "sourceId": "med-tzgg",
+   "sourceName": "医学技术学院·通知公告",
+   "count": 9
+  },
   {
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
    "count": 4
+  },
+  {
+   "sourceId": "pharm-tzgg",
+   "sourceName": "药学院·通知公告",
+   "count": 11
   }
  ],
  "units": [
+  {
+   "id": "药学院",
+   "name": "药学院",
+   "sources": [
+    "药学院·通知公告"
+   ],
+   "count": 11
+  },
+  {
+   "id": "医学技术学院",
+   "name": "医学技术学院",
+   "sources": [
+    "医学技术学院·通知公告"
+   ],
+   "count": 9
+  },
+  {
+   "id": "护理学院",
+   "name": "护理学院",
+   "sources": [
+    "护理学院·通知公告"
+   ],
+   "count": 8
+  },
   {
    "id": "教务",
    "name": "教务",
@@ -20,24 +59,6 @@
     "教务·通知公告"
    ],
    "count": 4
-  },
-  {
-   "id": "护理学院",
-   "name": "护理学院",
-   "sources": [],
-   "count": 0
-  },
-  {
-   "id": "药学院",
-   "name": "药学院",
-   "sources": [],
-   "count": 0
-  },
-  {
-   "id": "医学技术学院",
-   "name": "医学技术学院",
-   "sources": [],
-   "count": 0
   }
  ],
  "sourceCatalog": [
@@ -69,14 +90,176 @@
  "sourceChecks": {
   "jwc-tzgg": {
    "name": "教务·通知公告",
-   "checkedAt": "2026-12-29T03:35:59.232Z",
-   "lastSuccessAt": "2026-12-29T03:35:59.232Z",
+   "checkedAt": "2026-12-30T23:06:07.314Z",
+   "lastSuccessAt": "2026-12-30T23:06:07.314Z",
    "outcome": "ok",
    "status": 200,
    "items": 22
+  },
+  "med-tzgg": {
+   "name": "医学技术学院·通知公告",
+   "checkedAt": "2026-12-30T23:06:02.847Z",
+   "lastSuccessAt": "2026-12-30T23:06:02.847Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 14
+  },
+  "nursing-tzgg": {
+   "name": "护理学院·通知公告",
+   "checkedAt": "2026-12-30T23:06:02.847Z",
+   "lastSuccessAt": "2026-12-30T23:06:02.847Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 14
+  },
+  "pharm-tzgg": {
+   "name": "药学院·通知公告",
+   "checkedAt": "2026-12-30T23:06:02.847Z",
+   "lastSuccessAt": "2026-12-30T23:06:02.847Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 12
   }
  },
  "items": [
+  {
+   "id": "a15b86797e7f7875",
+   "sourceId": "nursing-tzgg",
+   "sourceName": "护理学院·通知公告",
+   "school": "4123011230",
+   "title": "预备党员转正公示",
+   "url": "https://huli.qmu.edu.cn/2026/1223/c2067a213216/page.htm",
+   "date": "2026-12-23",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T23:06:02.906Z",
+   "unit": "护理学院"
+  },
+  {
+   "id": "6f53a82dc0a0f5b4",
+   "sourceId": "med-tzgg",
+   "sourceName": "医学技术学院·通知公告",
+   "school": "4123011230",
+   "title": "医学技术学院 2026 年度“筑梦奖学金”拟推荐学生名单公示",
+   "url": "https://meditech.qmu.edu.cn/2026/1218/c1461a213135/page.htm",
+   "date": "2026-12-18",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T23:06:02.906Z",
+   "unit": "医学技术学院"
+  },
+  {
+   "id": "8e9a3fc76bd82688",
+   "sourceId": "nursing-tzgg",
+   "sourceName": "护理学院·通知公告",
+   "school": "4123011230",
+   "title": "护理学院关于2026年 “筑梦奖学金”的公示",
+   "url": "https://huli.qmu.edu.cn/2026/1218/c2067a213143/page.htm",
+   "date": "2026-12-18",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T23:06:02.906Z",
+   "unit": "护理学院"
+  },
+  {
+   "id": "a9ff134e31578bb8",
+   "sourceId": "nursing-tzgg",
+   "sourceName": "护理学院·通知公告",
+   "school": "4123011230",
+   "title": "护理学院2026年院级教学成果奖公示",
+   "url": "https://huli.qmu.edu.cn/2026/1216/c2067a213090/page.htm",
+   "date": "2026-12-16",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T23:06:02.906Z",
+   "unit": "护理学院"
+  },
+  {
+   "id": "d024cc4ff28a0a1b",
+   "sourceId": "med-tzgg",
+   "sourceName": "医学技术学院·通知公告",
+   "school": "4123011230",
+   "title": "关于2026年院级教学成果奖推荐结果的公示",
+   "url": "https://meditech.qmu.edu.cn/2026/1215/c1461a213054/page.htm",
+   "date": "2026-12-15",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T23:06:02.906Z",
+   "unit": "医学技术学院"
+  },
+  {
+   "id": "4614b4dbfb294060",
+   "sourceId": "med-tzgg",
+   "sourceName": "医学技术学院·通知公告",
+   "school": "4123011230",
+   "title": "关于2027届毕业生进行毕业论文选题、开题的通知",
+   "url": "https://meditech.qmu.edu.cn/2026/1211/c1461a212985/page.htm",
+   "date": "2026-12-11",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "attachments": [
+    {
+     "name": "附件1：2027届毕业生毕业论文开题答辩分组名单 .xlsx",
+     "url": "https://meditech.qmu.edu.cn/_upload/article/files/d4/02/790627e94b1f83b97affdf37d863/aec76b86-3a52-48ad-85b6-2c38efa025b1.xlsx"
+    },
+    {
+     "name": "附件2：毕业论文选题申请表.docx",
+     "url": "https://meditech.qmu.edu.cn/_upload/article/files/d4/02/790627e94b1f83b97affdf37d863/22597a21-c222-4189-ab01-f1eb8dd4fb6f.docx"
+    },
+    {
+     "name": "附件3：本科毕业论文（设计）开题报告 带批注.docx",
+     "url": "https://meditech.qmu.edu.cn/_upload/article/files/d4/02/790627e94b1f83b97affdf37d863/42ac6123-6e31-4949-8b7b-5f6b36a8b3fe.docx"
+    },
+    {
+     "name": "附件4：2024-2026届毕业论文题目汇总-生物医学工程.xlsx",
+     "url": "https://meditech.qmu.edu.cn/_upload/article/files/d4/02/790627e94b1f83b97affdf37d863/f0185d3a-2b1c-4a83-b802-2516e262c745.xlsx"
+    }
+   ],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T23:06:02.906Z",
+   "unit": "医学技术学院"
+  },
+  {
+   "id": "971a7b8f5cb31217",
+   "sourceId": "nursing-tzgg",
+   "sourceName": "护理学院·通知公告",
+   "school": "4123011230",
+   "title": "关于召开2026年下半年全国大学外语等级考试暨期末考试考务培训会的通知",
+   "url": "https://huli.qmu.edu.cn/2026/1211/c2067a212987/page.htm",
+   "date": "2026-12-11",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T23:06:02.906Z",
+   "unit": "护理学院"
+  },
+  {
+   "id": "c39625885ad4e7b6",
+   "sourceId": "nursing-tzgg",
+   "sourceName": "护理学院·通知公告",
+   "school": "4123011230",
+   "title": "拟接收预备党员公示",
+   "url": "https://huli.qmu.edu.cn/2026/1209/c2067a212938/page.htm",
+   "date": "2026-12-09",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T23:06:02.906Z",
+   "unit": "护理学院"
+  },
   {
    "id": "cabbff4d4d4ad4a8",
    "sourceId": "jwc-tzgg",
@@ -123,6 +306,126 @@
    "unit": "教务"
   },
   {
+   "id": "5f3e0724fa5e5a90",
+   "sourceId": "med-tzgg",
+   "sourceName": "医学技术学院·通知公告",
+   "school": "4123011230",
+   "title": "预备党员转正公示",
+   "url": "https://meditech.qmu.edu.cn/2026/1203/c1461a212815/page.htm",
+   "date": "2026-12-03",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T23:06:02.906Z",
+   "unit": "医学技术学院"
+  },
+  {
+   "id": "4b3ddeed646b6d78",
+   "sourceId": "nursing-tzgg",
+   "sourceName": "护理学院·通知公告",
+   "school": "4123011230",
+   "title": "护理学院首届教案设计比赛结果公示",
+   "url": "https://huli.qmu.edu.cn/2026/1202/c2067a212734/page.htm",
+   "date": "2026-12-02",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T23:06:02.906Z",
+   "unit": "护理学院"
+  },
+  {
+   "id": "d870f4e7c859941b",
+   "sourceId": "nursing-tzgg",
+   "sourceName": "护理学院·通知公告",
+   "school": "4123011230",
+   "title": "拟接收预备党员公示",
+   "url": "https://huli.qmu.edu.cn/2026/1201/c2067a212693/page.htm",
+   "date": "2026-12-01",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T23:06:02.906Z",
+   "unit": "护理学院"
+  },
+  {
+   "id": "5c9d70ae1acb36c2",
+   "sourceId": "med-tzgg",
+   "sourceName": "医学技术学院·通知公告",
+   "school": "4123011230",
+   "title": "接收预备党员公示",
+   "url": "https://meditech.qmu.edu.cn/2026/1118/c1461a212365/page.htm",
+   "date": "2026-11-18",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T23:06:02.906Z",
+   "unit": "医学技术学院"
+  },
+  {
+   "id": "267c2c169c2d58b1",
+   "sourceId": "nursing-tzgg",
+   "sourceName": "护理学院·通知公告",
+   "school": "4123011230",
+   "title": "护理学院2026年专业技术职务初级评审结果公示",
+   "url": "https://huli.qmu.edu.cn/2026/1118/c2067a212392/page.htm",
+   "date": "2026-11-18",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T23:06:02.906Z",
+   "unit": "护理学院"
+  },
+  {
+   "id": "8828bcceb15cebef",
+   "sourceId": "med-tzgg",
+   "sourceName": "医学技术学院·通知公告",
+   "school": "4123011230",
+   "title": "医学技术学院关于2026年专业技术职务评聘初评结果的公示",
+   "url": "https://meditech.qmu.edu.cn/2026/1117/c1461a212345/page.htm",
+   "date": "2026-11-17",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T23:06:02.906Z",
+   "unit": "医学技术学院"
+  },
+  {
+   "id": "af7c7d700cfa4b13",
+   "sourceId": "med-tzgg",
+   "sourceName": "医学技术学院·通知公告",
+   "school": "4123011230",
+   "title": "医学技术学院关于2026年专业技术职务评聘资格审查结果的公示",
+   "url": "https://meditech.qmu.edu.cn/2026/1112/c1461a212240/page.htm",
+   "date": "2026-11-12",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T23:06:02.906Z",
+   "unit": "医学技术学院"
+  },
+  {
+   "id": "2f782146eadb5f4d",
+   "sourceId": "med-tzgg",
+   "sourceName": "医学技术学院·通知公告",
+   "school": "4123011230",
+   "title": "医学技术学院2025-2026学年研究生先进班级、三好学生、优秀学生干部公示",
+   "url": "https://meditech.qmu.edu.cn/2026/1106/c1461a211968/page.htm",
+   "date": "2026-11-06",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T23:06:02.906Z",
+   "unit": "医学技术学院"
+  },
+  {
    "id": "66871949342ec36c",
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
@@ -136,6 +439,204 @@
    "tier": "urgent",
    "firstSeenAt": "2026-12-14T04:00:15.001Z",
    "unit": "教务"
+  },
+  {
+   "id": "af86ac9c251ee8e5",
+   "sourceId": "med-tzgg",
+   "sourceName": "医学技术学院·通知公告",
+   "school": "4123011230",
+   "title": "医学技术学院关于启动2027届毕业生学位论文工作的通知",
+   "url": "https://meditech.qmu.edu.cn/2026/1027/c1461a211672/page.htm",
+   "date": "2026-10-27",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "attachments": [
+    {
+     "name": "附件1：医学技术学院2027届本科毕业论文工作实施方案.doc",
+     "url": "https://meditech.qmu.edu.cn/_upload/article/files/fb/0a/65b18ec34c6ca4ae21755302f40a/ae3e14ae-dcd9-4060-8a98-32b4437dc8e2.doc"
+    },
+    {
+     "name": "附件2：医学技术学院2027届毕业生毕业论文工作流程.doc",
+     "url": "https://meditech.qmu.edu.cn/_upload/article/files/fb/0a/65b18ec34c6ca4ae21755302f40a/12f7b192-edf6-4516-8575-9a0541740bc3.doc"
+    },
+    {
+     "name": "附件3：医学技术学院2027届毕业生毕业论文本部副导师名额分配表.xlsx",
+     "url": "https://meditech.qmu.edu.cn/_upload/article/files/fb/0a/65b18ec34c6ca4ae21755302f40a/ae1cae57-180b-4aa3-8f59-e470f7b21226.xlsx"
+    },
+    {
+     "name": "附件4：医学技术学院2027届毕业生毕业论文实习地主指导教师报表.xlsx",
+     "url": "https://meditech.qmu.edu.cn/_upload/article/files/fb/0a/65b18ec34c6ca4ae21755302f40a/b437898a-2d03-4c98-914e-2dc689d20eb4.xlsx"
+    }
+   ],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T23:06:02.906Z",
+   "unit": "医学技术学院"
+  },
+  {
+   "id": "d656d6a776e33b9a",
+   "sourceId": "pharm-tzgg",
+   "sourceName": "药学院·通知公告",
+   "school": "4123011230",
+   "title": "关于2025-2026学年第一学期奖学金评选结果公示",
+   "url": "https://yaoxue.qmu.edu.cn/2026/0407/c7644a204402/page.htm",
+   "date": "2026-04-07",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T23:06:02.906Z",
+   "unit": "药学院"
+  },
+  {
+   "id": "ba51565f464c9e4a",
+   "sourceId": "pharm-tzgg",
+   "sourceName": "药学院·通知公告",
+   "school": "4123011230",
+   "title": "关于2025“中国大学生自强之星”奖学金候选人推荐结果的公示",
+   "url": "https://yaoxue.qmu.edu.cn/2025/1218/c7644a203967/page.htm",
+   "date": "2025-12-18",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T23:06:02.906Z",
+   "unit": "药学院"
+  },
+  {
+   "id": "25d3478864de843b",
+   "sourceId": "pharm-tzgg",
+   "sourceName": "药学院·通知公告",
+   "school": "4123011230",
+   "title": "关于做好2025年临床药学专业毕业考试工作的通知",
+   "url": "https://yaoxue.qmu.edu.cn/2025/0512/c7644a203955/page.htm",
+   "date": "2025-05-12",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T23:06:02.906Z",
+   "unit": "药学院"
+  },
+  {
+   "id": "7a4655bdc6ac5650",
+   "sourceId": "pharm-tzgg",
+   "sourceName": "药学院·通知公告",
+   "school": "4123011230",
+   "title": "关于2025年省级、校级优秀毕业生推荐人选公示",
+   "url": "https://yaoxue.qmu.edu.cn/2025/0407/c7644a203956/page.htm",
+   "date": "2025-04-07",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T23:06:02.906Z",
+   "unit": "药学院"
+  },
+  {
+   "id": "c27b0c7908033897",
+   "sourceId": "pharm-tzgg",
+   "sourceName": "药学院·通知公告",
+   "school": "4123011230",
+   "title": "关于2024-2025学年第一学期奖学金结果公示",
+   "url": "https://yaoxue.qmu.edu.cn/2025/0326/c7644a203957/page.htm",
+   "date": "2025-03-26",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T23:06:02.906Z",
+   "unit": "药学院"
+  },
+  {
+   "id": "c6798c11c70cfa69",
+   "sourceId": "pharm-tzgg",
+   "sourceName": "药学院·通知公告",
+   "school": "4123011230",
+   "title": "齐齐哈尔医学院药学院2024年度秋季发展团员名单公式",
+   "url": "https://yaoxue.qmu.edu.cn/2024/1227/c7644a203958/page.htm",
+   "date": "2024-12-27",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T23:06:02.906Z",
+   "unit": "药学院"
+  },
+  {
+   "id": "b5f4dd085e4db39e",
+   "sourceId": "pharm-tzgg",
+   "sourceName": "药学院·通知公告",
+   "school": "4123011230",
+   "title": "关于药学院2023级本科申请转专业学生综合成绩的公示",
+   "url": "https://yaoxue.qmu.edu.cn/2024/1105/c7644a203959/page.htm",
+   "date": "2024-11-05",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T23:06:02.906Z",
+   "unit": "药学院"
+  },
+  {
+   "id": "d886b48084141a0e",
+   "sourceId": "pharm-tzgg",
+   "sourceName": "药学院·通知公告",
+   "school": "4123011230",
+   "title": "关于2024年药学院励志奖学金推荐结果的公示",
+   "url": "https://yaoxue.qmu.edu.cn/2024/1101/c7644a203960/page.htm",
+   "date": "2024-11-01",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T23:06:02.906Z",
+   "unit": "药学院"
+  },
+  {
+   "id": "1bccbd79444f50ef",
+   "sourceId": "pharm-tzgg",
+   "sourceName": "药学院·通知公告",
+   "school": "4123011230",
+   "title": "关于2024年药学院国家奖学金评选结果的公示",
+   "url": "https://yaoxue.qmu.edu.cn/2024/1101/c7644a203961/page.htm",
+   "date": "2024-11-01",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T23:06:02.906Z",
+   "unit": "药学院"
+  },
+  {
+   "id": "0473a2e28b12466c",
+   "sourceId": "pharm-tzgg",
+   "sourceName": "药学院·通知公告",
+   "school": "4123011230",
+   "title": "关于2024年药学院国家助学金推荐结果的公示",
+   "url": "https://yaoxue.qmu.edu.cn/2024/1101/c7644a203962/page.htm",
+   "date": "2024-11-01",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T23:06:02.906Z",
+   "unit": "药学院"
+  },
+  {
+   "id": "265330886ffa03a7",
+   "sourceId": "pharm-tzgg",
+   "sourceName": "药学院·通知公告",
+   "school": "4123011230",
+   "title": "关于2023届药学类专业分流结果的公示",
+   "url": "https://yaoxue.qmu.edu.cn/2024/1028/c7644a203963/page.htm",
+   "date": "2024-10-28",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T23:06:02.906Z",
+   "unit": "药学院"
   }
  ]
 }
