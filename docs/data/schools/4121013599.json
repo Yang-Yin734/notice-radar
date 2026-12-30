@@ -3,9 +3,14 @@
  "name": "大连艺术学院",
  "province": "辽宁省",
  "city": "大连市",
- "generatedAt": "2026-12-29T20:36:28.244Z",
- "total": 5,
+ "generatedAt": "2026-12-30T01:43:46.462Z",
+ "total": 12,
  "bySource": [
+  {
+   "sourceId": "cyy-tzgg",
+   "sourceName": "创新创业学院·通知公告",
+   "count": 7
+  },
   {
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
@@ -14,18 +19,20 @@
  ],
  "units": [
   {
+   "id": "创新创业学院",
+   "name": "创新创业学院",
+   "sources": [
+    "创新创业学院·通知公告"
+   ],
+   "count": 7
+  },
+  {
    "id": "教务",
    "name": "教务",
    "sources": [
     "教务·通知公告"
    ],
    "count": 5
-  },
-  {
-   "id": "创新创业学院",
-   "name": "创新创业学院",
-   "sources": [],
-   "count": 0
   },
   {
    "id": "服装学院",
@@ -81,14 +88,157 @@
  "sourceChecks": {
   "jwc-tzgg": {
    "name": "教务·通知公告",
-   "checkedAt": "2026-12-28T11:23:19.229Z",
-   "lastSuccessAt": "2026-12-28T11:23:19.229Z",
+   "checkedAt": "2026-12-30T01:41:12.497Z",
+   "lastSuccessAt": "2026-12-30T01:41:12.497Z",
    "outcome": "ok",
    "status": 200,
    "items": 19
+  },
+  "cyy-tzgg": {
+   "name": "创新创业学院·通知公告",
+   "checkedAt": "2026-12-30T01:41:10.804Z",
+   "lastSuccessAt": "2026-12-30T01:41:10.804Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 25
+  },
+  "sem-tzgg": {
+   "name": "文化艺术管理学院·通知公告",
+   "checkedAt": "2026-12-30T01:41:10.804Z",
+   "lastSuccessAt": "2026-12-30T01:41:10.804Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 5
+  },
+  "education-tzgg": {
+   "name": "素质教育学院·通知公告",
+   "checkedAt": "2026-12-30T01:41:10.804Z",
+   "lastSuccessAt": null,
+   "outcome": "network",
+   "status": null,
+   "items": 0
+  },
+  "fzxy-tzgg": {
+   "name": "服装学院·通知公告",
+   "checkedAt": "2026-12-30T01:41:10.804Z",
+   "lastSuccessAt": null,
+   "outcome": "network",
+   "status": null,
+   "items": 0
   }
  },
  "items": [
+  {
+   "id": "2bd995c487923bf5",
+   "sourceId": "cyy-tzgg",
+   "sourceName": "创新创业学院·通知公告",
+   "school": "4121013599",
+   "title": "关于举办第九届全国大学生创新体验竞赛大连艺术学院校赛的通知",
+   "url": "https://cyy.dac.edu.cn/detail/1487_60072e0b2d5c108a5c84020c589f5003.html",
+   "date": "2026-04-22",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T01:41:10.844Z",
+   "unit": "创新创业学院"
+  },
+  {
+   "id": "b1a8a737db5b8839",
+   "sourceId": "cyy-tzgg",
+   "sourceName": "创新创业学院·通知公告",
+   "school": "4121013599",
+   "title": "关于大连艺术学院 2024-2025 学年创新创业奖学金评审结果的公示",
+   "url": "https://cyy.dac.edu.cn/detail/1487_0f3280bd1e039e78ad227acf86475f29.html",
+   "date": "2026-04-22",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T01:41:10.844Z",
+   "unit": "创新创业学院"
+  },
+  {
+   "id": "2165a7574fb804b5",
+   "sourceId": "cyy-tzgg",
+   "sourceName": "创新创业学院·通知公告",
+   "school": "4121013599",
+   "title": "关于推荐 2025 年辽宁省创新创业教育建设项目名单的公示",
+   "url": "https://cyy.dac.edu.cn/detail/1487_d0482277bc5c8da96d01fefbd7476f73.html",
+   "date": "2026-04-22",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T01:41:10.844Z",
+   "unit": "创新创业学院"
+  },
+  {
+   "id": "0ee64dce8fa6c005",
+   "sourceId": "cyy-tzgg",
+   "sourceName": "创新创业学院·通知公告",
+   "school": "4121013599",
+   "title": "关于2024 年大连艺术学院大学生创新创业训练计划项目立项结果的公示",
+   "url": "https://cyy.dac.edu.cn/detail/1487_8a91599b431cc21407b79d164668f3ab.html",
+   "date": "2026-04-22",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "attachments": [
+    {
+     "name": "附件1-2024年度大学生创新创业训练计划项目结题清单357项.xls",
+     "url": "http://apps.dac.edu.cn/upload/3a3e/file/202511/1764210186455167.xls"
+    }
+   ],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T01:41:10.844Z",
+   "unit": "创新创业学院"
+  },
+  {
+   "id": "d490f35cb7353a21",
+   "sourceId": "cyy-tzgg",
+   "sourceName": "创新创业学院·通知公告",
+   "school": "4121013599",
+   "title": "关于公布大连艺术学院 2024 年“挑战杯”大学生创业计划竞赛校赛推荐项目的通知",
+   "url": "https://cyy.dac.edu.cn/detail/1487_8eedddd3ae637ff56f394a7e6c014cc1.html",
+   "date": "2026-04-22",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T01:41:10.844Z",
+   "unit": "创新创业学院"
+  },
+  {
+   "id": "389bac224e299665",
+   "sourceId": "cyy-tzgg",
+   "sourceName": "创新创业学院·通知公告",
+   "school": "4121013599",
+   "title": "关于中国国际大学生创新大赛（2024）校赛获奖项目公示",
+   "url": "https://cyy.dac.edu.cn/detail/1487_94d16cf6a3f0e12be4db66f35017ed39.html",
+   "date": "2026-04-22",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T01:41:10.844Z",
+   "unit": "创新创业学院"
+  },
+  {
+   "id": "6a67bf548f470eff",
+   "sourceId": "cyy-tzgg",
+   "sourceName": "创新创业学院·通知公告",
+   "school": "4121013599",
+   "title": "关于表彰大连艺术学院2022-2023学年创新创业奖学金获奖学生的决定",
+   "url": "https://cyy.dac.edu.cn/detail/1487_730b6d0bfdea71e87612ebea3436c7b9.html",
+   "date": "2026-04-22",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T01:41:10.844Z",
+   "unit": "创新创业学院"
+  },
   {
    "id": "d8f95bc263c43206",
    "sourceId": "jwc-tzgg",
