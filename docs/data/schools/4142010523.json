@@ -3,16 +3,42 @@
  "name": "湖北美术学院",
  "province": "湖北省",
  "city": "武汉市",
- "generatedAt": "2026-12-30T01:43:46.462Z",
- "total": 10,
+ "generatedAt": "2026-12-30T09:25:14.031Z",
+ "total": 35,
  "bySource": [
+  {
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "count": 15
+  },
   {
    "sourceId": "literature-tzgg",
    "sourceName": "艺术人文学院·通知公告",
    "count": 10
+  },
+  {
+   "sourceId": "art-tzgg",
+   "sourceName": "工业设计学院·通知公告",
+   "count": 10
   }
  ],
  "units": [
+  {
+   "id": "教务",
+   "name": "教务",
+   "sources": [
+    "教务·通知公告"
+   ],
+   "count": 15
+  },
+  {
+   "id": "工业设计学院",
+   "name": "工业设计学院",
+   "sources": [
+    "工业设计学院·通知公告"
+   ],
+   "count": 10
+  },
   {
    "id": "艺术人文学院",
    "name": "艺术人文学院",
@@ -20,18 +46,6 @@
     "艺术人文学院·通知公告"
    ],
    "count": 10
-  },
-  {
-   "id": "工业设计学院",
-   "name": "工业设计学院",
-   "sources": [],
-   "count": 0
-  },
-  {
-   "id": "教务",
-   "name": "教务",
-   "sources": [],
-   "count": 0
   },
   {
    "id": "马克思主义学院",
@@ -69,7 +83,7 @@
  "sourceChecks": {
   "marxism-tzgg": {
    "name": "马克思主义学院·通知公告",
-   "checkedAt": "2026-12-26T22:50:52.421Z",
+   "checkedAt": "2026-12-30T09:22:23.444Z",
    "lastSuccessAt": null,
    "outcome": "network",
    "status": null,
@@ -77,30 +91,45 @@
   },
   "art-tzgg": {
    "name": "工业设计学院·通知公告",
-   "checkedAt": "2026-12-26T22:50:52.421Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-30T09:22:23.444Z",
+   "lastSuccessAt": "2026-12-30T09:22:23.444Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 10
   },
   "literature-tzgg": {
    "name": "艺术人文学院·通知公告",
-   "checkedAt": "2026-12-26T22:50:52.421Z",
-   "lastSuccessAt": "2026-12-26T22:50:52.421Z",
+   "checkedAt": "2026-12-30T09:22:23.444Z",
+   "lastSuccessAt": "2026-12-30T09:22:23.444Z",
    "outcome": "ok",
    "status": 200,
    "items": 50
   },
   "jwc-tzgg": {
    "name": "教务·通知公告",
-   "checkedAt": "2026-12-26T22:50:54.540Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-30T09:22:29.020Z",
+   "lastSuccessAt": "2026-12-30T09:22:29.020Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 15
   }
  },
  "items": [
+  {
+   "id": "68394ee19c9863a8",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4142010523",
+   "title": "2026年度秋季写生考察校级优秀作品评选结果公示",
+   "url": "https://jwc.hifa.edu.cn/info/1091/3168.htm",
+   "date": "2026-12-11",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T09:22:29.057Z",
+   "unit": "教务"
+  },
   {
    "id": "7bf439807ade6669",
    "sourceId": "literature-tzgg",
@@ -147,6 +176,66 @@
    "unit": "艺术人文学院"
   },
   {
+   "id": "af80dea716e42df0",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4142010523",
+   "title": "2026年“昙华林之路”奖学金获奖作品名单公示",
+   "url": "https://jwc.hifa.edu.cn/info/1091/3139.htm",
+   "date": "2026-11-13",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T09:22:29.057Z",
+   "unit": "教务"
+  },
+  {
+   "id": "fb3f800879be8d8f",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4142010523",
+   "title": "2026年“致美·汗青奖学金”获奖作品名单公示",
+   "url": "https://jwc.hifa.edu.cn/info/1091/3137.htm",
+   "date": "2026-11-13",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T09:22:29.057Z",
+   "unit": "教务"
+  },
+  {
+   "id": "6da40718bad6ca8a",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4142010523",
+   "title": "2026年“致美奖学金”获奖作品名单公示",
+   "url": "https://jwc.hifa.edu.cn/info/1091/3136.htm",
+   "date": "2026-11-12",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T09:22:29.057Z",
+   "unit": "教务"
+  },
+  {
+   "id": "bd8450d683c03dd3",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4142010523",
+   "title": "2026年“北村奖学金”“红星宣纸奖学金”“邵声朗艺术奖”获奖作品名单公示",
+   "url": "https://jwc.hifa.edu.cn/info/1091/3135.htm",
+   "date": "2026-11-12",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T09:22:29.057Z",
+   "unit": "教务"
+  },
+  {
    "id": "0117144098fa91b4",
    "sourceId": "literature-tzgg",
    "sourceName": "艺术人文学院·通知公告",
@@ -162,6 +251,37 @@
    "unit": "艺术人文学院"
   },
   {
+   "id": "789e3f1495f60911",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4142010523",
+   "title": "湖北美术学院2026年HIFA创客空间-大学生艺术创新中心申报入驻项目评审结果公示",
+   "url": "https://jwc.hifa.edu.cn/info/1091/3125.htm",
+   "date": "2026-11-06",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2026-11-10",
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T09:22:29.057Z",
+   "unit": "教务"
+  },
+  {
+   "id": "a2d76144baca8811",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4142010523",
+   "title": "2026年“致美奖学金”美术理论类获奖作品名单公示",
+   "url": "https://jwc.hifa.edu.cn/info/1091/3122.htm",
+   "date": "2026-10-28",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T09:22:29.057Z",
+   "unit": "教务"
+  },
+  {
    "id": "fd3809d81fc0db58",
    "sourceId": "literature-tzgg",
    "sourceName": "艺术人文学院·通知公告",
@@ -175,6 +295,21 @@
    "tier": "digest",
    "firstSeenAt": "2026-12-26T06:32:06.714Z",
    "unit": "艺术人文学院"
+  },
+  {
+   "id": "1e2763035c224eff",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4142010523",
+   "title": "2026年“北村奖学金”“邵声朗艺术奖”“红星宣纸奖学金”初评入选作品名单公示",
+   "url": "https://jwc.hifa.edu.cn/info/1091/3121.htm",
+   "date": "2026-10-23",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T09:22:29.057Z",
+   "unit": "教务"
   },
   {
    "id": "5618e1e6c2b6c741",
@@ -250,6 +385,261 @@
    "tier": "urgent",
    "firstSeenAt": "2026-12-26T06:32:06.714Z",
    "unit": "艺术人文学院"
+  },
+  {
+   "id": "e4b6718778d74964",
+   "sourceId": "art-tzgg",
+   "sourceName": "工业设计学院·通知公告",
+   "school": "4142010523",
+   "title": "关于拟确定刘雅平等10名同志为发展对象人选的公示",
+   "url": "https://gzx.hifa.edu.cn/info/1099/4288.htm",
+   "date": "2026-10-14",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T09:22:23.482Z",
+   "unit": "工业设计学院"
+  },
+  {
+   "id": "d0d10883e7a33418",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4142010523",
+   "title": "关于拟推荐参加2026年度省级智慧课程建设项目的公示",
+   "url": "https://jwc.hifa.edu.cn/info/1091/3108.htm",
+   "date": "2026-09-10",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T09:22:29.057Z",
+   "unit": "教务"
+  },
+  {
+   "id": "1f8428987ec16d39",
+   "sourceId": "art-tzgg",
+   "sourceName": "工业设计学院·通知公告",
+   "school": "4142010523",
+   "title": "关于确定李依兰等19位同志为入党积极分子的公示",
+   "url": "https://gzx.hifa.edu.cn/info/1099/4255.htm",
+   "date": "2026-09-09",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T09:22:23.482Z",
+   "unit": "工业设计学院"
+  },
+  {
+   "id": "426d09f81e0e97ce",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4142010523",
+   "title": "关于2026年度校级教学改革研究项目立项评审结果的公示",
+   "url": "https://jwc.hifa.edu.cn/info/1091/3096.htm",
+   "date": "2026-08-31",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T09:22:29.057Z",
+   "unit": "教务"
+  },
+  {
+   "id": "f1695d7fe0eddbd9",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4142010523",
+   "title": "湖北美术学院教务处关于2026年度本科专业设置与调整的公示",
+   "url": "https://jwc.hifa.edu.cn/info/1091/3095.htm",
+   "date": "2026-08-26",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T09:22:29.057Z",
+   "unit": "教务"
+  },
+  {
+   "id": "c2d1779d14b7097f",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4142010523",
+   "title": "2026年“千里之行”全国美术学院毕业作品展增补参展作品公示名单",
+   "url": "https://jwc.hifa.edu.cn/info/1091/3078.htm",
+   "date": "2026-07-13",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T09:22:29.057Z",
+   "unit": "教务"
+  },
+  {
+   "id": "512d8771df0f1508",
+   "sourceId": "art-tzgg",
+   "sourceName": "工业设计学院·通知公告",
+   "school": "4142010523",
+   "title": "关于拟确定熊怡等10名同志为发展对象人选的公示",
+   "url": "https://gzx.hifa.edu.cn/info/1099/4149.htm",
+   "date": "2026-04-24",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T09:22:23.482Z",
+   "unit": "工业设计学院"
+  },
+  {
+   "id": "27b7912092a9e5cc",
+   "sourceId": "art-tzgg",
+   "sourceName": "工业设计学院·通知公告",
+   "school": "4142010523",
+   "title": "关于确定邱棋等33位同志为入党积极分子的公示",
+   "url": "https://gzx.hifa.edu.cn/info/1099/4037.htm",
+   "date": "2026-03-06",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T09:22:23.482Z",
+   "unit": "工业设计学院"
+  },
+  {
+   "id": "3f0cbe5c63ce7e5a",
+   "sourceId": "art-tzgg",
+   "sourceName": "工业设计学院·通知公告",
+   "school": "4142010523",
+   "title": "关于拟确定成章恒等11名同志为发展对象的公示",
+   "url": "https://gzx.hifa.edu.cn/info/1099/3882.htm",
+   "date": "2025-10-16",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T09:22:23.482Z",
+   "unit": "工业设计学院"
+  },
+  {
+   "id": "7f1b2f888842f8bd",
+   "sourceId": "art-tzgg",
+   "sourceName": "工业设计学院·通知公告",
+   "school": "4142010523",
+   "title": "关于确定黄子怡等25位同志为入党积极分子的公示",
+   "url": "https://gzx.hifa.edu.cn/info/1099/3856.htm",
+   "date": "2025-09-09",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T09:22:23.482Z",
+   "unit": "工业设计学院"
+  },
+  {
+   "id": "73a7b68fc789d540",
+   "sourceId": "art-tzgg",
+   "sourceName": "工业设计学院·通知公告",
+   "school": "4142010523",
+   "title": "关于拟确定韩熙媛等11名同志为发展对象人选的公示",
+   "url": "https://gzx.hifa.edu.cn/info/1099/3734.htm",
+   "date": "2025-04-16",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T09:22:23.482Z",
+   "unit": "工业设计学院"
+  },
+  {
+   "id": "60c7baad79369a5b",
+   "sourceId": "art-tzgg",
+   "sourceName": "工业设计学院·通知公告",
+   "school": "4142010523",
+   "title": "关于确定熊怡等39位同志为入党积极分子的公示",
+   "url": "https://gzx.hifa.edu.cn/info/1099/3687.htm",
+   "date": "2025-03-04",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T09:22:23.482Z",
+   "unit": "工业设计学院"
+  },
+  {
+   "id": "92968016de95060b",
+   "sourceId": "art-tzgg",
+   "sourceName": "工业设计学院·通知公告",
+   "school": "4142010523",
+   "title": "关于拟确定陶治江等11名同志为发展对象的公示",
+   "url": "https://gzx.hifa.edu.cn/info/1099/3581.htm",
+   "date": "2024-10-22",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T09:22:23.482Z",
+   "unit": "工业设计学院"
+  },
+  {
+   "id": "940d4df5cdbd441e",
+   "sourceId": "art-tzgg",
+   "sourceName": "工业设计学院·通知公告",
+   "school": "4142010523",
+   "title": "关于确定成章恒等23位同志为入党积极分子的公示",
+   "url": "https://gzx.hifa.edu.cn/info/1099/3509.htm",
+   "date": "2024-09-06",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T09:22:23.482Z",
+   "unit": "工业设计学院"
+  },
+  {
+   "id": "8743c0d93d0d2ca9",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4142010523",
+   "title": "湖北美术学院2026年普通本科生转专业名单公示",
+   "url": "https://jwc.hifa.edu.cn/info/1091/3059.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T09:22:29.057Z",
+   "unit": "教务"
+  },
+  {
+   "id": "77f93c628eb0aac4",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4142010523",
+   "title": "湖北美术学院2026年创新学院本科“卓越成长计划”遴选结果公示",
+   "url": "https://jwc.hifa.edu.cn/info/1091/3058.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T09:22:29.057Z",
+   "unit": "教务"
+  },
+  {
+   "id": "54c380d57f3dd328",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4142010523",
+   "title": "2026年“千里之行”全国美术学院毕业作品展参展作品公示名单",
+   "url": "https://jwc.hifa.edu.cn/info/1091/3057.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T09:22:29.057Z",
+   "unit": "教务"
   }
  ]
 }

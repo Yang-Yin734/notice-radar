@@ -3,13 +3,38 @@
  "name": "郑州工业应用技术学院",
  "province": "河南省",
  "city": "郑州市",
- "generatedAt": "2026-12-30T01:43:46.462Z",
- "total": 15,
+ "generatedAt": "2026-12-30T09:25:14.031Z",
+ "total": 41,
  "bySource": [
   {
    "sourceId": "foreign-tzgg",
    "sourceName": "外国语学院·通知公告",
    "count": 15
+  },
+  {
+   "sourceId": "sem-tzgg",
+   "sourceName": "管理学院·通知公告",
+   "count": 10
+  },
+  {
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "count": 3
+  },
+  {
+   "sourceId": "sxy-tzgg",
+   "sourceName": "商学院·通知公告",
+   "count": 8
+  },
+  {
+   "sourceId": "sports-tzgg",
+   "sourceName": "体育学院·通知公告",
+   "count": 4
+  },
+  {
+   "sourceId": "marxism-tzgg",
+   "sourceName": "马克思主义学院·通知公告",
+   "count": 1
   }
  ],
  "units": [
@@ -24,32 +49,42 @@
   {
    "id": "管理学院",
    "name": "管理学院",
-   "sources": [],
-   "count": 0
-  },
-  {
-   "id": "教务",
-   "name": "教务",
-   "sources": [],
-   "count": 0
-  },
-  {
-   "id": "马克思主义学院",
-   "name": "马克思主义学院",
-   "sources": [],
-   "count": 0
+   "sources": [
+    "管理学院·通知公告"
+   ],
+   "count": 10
   },
   {
    "id": "商学院",
    "name": "商学院",
-   "sources": [],
-   "count": 0
+   "sources": [
+    "商学院·通知公告"
+   ],
+   "count": 8
   },
   {
    "id": "体育学院",
    "name": "体育学院",
-   "sources": [],
-   "count": 0
+   "sources": [
+    "体育学院·通知公告"
+   ],
+   "count": 4
+  },
+  {
+   "id": "教务",
+   "name": "教务",
+   "sources": [
+    "教务·通知公告"
+   ],
+   "count": 3
+  },
+  {
+   "id": "马克思主义学院",
+   "name": "马克思主义学院",
+   "sources": [
+    "马克思主义学院·通知公告"
+   ],
+   "count": 1
   }
  ],
  "sourceCatalog": [
@@ -93,51 +128,51 @@
  "sourceChecks": {
   "foreign-tzgg": {
    "name": "外国语学院·通知公告",
-   "checkedAt": "2026-12-27T21:32:13.126Z",
+   "checkedAt": "2026-12-30T09:16:59.658Z",
    "lastSuccessAt": "2026-12-27T21:32:13.126Z",
-   "outcome": "ok",
-   "status": 200,
-   "items": 18
+   "outcome": "network",
+   "status": null,
+   "items": 0
   },
   "sem-tzgg": {
    "name": "管理学院·通知公告",
-   "checkedAt": "2026-12-27T21:32:13.126Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-30T09:16:59.658Z",
+   "lastSuccessAt": "2026-12-30T09:16:59.658Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 17
   },
   "sxy-tzgg": {
    "name": "商学院·通知公告",
-   "checkedAt": "2026-12-27T21:32:13.126Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-30T09:16:59.658Z",
+   "lastSuccessAt": "2026-12-30T09:16:59.658Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 10
   },
   "marxism-tzgg": {
    "name": "马克思主义学院·通知公告",
-   "checkedAt": "2026-12-27T21:32:13.126Z",
-   "lastSuccessAt": "2026-12-27T21:32:13.126Z",
+   "checkedAt": "2026-12-30T09:16:59.658Z",
+   "lastSuccessAt": "2026-12-30T09:16:59.658Z",
    "outcome": "ok",
    "status": 200,
    "items": 7
   },
   "sports-tzgg": {
    "name": "体育学院·通知公告",
-   "checkedAt": "2026-12-27T21:32:13.126Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-30T09:16:59.658Z",
+   "lastSuccessAt": "2026-12-30T09:16:59.658Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 17
   },
   "jwc-tzgg": {
    "name": "教务·通知公告",
-   "checkedAt": "2026-12-27T21:32:17.170Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-30T09:17:04.835Z",
+   "lastSuccessAt": "2026-12-30T09:17:04.835Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 10
   }
  },
  "items": [
@@ -157,6 +192,42 @@
    "unit": "外国语学院"
   },
   {
+   "id": "1ecd3a833916c8a5",
+   "sourceId": "sem-tzgg",
+   "sourceName": "管理学院·通知公告",
+   "school": "4141012747",
+   "title": "管理学院2026年校内助学金拟推荐名单公示",
+   "url": "https://gl.zzuit.edu.cn/info/1106/7000.htm",
+   "date": "2026-11-19",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T09:16:59.696Z",
+   "unit": "管理学院"
+  },
+  {
+   "id": "24a3bf5a4292696d",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4141012747",
+   "title": "关于举办第十三届“广联达杯”BIM毕业设计创新大赛校园赛的通知查看详情>>",
+   "url": "https://www.zzuit.edu.cn/info/1120/8781.htm",
+   "date": "2026-11-18",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "attachments": [
+    {
+     "name": "附件1：参赛同意表.docx",
+     "url": "https://www.zzuit.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1827000353&wbfileid=98F440C41FAE7089AB2C00EB89F48924"
+    }
+   ],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T09:17:04.873Z",
+   "unit": "教务"
+  },
+  {
    "id": "811a5d76b2c8c8fe",
    "sourceId": "foreign-tzgg",
    "sourceName": "外国语学院·通知公告",
@@ -170,6 +241,58 @@
    "tier": "urgent",
    "firstSeenAt": "2026-12-26T06:27:43.204Z",
    "unit": "外国语学院"
+  },
+  {
+   "id": "fe01e9304e3230bf",
+   "sourceId": "sxy-tzgg",
+   "sourceName": "商学院·通知公告",
+   "school": "4141012747",
+   "title": "商学院2026年职称评议初审结果公示",
+   "url": "https://sxy.zzuit.edu.cn/info/1039/7297.htm",
+   "date": "2026-11-16",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "attachments": [
+    {
+     "name": "商学院2026年职称评议初审结果公示.pdf",
+     "url": "https://sxy.zzuit.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1483663448&wbfileid=9A9CD0B7F0609FBB221AB4B4B0260F03"
+    }
+   ],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T09:16:59.696Z",
+   "unit": "商学院"
+  },
+  {
+   "id": "c217292eaeaee531",
+   "sourceId": "sports-tzgg",
+   "sourceName": "体育学院·通知公告",
+   "school": "4141012747",
+   "title": "体育学院关于2026年度职称评审、评议推荐结果公示",
+   "url": "https://ty.zzuit.edu.cn/info/1045/3704.htm",
+   "date": "2026-11-12",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T09:16:59.696Z",
+   "unit": "体育学院"
+  },
+  {
+   "id": "ed5a9075aa7eaf49",
+   "sourceId": "sem-tzgg",
+   "sourceName": "管理学院·通知公告",
+   "school": "4141012747",
+   "title": "管理学院关于2026年职称评审结果的公示",
+   "url": "https://gl.zzuit.edu.cn/info/1106/6981.htm",
+   "date": "2026-11-11",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "actionUrl": "https://oa.zyhxjt.cn/",
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T09:16:59.696Z",
+   "unit": "管理学院"
   },
   {
    "id": "02500cfb32798520",
@@ -187,6 +310,75 @@
    "unit": "外国语学院"
   },
   {
+   "id": "b98e01795c62dfc5",
+   "sourceId": "sem-tzgg",
+   "sourceName": "管理学院·通知公告",
+   "school": "4141012747",
+   "title": "管理学院2026年冬季送温暖学生评审名单公示",
+   "url": "https://gl.zzuit.edu.cn/info/1106/6987.htm",
+   "date": "2026-11-10",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2027-11-12",
+   "actionUrl": "https://oa.zyhxjt.cn/",
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T09:16:59.696Z",
+   "unit": "管理学院"
+  },
+  {
+   "id": "1f34baf6466a3148",
+   "sourceId": "sxy-tzgg",
+   "sourceName": "商学院·通知公告",
+   "school": "4141012747",
+   "title": "商学院2026年冬季送温暖学生评审名单公示",
+   "url": "https://sxy.zzuit.edu.cn/info/1039/7282.htm",
+   "date": "2026-11-10",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2026-11-12",
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T09:16:59.696Z",
+   "unit": "商学院"
+  },
+  {
+   "id": "b2a019a25335b4fb",
+   "sourceId": "sem-tzgg",
+   "sourceName": "管理学院·通知公告",
+   "school": "4141012747",
+   "title": "管理学院2025-2026学年度三好学生、优秀学业奖学金、先进班集体及专项奖学金评选工作结果的公示",
+   "url": "https://gl.zzuit.edu.cn/info/1106/6977.htm",
+   "date": "2026-11-05",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "attachments": [
+    {
+     "name": "管理学院2025-2026学年度三好学生、优秀学业奖学金、先进班集体及专项奖学金评选工作结果的公示.docx",
+     "url": "https://gl.zzuit.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=2129030189&wbfileid=0E9418768784FB770A8C6568BCD7C038"
+    }
+   ],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T09:16:59.696Z",
+   "unit": "管理学院"
+  },
+  {
+   "id": "0f38e473de5a2e72",
+   "sourceId": "sxy-tzgg",
+   "sourceName": "商学院·通知公告",
+   "school": "4141012747",
+   "title": "关于2025—2026学年三好学生、优秀学业奖学金及先进班集体的名单公示",
+   "url": "https://sxy.zzuit.edu.cn/info/1039/7319.htm",
+   "date": "2026-11-05",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T09:16:59.696Z",
+   "unit": "商学院"
+  },
+  {
    "id": "292d263ff82d5a27",
    "sourceId": "foreign-tzgg",
    "sourceName": "外国语学院·通知公告",
@@ -200,6 +392,99 @@
    "tier": "urgent",
    "firstSeenAt": "2026-12-26T06:27:43.204Z",
    "unit": "外国语学院"
+  },
+  {
+   "id": "0fd145fb3e0cbf8f",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4141012747",
+   "title": "关于组织参加第十八届蓝桥杯全国大学生软件和信息技术大赛的报名通知查看详情>>",
+   "url": "https://www.zzuit.edu.cn/info/1120/8742.htm",
+   "date": "2026-10-31",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2026-10-08",
+   "actionUrl": "https://www.zzuit.edu.cn/info/1120/8711.htm",
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T09:17:04.873Z",
+   "unit": "教务"
+  },
+  {
+   "id": "83e5e71188f36670",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4141012747",
+   "title": "关于组织参加第十一届华为ICT大赛的报名通知查看详情>>",
+   "url": "https://www.zzuit.edu.cn/info/1120/8711.htm",
+   "date": "2026-10-14",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "actionUrl": "https://www.zzuit.edu.cn/info/1120/8742.htm",
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T09:17:04.873Z",
+   "unit": "教务"
+  },
+  {
+   "id": "2b7d8489c72190c6",
+   "sourceId": "sxy-tzgg",
+   "sourceName": "商学院·通知公告",
+   "school": "4141012747",
+   "title": "商学院2026-2027学年国家奖助学金更换名单公示",
+   "url": "https://sxy.zzuit.edu.cn/info/1039/7212.htm",
+   "date": "2026-10-09",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T09:16:59.696Z",
+   "unit": "商学院"
+  },
+  {
+   "id": "4d1c360db0ca06c6",
+   "sourceId": "sem-tzgg",
+   "sourceName": "管理学院·通知公告",
+   "school": "4141012747",
+   "title": "2026年管理学院国家奖助学金名单",
+   "url": "https://gl.zzuit.edu.cn/info/1106/6951.htm",
+   "date": "2026-09-24",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T09:16:59.696Z",
+   "unit": "管理学院"
+  },
+  {
+   "id": "45311b2b7f42aa91",
+   "sourceId": "sxy-tzgg",
+   "sourceName": "商学院·通知公告",
+   "school": "4141012747",
+   "title": "2026年商学院国家奖助学金公示名单",
+   "url": "https://sxy.zzuit.edu.cn/info/1039/7209.htm",
+   "date": "2026-09-24",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T09:16:59.696Z",
+   "unit": "商学院"
+  },
+  {
+   "id": "8d01b6d2b8bc13da",
+   "sourceId": "sports-tzgg",
+   "sourceName": "体育学院·通知公告",
+   "school": "4141012747",
+   "title": "体育学院2026年国家奖助学金名单公示",
+   "url": "https://ty.zzuit.edu.cn/info/1045/3673.htm",
+   "date": "2026-09-24",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T09:16:59.696Z",
+   "unit": "体育学院"
   },
   {
    "id": "63c0ca5cf033ddca",
@@ -232,6 +517,36 @@
    "unit": "外国语学院"
   },
   {
+   "id": "a605d2aa63c6975f",
+   "sourceId": "sem-tzgg",
+   "sourceName": "管理学院·通知公告",
+   "school": "4141012747",
+   "title": "管理学院2026年家庭经济困难认定结果公示",
+   "url": "https://gl.zzuit.edu.cn/info/1106/6943.htm",
+   "date": "2026-09-18",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T09:16:59.696Z",
+   "unit": "管理学院"
+  },
+  {
+   "id": "e02e395360afc9b0",
+   "sourceId": "sxy-tzgg",
+   "sourceName": "商学院·通知公告",
+   "school": "4141012747",
+   "title": "商学院2026年临时困难学生补助名单公示",
+   "url": "https://sxy.zzuit.edu.cn/info/1039/7211.htm",
+   "date": "2026-09-15",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T09:16:59.696Z",
+   "unit": "商学院"
+  },
+  {
    "id": "5f0f78073fba141f",
    "sourceId": "foreign-tzgg",
    "sourceName": "外国语学院·通知公告",
@@ -247,6 +562,36 @@
    "unit": "外国语学院"
   },
   {
+   "id": "a575ef6d36fd9174",
+   "sourceId": "sxy-tzgg",
+   "sourceName": "商学院·通知公告",
+   "school": "4141012747",
+   "title": "商学院关于学生家庭经济困难认定评议工作小组成立的名单",
+   "url": "https://sxy.zzuit.edu.cn/info/1039/7201.htm",
+   "date": "2026-09-12",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T09:16:59.696Z",
+   "unit": "商学院"
+  },
+  {
+   "id": "69a8d92a1b6349a9",
+   "sourceId": "sem-tzgg",
+   "sourceName": "管理学院·通知公告",
+   "school": "4141012747",
+   "title": "管理学院关于2026年学生家庭经济困难认定评议工作小组成立的名单",
+   "url": "https://gl.zzuit.edu.cn/info/1106/6942.htm",
+   "date": "2026-09-10",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T09:16:59.696Z",
+   "unit": "管理学院"
+  },
+  {
    "id": "643a47b28b50d24d",
    "sourceId": "foreign-tzgg",
    "sourceName": "外国语学院·通知公告",
@@ -260,6 +605,66 @@
    "tier": "digest",
    "firstSeenAt": "2026-12-26T06:27:43.204Z",
    "unit": "外国语学院"
+  },
+  {
+   "id": "c83e2c105603fbcd",
+   "sourceId": "sports-tzgg",
+   "sourceName": "体育学院·通知公告",
+   "school": "4141012747",
+   "title": "体育学院关于学生家庭经济困难认定评议工作小组成立的名单",
+   "url": "https://ty.zzuit.edu.cn/info/1045/3669.htm",
+   "date": "2026-09-09",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T09:16:59.696Z",
+   "unit": "体育学院"
+  },
+  {
+   "id": "18706834165832f8",
+   "sourceId": "sxy-tzgg",
+   "sourceName": "商学院·通知公告",
+   "school": "4141012747",
+   "title": "商学院关于2026年秋季爱心餐卡受助学生名单公示",
+   "url": "https://sxy.zzuit.edu.cn/info/1039/7210.htm",
+   "date": "2026-09-08",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T09:16:59.696Z",
+   "unit": "商学院"
+  },
+  {
+   "id": "c903178a5972fe5c",
+   "sourceId": "sem-tzgg",
+   "sourceName": "管理学院·通知公告",
+   "school": "4141012747",
+   "title": "管理学院关于2026年秋季爱心餐卡受助学生名单公示",
+   "url": "https://gl.zzuit.edu.cn/info/1106/6952.htm",
+   "date": "2026-09-07",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T09:16:59.696Z",
+   "unit": "管理学院"
+  },
+  {
+   "id": "978e5508bda6684c",
+   "sourceId": "sports-tzgg",
+   "sourceName": "体育学院·通知公告",
+   "school": "4141012747",
+   "title": "体育学院关于2026年秋季爱心餐卡获助名单的公示",
+   "url": "https://ty.zzuit.edu.cn/info/1045/3667.htm",
+   "date": "2026-09-07",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T09:16:59.696Z",
+   "unit": "体育学院"
   },
   {
    "id": "bf6bd1afc9afa611",
@@ -292,6 +697,21 @@
    "unit": "外国语学院"
   },
   {
+   "id": "30050116aaf5882d",
+   "sourceId": "sem-tzgg",
+   "sourceName": "管理学院·通知公告",
+   "school": "4141012747",
+   "title": "管理学院关于2026年春季爱心餐卡受助学生名单公示",
+   "url": "https://gl.zzuit.edu.cn/info/1106/6803.htm",
+   "date": "2026-04-20",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T09:16:59.696Z",
+   "unit": "管理学院"
+  },
+  {
    "id": "5498c62ef75bb834",
    "sourceId": "foreign-tzgg",
    "sourceName": "外国语学院·通知公告",
@@ -320,6 +740,21 @@
    "tier": "digest",
    "firstSeenAt": "2026-12-26T06:27:43.204Z",
    "unit": "外国语学院"
+  },
+  {
+   "id": "c597d753d1b041b5",
+   "sourceId": "sem-tzgg",
+   "sourceName": "管理学院·通知公告",
+   "school": "4141012747",
+   "title": "关于更换2025-2026学年马宏克同学助学金的决定",
+   "url": "https://gl.zzuit.edu.cn/info/1106/6766.htm",
+   "date": "2026-03-20",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T09:16:59.696Z",
+   "unit": "管理学院"
   },
   {
    "id": "74faedc4bce0e675",
@@ -365,6 +800,21 @@
    "tier": "urgent",
    "firstSeenAt": "2026-12-26T06:27:43.204Z",
    "unit": "外国语学院"
+  },
+  {
+   "id": "8feb78ee2b1d8f0f",
+   "sourceId": "marxism-tzgg",
+   "sourceName": "马克思主义学院·通知公告",
+   "school": "4141012747",
+   "title": "马克思主义学院2026年度高校教师系列专业技术职务申报初审结果公示",
+   "url": "https://szb.zzuit.edu.cn/info/1031/1675.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T09:16:59.696Z",
+   "unit": "马克思主义学院"
   }
  ]
 }

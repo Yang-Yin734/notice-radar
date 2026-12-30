@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//notice-radar//Campus DDL Calendar//ZH
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:洛阳理工学院 · DDL 日历
+X-WR-CALDESC:洛阳理工学院公开通知截止日期订阅日历（RFC 5545）
+X-WR-TIMEZONE:Asia/Shanghai
+BEGIN:VEVENT
+UID:5a6d75142518996f@notice-radar
+DTSTART;VALUE=DATE:20270715
+DTEND;VALUE=DATE:20270716
+SUMMARY:【截止】关于洛阳理工学院中国国际大学生创新大赛（2027）校赛的预报名通知
+DESCRIPTION:来源：官网·通知公告\n原文：https://www.lit.edu.cn/info/1042/78656.htm
+URL:https://www.lit.edu.cn/info/1042/78656.htm
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:明天截止：关于洛阳理工学院中国国际大学生创新大赛（2027）校赛的预报名通知
+END:VALARM
+END:VEVENT
+END:VCALENDAR

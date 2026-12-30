@@ -3,13 +3,23 @@
  "name": "湖北大学知行学院",
  "province": "湖北省",
  "city": "武汉市",
- "generatedAt": "2026-12-30T01:43:46.462Z",
- "total": 8,
+ "generatedAt": "2026-12-30T09:25:14.031Z",
+ "total": 13,
  "bySource": [
+  {
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "count": 4
+  },
   {
    "sourceId": "foreign-tzgg",
    "sourceName": "外国语学院·通知公告",
    "count": 6
+  },
+  {
+   "sourceId": "accounting-tzgg",
+   "sourceName": "会计学院·通知公告",
+   "count": 1
   },
   {
    "sourceId": "cs-tzgg",
@@ -27,6 +37,14 @@
    "count": 6
   },
   {
+   "id": "教务",
+   "name": "教务",
+   "sources": [
+    "教务·通知公告"
+   ],
+   "count": 4
+  },
+  {
    "id": "计算机与信息工程学院",
    "name": "计算机与信息工程学院",
    "sources": [
@@ -37,14 +55,10 @@
   {
    "id": "会计学院",
    "name": "会计学院",
-   "sources": [],
-   "count": 0
-  },
-  {
-   "id": "教务",
-   "name": "教务",
-   "sources": [],
-   "count": 0
+   "sources": [
+    "会计学院·通知公告"
+   ],
+   "count": 1
   },
   {
    "id": "经济与管理学院",
@@ -100,54 +114,69 @@
  "sourceChecks": {
   "jwc-tzgg": {
    "name": "教务·通知公告",
-   "checkedAt": "2026-12-28T11:32:39.675Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-30T09:25:08.749Z",
+   "lastSuccessAt": "2026-12-30T09:25:08.749Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 19
   },
   "cs-tzgg": {
    "name": "计算机与信息工程学院·通知公告",
-   "checkedAt": "2026-12-28T11:32:47.308Z",
-   "lastSuccessAt": "2026-12-28T11:32:47.308Z",
+   "checkedAt": "2026-12-30T09:25:04.049Z",
+   "lastSuccessAt": "2026-12-30T09:25:04.049Z",
    "outcome": "ok",
    "status": 200,
    "items": 52
   },
   "food-tzgg": {
    "name": "粮食与食品工程学院·通知公告",
-   "checkedAt": "2026-12-28T11:32:47.308Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-30T09:25:04.049Z",
+   "lastSuccessAt": "2026-12-30T09:25:04.049Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 22
   },
   "econ-tzgg": {
    "name": "经济与管理学院·通知公告",
-   "checkedAt": "2026-12-28T11:32:47.308Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-30T09:25:04.049Z",
+   "lastSuccessAt": "2026-12-30T09:25:04.049Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 20
   },
   "foreign-tzgg": {
    "name": "外国语学院·通知公告",
-   "checkedAt": "2026-12-28T11:32:47.308Z",
-   "lastSuccessAt": "2026-12-28T11:32:47.308Z",
+   "checkedAt": "2026-12-30T09:25:04.049Z",
+   "lastSuccessAt": "2026-12-30T09:25:04.049Z",
    "outcome": "ok",
    "status": 200,
    "items": 21
   },
   "accounting-tzgg": {
    "name": "会计学院·通知公告",
-   "checkedAt": "2026-12-28T11:32:47.308Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-30T09:25:04.049Z",
+   "lastSuccessAt": "2026-12-30T09:25:04.049Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 21
   }
  },
  "items": [
+  {
+   "id": "22bf8885986c5984",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4142013234",
+   "title": "关于我校2023级学生周化豹自动退学的公示12-30",
+   "url": "https://jwc.hudazx.edu.cn/info/1015/9021.htm",
+   "date": "2026-12-30",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T09:25:08.782Z",
+   "unit": "教务"
+  },
   {
    "id": "6678d0fcb5aae1dd",
    "sourceId": "foreign-tzgg",
@@ -224,6 +253,54 @@
    "unit": "外国语学院"
   },
   {
+   "id": "b464fa2f35f42eb8",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4142013234",
+   "title": "关于做好2026年下半年全国大学英语四、六级考试报名工作的通知09-03",
+   "url": "https://jwc.hudazx.edu.cn/info/1015/8881.htm",
+   "date": "2026-09-03",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2026-11-22",
+   "attachments": [
+    {
+     "name": "附件：CET报考操作指南（学校考点版）.doc",
+     "url": "https://jwc.hudazx.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1354475425&wbfileid=BE4EF20D34B2B30236A59A8ED841790B"
+    },
+    {
+     "name": "附件：CET报名流程（官网提供版）.pdf",
+     "url": "https://jwc.hudazx.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1354475425&wbfileid=91879E60179A9FF9937FC9892BC1F36F"
+    }
+   ],
+   "actionUrl": "https://jwc.hudazx.edu.cn/jwgl/pkxk.htm",
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T09:25:08.782Z",
+   "unit": "教务"
+  },
+  {
+   "id": "609a97441ceb8973",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4142013234",
+   "title": "致2025-2026学年第二学期期末考试考生的一封信06-26",
+   "url": "https://jwc.hudazx.edu.cn/info/1015/8731.htm",
+   "date": "2026-06-26",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "attachments": [
+    {
+     "name": "考试专用学生证明.docx",
+     "url": "https://jwc.hudazx.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1354475425&wbfileid=94195AF516AE50149186AA92545ECEFB"
+    }
+   ],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T09:25:08.782Z",
+   "unit": "教务"
+  },
+  {
    "id": "c0695cc7ef4dc35f",
    "sourceId": "foreign-tzgg",
    "sourceName": "外国语学院·通知公告",
@@ -237,6 +314,38 @@
    "tier": "digest",
    "firstSeenAt": "2026-12-28T11:32:47.313Z",
    "unit": "外国语学院"
+  },
+  {
+   "id": "dd8f2d82fe781af6",
+   "sourceId": "accounting-tzgg",
+   "sourceName": "会计学院·通知公告",
+   "school": "4142013234",
+   "title": "关于做好2026届优秀毕业生评选工作的通知",
+   "url": "https://kjx.hudazx.edu.cn/info/1044/7694.htm",
+   "date": "2026-05-06",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T09:25:04.090Z",
+   "unit": "会计学院"
+  },
+  {
+   "id": "b8192471cf3584b9",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4142013234",
+   "title": "大学英语四六级考试报名",
+   "url": "http://cet.neea.edu.cn/",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2027-11-22",
+   "actionUrl": "http://cet.neea.edu.cn/html1/report/2609/1-1.htm",
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T09:25:08.782Z",
+   "unit": "教务"
   },
   {
    "id": "3a0ef43d74a77e7b",

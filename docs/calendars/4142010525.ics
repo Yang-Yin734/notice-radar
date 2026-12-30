@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//notice-radar//Campus DDL Calendar//ZH
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:湖北汽车工业学院 · DDL 日历
+X-WR-CALDESC:湖北汽车工业学院公开通知截止日期订阅日历（RFC 5545）
+X-WR-TIMEZONE:Asia/Shanghai
+BEGIN:VEVENT
+UID:b7d9569bd5a71267@notice-radar
+DTSTART;VALUE=DATE:20270328
+DTEND;VALUE=DATE:20270329
+SUMMARY:【截止】【考试通知】2027年3月全国计算机等级考试（NCRE）网上报名通知
+DESCRIPTION:来源：教务·通知公告\n原文：https://jwc.huat.edu.cn/info/1075/11456.htm
+URL:https://jwc.huat.edu.cn/info/1075/11456.htm
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:明天截止：【考试通知】2027年3月全国计算机等级考试（NCRE）网上报名通知
+END:VALARM
+END:VEVENT
+END:VCALENDAR

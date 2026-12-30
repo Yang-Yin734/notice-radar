@@ -3,9 +3,14 @@
  "name": "华北水利水电大学",
  "province": "河南省",
  "city": "郑州市",
- "generatedAt": "2026-12-30T01:43:46.462Z",
- "total": 3,
+ "generatedAt": "2026-12-30T09:25:14.031Z",
+ "total": 9,
  "bySource": [
+  {
+   "sourceId": "ee-tzgg",
+   "sourceName": "电子工程学院·通知公告",
+   "count": 6
+  },
   {
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
@@ -13,6 +18,14 @@
   }
  ],
  "units": [
+  {
+   "id": "电子工程学院",
+   "name": "电子工程学院",
+   "sources": [
+    "电子工程学院·通知公告"
+   ],
+   "count": 6
+  },
   {
    "id": "教务",
    "name": "教务",
@@ -30,12 +43,6 @@
   {
    "id": "电气工程学院",
    "name": "电气工程学院",
-   "sources": [],
-   "count": 0
-  },
-  {
-   "id": "电子工程学院",
-   "name": "电子工程学院",
    "sources": [],
    "count": 0
   },
@@ -105,62 +112,77 @@
  "sourceChecks": {
   "jwc-tzgg": {
    "name": "教务·通知公告",
-   "checkedAt": "2026-12-28T11:24:00.979Z",
+   "checkedAt": "2026-12-30T09:14:15.165Z",
    "lastSuccessAt": "2026-12-28T11:24:00.979Z",
-   "outcome": "ok",
-   "status": 200,
-   "items": 25
+   "outcome": "network",
+   "status": null,
+   "items": 0
   },
   "materials-tzgg": {
    "name": "材料学院·通知公告",
-   "checkedAt": "2026-12-28T20:54:35.753Z",
+   "checkedAt": "2026-12-30T09:14:14.423Z",
    "lastSuccessAt": "2026-12-28T20:54:35.753Z",
-   "outcome": "ok",
-   "status": 200,
-   "items": 40
+   "outcome": "network",
+   "status": null,
+   "items": 0
   },
   "sem-tzgg": {
    "name": "公共管理学院·通知公告",
-   "checkedAt": "2026-12-28T20:54:35.753Z",
+   "checkedAt": "2026-12-30T09:14:14.423Z",
    "lastSuccessAt": "2026-12-28T20:54:35.753Z",
-   "outcome": "ok",
-   "status": 200,
-   "items": 16
+   "outcome": "network",
+   "status": null,
+   "items": 0
   },
   "electrical-tzgg": {
    "name": "电气工程学院·通知公告",
-   "checkedAt": "2026-12-28T20:54:35.753Z",
+   "checkedAt": "2026-12-30T09:14:14.423Z",
    "lastSuccessAt": "2026-12-28T20:54:35.753Z",
-   "outcome": "ok",
-   "status": 200,
-   "items": 21
+   "outcome": "network",
+   "status": null,
+   "items": 0
   },
   "ee-tzgg": {
    "name": "电子工程学院·通知公告",
-   "checkedAt": "2026-12-28T20:54:35.753Z",
-   "lastSuccessAt": "2026-12-28T20:54:35.753Z",
+   "checkedAt": "2026-12-30T09:14:14.423Z",
+   "lastSuccessAt": "2026-12-30T09:14:14.423Z",
    "outcome": "ok",
    "status": 200,
    "items": 21
   },
   "math-tzgg": {
    "name": "数学与统计学院·通知公告",
-   "checkedAt": "2026-12-28T20:54:35.753Z",
+   "checkedAt": "2026-12-30T09:14:14.423Z",
    "lastSuccessAt": "2026-12-28T20:54:35.753Z",
-   "outcome": "ok",
-   "status": 200,
-   "items": 10
+   "outcome": "network",
+   "status": null,
+   "items": 0
   },
   "energy-tzgg": {
    "name": "能源与动力工程学院·通知公告",
-   "checkedAt": "2026-12-28T20:54:35.753Z",
+   "checkedAt": "2026-12-30T09:14:14.423Z",
    "lastSuccessAt": "2026-12-28T20:54:35.753Z",
-   "outcome": "ok",
-   "status": 200,
-   "items": 6
+   "outcome": "network",
+   "status": null,
+   "items": 0
   }
  },
  "items": [
+  {
+   "id": "a79762b13664ad34",
+   "sourceId": "ee-tzgg",
+   "sourceName": "电子工程学院·通知公告",
+   "school": "4141010078",
+   "title": "关于我院人事代理人员聘期考核结果的公示",
+   "url": "https://www2.ncwu.edu.cn/wuli/info/1022/2842.htm",
+   "date": "2026-12-24",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T09:14:14.457Z",
+   "unit": "电子工程学院"
+  },
   {
    "id": "4980b5b43f1a2696",
    "sourceId": "jwc-tzgg",
@@ -192,6 +214,21 @@
    "unit": "教务"
   },
   {
+   "id": "7fe866ec6a2f6b91",
+   "sourceId": "ee-tzgg",
+   "sourceName": "电子工程学院·通知公告",
+   "school": "4141010078",
+   "title": "关于我院2026年度教师系列职称推荐评审工作结果的公示",
+   "url": "https://www2.ncwu.edu.cn/wuli/info/1022/2840.htm",
+   "date": "2026-12-14",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T09:14:14.457Z",
+   "unit": "电子工程学院"
+  },
+  {
    "id": "58e2690a12176bcb",
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
@@ -205,6 +242,66 @@
    "tier": "urgent",
    "firstSeenAt": "2026-12-28T11:24:00.980Z",
    "unit": "教务"
+  },
+  {
+   "id": "d7acb226f77d039f",
+   "sourceId": "ee-tzgg",
+   "sourceName": "电子工程学院·通知公告",
+   "school": "4141010078",
+   "title": "电子工程学院关于电子信息科产教融合英才班拟选拔候选名单的公示",
+   "url": "https://www2.ncwu.edu.cn/wuli/info/1022/2835.htm",
+   "date": "2026-12-04",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T09:14:14.457Z",
+   "unit": "电子工程学院"
+  },
+  {
+   "id": "f9da9d2db2952927",
+   "sourceId": "ee-tzgg",
+   "sourceName": "电子工程学院·通知公告",
+   "school": "4141010078",
+   "title": "电子工程学院 2026年研究生国家奖助学金初评结果公示",
+   "url": "https://www2.ncwu.edu.cn/wuli/info/1022/2814.htm",
+   "date": "2026-09-21",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T09:14:14.457Z",
+   "unit": "电子工程学院"
+  },
+  {
+   "id": "42e245582273b3df",
+   "sourceId": "ee-tzgg",
+   "sourceName": "电子工程学院·通知公告",
+   "school": "4141010078",
+   "title": "关于拟推荐2027届优秀本科毕业生免试攻读研究生的公示",
+   "url": "https://www2.ncwu.edu.cn/wuli/info/1022/2810.htm",
+   "date": "2026-09-12",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T09:14:14.457Z",
+   "unit": "电子工程学院"
+  },
+  {
+   "id": "1ff923ea1c6370a3",
+   "sourceId": "ee-tzgg",
+   "sourceName": "电子工程学院·通知公告",
+   "school": "4141010078",
+   "title": "关于公布电子工程学院2027年推荐优秀应届本科毕业生免试攻读硕士研究生实施细则的通知",
+   "url": "https://www2.ncwu.edu.cn/wuli/info/1022/2808.htm",
+   "date": "2026-09-02",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T09:14:14.457Z",
+   "unit": "电子工程学院"
   }
  ]
 }

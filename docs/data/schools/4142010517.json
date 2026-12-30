@@ -3,9 +3,14 @@
  "name": "湖北民族大学",
  "province": "湖北省",
  "city": "恩施土家族苗族自治州",
- "generatedAt": "2026-12-30T01:43:46.462Z",
- "total": 15,
+ "generatedAt": "2026-12-30T09:25:14.031Z",
+ "total": 49,
  "bySource": [
+  {
+   "sourceId": "math-tzgg",
+   "sourceName": "数学与统计学院·通知公告",
+   "count": 11
+  },
   {
    "sourceId": "econ-tzgg",
    "sourceName": "经济管理学院·通知公告",
@@ -15,9 +20,32 @@
    "sourceId": "marxism-tzgg",
    "sourceName": "马克思主义学院·通知公告",
    "count": 5
+  },
+  {
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "count": 9
+  },
+  {
+   "sourceId": "law-tzgg",
+   "sourceName": "法学院·通知公告",
+   "count": 9
+  },
+  {
+   "sourceId": "foreign-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "count": 5
   }
  ],
  "units": [
+  {
+   "id": "数学与统计学院",
+   "name": "数学与统计学院",
+   "sources": [
+    "数学与统计学院·通知公告"
+   ],
+   "count": 11
+  },
   {
    "id": "经济管理学院",
    "name": "经济管理学院",
@@ -25,6 +53,22 @@
     "经济管理学院·通知公告"
    ],
    "count": 10
+  },
+  {
+   "id": "法学院",
+   "name": "法学院",
+   "sources": [
+    "法学院·通知公告"
+   ],
+   "count": 9
+  },
+  {
+   "id": "教务",
+   "name": "教务",
+   "sources": [
+    "教务·通知公告"
+   ],
+   "count": 9
   },
   {
    "id": "马克思主义学院",
@@ -35,28 +79,12 @@
    "count": 5
   },
   {
-   "id": "法学院",
-   "name": "法学院",
-   "sources": [],
-   "count": 0
-  },
-  {
-   "id": "教务",
-   "name": "教务",
-   "sources": [],
-   "count": 0
-  },
-  {
-   "id": "数学与统计学院",
-   "name": "数学与统计学院",
-   "sources": [],
-   "count": 0
-  },
-  {
    "id": "外国语学院",
    "name": "外国语学院",
-   "sources": [],
-   "count": 0
+   "sources": [
+    "外国语学院·通知公告"
+   ],
+   "count": 5
   }
  ],
  "sourceCatalog": [
@@ -100,54 +128,69 @@
  "sourceChecks": {
   "econ-tzgg": {
    "name": "经济管理学院·通知公告",
-   "checkedAt": "2026-12-26T22:50:35.111Z",
-   "lastSuccessAt": "2026-12-26T22:50:35.111Z",
+   "checkedAt": "2026-12-30T09:21:50.576Z",
+   "lastSuccessAt": "2026-12-30T09:21:50.576Z",
    "outcome": "ok",
    "status": 200,
-   "items": 20
+   "items": 4
   },
   "law-tzgg": {
    "name": "法学院·通知公告",
-   "checkedAt": "2026-12-26T22:50:35.111Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-30T09:21:50.576Z",
+   "lastSuccessAt": "2026-12-30T09:21:50.576Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 15
   },
   "marxism-tzgg": {
    "name": "马克思主义学院·通知公告",
-   "checkedAt": "2026-12-26T22:50:35.111Z",
-   "lastSuccessAt": "2026-12-26T06:31:42.090Z",
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-30T09:21:50.576Z",
+   "lastSuccessAt": "2026-12-30T09:21:50.576Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 15
   },
   "math-tzgg": {
    "name": "数学与统计学院·通知公告",
-   "checkedAt": "2026-12-26T22:50:35.111Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-30T09:21:50.576Z",
+   "lastSuccessAt": "2026-12-30T09:21:50.576Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 34
   },
   "foreign-tzgg": {
    "name": "外国语学院·通知公告",
-   "checkedAt": "2026-12-26T22:50:35.111Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-30T09:21:50.576Z",
+   "lastSuccessAt": "2026-12-30T09:21:50.576Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 22
   },
   "jwc-tzgg": {
    "name": "教务·通知公告",
-   "checkedAt": "2026-12-26T22:50:36.315Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-30T09:21:55.262Z",
+   "lastSuccessAt": "2026-12-30T09:21:55.262Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 12
   }
  },
  "items": [
+  {
+   "id": "85ef8f38b80e4390",
+   "sourceId": "math-tzgg",
+   "sourceName": "数学与统计学院·通知公告",
+   "school": "4142010517",
+   "title": "湖北民族大学数学与统计学院2026级普通本科学生转专业考核结果公示",
+   "url": "https://www.hbmzu.edu.cn/math/info/1012/10329.htm",
+   "date": "2026-12-28",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T09:21:50.610Z",
+   "unit": "数学与统计学院"
+  },
   {
    "id": "c4a4301ddfebf5eb",
    "sourceId": "econ-tzgg",
@@ -179,6 +222,222 @@
    "unit": "马克思主义学院"
   },
   {
+   "id": "d2e3a10a3894abdf",
+   "sourceId": "math-tzgg",
+   "sourceName": "数学与统计学院·通知公告",
+   "school": "4142010517",
+   "title": "数学与统计学院2026级普通本科学生转专业工作实施细则",
+   "url": "https://www.hbmzu.edu.cn/math/info/1012/10309.htm",
+   "date": "2026-12-22",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "attachments": [
+    {
+     "name": "湖北民族大学新生转专业审批表.docx",
+     "url": "https://www.hbmzu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1783393679&wbfileid=BF6029E0E47B8D151D003AC9E510F639"
+    }
+   ],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T09:21:50.610Z",
+   "unit": "数学与统计学院"
+  },
+  {
+   "id": "8b69019c9b701bfe",
+   "sourceId": "math-tzgg",
+   "sourceName": "数学与统计学院·通知公告",
+   "school": "4142010517",
+   "title": "关于公示辅导员、班主任联系方式的告知书",
+   "url": "https://www.hbmzu.edu.cn/math/info/1012/8679.htm",
+   "date": "2026-10-14",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T09:21:50.610Z",
+   "unit": "数学与统计学院"
+  },
+  {
+   "id": "ed57fdd1603d241d",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4142010517",
+   "title": "关于做好2027届本科生毕业论文（设计） 工作的通知",
+   "url": "https://jwc.hbmzu.edu.cn/info/1012/2614.htm",
+   "date": "2026-09-18",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T09:21:55.295Z",
+   "unit": "教务"
+  },
+  {
+   "id": "99e96757d9aa0b12",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4142010517",
+   "title": "关于2026年下半年全国大学英语四、六级考试报名工作的通知",
+   "url": "https://jwc.hbmzu.edu.cn/info/1012/2584.htm",
+   "date": "2026-09-07",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T09:21:55.295Z",
+   "unit": "教务"
+  },
+  {
+   "id": "b955e7f137274702",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4142010517",
+   "title": "湖北民族大学2026年度第二学士学位考核成绩公示公告",
+   "url": "https://jwc.hbmzu.edu.cn/info/1012/2583.htm",
+   "date": "2026-07-22",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T09:21:55.295Z",
+   "unit": "教务"
+  },
+  {
+   "id": "56213c6391bdd3e0",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4142010517",
+   "title": "湖北民族大学2026年度第二学士学位面试考核公告",
+   "url": "https://jwc.hbmzu.edu.cn/info/1012/2582.htm",
+   "date": "2026-07-17",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T09:21:55.295Z",
+   "unit": "教务"
+  },
+  {
+   "id": "31c8ab24b54a2f34",
+   "sourceId": "math-tzgg",
+   "sourceName": "数学与统计学院·通知公告",
+   "school": "4142010517",
+   "title": "数学与统计学院2026年硕士研究生指导教师上岗资格公示",
+   "url": "https://www.hbmzu.edu.cn/math/info/1012/8694.htm",
+   "date": "2026-07-08",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T09:21:50.610Z",
+   "unit": "数学与统计学院"
+  },
+  {
+   "id": "e437fc2141a22ba4",
+   "sourceId": "math-tzgg",
+   "sourceName": "数学与统计学院·通知公告",
+   "school": "4142010517",
+   "title": "数学与统计学院2026年硕士研究生指导教师立德树人职责考核结果公示",
+   "url": "https://www.hbmzu.edu.cn/math/info/1012/8693.htm",
+   "date": "2026-07-08",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T09:21:50.610Z",
+   "unit": "数学与统计学院"
+  },
+  {
+   "id": "b881c90da608a683",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4142010517",
+   "title": "湖北民族大学2026年度第二学士学位招生简章",
+   "url": "https://jwc.hbmzu.edu.cn/info/1012/2576.htm",
+   "date": "2026-07-04",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T09:21:55.295Z",
+   "unit": "教务"
+  },
+  {
+   "id": "e2f110eaf901c7bb",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4142010517",
+   "title": "关于2026年基础教育国家教学成果奖申报推荐的公示",
+   "url": "https://jwc.hbmzu.edu.cn/info/1012/2572.htm",
+   "date": "2026-06-12",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T09:21:55.295Z",
+   "unit": "教务"
+  },
+  {
+   "id": "849ced2fc722b6fc",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4142010517",
+   "title": "关于2026年基础教育国家教学成果奖拟推荐申报名单的公示",
+   "url": "https://jwc.hbmzu.edu.cn/info/1012/2574.htm",
+   "date": "2026-06-12",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T09:21:55.295Z",
+   "unit": "教务"
+  },
+  {
+   "id": "64fa36b14280667d",
+   "sourceId": "math-tzgg",
+   "sourceName": "数学与统计学院·通知公告",
+   "school": "4142010517",
+   "title": "数学与统计学院2026届硕士学位论文答辩公告（No.13）",
+   "url": "https://www.hbmzu.edu.cn/math/info/1012/8534.htm",
+   "date": "2026-05-21",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T09:21:50.610Z",
+   "unit": "数学与统计学院"
+  },
+  {
+   "id": "8493226fba8d7695",
+   "sourceId": "law-tzgg",
+   "sourceName": "法学院·通知公告",
+   "school": "4142010517",
+   "title": "关于拟推荐2026年法律硕士研究生指导教师的公示",
+   "url": "https://www.hbmzu.edu.cn/fxy/info/1116/5274.htm",
+   "date": "2026-05-18",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T09:21:50.610Z",
+   "unit": "法学院"
+  },
+  {
+   "id": "12d1ae9bd446730a",
+   "sourceId": "math-tzgg",
+   "sourceName": "数学与统计学院·通知公告",
+   "school": "4142010517",
+   "title": "数学与统计学院2026届硕士学位论文答辩公告（No.11）",
+   "url": "https://www.hbmzu.edu.cn/math/info/1012/8520.htm",
+   "date": "2026-05-16",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T09:21:50.610Z",
+   "unit": "数学与统计学院"
+  },
+  {
    "id": "0ae431910b500e7e",
    "sourceId": "marxism-tzgg",
    "sourceName": "马克思主义学院·通知公告",
@@ -192,6 +451,51 @@
    "tier": "urgent",
    "firstSeenAt": "2026-12-26T06:31:42.102Z",
    "unit": "马克思主义学院"
+  },
+  {
+   "id": "cbd61ef874eebe1e",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4142010517",
+   "title": "湖北民族大学关于2026年普通专升本考试成绩复核结果的公告",
+   "url": "https://jwc.hbmzu.edu.cn/info/1012/2559.htm",
+   "date": "2026-05-15",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T09:21:55.295Z",
+   "unit": "教务"
+  },
+  {
+   "id": "197a31785821e8a8",
+   "sourceId": "math-tzgg",
+   "sourceName": "数学与统计学院·通知公告",
+   "school": "4142010517",
+   "title": "数学与统计学院2026年新增硕士研究生指导教师初审公示",
+   "url": "https://www.hbmzu.edu.cn/math/info/1012/8518.htm",
+   "date": "2026-05-14",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T09:21:50.610Z",
+   "unit": "数学与统计学院"
+  },
+  {
+   "id": "23fadb5dfbaf365e",
+   "sourceId": "math-tzgg",
+   "sourceName": "数学与统计学院·通知公告",
+   "school": "4142010517",
+   "title": "数学与统计学院2026届硕士学位论文答辩公告（No.9）",
+   "url": "https://www.hbmzu.edu.cn/math/info/1012/8509.htm",
+   "date": "2026-05-12",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T09:21:50.610Z",
+   "unit": "数学与统计学院"
   },
   {
    "id": "39240c61fa3650b4",
@@ -209,6 +513,72 @@
    "unit": "经济管理学院"
   },
   {
+   "id": "ed9af897ac869751",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4142010517",
+   "title": "湖北民族大学 2026 年免试认定中小学教师资格考试成绩公示",
+   "url": "https://jwc.hbmzu.edu.cn/info/1012/2556.htm",
+   "date": "2026-05-11",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T09:21:55.295Z",
+   "unit": "教务"
+  },
+  {
+   "id": "34d281d348b0764d",
+   "sourceId": "math-tzgg",
+   "sourceName": "数学与统计学院·通知公告",
+   "school": "4142010517",
+   "title": "数学与统计学院2026届硕士学位论文答辩公告（No.8）",
+   "url": "https://www.hbmzu.edu.cn/math/info/1012/8507.htm",
+   "date": "2026-05-09",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T09:21:50.610Z",
+   "unit": "数学与统计学院"
+  },
+  {
+   "id": "6a26a8b61018bb8f",
+   "sourceId": "math-tzgg",
+   "sourceName": "数学与统计学院·通知公告",
+   "school": "4142010517",
+   "title": "数学与统计学院2026届硕士学位论文答辩公告（No.5）",
+   "url": "https://www.hbmzu.edu.cn/math/info/1012/8495.htm",
+   "date": "2026-05-06",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T09:21:50.610Z",
+   "unit": "数学与统计学院"
+  },
+  {
+   "id": "aea0ea2ffff8e959",
+   "sourceId": "law-tzgg",
+   "sourceName": "法学院·通知公告",
+   "school": "4142010517",
+   "title": "湖北民族大学法学院2026年法律硕士研究生复试成绩及拟录取情况公示（调剂补录）",
+   "url": "https://www.hbmzu.edu.cn/fxy/info/1116/4968.htm",
+   "date": "2026-04-20",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "attachments": [
+    {
+     "name": "PDF 文件",
+     "url": "https://www.hbmzu.edu.cn/virtual_attach_file.vsb?afc=CnRvQ4LzvDozGaLqzlZUzC4Um9ZUmlpsUlUYLRGPUmAVnRU0gihFp2hmCIa0oSybUYhVUYhfnRGiUzr2MlLanll4UNnfLN7ZLmQVUlLsnmnFoR9iUzNboRrFUmGbM1baQ2CeosQ4CmM7MzGJv2nto4xt_dN0qIbtpYyPLz7Dg4UbMm9Jqdvnx&oid=1614193746&tid=1116&nid=4968&e=.pdf"
+    }
+   ],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T09:21:50.610Z",
+   "unit": "法学院"
+  },
+  {
    "id": "1e6c8249939859e8",
    "sourceId": "marxism-tzgg",
    "sourceName": "马克思主义学院·通知公告",
@@ -222,6 +592,48 @@
    "tier": "digest",
    "firstSeenAt": "2026-12-26T06:31:42.102Z",
    "unit": "马克思主义学院"
+  },
+  {
+   "id": "752ba34bc72cfda6",
+   "sourceId": "law-tzgg",
+   "sourceName": "法学院·通知公告",
+   "school": "4142010517",
+   "title": "湖北民族大学法学院2026年法律硕士研究生复试成绩及拟录取情况公示（调剂补录）",
+   "url": "https://www.hbmzu.edu.cn/fxy/info/1116/4966.htm",
+   "date": "2026-04-17",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "attachments": [
+    {
+     "name": "PDF 文件",
+     "url": "https://www.hbmzu.edu.cn/virtual_attach_file.vsb?afc=CnmvQinN-ZM8rRLqRffnl7YMzM2M4rpfnNW2LmUZn7W7Um70gihFp2hmCIa0L1hfU1yPL1hfLNVVMRl4Lz-bMNM2o7-sUm7bUzGDUllPLRAFUmV7MR6RL4MFUm-YU1baQ2CeosQ4CNVRoz9Jv2nto4xt_dN0qIbtpYyPLz7Dg4UbMmCJqdvnx&oid=1614193746&tid=1116&nid=4966&e=.pdf"
+    }
+   ],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T09:21:50.610Z",
+   "unit": "法学院"
+  },
+  {
+   "id": "ca6e237db0db014a",
+   "sourceId": "law-tzgg",
+   "sourceName": "法学院·通知公告",
+   "school": "4142010517",
+   "title": "湖北民族大学法学院2026年硕士研究生复试名单（调剂）",
+   "url": "https://www.hbmzu.edu.cn/fxy/info/1116/4958.htm",
+   "date": "2026-04-14",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "attachments": [
+    {
+     "name": "PDF 文件",
+     "url": "https://www.hbmzu.edu.cn/virtual_attach_file.vsb?afc=CMm9Q4oR9PLNUioqRTkol7YMlMVM46p2LmlZLzNiMRv8LN-0gihFp2hmCIa0L1ysMSy4LSyPUlCiLznkMRnfnm7YUzAVL7CaLz7YozrfnRWFUm6ko77iL4nFLz-bUz-Jv2nto4xDvD-bL7rkgjfNQmOeQjAbgDTJQty0Lz7PM1y8ozlZgtA8pUvcc&oid=1614193746&tid=1116&nid=4958&e=.pdf"
+    }
+   ],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T09:21:50.610Z",
+   "unit": "法学院"
   },
   {
    "id": "90da7928bc5a167c",
@@ -269,6 +681,27 @@
    "unit": "经济管理学院"
   },
   {
+   "id": "9fcf72514a05f66a",
+   "sourceId": "law-tzgg",
+   "sourceName": "法学院·通知公告",
+   "school": "4142010517",
+   "title": "湖北民族大学法学院2026年法律硕士研究生复试成绩及拟录取情况公示（一志愿补录）",
+   "url": "https://www.hbmzu.edu.cn/fxy/info/1116/4946.htm",
+   "date": "2026-03-30",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "attachments": [
+    {
+     "name": "PDF 文件",
+     "url": "https://www.hbmzu.edu.cn/virtual_attach_file.vsb?afc=CMzUQDM7lDU4TVMqmfkoRN8UzGPnRLpbL4fko7LbUzMfoRN0gihFp2hmCIa0oShkMYh2LYyaoRC4LmGDMRUYoRV2Mm-8MzL8MRTVL87DnzMFnRGPMmGsolWFUmnRLkbaQ2CeosQ4CN-DM4LJv2nto4xt_dN0qIbtpYyPLz7Dg4UbMRCJqdvnx&oid=1614193746&tid=1116&nid=4946&e=.pdf"
+    }
+   ],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T09:21:50.610Z",
+   "unit": "法学院"
+  },
+  {
    "id": "c5f682f0cc39329f",
    "sourceId": "marxism-tzgg",
    "sourceName": "马克思主义学院·通知公告",
@@ -299,6 +732,48 @@
    "unit": "经济管理学院"
   },
   {
+   "id": "34f5994fc775db0c",
+   "sourceId": "law-tzgg",
+   "sourceName": "法学院·通知公告",
+   "school": "4142010517",
+   "title": "湖北民族大学法学院2026年法律（法学）硕士研究生复试成绩及拟录取情况公示（一志愿）",
+   "url": "https://www.hbmzu.edu.cn/fxy/info/1116/4945.htm",
+   "date": "2026-03-27",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "attachments": [
+    {
+     "name": "PDF 文件",
+     "url": "https://www.hbmzu.edu.cn/virtual_attach_file.vsb?afc=CL7CQYMNLDMmlDnqmLYnRvaUlVfUmUpZM4nfo7rVMR67nRl0gihFp2hmCIa0oSy8LSyiUYybU4GYMRWkUllsM4LPUzNPMNr7oz-PUzA2L7WFLzUYL7M2Mz6FnRC4L1baQ2CeosQ4CN-ZMN7Jv2nto4xt_dN0qIbtpYyPLz7Dg4UbMRlJqdvnx&oid=1614193746&tid=1116&nid=4945&e=.pdf"
+    }
+   ],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T09:21:50.610Z",
+   "unit": "法学院"
+  },
+  {
+   "id": "c2e258fb47fbd1ac",
+   "sourceId": "law-tzgg",
+   "sourceName": "法学院·通知公告",
+   "school": "4142010517",
+   "title": "湖北民族大学法学院2026年硕士研究生复试名单（一志愿）",
+   "url": "https://www.hbmzu.edu.cn/fxy/info/1116/4938.htm",
+   "date": "2026-03-20",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "attachments": [
+    {
+     "name": "PDF 文件",
+     "url": "https://www.hbmzu.edu.cn/virtual_attach_file.vsb?afc=CLNUQaM7UYLmvsUq8nRLNLsUl-iLRTpVL4LsLNr7MNQkLzC0gihFp2hmCIa0nShkMYyPokyPMNVVL4N4olW7MRWVnzV7MmG8U4WVU47snNMFU4GDoRCYMRWFLzW7M8CJv2nto4xDvD-inm-PgjfNQmOeQjAbgDTJQty0Lz7PM1y8ozLZgtA8pUvcc&oid=1614193746&tid=1116&nid=4938&e=.pdf"
+    }
+   ],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T09:21:50.610Z",
+   "unit": "法学院"
+  },
+  {
    "id": "2b36057f8335e0a0",
    "sourceId": "econ-tzgg",
    "sourceName": "经济管理学院·通知公告",
@@ -327,6 +802,54 @@
    "tier": "digest",
    "firstSeenAt": "2026-12-26T06:31:42.102Z",
    "unit": "经济管理学院"
+  },
+  {
+   "id": "968e546cb525e57a",
+   "sourceId": "law-tzgg",
+   "sourceName": "法学院·通知公告",
+   "school": "4142010517",
+   "title": "第七届“淮海杯·新瑞林阳”全国高校模拟法庭竞赛参赛名单及赛事手册",
+   "url": "https://www.hbmzu.edu.cn/fxy/info/1116/4860.htm",
+   "date": "2025-10-15",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "attachments": [
+    {
+     "name": "第七届“淮海杯·新瑞林阳”全国高校模拟法庭竞赛赛事手册.pdf",
+     "url": "https://www.hbmzu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1614193746&wbfileid=7CBB0885C27B25EE35C8CFC41493AE67"
+    }
+   ],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T09:21:50.610Z",
+   "unit": "法学院"
+  },
+  {
+   "id": "395f7ddf89021b00",
+   "sourceId": "law-tzgg",
+   "sourceName": "法学院·通知公告",
+   "school": "4142010517",
+   "title": "第七届“淮海杯·新瑞林阳”全国高校模拟法庭竞赛报名通知",
+   "url": "https://www.hbmzu.edu.cn/fxy/info/1116/4845.htm",
+   "date": "2025-09-10",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2025-09-30",
+   "attachments": [
+    {
+     "name": "第七届“淮海杯·新瑞林阳”全国高校模拟法庭竞赛报名通知.pdf",
+     "url": "https://www.hbmzu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1614193746&wbfileid=1940A7AE955A0B98F6E0ED6C16CB4920"
+    },
+    {
+     "name": "附件1：第七届“淮海杯·新瑞林阳”全国高校模拟法庭竞赛报名表.doc",
+     "url": "https://www.hbmzu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1614193746&wbfileid=14D43999BBC5D04C5584FFC91D04750D"
+    }
+   ],
+   "actionUrl": "https://www.hbmzu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1614193746&wbfileid=1940A7AE955A0B98F6E0ED6C16CB4920",
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T09:21:50.610Z",
+   "unit": "法学院"
   },
   {
    "id": "87abfff79d2cc83e",
@@ -372,6 +895,81 @@
    "tier": "digest",
    "firstSeenAt": "2026-12-26T06:31:42.102Z",
    "unit": "经济管理学院"
+  },
+  {
+   "id": "d8ca1851d5498c9f",
+   "sourceId": "foreign-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "school": "4142010517",
+   "title": "湖北民族大学2026年硕士研究生复试成绩及拟录取情况公示（调剂）",
+   "url": "https://www.hbmzu.edu.cn/foreign/info/1035/3832.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T09:21:50.610Z",
+   "unit": "外国语学院"
+  },
+  {
+   "id": "cde4d487ee376c74",
+   "sourceId": "foreign-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "school": "4142010517",
+   "title": "湖北民族大学外国语学院2026年硕士研究生招生调剂复试名单",
+   "url": "https://www.hbmzu.edu.cn/foreign/info/1035/3825.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T09:21:50.610Z",
+   "unit": "外国语学院"
+  },
+  {
+   "id": "fe19cd7c5585dba0",
+   "sourceId": "foreign-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "school": "4142010517",
+   "title": "湖北民族大学外国语学院2026年硕士研究生复试成绩及拟录取情况公示（一志愿）",
+   "url": "https://www.hbmzu.edu.cn/foreign/info/1035/3815.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T09:21:50.610Z",
+   "unit": "外国语学院"
+  },
+  {
+   "id": "01d990e9dcc5f3ae",
+   "sourceId": "foreign-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "school": "4142010517",
+   "title": "湖北民族大学外国语学院2026年硕士研究生招生第一志愿复试名单",
+   "url": "https://www.hbmzu.edu.cn/foreign/info/1035/3811.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T09:21:50.610Z",
+   "unit": "外国语学院"
+  },
+  {
+   "id": "cebb4925b0992225",
+   "sourceId": "foreign-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "school": "4142010517",
+   "title": "湖北民族大学外国语学院2026年硕士研究生招生考试（初试）自命题科目考试大纲",
+   "url": "https://www.hbmzu.edu.cn/foreign/info/1035/3754.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T09:21:50.610Z",
+   "unit": "外国语学院"
   }
  ]
 }

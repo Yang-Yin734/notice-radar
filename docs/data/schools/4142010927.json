@@ -3,13 +3,23 @@
  "name": "湖北科技学院",
  "province": "湖北省",
  "city": "咸宁市",
- "generatedAt": "2026-12-30T01:43:46.462Z",
- "total": 7,
+ "generatedAt": "2026-12-30T09:25:14.031Z",
+ "total": 26,
  "bySource": [
+  {
+   "sourceId": "med-tzgg",
+   "sourceName": "口腔与眼视光医学院·通知公告",
+   "count": 6
+  },
   {
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
    "count": 5
+  },
+  {
+   "sourceId": "education-tzgg",
+   "sourceName": "教育学院·通知公告",
+   "count": 13
   },
   {
    "sourceId": "chem-tzgg",
@@ -18,6 +28,22 @@
   }
  ],
  "units": [
+  {
+   "id": "教育学院",
+   "name": "教育学院",
+   "sources": [
+    "教育学院·通知公告"
+   ],
+   "count": 13
+  },
+  {
+   "id": "口腔与眼视光医学院",
+   "name": "口腔与眼视光医学院",
+   "sources": [
+    "口腔与眼视光医学院·通知公告"
+   ],
+   "count": 6
+  },
   {
    "id": "教务",
    "name": "教务",
@@ -33,18 +59,6 @@
     "自动化学院·通知公告"
    ],
    "count": 2
-  },
-  {
-   "id": "教育学院",
-   "name": "教育学院",
-   "sources": [],
-   "count": 0
-  },
-  {
-   "id": "口腔与眼视光医学院",
-   "name": "口腔与眼视光医学院",
-   "sources": [],
-   "count": 0
   }
  ],
  "sourceCatalog": [
@@ -76,30 +90,68 @@
  "sourceChecks": {
   "chem-tzgg": {
    "name": "自动化学院·通知公告",
-   "checkedAt": "2026-12-26T22:51:07.194Z",
-   "lastSuccessAt": "2026-12-26T06:32:22.120Z",
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-30T09:22:58.245Z",
+   "lastSuccessAt": "2026-12-30T09:22:58.245Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 18
   },
   "education-tzgg": {
    "name": "教育学院·通知公告",
-   "checkedAt": "2026-12-26T22:51:07.194Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-30T09:22:58.245Z",
+   "lastSuccessAt": "2026-12-30T09:22:58.245Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 23
   },
   "med-tzgg": {
    "name": "口腔与眼视光医学院·通知公告",
-   "checkedAt": "2026-12-26T22:51:07.194Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-30T09:22:58.245Z",
+   "lastSuccessAt": "2026-12-30T09:22:58.245Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 49
+  },
+  "jwc-tzgg": {
+   "name": "教务·通知公告",
+   "checkedAt": "2026-12-30T09:23:02.203Z",
+   "lastSuccessAt": "2026-12-30T09:23:02.203Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 15
   }
  },
  "items": [
+  {
+   "id": "10486b44bb9ae8da",
+   "sourceId": "med-tzgg",
+   "sourceName": "口腔与眼视光医学院·通知公告",
+   "school": "4142010927",
+   "title": "湖北科技学院口腔与眼视光医学院2026年口腔医学专业申请转入学生遴选结果公示",
+   "url": "https://wgyxy.hbust.edu.cn/info/1108/4126.htm",
+   "date": "2026-12-27",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T09:22:58.297Z",
+   "unit": "口腔与眼视光医学院"
+  },
+  {
+   "id": "a55920b1bcb25bf8",
+   "sourceId": "med-tzgg",
+   "sourceName": "口腔与眼视光医学院·通知公告",
+   "school": "4142010927",
+   "title": "关于2026年口腔医学专业转专业笔试考试安排通知",
+   "url": "https://wgyxy.hbust.edu.cn/info/1108/4121.htm",
+   "date": "2026-12-24",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T09:22:58.297Z",
+   "unit": "口腔与眼视光医学院"
+  },
   {
    "id": "b8742421738a1fc2",
    "sourceId": "jwc-tzgg",
@@ -132,6 +184,21 @@
    "unit": "教务"
   },
   {
+   "id": "01c80c22e86ff609",
+   "sourceId": "med-tzgg",
+   "sourceName": "口腔与眼视光医学院·通知公告",
+   "school": "4142010927",
+   "title": "口腔与眼视光医学院2026年全日制普通本科生转专业实施细则",
+   "url": "https://wgyxy.hbust.edu.cn/info/1108/4073.htm",
+   "date": "2026-11-23",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T09:22:58.297Z",
+   "unit": "口腔与眼视光医学院"
+  },
+  {
    "id": "1a0f02ebc9c3e414",
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
@@ -145,6 +212,216 @@
    "tier": "urgent",
    "firstSeenAt": "2026-12-14T04:06:59.667Z",
    "unit": "教务"
+  },
+  {
+   "id": "a59a00b17ed6775c",
+   "sourceId": "education-tzgg",
+   "sourceName": "教育学院·通知公告",
+   "school": "4142010927",
+   "title": "关于拟接收杨景同志为中共预备党员的公示",
+   "url": "https://jyxy.hbust.edu.cn/info/1136/5814.htm",
+   "date": "2026-11-02",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T09:22:58.297Z",
+   "unit": "教育学院"
+  },
+  {
+   "id": "f4a8647afba18c21",
+   "sourceId": "education-tzgg",
+   "sourceName": "教育学院·通知公告",
+   "school": "4142010927",
+   "title": "2026-2027年度秋季湖北科技学院教育学院国家励志奖学金获奖学生名单公示",
+   "url": "https://jyxy.hbust.edu.cn/info/1136/5805.htm",
+   "date": "2026-10-29",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T09:22:58.297Z",
+   "unit": "教育学院"
+  },
+  {
+   "id": "822bcdd2b6c55567",
+   "sourceId": "education-tzgg",
+   "sourceName": "教育学院·通知公告",
+   "school": "4142010927",
+   "title": "2026-2027年度秋季湖北科技学院教育学院国家助学金获奖学生名单公示",
+   "url": "https://jyxy.hbust.edu.cn/info/1136/5803.htm",
+   "date": "2026-10-29",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T09:22:58.297Z",
+   "unit": "教育学院"
+  },
+  {
+   "id": "05169b5d8a03d41c",
+   "sourceId": "education-tzgg",
+   "sourceName": "教育学院·通知公告",
+   "school": "4142010927",
+   "title": "教育学院2025-2026学年先进班集体拟推荐名单公示",
+   "url": "https://jyxy.hbust.edu.cn/info/1136/5756.htm",
+   "date": "2026-10-16",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T09:22:58.297Z",
+   "unit": "教育学院"
+  },
+  {
+   "id": "4db5772b77a6153e",
+   "sourceId": "education-tzgg",
+   "sourceName": "教育学院·通知公告",
+   "school": "4142010927",
+   "title": "教育学院2025-2026学年国家奖学金候选人初审名单公示",
+   "url": "https://jyxy.hbust.edu.cn/info/1136/5733.htm",
+   "date": "2026-10-08",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T09:22:58.297Z",
+   "unit": "教育学院"
+  },
+  {
+   "id": "2ba252b4ce0ff306",
+   "sourceId": "education-tzgg",
+   "sourceName": "教育学院·通知公告",
+   "school": "4142010927",
+   "title": "2026-2027年度湖北科技学院教育学院家庭经济困难学生认定名单公示",
+   "url": "https://jyxy.hbust.edu.cn/info/1136/5719.htm",
+   "date": "2026-09-26",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T09:22:58.297Z",
+   "unit": "教育学院"
+  },
+  {
+   "id": "816b30763b135034",
+   "sourceId": "education-tzgg",
+   "sourceName": "教育学院·通知公告",
+   "school": "4142010927",
+   "title": "关于成立教育学院国家奖学金评审工作领导小组的通知",
+   "url": "https://jyxy.hbust.edu.cn/info/1136/5736.htm",
+   "date": "2026-09-21",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T09:22:58.297Z",
+   "unit": "教育学院"
+  },
+  {
+   "id": "544297dd5992c528",
+   "sourceId": "education-tzgg",
+   "sourceName": "教育学院·通知公告",
+   "school": "4142010927",
+   "title": "教育学院家庭经济困难学生认定工作组成员名单",
+   "url": "https://jyxy.hbust.edu.cn/info/1136/5665.htm",
+   "date": "2026-09-14",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T09:22:58.297Z",
+   "unit": "教育学院"
+  },
+  {
+   "id": "352afc1d288b0fc1",
+   "sourceId": "med-tzgg",
+   "sourceName": "口腔与眼视光医学院·通知公告",
+   "school": "4142010927",
+   "title": "视觉康复—微专业人才培养方案",
+   "url": "https://wgyxy.hbust.edu.cn/info/1108/3859.htm",
+   "date": "2026-07-02",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T09:22:58.297Z",
+   "unit": "口腔与眼视光医学院"
+  },
+  {
+   "id": "94107c47799fdf88",
+   "sourceId": "education-tzgg",
+   "sourceName": "教育学院·通知公告",
+   "school": "4142010927",
+   "title": "关于姜万雪等11位同志转为中共正式党员的公示",
+   "url": "https://jyxy.hbust.edu.cn/info/1136/5539.htm",
+   "date": "2026-06-18",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T09:22:58.297Z",
+   "unit": "教育学院"
+  },
+  {
+   "id": "d111a4d2d46b628e",
+   "sourceId": "education-tzgg",
+   "sourceName": "教育学院·通知公告",
+   "school": "4142010927",
+   "title": "2026年教育学院青年马克思主义者培养工程 （第六期）学员名单公示",
+   "url": "https://jyxy.hbust.edu.cn/info/1136/5465.htm",
+   "date": "2026-05-25",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T09:22:58.297Z",
+   "unit": "教育学院"
+  },
+  {
+   "id": "0d40862c52d21c93",
+   "sourceId": "education-tzgg",
+   "sourceName": "教育学院·通知公告",
+   "school": "4142010927",
+   "title": "关于教育学院2026届毕业生评优工作结果的公示",
+   "url": "https://jyxy.hbust.edu.cn/info/1136/4969.htm",
+   "date": "2026-04-15",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T09:22:58.297Z",
+   "unit": "教育学院"
+  },
+  {
+   "id": "53c05b5af8403f81",
+   "sourceId": "education-tzgg",
+   "sourceName": "教育学院·通知公告",
+   "school": "4142010927",
+   "title": "教育学院2026上半年新发展团员公示",
+   "url": "https://jyxy.hbust.edu.cn/info/1136/4929.htm",
+   "date": "2026-03-30",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T09:22:58.297Z",
+   "unit": "教育学院"
+  },
+  {
+   "id": "6067a7100393616c",
+   "sourceId": "education-tzgg",
+   "sourceName": "教育学院·通知公告",
+   "school": "4142010927",
+   "title": "2026年入党积极分子公示",
+   "url": "https://jyxy.hbust.edu.cn/info/1136/4918.htm",
+   "date": "2026-03-23",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T09:22:58.297Z",
+   "unit": "教育学院"
   },
   {
    "id": "b46d8fb6ad589c2a",
@@ -193,6 +470,21 @@
    "unit": "教务"
   },
   {
+   "id": "a34b51d2ca7cd54d",
+   "sourceId": "med-tzgg",
+   "sourceName": "口腔与眼视光医学院·通知公告",
+   "school": "4142010927",
+   "title": "关于湖北科技学院2025年普通专升本考试的公告",
+   "url": "https://wgyxy.hbust.edu.cn/info/1108/3548.htm",
+   "date": "2025-03-04",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T09:22:58.297Z",
+   "unit": "口腔与眼视光医学院"
+  },
+  {
    "id": "265f6ae5a6b75f61",
    "sourceId": "chem-tzgg",
    "sourceName": "自动化学院·通知公告",
@@ -207,6 +499,21 @@
    "tier": "urgent",
    "firstSeenAt": "2026-12-26T06:32:22.136Z",
    "unit": "自动化学院"
+  },
+  {
+   "id": "92ed662d33d25b23",
+   "sourceId": "med-tzgg",
+   "sourceName": "口腔与眼视光医学院·通知公告",
+   "school": "4142010927",
+   "title": "关于我校2024年普通专升本招生考试的声明",
+   "url": "https://wgyxy.hbust.edu.cn/info/1108/3189.htm",
+   "date": "2024-03-20",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T09:22:58.297Z",
+   "unit": "口腔与眼视光医学院"
   }
  ]
 }

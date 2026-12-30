@@ -3,33 +3,61 @@
  "name": "汉江师范学院",
  "province": "湖北省",
  "city": "十堰市",
- "generatedAt": "2026-12-30T01:43:46.462Z",
- "total": 24,
+ "generatedAt": "2026-12-30T09:25:14.031Z",
+ "total": 57,
  "bySource": [
-  {
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务·通知公告",
-   "count": 13
-  },
   {
    "sourceId": "history-tzgg",
    "sourceName": "历史文化与旅游学院·通知公告",
-   "count": 7
+   "count": 8
+  },
+  {
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "count": 14
+  },
+  {
+   "sourceId": "sports-tzgg",
+   "sourceName": "体育学院·通知公告",
+   "count": 15
+  },
+  {
+   "sourceId": "art-tzgg",
+   "sourceName": "艺术学院·通知公告",
+   "count": 5
   },
   {
    "sourceId": "chem-tzgg",
    "sourceName": "化学与材料学院·通知公告",
    "count": 4
+  },
+  {
+   "sourceId": "education-tzgg",
+   "sourceName": "教育学院·通知公告",
+   "count": 7
+  },
+  {
+   "sourceId": "env-tzgg",
+   "sourceName": "生态与环境学院·通知公告",
+   "count": 4
   }
  ],
  "units": [
+  {
+   "id": "体育学院",
+   "name": "体育学院",
+   "sources": [
+    "体育学院·通知公告"
+   ],
+   "count": 15
+  },
   {
    "id": "教务",
    "name": "教务",
    "sources": [
     "教务·通知公告"
    ],
-   "count": 13
+   "count": 14
   },
   {
    "id": "历史文化与旅游学院",
@@ -37,7 +65,23 @@
    "sources": [
     "历史文化与旅游学院·通知公告"
    ],
+   "count": 8
+  },
+  {
+   "id": "教育学院",
+   "name": "教育学院",
+   "sources": [
+    "教育学院·通知公告"
+   ],
    "count": 7
+  },
+  {
+   "id": "艺术学院",
+   "name": "艺术学院",
+   "sources": [
+    "艺术学院·通知公告"
+   ],
+   "count": 5
   },
   {
    "id": "化学与材料学院",
@@ -48,28 +92,12 @@
    "count": 4
   },
   {
-   "id": "教育学院",
-   "name": "教育学院",
-   "sources": [],
-   "count": 0
-  },
-  {
    "id": "生态与环境学院",
    "name": "生态与环境学院",
-   "sources": [],
-   "count": 0
-  },
-  {
-   "id": "体育学院",
-   "name": "体育学院",
-   "sources": [],
-   "count": 0
-  },
-  {
-   "id": "艺术学院",
-   "name": "艺术学院",
-   "sources": [],
-   "count": 0
+   "sources": [
+    "生态与环境学院·通知公告"
+   ],
+   "count": 4
   }
  ],
  "sourceCatalog": [
@@ -119,62 +147,77 @@
  "sourceChecks": {
   "sports-tzgg": {
    "name": "体育学院·通知公告",
-   "checkedAt": "2026-12-26T22:50:44.499Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-30T09:22:05.984Z",
+   "lastSuccessAt": "2026-12-30T09:22:05.984Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 20
   },
   "history-tzgg": {
    "name": "历史文化与旅游学院·通知公告",
-   "checkedAt": "2026-12-26T22:50:44.499Z",
-   "lastSuccessAt": "2026-12-26T06:31:49.439Z",
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-30T09:22:05.984Z",
+   "lastSuccessAt": "2026-12-30T09:22:05.984Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 10
   },
   "education-tzgg": {
    "name": "教育学院·通知公告",
-   "checkedAt": "2026-12-26T22:50:44.499Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-30T09:22:05.984Z",
+   "lastSuccessAt": "2026-12-30T09:22:05.984Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 7
   },
   "art-tzgg": {
    "name": "艺术学院·通知公告",
-   "checkedAt": "2026-12-26T22:50:44.499Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-30T09:22:05.984Z",
+   "lastSuccessAt": "2026-12-30T09:22:05.984Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 10
   },
   "chem-tzgg": {
    "name": "化学与材料学院·通知公告",
-   "checkedAt": "2026-12-26T22:50:44.499Z",
-   "lastSuccessAt": "2026-12-26T22:50:44.499Z",
+   "checkedAt": "2026-12-30T09:22:05.984Z",
+   "lastSuccessAt": "2026-12-30T09:22:05.984Z",
    "outcome": "ok",
    "status": 200,
    "items": 6
   },
   "env-tzgg": {
    "name": "生态与环境学院·通知公告",
-   "checkedAt": "2026-12-26T22:50:44.499Z",
-   "lastSuccessAt": "2026-12-26T22:50:44.499Z",
+   "checkedAt": "2026-12-30T09:22:05.984Z",
+   "lastSuccessAt": "2026-12-30T09:22:05.984Z",
    "outcome": "ok",
    "status": 200,
    "items": 6
   },
   "jwc-tzgg": {
    "name": "教务·通知公告",
-   "checkedAt": "2026-12-26T22:50:46.349Z",
-   "lastSuccessAt": "2026-12-26T06:31:54.466Z",
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-30T09:22:09.314Z",
+   "lastSuccessAt": "2026-12-30T09:22:09.314Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 20
   }
  },
  "items": [
+  {
+   "id": "93cad63cb4363535",
+   "sourceId": "history-tzgg",
+   "sourceName": "历史文化与旅游学院·通知公告",
+   "school": "4142010518",
+   "title": "历史文化与旅游学院2026年十堰市“二十五助”困难大学生助学金认定公示",
+   "url": "https://hct.hjnu.edu.cn/info/1058/3843.htm",
+   "date": "2026-12-29",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T09:22:06.016Z",
+   "unit": "历史文化与旅游学院"
+  },
   {
    "id": "4d5f1ca2a2681c39",
    "sourceId": "jwc-tzgg",
@@ -221,6 +264,51 @@
    "unit": "教务"
   },
   {
+   "id": "ddde587a89087f2f",
+   "sourceId": "sports-tzgg",
+   "sourceName": "体育学院·通知公告",
+   "school": "4142010518",
+   "title": "体育学院2026年度班主任考核结果的公示",
+   "url": "https://gym.hjnu.edu.cn/info/1075/3994.htm",
+   "date": "2026-12-01",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T09:22:06.016Z",
+   "unit": "体育学院"
+  },
+  {
+   "id": "0cff037345e41248",
+   "sourceId": "sports-tzgg",
+   "sourceName": "体育学院·通知公告",
+   "school": "4142010518",
+   "title": "关于体育学院各党支部委员会委员候选人预备人选的公示",
+   "url": "https://gym.hjnu.edu.cn/info/1075/3992.htm",
+   "date": "2026-11-27",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T09:22:06.016Z",
+   "unit": "体育学院"
+  },
+  {
+   "id": "af8b07a9d640c143",
+   "sourceId": "sports-tzgg",
+   "sourceName": "体育学院·通知公告",
+   "school": "4142010518",
+   "title": "关于出席汉江师范学院第七次学生代表大会预备代表候选人名单的公示",
+   "url": "https://gym.hjnu.edu.cn/info/1075/3991.htm",
+   "date": "2026-11-25",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T09:22:06.016Z",
+   "unit": "体育学院"
+  },
+  {
    "id": "40df5054598dab36",
    "sourceId": "history-tzgg",
    "sourceName": "历史文化与旅游学院·通知公告",
@@ -236,6 +324,96 @@
    "unit": "历史文化与旅游学院"
   },
   {
+   "id": "2ad5ee985a7e0bad",
+   "sourceId": "sports-tzgg",
+   "sourceName": "体育学院·通知公告",
+   "school": "4142010518",
+   "title": "体育学院学生代表大会代表名单公示",
+   "url": "https://gym.hjnu.edu.cn/info/1075/3983.htm",
+   "date": "2026-11-23",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T09:22:06.016Z",
+   "unit": "体育学院"
+  },
+  {
+   "id": "efcf43bb02ffb5f3",
+   "sourceId": "sports-tzgg",
+   "sourceName": "体育学院·通知公告",
+   "school": "4142010518",
+   "title": "体育学院2026年下半年入团名单公示",
+   "url": "https://gym.hjnu.edu.cn/info/1075/3978.htm",
+   "date": "2026-11-20",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T09:22:06.016Z",
+   "unit": "体育学院"
+  },
+  {
+   "id": "7a15bff814619570",
+   "sourceId": "sports-tzgg",
+   "sourceName": "体育学院·通知公告",
+   "school": "4142010518",
+   "title": "体育学院2026年本专科国家励志奖学金、国家助学金",
+   "url": "https://gym.hjnu.edu.cn/info/1075/3981.htm",
+   "date": "2026-11-17",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T09:22:06.016Z",
+   "unit": "体育学院"
+  },
+  {
+   "id": "0b199a528a356ab1",
+   "sourceId": "sports-tzgg",
+   "sourceName": "体育学院·通知公告",
+   "school": "4142010518",
+   "title": "体育学院2025-2026学年度先进个人、先进集体评选工作评选结果公示",
+   "url": "https://gym.hjnu.edu.cn/info/1075/3960.htm",
+   "date": "2026-11-04",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T09:22:06.016Z",
+   "unit": "体育学院"
+  },
+  {
+   "id": "375dd5affa1aeea9",
+   "sourceId": "sports-tzgg",
+   "sourceName": "体育学院·通知公告",
+   "school": "4142010518",
+   "title": "体育学院2025-2026学年新媒体记者团十佳记者公示",
+   "url": "https://gym.hjnu.edu.cn/info/1075/3958.htm",
+   "date": "2026-11-03",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T09:22:06.016Z",
+   "unit": "体育学院"
+  },
+  {
+   "id": "82e315683a246bb7",
+   "sourceId": "sports-tzgg",
+   "sourceName": "体育学院·通知公告",
+   "school": "4142010518",
+   "title": "关于拟确定向玉童等17名同志为入党积极分子公示",
+   "url": "https://gym.hjnu.edu.cn/info/1075/3963.htm",
+   "date": "2026-11-02",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T09:22:06.016Z",
+   "unit": "体育学院"
+  },
+  {
    "id": "99191ebdc914c672",
    "sourceId": "history-tzgg",
    "sourceName": "历史文化与旅游学院·通知公告",
@@ -249,6 +427,136 @@
    "tier": "urgent",
    "firstSeenAt": "2026-12-26T06:31:49.452Z",
    "unit": "历史文化与旅游学院"
+  },
+  {
+   "id": "89f93ce48369f383",
+   "sourceId": "sports-tzgg",
+   "sourceName": "体育学院·通知公告",
+   "school": "4142010518",
+   "title": "体育学院2025-2026学年度优秀学生奖学金评选公示",
+   "url": "https://gym.hjnu.edu.cn/info/1075/3956.htm",
+   "date": "2026-10-29",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T09:22:06.016Z",
+   "unit": "体育学院"
+  },
+  {
+   "id": "4eb7b517dce690fc",
+   "sourceId": "sports-tzgg",
+   "sourceName": "体育学院·通知公告",
+   "school": "4142010518",
+   "title": "关于拟确定李梦鸽等10名同志为发展对象公示",
+   "url": "https://gym.hjnu.edu.cn/info/1075/3954.htm",
+   "date": "2026-10-26",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T09:22:06.016Z",
+   "unit": "体育学院"
+  },
+  {
+   "id": "a8cc3f887c49f97f",
+   "sourceId": "sports-tzgg",
+   "sourceName": "体育学院·通知公告",
+   "school": "4142010518",
+   "title": "体育学院10月份二课积分公示",
+   "url": "https://gym.hjnu.edu.cn/info/1075/3946.htm",
+   "date": "2026-10-21",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "attachments": [
+    {
+     "name": "24级+专升本.xlsx",
+     "url": "https://gym.hjnu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1515110821&wbfileid=18242995"
+    },
+    {
+     "name": "25级成长记录表 26.10.20.xlsx",
+     "url": "https://gym.hjnu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1515110821&wbfileid=18242996"
+    }
+   ],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T09:22:06.016Z",
+   "unit": "体育学院"
+  },
+  {
+   "id": "5f3e9aab0cc8dbb3",
+   "sourceId": "art-tzgg",
+   "sourceName": "艺术学院·通知公告",
+   "school": "4142010518",
+   "title": "“时光·筑梦”2026年秋季教学成果展入选及获奖名单公示",
+   "url": "https://art.hjnu.edu.cn/info/1056/3667.htm",
+   "date": "2026-10-17",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T09:22:06.016Z",
+   "unit": "艺术学院"
+  },
+  {
+   "id": "e6593ccfb47b955c",
+   "sourceId": "art-tzgg",
+   "sourceName": "艺术学院·通知公告",
+   "school": "4142010518",
+   "title": "“爱乐同歌拾梦寻光”合唱音乐会工作餐公示",
+   "url": "https://art.hjnu.edu.cn/info/1056/3632.htm",
+   "date": "2026-10-15",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T09:22:06.016Z",
+   "unit": "艺术学院"
+  },
+  {
+   "id": "5762750621ed12df",
+   "sourceId": "sports-tzgg",
+   "sourceName": "体育学院·通知公告",
+   "school": "4142010518",
+   "title": "体育学院2025—2026学年国家奖学金初评结果公示",
+   "url": "https://gym.hjnu.edu.cn/info/1075/3940.htm",
+   "date": "2026-10-13",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T09:22:06.016Z",
+   "unit": "体育学院"
+  },
+  {
+   "id": "ef5adddb10fc8e2f",
+   "sourceId": "sports-tzgg",
+   "sourceName": "体育学院·通知公告",
+   "school": "4142010518",
+   "title": "体育学院2026年家庭经济困难学生认定名单公示",
+   "url": "https://gym.hjnu.edu.cn/info/1075/3949.htm",
+   "date": "2026-10-10",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T09:22:06.016Z",
+   "unit": "体育学院"
+  },
+  {
+   "id": "9c2a8e127d640e3b",
+   "sourceId": "art-tzgg",
+   "sourceName": "艺术学院·通知公告",
+   "school": "4142010518",
+   "title": "艺术学院2026-2027学年勤工助学岗位录用公示",
+   "url": "https://art.hjnu.edu.cn/info/1056/3619.htm",
+   "date": "2026-09-24",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T09:22:06.016Z",
+   "unit": "艺术学院"
   },
   {
    "id": "bb795d59f18e622a",
@@ -279,6 +587,21 @@
    "tier": "digest",
    "firstSeenAt": "2026-12-26T06:31:49.452Z",
    "unit": "历史文化与旅游学院"
+  },
+  {
+   "id": "32fbbdb1ec679dd2",
+   "sourceId": "art-tzgg",
+   "sourceName": "艺术学院·通知公告",
+   "school": "4142010518",
+   "title": "汉江师范学院艺术学院“艺术疗愈”微专业2026年秋季招生录取学生名单",
+   "url": "https://art.hjnu.edu.cn/info/1056/3611.htm",
+   "date": "2026-09-16",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T09:22:06.016Z",
+   "unit": "艺术学院"
   },
   {
    "id": "d4ae4907679f5e7f",
@@ -341,6 +664,21 @@
    "unit": "教务"
   },
   {
+   "id": "9648e96307331370",
+   "sourceId": "sports-tzgg",
+   "sourceName": "体育学院·通知公告",
+   "school": "4142010518",
+   "title": "体育学院2026年学生组织换届名单公示",
+   "url": "https://gym.hjnu.edu.cn/info/1075/3911.htm",
+   "date": "2026-07-22",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T09:22:06.016Z",
+   "unit": "体育学院"
+  },
+  {
    "id": "886cbfe06f6624ed",
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
@@ -354,6 +692,21 @@
    "tier": "digest",
    "firstSeenAt": "2026-12-26T06:31:54.478Z",
    "unit": "教务"
+  },
+  {
+   "id": "b02dc47af7926c99",
+   "sourceId": "art-tzgg",
+   "sourceName": "艺术学院·通知公告",
+   "school": "4142010518",
+   "title": "艺术学院美术学专业时雨楼寝室搬迁期间加班工作餐公示",
+   "url": "https://art.hjnu.edu.cn/info/1056/3679.htm",
+   "date": "2026-06-30",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T09:22:06.016Z",
+   "unit": "艺术学院"
   },
   {
    "id": "6de2f9544fc43346",
@@ -522,6 +875,21 @@
    "unit": "教务"
   },
   {
+   "id": "cafc43a131abf6b5",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4142010518",
+   "title": "【专升本】2026年湖北省普通高等学校专升本考试考生诚信守法考试告知书",
+   "url": "https://jwc.hjnu.edu.cn/info/1141/6303.htm",
+   "date": "2026-04-08",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T09:22:09.353Z",
+   "unit": "教务"
+  },
+  {
    "id": "64b3238591da794e",
    "sourceId": "chem-tzgg",
    "sourceName": "化学与材料学院·通知公告",
@@ -536,6 +904,171 @@
    "tier": "digest",
    "firstSeenAt": "2026-12-26T06:31:49.452Z",
    "unit": "化学与材料学院"
+  },
+  {
+   "id": "818eda3b1b6a34b0",
+   "sourceId": "education-tzgg",
+   "sourceName": "教育学院·通知公告",
+   "school": "4142010518",
+   "title": "教育学院2026年本专科国家励志奖学金、国家助学金递补调整名单公示",
+   "url": "https://edu.hjnu.edu.cn/info/1197/4096.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T09:22:06.016Z",
+   "unit": "教育学院"
+  },
+  {
+   "id": "669f3d5a582bac2c",
+   "sourceId": "education-tzgg",
+   "sourceName": "教育学院·通知公告",
+   "school": "4142010518",
+   "title": "关于教育学院出席学校学代会代表名单的公示",
+   "url": "https://edu.hjnu.edu.cn/info/1197/4097.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T09:22:06.016Z",
+   "unit": "教育学院"
+  },
+  {
+   "id": "7d30ec112de9f4c6",
+   "sourceId": "education-tzgg",
+   "sourceName": "教育学院·通知公告",
+   "school": "4142010518",
+   "title": "教育学院2026年下半年本科生学士学位初审通过名单公示",
+   "url": "https://edu.hjnu.edu.cn/info/1197/4099.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T09:22:06.016Z",
+   "unit": "教育学院"
+  },
+  {
+   "id": "8ef75004c1fa0e4a",
+   "sourceId": "education-tzgg",
+   "sourceName": "教育学院·通知公告",
+   "school": "4142010518",
+   "title": "关于出席汉江师范学院第七次学生代表大会预备代表候选人名单的公示",
+   "url": "https://edu.hjnu.edu.cn/info/1197/4086.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T09:22:06.016Z",
+   "unit": "教育学院"
+  },
+  {
+   "id": "75aca8135c40edae",
+   "sourceId": "education-tzgg",
+   "sourceName": "教育学院·通知公告",
+   "school": "4142010518",
+   "title": "教育学院 2026 年本专科国家励志奖学金、国家助学金初评结果公示",
+   "url": "https://edu.hjnu.edu.cn/info/1197/4076.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T09:22:06.016Z",
+   "unit": "教育学院"
+  },
+  {
+   "id": "75629217eb51178d",
+   "sourceId": "education-tzgg",
+   "sourceName": "教育学院·通知公告",
+   "school": "4142010518",
+   "title": "教育学院2026年下半年新发展团员推优公示",
+   "url": "https://edu.hjnu.edu.cn/info/1197/4069.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T09:22:06.016Z",
+   "unit": "教育学院"
+  },
+  {
+   "id": "c5a36b32d42125e9",
+   "sourceId": "education-tzgg",
+   "sourceName": "教育学院·通知公告",
+   "school": "4142010518",
+   "title": "教育学院关于2025-2026学年校级优秀学生奖学金、先进个人及集体评选结果的公示",
+   "url": "https://edu.hjnu.edu.cn/info/1197/4048.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T09:22:06.016Z",
+   "unit": "教育学院"
+  },
+  {
+   "id": "ec1553a9abb52197",
+   "sourceId": "env-tzgg",
+   "sourceName": "生态与环境学院·通知公告",
+   "school": "4142010518",
+   "title": "关于第十四届全国大学生化学实验竞赛湖北赛区选拔竞赛暨第十一届湖北省普通高校大学生化学实验技能竞赛校级选拔赛获奖名单的公示",
+   "url": "https://see.hjnu.edu.cn/info/1064/3107.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T09:22:06.016Z",
+   "unit": "生态与环境学院"
+  },
+  {
+   "id": "850b9ec08ae2ea95",
+   "sourceId": "env-tzgg",
+   "sourceName": "生态与环境学院·通知公告",
+   "school": "4142010518",
+   "title": "关于化学与环境工程学院2026届本科毕业论文（设计）第一次答辩安排的公示",
+   "url": "https://see.hjnu.edu.cn/info/1064/3103.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-30T09:22:06.016Z",
+   "unit": "生态与环境学院"
+  },
+  {
+   "id": "193fe4ca3c7f6a4d",
+   "sourceId": "env-tzgg",
+   "sourceName": "生态与环境学院·通知公告",
+   "school": "4142010518",
+   "title": "关于第九届全国大学生化工实验大赛中南赛区竞赛暨2026年中南地区高校化工原理大赛校级选拔赛获奖名单的公示",
+   "url": "https://see.hjnu.edu.cn/info/1064/3098.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T09:22:06.016Z",
+   "unit": "生态与环境学院"
+  },
+  {
+   "id": "8270ec859988b3d7",
+   "sourceId": "env-tzgg",
+   "sourceName": "生态与环境学院·通知公告",
+   "school": "4142010518",
+   "title": "关于丹江口库区水生态环境与健康十堰市重点实验室2025年度开放基金课题立项评审结果的公示",
+   "url": "https://see.hjnu.edu.cn/info/1064/2957.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-30T09:22:06.016Z",
+   "unit": "生态与环境学院"
   }
  ]
 }
