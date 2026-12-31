@@ -3,9 +3,14 @@
  "name": "广州城市理工学院",
  "province": "广东省",
  "city": "广州市",
- "generatedAt": "2026-12-31T03:46:54.731Z",
- "total": 78,
+ "generatedAt": "2026-12-31T12:20:25.334Z",
+ "total": 79,
  "bySource": [
+  {
+   "sourceId": "me-tzgg",
+   "sourceName": "机械工程学院/机器人工程学院·通知公告",
+   "count": 13
+  },
   {
    "sourceId": "marxism-tzgg",
    "sourceName": "马克思主义学院·通知公告",
@@ -25,11 +30,6 @@
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
    "count": 2
-  },
-  {
-   "sourceId": "me-tzgg",
-   "sourceName": "机械工程学院/机器人工程学院·通知公告",
-   "count": 12
   },
   {
    "sourceId": "arch-tzgg",
@@ -55,6 +55,14 @@
    "count": 17
   },
   {
+   "id": "机械工程学院/机器人工程学院",
+   "name": "机械工程学院/机器人工程学院",
+   "sources": [
+    "机械工程学院/机器人工程学院·通知公告"
+   ],
+   "count": 13
+  },
+  {
    "id": "建筑学院",
    "name": "建筑学院",
    "sources": [
@@ -69,14 +77,6 @@
     "土木工程学院·通知公告"
    ],
    "count": 13
-  },
-  {
-   "id": "机械工程学院/机器人工程学院",
-   "name": "机械工程学院/机器人工程学院",
-   "sources": [
-    "机械工程学院/机器人工程学院·通知公告"
-   ],
-   "count": 12
   },
   {
    "id": "教务",
@@ -128,54 +128,69 @@
  "sourceChecks": {
   "jwc-tzgg": {
    "name": "教务·通知公告",
-   "checkedAt": "2026-12-29T12:21:03.547Z",
-   "lastSuccessAt": "2026-12-29T12:21:03.547Z",
+   "checkedAt": "2026-12-31T12:12:25.242Z",
+   "lastSuccessAt": "2026-12-31T12:12:25.242Z",
    "outcome": "ok",
    "status": 200,
    "items": 9
   },
   "marxism-tzgg": {
    "name": "马克思主义学院·通知公告",
-   "checkedAt": "2026-12-29T12:21:01.605Z",
-   "lastSuccessAt": "2026-12-29T12:21:01.605Z",
+   "checkedAt": "2026-12-31T12:12:23.147Z",
+   "lastSuccessAt": "2026-12-31T12:12:23.147Z",
    "outcome": "ok",
    "status": 200,
    "items": 25
   },
   "sem-tzgg": {
    "name": "管理学院·通知公告",
-   "checkedAt": "2026-12-29T12:21:01.605Z",
-   "lastSuccessAt": "2026-12-29T12:21:01.605Z",
+   "checkedAt": "2026-12-31T12:12:23.147Z",
+   "lastSuccessAt": "2026-12-31T12:12:23.147Z",
    "outcome": "ok",
    "status": 200,
    "items": 37
   },
   "civil-tzgg": {
    "name": "土木工程学院·通知公告",
-   "checkedAt": "2026-12-29T12:21:01.605Z",
-   "lastSuccessAt": "2026-12-29T12:21:01.605Z",
+   "checkedAt": "2026-12-31T12:12:23.147Z",
+   "lastSuccessAt": "2026-12-31T12:12:23.147Z",
    "outcome": "ok",
    "status": 200,
    "items": 13
   },
   "arch-tzgg": {
    "name": "建筑学院·通知公告",
-   "checkedAt": "2026-12-29T12:21:01.605Z",
-   "lastSuccessAt": "2026-12-29T12:21:01.605Z",
+   "checkedAt": "2026-12-31T12:12:23.147Z",
+   "lastSuccessAt": "2026-12-31T12:12:23.147Z",
    "outcome": "ok",
    "status": 200,
    "items": 13
   },
   "me-tzgg": {
    "name": "机械工程学院/机器人工程学院·通知公告",
-   "checkedAt": "2026-12-29T12:21:01.605Z",
-   "lastSuccessAt": "2026-12-29T12:21:01.605Z",
+   "checkedAt": "2026-12-31T12:12:23.147Z",
+   "lastSuccessAt": "2026-12-31T12:12:23.147Z",
    "outcome": "ok",
    "status": 200,
    "items": 14
   }
  },
  "items": [
+  {
+   "id": "7c6740b97c2d60c0",
+   "sourceId": "me-tzgg",
+   "sourceName": "机械工程学院/机器人工程学院·通知公告",
+   "school": "4144012617",
+   "title": "关于机械工程学院/机器人工程学院2026-2027学年第二学期教材征订审核情况的公示",
+   "url": "https://jx.gcut.edu.cn/2026/1231/c405a217123/page.htm",
+   "date": "2026-12-31",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-31T12:12:23.210Z",
+   "unit": "机械工程学院/机器人工程学院"
+  },
   {
    "id": "271951592cf2bd83",
    "sourceId": "marxism-tzgg",

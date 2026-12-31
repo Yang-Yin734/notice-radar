@@ -3,28 +3,54 @@
  "name": "五邑大学",
  "province": "广东省",
  "city": "江门市",
- "generatedAt": "2026-12-31T03:46:54.731Z",
- "total": 11,
+ "generatedAt": "2026-12-31T12:20:25.334Z",
+ "total": 37,
  "bySource": [
   {
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
-   "count": 6
+   "count": 8
   },
   {
    "sourceId": "physics-tzgg",
    "sourceName": "应用物理与材料学院·通知公告",
    "count": 5
+  },
+  {
+   "sourceId": "math-tzgg",
+   "sourceName": "数学与计算科学学院·通知公告",
+   "count": 15
+  },
+  {
+   "sourceId": "econ-tzgg",
+   "sourceName": "经济管理学院·通知公告",
+   "count": 9
   }
  ],
  "units": [
+  {
+   "id": "数学与计算科学学院",
+   "name": "数学与计算科学学院",
+   "sources": [
+    "数学与计算科学学院·通知公告"
+   ],
+   "count": 15
+  },
+  {
+   "id": "经济管理学院",
+   "name": "经济管理学院",
+   "sources": [
+    "经济管理学院·通知公告"
+   ],
+   "count": 9
+  },
   {
    "id": "教务",
    "name": "教务",
    "sources": [
     "教务·通知公告"
    ],
-   "count": 6
+   "count": 8
   },
   {
    "id": "应用物理与材料学院",
@@ -33,18 +59,6 @@
     "应用物理与材料学院·通知公告"
    ],
    "count": 5
-  },
-  {
-   "id": "经济管理学院",
-   "name": "经济管理学院",
-   "sources": [],
-   "count": 0
-  },
-  {
-   "id": "数学与计算科学学院",
-   "name": "数学与计算科学学院",
-   "sources": [],
-   "count": 0
   }
  ],
  "sourceCatalog": [
@@ -76,38 +90,88 @@
  "sourceChecks": {
   "jwc-tzgg": {
    "name": "教务·通知公告",
-   "checkedAt": "2026-12-29T12:20:32.693Z",
-   "lastSuccessAt": "2026-12-29T12:20:32.693Z",
+   "checkedAt": "2026-12-31T12:11:30.077Z",
+   "lastSuccessAt": "2026-12-31T12:11:30.077Z",
    "outcome": "ok",
    "status": 200,
    "items": 21
   },
   "math-tzgg": {
    "name": "数学与计算科学学院·通知公告",
-   "checkedAt": "2026-12-29T12:20:31.244Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-31T12:11:27.342Z",
+   "lastSuccessAt": "2026-12-31T12:11:27.342Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 15
   },
   "physics-tzgg": {
    "name": "应用物理与材料学院·通知公告",
-   "checkedAt": "2026-12-29T12:20:31.244Z",
-   "lastSuccessAt": "2026-12-29T12:20:31.244Z",
+   "checkedAt": "2026-12-31T12:11:27.342Z",
+   "lastSuccessAt": "2026-12-31T12:11:27.342Z",
    "outcome": "ok",
    "status": 200,
    "items": 10
   },
   "econ-tzgg": {
    "name": "经济管理学院·通知公告",
-   "checkedAt": "2026-12-29T12:20:31.244Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-31T12:11:27.342Z",
+   "lastSuccessAt": "2026-12-31T12:11:27.342Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 10
   }
  },
  "items": [
+  {
+   "id": "4144011349:1fe0b042b0313c21",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4144011349",
+   "title": "关于2027年全国大学生英语竞赛报名的通知",
+   "url": "https://www.wyu.edu.cn/jwc/info/1098/15711.htm",
+   "date": "2026-12-31",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2027-01-01",
+   "attachments": [
+    {
+     "name": "附件 全国大学生英语竞赛参赛者报名流程.pdf",
+     "url": "https://www.wyu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1336670193&wbfileid=3DAD1AF361D6590466F0055912CA870C"
+    }
+   ],
+   "actionUrl": "https://www.wyu.edu.cn/jwc/xxcx.htm",
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-31T12:11:30.143Z",
+   "unit": "教务"
+  },
+  {
+   "id": "276761e031a1056a",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4144011349",
+   "title": "关于开展2027年上半年（第79次）全国计算机等级考试（NCRE）报名工作的通知",
+   "url": "https://www.wyu.edu.cn/jwc/info/1098/15701.htm",
+   "date": "2026-12-31",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2027-03-29",
+   "attachments": [
+    {
+     "name": "附件1.全国计算机等级考试考试大纲、教材目录及级别科目.doc",
+     "url": "https://www.wyu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1336670193&wbfileid=EA2A4410BF9967EF84DF7F75E438D2A1"
+    },
+    {
+     "name": "附件2.考生报名流程.doc",
+     "url": "https://www.wyu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1336670193&wbfileid=E91D5DADF19CFD154999B6CF7B36C187"
+    }
+   ],
+   "actionUrl": "https://www.wyu.edu.cn/jwc/xxcx.htm",
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-31T12:11:30.143Z",
+   "unit": "教务"
+  },
   {
    "id": "e477845e51a5c950",
    "sourceId": "jwc-tzgg",
@@ -279,6 +343,404 @@
    "tier": "digest",
    "firstSeenAt": "2026-12-29T12:20:31.297Z",
    "unit": "应用物理与材料学院"
+  },
+  {
+   "id": "5a703cafae174063",
+   "sourceId": "math-tzgg",
+   "sourceName": "数学与计算科学学院·通知公告",
+   "school": "4144011349",
+   "title": "数学与计算科学学院关于2023年硕士研究生国家奖助学金推荐名单的公示",
+   "url": "https://www.wyu.edu.cn/sxxy/info/1046/3178.htm",
+   "date": "2023-10-07",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "attachments": [
+    {
+     "name": "附件.docx",
+     "url": "https://www.wyu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1330751919&wbfileid=368662685316E801FCAD95B2CC06F59B"
+    }
+   ],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-31T12:11:27.403Z",
+   "unit": "数学与计算科学学院"
+  },
+  {
+   "id": "66cb7ccc5a988bd4",
+   "sourceId": "math-tzgg",
+   "sourceName": "数学与计算科学学院·通知公告",
+   "school": "4144011349",
+   "title": "数学与计算科学学院关于2022-2023学年度“三好学生”奖学金、优秀学生干部、先进班集体拟推荐名单的公示",
+   "url": "https://www.wyu.edu.cn/sxxy/info/1046/3158.htm",
+   "date": "2023-09-01",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "attachments": [
+    {
+     "name": "数学与计算科学学院2022-2023学年度先进班集体公示.pdf",
+     "url": "https://www.wyu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1330751919&wbfileid=54A00103CE068D1513E73FAEED33AC16"
+    },
+    {
+     "name": "2022-2023学年度数学与计算科学学院奖学金公示表.pdf",
+     "url": "https://www.wyu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1330751919&wbfileid=46B6267F52AAC161EADF8EF0D82850CA"
+    },
+    {
+     "name": "2022-2023学年度数学与计算科学学院优秀学生干部公示表.pdf",
+     "url": "https://www.wyu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1330751919&wbfileid=41323E0A1559618C2730D1E187AE6E6C"
+    }
+   ],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-31T12:11:27.403Z",
+   "unit": "数学与计算科学学院"
+  },
+  {
+   "id": "716f5c2702ef0031",
+   "sourceId": "math-tzgg",
+   "sourceName": "数学与计算科学学院·通知公告",
+   "school": "4144011349",
+   "title": "数学与计算科学学院关于本科生2023届优秀毕业生、优秀学生干部、优秀毕业班评选名单公示",
+   "url": "https://www.wyu.edu.cn/sxxy/info/1046/3098.htm",
+   "date": "2023-05-30",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "attachments": [
+    {
+     "name": "附件：2023届优秀学生名单汇总表.xlsx",
+     "url": "https://www.wyu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1330751919&wbfileid=40E6A6E8FC99AD2CFF2DDFF6B3E94003"
+    }
+   ],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-31T12:11:27.403Z",
+   "unit": "数学与计算科学学院"
+  },
+  {
+   "id": "7796e6a407e9ca91",
+   "sourceId": "math-tzgg",
+   "sourceName": "数学与计算科学学院·通知公告",
+   "school": "4144011349",
+   "title": "数学与计算科学学院关于2022—2023学年度“优秀学业指导师和优秀学业指导员”评选名单公示",
+   "url": "https://www.wyu.edu.cn/sxxy/info/1046/3088.htm",
+   "date": "2023-05-24",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-31T12:11:27.403Z",
+   "unit": "数学与计算科学学院"
+  },
+  {
+   "id": "a9abc60b51d32365",
+   "sourceId": "math-tzgg",
+   "sourceName": "数学与计算科学学院·通知公告",
+   "school": "4144011349",
+   "title": "关于2022-2023学年度“中国人寿”奖学金评选结果的公示",
+   "url": "https://www.wyu.edu.cn/sxxy/info/1046/3069.htm",
+   "date": "2023-05-09",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "attachments": [
+    {
+     "name": "附件：2022-2023学年度“中国人寿”奖学金评选结果.xlsx",
+     "url": "https://www.wyu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1330751919&wbfileid=085607B04F077792125BA816DBCBF071"
+    }
+   ],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-31T12:11:27.403Z",
+   "unit": "数学与计算科学学院"
+  },
+  {
+   "id": "f4a49e7a94412718",
+   "sourceId": "math-tzgg",
+   "sourceName": "数学与计算科学学院·通知公告",
+   "school": "4144011349",
+   "title": "“中国调研——回顾百年历程，践行初心使命”社会调研比赛获奖名单",
+   "url": "https://www.wyu.edu.cn/sxxy/info/1046/2995.htm",
+   "date": "2023-03-16",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-31T12:11:27.403Z",
+   "unit": "数学与计算科学学院"
+  },
+  {
+   "id": "63574d7d754025b4",
+   "sourceId": "math-tzgg",
+   "sourceName": "数学与计算科学学院·通知公告",
+   "school": "4144011349",
+   "title": "数学与计算科学学院“关于《 五邑大学“冯佩玲女士膳食资助计划”》、《2022年五邑大学国家助学贷款中央奖补专项助学金》初审名单公示",
+   "url": "https://www.wyu.edu.cn/sxxy/info/1046/2931.htm",
+   "date": "2022-11-16",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-31T12:11:27.403Z",
+   "unit": "数学与计算科学学院"
+  },
+  {
+   "id": "68e2c3be435719f1",
+   "sourceId": "math-tzgg",
+   "sourceName": "数学与计算科学学院·通知公告",
+   "school": "4144011349",
+   "title": "数学与计算科学学院关于2021-2022学年“香港台山商会助学金”评选名单公示",
+   "url": "https://www.wyu.edu.cn/sxxy/info/1046/2849.htm",
+   "date": "2022-05-25",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-31T12:11:27.403Z",
+   "unit": "数学与计算科学学院"
+  },
+  {
+   "id": "c749d7d9cc865367",
+   "sourceId": "math-tzgg",
+   "sourceName": "数学与计算科学学院·通知公告",
+   "school": "4144011349",
+   "title": "关于李峪葶等4名同志推荐为入党积极分子的公示",
+   "url": "https://www.wyu.edu.cn/sxxy/info/1046/2848.htm",
+   "date": "2022-05-25",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "attachments": [
+    {
+     "name": "积极分子公示.docx",
+     "url": "https://www.wyu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1330751919&wbfileid=2C6257D6D7A01C693415725EEBC0B5AB"
+    }
+   ],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-31T12:11:27.403Z",
+   "unit": "数学与计算科学学院"
+  },
+  {
+   "id": "2406ed7c1821b8d9",
+   "sourceId": "math-tzgg",
+   "sourceName": "数学与计算科学学院·通知公告",
+   "school": "4144011349",
+   "title": "数学与计算科学学院关于2022年“读懂中国”活动优秀征文获奖名单的公示",
+   "url": "https://www.wyu.edu.cn/sxxy/info/1046/2842.htm",
+   "date": "2022-05-23",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-31T12:11:27.403Z",
+   "unit": "数学与计算科学学院"
+  },
+  {
+   "id": "59cd8c5c36aff633",
+   "sourceId": "math-tzgg",
+   "sourceName": "数学与计算科学学院·通知公告",
+   "school": "4144011349",
+   "title": "数学与计算科学学院关于2021-2022学年“泓善慈善基金会助学金”评选名单公示",
+   "url": "https://www.wyu.edu.cn/sxxy/info/1046/2792.htm",
+   "date": "2022-03-23",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-31T12:11:27.403Z",
+   "unit": "数学与计算科学学院"
+  },
+  {
+   "id": "ef9e044a3c743f68",
+   "sourceId": "math-tzgg",
+   "sourceName": "数学与计算科学学院·通知公告",
+   "school": "4144011349",
+   "title": "2022年数学与计算科学学院职业规划大赛获奖名单",
+   "url": "https://www.wyu.edu.cn/sxxy/info/1046/2970.htm",
+   "date": "2022-03-18",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-31T12:11:27.403Z",
+   "unit": "数学与计算科学学院"
+  },
+  {
+   "id": "82aca8778760fef6",
+   "sourceId": "math-tzgg",
+   "sourceName": "数学与计算科学学院·通知公告",
+   "school": "4144011349",
+   "title": "关于数学与计算科学学院2021-2022学年“刘冠华刘袁海玲社会服务义工奖学金”推荐名单的公示",
+   "url": "https://www.wyu.edu.cn/sxxy/info/1046/2720.htm",
+   "date": "2022-01-05",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-31T12:11:27.403Z",
+   "unit": "数学与计算科学学院"
+  },
+  {
+   "id": "0482710f87265abf",
+   "sourceId": "math-tzgg",
+   "sourceName": "数学与计算科学学院·通知公告",
+   "school": "4144011349",
+   "title": "2021年数学与计算科学学院暑假社会实践活动获奖名单",
+   "url": "https://www.wyu.edu.cn/sxxy/info/1046/2711.htm",
+   "date": "2021-12-08",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-31T12:11:27.403Z",
+   "unit": "数学与计算科学学院"
+  },
+  {
+   "id": "5c82ae2aeb1d3a3d",
+   "sourceId": "math-tzgg",
+   "sourceName": "数学与计算科学学院·通知公告",
+   "school": "4144011349",
+   "title": "数学与计算科学学院关于2021-2022学年社会类助学金学生初审名单的公示",
+   "url": "https://www.wyu.edu.cn/sxxy/info/1046/2710.htm",
+   "date": "2021-12-07",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-31T12:11:27.403Z",
+   "unit": "数学与计算科学学院"
+  },
+  {
+   "id": "93615154d1275808",
+   "sourceId": "econ-tzgg",
+   "sourceName": "经济管理学院·通知公告",
+   "school": "4144011349",
+   "title": "五邑大学经济管理学院2022-2023第二学期第一批入党积极分子名单公示",
+   "url": "https://www.wyu.edu.cn/jjglxy/info/1106/4010.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-31T12:11:27.403Z",
+   "unit": "经济管理学院"
+  },
+  {
+   "id": "8bacf63927fb10cb",
+   "sourceId": "econ-tzgg",
+   "sourceName": "经济管理学院·通知公告",
+   "school": "4144011349",
+   "title": "五邑大学经济管理学院2022-2023第二学期第一批发展对象名单公示",
+   "url": "https://www.wyu.edu.cn/jjglxy/info/1106/4008.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-31T12:11:27.403Z",
+   "unit": "经济管理学院"
+  },
+  {
+   "id": "29f667fd728899bd",
+   "sourceId": "econ-tzgg",
+   "sourceName": "经济管理学院·通知公告",
+   "school": "4144011349",
+   "title": "五邑大学经济管理学院2022-2023学年第二批入党积极分子名单公示",
+   "url": "https://www.wyu.edu.cn/jjglxy/info/1106/3888.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-31T12:11:27.403Z",
+   "unit": "经济管理学院"
+  },
+  {
+   "id": "972a63703a0ab3db",
+   "sourceId": "econ-tzgg",
+   "sourceName": "经济管理学院·通知公告",
+   "school": "4144011349",
+   "title": "五邑大学经济管理学院2022-2023学年第一学期第二批发展对象名单公示",
+   "url": "https://www.wyu.edu.cn/jjglxy/info/1106/3890.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-31T12:11:27.403Z",
+   "unit": "经济管理学院"
+  },
+  {
+   "id": "23e13b2acf6abb7d",
+   "sourceId": "econ-tzgg",
+   "sourceName": "经济管理学院·通知公告",
+   "school": "4144011349",
+   "title": "五邑大学经济管理学院2022-2023第一学期发展对象名单公示",
+   "url": "https://www.wyu.edu.cn/jjglxy/info/1106/3801.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-31T12:11:27.403Z",
+   "unit": "经济管理学院"
+  },
+  {
+   "id": "54e08a7fe238a83b",
+   "sourceId": "econ-tzgg",
+   "sourceName": "经济管理学院·通知公告",
+   "school": "4144011349",
+   "title": "五邑大学经济管理学院2022-2023第一学期入党积极分子名单公示",
+   "url": "https://www.wyu.edu.cn/jjglxy/info/1106/3800.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-31T12:11:27.403Z",
+   "unit": "经济管理学院"
+  },
+  {
+   "id": "bd959e450252096f",
+   "sourceId": "econ-tzgg",
+   "sourceName": "经济管理学院·通知公告",
+   "school": "4144011349",
+   "title": "2022年9月关于拟中共预备党员公示名单",
+   "url": "https://www.wyu.edu.cn/jjglxy/info/1106/3749.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-31T12:11:27.403Z",
+   "unit": "经济管理学院"
+  },
+  {
+   "id": "6f6df402d38bcf0e",
+   "sourceId": "econ-tzgg",
+   "sourceName": "经济管理学院·通知公告",
+   "school": "4144011349",
+   "title": "2022年9月关于拟中共预备党员转正公示",
+   "url": "https://www.wyu.edu.cn/jjglxy/info/1106/3751.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-31T12:11:27.403Z",
+   "unit": "经济管理学院"
+  },
+  {
+   "id": "665c77365044c96c",
+   "sourceId": "econ-tzgg",
+   "sourceName": "经济管理学院·通知公告",
+   "school": "4144011349",
+   "title": "2022年第三批144人拟发展对象公示名单",
+   "url": "https://www.wyu.edu.cn/jjglxy/info/1106/3618.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-31T12:11:27.403Z",
+   "unit": "经济管理学院"
   },
   {
    "id": "93f7991ae5ff66b3",
