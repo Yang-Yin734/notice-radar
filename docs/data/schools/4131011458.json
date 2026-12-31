@@ -3,42 +3,49 @@
  "name": "上海电机学院",
  "province": "上海市",
  "city": "",
- "generatedAt": "2026-12-30T23:07:01.983Z",
- "total": 6,
+ "generatedAt": "2026-12-31T03:46:54.731Z",
+ "total": 24,
  "bySource": [
   {
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
-   "count": 5
+   "count": 6
   },
   {
    "sourceId": "foreign-tzgg",
    "sourceName": "人文与外国语学院·通知公告",
-   "count": 1
+   "count": 14
+  },
+  {
+   "sourceId": "aero-tzgg",
+   "sourceName": "航空学院·通知公告",
+   "count": 4
   }
  ],
  "units": [
-  {
-   "id": "教务",
-   "name": "教务",
-   "sources": [
-    "教务·通知公告"
-   ],
-   "count": 5
-  },
   {
    "id": "人文与外国语学院",
    "name": "人文与外国语学院",
    "sources": [
     "人文与外国语学院·通知公告"
    ],
-   "count": 1
+   "count": 14
+  },
+  {
+   "id": "教务",
+   "name": "教务",
+   "sources": [
+    "教务·通知公告"
+   ],
+   "count": 6
   },
   {
    "id": "航空学院",
    "name": "航空学院",
-   "sources": [],
-   "count": 0
+   "sources": [
+    "航空学院·通知公告"
+   ],
+   "count": 4
   },
   {
    "id": "商学院",
@@ -88,14 +95,76 @@
  "sourceChecks": {
   "jwc-tzgg": {
    "name": "教务·通知公告",
-   "checkedAt": "2026-12-29T03:37:25.282Z",
-   "lastSuccessAt": "2026-12-14T04:00:36.213Z",
-   "outcome": "error",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-31T03:40:48.317Z",
+   "lastSuccessAt": "2026-12-31T03:40:48.317Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 13
+  },
+  "foreign-tzgg": {
+   "name": "人文与外国语学院·通知公告",
+   "checkedAt": "2026-12-31T03:40:45.613Z",
+   "lastSuccessAt": "2026-12-31T03:40:45.613Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 15
+  },
+  "sports-tzgg": {
+   "name": "体育教学部·通知公告",
+   "checkedAt": "2026-12-31T03:40:45.613Z",
+   "lastSuccessAt": "2026-12-31T03:40:45.613Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 14
+  },
+  "sem-tzgg": {
+   "name": "商学院·通知公告",
+   "checkedAt": "2026-12-31T03:40:45.613Z",
+   "lastSuccessAt": "2026-12-31T03:40:45.613Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 8
+  },
+  "aero-tzgg": {
+   "name": "航空学院·通知公告",
+   "checkedAt": "2026-12-31T03:40:45.613Z",
+   "lastSuccessAt": "2026-12-31T03:40:45.613Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 5
   }
  },
  "items": [
+  {
+   "id": "60596d9f4b5c6c97",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4131011458",
+   "title": "关于2026-2027学年第2学期选课的通知",
+   "url": "https://jwc.sdju.edu.cn/2026/1225/c1764a158915/page.htm",
+   "date": "2026-12-25",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2026-12-31",
+   "attachments": [
+    {
+     "name": "2026-2027学年第二学期体育保健课申请说明.pdf",
+     "url": "https://jwc.sdju.edu.cn/_upload/article/files/74/29/bae256b74f18b33620b02191a63f/e1b9a060-10a7-4411-bdd1-65b553237dd0.pdf"
+    },
+    {
+     "name": "上海电机学院学生选课操作指南.pdf",
+     "url": "https://jwc.sdju.edu.cn/_upload/article/files/74/29/bae256b74f18b33620b02191a63f/5c99fb13-b5cd-475f-9aef-893599be5efc.pdf"
+    },
+    {
+     "name": "上海电机学院提高绩点选课申请表.pdf",
+     "url": "https://jwc.sdju.edu.cn/_upload/article/files/74/29/bae256b74f18b33620b02191a63f/f16dc449-17bf-4c26-b7c3-05aa95aad0e7.pdf"
+    }
+   ],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-31T03:40:48.379Z",
+   "unit": "教务"
+  },
   {
    "id": "ca1bd76da006eae3",
    "sourceId": "jwc-tzgg",
@@ -110,6 +179,21 @@
    "tier": "urgent",
    "firstSeenAt": "2026-12-14T00:17:40.607Z",
    "unit": "教务"
+  },
+  {
+   "id": "7f9dff15c0c883cb",
+   "sourceId": "foreign-tzgg",
+   "sourceName": "人文与外国语学院·通知公告",
+   "school": "4131011458",
+   "title": "关于确定龚思洁等5位同志为发展对象的公示",
+   "url": "https://wgyxy.sdju.edu.cn/2026/1103/c1369a156505/page.htm",
+   "date": "2026-10-16",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-31T03:40:45.681Z",
+   "unit": "人文与外国语学院"
   },
   {
    "id": "740e642b8f387d3e",
@@ -142,6 +226,21 @@
    "unit": "教务"
   },
   {
+   "id": "a3225e8ff28bab7c",
+   "sourceId": "foreign-tzgg",
+   "sourceName": "人文与外国语学院·通知公告",
+   "school": "4131011458",
+   "title": "关于拟将屠碧妍同志转为中共正式党员的公示",
+   "url": "https://wgyxy.sdju.edu.cn/2026/1103/c1369a156504/page.htm",
+   "date": "2026-09-30",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-31T03:40:45.681Z",
+   "unit": "人文与外国语学院"
+  },
+  {
    "id": "236108f117d829e2",
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
@@ -172,6 +271,171 @@
    "unit": "教务"
   },
   {
+   "id": "a1803771de1ad8a7",
+   "sourceId": "aero-tzgg",
+   "sourceName": "航空学院·通知公告",
+   "school": "4131011458",
+   "title": "关于航空学院2026级飞行器制造卓越工程师班学生拟录取名单的公示",
+   "url": "https://aero.sdju.edu.cn/2026/0908/c8559a154555/page.htm",
+   "date": "2026-09-08",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-31T03:40:45.681Z",
+   "unit": "航空学院"
+  },
+  {
+   "id": "4e9b52ff1989c58f",
+   "sourceId": "aero-tzgg",
+   "sourceName": "航空学院·通知公告",
+   "school": "4131011458",
+   "title": "关于航空学院2025级飞行器制造卓越工程师班学生拟录取名单的公示",
+   "url": "https://aero.sdju.edu.cn/2026/0714/c8559a153103/page.htm",
+   "date": "2026-07-14",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-31T03:40:45.681Z",
+   "unit": "航空学院"
+  },
+  {
+   "id": "ee2e43342f84f4e2",
+   "sourceId": "aero-tzgg",
+   "sourceName": "航空学院·通知公告",
+   "school": "4131011458",
+   "title": "关于航空学院2024级转专业学生综合成绩的公示",
+   "url": "https://aero.sdju.edu.cn/2026/0519/c8559a150792/page.htm",
+   "date": "2026-05-19",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-31T03:40:45.681Z",
+   "unit": "航空学院"
+  },
+  {
+   "id": "18fc97501b34bac7",
+   "sourceId": "aero-tzgg",
+   "sourceName": "航空学院·通知公告",
+   "school": "4131011458",
+   "title": "关于航空学院2025级转专业学生综合成绩的公示",
+   "url": "https://aero.sdju.edu.cn/2026/0519/c8559a150793/page.htm",
+   "date": "2026-05-19",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-31T03:40:45.681Z",
+   "unit": "航空学院"
+  },
+  {
+   "id": "c7e1b19a24433354",
+   "sourceId": "foreign-tzgg",
+   "sourceName": "人文与外国语学院·通知公告",
+   "school": "4131011458",
+   "title": "外国语学院党总支民主评议党员优秀名单公示",
+   "url": "https://wgyxy.sdju.edu.cn/2024/0329/c1369a129874/page.htm",
+   "date": "2024-03-29",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-31T03:40:45.681Z",
+   "unit": "人文与外国语学院"
+  },
+  {
+   "id": "e793c0495c291c56",
+   "sourceId": "foreign-tzgg",
+   "sourceName": "人文与外国语学院·通知公告",
+   "school": "4131011458",
+   "title": "关于拟将杨洁同志转为中共正式党员的公示",
+   "url": "https://wgyxy.sdju.edu.cn/2024/0326/c1369a129601/page.htm",
+   "date": "2023-12-21",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-31T03:40:45.681Z",
+   "unit": "人文与外国语学院"
+  },
+  {
+   "id": "612abf0c7e3172c4",
+   "sourceId": "foreign-tzgg",
+   "sourceName": "人文与外国语学院·通知公告",
+   "school": "4131011458",
+   "title": "关于拟将盖彩洁同志转为中共正式党员的公示",
+   "url": "https://wgyxy.sdju.edu.cn/2024/0326/c1369a129598/page.htm",
+   "date": "2023-12-11",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-31T03:40:45.681Z",
+   "unit": "人文与外国语学院"
+  },
+  {
+   "id": "348140fde7954686",
+   "sourceId": "foreign-tzgg",
+   "sourceName": "人文与外国语学院·通知公告",
+   "school": "4131011458",
+   "title": "关于拟将蔡孜艺同志转为中共正式党员的公示",
+   "url": "https://wgyxy.sdju.edu.cn/2024/0326/c1369a129597/page.htm",
+   "date": "2023-12-11",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-31T03:40:45.681Z",
+   "unit": "人文与外国语学院"
+  },
+  {
+   "id": "5730d28c594da722",
+   "sourceId": "foreign-tzgg",
+   "sourceName": "人文与外国语学院·通知公告",
+   "school": "4131011458",
+   "title": "关于拟将钱文逸同志转为中共正式党员的公示",
+   "url": "https://wgyxy.sdju.edu.cn/2024/0326/c1369a129600/page.htm",
+   "date": "2023-12-10",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-31T03:40:45.681Z",
+   "unit": "人文与外国语学院"
+  },
+  {
+   "id": "1de7912edc108d7f",
+   "sourceId": "foreign-tzgg",
+   "sourceName": "人文与外国语学院·通知公告",
+   "school": "4131011458",
+   "title": "关于确定李卓轩同志为发展对象的公示",
+   "url": "https://wgyxy.sdju.edu.cn/2024/0326/c1369a129602/page.htm",
+   "date": "2023-11-07",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-31T03:40:45.681Z",
+   "unit": "人文与外国语学院"
+  },
+  {
+   "id": "c7fa3550d9186301",
+   "sourceId": "foreign-tzgg",
+   "sourceName": "人文与外国语学院·通知公告",
+   "school": "4131011458",
+   "title": "关于确定朱玮瑶同志为发展对象的公示",
+   "url": "https://wgyxy.sdju.edu.cn/2024/0326/c1369a129599/page.htm",
+   "date": "2023-11-07",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-31T03:40:45.681Z",
+   "unit": "人文与外国语学院"
+  },
+  {
    "id": "67be4c9240825b93",
    "sourceId": "foreign-tzgg",
    "sourceName": "人文与外国语学院·通知公告",
@@ -184,6 +448,66 @@
    "alsoIn": [],
    "tier": "digest",
    "firstSeenAt": "2026-12-26T18:51:06.247Z",
+   "unit": "人文与外国语学院"
+  },
+  {
+   "id": "57d94fe11bd98504",
+   "sourceId": "foreign-tzgg",
+   "sourceName": "人文与外国语学院·通知公告",
+   "school": "4131011458",
+   "title": "发展入党公示",
+   "url": "https://wgyxy.sdju.edu.cn/2022/0426/c1369a96923/page.htm",
+   "date": "2022-04-26",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-31T03:40:45.681Z",
+   "unit": "人文与外国语学院"
+  },
+  {
+   "id": "e11f79a79d78f53b",
+   "sourceId": "foreign-tzgg",
+   "sourceName": "人文与外国语学院·通知公告",
+   "school": "4131011458",
+   "title": "发展对象公示",
+   "url": "https://wgyxy.sdju.edu.cn/2022/0426/c1369a96922/page.htm",
+   "date": "2022-04-26",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-31T03:40:45.681Z",
+   "unit": "人文与外国语学院"
+  },
+  {
+   "id": "d9c32939a94d92ca",
+   "sourceId": "foreign-tzgg",
+   "sourceName": "人文与外国语学院·通知公告",
+   "school": "4131011458",
+   "title": "公示",
+   "url": "https://wgyxy.sdju.edu.cn/2021/1125/c1369a90871/page.htm",
+   "date": "2021-11-24",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-31T03:40:45.681Z",
+   "unit": "人文与外国语学院"
+  },
+  {
+   "id": "ef272d3f095aa17a",
+   "sourceId": "foreign-tzgg",
+   "sourceName": "人文与外国语学院·通知公告",
+   "school": "4131011458",
+   "title": "公告公示",
+   "url": "https://wgyxy.sdju.edu.cn/gggs/list.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-31T03:40:45.681Z",
    "unit": "人文与外国语学院"
   }
  ]

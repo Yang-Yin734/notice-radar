@@ -3,9 +3,14 @@
  "name": "苏州城市学院",
  "province": "江苏省",
  "city": "苏州市",
- "generatedAt": "2026-12-30T23:07:01.983Z",
- "total": 57,
+ "generatedAt": "2026-12-31T03:46:54.731Z",
+ "total": 58,
  "bySource": [
+  {
+   "sourceId": "ee-tzgg",
+   "sourceName": "光学与电子信息学院·通知公告",
+   "count": 15
+  },
   {
    "sourceId": "jcb-tzgg",
    "sourceName": "基础教学部·通知公告",
@@ -22,11 +27,6 @@
    "count": 10
   },
   {
-   "sourceId": "ee-tzgg",
-   "sourceName": "光学与电子信息学院·通知公告",
-   "count": 14
-  },
-  {
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
    "count": 4
@@ -34,20 +34,20 @@
  ],
  "units": [
   {
+   "id": "光学与电子信息学院",
+   "name": "光学与电子信息学院",
+   "sources": [
+    "光学与电子信息学院·通知公告"
+   ],
+   "count": 15
+  },
+  {
    "id": "基础教学部",
    "name": "基础教学部",
    "sources": [
     "基础教学部·通知公告"
    ],
    "count": 15
-  },
-  {
-   "id": "光学与电子信息学院",
-   "name": "光学与电子信息学院",
-   "sources": [
-    "光学与电子信息学院·通知公告"
-   ],
-   "count": 14
   },
   {
    "id": "艺术与创意设计学院",
@@ -109,15 +109,15 @@
  "sourceChecks": {
   "jwc-tzgg": {
    "name": "教务·通知公告",
-   "checkedAt": "2026-12-29T05:03:10.521Z",
-   "lastSuccessAt": "2026-12-29T05:03:10.521Z",
+   "checkedAt": "2026-12-31T03:45:37.013Z",
+   "lastSuccessAt": "2026-12-31T03:45:37.013Z",
    "outcome": "ok",
    "status": 200,
    "items": 14
   },
   "art-tzgg": {
    "name": "艺术与创意设计学院·通知公告",
-   "checkedAt": "2026-12-29T05:03:08.469Z",
+   "checkedAt": "2026-12-31T03:45:34.712Z",
    "lastSuccessAt": "2026-12-28T11:32:14.092Z",
    "outcome": "network",
    "status": null,
@@ -125,30 +125,45 @@
   },
   "jcb-tzgg": {
    "name": "基础教学部·通知公告",
-   "checkedAt": "2026-12-29T05:03:08.469Z",
-   "lastSuccessAt": "2026-12-29T05:03:08.469Z",
+   "checkedAt": "2026-12-31T03:45:34.712Z",
+   "lastSuccessAt": "2026-12-31T03:45:34.712Z",
    "outcome": "ok",
    "status": 200,
    "items": 14
   },
   "econ-tzgg": {
    "name": "数字经济与管理学院·通知公告",
-   "checkedAt": "2026-12-29T05:03:08.469Z",
-   "lastSuccessAt": "2026-12-29T05:03:08.469Z",
+   "checkedAt": "2026-12-31T03:45:34.712Z",
+   "lastSuccessAt": "2026-12-31T03:45:34.712Z",
    "outcome": "ok",
    "status": 200,
    "items": 10
   },
   "ee-tzgg": {
    "name": "光学与电子信息学院·通知公告",
-   "checkedAt": "2026-12-29T05:03:08.469Z",
-   "lastSuccessAt": "2026-12-29T05:03:08.469Z",
+   "checkedAt": "2026-12-31T03:45:34.712Z",
+   "lastSuccessAt": "2026-12-31T03:45:34.712Z",
    "outcome": "ok",
    "status": 200,
    "items": 16
   }
  },
  "items": [
+  {
+   "id": "9bb04269b26b73cf",
+   "sourceId": "ee-tzgg",
+   "sourceName": "光学与电子信息学院·通知公告",
+   "school": "4132013983",
+   "title": "关于举办光电大讲坛的通知——国家自然科学基金申请与评审经验分享",
+   "url": "https://oei.szcu.edu.cn/2026/1231/c2419a98284/page.htm",
+   "date": "2026-12-31",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-31T03:45:34.783Z",
+   "unit": "光学与电子信息学院"
+  },
   {
    "id": "82118b1321a98519",
    "sourceId": "jcb-tzgg",

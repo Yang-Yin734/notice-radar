@@ -3,53 +3,88 @@
  "name": "徐州医科大学",
  "province": "江苏省",
  "city": "徐州市",
- "generatedAt": "2026-12-30T23:07:01.983Z",
- "total": 5,
+ "generatedAt": "2026-12-31T03:46:54.731Z",
+ "total": 52,
  "bySource": [
   {
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
-   "count": 5
+   "count": 7
+  },
+  {
+   "sourceId": "nursing-tzgg",
+   "sourceName": "护理学院·通知公告",
+   "count": 7
+  },
+  {
+   "sourceId": "jsyx-tzgg",
+   "sourceName": "精神医学学院·通知公告",
+   "count": 4
+  },
+  {
+   "sourceId": "med-tzgg",
+   "sourceName": "儿科医学院·通知公告",
+   "count": 4
+  },
+  {
+   "sourceId": "marxism-tzgg",
+   "sourceName": "马克思主义学院·通知公告",
+   "count": 3
+  },
+  {
+   "sourceId": "lcyxx-tzgg",
+   "sourceName": "第一临床医学院·通知公告",
+   "count": 27
   }
  ],
  "units": [
+  {
+   "id": "第一临床医学院",
+   "name": "第一临床医学院",
+   "sources": [
+    "第一临床医学院·通知公告"
+   ],
+   "count": 27
+  },
+  {
+   "id": "护理学院",
+   "name": "护理学院",
+   "sources": [
+    "护理学院·通知公告"
+   ],
+   "count": 7
+  },
   {
    "id": "教务",
    "name": "教务",
    "sources": [
     "教务·通知公告"
    ],
-   "count": 5
-  },
-  {
-   "id": "第一临床医学院",
-   "name": "第一临床医学院",
-   "sources": [],
-   "count": 0
+   "count": 7
   },
   {
    "id": "儿科医学院",
    "name": "儿科医学院",
-   "sources": [],
-   "count": 0
-  },
-  {
-   "id": "护理学院",
-   "name": "护理学院",
-   "sources": [],
-   "count": 0
+   "sources": [
+    "儿科医学院·通知公告"
+   ],
+   "count": 4
   },
   {
    "id": "精神医学学院",
    "name": "精神医学学院",
-   "sources": [],
-   "count": 0
+   "sources": [
+    "精神医学学院·通知公告"
+   ],
+   "count": 4
   },
   {
    "id": "马克思主义学院",
    "name": "马克思主义学院",
-   "sources": [],
-   "count": 0
+   "sources": [
+    "马克思主义学院·通知公告"
+   ],
+   "count": 3
   },
   {
    "id": "药学院",
@@ -105,14 +140,154 @@
  "sourceChecks": {
   "jwc-tzgg": {
    "name": "教务·通知公告",
-   "checkedAt": "2026-12-29T03:38:38.573Z",
-   "lastSuccessAt": "2026-12-29T03:38:38.573Z",
+   "checkedAt": "2026-12-31T03:42:28.186Z",
+   "lastSuccessAt": "2026-12-31T03:42:28.186Z",
    "outcome": "ok",
    "status": 200,
    "items": 14
+  },
+  "pharm-tzgg": {
+   "name": "药学院·通知公告",
+   "checkedAt": "2026-12-31T03:42:25.603Z",
+   "lastSuccessAt": "2026-12-31T03:42:25.603Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 10
+  },
+  "nursing-tzgg": {
+   "name": "护理学院·通知公告",
+   "checkedAt": "2026-12-31T03:42:25.603Z",
+   "lastSuccessAt": "2026-12-31T03:42:25.603Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 10
+  },
+  "med-tzgg": {
+   "name": "儿科医学院·通知公告",
+   "checkedAt": "2026-12-31T03:42:25.603Z",
+   "lastSuccessAt": "2026-12-31T03:42:25.603Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 12
+  },
+  "jsyx-tzgg": {
+   "name": "精神医学学院·通知公告",
+   "checkedAt": "2026-12-31T03:42:25.603Z",
+   "lastSuccessAt": "2026-12-31T03:42:25.603Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 10
+  },
+  "marxism-tzgg": {
+   "name": "马克思主义学院·通知公告",
+   "checkedAt": "2026-12-31T03:42:25.603Z",
+   "lastSuccessAt": "2026-12-31T03:42:25.603Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 10
+  },
+  "lcyxx-tzgg": {
+   "name": "第一临床医学院·通知公告",
+   "checkedAt": "2026-12-31T03:42:25.603Z",
+   "lastSuccessAt": "2026-12-31T03:42:25.603Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 50
   }
  },
  "items": [
+  {
+   "id": "eda6b09a757e922b",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4132010313",
+   "title": "关于2026-2027学年第二学期校内公选课新开课程说课及试讲安排的通知",
+   "url": "https://jwc.xzhmu.edu.cn/info/1093/5874.htm",
+   "date": "2026-12-30",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "attachments": [
+    {
+     "name": "附件1：2027年春季学期新开通识选修课汇总表.xlsx",
+     "url": "https://jwc.xzhmu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1684258781&wbfileid=6D3D6E99872AD056DD8A4338F5BE5DEA"
+    },
+    {
+     "name": "附件2：徐州医科大学公选课说课及试讲参考指标.docx",
+     "url": "https://jwc.xzhmu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1684258781&wbfileid=C97D4F22AF11342EC4395225079AC3B9"
+    }
+   ],
+   "actionUrl": "https://jwc.xzhmu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1684258781&wbfileid=C97D4F22AF11342EC4395225079AC3B9",
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-31T03:42:28.247Z",
+   "unit": "教务"
+  },
+  {
+   "id": "909aef3465af0cdc",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4132010313",
+   "title": "关于医学实验技术与生物医学科学专业学士学位授权审核学校自评结果的公示",
+   "url": "https://jwc.xzhmu.edu.cn/info/1093/5875.htm",
+   "date": "2026-12-29",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-31T03:42:28.247Z",
+   "unit": "教务"
+  },
+  {
+   "id": "35e012bebf67438d",
+   "sourceId": "nursing-tzgg",
+   "sourceName": "护理学院·通知公告",
+   "school": "4132010313",
+   "title": "2026年护理学院行业研究生导师遴选结果公示",
+   "url": "https://xyhl.xzhmu.edu.cn/info/1004/2586.htm",
+   "date": "2026-12-25",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-31T03:42:25.673Z",
+   "unit": "护理学院"
+  },
+  {
+   "id": "29dad197bde0201d",
+   "sourceId": "jsyx-tzgg",
+   "sourceName": "精神医学学院·通知公告",
+   "school": "4132010313",
+   "title": "精神医学学院2026年度行业研究生导师选聘结果公示",
+   "url": "https://jsyx.xzhmu.edu.cn/info/1011/1254.htm",
+   "date": "2026-12-23",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-31T03:42:25.673Z",
+   "unit": "精神医学学院"
+  },
+  {
+   "id": "494d7cc9e913bdcf",
+   "sourceId": "med-tzgg",
+   "sourceName": "儿科医学院·通知公告",
+   "school": "4132010313",
+   "title": "徐州医科大学儿科医学院2026年度研究生导师遴选结果公示",
+   "url": "https://ekyxy.xzhmu.edu.cn/info/1059/1369.htm",
+   "date": "2026-12-15",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "attachments": [
+    {
+     "name": "2026年申报儿科学研究生导师人员情况一览表.xlsx",
+     "url": "https://ekyxy.xzhmu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=2051260159&wbfileid=063BFD40E662C5F56F57C7DFBA316B38"
+    }
+   ],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-31T03:42:25.673Z",
+   "unit": "儿科医学院"
+  },
   {
    "id": "3f18458e8856edea",
    "sourceId": "jwc-tzgg",
@@ -127,6 +302,36 @@
    "tier": "digest",
    "firstSeenAt": "2026-12-14T00:18:21.589Z",
    "unit": "教务"
+  },
+  {
+   "id": "f1d14df160316701",
+   "sourceId": "nursing-tzgg",
+   "sourceName": "护理学院·通知公告",
+   "school": "4132010313",
+   "title": "2026年护理学院研究生指导教师遴选结果公示",
+   "url": "https://xyhl.xzhmu.edu.cn/info/1004/2569.htm",
+   "date": "2026-12-08",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-31T03:42:25.673Z",
+   "unit": "护理学院"
+  },
+  {
+   "id": "df40afa17a37ab8f",
+   "sourceId": "nursing-tzgg",
+   "sourceName": "护理学院·通知公告",
+   "school": "4132010313",
+   "title": "2026年“徐州医科大学护理学院研究生科研创新计划”拟立项名单公示",
+   "url": "https://xyhl.xzhmu.edu.cn/info/1004/2568.htm",
+   "date": "2026-12-08",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-31T03:42:25.673Z",
+   "unit": "护理学院"
   },
   {
    "id": "0ee8c11d69eb012b",
@@ -159,6 +364,21 @@
    "unit": "教务"
   },
   {
+   "id": "a5eec3628876f1e2",
+   "sourceId": "jsyx-tzgg",
+   "sourceName": "精神医学学院·通知公告",
+   "school": "4132010313",
+   "title": "徐州医科大学精神医学学院2026年度研究生指导教师遴选结果公示",
+   "url": "https://jsyx.xzhmu.edu.cn/info/1011/1208.htm",
+   "date": "2026-11-30",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-31T03:42:25.673Z",
+   "unit": "精神医学学院"
+  },
+  {
    "id": "6a7d4c775a96b694",
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
@@ -174,6 +394,21 @@
    "unit": "教务"
   },
   {
+   "id": "d21fdc77469ce460",
+   "sourceId": "nursing-tzgg",
+   "sourceName": "护理学院·通知公告",
+   "school": "4132010313",
+   "title": "关于护理专业学位研究生教育指导委员会委员候选人推荐结果公示",
+   "url": "https://xyhl.xzhmu.edu.cn/info/1004/2562.htm",
+   "date": "2026-11-23",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-31T03:42:25.673Z",
+   "unit": "护理学院"
+  },
+  {
    "id": "9c987647f3e4af0e",
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
@@ -187,6 +422,598 @@
    "tier": "digest",
    "firstSeenAt": "2026-12-14T00:18:21.589Z",
    "unit": "教务"
+  },
+  {
+   "id": "3a00ce19a6be0972",
+   "sourceId": "med-tzgg",
+   "sourceName": "儿科医学院·通知公告",
+   "school": "4132010313",
+   "title": "儿科医学院2026年研究生荣誉称号评定拟推荐对象公示",
+   "url": "https://ekyxy.xzhmu.edu.cn/info/1059/1347.htm",
+   "date": "2026-11-03",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "attachments": [
+    {
+     "name": "儿科医学院2026年研究生荣誉称号评定拟推荐对象公示.xlsx",
+     "url": "https://ekyxy.xzhmu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=2051260159&wbfileid=AE84A9D9195C920BFD349A0175DB3EB4"
+    }
+   ],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-31T03:42:25.673Z",
+   "unit": "儿科医学院"
+  },
+  {
+   "id": "2692bdd55cbf41fa",
+   "sourceId": "nursing-tzgg",
+   "sourceName": "护理学院·通知公告",
+   "school": "4132010313",
+   "title": "护理学院2026年国家助学金拟推荐人员名单公示",
+   "url": "https://xyhl.xzhmu.edu.cn/info/1004/2532.htm",
+   "date": "2026-10-23",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "attachments": [
+    {
+     "name": "护理学院2026年秋季学期国家助学金拟推荐人员名单.xlsx",
+     "url": "https://xyhl.xzhmu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1796363161&wbfileid=9ECD2D003339A0349E519980D08E94AE"
+    }
+   ],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-31T03:42:25.673Z",
+   "unit": "护理学院"
+  },
+  {
+   "id": "ef1977d59fad6a59",
+   "sourceId": "nursing-tzgg",
+   "sourceName": "护理学院·通知公告",
+   "school": "4132010313",
+   "title": "2026年江苏省产业教授（研究生类）拟推荐名单公示",
+   "url": "https://xyhl.xzhmu.edu.cn/info/1004/2524.htm",
+   "date": "2026-10-08",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-31T03:42:25.673Z",
+   "unit": "护理学院"
+  },
+  {
+   "id": "8d7c9ec900549fd9",
+   "sourceId": "nursing-tzgg",
+   "sourceName": "护理学院·通知公告",
+   "school": "4132010313",
+   "title": "护理学院2025-2026学年班主任考核结果公示",
+   "url": "https://xyhl.xzhmu.edu.cn/info/1004/2523.htm",
+   "date": "2026-10-08",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "attachments": [
+    {
+     "name": "护理学院2025-2026学年班主任考核汇结果总表.xls",
+     "url": "https://xyhl.xzhmu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1796363161&wbfileid=96E9F0DF1F3A705E172ACE57564DE1EC"
+    }
+   ],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-31T03:42:25.673Z",
+   "unit": "护理学院"
+  },
+  {
+   "id": "486bfd9e2034d0e3",
+   "sourceId": "marxism-tzgg",
+   "sourceName": "马克思主义学院·通知公告",
+   "school": "4132010313",
+   "title": "关于徐州医科大学2026年度思想政治工作精品项目拟推荐人选的公示",
+   "url": "https://mkszyxy.xzhmu.edu.cn/info/1014/2931.htm",
+   "date": "2026-09-18",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-31T03:42:25.673Z",
+   "unit": "马克思主义学院"
+  },
+  {
+   "id": "b26b47035fb3367f",
+   "sourceId": "med-tzgg",
+   "sourceName": "儿科医学院·通知公告",
+   "school": "4132010313",
+   "title": "关于2026年12月全国大学英语四、六级考试网上报名的通知",
+   "url": "https://ekyxy.xzhmu.edu.cn/info/1059/1319.htm",
+   "date": "2026-09-11",
+   "tag": null,
+   "category": null,
+   "alsoIn": [
+    "精神医学学院·通知公告"
+   ],
+   "deadline": "2026-09-11",
+   "actionUrl": "https://ekyxy.xzhmu.edu.cn/info/1059/1310.htm",
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-31T03:42:25.673Z",
+   "unit": "儿科医学院"
+  },
+  {
+   "id": "5b5633dc63a435ed",
+   "sourceId": "med-tzgg",
+   "sourceName": "儿科医学院·通知公告",
+   "school": "4132010313",
+   "title": "关于开展2026-2027学年第一学期期中考试工作的通知",
+   "url": "https://ekyxy.xzhmu.edu.cn/info/1059/1311.htm",
+   "date": "2026-09-11",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-31T03:42:25.673Z",
+   "unit": "儿科医学院"
+  },
+  {
+   "id": "f05a9bb2af391a3a",
+   "sourceId": "jsyx-tzgg",
+   "sourceName": "精神医学学院·通知公告",
+   "school": "4132010313",
+   "title": "关于开展2026-2027学年第一学期重修、补修、免修工作的通知",
+   "url": "https://jsyx.xzhmu.edu.cn/info/1011/1063.htm",
+   "date": "2026-09-11",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-31T03:42:25.673Z",
+   "unit": "精神医学学院"
+  },
+  {
+   "id": "a274dccd9f5efd7d",
+   "sourceId": "jsyx-tzgg",
+   "sourceName": "精神医学学院·通知公告",
+   "school": "4132010313",
+   "title": "关于2026-2027学年第一学期全校公共选修课网上选课的通知",
+   "url": "https://jwc.xzhmu.edu.cn/info/1094/5763.htm",
+   "date": "2026-09-09",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-31T03:42:25.673Z",
+   "unit": "精神医学学院"
+  },
+  {
+   "id": "1798e9475f67cbfa",
+   "sourceId": "marxism-tzgg",
+   "sourceName": "马克思主义学院·通知公告",
+   "school": "4132010313",
+   "title": "关于推荐徐州市哲学社会科学专家库人选的公示",
+   "url": "https://mkszyxy.xzhmu.edu.cn/info/1014/2884.htm",
+   "date": "2026-09-09",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-31T03:42:25.673Z",
+   "unit": "马克思主义学院"
+  },
+  {
+   "id": "71b09ddebe9d12b1",
+   "sourceId": "marxism-tzgg",
+   "sourceName": "马克思主义学院·通知公告",
+   "school": "4132010313",
+   "title": "关于第十一届全省学生“学宪法讲宪法”活动校内选拔结果的公示",
+   "url": "https://mkszyxy.xzhmu.edu.cn/info/1014/2861.htm",
+   "date": "2026-08-24",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-31T03:42:25.673Z",
+   "unit": "马克思主义学院"
+  },
+  {
+   "id": "302cc58250007832",
+   "sourceId": "lcyxx-tzgg",
+   "sourceName": "第一临床医学院·通知公告",
+   "school": "4132010313",
+   "title": "关于第一临床医学院2026 级硕士研究生导师带教资格审核的公示",
+   "url": "https://lcyxx.xzhmu.edu.cn/info/13304/247372.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-31T03:42:25.673Z",
+   "unit": "第一临床医学院"
+  },
+  {
+   "id": "7c9406095e3f1a12",
+   "sourceId": "lcyxx-tzgg",
+   "sourceName": "第一临床医学院·通知公告",
+   "school": "4132010313",
+   "title": "第一临床医学院2026年研究生荣誉称号初评名单公示",
+   "url": "https://lcyxx.xzhmu.edu.cn/info/13304/247466.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-31T03:42:25.673Z",
+   "unit": "第一临床医学院"
+  },
+  {
+   "id": "7535154ab3971e18",
+   "sourceId": "lcyxx-tzgg",
+   "sourceName": "第一临床医学院·通知公告",
+   "school": "4132010313",
+   "title": "第一临床医学院2025-2026学年班主任工作考核结果公示",
+   "url": "https://lcyxx.xzhmu.edu.cn/info/13304/247452.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-31T03:42:25.673Z",
+   "unit": "第一临床医学院"
+  },
+  {
+   "id": "b336bd273dacf193",
+   "sourceId": "lcyxx-tzgg",
+   "sourceName": "第一临床医学院·通知公告",
+   "school": "4132010313",
+   "title": "第一临床医学院2025—2026学年研究生国家奖学金推荐对象公示",
+   "url": "https://lcyxx.xzhmu.edu.cn/info/13304/247447.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-31T03:42:25.673Z",
+   "unit": "第一临床医学院"
+  },
+  {
+   "id": "7fcac2407ee4a773",
+   "sourceId": "lcyxx-tzgg",
+   "sourceName": "第一临床医学院·通知公告",
+   "school": "4132010313",
+   "title": "第一临床医学院开展2026级新生《学生手册》学习及应知应会考试",
+   "url": "https://lcyxx.xzhmu.edu.cn/info/13285/247469.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-31T03:42:25.673Z",
+   "unit": "第一临床医学院"
+  },
+  {
+   "id": "6b29a22454922304",
+   "sourceId": "lcyxx-tzgg",
+   "sourceName": "第一临床医学院·通知公告",
+   "school": "4132010313",
+   "title": "2026年07月24日关于第一临床医学院2026 级硕士研究生导师带教资格审核的公示",
+   "url": "https://lcyxx.xzhmu.edu.cn/info/13304/247372.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-31T03:42:25.673Z",
+   "unit": "第一临床医学院"
+  },
+  {
+   "id": "d6751423ee552abe",
+   "sourceId": "lcyxx-tzgg",
+   "sourceName": "第一临床医学院·通知公告",
+   "school": "4132010313",
+   "title": "2026年11月05日第一临床医学院2026年研究生荣誉称号初评名单公示",
+   "url": "https://lcyxx.xzhmu.edu.cn/info/13304/247466.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-31T03:42:25.673Z",
+   "unit": "第一临床医学院"
+  },
+  {
+   "id": "f2358b67d58c478f",
+   "sourceId": "lcyxx-tzgg",
+   "sourceName": "第一临床医学院·通知公告",
+   "school": "4132010313",
+   "title": "2026年10月20日第一临床医学院2025-2026学年班主任工作考核结果公示",
+   "url": "https://lcyxx.xzhmu.edu.cn/info/13304/247452.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-31T03:42:25.673Z",
+   "unit": "第一临床医学院"
+  },
+  {
+   "id": "12de5543348e5586",
+   "sourceId": "lcyxx-tzgg",
+   "sourceName": "第一临床医学院·通知公告",
+   "school": "4132010313",
+   "title": "2026年10月10日第一临床医学院2025—2026学年研究生国家奖学金推荐对象公示",
+   "url": "https://lcyxx.xzhmu.edu.cn/info/13304/247447.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-31T03:42:25.673Z",
+   "unit": "第一临床医学院"
+  },
+  {
+   "id": "c084bce07ca345d7",
+   "sourceId": "lcyxx-tzgg",
+   "sourceName": "第一临床医学院·通知公告",
+   "school": "4132010313",
+   "title": "2026年09月18日第一临床医学院2025—2026学年学生评奖评优拟获奖名单公示",
+   "url": "https://lcyxx.xzhmu.edu.cn/info/13304/247439.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-31T03:42:25.673Z",
+   "unit": "第一临床医学院"
+  },
+  {
+   "id": "3b9afef14ca2e6ad",
+   "sourceId": "lcyxx-tzgg",
+   "sourceName": "第一临床医学院·通知公告",
+   "school": "4132010313",
+   "title": "2026年09月16日第一临床医学院2026-2027学年“三助一辅”助管、辅导员助理岗位选聘公示",
+   "url": "https://lcyxx.xzhmu.edu.cn/info/13304/247438.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-31T03:42:25.673Z",
+   "unit": "第一临床医学院"
+  },
+  {
+   "id": "03800dbc3fceef60",
+   "sourceId": "lcyxx-tzgg",
+   "sourceName": "第一临床医学院·通知公告",
+   "school": "4132010313",
+   "title": "2026年06月03日第一临床医学院2026届优秀毕业生推荐名单公示",
+   "url": "https://lcyxx.xzhmu.edu.cn/info/13304/247226.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-31T03:42:25.673Z",
+   "unit": "第一临床医学院"
+  },
+  {
+   "id": "c0db6e5cbd6936c2",
+   "sourceId": "lcyxx-tzgg",
+   "sourceName": "第一临床医学院·通知公告",
+   "school": "4132010313",
+   "title": "2026年05月27日第一临床医学院2025-2026学年优秀带教教师公示",
+   "url": "https://lcyxx.xzhmu.edu.cn/info/13304/247227.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-31T03:42:25.673Z",
+   "unit": "第一临床医学院"
+  },
+  {
+   "id": "282ba0ae4ea43071",
+   "sourceId": "lcyxx-tzgg",
+   "sourceName": "第一临床医学院·通知公告",
+   "school": "4132010313",
+   "title": "2026年04月23日第一临床医学院2026年中级职称评审推荐人员公示",
+   "url": "https://lcyxx.xzhmu.edu.cn/info/13304/247197.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-31T03:42:25.673Z",
+   "unit": "第一临床医学院"
+  },
+  {
+   "id": "3aab49c63f91e643",
+   "sourceId": "lcyxx-tzgg",
+   "sourceName": "第一临床医学院·通知公告",
+   "school": "4132010313",
+   "title": "2026年04月15日第一临床医学院2026年度“研究生学术之星”评选结果公示",
+   "url": "https://lcyxx.xzhmu.edu.cn/info/13304/247194.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-31T03:42:25.673Z",
+   "unit": "第一临床医学院"
+  },
+  {
+   "id": "e3162ff892270a56",
+   "sourceId": "lcyxx-tzgg",
+   "sourceName": "第一临床医学院·通知公告",
+   "school": "4132010313",
+   "title": "2026年04月13日关于推荐学科带头人遴选的公示",
+   "url": "https://lcyxx.xzhmu.edu.cn/info/13304/247188.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-31T03:42:25.673Z",
+   "unit": "第一临床医学院"
+  },
+  {
+   "id": "55fd5ac34136e9e1",
+   "sourceId": "lcyxx-tzgg",
+   "sourceName": "第一临床医学院·通知公告",
+   "school": "4132010313",
+   "title": "2026年04月10日关于2025-2026学年共青团五四评优拟推荐名单的公示",
+   "url": "https://lcyxx.xzhmu.edu.cn/info/13304/247191.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-31T03:42:25.673Z",
+   "unit": "第一临床医学院"
+  },
+  {
+   "id": "19a4763edd78c9c8",
+   "sourceId": "lcyxx-tzgg",
+   "sourceName": "第一临床医学院·通知公告",
+   "school": "4132010313",
+   "title": "2026年04月09日徐州医科大学第一临床医学院2026年硕士研究生调剂复试综合面试考生须知（专业学位型）",
+   "url": "https://lcyxx.xzhmu.edu.cn/info/13304/247187.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-31T03:42:25.673Z",
+   "unit": "第一临床医学院"
+  },
+  {
+   "id": "3563a9d8f4836d31",
+   "sourceId": "lcyxx-tzgg",
+   "sourceName": "第一临床医学院·通知公告",
+   "school": "4132010313",
+   "title": "2026年04月09日徐州医科大学第一临床医学院2026年硕士研究生调剂复试综合面试考生须知（学术学位型）",
+   "url": "https://lcyxx.xzhmu.edu.cn/info/13304/247186.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-31T03:42:25.673Z",
+   "unit": "第一临床医学院"
+  },
+  {
+   "id": "63f37c694c39cc58",
+   "sourceId": "lcyxx-tzgg",
+   "sourceName": "第一临床医学院·通知公告",
+   "school": "4132010313",
+   "title": "2026年04月09日徐州医科大学第一临床医学院2026年硕士专业学位研究生调剂复试实践技能考试考生须知",
+   "url": "https://lcyxx.xzhmu.edu.cn/info/13304/247185.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-31T03:42:25.673Z",
+   "unit": "第一临床医学院"
+  },
+  {
+   "id": "7ffeabe421c2bdc1",
+   "sourceId": "lcyxx-tzgg",
+   "sourceName": "第一临床医学院·通知公告",
+   "school": "4132010313",
+   "title": "2026年04月09日徐州医科大学第一临床医学院2026年硕士研究生招生调剂复试专业基础、专业英语考试须知",
+   "url": "https://lcyxx.xzhmu.edu.cn/info/13304/247184.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-31T03:42:25.673Z",
+   "unit": "第一临床医学院"
+  },
+  {
+   "id": "58aa32f2d22c6c21",
+   "sourceId": "lcyxx-tzgg",
+   "sourceName": "第一临床医学院·通知公告",
+   "school": "4132010313",
+   "title": "2026年03月31日第一临床医学院2026年春季学期国家助学金、退役士兵国家助学金初评结果公示",
+   "url": "https://lcyxx.xzhmu.edu.cn/info/13304/247180.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-31T03:42:25.673Z",
+   "unit": "第一临床医学院"
+  },
+  {
+   "id": "6864bf185dba0921",
+   "sourceId": "lcyxx-tzgg",
+   "sourceName": "第一临床医学院·通知公告",
+   "school": "4132010313",
+   "title": "2026年03月27日徐州医科大学第一临床医学院拟聘司法鉴定助理公示",
+   "url": "https://lcyxx.xzhmu.edu.cn/info/13304/247179.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-31T03:42:25.673Z",
+   "unit": "第一临床医学院"
+  },
+  {
+   "id": "bf3fee55784da375",
+   "sourceId": "lcyxx-tzgg",
+   "sourceName": "第一临床医学院·通知公告",
+   "school": "4132010313",
+   "title": "2026年03月23日徐州医科大学第一临床医学院2026年硕士专业学位研究生复试实践技能考试考生须知",
+   "url": "https://lcyxx.xzhmu.edu.cn/info/13304/247177.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-31T03:42:25.673Z",
+   "unit": "第一临床医学院"
+  },
+  {
+   "id": "17d5e236d8cdb724",
+   "sourceId": "lcyxx-tzgg",
+   "sourceName": "第一临床医学院·通知公告",
+   "school": "4132010313",
+   "title": "2026年03月23日徐州医科大学第一临床医学院2026年硕士研究生复试专业基础、专业英语考试须知",
+   "url": "https://lcyxx.xzhmu.edu.cn/info/13304/247176.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-31T03:42:25.673Z",
+   "unit": "第一临床医学院"
+  },
+  {
+   "id": "bccbd133f2793061",
+   "sourceId": "lcyxx-tzgg",
+   "sourceName": "第一临床医学院·通知公告",
+   "school": "4132010313",
+   "title": "2026年03月23日徐州医科大学第一临床医学院拟聘实验教学中心助管员公示",
+   "url": "https://lcyxx.xzhmu.edu.cn/info/13304/247175.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-31T03:42:25.673Z",
+   "unit": "第一临床医学院"
+  },
+  {
+   "id": "3305fa10449908c6",
+   "sourceId": "lcyxx-tzgg",
+   "sourceName": "第一临床医学院·通知公告",
+   "school": "4132010313",
+   "title": "2026年03月22日2026年春季学期家庭经济困难学生认定动态调整信息公示",
+   "url": "https://lcyxx.xzhmu.edu.cn/info/13304/247173.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-31T03:42:25.673Z",
+   "unit": "第一临床医学院"
   }
  ]
 }

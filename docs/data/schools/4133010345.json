@@ -3,9 +3,19 @@
  "name": "浙江师范大学",
  "province": "浙江省",
  "city": "金华市",
- "generatedAt": "2026-12-30T23:07:01.983Z",
- "total": 25,
+ "generatedAt": "2026-12-31T03:46:54.731Z",
+ "total": 46,
  "bySource": [
+  {
+   "sourceId": "env-tzgg",
+   "sourceName": "地理与环境科学学院·通知公告",
+   "count": 11
+  },
+  {
+   "sourceId": "education-tzgg",
+   "sourceName": "教育学院·通知公告",
+   "count": 7
+  },
   {
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
@@ -15,6 +25,11 @@
    "sourceId": "physics-tzgg",
    "sourceName": "物理与电子信息工程学院·通知公告",
    "count": 9
+  },
+  {
+   "sourceId": "math-tzgg",
+   "sourceName": "数学科学学院·通知公告",
+   "count": 3
   },
   {
    "sourceId": "literature-tzgg",
@@ -32,12 +47,28 @@
    "count": 13
   },
   {
+   "id": "地理与环境科学学院",
+   "name": "地理与环境科学学院",
+   "sources": [
+    "地理与环境科学学院·通知公告"
+   ],
+   "count": 11
+  },
+  {
    "id": "物理与电子信息工程学院",
    "name": "物理与电子信息工程学院",
    "sources": [
     "物理与电子信息工程学院·通知公告"
    ],
    "count": 9
+  },
+  {
+   "id": "教育学院",
+   "name": "教育学院",
+   "sources": [
+    "教育学院·通知公告"
+   ],
+   "count": 7
   },
   {
    "id": "教务",
@@ -48,26 +79,16 @@
    "count": 3
   },
   {
-   "id": "地理与环境科学学院",
-   "name": "地理与环境科学学院",
-   "sources": [],
-   "count": 0
+   "id": "数学科学学院",
+   "name": "数学科学学院",
+   "sources": [
+    "数学科学学院·通知公告"
+   ],
+   "count": 3
   },
   {
    "id": "化学与材料科学学院",
    "name": "化学与材料科学学院",
-   "sources": [],
-   "count": 0
-  },
-  {
-   "id": "教育学院",
-   "name": "教育学院",
-   "sources": [],
-   "count": 0
-  },
-  {
-   "id": "数学科学学院",
-   "name": "数学科学学院",
    "sources": [],
    "count": 0
   }
@@ -119,62 +140,135 @@
  "sourceChecks": {
   "jwc-tzgg": {
    "name": "教务·通知公告",
-   "checkedAt": "2026-12-29T05:04:17.997Z",
-   "lastSuccessAt": "2026-12-29T05:04:17.997Z",
+   "checkedAt": "2026-12-31T03:46:41.064Z",
+   "lastSuccessAt": "2026-12-31T03:46:41.064Z",
    "outcome": "ok",
    "status": 200,
    "items": 17
   },
   "physics-tzgg": {
    "name": "物理与电子信息工程学院·通知公告",
-   "checkedAt": "2026-12-29T05:04:15.788Z",
-   "lastSuccessAt": "2026-12-29T05:04:15.788Z",
+   "checkedAt": "2026-12-31T03:46:38.798Z",
+   "lastSuccessAt": "2026-12-31T03:46:38.798Z",
    "outcome": "ok",
    "status": 200,
    "items": 18
   },
   "literature-tzgg": {
    "name": "人文学院·通知公告",
-   "checkedAt": "2026-12-29T05:04:15.788Z",
-   "lastSuccessAt": "2026-12-29T05:04:15.788Z",
+   "checkedAt": "2026-12-31T03:46:38.798Z",
+   "lastSuccessAt": "2026-12-31T03:46:38.798Z",
    "outcome": "ok",
    "status": 200,
    "items": 27
   },
   "education-tzgg": {
    "name": "教育学院·通知公告",
-   "checkedAt": "2026-12-29T05:04:15.788Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-31T03:46:38.798Z",
+   "lastSuccessAt": "2026-12-31T03:46:38.798Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 14
   },
   "chem-tzgg": {
    "name": "化学与材料科学学院·通知公告",
-   "checkedAt": "2026-12-29T05:04:15.788Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-31T03:46:38.798Z",
+   "lastSuccessAt": "2026-12-31T03:46:38.798Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 18
   },
   "math-tzgg": {
    "name": "数学科学学院·通知公告",
-   "checkedAt": "2026-12-29T05:04:15.788Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-31T03:46:38.798Z",
+   "lastSuccessAt": "2026-12-31T03:46:38.798Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 16
   },
   "env-tzgg": {
    "name": "地理与环境科学学院·通知公告",
-   "checkedAt": "2026-12-29T05:04:15.788Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-31T03:46:38.798Z",
+   "lastSuccessAt": "2026-12-31T03:46:38.798Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 27
   }
  },
  "items": [
+  {
+   "id": "77f8c6b22556cb76",
+   "sourceId": "env-tzgg",
+   "sourceName": "地理与环境科学学院·通知公告",
+   "school": "4133010345",
+   "title": "2026-2027学年第一学期本科生期末考试注意事项",
+   "url": "https://dlhj.zjnu.edu.cn/2026/1228/c17780a596984/page.htm",
+   "date": "2026-12-28",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-31T03:46:38.851Z",
+   "unit": "地理与环境科学学院"
+  },
+  {
+   "id": "ab84d21e19d6f491",
+   "sourceId": "env-tzgg",
+   "sourceName": "地理与环境科学学院·通知公告",
+   "school": "4133010345",
+   "title": "浙江师范大学地环学院26-27-2学期本科生教材使用备案公示",
+   "url": "https://dlhj.zjnu.edu.cn/2026/1223/c17780a596748/page.htm",
+   "date": "2026-12-23",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "attachments": [
+    {
+     "name": "地环2026-2027-2学期教材征订公示表.xlsx",
+     "url": "https://dlhj.zjnu.edu.cn/_upload/article/files/45/9f/5b6696c24b46b68786165bc3f62d/b0f80fbb-c2a1-409c-afd6-9bb16ed2409d.xlsx"
+    }
+   ],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-31T03:46:38.851Z",
+   "unit": "地理与环境科学学院"
+  },
+  {
+   "id": "ac2fadada315c669",
+   "sourceId": "education-tzgg",
+   "sourceName": "教育学院·通知公告",
+   "school": "4133010345",
+   "title": "教育学院2026-2027学年第一学期期末考试工作安排",
+   "url": "https://jky.zjnu.edu.cn/2026/1221/c17272a596628/page.htm",
+   "date": "2026-12-21",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "attachments": [
+    {
+     "name": "附件一 试卷模板.doc",
+     "url": "https://jky.zjnu.edu.cn/_upload/article/files/39/38/cf0360d84d41a21be203eba37aa9/e7f98b9d-6a9f-4e30-94e1-9e5047f86345.doc"
+    },
+    {
+     "name": "附件二 课程成绩构成方案模板.doc",
+     "url": "https://jky.zjnu.edu.cn/_upload/article/files/39/38/cf0360d84d41a21be203eba37aa9/75ac369c-a995-4523-b163-f5f199b2dd10.doc"
+    },
+    {
+     "name": "附件三 期末考核材料上交目录.doc",
+     "url": "https://jky.zjnu.edu.cn/_upload/article/files/39/38/cf0360d84d41a21be203eba37aa9/1f3328af-13c1-4ddd-91a7-3cb17e89aacd.doc"
+    },
+    {
+     "name": "附件四 期末考试工作流程.pptx",
+     "url": "https://jky.zjnu.edu.cn/_upload/article/files/39/38/cf0360d84d41a21be203eba37aa9/a92e037a-30c9-4dbe-8526-5c53f7cb63c5.pptx"
+    },
+    {
+     "name": "附件五 2026-2027-1学期期末考试安排.xlsx",
+     "url": "https://jky.zjnu.edu.cn/_upload/article/files/39/38/cf0360d84d41a21be203eba37aa9/d282a922-ec81-4313-8454-b743ae3084c8.xlsx"
+    }
+   ],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-31T03:46:38.851Z",
+   "unit": "教育学院"
+  },
   {
    "id": "f63c2564fc6cd787",
    "sourceId": "jwc-tzgg",
@@ -228,6 +322,21 @@
    "unit": "物理与电子信息工程学院"
   },
   {
+   "id": "aa9ebbb023d7f5d8",
+   "sourceId": "env-tzgg",
+   "sourceName": "地理与环境科学学院·通知公告",
+   "school": "4133010345",
+   "title": "地理与环境科学学院研究生2026年科研成果统计公示（第一轮）",
+   "url": "https://dlhj.zjnu.edu.cn/2026/1118/c17821a594193/page.htm",
+   "date": "2026-11-18",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-31T03:46:38.851Z",
+   "unit": "地理与环境科学学院"
+  },
+  {
    "id": "058d2d2e41d3f4e8",
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
@@ -242,6 +351,37 @@
    "tier": "urgent",
    "firstSeenAt": "2026-12-14T03:04:58.385Z",
    "unit": "教务"
+  },
+  {
+   "id": "ac1d300a04a5d61a",
+   "sourceId": "math-tzgg",
+   "sourceName": "数学科学学院·通知公告",
+   "school": "4133010345",
+   "title": "@用人单位浙师数学学院诚邀来院选聘2027届毕业生",
+   "url": "https://mp.weixin.qq.com/s/pLv4kwdesRYCxvAwR24q7g",
+   "date": "2026-10-30",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-31T03:46:38.851Z",
+   "unit": "数学科学学院"
+  },
+  {
+   "id": "9615a136ca2262c8",
+   "sourceId": "math-tzgg",
+   "sourceName": "数学科学学院·通知公告",
+   "school": "4133010345",
+   "title": "欢迎报考浙师大数学教育方向同等学力申请硕士学位项目",
+   "url": "https://mp.weixin.qq.com/s/wfkeSlIHuoLEinFYC0pH7Q",
+   "date": "2026-10-19",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2027-02-21",
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-31T03:46:38.851Z",
+   "unit": "数学科学学院"
   },
   {
    "id": "999b52ca86c023ec",
@@ -376,6 +516,51 @@
    "unit": "物理与电子信息工程学院"
   },
   {
+   "id": "468cbc82bca19530",
+   "sourceId": "env-tzgg",
+   "sourceName": "地理与环境科学学院·通知公告",
+   "school": "4133010345",
+   "title": "地理与环境科学学院2026-2027学年博士研究生助研岗位聘任名单公示",
+   "url": "https://dlhj.zjnu.edu.cn/2026/0924/c17821a590370/page.htm",
+   "date": "2026-09-24",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-31T03:46:38.851Z",
+   "unit": "地理与环境科学学院"
+  },
+  {
+   "id": "83182508e9e16fe6",
+   "sourceId": "env-tzgg",
+   "sourceName": "地理与环境科学学院·通知公告",
+   "school": "4133010345",
+   "title": "地环学院2027年推免生进入复试名单",
+   "url": "https://dlhj.zjnu.edu.cn/2026/0923/c17821a590283/page.htm",
+   "date": "2026-09-23",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-31T03:46:38.851Z",
+   "unit": "地理与环境科学学院"
+  },
+  {
+   "id": "372b54b44b026962",
+   "sourceId": "env-tzgg",
+   "sourceName": "地理与环境科学学院·通知公告",
+   "school": "4133010345",
+   "title": "地理与环境科学学院2026-2027学年硕士研究生助研岗位聘任名单公示",
+   "url": "https://dlhj.zjnu.edu.cn/2026/0921/c17821a581892/page.htm",
+   "date": "2026-09-21",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-31T03:46:38.851Z",
+   "unit": "地理与环境科学学院"
+  },
+  {
    "id": "6308060de3499cb6",
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
@@ -407,6 +592,66 @@
    "unit": "物理与电子信息工程学院"
   },
   {
+   "id": "dfc4862035d1bed6",
+   "sourceId": "env-tzgg",
+   "sourceName": "地理与环境科学学院·通知公告",
+   "school": "4133010345",
+   "title": "地理与环境科学学院2025-2026学年第二学期助研考核汇总表（公示）",
+   "url": "https://dlhj.zjnu.edu.cn/2026/0915/c17821a581430/page.htm",
+   "date": "2026-09-15",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-31T03:46:38.851Z",
+   "unit": "地理与环境科学学院"
+  },
+  {
+   "id": "a64f818338cc0edd",
+   "sourceId": "env-tzgg",
+   "sourceName": "地理与环境科学学院·通知公告",
+   "school": "4133010345",
+   "title": "地环学院硕士、博士研究生导师遴选结果公示",
+   "url": "https://dlhj.zjnu.edu.cn/2026/0911/c17821a581171/page.htm",
+   "date": "2026-09-11",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-31T03:46:38.851Z",
+   "unit": "地理与环境科学学院"
+  },
+  {
+   "id": "c3c5e8f26e779b80",
+   "sourceId": "env-tzgg",
+   "sourceName": "地理与环境科学学院·通知公告",
+   "school": "4133010345",
+   "title": "地理环境学院2027年优秀应届本科毕业生免试攻读硕士学位研究生（卓越中学教师培养计划）拟推荐人员公示",
+   "url": "https://dlhj.zjnu.edu.cn/2026/0909/c17780a580926/page.htm",
+   "date": "2026-09-09",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-31T03:46:38.851Z",
+   "unit": "地理与环境科学学院"
+  },
+  {
+   "id": "d34be97ac7ddee3d",
+   "sourceId": "env-tzgg",
+   "sourceName": "地理与环境科学学院·通知公告",
+   "school": "4133010345",
+   "title": "申请推免学生创新成果公示",
+   "url": "https://dlhj.zjnu.edu.cn/2026/0908/c17780a580792/page.htm",
+   "date": "2026-09-08",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-31T03:46:38.851Z",
+   "unit": "地理与环境科学学院"
+  },
+  {
    "id": "6be6d1f0f9e4fdf3",
    "sourceId": "physics-tzgg",
    "sourceName": "物理与电子信息工程学院·通知公告",
@@ -420,6 +665,188 @@
    "tier": "digest",
    "firstSeenAt": "2026-12-29T05:04:15.821Z",
    "unit": "物理与电子信息工程学院"
+  },
+  {
+   "id": "2a2cd4de9443ba01",
+   "sourceId": "education-tzgg",
+   "sourceName": "教育学院·通知公告",
+   "school": "4133010345",
+   "title": "教育学院2025-2026学年第二学期期末考试工作安排",
+   "url": "https://jky.zjnu.edu.cn/2026/0612/c17272a556439/page.htm",
+   "date": "2026-06-12",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "attachments": [
+    {
+     "name": "附件一 试卷模板.doc",
+     "url": "http://10.1.92.131/_upload/article/files/1c/8d/8d32ff53479d96c71b988f4d7685/4a6eff2b-fa34-4f53-b37d-a3ff1fc8c5f4.doc"
+    },
+    {
+     "name": "附件二 课程成绩构成方案模板.doc",
+     "url": "http://10.1.92.131/_upload/article/files/1c/8d/8d32ff53479d96c71b988f4d7685/2c8eb583-e7a8-4ba7-8db5-07119c5dc96e.doc"
+    },
+    {
+     "name": "附件三 期末考核材料上交目录.doc",
+     "url": "http://10.1.92.131/_upload/article/files/1c/8d/8d32ff53479d96c71b988f4d7685/d42e4d9a-59fe-44b7-a9af-2aec42ad5f91.doc"
+    },
+    {
+     "name": "附件四 期末考试工作流程.pptx",
+     "url": "http://10.1.92.131/_upload/article/files/1c/8d/8d32ff53479d96c71b988f4d7685/41326d9d-d6e9-44dc-b27b-21694928bdb8.pptx"
+    },
+    {
+     "name": "附件五2025-2026-2学期期末考试安排.xlsx",
+     "url": "https://jky.zjnu.edu.cn/_upload/article/files/1c/8d/8d32ff53479d96c71b988f4d7685/0494858f-85b2-4e43-939f-21dd31b3543e.xlsx"
+    }
+   ],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-31T03:46:38.851Z",
+   "unit": "教育学院"
+  },
+  {
+   "id": "64ac55c775a9f0d0",
+   "sourceId": "env-tzgg",
+   "sourceName": "地理与环境科学学院·通知公告",
+   "school": "4133010345",
+   "title": "地环学院2026年（夏季）毕业研究生离校及毕业证书发放的通知",
+   "url": "https://dlhj.zjnu.edu.cn/2026/0611/c17821a556367/page.htm",
+   "date": "2026-06-11",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-31T03:46:38.851Z",
+   "unit": "地理与环境科学学院"
+  },
+  {
+   "id": "0536da219ec4918e",
+   "sourceId": "education-tzgg",
+   "sourceName": "教育学院·通知公告",
+   "school": "4133010345",
+   "title": "教育学院2026届夏季本科生毕业证书领取注意事项",
+   "url": "https://jky.zjnu.edu.cn/2026/0609/c17272a556290/page.htm",
+   "date": "2026-06-09",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "attachments": [
+    {
+     "name": "代领委托书.docx",
+     "url": "https://jky.zjnu.edu.cn/_upload/article/files/07/5c/6606c7944c6fb70b7609e1e9d1f8/97042a71-a306-4325-89a4-5df8c3092355.docx"
+    }
+   ],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-31T03:46:38.851Z",
+   "unit": "教育学院"
+  },
+  {
+   "id": "1e98cf5ecc1937a6",
+   "sourceId": "education-tzgg",
+   "sourceName": "教育学院·通知公告",
+   "school": "4133010345",
+   "title": "教育学院2026届本科毕业论文后续工作安排",
+   "url": "https://jky.zjnu.edu.cn/2026/0512/c17272a554037/page.htm",
+   "date": "2026-05-12",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-31T03:46:38.851Z",
+   "unit": "教育学院"
+  },
+  {
+   "id": "fe9914a9b4795f40",
+   "sourceId": "education-tzgg",
+   "sourceName": "教育学院·通知公告",
+   "school": "4133010345",
+   "title": "教育学院2022级本科毕业论文答辩分组安排",
+   "url": "https://jky.zjnu.edu.cn/2026/0428/c17272a552820/page.htm",
+   "date": "2026-04-28",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "attachments": [
+    {
+     "name": "2022级本科毕业论文答辩安排.xls",
+     "url": "https://jky.zjnu.edu.cn/_upload/article/files/2e/03/00edd52a4c43b2de49945475e4b7/45a09c8f-6c9a-485a-a4ea-149e70efc085.xls"
+    }
+   ],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-31T03:46:38.851Z",
+   "unit": "教育学院"
+  },
+  {
+   "id": "ced2c0bf909e7dca",
+   "sourceId": "education-tzgg",
+   "sourceName": "教育学院·通知公告",
+   "school": "4133010345",
+   "title": "教育学院关于2026届本科毕业设计（论文） 答辩相关事项的通知",
+   "url": "https://jky.zjnu.edu.cn/2026/0310/c17272a548482/page.htm",
+   "date": "2026-03-10",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-31T03:46:38.851Z",
+   "unit": "教育学院"
+  },
+  {
+   "id": "e4744dc4a2b16bf7",
+   "sourceId": "education-tzgg",
+   "sourceName": "教育学院·通知公告",
+   "school": "4133010345",
+   "title": "教育学院2025-2026学年第一学期期末考试工作安排",
+   "url": "https://jky.zjnu.edu.cn/2025/1217/c17272a541099/page.htm",
+   "date": "2025-12-17",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "attachments": [
+    {
+     "name": "附件一 试卷模板.doc",
+     "url": "https://jky.zjnu.edu.cn/_upload/article/files/7e/8c/e5feb6d5485f9848fccf954f2f4e/7c27a62a-48b6-4e18-b3ab-94f4581b3d9e.doc"
+    },
+    {
+     "name": "附件二 课程成绩构成方案模板.doc",
+     "url": "https://jky.zjnu.edu.cn/_upload/article/files/7e/8c/e5feb6d5485f9848fccf954f2f4e/1c971b61-2f84-450c-bbb7-a6d077e3330f.doc"
+    },
+    {
+     "name": "附件三 期末考核材料上交目录.doc",
+     "url": "https://jky.zjnu.edu.cn/_upload/article/files/7e/8c/e5feb6d5485f9848fccf954f2f4e/f56f1e44-7239-4080-8b5a-b746d7705a59.doc"
+    },
+    {
+     "name": "附件四 期末考试工作流程.pptx",
+     "url": "https://jky.zjnu.edu.cn/_upload/article/files/7e/8c/e5feb6d5485f9848fccf954f2f4e/660588b9-e227-4ee4-9d15-f0bcaf5b2316.pptx"
+    },
+    {
+     "name": "附件五 2025-2026-1学期期末考试安排.xlsx",
+     "url": "https://jky.zjnu.edu.cn/_upload/article/files/7e/8c/e5feb6d5485f9848fccf954f2f4e/74686c33-a68e-431d-a6b3-07089ca7f98c.xlsx"
+    }
+   ],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-31T03:46:38.851Z",
+   "unit": "教育学院"
+  },
+  {
+   "id": "260c234868643d2e",
+   "sourceId": "math-tzgg",
+   "sourceName": "数学科学学院·通知公告",
+   "school": "4133010345",
+   "title": "关于开展学院首届青年教师教学竞赛的通知",
+   "url": "https://sxxy.zjnu.edu.cn/2023/0414/c16560a433575/page.htm",
+   "date": "2023-04-14",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "attachments": [
+    {
+     "name": "附件1-4.docx",
+     "url": "https://sxxy.zjnu.edu.cn/_upload/article/files/83/88/3451cd6344ca8d0dc7fe2fe51560/9fb64a0e-5d52-48fa-a269-ba4f7451510e.docx"
+    }
+   ],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-31T03:46:38.851Z",
+   "unit": "数学科学学院"
   },
   {
    "id": "7307958e38298268",
