@@ -3,9 +3,19 @@
  "name": "天津体育学院",
  "province": "天津市",
  "city": "",
- "generatedAt": "2026-12-31T12:20:25.334Z",
- "total": 6,
+ "generatedAt": "2026-12-31T20:20:43.720Z",
+ "total": 9,
  "bySource": [
+  {
+   "sourceId": "art-tzgg",
+   "sourceName": "传媒与艺术学院·通知公告",
+   "count": 2
+  },
+  {
+   "sourceId": "ydxlxy-tzgg",
+   "sourceName": "运动训练学院·通知公告",
+   "count": 1
+  },
   {
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
@@ -24,18 +34,22 @@
   {
    "id": "传媒与艺术学院",
    "name": "传媒与艺术学院",
-   "sources": [],
-   "count": 0
-  },
-  {
-   "id": "马克思主义学院",
-   "name": "马克思主义学院",
-   "sources": [],
-   "count": 0
+   "sources": [
+    "传媒与艺术学院·通知公告"
+   ],
+   "count": 2
   },
   {
    "id": "运动训练学院",
    "name": "运动训练学院",
+   "sources": [
+    "运动训练学院·通知公告"
+   ],
+   "count": 1
+  },
+  {
+   "id": "马克思主义学院",
+   "name": "马克思主义学院",
    "sources": [],
    "count": 0
   }
@@ -69,38 +83,89 @@
  "sourceChecks": {
   "jwc-tzgg": {
    "name": "教务·通知公告",
-   "checkedAt": "2026-12-29T20:30:28.129Z",
-   "lastSuccessAt": "2026-12-29T20:30:28.129Z",
+   "checkedAt": "2026-12-31T20:13:44.651Z",
+   "lastSuccessAt": "2026-12-31T20:13:44.651Z",
    "outcome": "ok",
    "status": 200,
    "items": 15
   },
   "art-tzgg": {
    "name": "传媒与艺术学院·通知公告",
-   "checkedAt": "2026-12-29T20:30:23.799Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-31T20:13:42.735Z",
+   "lastSuccessAt": "2026-12-31T20:13:42.735Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 32
   },
   "ydxlxy-tzgg": {
    "name": "运动训练学院·通知公告",
-   "checkedAt": "2026-12-29T20:30:23.799Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-31T20:13:42.735Z",
+   "lastSuccessAt": "2026-12-31T20:13:42.735Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 6
   },
   "marxism-tzgg": {
    "name": "马克思主义学院·通知公告",
-   "checkedAt": "2026-12-29T20:30:23.799Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-31T20:13:42.735Z",
+   "lastSuccessAt": "2026-12-31T20:13:42.735Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 8
   }
  },
  "items": [
+  {
+   "id": "d81787f14f8aa697",
+   "sourceId": "art-tzgg",
+   "sourceName": "传媒与艺术学院·通知公告",
+   "school": "4112010071",
+   "title": "学籍证明模板(适用于在校应届毕业生，包含预计毕业时间)",
+   "url": "https://tywhxy.tjus.edu.cn/info/1111/1631.htm",
+   "date": "2026-10-27",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "attachments": [
+    {
+     "name": "学籍证明模板(适用于在校应届毕业生，包含预计毕业时间).docx",
+     "url": "https://tywhxy.tjus.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1487121010&wbfileid=2333226"
+    }
+   ],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-31T20:13:42.782Z",
+   "unit": "传媒与艺术学院"
+  },
+  {
+   "id": "c65b223425b0f23d",
+   "sourceId": "ydxlxy-tzgg",
+   "sourceName": "运动训练学院·通知公告",
+   "school": "4112010071",
+   "title": "2027年优秀本科毕业生免试攻读硕士研究生拟推荐名单公示",
+   "url": "https://ydxlxy.tjus.edu.cn/info/1033/2781.htm",
+   "date": "2026-09-08",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-31T20:13:42.782Z",
+   "unit": "运动训练学院"
+  },
+  {
+   "id": "2bce5143a972f2df",
+   "sourceId": "art-tzgg",
+   "sourceName": "传媒与艺术学院·通知公告",
+   "school": "4112010071",
+   "title": "我院舞蹈学（国际标准舞）专业2024-2025年第二学期实践周校内竞赛圆满落幕",
+   "url": "https://tywhxy.tjus.edu.cn/info/1082/2411.htm",
+   "date": "2026-05-16",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-31T20:13:42.782Z",
+   "unit": "传媒与艺术学院"
+  },
   {
    "id": "678fd326f8b4c41d",
    "sourceId": "jwc-tzgg",

@@ -3,53 +3,88 @@
  "name": "北京工商大学",
  "province": "北京市",
  "city": "",
- "generatedAt": "2026-12-31T12:20:25.334Z",
- "total": 6,
+ "generatedAt": "2026-12-31T20:20:43.720Z",
+ "total": 53,
  "bySource": [
+  {
+   "sourceId": "law-tzgg",
+   "sourceName": "法学院·通知公告",
+   "count": 10
+  },
   {
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
-   "count": 6
+   "count": 7
+  },
+  {
+   "sourceId": "econ-tzgg",
+   "sourceName": "经济学院·通知公告",
+   "count": 8
+  },
+  {
+   "sourceId": "math-tzgg",
+   "sourceName": "数学与统计学院·通知公告",
+   "count": 13
+  },
+  {
+   "sourceId": "sports-tzgg",
+   "sourceName": "体育教学部·通知公告",
+   "count": 5
+  },
+  {
+   "sourceId": "food-tzgg",
+   "sourceName": "食品与健康学院·通知公告",
+   "count": 10
   }
  ],
  "units": [
+  {
+   "id": "数学与统计学院",
+   "name": "数学与统计学院",
+   "sources": [
+    "数学与统计学院·通知公告"
+   ],
+   "count": 13
+  },
+  {
+   "id": "法学院",
+   "name": "法学院",
+   "sources": [
+    "法学院·通知公告"
+   ],
+   "count": 10
+  },
+  {
+   "id": "食品与健康学院",
+   "name": "食品与健康学院",
+   "sources": [
+    "食品与健康学院·通知公告"
+   ],
+   "count": 10
+  },
+  {
+   "id": "经济学院",
+   "name": "经济学院",
+   "sources": [
+    "经济学院·通知公告"
+   ],
+   "count": 8
+  },
   {
    "id": "教务",
    "name": "教务",
    "sources": [
     "教务·通知公告"
    ],
-   "count": 6
-  },
-  {
-   "id": "法学院",
-   "name": "法学院",
-   "sources": [],
-   "count": 0
-  },
-  {
-   "id": "经济学院",
-   "name": "经济学院",
-   "sources": [],
-   "count": 0
-  },
-  {
-   "id": "食品与健康学院",
-   "name": "食品与健康学院",
-   "sources": [],
-   "count": 0
-  },
-  {
-   "id": "数学与统计学院",
-   "name": "数学与统计学院",
-   "sources": [],
-   "count": 0
+   "count": 7
   },
   {
    "id": "体育教学部",
    "name": "体育教学部",
-   "sources": [],
-   "count": 0
+   "sources": [
+    "体育教学部·通知公告"
+   ],
+   "count": 5
   }
  ],
  "sourceCatalog": [
@@ -93,54 +128,128 @@
  "sourceChecks": {
   "jwc-tzgg": {
    "name": "教务·通知公告",
-   "checkedAt": "2026-12-29T20:26:03.733Z",
-   "lastSuccessAt": "2026-12-28T11:22:58.624Z",
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-31T20:10:01.325Z",
+   "lastSuccessAt": "2026-12-31T20:10:01.325Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 20
   },
   "math-tzgg": {
    "name": "数学与统计学院·通知公告",
-   "checkedAt": "2026-12-29T20:26:02.896Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-31T20:09:59.507Z",
+   "lastSuccessAt": "2026-12-31T20:09:59.507Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 20
   },
   "food-tzgg": {
    "name": "食品与健康学院·通知公告",
-   "checkedAt": "2026-12-29T20:26:02.896Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-31T20:09:59.507Z",
+   "lastSuccessAt": "2026-12-31T20:09:59.507Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 22
   },
   "sports-tzgg": {
    "name": "体育教学部·通知公告",
-   "checkedAt": "2026-12-29T20:26:02.896Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-31T20:09:59.507Z",
+   "lastSuccessAt": "2026-12-31T20:09:59.507Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 63
   },
   "econ-tzgg": {
    "name": "经济学院·通知公告",
-   "checkedAt": "2026-12-29T20:26:02.896Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-31T20:09:59.507Z",
+   "lastSuccessAt": "2026-12-31T20:09:59.507Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 114
   },
   "law-tzgg": {
    "name": "法学院·通知公告",
-   "checkedAt": "2026-12-29T20:26:02.896Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-31T20:09:59.507Z",
+   "lastSuccessAt": "2026-12-31T20:09:59.507Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 25
   }
  },
  "items": [
+  {
+   "id": "4107b88ef67e1966",
+   "sourceId": "law-tzgg",
+   "sourceName": "法学院·通知公告",
+   "school": "4111010011",
+   "title": "法学院2020年度拟推荐优秀研究生导师结果公示",
+   "url": "https://law.btbu.edu.cn/ywgk/yngs/185531.htm",
+   "date": "2027-01-01",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-31T20:09:59.556Z",
+   "unit": "法学院"
+  },
+  {
+   "id": "47109d14843f7dbf",
+   "sourceId": "law-tzgg",
+   "sourceName": "法学院·通知公告",
+   "school": "4111010011",
+   "title": "法学院2020年拔尖创新人才质量提升奖励推荐名单公示",
+   "url": "https://law.btbu.edu.cn/ywgk/yngs/185534.htm",
+   "date": "2027-01-01",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-31T20:09:59.556Z",
+   "unit": "法学院"
+  },
+  {
+   "id": "9f6642c9ee4c16ac",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4111010011",
+   "title": "关于做好2027届本科生毕业论文（设计）前期工作的通知",
+   "url": "https://jwc.btbu.edu.cn/jwkw/bylw/ba598db6f8d84016908a662288896160.htm",
+   "date": "2026-12-30",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "attachments": [
+    {
+     "name": "附件1：北京工商大学全日制本科生毕业论文（设计）管理办法 .pdf",
+     "url": "https://jwc.btbu.edu.cn/docs//2026-12/8fec4289ac5d4cf6a0c489e976bed460.pdf"
+    },
+    {
+     "name": "附件2：关于学校2027届本科毕业生毕业论文（设计）工作开展前需核查调整的事项.pdf",
+     "url": "https://jwc.btbu.edu.cn/docs//2026-12/1cb4d54b32604d4d816dc84623469ced.pdf"
+    },
+    {
+     "name": "附件3：毕设操作说明-前期互选操作.docx",
+     "url": "https://jwc.btbu.edu.cn/docs//2026-12/924a0ae30cd34f68bf4091085baaebfc.docx"
+    }
+   ],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-31T20:10:01.375Z",
+   "unit": "教务"
+  },
+  {
+   "id": "cf59b19a5bba6a76",
+   "sourceId": "law-tzgg",
+   "sourceName": "法学院·通知公告",
+   "school": "4111010011",
+   "title": "法学院2022年度考核优秀和师德考核优秀人员公示",
+   "url": "https://law.btbu.edu.cn/ywgk/yngs/79e74fe6b970462d9816eacff9352adf.htm",
+   "date": "2026-12-29",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-31T20:09:59.556Z",
+   "unit": "法学院"
+  },
   {
    "id": "1dc84d2b4cd4bb33",
    "sourceId": "jwc-tzgg",
@@ -157,6 +266,36 @@
    "unit": "教务"
   },
   {
+   "id": "30fdcf5db40473f6",
+   "sourceId": "econ-tzgg",
+   "sourceName": "经济学院·通知公告",
+   "school": "4111010011",
+   "title": "2026-2027-1学期经济学院期末考试安排",
+   "url": "https://eco.btbu.edu.cn/tzgg2024/c6208983db88499497d2cf665ce68540.htm",
+   "date": "2026-12-18",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-31T20:09:59.556Z",
+   "unit": "经济学院"
+  },
+  {
+   "id": "32fc1f94c1e22357",
+   "sourceId": "law-tzgg",
+   "sourceName": "法学院·通知公告",
+   "school": "4111010011",
+   "title": "法学院2026年师德考核优秀人员公示",
+   "url": "https://law.btbu.edu.cn/ywgk/yngs/254be301ecc74703807f534c26e35b13.htm",
+   "date": "2026-12-17",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-31T20:09:59.556Z",
+   "unit": "法学院"
+  },
+  {
    "id": "a59110e57dfecc8d",
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
@@ -170,6 +309,66 @@
    "tier": "urgent",
    "firstSeenAt": "2026-12-28T11:22:58.630Z",
    "unit": "教务"
+  },
+  {
+   "id": "597438add9f26084",
+   "sourceId": "math-tzgg",
+   "sourceName": "数学与统计学院·通知公告",
+   "school": "4111010011",
+   "title": "数统学院2026-2027-1学期非校定必修课期末考试（含重考）安排",
+   "url": "https://stxy.btbu.edu.cn/tzgg/b6cc8b92fd19478187e7d49f4d5c6026.htm",
+   "date": "2026-12-15",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-31T20:09:59.556Z",
+   "unit": "数学与统计学院"
+  },
+  {
+   "id": "d35fa2f535a18155",
+   "sourceId": "math-tzgg",
+   "sourceName": "数学与统计学院·通知公告",
+   "school": "4111010011",
+   "title": "关于2027年美国大学生数学建模竞赛的报名通知",
+   "url": "https://stxy.btbu.edu.cn/tzgg/7a4927a086e7435e8c1e55b0270d7863.htm",
+   "date": "2026-12-14",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-31T20:09:59.556Z",
+   "unit": "数学与统计学院"
+  },
+  {
+   "id": "c6161de6695f96e2",
+   "sourceId": "sports-tzgg",
+   "sourceName": "体育教学部·通知公告",
+   "school": "4111010011",
+   "title": "关于2026年秋季学期体育理论在线考试的通知",
+   "url": "https://sports.btbu.edu.cn/tzgg/eff29d22d3ed4573b5f9e592ebc395c2.htm",
+   "date": "2026-12-14",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-31T20:09:59.556Z",
+   "unit": "体育教学部"
+  },
+  {
+   "id": "cf32acacffae9b45",
+   "sourceId": "food-tzgg",
+   "sourceName": "食品与健康学院·通知公告",
+   "school": "4111010011",
+   "title": "食品与健康学院2026-2027-1学期本科生期末考试安排",
+   "url": "https://spxy.btbu.edu.cn/tzgg/22c5b9b37094428cba9e787b9b11a93d.htm",
+   "date": "2026-12-09",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-31T20:09:59.556Z",
+   "unit": "食品与健康学院"
   },
   {
    "id": "83cf178fb992fbd3",
@@ -230,6 +429,595 @@
    "tier": "urgent",
    "firstSeenAt": "2026-12-28T11:22:58.630Z",
    "unit": "教务"
+  },
+  {
+   "id": "19ada8add69e4710",
+   "sourceId": "math-tzgg",
+   "sourceName": "数学与统计学院·通知公告",
+   "school": "4111010011",
+   "title": "2026-2027-1学期 《统计学》期末考试安排",
+   "url": "https://stxy.btbu.edu.cn/tzgg/fe5c9b0610304f10979c4ecaa48af312.htm",
+   "date": "2026-11-23",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-31T20:09:59.556Z",
+   "unit": "数学与统计学院"
+  },
+  {
+   "id": "46e3edd3df9296f9",
+   "sourceId": "food-tzgg",
+   "sourceName": "食品与健康学院·通知公告",
+   "school": "4111010011",
+   "title": "食品与健康学院2026级专业分流名单公示",
+   "url": "https://spxy.btbu.edu.cn/tzgg/3a1c790da1be4d809b83763150daff40.htm",
+   "date": "2026-11-23",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-31T20:09:59.556Z",
+   "unit": "食品与健康学院"
+  },
+  {
+   "id": "18e23c4bee1be060",
+   "sourceId": "econ-tzgg",
+   "sourceName": "经济学院·通知公告",
+   "school": "4111010011",
+   "title": "关于评选2026年度“王绪瑾奖学金”的通知",
+   "url": "https://eco.btbu.edu.cn/tzgg2024/195b2ac1513447bf9e350a990cb287c2.htm",
+   "date": "2026-11-15",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-31T20:09:59.556Z",
+   "unit": "经济学院"
+  },
+  {
+   "id": "176c422e08a94da7",
+   "sourceId": "math-tzgg",
+   "sourceName": "数学与统计学院·通知公告",
+   "school": "4111010011",
+   "title": "【公示】2026年数学与统计学院研究生拔尖创新人才质量提升奖励项目拟推荐名单公示",
+   "url": "https://stxy.btbu.edu.cn/tzgg/d899089b22d4452a836746c88358c5fe.htm",
+   "date": "2026-11-13",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "attachments": [
+    {
+     "name": "2026年数学与统计学院研究生拔尖创新人才质量提升奖励项目拟推荐名单公示",
+     "url": "https://stxy.btbu.edu.cn/docs/2026-11/0419de038d674ba49131027b41b65066.xlsx"
+    }
+   ],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-31T20:09:59.556Z",
+   "unit": "数学与统计学院"
+  },
+  {
+   "id": "a2b3a5f2a1e21a53",
+   "sourceId": "math-tzgg",
+   "sourceName": "数学与统计学院·通知公告",
+   "school": "4111010011",
+   "title": "关于报送2025-2026年度市级三好学生、优秀学生干部的公示",
+   "url": "https://stxy.btbu.edu.cn/tzgg/6bd0ea7eb1fd4a4494bc4443bc96f489.htm",
+   "date": "2026-11-13",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-31T20:09:59.556Z",
+   "unit": "数学与统计学院"
+  },
+  {
+   "id": "114d2f53f020724f",
+   "sourceId": "food-tzgg",
+   "sourceName": "食品与健康学院·通知公告",
+   "school": "4111010011",
+   "title": "食品与健康学院关于面向食品与营养专硕、生物与医药专博开展卓越奖学金、困难学生学费补贴申报工作的通知",
+   "url": "https://spxy.btbu.edu.cn/tzgg/5f3fe84bde9a4023a78bf733e61ea534.htm",
+   "date": "2026-11-10",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-31T20:09:59.556Z",
+   "unit": "食品与健康学院"
+  },
+  {
+   "id": "653cbdeb5d15376d",
+   "sourceId": "food-tzgg",
+   "sourceName": "食品与健康学院·通知公告",
+   "school": "4111010011",
+   "title": "食品与健康学院关于2026年度申报教师类别高一级专业技术职务资格审查结果的公示",
+   "url": "https://spxy.btbu.edu.cn/nwxx/6a794416660747cabc8a8066b60c5f64.blk.htm",
+   "date": "2026-11-09",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-31T20:09:59.556Z",
+   "unit": "食品与健康学院"
+  },
+  {
+   "id": "a7c243b21091854e",
+   "sourceId": "law-tzgg",
+   "sourceName": "法学院·通知公告",
+   "school": "4111010011",
+   "title": "法学院关于2026年度申报教师类别高一级专业技术职务资格审查结果的公示",
+   "url": "https://law.btbu.edu.cn/nwxx/4448de0b46034dc1806497acb1409534.blk.htm",
+   "date": "2026-11-09",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-31T20:09:59.556Z",
+   "unit": "法学院"
+  },
+  {
+   "id": "dcd9ca2cce13f434",
+   "sourceId": "math-tzgg",
+   "sourceName": "数学与统计学院·通知公告",
+   "school": "4111010011",
+   "title": "2026-2027-1学期校定必修课期中考试考场安排-数学四门公共课",
+   "url": "https://stxy.btbu.edu.cn/tzgg/13cb1e3247c949649bdfeacd022797dd.htm",
+   "date": "2026-10-28",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-31T20:09:59.556Z",
+   "unit": "数学与统计学院"
+  },
+  {
+   "id": "12e9689b9a064835",
+   "sourceId": "math-tzgg",
+   "sourceName": "数学与统计学院·通知公告",
+   "school": "4111010011",
+   "title": "关于2026年第十八届全国大学生数学竞赛的第二轮通知 ——准考证打印及考试相关事项",
+   "url": "https://stxy.btbu.edu.cn/tzgg/c902a59a399d4a92aeed133270cde931.htm",
+   "date": "2026-10-20",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "attachments": [
+    {
+     "name": "北京工商大学准考证",
+     "url": "https://stxy.btbu.edu.cn/docs/2026-10/5b45701b9bc64f19a2951b67057284a8.docx"
+    }
+   ],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-31T20:09:59.556Z",
+   "unit": "数学与统计学院"
+  },
+  {
+   "id": "bde9df5262385d66",
+   "sourceId": "math-tzgg",
+   "sourceName": "数学与统计学院·通知公告",
+   "school": "4111010011",
+   "title": "【公示】数学与统计学院2025-2026学年本科生学业奖学金、荣誉称号公示",
+   "url": "https://stxy.btbu.edu.cn/tzgg/af6eed117d9744059d822feb95f7f6c6.htm",
+   "date": "2026-10-16",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "attachments": [
+    {
+     "name": "478d8b86a8264ad28cc4729fb016effe.pdf",
+     "url": "https://stxy.btbu.edu.cn/docs/2026-10/478d8b86a8264ad28cc4729fb016effe.pdf"
+    },
+    {
+     "name": "数学与统计学院2025-2026学年本科生学业奖学金、荣誉称号公示",
+     "url": "https://stxy.btbu.edu.cn/docs/2026-10/317ada4579b44c47b3791d5cb2a5948a.docx"
+    }
+   ],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-31T20:09:59.556Z",
+   "unit": "数学与统计学院"
+  },
+  {
+   "id": "167eadea1c4d823b",
+   "sourceId": "sports-tzgg",
+   "sourceName": "体育教学部·通知公告",
+   "school": "4111010011",
+   "title": "关于2026级本科生免修体育必修课的名单公示",
+   "url": "https://sports.btbu.edu.cn/tzgg/bcd1e00f37c14e04af3ba605a59202a5.htm",
+   "date": "2026-10-08",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-31T20:09:59.556Z",
+   "unit": "体育教学部"
+  },
+  {
+   "id": "73b6dd0d02a373fb",
+   "sourceId": "math-tzgg",
+   "sourceName": "数学与统计学院·通知公告",
+   "school": "4111010011",
+   "title": "数学与统计学院2026年本科生国家奖学金推荐名单公示",
+   "url": "https://stxy.btbu.edu.cn/tzgg/a58ecb0dc51942db8bb1e958b233e430.htm",
+   "date": "2026-09-28",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "attachments": [
+    {
+     "name": "数学与统计学院2026年本科生国家奖学金推荐名单",
+     "url": "https://stxy.btbu.edu.cn/docs/2026-09/1044935463754381881fcf1999112354.docx"
+    }
+   ],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-31T20:09:59.556Z",
+   "unit": "数学与统计学院"
+  },
+  {
+   "id": "013c379f0c915120",
+   "sourceId": "math-tzgg",
+   "sourceName": "数学与统计学院·通知公告",
+   "school": "4111010011",
+   "title": "2026年北京工商大学秋季数学竞赛顺利举行",
+   "url": "https://stxy.btbu.edu.cn/tzgg/06e78ccae64141c08af8037b16e17a1e.htm",
+   "date": "2026-09-28",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-31T20:09:59.556Z",
+   "unit": "数学与统计学院"
+  },
+  {
+   "id": "a37661794a21c81b",
+   "sourceId": "food-tzgg",
+   "sourceName": "食品与健康学院·通知公告",
+   "school": "4111010011",
+   "title": "北京工商大学食品与健康学院接收2027年推免生面试名单（第一批）",
+   "url": "https://spxy.btbu.edu.cn/docs/2026-09/a3bfacd07d4f4aab8fef4469384c5fd4.pdf",
+   "date": "2026-09-22",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-31T20:09:59.556Z",
+   "unit": "食品与健康学院"
+  },
+  {
+   "id": "d3e69adad403e62d",
+   "sourceId": "math-tzgg",
+   "sourceName": "数学与统计学院·通知公告",
+   "school": "4111010011",
+   "title": "数学与统计学院关于2026年研究生优秀学位论文培育计划项目申报的公示",
+   "url": "https://stxy.btbu.edu.cn/tzgg/76a59e3a16bc40b29026a9c429cecabc.htm",
+   "date": "2026-09-18",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "attachments": [
+    {
+     "name": "推荐2026年研究生优秀学位论文培育计划项目汇总表",
+     "url": "https://stxy.btbu.edu.cn/docs/2026-09/661630c28bc643c9bcc83ca16580cfdc.xls"
+    }
+   ],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-31T20:09:59.556Z",
+   "unit": "数学与统计学院"
+  },
+  {
+   "id": "cd27417140531307",
+   "sourceId": "math-tzgg",
+   "sourceName": "数学与统计学院·通知公告",
+   "school": "4111010011",
+   "title": "2026年北京工商大学秋季数学竞赛第二轮通知",
+   "url": "https://stxy.btbu.edu.cn/tzgg/9ace725ac7ef4b0f8d46b14972f89e84.htm",
+   "date": "2026-09-18",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-31T20:09:59.556Z",
+   "unit": "数学与统计学院"
+  },
+  {
+   "id": "defab1f00f2070a6",
+   "sourceId": "food-tzgg",
+   "sourceName": "食品与健康学院·通知公告",
+   "school": "4111010011",
+   "title": "2026年食品与健康学院本科生国家奖学金评审办法",
+   "url": "https://spxy.btbu.edu.cn/tzgg/18575452ab534aa68d36e3ceb95aa8f9.htm",
+   "date": "2026-09-16",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-31T20:09:59.556Z",
+   "unit": "食品与健康学院"
+  },
+  {
+   "id": "3896828cbc8bd507",
+   "sourceId": "food-tzgg",
+   "sourceName": "食品与健康学院·通知公告",
+   "school": "4111010011",
+   "title": "关于开展食品与健康学院2026年研究生国家奖学金评审工作的通知",
+   "url": "https://spxy.btbu.edu.cn/tzgg/16416c390f794cbea6ec167913091416.htm",
+   "date": "2026-09-16",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-31T20:09:59.556Z",
+   "unit": "食品与健康学院"
+  },
+  {
+   "id": "391205a435ffe65c",
+   "sourceId": "food-tzgg",
+   "sourceName": "食品与健康学院·通知公告",
+   "school": "4111010011",
+   "title": "北京工商大学食品与健康学院接收2027级推免生（含直博生）实施办法",
+   "url": "https://spxy.btbu.edu.cn/tzgg/804879489d184bfa81925a8f564cbfca.htm",
+   "date": "2026-09-15",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-31T20:09:59.556Z",
+   "unit": "食品与健康学院"
+  },
+  {
+   "id": "7978ce66e0458632",
+   "sourceId": "sports-tzgg",
+   "sourceName": "体育教学部·通知公告",
+   "school": "4111010011",
+   "title": "关于2025级本科生免修体育必修课的名单公示",
+   "url": "https://sports.btbu.edu.cn/tzgg/6aa6408d91f0413db40c060c1f892d6e.htm",
+   "date": "2026-09-15",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-31T20:09:59.556Z",
+   "unit": "体育教学部"
+  },
+  {
+   "id": "3a57443639182d56",
+   "sourceId": "math-tzgg",
+   "sourceName": "数学与统计学院·通知公告",
+   "school": "4111010011",
+   "title": "关于2026年第十八届全国大学生数学竞赛北京赛区预赛的报名通知",
+   "url": "https://stxy.btbu.edu.cn/tzgg/6b855863e6df4c8da568af058cead631.htm",
+   "date": "2026-09-11",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-31T20:09:59.556Z",
+   "unit": "数学与统计学院"
+  },
+  {
+   "id": "ef784965fe1949d7",
+   "sourceId": "sports-tzgg",
+   "sourceName": "体育教学部·通知公告",
+   "school": "4111010011",
+   "title": "北京工商大学2026年新生运动会竞赛规程",
+   "url": "https://sports.btbu.edu.cn/tzgg/07bbf3d9a30c4b65bb4a8d2a94ed98b4.htm",
+   "date": "2026-09-08",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-31T20:09:59.556Z",
+   "unit": "体育教学部"
+  },
+  {
+   "id": "c11c0675833dfc41",
+   "sourceId": "sports-tzgg",
+   "sourceName": "体育教学部·通知公告",
+   "school": "4111010011",
+   "title": "北京工商大学2025-2026-2学期“阳光长跑达人”荣誉称号公示",
+   "url": "https://sports.btbu.edu.cn/tzgg/c8dc04d33b594b50909c2fca1194883b.htm",
+   "date": "2026-09-08",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-31T20:09:59.556Z",
+   "unit": "体育教学部"
+  },
+  {
+   "id": "6673deccca885a0d",
+   "sourceId": "food-tzgg",
+   "sourceName": "食品与健康学院·通知公告",
+   "school": "4111010011",
+   "title": "关于食品与健康学院2023级优秀应届本科毕业生免试攻读研究生资格初审结果及加分情况公示",
+   "url": "https://spxy.btbu.edu.cn/tzgg/ec1527ab687b4220bb1399815770f012.htm",
+   "date": "2026-09-07",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-31T20:09:59.556Z",
+   "unit": "食品与健康学院"
+  },
+  {
+   "id": "26913e2e79f9c040",
+   "sourceId": "food-tzgg",
+   "sourceName": "食品与健康学院·通知公告",
+   "school": "4111010011",
+   "title": "北京工商大学食品与健康学院2026年本科生转专业实施细则",
+   "url": "https://spxy.btbu.edu.cn/tzgg/c1fcf96253884dfba714b8d2e05fe0a9.htm",
+   "date": "2026-09-02",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-31T20:09:59.556Z",
+   "unit": "食品与健康学院"
+  },
+  {
+   "id": "191d227822b112ff",
+   "sourceId": "econ-tzgg",
+   "sourceName": "经济学院·通知公告",
+   "school": "4111010011",
+   "title": "经济学院2025级本科生转专业实施细则",
+   "url": "https://eco.btbu.edu.cn/tzgg2024/e6c431d5686f4c07869316f496ab88f8.htm",
+   "date": "2026-09-01",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-31T20:09:59.556Z",
+   "unit": "经济学院"
+  },
+  {
+   "id": "a68adf15077fb97f",
+   "sourceId": "econ-tzgg",
+   "sourceName": "经济学院·通知公告",
+   "school": "4111010011",
+   "title": "北京工商大学经济学院推荐2023级优秀应届本科毕业生免试攻读硕士学位研究生工作实施细则",
+   "url": "https://eco.btbu.edu.cn/tzgg2024/b495fbd40e794460837b6a2069dde9a9.htm",
+   "date": "2026-08-31",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-31T20:09:59.556Z",
+   "unit": "经济学院"
+  },
+  {
+   "id": "b32029e96816f34a",
+   "sourceId": "econ-tzgg",
+   "sourceName": "经济学院·通知公告",
+   "school": "4111010011",
+   "title": "2026-2027-1学期初经济学院院定必修课补重考考试安排",
+   "url": "https://eco.btbu.edu.cn/tzgg2024/b6ec293bd29c45f7a939cd2a755a8daf.htm",
+   "date": "2026-08-31",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-31T20:09:59.556Z",
+   "unit": "经济学院"
+  },
+  {
+   "id": "784f5cd604b1758c",
+   "sourceId": "econ-tzgg",
+   "sourceName": "经济学院·通知公告",
+   "school": "4111010011",
+   "title": "研招宣讲 | 2026年暑期学术探索营入营名单与日程安排",
+   "url": "https://mp.weixin.qq.com/s/0AevAqhqUFPUKIqJcbzpAg",
+   "date": "2026-06-30",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-31T20:09:59.556Z",
+   "unit": "经济学院"
+  },
+  {
+   "id": "c5f6eb1719cdf670",
+   "sourceId": "econ-tzgg",
+   "sourceName": "经济学院·通知公告",
+   "school": "4111010011",
+   "title": "2025-2026-2学期经济学院期末考试安排",
+   "url": "https://eco.btbu.edu.cn/tzgg2024/98a20cc67e2a4f0dbd05e7a309e482d7.htm",
+   "date": "2026-06-10",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-31T20:09:59.556Z",
+   "unit": "经济学院"
+  },
+  {
+   "id": "0e50dc2f16874561",
+   "sourceId": "law-tzgg",
+   "sourceName": "法学院·通知公告",
+   "school": "4111010011",
+   "title": "法学院2020-2021-2学期非校定必修课考试安排",
+   "url": "https://law.btbu.edu.cn/ywgk/yngs/77478bee8e154227a42074fa5ac83efa.htm",
+   "date": "2026-05-27",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-31T20:09:59.556Z",
+   "unit": "法学院"
+  },
+  {
+   "id": "3741d5634b5756b0",
+   "sourceId": "law-tzgg",
+   "sourceName": "法学院·通知公告",
+   "school": "4111010011",
+   "title": "法学院2020-2021-2学期公选课&专选修课考试安排",
+   "url": "https://law.btbu.edu.cn/ywgk/yngs/b4375c6b668940c58fda8b18f64a235e.htm",
+   "date": "2026-05-27",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-31T20:09:59.556Z",
+   "unit": "法学院"
+  },
+  {
+   "id": "c0df634d606dce96",
+   "sourceId": "econ-tzgg",
+   "sourceName": "经济学院·通知公告",
+   "school": "4111010011",
+   "title": "北京工商大学经济学院2026届本科优秀毕业生名单公示",
+   "url": "https://eco.btbu.edu.cn/tzgg2024/83570891828b4b86a017fe6ec6b83c13.htm",
+   "date": "2026-05-19",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-31T20:09:59.556Z",
+   "unit": "经济学院"
+  },
+  {
+   "id": "780acf136190d813",
+   "sourceId": "law-tzgg",
+   "sourceName": "法学院·通知公告",
+   "school": "4111010011",
+   "title": "法学院2020年度师德及年度考核拟评定优秀人员公示",
+   "url": "https://law.btbu.edu.cn/ywgk/yngs/185654.htm",
+   "date": "2026-01-04",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-31T20:09:59.556Z",
+   "unit": "法学院"
+  },
+  {
+   "id": "2734a5e58e4aa976",
+   "sourceId": "law-tzgg",
+   "sourceName": "法学院·通知公告",
+   "school": "4111010011",
+   "title": "法学院2024年考核优秀人员公示",
+   "url": "https://law.btbu.edu.cn/ywgk/yngs/6012cae0afcd4700872c9893eb8d7db7.htm",
+   "date": "2026-01-02",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-31T20:09:59.556Z",
+   "unit": "法学院"
+  },
+  {
+   "id": "9be5623c78f94799",
+   "sourceId": "law-tzgg",
+   "sourceName": "法学院·通知公告",
+   "school": "4111010011",
+   "title": "院内公示",
+   "url": "https://law.btbu.edu.cn/ywgk/yngs/index.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-31T20:09:59.556Z",
+   "unit": "法学院"
   }
  ]
 }

@@ -3,16 +3,39 @@
  "name": "中国民航大学",
  "province": "天津市",
  "city": "",
- "generatedAt": "2026-12-31T12:20:25.334Z",
- "total": 9,
+ "generatedAt": "2026-12-31T20:20:43.720Z",
+ "total": 35,
  "bySource": [
   {
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
    "count": 9
+  },
+  {
+   "sourceId": "foreign-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "count": 11
+  },
+  {
+   "sourceId": "sem-tzgg",
+   "sourceName": "经济与管理学院·通知公告",
+   "count": 7
+  },
+  {
+   "sourceId": "cs-tzgg",
+   "sourceName": "计算机与人工智能学院·通知公告",
+   "count": 8
   }
  ],
  "units": [
+  {
+   "id": "外国语学院",
+   "name": "外国语学院",
+   "sources": [
+    "外国语学院·通知公告"
+   ],
+   "count": 11
+  },
   {
    "id": "教务",
    "name": "教务",
@@ -24,20 +47,18 @@
   {
    "id": "计算机与人工智能学院",
    "name": "计算机与人工智能学院",
-   "sources": [],
-   "count": 0
+   "sources": [
+    "计算机与人工智能学院·通知公告"
+   ],
+   "count": 8
   },
   {
    "id": "经济与管理学院",
    "name": "经济与管理学院",
-   "sources": [],
-   "count": 0
-  },
-  {
-   "id": "外国语学院",
-   "name": "外国语学院",
-   "sources": [],
-   "count": 0
+   "sources": [
+    "经济与管理学院·通知公告"
+   ],
+   "count": 7
   }
  ],
  "sourceCatalog": [
@@ -69,35 +90,35 @@
  "sourceChecks": {
   "jwc-tzgg": {
    "name": "教务·通知公告",
-   "checkedAt": "2026-12-29T20:29:18.088Z",
-   "lastSuccessAt": "2026-12-28T11:22:59.988Z",
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-31T20:12:59.076Z",
+   "lastSuccessAt": "2026-12-31T20:12:59.076Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 23
   },
   "sem-tzgg": {
    "name": "经济与管理学院·通知公告",
-   "checkedAt": "2026-12-29T20:29:17.482Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-31T20:12:57.644Z",
+   "lastSuccessAt": "2026-12-31T20:12:57.644Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 15
   },
   "foreign-tzgg": {
    "name": "外国语学院·通知公告",
-   "checkedAt": "2026-12-29T20:29:17.482Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-31T20:12:57.644Z",
+   "lastSuccessAt": "2026-12-31T20:12:57.644Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 20
   },
   "cs-tzgg": {
    "name": "计算机与人工智能学院·通知公告",
-   "checkedAt": "2026-12-29T20:29:17.482Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-31T20:12:57.644Z",
+   "lastSuccessAt": "2026-12-31T20:12:57.644Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 23
   }
  },
  "items": [
@@ -115,6 +136,236 @@
    "tier": "urgent",
    "firstSeenAt": "2026-12-28T11:22:59.992Z",
    "unit": "教务"
+  },
+  {
+   "id": "1641247d415d9079",
+   "sourceId": "foreign-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "school": "4112010059",
+   "title": "外国语学院推荐参加第二十届“挑战杯”全国大学生课外学术科技作品竞赛校内赛参赛作品公示",
+   "url": "https://www.cauc.edu.cn/wgyxy/info/1155/2169.htm",
+   "date": "2026-10-30",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-31T20:12:57.695Z",
+   "unit": "外国语学院"
+  },
+  {
+   "id": "642e7b393639cdd3",
+   "sourceId": "foreign-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "school": "4112010059",
+   "title": "外国语学院关于2027年全球胜任力青年论坛暨葡萄牙语、西班牙语微专业澳门实践冬令营拟派出学生名单的公示",
+   "url": "https://www.cauc.edu.cn/wgyxy/info/1155/2167.htm",
+   "date": "2026-10-30",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-31T20:12:57.695Z",
+   "unit": "外国语学院"
+  },
+  {
+   "id": "08a047f624a4cc85",
+   "sourceId": "foreign-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "school": "4112010059",
+   "title": "关于外国语学院 2025-2026 学年评奖评优评审结果的公示",
+   "url": "https://www.cauc.edu.cn/wgyxy/info/1155/2163.htm",
+   "date": "2026-10-19",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "attachments": [
+    {
+     "name": "附件3：关于外国语学院2025-2026学年研究生评奖评优评审结果的公示(1).docx",
+     "url": "https://www.cauc.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1875750097&wbfileid=15111908"
+    },
+    {
+     "name": "附件2：关于外国语学院2025-2026学年本科生评奖评优评审结果的公示.docx",
+     "url": "https://www.cauc.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1875750097&wbfileid=15111910"
+    },
+    {
+     "name": "附件1：关于外国语学院2025-2026学年本科生评奖评优评审结果的公示.docx",
+     "url": "https://www.cauc.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1875750097&wbfileid=15111909"
+    }
+   ],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-31T20:12:57.695Z",
+   "unit": "外国语学院"
+  },
+  {
+   "id": "dd11fff1aa65c7ae",
+   "sourceId": "foreign-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "school": "4112010059",
+   "title": "中国民航大学外国语学院2027年推免生拟录取公示（第三批）",
+   "url": "https://www.cauc.edu.cn/wgyxy/info/1155/2161.htm",
+   "date": "2026-10-14",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "attachments": [
+    {
+     "name": "中国民航大学外国语学院2027年推免生拟录取公示（第三批）.pdf",
+     "url": "https://www.cauc.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1875750097&wbfileid=15111843"
+    }
+   ],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-31T20:12:57.695Z",
+   "unit": "外国语学院"
+  },
+  {
+   "id": "9dec6454f758677a",
+   "sourceId": "foreign-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "school": "4112010059",
+   "title": "中国民航大学外国语学院2027年推免生材料审核成绩（第三批审核）",
+   "url": "https://www.cauc.edu.cn/wgyxy/info/1155/2159.htm",
+   "date": "2026-10-09",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "attachments": [
+    {
+     "name": "中国民航大学外国语学院2027年推免生材料审核成绩（第三批审核）.pdf",
+     "url": "https://www.cauc.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1875750097&wbfileid=15111463"
+    }
+   ],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-31T20:12:57.695Z",
+   "unit": "外国语学院"
+  },
+  {
+   "id": "ce7b1922c3fb0295",
+   "sourceId": "sem-tzgg",
+   "sourceName": "经济与管理学院·通知公告",
+   "school": "4112010059",
+   "title": "经济与管理学院2027年推免生面试名单（第二批）的公示",
+   "url": "https://www.cauc.edu.cn/jgxy/info/1168/2644.htm",
+   "date": "2026-09-28",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "attachments": [
+    {
+     "name": "经济与管理学院2027年推免生面试名单（第二批）的公示.docx",
+     "url": "https://www.cauc.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1916541816&wbfileid=15111316"
+    }
+   ],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-31T20:12:57.695Z",
+   "unit": "经济与管理学院"
+  },
+  {
+   "id": "524bd4bfd9abafe2",
+   "sourceId": "sem-tzgg",
+   "sourceName": "经济与管理学院·通知公告",
+   "school": "4112010059",
+   "title": "经济与管理学院2027年接收优秀本科毕业生免试攻读硕士研究生工作的补充通知",
+   "url": "https://www.cauc.edu.cn/jgxy/info/1168/2643.htm",
+   "date": "2026-09-28",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "attachments": [
+    {
+     "name": "经济与管理学院2027年接收优秀本科毕业生免试攻读硕士研究生工作的补充通知.doc",
+     "url": "https://www.cauc.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1916541816&wbfileid=15111314"
+    }
+   ],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-31T20:12:57.695Z",
+   "unit": "经济与管理学院"
+  },
+  {
+   "id": "1c4413a03e6627a9",
+   "sourceId": "foreign-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "school": "4112010059",
+   "title": "中国民航大学外国语学院2027年推免生拟录取公示（第二批）",
+   "url": "https://www.cauc.edu.cn/wgyxy/info/1155/2155.htm",
+   "date": "2026-09-24",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-31T20:12:57.695Z",
+   "unit": "外国语学院"
+  },
+  {
+   "id": "742d2a719038beb2",
+   "sourceId": "foreign-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "school": "4112010059",
+   "title": "中国民航大学外国语学院2027年推免生材料审核成绩（第二批审核）",
+   "url": "https://www.cauc.edu.cn/wgyxy/info/1155/2153.htm",
+   "date": "2026-09-24",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-31T20:12:57.695Z",
+   "unit": "外国语学院"
+  },
+  {
+   "id": "91ac5434f2c3c564",
+   "sourceId": "sem-tzgg",
+   "sourceName": "经济与管理学院·通知公告",
+   "school": "4112010059",
+   "title": "经济与管理学院2027年推免生面试名单的公示",
+   "url": "https://www.cauc.edu.cn/jgxy/info/1168/2638.htm",
+   "date": "2026-09-22",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "attachments": [
+    {
+     "name": "经济与管理学院2027年推免生面试名单的公示.docx",
+     "url": "https://www.cauc.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1916541816&wbfileid=15111150"
+    }
+   ],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-31T20:12:57.695Z",
+   "unit": "经济与管理学院"
+  },
+  {
+   "id": "37374e48a3a68b38",
+   "sourceId": "foreign-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "school": "4112010059",
+   "title": "中国民航大学外国语学院2027年接收推免生工作细则",
+   "url": "https://www.cauc.edu.cn/wgyxy/info/1155/2143.htm",
+   "date": "2026-09-20",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-31T20:12:57.695Z",
+   "unit": "外国语学院"
+  },
+  {
+   "id": "4ade0ef590e8f029",
+   "sourceId": "sem-tzgg",
+   "sourceName": "经济与管理学院·通知公告",
+   "school": "4112010059",
+   "title": "经济与管理学院2027年接收优秀本科毕业生免试攻读硕士研究生工作实施细则",
+   "url": "https://www.cauc.edu.cn/jgxy/info/1168/2636.htm",
+   "date": "2026-09-17",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "attachments": [
+    {
+     "name": "经济管理学院2027年接收优秀本科毕业生免试攻读研究生工作实施细则.docx",
+     "url": "https://www.cauc.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1916541816&wbfileid=15110881"
+    }
+   ],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-31T20:12:57.695Z",
+   "unit": "经济与管理学院"
   },
   {
    "id": "95921f16198c7a03",
@@ -145,6 +396,78 @@
    "tier": "digest",
    "firstSeenAt": "2026-12-28T11:22:59.992Z",
    "unit": "教务"
+  },
+  {
+   "id": "8e6715f1e501f03b",
+   "sourceId": "sem-tzgg",
+   "sourceName": "经济与管理学院·通知公告",
+   "school": "4112010059",
+   "title": "经济与管理学院2027年研究生拟推免名单公示",
+   "url": "https://www.cauc.edu.cn/jgxy/info/1168/2632.htm",
+   "date": "2026-09-10",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "attachments": [
+    {
+     "name": "经济与管理学院2027年研究生拟推免名单公示.docx",
+     "url": "https://www.cauc.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1916541816&wbfileid=15110633"
+    }
+   ],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-31T20:12:57.695Z",
+   "unit": "经济与管理学院"
+  },
+  {
+   "id": "34425af6d0e88cd1",
+   "sourceId": "foreign-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "school": "4112010059",
+   "title": "外国语学院关于拟推荐王书玥等12名2027年优秀应届本科毕业生免试攻读研究生的公示",
+   "url": "https://www.cauc.edu.cn/wgyxy/info/1155/2124.htm",
+   "date": "2026-09-10",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-31T20:12:57.695Z",
+   "unit": "外国语学院"
+  },
+  {
+   "id": "dd7faf0e2b33b5dd",
+   "sourceId": "sem-tzgg",
+   "sourceName": "经济与管理学院·通知公告",
+   "school": "4112010059",
+   "title": "经济与管理学院推荐2027年优秀应届本科毕业生免试攻读硕士学位研究生工作细则",
+   "url": "https://www.cauc.edu.cn/jgxy/info/1168/2628.htm",
+   "date": "2026-09-02",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "attachments": [
+    {
+     "name": "经济与管理学院推荐2027年优秀应届本科毕业生免试攻读硕士学位研究生工作细则.docx",
+     "url": "https://www.cauc.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1916541816&wbfileid=15110377"
+    }
+   ],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-31T20:12:57.695Z",
+   "unit": "经济与管理学院"
+  },
+  {
+   "id": "8ebf57aac1a9cd30",
+   "sourceId": "foreign-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "school": "4112010059",
+   "title": "中国民航大学外国语学院推荐2027年优秀应届本科毕业生免试攻读硕士学位研究生工作细则",
+   "url": "https://www.cauc.edu.cn/wgyxy/info/1155/2111.htm",
+   "date": "2026-09-02",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-31T20:12:57.695Z",
+   "unit": "外国语学院"
   },
   {
    "id": "6790dd73686e57c8",
@@ -192,6 +515,37 @@
    "unit": "教务"
   },
   {
+   "id": "c2920ca4b0bd6367",
+   "sourceId": "foreign-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "school": "4112010059",
+   "title": "外国语学院推荐2026届研究生优秀毕业生候选人的公示",
+   "url": "https://www.cauc.edu.cn/wgyxy/info/1155/2067.htm",
+   "date": "2026-06-06",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-31T20:12:57.695Z",
+   "unit": "外国语学院"
+  },
+  {
+   "id": "674b0e3ac8e8051d",
+   "sourceId": "sem-tzgg",
+   "sourceName": "经济与管理学院·通知公告",
+   "school": "4112010059",
+   "title": "关于2026年度经济与管理学院本科学生转专业报名的公示",
+   "url": "https://www.cauc.edu.cn/jgxy/info/1168/2584.htm",
+   "date": "2026-04-29",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2027-04-29",
+   "tier": "digest",
+   "firstSeenAt": "2026-12-31T20:12:57.695Z",
+   "unit": "经济与管理学院"
+  },
+  {
    "id": "f0526b7220e8c297",
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
@@ -235,6 +589,126 @@
    "tier": "urgent",
    "firstSeenAt": "2026-12-28T11:22:59.992Z",
    "unit": "教务"
+  },
+  {
+   "id": "d6b49479fd1bc55c",
+   "sourceId": "cs-tzgg",
+   "sourceName": "计算机与人工智能学院·通知公告",
+   "school": "4112010059",
+   "title": "计算机与人工智能学院拟推荐2026年天津市大学生创新创业奖学金学生公示",
+   "url": "https://www.cauc.edu.cn/jsjxy/info/1142/2391.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-31T20:12:57.695Z",
+   "unit": "计算机与人工智能学院"
+  },
+  {
+   "id": "2c239cfd8ca1f8bb",
+   "sourceId": "cs-tzgg",
+   "sourceName": "计算机与人工智能学院·通知公告",
+   "school": "4112010059",
+   "title": "计算机与人工智能学院拟推荐中国青年五四奖章（个人）公示",
+   "url": "https://www.cauc.edu.cn/jsjxy/info/1142/2388.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-31T20:12:57.695Z",
+   "unit": "计算机与人工智能学院"
+  },
+  {
+   "id": "ccea81adb2e14d5b",
+   "sourceId": "cs-tzgg",
+   "sourceName": "计算机与人工智能学院·通知公告",
+   "school": "4112010059",
+   "title": "计算机与人工智能学院拟推报全国优秀共青团员公示",
+   "url": "https://www.cauc.edu.cn/jsjxy/info/1142/2384.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-31T20:12:57.695Z",
+   "unit": "计算机与人工智能学院"
+  },
+  {
+   "id": "c10e2363147b3830",
+   "sourceId": "cs-tzgg",
+   "sourceName": "计算机与人工智能学院·通知公告",
+   "school": "4112010059",
+   "title": "计算机与人工智能学院拟补录暑期志愿活动信息公示",
+   "url": "https://www.cauc.edu.cn/jsjxy/info/1142/2374.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-31T20:12:57.695Z",
+   "unit": "计算机与人工智能学院"
+  },
+  {
+   "id": "a46e3b490ce608b7",
+   "sourceId": "cs-tzgg",
+   "sourceName": "计算机与人工智能学院·通知公告",
+   "school": "4112010059",
+   "title": "计算机与人工智能学院2026年暑期社会实践获奖学生和项目团队评审结果公示",
+   "url": "https://www.cauc.edu.cn/jsjxy/info/1142/2373.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-31T20:12:57.695Z",
+   "unit": "计算机与人工智能学院"
+  },
+  {
+   "id": "6274469b73b0c7ec",
+   "sourceId": "cs-tzgg",
+   "sourceName": "计算机与人工智能学院·通知公告",
+   "school": "4112010059",
+   "title": "计算机与人工智能学院2025-2026学年班导师考核结果公示",
+   "url": "https://www.cauc.edu.cn/jsjxy/info/1142/2364.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-31T20:12:57.695Z",
+   "unit": "计算机与人工智能学院"
+  },
+  {
+   "id": "d45d1aafc6de003d",
+   "sourceId": "cs-tzgg",
+   "sourceName": "计算机与人工智能学院·通知公告",
+   "school": "4112010059",
+   "title": "计算机与人工智能学院2025-2026学年2024级本科生学生评奖评优评审结果公示",
+   "url": "https://www.cauc.edu.cn/jsjxy/info/1142/2363.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-31T20:12:57.695Z",
+   "unit": "计算机与人工智能学院"
+  },
+  {
+   "id": "d8f8c4512120adb1",
+   "sourceId": "cs-tzgg",
+   "sourceName": "计算机与人工智能学院·通知公告",
+   "school": "4112010059",
+   "title": "人工智能学院 2025-2026学年2025级硕士研究生校外奖学金评审结果公示",
+   "url": "https://www.cauc.edu.cn/jsjxy/info/1142/2362.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-31T20:12:57.695Z",
+   "unit": "计算机与人工智能学院"
   }
  ]
 }

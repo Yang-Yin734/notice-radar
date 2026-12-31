@@ -3,16 +3,65 @@
  "name": "山西应用科技学院",
  "province": "山西省",
  "city": "太原市",
- "generatedAt": "2026-12-31T12:20:25.334Z",
- "total": 4,
+ "generatedAt": "2026-12-31T20:20:43.720Z",
+ "total": 28,
  "bySource": [
+  {
+   "sourceId": "sem-tzgg",
+   "sourceName": "管理学院·通知公告",
+   "count": 6
+  },
   {
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
    "count": 4
+  },
+  {
+   "sourceId": "engineering-tzgg",
+   "sourceName": "建工学院·通知公告",
+   "count": 4
+  },
+  {
+   "sourceId": "cjxy-tzgg",
+   "sourceName": "财经学院·通知公告",
+   "count": 7
+  },
+  {
+   "sourceId": "art-tzgg",
+   "sourceName": "美术学院·通知公告",
+   "count": 4
+  },
+  {
+   "sourceId": "jxb-tzgg",
+   "sourceName": "基础教学部·通知公告",
+   "count": 3
   }
  ],
  "units": [
+  {
+   "id": "财经学院",
+   "name": "财经学院",
+   "sources": [
+    "财经学院·通知公告"
+   ],
+   "count": 7
+  },
+  {
+   "id": "管理学院",
+   "name": "管理学院",
+   "sources": [
+    "管理学院·通知公告"
+   ],
+   "count": 6
+  },
+  {
+   "id": "建工学院",
+   "name": "建工学院",
+   "sources": [
+    "建工学院·通知公告"
+   ],
+   "count": 4
+  },
   {
    "id": "教务",
    "name": "教务",
@@ -22,34 +71,20 @@
    "count": 4
   },
   {
-   "id": "财经学院",
-   "name": "财经学院",
-   "sources": [],
-   "count": 0
-  },
-  {
-   "id": "管理学院",
-   "name": "管理学院",
-   "sources": [],
-   "count": 0
+   "id": "美术学院",
+   "name": "美术学院",
+   "sources": [
+    "美术学院·通知公告"
+   ],
+   "count": 4
   },
   {
    "id": "基础教学部",
    "name": "基础教学部",
-   "sources": [],
-   "count": 0
-  },
-  {
-   "id": "建工学院",
-   "name": "建工学院",
-   "sources": [],
-   "count": 0
-  },
-  {
-   "id": "美术学院",
-   "name": "美术学院",
-   "sources": [],
-   "count": 0
+   "sources": [
+    "基础教学部·通知公告"
+   ],
+   "count": 3
   },
   {
    "id": "音乐学院",
@@ -105,76 +140,168 @@
  "sourceChecks": {
   "jwc-tzgg": {
    "name": "教务·通知公告",
-   "checkedAt": "2026-12-30T22:56:01.330Z",
-   "lastSuccessAt": "2026-12-28T11:23:12.102Z",
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-31T20:18:33.866Z",
+   "lastSuccessAt": "2026-12-31T20:18:33.866Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 10
   },
   "cjxy-tzgg": {
    "name": "财经学院·通知公告",
-   "checkedAt": "2026-12-30T22:55:59.892Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-31T20:18:32.509Z",
+   "lastSuccessAt": "2026-12-31T20:18:32.509Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 29
   },
   "art-tzgg": {
    "name": "美术学院·通知公告",
-   "checkedAt": "2026-12-30T22:55:59.892Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-31T20:18:32.509Z",
+   "lastSuccessAt": "2026-12-31T20:18:32.509Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 20
   },
   "sem-tzgg": {
    "name": "管理学院·通知公告",
-   "checkedAt": "2026-12-30T22:55:59.892Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-31T20:18:32.509Z",
+   "lastSuccessAt": "2026-12-31T20:18:32.509Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 20
   },
   "engineering-tzgg": {
    "name": "建工学院·通知公告",
-   "checkedAt": "2026-12-30T22:55:59.892Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-31T20:18:32.509Z",
+   "lastSuccessAt": "2026-12-31T20:18:32.509Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 19
   },
   "jxb-tzgg": {
    "name": "基础教学部·通知公告",
-   "checkedAt": "2026-12-30T22:55:59.892Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-31T20:18:32.509Z",
+   "lastSuccessAt": "2026-12-31T20:18:32.509Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 21
   },
   "music-tzgg": {
    "name": "音乐学院·通知公告",
-   "checkedAt": "2026-12-30T22:55:59.892Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-31T20:18:32.509Z",
+   "lastSuccessAt": "2026-12-31T20:18:32.509Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 19
   }
  },
  "items": [
   {
-   "id": "d2bebad2cb97f6c0",
-   "sourceId": "jwc-tzgg",
-   "sourceName": "教务·通知公告",
+   "id": "c602c6c3bf665531",
+   "sourceId": "sem-tzgg",
+   "sourceName": "管理学院·通知公告",
    "school": "4114012779",
-   "title": "2026-2027学年第一学期创新实践学分拟认定结果公示",
-   "url": "https://jxkyb.sxcast.edu.cn/info/1196.html",
+   "title": "关于2026～2027学年第一学期创新实践学分认定结果公示",
+   "url": "https://glxy.sxcast.edu.cn/info/1140.html",
    "date": "2026-10-23",
    "tag": null,
    "category": null,
    "alsoIn": [],
    "tier": "digest",
+   "firstSeenAt": "2026-12-31T20:18:32.560Z",
+   "unit": "管理学院"
+  },
+  {
+   "id": "d2bebad2cb97f6c0",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4114012779",
+   "title": "关于2026-2027学年第一学期创新实践学分拟认定结果的公示",
+   "url": "https://jxkyb.sxcast.edu.cn/info/1196.html",
+   "date": "2026-10-23",
+   "tag": null,
+   "category": null,
+   "alsoIn": [
+    "财经学院·通知公告"
+   ],
+   "tier": "digest",
    "firstSeenAt": "2026-12-28T11:23:12.104Z",
    "unit": "教务"
+  },
+  {
+   "id": "dbb81c07c0b0a220",
+   "sourceId": "sem-tzgg",
+   "sourceName": "管理学院·通知公告",
+   "school": "4114012779",
+   "title": "管理学院2026年国家励志奖学金公示",
+   "url": "https://glxy.sxcast.edu.cn/info/1158.html",
+   "date": "2026-10-22",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-31T20:18:32.560Z",
+   "unit": "管理学院"
+  },
+  {
+   "id": "9311c104e10b2508",
+   "sourceId": "engineering-tzgg",
+   "sourceName": "建工学院·通知公告",
+   "school": "4114012779",
+   "title": "关于2026-2027学年第一学期创新创业学分拟认定结果的公示",
+   "url": "https://jgxy.sxcast.edu.cn/info/2030.html",
+   "date": "2026-10-22",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-31T20:18:32.560Z",
+   "unit": "建工学院"
+  },
+  {
+   "id": "21b9c4790249f30b",
+   "sourceId": "sem-tzgg",
+   "sourceName": "管理学院·通知公告",
+   "school": "4114012779",
+   "title": "国家奖学金公示",
+   "url": "https://glxy.sxcast.edu.cn/info/1152.html",
+   "date": "2026-10-13",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-31T20:18:32.560Z",
+   "unit": "管理学院"
+  },
+  {
+   "id": "aa4587df5f462d5d",
+   "sourceId": "cjxy-tzgg",
+   "sourceName": "财经学院·通知公告",
+   "school": "4114012779",
+   "title": "喜报 | 我院教师在全国“精彩一课”竞赛中荣获一等奖",
+   "url": "https://cjxy.sxcast.edu.cn/info/645.html",
+   "date": "2026-10-12",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-31T20:18:32.560Z",
+   "unit": "财经学院"
+  },
+  {
+   "id": "b55754d683347ab3",
+   "sourceId": "sem-tzgg",
+   "sourceName": "管理学院·通知公告",
+   "school": "4114012779",
+   "title": "管理学院2026-2027学年家庭经济困难学生认定结果公示",
+   "url": "https://glxy.sxcast.edu.cn/info/1150.html",
+   "date": "2026-10-10",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-31T20:18:32.560Z",
+   "unit": "管理学院"
   },
   {
    "id": "85622190a2dacea5",
@@ -192,19 +319,190 @@
    "unit": "教务"
   },
   {
+   "id": "fa91b89d24aaacab",
+   "sourceId": "art-tzgg",
+   "sourceName": "美术学院·通知公告",
+   "school": "4114012779",
+   "title": "晋科院字〔2026〕32号山西应用科技学院关于印发《学士学位授予办法（试行）》的通知",
+   "url": "https://msxy.sxcast.edu.cn/info/1447.html",
+   "date": "2026-09-10",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "attachments": [
+    {
+     "name": "晋科院字〔2026〕32号山西应用科技学院关于印发《学士学位授予办法（试行）》的通知",
+     "url": "https://www.sxcast.edu.cn/uploadfile/ueditor/file/202609/17895626044bc15c.pdf"
+    }
+   ],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-31T20:18:32.560Z",
+   "unit": "美术学院"
+  },
+  {
+   "id": "c1392ea7e045cec8",
+   "sourceId": "art-tzgg",
+   "sourceName": "美术学院·通知公告",
+   "school": "4114012779",
+   "title": "晋科院教〔2026〕93号-2026年下半年全国大学英语四、六级考试山西应用科技学院考点考试报名公告",
+   "url": "https://msxy.sxcast.edu.cn/info/1443.html",
+   "date": "2026-09-04",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "attachments": [
+    {
+     "name": "晋科院教〔2026〕93号-2026年下半年全国大学英语四、六级考试山西应用科技学院考点考试报名公告",
+     "url": "https://www.sxcast.edu.cn/uploadfile/ueditor/file/202609/1789562290aa96fb.zip"
+    }
+   ],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-31T20:18:32.560Z",
+   "unit": "美术学院"
+  },
+  {
+   "id": "2d63f8824765af51",
+   "sourceId": "art-tzgg",
+   "sourceName": "美术学院·通知公告",
+   "school": "4114012779",
+   "title": "晋科院创〔2026〕17号-《关于我校2026年中国国际大学生创新大赛项目报名工作的通知》",
+   "url": "https://msxy.sxcast.edu.cn/info/1438.html",
+   "date": "2026-09-01",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "attachments": [
+    {
+     "name": "晋科院创〔2026〕17号-《关于我校2026年中国国际大学生创新大赛项目报名工作的通知》",
+     "url": "https://www.sxcast.edu.cn/uploadfile/ueditor/file/202609/1789561837a742e0.rar"
+    }
+   ],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-31T20:18:32.560Z",
+   "unit": "美术学院"
+  },
+  {
+   "id": "683c7f4ed3620ca1",
+   "sourceId": "sem-tzgg",
+   "sourceName": "管理学院·通知公告",
+   "school": "4114012779",
+   "title": "关于2025～2026学年第二学期创新实践学分认定结果公示",
+   "url": "https://glxy.sxcast.edu.cn/info/1003.html",
+   "date": "2026-05-08",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-31T20:18:32.560Z",
+   "unit": "管理学院"
+  },
+  {
    "id": "694c5ffea7b6ea09",
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
    "school": "4114012779",
-   "title": "2025-2026学年第二学期创新实践学分拟认定结果公示",
+   "title": "关于2025-2026学年第二学期创新实践学分拟认定结果的公示",
    "url": "https://jxkyb.sxcast.edu.cn/info/1153.html",
+   "date": "2026-05-08",
+   "tag": null,
+   "category": null,
+   "alsoIn": [
+    "财经学院·通知公告"
+   ],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:23:12.104Z",
+   "unit": "教务"
+  },
+  {
+   "id": "d3f34b14414a0e25",
+   "sourceId": "engineering-tzgg",
+   "sourceName": "建工学院·通知公告",
+   "school": "4114012779",
+   "title": "关于2025-2026学年第二学期创新创业学分拟认定结果的公示",
+   "url": "https://jgxy.sxcast.edu.cn/info/1958.html",
    "date": "2026-05-06",
    "tag": null,
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-28T11:23:12.104Z",
-   "unit": "教务"
+   "firstSeenAt": "2026-12-31T20:18:32.560Z",
+   "unit": "建工学院"
+  },
+  {
+   "id": "a6d9c6a5549c5846",
+   "sourceId": "sem-tzgg",
+   "sourceName": "管理学院·通知公告",
+   "school": "4114012779",
+   "title": "管理学院2025年度“双十佳”“百名优秀大学生”拟推荐名单公示",
+   "url": "https://glxy.sxcast.edu.cn/info/1052.html",
+   "date": "2026-04-21",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-31T20:18:32.560Z",
+   "unit": "管理学院"
+  },
+  {
+   "id": "9620b3bbbf00e5a4",
+   "sourceId": "art-tzgg",
+   "sourceName": "美术学院·通知公告",
+   "school": "4114012779",
+   "title": "喜报 | 我校美术学院学子勇夺24项全国竞赛大奖",
+   "url": "https://msxy.sxcast.edu.cn/info/1347.html",
+   "date": "2025-11-12",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-31T20:18:32.560Z",
+   "unit": "美术学院"
+  },
+  {
+   "id": "d895df7cdce756cc",
+   "sourceId": "cjxy-tzgg",
+   "sourceName": "财经学院·通知公告",
+   "school": "4114012779",
+   "title": "关于2025-2026学年第一学期创新实践学分拟认定结果的公示",
+   "url": "https://cjxy.sxcast.edu.cn/info/636.html",
+   "date": "2025-10-27",
+   "tag": null,
+   "category": null,
+   "alsoIn": [
+    "建工学院·通知公告"
+   ],
+   "attachments": [
+    {
+     "name": "22级创新实践学分汇总表",
+     "url": "https://www.sxcast.edu.cn/uploadfile/ueditor/file/202510/17615326658bd502.xlsx"
+    },
+    {
+     "name": "24级创新实践学分汇总表",
+     "url": "https://www.sxcast.edu.cn/uploadfile/ueditor/file/202510/17615326654f5c46.xlsx"
+    },
+    {
+     "name": "23级创新实践学分汇总表",
+     "url": "https://www.sxcast.edu.cn/uploadfile/ueditor/file/202510/176153266583a8ca.xlsx"
+    }
+   ],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-31T20:18:32.560Z",
+   "unit": "财经学院"
+  },
+  {
+   "id": "f1d8f7fd7fb3f8ee",
+   "sourceId": "cjxy-tzgg",
+   "sourceName": "财经学院·通知公告",
+   "school": "4114012779",
+   "title": "关于公布2025年度校级辅导员专项项目立项名单的通知",
+   "url": "https://cjxy.sxcast.edu.cn/info/630.html",
+   "date": "2025-06-06",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-31T20:18:32.560Z",
+   "unit": "财经学院"
   },
   {
    "id": "41e9c823a289a2d4",
@@ -220,6 +518,163 @@
    "tier": "digest",
    "firstSeenAt": "2026-12-28T11:23:12.104Z",
    "unit": "教务"
+  },
+  {
+   "id": "3504e049db7e5cb0",
+   "sourceId": "engineering-tzgg",
+   "sourceName": "建工学院·通知公告",
+   "school": "4114012779",
+   "title": "关于2024-2025学年第二学期创新实践学分拟认定结果的公示",
+   "url": "https://jgxy.sxcast.edu.cn/info/1709.html",
+   "date": "2025-04-22",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-31T20:18:32.560Z",
+   "unit": "建工学院"
+  },
+  {
+   "id": "f6eb8e23a17e737d",
+   "sourceId": "cjxy-tzgg",
+   "sourceName": "财经学院·通知公告",
+   "school": "4114012779",
+   "title": "关于公布2024年度青年教师教学竞赛获奖结果的通知",
+   "url": "https://cjxy.sxcast.edu.cn/info/611.html",
+   "date": "2024-05-23",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-31T20:18:32.560Z",
+   "unit": "财经学院"
+  },
+  {
+   "id": "038745635f3c1bfb",
+   "sourceId": "cjxy-tzgg",
+   "sourceName": "财经学院·通知公告",
+   "school": "4114012779",
+   "title": "关于2023-2024学年第二学期创新实践学分拟认定结果的公示",
+   "url": "https://cjxy.sxcast.edu.cn/info/606.html",
+   "date": "2024-04-30",
+   "tag": null,
+   "category": null,
+   "alsoIn": [
+    "建工学院·通知公告"
+   ],
+   "attachments": [
+    {
+     "name": "财经学院2023-2024第二学期创新实践学分汇总表",
+     "url": "https://www.sxcast.edu.cn/uploadfile/ueditor/file/202404/1714461757bca7c1.xlsx"
+    }
+   ],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-31T20:18:32.560Z",
+   "unit": "财经学院"
+  },
+  {
+   "id": "83ea5a85c37bf18f",
+   "sourceId": "engineering-tzgg",
+   "sourceName": "建工学院·通知公告",
+   "school": "4114012779",
+   "title": "关于2023年度建工学院教师系列职称初审结果的公示",
+   "url": "https://jgxy.sxcast.edu.cn/info/1293.html",
+   "date": "2023-12-04",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-31T20:18:32.560Z",
+   "unit": "建工学院"
+  },
+  {
+   "id": "1f9c222e194747a2",
+   "sourceId": "cjxy-tzgg",
+   "sourceName": "财经学院·通知公告",
+   "school": "4114012779",
+   "title": "关于2023-2024学年第一学期创新实践学分拟认定结果的公示",
+   "url": "https://cjxy.sxcast.edu.cn/info/589.html",
+   "date": "2023-11-29",
+   "tag": null,
+   "category": null,
+   "alsoIn": [
+    "建工学院·通知公告"
+   ],
+   "attachments": [
+    {
+     "name": "2023-2024学年创新实践学分拟认定结果",
+     "url": "https://www.sxcast.edu.cn/uploadfile/ueditor/file/202311/1701218148fc5407.xls"
+    }
+   ],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-31T20:18:32.560Z",
+   "unit": "财经学院"
+  },
+  {
+   "id": "18988b5cf134e324",
+   "sourceId": "cjxy-tzgg",
+   "sourceName": "财经学院·通知公告",
+   "school": "4114012779",
+   "title": "关于2022-2023学年创新实践学分认定信息的公示",
+   "url": "https://cjxy.sxcast.edu.cn/info/588.html",
+   "date": "2023-11-20",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "attachments": [
+    {
+     "name": "财经学院2022-2023学年创新实践学分认定信息",
+     "url": "https://www.sxcast.edu.cn/uploadfile/ueditor/file/202311/1700812727da7f82.xls"
+    }
+   ],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-31T20:18:32.560Z",
+   "unit": "财经学院"
+  },
+  {
+   "id": "087de5ae1b698d56",
+   "sourceId": "jxb-tzgg",
+   "sourceName": "基础教学部·通知公告",
+   "school": "4114012779",
+   "title": "晋科院基础2025〔10〕关于2025年度第十届运动舞蹈、健美操获奖名单的通知",
+   "url": "https://jxb.sxcast.edu.cn/info/485.html",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-31T20:18:32.560Z",
+   "unit": "基础教学部"
+  },
+  {
+   "id": "2708cbdf24c4caf9",
+   "sourceId": "jxb-tzgg",
+   "sourceName": "基础教学部·通知公告",
+   "school": "4114012779",
+   "title": "晋科院基础〔2025〕15号关于开展体育课网上选课的通知",
+   "url": "https://jxb.sxcast.edu.cn/info/483.html",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-31T20:18:32.560Z",
+   "unit": "基础教学部"
+  },
+  {
+   "id": "b96f30c95af03f98",
+   "sourceId": "jxb-tzgg",
+   "sourceName": "基础教学部·通知公告",
+   "school": "4114012779",
+   "title": "晋科院基础[2024]22号山西应用科技学院第二十七届“兴航杯”篮球赛获奖名单",
+   "url": "https://jxb.sxcast.edu.cn/info/431.html",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-31T20:18:32.560Z",
+   "unit": "基础教学部"
   }
  ]
 }

@@ -3,8 +3,8 @@
  "name": "天津外国语大学",
  "province": "天津市",
  "city": "",
- "generatedAt": "2026-12-31T12:20:25.334Z",
- "total": 9,
+ "generatedAt": "2026-12-31T20:20:43.720Z",
+ "total": 27,
  "bySource": [
   {
    "sourceId": "jwc-tzgg",
@@ -12,9 +12,19 @@
    "count": 3
   },
   {
+   "sourceId": "chem-tzgg",
+   "sourceName": "欧洲语言文化学院·通知公告",
+   "count": 13
+  },
+  {
    "sourceId": "japanese-tzgg",
    "sourceName": "日语学院·通知公告",
    "count": 2
+  },
+  {
+   "sourceId": "education-tzgg",
+   "sourceName": "通识教育学院·通知公告",
+   "count": 5
   },
   {
    "sourceId": "honors-tzgg",
@@ -23,6 +33,22 @@
   }
  ],
  "units": [
+  {
+   "id": "欧洲语言文化学院",
+   "name": "欧洲语言文化学院",
+   "sources": [
+    "欧洲语言文化学院·通知公告"
+   ],
+   "count": 13
+  },
+  {
+   "id": "通识教育学院",
+   "name": "通识教育学院",
+   "sources": [
+    "通识教育学院·通知公告"
+   ],
+   "count": 5
+  },
   {
    "id": "求索荣誉学院",
    "name": "求索荣誉学院",
@@ -50,18 +76,6 @@
   {
    "id": "马克思主义学院",
    "name": "马克思主义学院",
-   "sources": [],
-   "count": 0
-  },
-  {
-   "id": "欧洲语言文化学院",
-   "name": "欧洲语言文化学院",
-   "sources": [],
-   "count": 0
-  },
-  {
-   "id": "通识教育学院",
-   "name": "通识教育学院",
    "sources": [],
    "count": 0
   }
@@ -107,48 +121,48 @@
  "sourceChecks": {
   "jwc-tzgg": {
    "name": "校级·通知公告",
-   "checkedAt": "2026-12-29T20:30:14.413Z",
-   "lastSuccessAt": "2026-12-29T20:30:14.413Z",
+   "checkedAt": "2026-12-31T20:13:29.733Z",
+   "lastSuccessAt": "2026-12-31T20:13:29.733Z",
    "outcome": "ok",
    "status": 200,
    "items": 10
   },
   "education-tzgg": {
    "name": "通识教育学院·通知公告",
-   "checkedAt": "2026-12-29T20:30:12.457Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-31T20:13:28.218Z",
+   "lastSuccessAt": "2026-12-31T20:13:28.218Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 20
   },
   "japanese-tzgg": {
    "name": "日语学院·通知公告",
-   "checkedAt": "2026-12-29T20:30:12.457Z",
-   "lastSuccessAt": "2026-12-29T20:30:12.457Z",
+   "checkedAt": "2026-12-31T20:13:28.218Z",
+   "lastSuccessAt": "2026-12-31T20:13:28.218Z",
    "outcome": "ok",
    "status": 200,
    "items": 20
   },
   "chem-tzgg": {
    "name": "欧洲语言文化学院·通知公告",
-   "checkedAt": "2026-12-29T20:30:12.457Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-31T20:13:28.218Z",
+   "lastSuccessAt": "2026-12-31T20:13:28.218Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 20
   },
   "marxism-tzgg": {
    "name": "马克思主义学院·通知公告",
-   "checkedAt": "2026-12-29T20:30:12.457Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-31T20:13:28.218Z",
+   "lastSuccessAt": "2026-12-31T20:13:28.218Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 12
   },
   "honors-tzgg": {
    "name": "求索荣誉学院·通知公告",
-   "checkedAt": "2026-12-29T20:30:12.457Z",
-   "lastSuccessAt": "2026-12-29T20:30:12.457Z",
+   "checkedAt": "2026-12-31T20:13:28.218Z",
+   "lastSuccessAt": "2026-12-31T20:13:28.218Z",
    "outcome": "ok",
    "status": 200,
    "items": 15
@@ -201,6 +215,73 @@
    "unit": "校级"
   },
   {
+   "id": "40293aeef1bb79a0",
+   "sourceId": "chem-tzgg",
+   "sourceName": "欧洲语言文化学院·通知公告",
+   "school": "4112010068",
+   "title": "天津外国语大学欧洲语言文化学院2027年推免招生录取工作实施细则",
+   "url": "https://european.tjfsu.edu.cn/info/1062/3497.htm",
+   "date": "2026-09-18",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "attachments": [
+    {
+     "name": "附件1 考生诚信复试承诺书.doc",
+     "url": "https://european.tjfsu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1167733717&wbfileid=3914857"
+    },
+    {
+     "name": "附件2 天津外国语大学2027年硕士研究生接收推免生复试缴费说明.doc",
+     "url": "https://european.tjfsu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1167733717&wbfileid=3914858"
+    },
+    {
+     "name": "附件3 网络远程复试考生须知.docx",
+     "url": "https://european.tjfsu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1167733717&wbfileid=3914859"
+    }
+   ],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-31T20:13:28.266Z",
+   "unit": "欧洲语言文化学院"
+  },
+  {
+   "id": "cc29fd537bc1db63",
+   "sourceId": "chem-tzgg",
+   "sourceName": "欧洲语言文化学院·通知公告",
+   "school": "4112010068",
+   "title": "关于2027届优秀本科毕业生免试攻读研究生推荐资格的公示",
+   "url": "https://european.tjfsu.edu.cn/info/1062/3496.htm",
+   "date": "2026-09-12",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2026-09-14",
+   "tier": "digest",
+   "firstSeenAt": "2026-12-31T20:13:28.266Z",
+   "unit": "欧洲语言文化学院"
+  },
+  {
+   "id": "de0d6a7235062baa",
+   "sourceId": "chem-tzgg",
+   "sourceName": "欧洲语言文化学院·通知公告",
+   "school": "4112010068",
+   "title": "欧洲语言文化学院2026年推免生报名信息公示",
+   "url": "https://european.tjfsu.edu.cn/info/1062/3495.htm",
+   "date": "2026-09-09",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2026-09-11",
+   "attachments": [
+    {
+     "name": "【欧洲语言文化学院】 学院公示版 2027年推免生汇总表.xls",
+     "url": "https://european.tjfsu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1167733717&wbfileid=3914758"
+    }
+   ],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-31T20:13:28.266Z",
+   "unit": "欧洲语言文化学院"
+  },
+  {
    "id": "2116f06f1811c9cb",
    "sourceId": "japanese-tzgg",
    "sourceName": "日语学院·通知公告",
@@ -229,6 +310,247 @@
    "tier": "digest",
    "firstSeenAt": "2026-12-29T20:30:12.504Z",
    "unit": "日语学院"
+  },
+  {
+   "id": "31329b13daaf0858",
+   "sourceId": "chem-tzgg",
+   "sourceName": "欧洲语言文化学院·通知公告",
+   "school": "4112010068",
+   "title": "罗马尼亚语专业关于推荐2026年国家留学基金全额资助类奖学金留学候选人公示",
+   "url": "https://european.tjfsu.edu.cn/info/1062/3321.htm",
+   "date": "2026-03-09",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-31T20:13:28.266Z",
+   "unit": "欧洲语言文化学院"
+  },
+  {
+   "id": "7324df732c97ffe2",
+   "sourceId": "chem-tzgg",
+   "sourceName": "欧洲语言文化学院·通知公告",
+   "school": "4112010068",
+   "title": "匈牙利语专业240311班出国成绩排名公示",
+   "url": "https://european.tjfsu.edu.cn/info/1062/3297.htm",
+   "date": "2025-12-26",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-31T20:13:28.266Z",
+   "unit": "欧洲语言文化学院"
+  },
+  {
+   "id": "597033125c85c931",
+   "sourceId": "chem-tzgg",
+   "sourceName": "欧洲语言文化学院·通知公告",
+   "school": "4112010068",
+   "title": "2026年度捷克互换奖学金项目留学候选人遴选结果公示",
+   "url": "https://european.tjfsu.edu.cn/info/1062/3296.htm",
+   "date": "2025-12-26",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-31T20:13:28.266Z",
+   "unit": "欧洲语言文化学院"
+  },
+  {
+   "id": "a852463fea43bc50",
+   "sourceId": "chem-tzgg",
+   "sourceName": "欧洲语言文化学院·通知公告",
+   "school": "4112010068",
+   "title": "俄语系关于推荐2026年中俄政府奖学金留学候选人变更的公示",
+   "url": "https://european.tjfsu.edu.cn/info/1062/3214.htm",
+   "date": "2025-11-05",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-31T20:13:28.266Z",
+   "unit": "欧洲语言文化学院"
+  },
+  {
+   "id": "9ae42e5c12060930",
+   "sourceId": "education-tzgg",
+   "sourceName": "通识教育学院·通知公告",
+   "school": "4112010068",
+   "title": "天津外国语大学通识教育学院关于法语、西班牙语微专业报名的补充通知",
+   "url": "https://tsjy.tjfsu.edu.cn/info/1012/1750.htm",
+   "date": "2025-10-21",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-31T20:13:28.266Z",
+   "unit": "通识教育学院"
+  },
+  {
+   "id": "46af8653b3a4bd21",
+   "sourceId": "education-tzgg",
+   "sourceName": "通识教育学院·通知公告",
+   "school": "4112010068",
+   "title": "天津外国语大学通识教育学院滨海校区2024-2025学年英语辅修（学位）招生简章",
+   "url": "https://mp.weixin.qq.com/s/y1OElS645VJtGFyv5Wl_Ig",
+   "date": "2024-09-06",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-31T20:13:28.266Z",
+   "unit": "通识教育学院"
+  },
+  {
+   "id": "350645b8d8bde915",
+   "sourceId": "education-tzgg",
+   "sourceName": "通识教育学院·通知公告",
+   "school": "4112010068",
+   "title": "关于2023-2024-2学期公共课缓补考安排的通知",
+   "url": "https://jwc.tjfsu.edu.cn/content.jsp?urltype=news.NewsContentUrl&wbtreeid=1179&wbnewsid=1473",
+   "date": "2024-09-03",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "attachments": [
+    {
+     "name": "附件1：2023-2024-2学期公共课缓补考安排（汇总）.xlsx",
+     "url": "https://jwc.tjfsu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1881570055&wbfileid=3861027"
+    }
+   ],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-31T20:13:28.266Z",
+   "unit": "通识教育学院"
+  },
+  {
+   "id": "5cb74f8577640102",
+   "sourceId": "education-tzgg",
+   "sourceName": "通识教育学院·通知公告",
+   "school": "4112010068",
+   "title": "2023-2024学年第一学期公共课期末考试安排",
+   "url": "https://jwc.tjfsu.edu.cn/content.jsp?urltype=news.NewsContentUrl&wbtreeid=1179&wbnewsid=1318",
+   "date": "2023-12-28",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "attachments": [
+    {
+     "name": "附件2：2023-2024-1提交作品类及口试类考试要求.xlsx",
+     "url": "https://jwc.tjfsu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1881570055&wbfileid=3856750"
+    },
+    {
+     "name": "附件1：2023-2024-1公共课考试安排表发布-1.xls",
+     "url": "https://jwc.tjfsu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1881570055&wbfileid=3856751"
+    }
+   ],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-31T20:13:28.266Z",
+   "unit": "通识教育学院"
+  },
+  {
+   "id": "f7d0a467331698f3",
+   "sourceId": "education-tzgg",
+   "sourceName": "通识教育学院·通知公告",
+   "school": "4112010068",
+   "title": "天津外国语大学通识教育学院滨海校区2023-2024学年英语辅修（学位）招生简章",
+   "url": "https://tsjy.tjfsu.edu.cn/info/1012/1395.htm",
+   "date": "2023-09-19",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-31T20:13:28.266Z",
+   "unit": "通识教育学院"
+  },
+  {
+   "id": "8a37dc6c0ecf78ef",
+   "sourceId": "chem-tzgg",
+   "sourceName": "欧洲语言文化学院·通知公告",
+   "school": "4112010068",
+   "title": "俄语系关于推荐2026年中俄政府奖学金留学候选人的公示",
+   "url": "https://european.tjfsu.edu.cn/info/1062/3213.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-31T20:13:28.266Z",
+   "unit": "欧洲语言文化学院"
+  },
+  {
+   "id": "3ec88dc280cb00b6",
+   "sourceId": "chem-tzgg",
+   "sourceName": "欧洲语言文化学院·通知公告",
+   "school": "4112010068",
+   "title": "2026年天津外国语大学欧洲语言文化学院接收推免生工作实施细则",
+   "url": "https://european.tjfsu.edu.cn/info/1062/3169.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-31T20:13:28.266Z",
+   "unit": "欧洲语言文化学院"
+  },
+  {
+   "id": "4066bfcce203d80e",
+   "sourceId": "chem-tzgg",
+   "sourceName": "欧洲语言文化学院·通知公告",
+   "school": "4112010068",
+   "title": "2025年欧洲语言文化学院硕士研究生调剂复试名单公布",
+   "url": "https://european.tjfsu.edu.cn/info/1062/2966.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-31T20:13:28.266Z",
+   "unit": "欧洲语言文化学院"
+  },
+  {
+   "id": "ac20f51e80fd9b06",
+   "sourceId": "chem-tzgg",
+   "sourceName": "欧洲语言文化学院·通知公告",
+   "school": "4112010068",
+   "title": "欧洲语言文化学院白俄罗斯语专业学生派出公示",
+   "url": "https://european.tjfsu.edu.cn/info/1062/2929.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-31T20:13:28.266Z",
+   "unit": "欧洲语言文化学院"
+  },
+  {
+   "id": "824994396c8d8048",
+   "sourceId": "chem-tzgg",
+   "sourceName": "欧洲语言文化学院·通知公告",
+   "school": "4112010068",
+   "title": "俄语系关于推荐2025/2026年中俄政府奖学金留学候选人变更的公示",
+   "url": "https://european.tjfsu.edu.cn/info/1062/2810.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-31T20:13:28.266Z",
+   "unit": "欧洲语言文化学院"
+  },
+  {
+   "id": "99a757c11a6ad471",
+   "sourceId": "chem-tzgg",
+   "sourceName": "欧洲语言文化学院·通知公告",
+   "school": "4112010068",
+   "title": "俄语系关于推荐2025/2026年中俄政府奖学金留学候选人公示",
+   "url": "https://european.tjfsu.edu.cn/info/1062/2809.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-31T20:13:28.266Z",
+   "unit": "欧洲语言文化学院"
   },
   {
    "id": "a486001a14fa2647",

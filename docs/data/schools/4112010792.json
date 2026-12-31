@@ -3,16 +3,73 @@
  "name": "天津城建大学",
  "province": "天津市",
  "city": "",
- "generatedAt": "2026-12-31T12:20:25.334Z",
- "total": 4,
+ "generatedAt": "2026-12-31T20:20:43.720Z",
+ "total": 42,
  "bySource": [
   {
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
    "count": 4
+  },
+  {
+   "sourceId": "env-tzgg",
+   "sourceName": "环境与市政工程学院·通知公告",
+   "count": 10
+  },
+  {
+   "sourceId": "materials-tzgg",
+   "sourceName": "材料科学与工程学院·通知公告",
+   "count": 1
+  },
+  {
+   "sourceId": "foreign-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "count": 8
+  },
+  {
+   "sourceId": "arch-tzgg",
+   "sourceName": "建筑学院·通知公告",
+   "count": 10
+  },
+  {
+   "sourceId": "civil-tzgg",
+   "sourceName": "土木工程学院·通知公告",
+   "count": 9
   }
  ],
  "units": [
+  {
+   "id": "环境与市政工程学院",
+   "name": "环境与市政工程学院",
+   "sources": [
+    "环境与市政工程学院·通知公告"
+   ],
+   "count": 10
+  },
+  {
+   "id": "建筑学院",
+   "name": "建筑学院",
+   "sources": [
+    "建筑学院·通知公告"
+   ],
+   "count": 10
+  },
+  {
+   "id": "土木工程学院",
+   "name": "土木工程学院",
+   "sources": [
+    "土木工程学院·通知公告"
+   ],
+   "count": 9
+  },
+  {
+   "id": "外国语学院",
+   "name": "外国语学院",
+   "sources": [
+    "外国语学院·通知公告"
+   ],
+   "count": 8
+  },
   {
    "id": "教务",
    "name": "教务",
@@ -24,32 +81,10 @@
   {
    "id": "材料科学与工程学院",
    "name": "材料科学与工程学院",
-   "sources": [],
-   "count": 0
-  },
-  {
-   "id": "环境与市政工程学院",
-   "name": "环境与市政工程学院",
-   "sources": [],
-   "count": 0
-  },
-  {
-   "id": "建筑学院",
-   "name": "建筑学院",
-   "sources": [],
-   "count": 0
-  },
-  {
-   "id": "土木工程学院",
-   "name": "土木工程学院",
-   "sources": [],
-   "count": 0
-  },
-  {
-   "id": "外国语学院",
-   "name": "外国语学院",
-   "sources": [],
-   "count": 0
+   "sources": [
+    "材料科学与工程学院·通知公告"
+   ],
+   "count": 1
   }
  ],
  "sourceCatalog": [
@@ -93,51 +128,51 @@
  "sourceChecks": {
   "jwc-tzgg": {
    "name": "教务·通知公告",
-   "checkedAt": "2026-12-29T20:30:38.260Z",
-   "lastSuccessAt": "2026-12-14T03:56:54.807Z",
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-31T20:13:55.283Z",
+   "lastSuccessAt": "2026-12-31T20:13:55.283Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 22
   },
   "env-tzgg": {
    "name": "环境与市政工程学院·通知公告",
-   "checkedAt": "2026-12-29T20:30:37.081Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-31T20:13:53.464Z",
+   "lastSuccessAt": "2026-12-31T20:13:53.464Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 10
   },
   "foreign-tzgg": {
    "name": "外国语学院·通知公告",
-   "checkedAt": "2026-12-29T20:30:37.081Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-31T20:13:53.464Z",
+   "lastSuccessAt": "2026-12-31T20:13:53.464Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 10
   },
   "materials-tzgg": {
    "name": "材料科学与工程学院·通知公告",
-   "checkedAt": "2026-12-29T20:30:37.081Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-31T20:13:53.464Z",
+   "lastSuccessAt": "2026-12-31T20:13:53.464Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 6
   },
   "arch-tzgg": {
    "name": "建筑学院·通知公告",
-   "checkedAt": "2026-12-29T20:30:37.081Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-31T20:13:53.464Z",
+   "lastSuccessAt": "2026-12-31T20:13:53.464Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 10
   },
   "civil-tzgg": {
    "name": "土木工程学院·通知公告",
-   "checkedAt": "2026-12-29T20:30:37.081Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-31T20:13:53.464Z",
+   "lastSuccessAt": "2026-12-31T20:13:53.464Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 25
   }
  },
  "items": [
@@ -155,6 +190,72 @@
    "tier": "urgent",
    "firstSeenAt": "2026-12-14T03:56:54.817Z",
    "unit": "教务"
+  },
+  {
+   "id": "33fbb33d50990747",
+   "sourceId": "env-tzgg",
+   "sourceName": "环境与市政工程学院·通知公告",
+   "school": "4112010792",
+   "title": "2026年天津城建大学环境与市政工程学院硕士研究生学位论文开题安排",
+   "url": "https://eme.tcu.edu.cn/info/1106/4215.htm",
+   "date": "2026-10-16",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "attachments": [
+    {
+     "name": "2025级研究生学位论文开题工作安排表",
+     "url": "https://eme.tcu.edu.cn/2025jiyanjiushengxueweilunwenkaitigongzuoanpaibiao.pdf"
+    }
+   ],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-31T20:13:53.519Z",
+   "unit": "环境与市政工程学院"
+  },
+  {
+   "id": "8e31c67d84e5a48f",
+   "sourceId": "materials-tzgg",
+   "sourceName": "材料科学与工程学院·通知公告",
+   "school": "4112010792",
+   "title": "材料科学与工程学院2025级硕士研究生学位论文开题安排",
+   "url": "https://clxy.tcu.edu.cn/info/1053/3188.htm",
+   "date": "2026-10-16",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-31T20:13:53.519Z",
+   "unit": "材料科学与工程学院"
+  },
+  {
+   "id": "a4aecec45a992455",
+   "sourceId": "foreign-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "school": "4112010792",
+   "title": "天津城建大学2027年硕士研究生招生考试自命题科目考试大纲—445",
+   "url": "https://fls.tcu.edu.cn/info/1121/3509.htm",
+   "date": "2026-09-30",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-31T20:13:53.519Z",
+   "unit": "外国语学院"
+  },
+  {
+   "id": "daebe9eb7a84fe51",
+   "sourceId": "foreign-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "school": "4112010792",
+   "title": "天津城建大学2027年硕士研究生招生考试自命题科目考试大纲—354",
+   "url": "https://fls.tcu.edu.cn/info/1121/3506.htm",
+   "date": "2026-09-30",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-31T20:13:53.519Z",
+   "unit": "外国语学院"
   },
   {
    "id": "b96a8fb2491e12f5",
@@ -187,6 +288,21 @@
    "unit": "教务"
   },
   {
+   "id": "7b411c3f181fe52e",
+   "sourceId": "foreign-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "school": "4112010792",
+   "title": "我院首批研究生顺利完成毕业论文答辩",
+   "url": "https://fls.tcu.edu.cn/info/1121/3484.htm",
+   "date": "2026-06-30",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-31T20:13:53.519Z",
+   "unit": "外国语学院"
+  },
+  {
    "id": "8041fb7954d8fcf7",
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
@@ -200,6 +316,513 @@
    "tier": "urgent",
    "firstSeenAt": "2026-12-14T03:56:54.817Z",
    "unit": "教务"
+  },
+  {
+   "id": "3b4ddbdaf34beaf5",
+   "sourceId": "foreign-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "school": "4112010792",
+   "title": "外国语学院国际中文教育学位授权点 2025年建设年度报告",
+   "url": "https://fls.tcu.edu.cn/info/1121/3337.htm",
+   "date": "2025-11-09",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-31T20:13:53.519Z",
+   "unit": "外国语学院"
+  },
+  {
+   "id": "bfb24d82cc1fcc7a",
+   "sourceId": "foreign-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "school": "4112010792",
+   "title": "外国语学院国际中文教育学位授权点 2024年建设年度报告",
+   "url": "https://fls.tcu.edu.cn/info/1121/3335.htm",
+   "date": "2025-11-09",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-31T20:13:53.519Z",
+   "unit": "外国语学院"
+  },
+  {
+   "id": "22b90e73c7d71a70",
+   "sourceId": "foreign-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "school": "4112010792",
+   "title": "外国语学院国际中文教育学位授权点 2023年建设年度报告",
+   "url": "https://fls.tcu.edu.cn/info/1121/3333.htm",
+   "date": "2025-11-09",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-31T20:13:53.519Z",
+   "unit": "外国语学院"
+  },
+  {
+   "id": "e95434133201baf8",
+   "sourceId": "foreign-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "school": "4112010792",
+   "title": "外国语学院国际中文教育学位授权点 2022年建设年度报告",
+   "url": "https://fls.tcu.edu.cn/info/1121/3331.htm",
+   "date": "2025-11-09",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-31T20:13:53.519Z",
+   "unit": "外国语学院"
+  },
+  {
+   "id": "e9271fc6a954ba9d",
+   "sourceId": "env-tzgg",
+   "sourceName": "环境与市政工程学院·通知公告",
+   "school": "4112010792",
+   "title": "2025年天津城建大学环境与市政工程学院学位论文开题安排（2024级研究生）",
+   "url": "https://eme.tcu.edu.cn/info/1106/4115.htm",
+   "date": "2025-10-23",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "attachments": [
+    {
+     "name": "附件1-开题安排.xlsx",
+     "url": "https://eme.tcu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1552961789&wbfileid=4744343"
+    }
+   ],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-31T20:13:53.519Z",
+   "unit": "环境与市政工程学院"
+  },
+  {
+   "id": "97a535af5e56b938",
+   "sourceId": "foreign-tzgg",
+   "sourceName": "外国语学院·通知公告",
+   "school": "4112010792",
+   "title": "2024级研究生学位论文开题安排表",
+   "url": "https://fls.tcu.edu.cn/info/1121/3322.htm",
+   "date": "2025-10-20",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-31T20:13:53.519Z",
+   "unit": "外国语学院"
+  },
+  {
+   "id": "72eec859b914f282",
+   "sourceId": "env-tzgg",
+   "sourceName": "环境与市政工程学院·通知公告",
+   "school": "4112010792",
+   "title": "天津城建大学2026年硕士研究生招生考试同等学力加试科目考试大纲—水分析化学",
+   "url": "https://eme.tcu.edu.cn/info/1106/4113.htm",
+   "date": "2025-09-26",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-31T20:13:53.519Z",
+   "unit": "环境与市政工程学院"
+  },
+  {
+   "id": "15cb0a7643ac0a59",
+   "sourceId": "env-tzgg",
+   "sourceName": "环境与市政工程学院·通知公告",
+   "school": "4112010792",
+   "title": "天津城建大学2026年硕士研究生招生考试同等学力加试科目考试大纲—水处理生物学",
+   "url": "https://eme.tcu.edu.cn/info/1106/4111.htm",
+   "date": "2025-09-26",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-31T20:13:53.519Z",
+   "unit": "环境与市政工程学院"
+  },
+  {
+   "id": "b7b111c9e3ae4f13",
+   "sourceId": "env-tzgg",
+   "sourceName": "环境与市政工程学院·通知公告",
+   "school": "4112010792",
+   "title": "天津城建大学2026年硕士研究生招生考试同等学力加试科目考试大纲—环境工程原理",
+   "url": "https://eme.tcu.edu.cn/info/1106/4109.htm",
+   "date": "2025-09-26",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-31T20:13:53.519Z",
+   "unit": "环境与市政工程学院"
+  },
+  {
+   "id": "dcbe9762a346330b",
+   "sourceId": "env-tzgg",
+   "sourceName": "环境与市政工程学院·通知公告",
+   "school": "4112010792",
+   "title": "天津城建大学2026年硕士研究生招生考试同等学力加试科目考试大纲—给水排水管网系统",
+   "url": "https://eme.tcu.edu.cn/info/1106/4107.htm",
+   "date": "2025-09-26",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-31T20:13:53.519Z",
+   "unit": "环境与市政工程学院"
+  },
+  {
+   "id": "867f4dd6fbbd564e",
+   "sourceId": "env-tzgg",
+   "sourceName": "环境与市政工程学院·通知公告",
+   "school": "4112010792",
+   "title": "天津城建大学2026年硕士研究生招生考试复试科目考试大纲—水质工程",
+   "url": "https://eme.tcu.edu.cn/info/1106/4105.htm",
+   "date": "2025-09-26",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-31T20:13:53.519Z",
+   "unit": "环境与市政工程学院"
+  },
+  {
+   "id": "ac1733e01299eb15",
+   "sourceId": "env-tzgg",
+   "sourceName": "环境与市政工程学院·通知公告",
+   "school": "4112010792",
+   "title": "天津城建大学2026年硕士研究生招生考试复试科目考试大纲—水污染控制工程",
+   "url": "https://eme.tcu.edu.cn/info/1106/4103.htm",
+   "date": "2025-09-26",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-31T20:13:53.519Z",
+   "unit": "环境与市政工程学院"
+  },
+  {
+   "id": "31a06072b3b4307c",
+   "sourceId": "env-tzgg",
+   "sourceName": "环境与市政工程学院·通知公告",
+   "school": "4112010792",
+   "title": "天津城建大学2026年硕士研究生招生考试初试科目考试城大纲—812水力学",
+   "url": "https://eme.tcu.edu.cn/info/1106/4099.htm",
+   "date": "2025-09-26",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-31T20:13:53.519Z",
+   "unit": "环境与市政工程学院"
+  },
+  {
+   "id": "4a6759bd7eb24730",
+   "sourceId": "env-tzgg",
+   "sourceName": "环境与市政工程学院·通知公告",
+   "school": "4112010792",
+   "title": "2024年天津城建大学环境与市政工程学院学位论文开题安排（2023级研究生）",
+   "url": "https://eme.tcu.edu.cn/info/1106/3961.htm",
+   "date": "2024-10-23",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "attachments": [
+    {
+     "name": "附件1-开题安排.xlsx",
+     "url": "https://eme.tcu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1552961789&wbfileid=4711831"
+    }
+   ],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-31T20:13:53.519Z",
+   "unit": "环境与市政工程学院"
+  },
+  {
+   "id": "f41b12b4026b1ba4",
+   "sourceId": "arch-tzgg",
+   "sourceName": "建筑学院·通知公告",
+   "school": "4112010792",
+   "title": "2025级研究生学位论文开题安排表-风景园林",
+   "url": "https://ghjz.tcu.edu.cn/info/1034/3524.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-31T20:13:53.519Z",
+   "unit": "建筑学院"
+  },
+  {
+   "id": "9df7c1cf30fc124e",
+   "sourceId": "arch-tzgg",
+   "sourceName": "建筑学院·通知公告",
+   "school": "4112010792",
+   "title": "2025级研究生学位论文开题安排表-规划",
+   "url": "https://ghjz.tcu.edu.cn/info/1034/3523.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-31T20:13:53.519Z",
+   "unit": "建筑学院"
+  },
+  {
+   "id": "2298382928b39672",
+   "sourceId": "arch-tzgg",
+   "sourceName": "建筑学院·通知公告",
+   "school": "4112010792",
+   "title": "2025级研究生学位论文开题安排表-建筑",
+   "url": "https://ghjz.tcu.edu.cn/info/1034/3522.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-31T20:13:53.519Z",
+   "unit": "建筑学院"
+  },
+  {
+   "id": "730ee682763efcf0",
+   "sourceId": "arch-tzgg",
+   "sourceName": "建筑学院·通知公告",
+   "school": "4112010792",
+   "title": "天津城建大学2027年硕士研究生招生考试初试科目考试大纲—913风景园林规划设计（3小时）",
+   "url": "https://ghjz.tcu.edu.cn/info/1034/3520.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-31T20:13:53.519Z",
+   "unit": "建筑学院"
+  },
+  {
+   "id": "6f3b5a143bc1af1d",
+   "sourceId": "arch-tzgg",
+   "sourceName": "建筑学院·通知公告",
+   "school": "4112010792",
+   "title": "天津城建大学2027年硕士研究生招生考试初试科目考试大纲—912城乡规划设计（3小时）",
+   "url": "https://ghjz.tcu.edu.cn/info/1034/3518.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-31T20:13:53.519Z",
+   "unit": "建筑学院"
+  },
+  {
+   "id": "92f39e71ae502410",
+   "sourceId": "arch-tzgg",
+   "sourceName": "建筑学院·通知公告",
+   "school": "4112010792",
+   "title": "天津城建大学2027年硕士研究生招生考试初试科目考试大纲—911建筑设计（3小时）",
+   "url": "https://ghjz.tcu.edu.cn/info/1034/3516.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-31T20:13:53.519Z",
+   "unit": "建筑学院"
+  },
+  {
+   "id": "b0cdc60165409d9b",
+   "sourceId": "arch-tzgg",
+   "sourceName": "建筑学院·通知公告",
+   "school": "4112010792",
+   "title": "天津城建大学2027年硕士研究生招生考试初试科目考试大纲—837区域发展规划",
+   "url": "https://ghjz.tcu.edu.cn/info/1034/3514.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-31T20:13:53.519Z",
+   "unit": "建筑学院"
+  },
+  {
+   "id": "ef352462afdf5f73",
+   "sourceId": "arch-tzgg",
+   "sourceName": "建筑学院·通知公告",
+   "school": "4112010792",
+   "title": "天津城建大学2027年硕士研究生招生考试初试科目考试大纲—356城乡规划基础",
+   "url": "https://ghjz.tcu.edu.cn/info/1034/3512.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-31T20:13:53.519Z",
+   "unit": "建筑学院"
+  },
+  {
+   "id": "aa5e59ed4061f590",
+   "sourceId": "arch-tzgg",
+   "sourceName": "建筑学院·通知公告",
+   "school": "4112010792",
+   "title": "天津城建大学2027年硕士研究生招生考试初试科目考试大纲—355建筑学基础",
+   "url": "https://ghjz.tcu.edu.cn/info/1034/3510.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-31T20:13:53.519Z",
+   "unit": "建筑学院"
+  },
+  {
+   "id": "040e374443fa7e18",
+   "sourceId": "arch-tzgg",
+   "sourceName": "建筑学院·通知公告",
+   "school": "4112010792",
+   "title": "天津城建大学2027年硕士研究生招生考试初试科目考试大纲—344风景园林基础",
+   "url": "https://ghjz.tcu.edu.cn/info/1034/3508.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-31T20:13:53.519Z",
+   "unit": "建筑学院"
+  },
+  {
+   "id": "bfac4310bd626ad9",
+   "sourceId": "civil-tzgg",
+   "sourceName": "土木工程学院·通知公告",
+   "school": "4112010792",
+   "title": "天津城建大学2027年硕士研究生招生考试初试科目考试大纲-844-混凝土结构设计原理",
+   "url": "https://tmx.tcu.edu.cn/info/1055/4106.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-31T20:13:53.519Z",
+   "unit": "土木工程学院"
+  },
+  {
+   "id": "d77cabcfc618f816",
+   "sourceId": "civil-tzgg",
+   "sourceName": "土木工程学院·通知公告",
+   "school": "4112010792",
+   "title": "天津城建大学2027年硕士研究生招生考试复试科目考试大纲—土木工程概论",
+   "url": "https://tmx.tcu.edu.cn/info/1055/4105.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-31T20:13:53.519Z",
+   "unit": "土木工程学院"
+  },
+  {
+   "id": "6ba099bc43dc3857",
+   "sourceId": "civil-tzgg",
+   "sourceName": "土木工程学院·通知公告",
+   "school": "4112010792",
+   "title": "天津城建大学2027年硕士研究生招生考试同等学力加试科目考试大纲—钢结构",
+   "url": "https://tmx.tcu.edu.cn/info/1055/4104.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-31T20:13:53.519Z",
+   "unit": "土木工程学院"
+  },
+  {
+   "id": "ea30dfc5523ecf7d",
+   "sourceId": "civil-tzgg",
+   "sourceName": "土木工程学院·通知公告",
+   "school": "4112010792",
+   "title": "天津城建大学2027年硕士研究生招生考试同等学力加试科目考试大纲—工程力学",
+   "url": "https://tmx.tcu.edu.cn/info/1055/4103.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-31T20:13:53.519Z",
+   "unit": "土木工程学院"
+  },
+  {
+   "id": "a2f7e2b75ab4e233",
+   "sourceId": "civil-tzgg",
+   "sourceName": "土木工程学院·通知公告",
+   "school": "4112010792",
+   "title": "关于我校薛耀辉老师参与申报2026年度大连市自然科学奖的公示",
+   "url": "https://tmx.tcu.edu.cn/info/1055/4102.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-31T20:13:53.519Z",
+   "unit": "土木工程学院"
+  },
+  {
+   "id": "f7f65fd8022deba1",
+   "sourceId": "civil-tzgg",
+   "sourceName": "土木工程学院·通知公告",
+   "school": "4112010792",
+   "title": "关于土木工程学院2020级研究生学位论文开题的通知",
+   "url": "https://tmx.tcu.edu.cn/info/1055/3343.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-31T20:13:53.519Z",
+   "unit": "土木工程学院"
+  },
+  {
+   "id": "fe8bb47e6c9c2456",
+   "sourceId": "civil-tzgg",
+   "sourceName": "土木工程学院·通知公告",
+   "school": "4112010792",
+   "title": "关于组织参加2021国际大学生建筑设计与数字建模竞赛的通知",
+   "url": "https://tmx.tcu.edu.cn/info/1055/2925.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-31T20:13:53.519Z",
+   "unit": "土木工程学院"
+  },
+  {
+   "id": "94ddc47caa7880ee",
+   "sourceId": "civil-tzgg",
+   "sourceName": "土木工程学院·通知公告",
+   "school": "4112010792",
+   "title": "土工程学院党委出席中国共产党天津城建大学第二次党员代表大会代表候选人初步人选公示通告",
+   "url": "https://tmx.tcu.edu.cn/info/1055/2177.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-31T20:13:53.519Z",
+   "unit": "土木工程学院"
+  },
+  {
+   "id": "13e7bcc8154832a7",
+   "sourceId": "civil-tzgg",
+   "sourceName": "土木工程学院·通知公告",
+   "school": "4112010792",
+   "title": "关于秋季学期学生选课的补退选工作通知",
+   "url": "https://tmx.tcu.edu.cn/info/1055/2031.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-31T20:13:53.519Z",
+   "unit": "土木工程学院"
   }
  ]
 }

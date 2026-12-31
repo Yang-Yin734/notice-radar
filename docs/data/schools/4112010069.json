@@ -3,53 +3,88 @@
  "name": "天津商业大学",
  "province": "天津市",
  "city": "",
- "generatedAt": "2026-12-31T12:20:25.334Z",
- "total": 5,
+ "generatedAt": "2026-12-31T20:20:43.720Z",
+ "total": 41,
  "bySource": [
   {
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
+   "count": 6
+  },
+  {
+   "sourceId": "accounting-tzgg",
+   "sourceName": "会计学院·通知公告",
+   "count": 8
+  },
+  {
+   "sourceId": "sem-tzgg",
+   "sourceName": "管理学院·通知公告",
+   "count": 6
+  },
+  {
+   "sourceId": "spm-tzgg",
+   "sourceName": "公共管理学院·通知公告",
+   "count": 2
+  },
+  {
+   "sourceId": "info-tzgg",
+   "sourceName": "信息工程学院·通知公告",
+   "count": 14
+  },
+  {
+   "sourceId": "marxism-tzgg",
+   "sourceName": "马克思主义学院·通知公告",
    "count": 5
   }
  ],
  "units": [
+  {
+   "id": "信息工程学院",
+   "name": "信息工程学院",
+   "sources": [
+    "信息工程学院·通知公告"
+   ],
+   "count": 14
+  },
+  {
+   "id": "会计学院",
+   "name": "会计学院",
+   "sources": [
+    "会计学院·通知公告"
+   ],
+   "count": 8
+  },
+  {
+   "id": "管理学院",
+   "name": "管理学院",
+   "sources": [
+    "管理学院·通知公告"
+   ],
+   "count": 6
+  },
   {
    "id": "教务",
    "name": "教务",
    "sources": [
     "教务·通知公告"
    ],
+   "count": 6
+  },
+  {
+   "id": "马克思主义学院",
+   "name": "马克思主义学院",
+   "sources": [
+    "马克思主义学院·通知公告"
+   ],
    "count": 5
   },
   {
    "id": "公共管理学院",
    "name": "公共管理学院",
-   "sources": [],
-   "count": 0
-  },
-  {
-   "id": "管理学院",
-   "name": "管理学院",
-   "sources": [],
-   "count": 0
-  },
-  {
-   "id": "会计学院",
-   "name": "会计学院",
-   "sources": [],
-   "count": 0
-  },
-  {
-   "id": "马克思主义学院",
-   "name": "马克思主义学院",
-   "sources": [],
-   "count": 0
-  },
-  {
-   "id": "信息工程学院",
-   "name": "信息工程学院",
-   "sources": [],
-   "count": 0
+   "sources": [
+    "公共管理学院·通知公告"
+   ],
+   "count": 2
   }
  ],
  "sourceCatalog": [
@@ -93,54 +128,129 @@
  "sourceChecks": {
   "jwc-tzgg": {
    "name": "教务·通知公告",
-   "checkedAt": "2026-12-29T20:30:18.598Z",
-   "lastSuccessAt": "2026-12-13T23:30:21.920Z",
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-31T20:13:37.564Z",
+   "lastSuccessAt": "2026-12-31T20:13:37.564Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 8
   },
   "accounting-tzgg": {
    "name": "会计学院·通知公告",
-   "checkedAt": "2026-12-29T20:30:17.709Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-31T20:13:35.188Z",
+   "lastSuccessAt": "2026-12-31T20:13:35.188Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 15
   },
   "sem-tzgg": {
    "name": "管理学院·通知公告",
-   "checkedAt": "2026-12-29T20:30:17.709Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-31T20:13:35.188Z",
+   "lastSuccessAt": "2026-12-31T20:13:35.188Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 19
   },
   "spm-tzgg": {
    "name": "公共管理学院·通知公告",
-   "checkedAt": "2026-12-29T20:30:17.709Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-31T20:13:35.188Z",
+   "lastSuccessAt": "2026-12-31T20:13:35.188Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 19
   },
   "info-tzgg": {
    "name": "信息工程学院·通知公告",
-   "checkedAt": "2026-12-29T20:30:17.709Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-31T20:13:35.188Z",
+   "lastSuccessAt": "2026-12-31T20:13:35.188Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 20
   },
   "marxism-tzgg": {
    "name": "马克思主义学院·通知公告",
-   "checkedAt": "2026-12-29T20:30:17.709Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-31T20:13:35.188Z",
+   "lastSuccessAt": "2026-12-31T20:13:35.188Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 10
   }
  },
  "items": [
+  {
+   "id": "661ade819699aef1",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4112010069",
+   "title": "关于2026-2027学年第二学期课程选课安排的通知",
+   "url": "https://www.tjcu.edu.cn/info/1080/34489.htm",
+   "date": "2026-12-21",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2026-12-28",
+   "attachments": [
+    {
+     "name": "教务处 34 号通知—关于2026-2027学年第二学期课程选课安排的通知.docx",
+     "url": "https://www.tjcu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=2117112178&wbfileid=DBD35FDEEE02C2A68D680158B1F233F7"
+    },
+    {
+     "name": "附件1-1：天津商业大学全校任选课选课说明（2023-2025级）.docx",
+     "url": "https://www.tjcu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=2117112178&wbfileid=F196B1DBC6B64F24F57731D3EB21E639"
+    },
+    {
+     "name": "附件1-2：天津商业大学全校任选课选课说明（2026级）.docx",
+     "url": "https://www.tjcu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=2117112178&wbfileid=9FEB9D71075C6206E9E1DFA1F077A42D"
+    },
+    {
+     "name": "附件2-1：全校任选课开课清单（2023-2025级）.xls",
+     "url": "https://www.tjcu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=2117112178&wbfileid=092A2B4E92C1A8037B5491A579318A77"
+    },
+    {
+     "name": "附件2-2：全校任选课开课清单（2026级）.xls",
+     "url": "https://www.tjcu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=2117112178&wbfileid=EF378FCBFC90CDA8BE2C5A3B928B0D6C"
+    }
+   ],
+   "actionUrl": "https://www.tjcu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=2117112178&wbfileid=DBD35FDEEE02C2A68D680158B1F233F7",
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-31T20:13:37.614Z",
+   "unit": "教务"
+  },
+  {
+   "id": "2a27cae9a5166f21",
+   "sourceId": "accounting-tzgg",
+   "sourceName": "会计学院·通知公告",
+   "school": "4112010069",
+   "title": "会计学院2027年本科生转专业工作实施细则",
+   "url": "https://kjxy.tjcu.edu.cn/info/1016/3626.htm",
+   "date": "2026-12-10",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "attachments": [
+    {
+     "name": "会计学院2027年本科生转专业工作实施细则.pdf",
+     "url": "https://kjxy.tjcu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=2052441555&wbfileid=8E310ACF6A70C3C493224EC47F0FF7CC"
+    }
+   ],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-31T20:13:35.241Z",
+   "unit": "会计学院"
+  },
+  {
+   "id": "d80bc00ae98e91fb",
+   "sourceId": "sem-tzgg",
+   "sourceName": "管理学院·通知公告",
+   "school": "4112010069",
+   "title": "管理学院2027年本科生转专业工作实施细则",
+   "url": "https://glxy.tjcu.edu.cn/info/1120/4335.htm",
+   "date": "2026-12-10",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-31T20:13:35.241Z",
+   "unit": "管理学院"
+  },
   {
    "id": "c7c05e1cb746ed8f",
    "sourceId": "jwc-tzgg",
@@ -172,6 +282,21 @@
    "unit": "教务"
   },
   {
+   "id": "030adb083566fc5b",
+   "sourceId": "accounting-tzgg",
+   "sourceName": "会计学院·通知公告",
+   "school": "4112010069",
+   "title": "以赛砺能｜2027年全国高校商业精英挑战赛会计与商业管理案例竞赛正式启动！",
+   "url": "https://kjxy.tjcu.edu.cn/info/1016/3206.htm",
+   "date": "2026-11-11",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-31T20:13:35.241Z",
+   "unit": "会计学院"
+  },
+  {
    "id": "291802accf2f8174",
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
@@ -187,6 +312,27 @@
    "unit": "教务"
   },
   {
+   "id": "cc6e299bd7e0c2c4",
+   "sourceId": "sem-tzgg",
+   "sourceName": "管理学院·通知公告",
+   "school": "4112010069",
+   "title": "天津商业大学管理学院接收2027届优秀应届本科毕业生免试攻读硕士学位研究生工作实施细则",
+   "url": "https://glxy.tjcu.edu.cn/info/1120/4075.htm",
+   "date": "2026-09-26",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "attachments": [
+    {
+     "name": "天津商业大学管理学院接收2027届优秀应届本科毕业生免试攻读硕士学位研究生工作实施细则.docx",
+     "url": "https://glxy.tjcu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1448801322&wbfileid=FAFAD8A7B5B2BC6CF2804CFD5B330B3B"
+    }
+   ],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-31T20:13:35.241Z",
+   "unit": "管理学院"
+  },
+  {
    "id": "0f12e758bf2b04c5",
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
@@ -196,7 +342,9 @@
    "date": "2026-07-10",
    "tag": null,
    "category": null,
-   "alsoIn": [],
+   "alsoIn": [
+    "信息工程学院·通知公告"
+   ],
    "deadline": "2026-09-02",
    "tier": "urgent",
    "firstSeenAt": "2026-12-13T23:30:21.928Z",
@@ -216,6 +364,521 @@
    "tier": "urgent",
    "firstSeenAt": "2026-12-13T23:30:21.928Z",
    "unit": "教务"
+  },
+  {
+   "id": "5952a6ef03579aea",
+   "sourceId": "spm-tzgg",
+   "sourceName": "公共管理学院·通知公告",
+   "school": "4112010069",
+   "title": "公共管理学院2027届毕业生就业动员会",
+   "url": "https://spm.tjcu.edu.cn/info/1045/2720.htm",
+   "date": "2026-06-15",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-31T20:13:35.241Z",
+   "unit": "公共管理学院"
+  },
+  {
+   "id": "3dbfde669222db95",
+   "sourceId": "accounting-tzgg",
+   "sourceName": "会计学院·通知公告",
+   "school": "4112010069",
+   "title": "会计学院2025级学生转专业工作实施细则",
+   "url": "https://kjxy.tjcu.edu.cn/info/1016/1923.htm",
+   "date": "2026-04-17",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "attachments": [
+    {
+     "name": "天津商业大学学生跨类或跨专业转专业申请表.docx",
+     "url": "https://kjxy.tjcu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=2052441555&wbfileid=39FB993A2A5E98C97AA9B3269A41F839"
+    },
+    {
+     "name": "会计学院2025级学生转专业工作实施细则.pdf",
+     "url": "https://kjxy.tjcu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=2052441555&wbfileid=575710C1C55081DBD98E5F017B681FA8"
+    }
+   ],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-31T20:13:35.241Z",
+   "unit": "会计学院"
+  },
+  {
+   "id": "e14f77dbebc072e6",
+   "sourceId": "spm-tzgg",
+   "sourceName": "公共管理学院·通知公告",
+   "school": "4112010069",
+   "title": "天津商业大学公共管理学院2025级学生跨类跨专业转专业工作实施细则",
+   "url": "https://spm.tjcu.edu.cn/info/1045/2642.htm",
+   "date": "2026-04-16",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-31T20:13:35.241Z",
+   "unit": "公共管理学院"
+  },
+  {
+   "id": "4e3f39e914c86e84",
+   "sourceId": "accounting-tzgg",
+   "sourceName": "会计学院·通知公告",
+   "school": "4112010069",
+   "title": "2026年天津商业大学会计学院会计学调剂复试考生名单",
+   "url": "https://kjxy.tjcu.edu.cn/info/1016/1918.htm",
+   "date": "2026-04-08",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "attachments": [
+    {
+     "name": "调剂复试公示名单.pdf",
+     "url": "https://kjxy.tjcu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=2052441555&wbfileid=20F5AEA6BB5DAC5219C72403B3EFA0A3"
+    }
+   ],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-31T20:13:35.241Z",
+   "unit": "会计学院"
+  },
+  {
+   "id": "a83a51533127ab73",
+   "sourceId": "sem-tzgg",
+   "sourceName": "管理学院·通知公告",
+   "school": "4112010069",
+   "title": "天津商业大学管理学院参加2026年研究生招生复试名单（调剂）",
+   "url": "https://glxy.tjcu.edu.cn/info/1120/3471.htm",
+   "date": "2026-04-08",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "attachments": [
+    {
+     "name": "天津商业大学管理学院参加2026年研究生招生复试名单（调剂）(1).xlsx",
+     "url": "https://glxy.tjcu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1448801322&wbfileid=479392FBF854F977C5294C15AC80944E"
+    }
+   ],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-31T20:13:35.241Z",
+   "unit": "管理学院"
+  },
+  {
+   "id": "e6455035c0cecd09",
+   "sourceId": "sem-tzgg",
+   "sourceName": "管理学院·通知公告",
+   "school": "4112010069",
+   "title": "天津商业大学管理学院参加2026年研究生招生复试名单（一志愿）",
+   "url": "https://glxy.tjcu.edu.cn/info/1120/3466.htm",
+   "date": "2026-03-25",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "attachments": [
+    {
+     "name": "天津商业大学管理学院参加2026年研究生招生复试名单（一志愿）.xlsx",
+     "url": "https://glxy.tjcu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1448801322&wbfileid=4EC16D7EC17EE37CB1EBC6AA8CF65330"
+    }
+   ],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-31T20:13:35.241Z",
+   "unit": "管理学院"
+  },
+  {
+   "id": "4888ca144773a225",
+   "sourceId": "accounting-tzgg",
+   "sourceName": "会计学院·通知公告",
+   "school": "4112010069",
+   "title": "天津商业大学会计学院2026年研究生招生一志愿复试名单",
+   "url": "https://kjxy.tjcu.edu.cn/info/1016/1911.htm",
+   "date": "2026-03-24",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "attachments": [
+    {
+     "name": "天津商业大学会计学院2026年研究生招生一志愿复试名单.pdf",
+     "url": "https://kjxy.tjcu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=2052441555&wbfileid=3260528792674E9D7AA994C0ABFD1503"
+    }
+   ],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-31T20:13:35.241Z",
+   "unit": "会计学院"
+  },
+  {
+   "id": "ad26eef750d87a07",
+   "sourceId": "sem-tzgg",
+   "sourceName": "管理学院·通知公告",
+   "school": "4112010069",
+   "title": "天津商业大学管理学院接收2026届优秀应届本科毕业生免试攻读硕士学位研究生复试名单",
+   "url": "https://glxy.tjcu.edu.cn/info/1120/3387.htm",
+   "date": "2025-10-16",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-31T20:13:35.241Z",
+   "unit": "管理学院"
+  },
+  {
+   "id": "90f1689f01667ef3",
+   "sourceId": "sem-tzgg",
+   "sourceName": "管理学院·通知公告",
+   "school": "4112010069",
+   "title": "天津商业大学管理学院接收2026届优秀应届本科毕业生免试攻读硕士学位研究生工作实施细则",
+   "url": "https://glxy.tjcu.edu.cn/info/1120/3386.htm",
+   "date": "2025-10-15",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-31T20:13:35.241Z",
+   "unit": "管理学院"
+  },
+  {
+   "id": "6eb8497c44abab38",
+   "sourceId": "accounting-tzgg",
+   "sourceName": "会计学院·通知公告",
+   "school": "4112010069",
+   "title": "天津商业大学会计学院接收 2026 届优秀应届本科毕业生免试攻读硕士学位研究生工作实施细则",
+   "url": "https://kjxy.tjcu.edu.cn/info/1016/1851.htm",
+   "date": "2025-10-13",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-31T20:13:35.241Z",
+   "unit": "会计学院"
+  },
+  {
+   "id": "8c0a55cb9ee8cd65",
+   "sourceId": "accounting-tzgg",
+   "sourceName": "会计学院·通知公告",
+   "school": "4112010069",
+   "title": "天津商业大学会计学院会计学硕调剂复试考生名单",
+   "url": "https://kjxy.tjcu.edu.cn/info/1016/1744.htm",
+   "date": "2025-04-08",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "attachments": [
+    {
+     "name": "天津商业大学会计学院会计学硕调剂复试考生名单.pdf",
+     "url": "https://kjxy.tjcu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=2052441555&wbfileid=F2EF9D00022FD3E155407490402881DA"
+    }
+   ],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-31T20:13:35.241Z",
+   "unit": "会计学院"
+  },
+  {
+   "id": "598174ae4c6551e8",
+   "sourceId": "accounting-tzgg",
+   "sourceName": "会计学院·通知公告",
+   "school": "4112010069",
+   "title": "关于发布天津商业大学会计学院2025年研究生招生一志愿复试名单的通知",
+   "url": "https://kjxy.tjcu.edu.cn/info/1016/1731.htm",
+   "date": "2025-03-22",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "attachments": [
+    {
+     "name": "天津商业大学会计学院2025年研究生招生一志愿复试名单——会计专硕（MPAcc，含士兵专项计划）.pdf",
+     "url": "https://kjxy.tjcu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=2052441555&wbfileid=296E0B43EC9E80561917763A2AD77676"
+    },
+    {
+     "name": "天津商业大学会计学院2025年研究生招生一志愿复试名单——会计学硕.pdf",
+     "url": "https://kjxy.tjcu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=2052441555&wbfileid=3EFFEB30BFFD74CB79FD44AC868DF78D"
+    }
+   ],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-31T20:13:35.241Z",
+   "unit": "会计学院"
+  },
+  {
+   "id": "de558193053eb423",
+   "sourceId": "info-tzgg",
+   "sourceName": "信息工程学院·通知公告",
+   "school": "4112010069",
+   "title": "信息工程学院2027年本科生转专业工作实施细则",
+   "url": "https://xxxy.tjcu.edu.cn/info/1025/3822.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-31T20:13:35.241Z",
+   "unit": "信息工程学院"
+  },
+  {
+   "id": "257933751ce0e2d7",
+   "sourceId": "info-tzgg",
+   "sourceName": "信息工程学院·通知公告",
+   "school": "4112010069",
+   "title": "关于大学英语期末考试、四六级考试无线调频耳机购买、试音及维修的通知",
+   "url": "https://www.tjcu.edu.cn/info/1080/32329.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-31T20:13:35.241Z",
+   "unit": "信息工程学院"
+  },
+  {
+   "id": "939c8e8f69f4c68f",
+   "sourceId": "info-tzgg",
+   "sourceName": "信息工程学院·通知公告",
+   "school": "4112010069",
+   "title": "关于第十七届全国大学生电子商务“创新、创意及创业”挑战赛校级赛报名通知",
+   "url": "https://www.tjcu.edu.cn/info/1080/31359.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-31T20:13:35.241Z",
+   "unit": "信息工程学院"
+  },
+  {
+   "id": "cd6266b7e39358fd",
+   "sourceId": "info-tzgg",
+   "sourceName": "信息工程学院·通知公告",
+   "school": "4112010069",
+   "title": "关于2026年下半年国家普通话水平测试报名的通知",
+   "url": "https://www.tjcu.edu.cn/info/1080/29029.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-31T20:13:35.241Z",
+   "unit": "信息工程学院"
+  },
+  {
+   "id": "996e06cf5b43e456",
+   "sourceId": "info-tzgg",
+   "sourceName": "信息工程学院·通知公告",
+   "school": "4112010069",
+   "title": "关于2026年下半年全国大学英语四、六级考试报名有关事项的通知",
+   "url": "https://www.tjcu.edu.cn/info/1080/27479.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-31T20:13:35.241Z",
+   "unit": "信息工程学院"
+  },
+  {
+   "id": "33eea78448ae91ca",
+   "sourceId": "info-tzgg",
+   "sourceName": "信息工程学院·通知公告",
+   "school": "4112010069",
+   "title": "关于报名参加第六届“长城杯”网络安全大赛暨京津冀蒙网络安全技能竞赛的通知",
+   "url": "https://www.tjcu.edu.cn/info/1080/26639.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-31T20:13:35.241Z",
+   "unit": "信息工程学院"
+  },
+  {
+   "id": "8ed603344af49ad8",
+   "sourceId": "info-tzgg",
+   "sourceName": "信息工程学院·通知公告",
+   "school": "4112010069",
+   "title": "学校2026年微专业招生报名工作通知",
+   "url": "https://www.tjcu.edu.cn/info/1080/26327.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-31T20:13:35.241Z",
+   "unit": "信息工程学院"
+  },
+  {
+   "id": "0dd80f7677c54891",
+   "sourceId": "info-tzgg",
+   "sourceName": "信息工程学院·通知公告",
+   "school": "4112010069",
+   "title": "关于举办2026年天津市大学生外语学科竞赛天津商业大学校级选拔赛的通知",
+   "url": "https://www.tjcu.edu.cn/info/1080/26078.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-31T20:13:35.241Z",
+   "unit": "信息工程学院"
+  },
+  {
+   "id": "e337ebaf22190d50",
+   "sourceId": "info-tzgg",
+   "sourceName": "信息工程学院·通知公告",
+   "school": "4112010069",
+   "title": "2026年9月天津商业大学考点全国计算机等级考试报名通知",
+   "url": "https://www.tjcu.edu.cn/info/1080/26017.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-31T20:13:35.241Z",
+   "unit": "信息工程学院"
+  },
+  {
+   "id": "d98f502d9a87b53f",
+   "sourceId": "info-tzgg",
+   "sourceName": "信息工程学院·通知公告",
+   "school": "4112010069",
+   "title": "关于报名参加中国研究生乡村振兴科技强农+创新大赛第五届科技作品竞赛的通知",
+   "url": "https://www.tjcu.edu.cn/info/1080/25882.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-31T20:13:35.241Z",
+   "unit": "信息工程学院"
+  },
+  {
+   "id": "5a423c7d5fba7946",
+   "sourceId": "info-tzgg",
+   "sourceName": "信息工程学院·通知公告",
+   "school": "4112010069",
+   "title": "关于举办2026年天津商业大学物理实验竞赛暨第十二届全国大学生物理实验竞赛（创新）校内选拔赛的通知",
+   "url": "https://www.tjcu.edu.cn/info/1080/25809.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-31T20:13:35.241Z",
+   "unit": "信息工程学院"
+  },
+  {
+   "id": "5bccb2ae771c9585",
+   "sourceId": "info-tzgg",
+   "sourceName": "信息工程学院·通知公告",
+   "school": "4112010069",
+   "title": "信息工程学院2025级学生转专业工作实施细则",
+   "url": "https://xxxy.tjcu.edu.cn/info/1025/2762.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-31T20:13:35.241Z",
+   "unit": "信息工程学院"
+  },
+  {
+   "id": "8abdb0c2e0dfd7a2",
+   "sourceId": "info-tzgg",
+   "sourceName": "信息工程学院·通知公告",
+   "school": "4112010069",
+   "title": "第二十一届研究生电子设计竞赛技术类竞赛参赛说明",
+   "url": "https://www.tjcu.edu.cn/info/1080/25422.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-31T20:13:35.241Z",
+   "unit": "信息工程学院"
+  },
+  {
+   "id": "f7f93a4e5042ce55",
+   "sourceId": "info-tzgg",
+   "sourceName": "信息工程学院·通知公告",
+   "school": "4112010069",
+   "title": "天津商业大学信息与通信工程专业研究生调剂复试名单（2026）",
+   "url": "https://xxxy.tjcu.edu.cn/info/1025/2757.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-31T20:13:35.241Z",
+   "unit": "信息工程学院"
+  },
+  {
+   "id": "71d27e4a4c7b6d58",
+   "sourceId": "marxism-tzgg",
+   "sourceName": "马克思主义学院·通知公告",
+   "school": "4112010069",
+   "title": "2026年度天津市“四史”课程协同创新中心课题立项公示",
+   "url": "https://mks.tjcu.edu.cn/info/1013/2797.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-31T20:13:35.241Z",
+   "unit": "马克思主义学院"
+  },
+  {
+   "id": "e41d90ec3b4f767b",
+   "sourceId": "marxism-tzgg",
+   "sourceName": "马克思主义学院·通知公告",
+   "school": "4112010069",
+   "title": "2025年度天津市“四史”课程协同创新中心课题结项公示",
+   "url": "https://mks.tjcu.edu.cn/info/1013/2773.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-31T20:13:35.241Z",
+   "unit": "马克思主义学院"
+  },
+  {
+   "id": "7043c5b729e83d7d",
+   "sourceId": "marxism-tzgg",
+   "sourceName": "马克思主义学院·通知公告",
+   "school": "4112010069",
+   "title": "2024年度天津市“四史”课程协同创新中心课题结项公示",
+   "url": "https://mks.tjcu.edu.cn/info/1013/2536.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-31T20:13:35.241Z",
+   "unit": "马克思主义学院"
+  },
+  {
+   "id": "53c365b29ecca6b1",
+   "sourceId": "marxism-tzgg",
+   "sourceName": "马克思主义学院·通知公告",
+   "school": "4112010069",
+   "title": "2025年度天津市“四史”课程协同创新中心课题立项公示",
+   "url": "https://mks.tjcu.edu.cn/info/1013/2535.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-31T20:13:35.241Z",
+   "unit": "马克思主义学院"
+  },
+  {
+   "id": "a6ec40accb0680c1",
+   "sourceId": "marxism-tzgg",
+   "sourceName": "马克思主义学院·通知公告",
+   "school": "4112010069",
+   "title": "马克思主义学院2025年调剂复试新增考生名单",
+   "url": "https://mks.tjcu.edu.cn/info/1013/2486.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-31T20:13:35.241Z",
+   "unit": "马克思主义学院"
   }
  ]
 }

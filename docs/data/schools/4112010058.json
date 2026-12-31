@@ -3,13 +3,23 @@
  "name": "天津工业大学",
  "province": "天津市",
  "city": "",
- "generatedAt": "2026-12-31T12:20:25.334Z",
- "total": 28,
+ "generatedAt": "2026-12-31T20:20:43.720Z",
+ "total": 46,
  "bySource": [
   {
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
    "count": 8
+  },
+  {
+   "sourceId": "chem-tzgg",
+   "sourceName": "化学学院·通知公告",
+   "count": 11
+  },
+  {
+   "sourceId": "law-tzgg",
+   "sourceName": "法学院·通知公告",
+   "count": 7
   },
   {
    "sourceId": "electrical-tzgg",
@@ -32,6 +42,14 @@
    "count": 14
   },
   {
+   "id": "化学学院",
+   "name": "化学学院",
+   "sources": [
+    "化学学院·通知公告"
+   ],
+   "count": 11
+  },
+  {
    "id": "教务",
    "name": "教务",
    "sources": [
@@ -40,24 +58,20 @@
    "count": 8
   },
   {
+   "id": "法学院",
+   "name": "法学院",
+   "sources": [
+    "法学院·通知公告"
+   ],
+   "count": 7
+  },
+  {
    "id": "电气工程学院",
    "name": "电气工程学院",
    "sources": [
     "电气工程学院·通知公告"
    ],
    "count": 6
-  },
-  {
-   "id": "法学院",
-   "name": "法学院",
-   "sources": [],
-   "count": 0
-  },
-  {
-   "id": "化学学院",
-   "name": "化学学院",
-   "sources": [],
-   "count": 0
   }
  ],
  "sourceCatalog": [
@@ -95,40 +109,40 @@
  "sourceChecks": {
   "jwc-tzgg": {
    "name": "教务·通知公告",
-   "checkedAt": "2026-12-29T20:29:16.206Z",
-   "lastSuccessAt": "2026-12-29T20:29:16.206Z",
+   "checkedAt": "2026-12-31T20:12:54.349Z",
+   "lastSuccessAt": "2026-12-31T20:12:54.349Z",
    "outcome": "ok",
    "status": 200,
    "items": 14
   },
   "cs-tzgg": {
    "name": "计算机科学与技术学院·通知公告",
-   "checkedAt": "2026-12-29T20:29:14.205Z",
-   "lastSuccessAt": "2026-12-29T20:29:14.205Z",
+   "checkedAt": "2026-12-31T20:12:53.009Z",
+   "lastSuccessAt": "2026-12-31T20:12:53.009Z",
    "outcome": "ok",
    "status": 200,
    "items": 14
   },
   "chem-tzgg": {
    "name": "化学学院·通知公告",
-   "checkedAt": "2026-12-29T20:29:14.205Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-31T20:12:53.009Z",
+   "lastSuccessAt": "2026-12-31T20:12:53.009Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 13
   },
   "law-tzgg": {
    "name": "法学院·通知公告",
-   "checkedAt": "2026-12-29T20:29:14.205Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-31T20:12:53.009Z",
+   "lastSuccessAt": "2026-12-31T20:12:53.009Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 14
   },
   "electrical-tzgg": {
    "name": "电气工程学院·通知公告",
-   "checkedAt": "2026-12-29T20:29:14.205Z",
-   "lastSuccessAt": "2026-12-29T20:29:14.205Z",
+   "checkedAt": "2026-12-31T20:12:53.009Z",
+   "lastSuccessAt": "2026-12-31T20:12:53.009Z",
    "outcome": "ok",
    "status": 200,
    "items": 14
@@ -256,6 +270,36 @@
    "unit": "教务"
   },
   {
+   "id": "b27ae7b7952bddcf",
+   "sourceId": "chem-tzgg",
+   "sourceName": "化学学院·通知公告",
+   "school": "4112010058",
+   "title": "天津工业大学化学学院 2027 年推荐优秀应届本科毕业生免试攻读硕士学位研究生招生录取工作实施细则",
+   "url": "https://chem.tiangong.edu.cn/2026/0920/c6710a117684/page.htm",
+   "date": "2026-09-20",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-31T20:12:53.056Z",
+   "unit": "化学学院"
+  },
+  {
+   "id": "8108726a26748af6",
+   "sourceId": "law-tzgg",
+   "sourceName": "法学院·通知公告",
+   "school": "4112010058",
+   "title": "天津工业大学法学院/知识产权学院2027年推荐优秀应届本科毕业生免试攻读硕士学位研究生招生录取工作实施细则",
+   "url": "https://law.tiangong.edu.cn/2026/0920/c6178a117644/page.htm",
+   "date": "2026-09-20",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-31T20:12:53.056Z",
+   "unit": "法学院"
+  },
+  {
    "id": "e365c1d51502e4e5",
    "sourceId": "electrical-tzgg",
    "sourceName": "电气工程学院·通知公告",
@@ -374,6 +418,186 @@
    "tier": "digest",
    "firstSeenAt": "2026-12-29T20:29:14.257Z",
    "unit": "电气工程学院"
+  },
+  {
+   "id": "d1d6b50911838362",
+   "sourceId": "law-tzgg",
+   "sourceName": "法学院·通知公告",
+   "school": "4112010058",
+   "title": "法学院2026年本科生转专业面试名单公示",
+   "url": "https://law.tiangong.edu.cn/2026/0428/c6178a114461/page.htm",
+   "date": "2026-04-28",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-31T20:12:53.056Z",
+   "unit": "法学院"
+  },
+  {
+   "id": "edd10734b33a5dd6",
+   "sourceId": "chem-tzgg",
+   "sourceName": "化学学院·通知公告",
+   "school": "4112010058",
+   "title": "化学学院2026年研究生入学考试材料与化工（085600）专业第二轮调剂考生拟录取名单公示",
+   "url": "https://chem.tiangong.edu.cn/2026/0414/c6710a114102/page.htm",
+   "date": "2026-04-14",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-31T20:12:53.056Z",
+   "unit": "化学学院"
+  },
+  {
+   "id": "8fca8dff143b1a36",
+   "sourceId": "law-tzgg",
+   "sourceName": "法学院·通知公告",
+   "school": "4112010058",
+   "title": "法学院/知识产权学院2026年硕士研究生拟录取名单公示（调剂二轮）",
+   "url": "https://law.tiangong.edu.cn/2026/0413/c6178a114060/page.htm",
+   "date": "2026-04-13",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-31T20:12:53.056Z",
+   "unit": "法学院"
+  },
+  {
+   "id": "386aa5b27eb7f9b9",
+   "sourceId": "chem-tzgg",
+   "sourceName": "化学学院·通知公告",
+   "school": "4112010058",
+   "title": "天津工业大学化学学院2026年硕士研究生招生第二轮调剂复试名单",
+   "url": "https://chem.tiangong.edu.cn/2026/0412/c6710a114057/page.htm",
+   "date": "2026-04-12",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-31T20:12:53.056Z",
+   "unit": "化学学院"
+  },
+  {
+   "id": "0a4e2dd04442a5f2",
+   "sourceId": "chem-tzgg",
+   "sourceName": "化学学院·通知公告",
+   "school": "4112010058",
+   "title": "化学学院2026年研究生入学考试材料与化工（085600）专业调剂拟录取名单公示",
+   "url": "https://chem.tiangong.edu.cn/2026/0411/c6710a114043/page.htm",
+   "date": "2026-04-11",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-31T20:12:53.056Z",
+   "unit": "化学学院"
+  },
+  {
+   "id": "3aa266a4b05dd295",
+   "sourceId": "law-tzgg",
+   "sourceName": "法学院·通知公告",
+   "school": "4112010058",
+   "title": "法学院/知识产权学院2026年硕士研究生拟录取名单公示（调剂）",
+   "url": "https://law.tiangong.edu.cn/2026/0410/c6178a114037/page.htm",
+   "date": "2026-04-10",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-31T20:12:53.056Z",
+   "unit": "法学院"
+  },
+  {
+   "id": "0a3e937ff6321a52",
+   "sourceId": "chem-tzgg",
+   "sourceName": "化学学院·通知公告",
+   "school": "4112010058",
+   "title": "天津工业大学化学学院2026年硕士研究生招生调剂复试名单",
+   "url": "https://chem.tiangong.edu.cn/2026/0409/c6710a114003/page.htm",
+   "date": "2026-04-09",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-31T20:12:53.056Z",
+   "unit": "化学学院"
+  },
+  {
+   "id": "f804f80f1ce9b40b",
+   "sourceId": "law-tzgg",
+   "sourceName": "法学院·通知公告",
+   "school": "4112010058",
+   "title": "法学院/知识产权学院2026年硕士研究生调剂复试名单",
+   "url": "https://law.tiangong.edu.cn/2026/0408/c6178a113949/page.htm",
+   "date": "2026-04-08",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-31T20:12:53.056Z",
+   "unit": "法学院"
+  },
+  {
+   "id": "f72081143481a5bb",
+   "sourceId": "chem-tzgg",
+   "sourceName": "化学学院·通知公告",
+   "school": "4112010058",
+   "title": "化学学院2026年研究生入学考试材料与化工（085600）专业一志愿拟录取名单公示",
+   "url": "https://chem.tiangong.edu.cn/2026/0402/c6710a113819/page.htm",
+   "date": "2026-04-02",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-31T20:12:53.056Z",
+   "unit": "化学学院"
+  },
+  {
+   "id": "ef84f6cca6fc5f93",
+   "sourceId": "chem-tzgg",
+   "sourceName": "化学学院·通知公告",
+   "school": "4112010058",
+   "title": "化学学院2026年研究生入学考试化学（070300）专业一志愿拟录取名单公示",
+   "url": "https://chem.tiangong.edu.cn/2026/0402/c6710a113818/page.htm",
+   "date": "2026-04-02",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2026-12-31T20:12:53.056Z",
+   "unit": "化学学院"
+  },
+  {
+   "id": "53ff99fe3999cb45",
+   "sourceId": "law-tzgg",
+   "sourceName": "法学院·通知公告",
+   "school": "4112010058",
+   "title": "法学院/知识产权学院2026年硕士研究生拟录取名单公示（一志愿）",
+   "url": "https://law.tiangong.edu.cn/2026/0327/c6178a113572/page.htm",
+   "date": "2026-03-27",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-31T20:12:53.056Z",
+   "unit": "法学院"
+  },
+  {
+   "id": "606b8376e3581091",
+   "sourceId": "law-tzgg",
+   "sourceName": "法学院·通知公告",
+   "school": "4112010058",
+   "title": "法学院/知识产权学院2026年硕士研究生一志愿复试名单",
+   "url": "https://law.tiangong.edu.cn/2026/0324/c6178a113411/page.htm",
+   "date": "2026-03-24",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-31T20:12:53.056Z",
+   "unit": "法学院"
   },
   {
    "id": "759a143ff00ade24",
@@ -554,6 +778,66 @@
    "tier": "digest",
    "firstSeenAt": "2026-12-29T20:29:14.257Z",
    "unit": "计算机科学与技术学院"
+  },
+  {
+   "id": "bda1b645f2437b12",
+   "sourceId": "chem-tzgg",
+   "sourceName": "化学学院·通知公告",
+   "school": "4112010058",
+   "title": "第十一届天津市大学生化学竞赛 | 理论知识个人赛获奖名单公示（天津工业大学）",
+   "url": "https://mp.weixin.qq.com/s/XD_tZn6erM1lt5Dr58ALPw",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-31T20:12:53.056Z",
+   "unit": "化学学院"
+  },
+  {
+   "id": "4ae5afc2d3da3f2d",
+   "sourceId": "chem-tzgg",
+   "sourceName": "化学学院·通知公告",
+   "school": "4112010058",
+   "title": "第十一届天津市大学生化学竞赛 | 理论知识个人赛考场信息（天津工业大学）",
+   "url": "https://mp.weixin.qq.com/s/5G159vx7WIqFBakK9wmw3g",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-31T20:12:53.056Z",
+   "unit": "化学学院"
+  },
+  {
+   "id": "22102040f38bfb88",
+   "sourceId": "chem-tzgg",
+   "sourceName": "化学学院·通知公告",
+   "school": "4112010058",
+   "title": "第十一届天津市大学生化学竞赛 | 理论知识个人赛报名海报",
+   "url": "https://mp.weixin.qq.com/s/pgECDfE1DGUnfLvIRRSYSg",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-31T20:12:53.056Z",
+   "unit": "化学学院"
+  },
+  {
+   "id": "cafd853d70afd6d8",
+   "sourceId": "chem-tzgg",
+   "sourceName": "化学学院·通知公告",
+   "school": "4112010058",
+   "title": "关于举办2026年第十一届天津市大学生化学竞赛的通知",
+   "url": "https://mp.weixin.qq.com/s/rKTllxhSBLrGjBjNl9pfLg",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-31T20:12:53.056Z",
+   "unit": "化学学院"
   }
  ]
 }

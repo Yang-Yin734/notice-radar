@@ -3,13 +3,13 @@
  "name": "河北科技师范学院",
  "province": "河北省",
  "city": "秦皇岛市",
- "generatedAt": "2026-12-31T12:20:25.334Z",
- "total": 49,
+ "generatedAt": "2026-12-31T20:20:43.720Z",
+ "total": 50,
  "bySource": [
   {
    "sourceId": "env-tzgg",
    "sourceName": "海洋资源与环境学院·通知公告",
-   "count": 9
+   "count": 10
   },
   {
    "sourceId": "law-tzgg",
@@ -47,6 +47,14 @@
    "count": 13
   },
   {
+   "id": "海洋资源与环境学院",
+   "name": "海洋资源与环境学院",
+   "sources": [
+    "海洋资源与环境学院·通知公告"
+   ],
+   "count": 10
+  },
+  {
    "id": "教务",
    "name": "教务",
    "sources": [
@@ -61,14 +69,6 @@
     "文法学院·通知公告"
    ],
    "count": 10
-  },
-  {
-   "id": "海洋资源与环境学院",
-   "name": "海洋资源与环境学院",
-   "sources": [
-    "海洋资源与环境学院·通知公告"
-   ],
-   "count": 9
   },
   {
    "id": "农学与生物科技学院",
@@ -140,62 +140,77 @@
  "sourceChecks": {
   "jwc-tzgg": {
    "name": "教务·通知公告",
-   "checkedAt": "2026-12-30T01:32:55.134Z",
+   "checkedAt": "2026-12-31T20:16:13.125Z",
    "lastSuccessAt": "2026-12-30T01:32:55.134Z",
-   "outcome": "ok",
-   "status": 200,
-   "items": 10
+   "outcome": "network",
+   "status": null,
+   "items": 0
   },
   "education-tzgg": {
    "name": "教育学院·通知公告",
-   "checkedAt": "2026-12-30T01:32:53.229Z",
-   "lastSuccessAt": "2026-12-30T01:32:53.229Z",
+   "checkedAt": "2026-12-31T20:16:11.964Z",
+   "lastSuccessAt": "2026-12-31T20:16:11.964Z",
    "outcome": "ok",
    "status": 200,
    "items": 44
   },
   "env-tzgg": {
    "name": "海洋资源与环境学院·通知公告",
-   "checkedAt": "2026-12-30T01:32:53.229Z",
-   "lastSuccessAt": "2026-12-29T20:33:25.993Z",
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-31T20:16:11.964Z",
+   "lastSuccessAt": "2026-12-31T20:16:11.964Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 42
   },
   "law-tzgg": {
    "name": "文法学院·通知公告",
-   "checkedAt": "2026-12-30T01:32:53.229Z",
-   "lastSuccessAt": "2026-12-30T01:32:53.229Z",
+   "checkedAt": "2026-12-31T20:16:11.964Z",
+   "lastSuccessAt": "2026-12-31T20:16:11.964Z",
    "outcome": "ok",
    "status": 200,
    "items": 10
   },
   "life-tzgg": {
    "name": "农学与生物科技学院·通知公告",
-   "checkedAt": "2026-12-30T01:32:53.229Z",
-   "lastSuccessAt": "2026-12-30T01:32:53.229Z",
+   "checkedAt": "2026-12-31T20:16:11.964Z",
+   "lastSuccessAt": "2026-12-31T20:16:11.964Z",
    "outcome": "ok",
    "status": 200,
    "items": 7
   },
   "physics-tzgg": {
    "name": "物理科学与技术学院·通知公告",
-   "checkedAt": "2026-12-30T01:32:53.229Z",
-   "lastSuccessAt": "2026-12-29T20:33:25.993Z",
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2026-12-31T20:16:11.964Z",
+   "lastSuccessAt": "2026-12-31T20:16:11.964Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 32
   },
   "chem-tzgg": {
    "name": "化学工程学院·通知公告",
-   "checkedAt": "2026-12-30T01:32:53.229Z",
-   "lastSuccessAt": "2026-12-30T01:32:53.229Z",
+   "checkedAt": "2026-12-31T20:16:11.964Z",
+   "lastSuccessAt": "2026-12-31T20:16:11.964Z",
    "outcome": "ok",
    "status": 200,
    "items": 8
   }
  },
  "items": [
+  {
+   "id": "84759a4aafa9b98d",
+   "sourceId": "env-tzgg",
+   "sourceName": "海洋资源与环境学院·通知公告",
+   "school": "4113010798",
+   "title": "海洋资源与环境学院关于2026年教职工年度考核优秀、师德考核优秀推荐人选的公示",
+   "url": "https://hyxy.hevttc.edu.cn/info/1106/4698.htm",
+   "date": "2026-12-31",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-31T20:16:12.015Z",
+   "unit": "海洋资源与环境学院"
+  },
   {
    "id": "80c60edfc4f8033f",
    "sourceId": "env-tzgg",
