@@ -3,23 +3,23 @@
  "name": "南京航空航天大学",
  "province": "江苏省",
  "city": "南京市",
- "generatedAt": "2027-01-01T09:50:43.854Z",
- "total": 86,
+ "generatedAt": "2027-01-01T18:17:49.245Z",
+ "total": 88,
  "bySource": [
-  {
-   "sourceId": "ee-tzgg",
-   "sourceName": "电子信息工程学院·通知公告",
-   "count": 12
-  },
   {
    "sourceId": "aao-tzgg",
    "sourceName": "教务处·通知公告",
-   "count": 19
+   "count": 20
   },
   {
    "sourceId": "econ-tzgg",
    "sourceName": "经济与管理学院·通知公告",
-   "count": 11
+   "count": 12
+  },
+  {
+   "sourceId": "ee-tzgg",
+   "sourceName": "电子信息工程学院·通知公告",
+   "count": 12
   },
   {
    "sourceId": "aero-tzgg",
@@ -49,7 +49,7 @@
    "sources": [
     "教务处·通知公告"
    ],
-   "count": 19
+   "count": 20
   },
   {
    "id": "自动化学院",
@@ -68,18 +68,18 @@
    "count": 12
   },
   {
-   "id": "航天学院",
-   "name": "航天学院",
-   "sources": [
-    "航天学院·通知公告"
-   ],
-   "count": 11
-  },
-  {
    "id": "经济与管理学院",
    "name": "经济与管理学院",
    "sources": [
     "经济与管理学院·通知公告"
+   ],
+   "count": 12
+  },
+  {
+   "id": "航天学院",
+   "name": "航天学院",
+   "sources": [
+    "航天学院·通知公告"
    ],
    "count": 11
   },
@@ -147,62 +147,99 @@
  "sourceChecks": {
   "aao-tzgg": {
    "name": "教务处·通知公告",
-   "checkedAt": "2026-12-30T17:27:28.120Z",
-   "lastSuccessAt": "2026-12-30T17:27:28.120Z",
+   "checkedAt": "2027-01-01T18:09:05.063Z",
+   "lastSuccessAt": "2027-01-01T18:09:05.063Z",
    "outcome": "ok",
    "status": 200,
    "items": 12
   },
   "materials-tzgg": {
    "name": "材料科学与技术学院·通知公告",
-   "checkedAt": "2026-12-30T17:27:25.146Z",
+   "checkedAt": "2027-01-01T18:09:02.684Z",
    "lastSuccessAt": "2026-12-30T17:27:25.146Z",
-   "outcome": "ok",
-   "status": 200,
-   "items": 24
+   "outcome": "network",
+   "status": null,
+   "items": 0
   },
   "auto-tzgg": {
    "name": "自动化学院·通知公告",
-   "checkedAt": "2026-12-30T17:27:25.146Z",
+   "checkedAt": "2027-01-01T18:09:02.684Z",
    "lastSuccessAt": "2026-12-30T17:27:25.146Z",
-   "outcome": "ok",
-   "status": 200,
-   "items": 18
+   "outcome": "network",
+   "status": null,
+   "items": 0
   },
   "aero-tzgg": {
    "name": "通用航空与飞行学院·通知公告",
-   "checkedAt": "2026-12-30T17:27:25.146Z",
+   "checkedAt": "2027-01-01T18:09:02.684Z",
    "lastSuccessAt": "2026-12-30T17:27:25.146Z",
-   "outcome": "ok",
-   "status": 200,
-   "items": 13
+   "outcome": "network",
+   "status": null,
+   "items": 0
   },
   "astro-tzgg": {
    "name": "航天学院·通知公告",
-   "checkedAt": "2026-12-30T17:27:25.146Z",
+   "checkedAt": "2027-01-01T18:09:02.684Z",
    "lastSuccessAt": "2026-12-30T17:27:25.146Z",
-   "outcome": "ok",
-   "status": 200,
-   "items": 24
+   "outcome": "network",
+   "status": null,
+   "items": 0
   },
   "ee-tzgg": {
    "name": "电子信息工程学院·通知公告",
-   "checkedAt": "2026-12-30T17:27:25.146Z",
+   "checkedAt": "2027-01-01T18:09:02.684Z",
    "lastSuccessAt": "2026-12-30T17:27:25.146Z",
-   "outcome": "ok",
-   "status": 200,
-   "items": 14
+   "outcome": "network",
+   "status": null,
+   "items": 0
   },
   "econ-tzgg": {
    "name": "经济与管理学院·通知公告",
-   "checkedAt": "2026-12-30T17:27:25.146Z",
-   "lastSuccessAt": "2026-12-30T17:27:25.146Z",
+   "checkedAt": "2027-01-01T18:09:02.684Z",
+   "lastSuccessAt": "2027-01-01T18:09:02.684Z",
    "outcome": "ok",
    "status": 200,
    "items": 14
   }
  },
  "items": [
+  {
+   "id": "b551a9296cb2e9d2",
+   "sourceId": "aao-tzgg",
+   "sourceName": "教务处·通知公告",
+   "school": "nuaa",
+   "title": "关于开展2027年全国大学生集成电路创新创业大赛报名工作的通知",
+   "url": "https://aao.nuaa.edu.cn/2026/1231/c8222a421916/page.htm",
+   "date": "2026-12-31",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "attachments": [
+    {
+     "name": "关于举办第十一届全国大学生集成电路创新创业大赛的通知.pdf",
+     "url": "https://aao.nuaa.edu.cn/_upload/article/files/2a/d5/e2728d2f4d7ca2bde7ca295d0c41/dfe7b1e6-b085-4a47-9655-a9e396d06a74.pdf"
+    }
+   ],
+   "actionUrl": "http://aao-eas.nuaa.edu.cn/eams/login.action",
+   "tier": "digest",
+   "firstSeenAt": "2027-01-01T18:09:05.103Z",
+   "unit": "教务处"
+  },
+  {
+   "id": "40e025b94a7d3375",
+   "sourceId": "econ-tzgg",
+   "sourceName": "经济与管理学院·通知公告",
+   "school": "nuaa",
+   "title": "【博士复试名单】经济与管理学院 2027 年申请考核制博士拟考核名单",
+   "url": "http://cem.nuaa.edu.cn/2026/1231/c3621a421845/page.htm",
+   "date": "2026-12-31",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2027-01-01T18:09:02.722Z",
+   "unit": "经济与管理学院"
+  },
   {
    "id": "c1c314f1fbdf8e18",
    "sourceId": "ee-tzgg",

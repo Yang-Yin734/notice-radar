@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//notice-radar//Campus DDL Calendar//ZH
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:温州大学 · DDL 日历
+X-WR-CALDESC:温州大学公开通知截止日期订阅日历（RFC 5545）
+X-WR-TIMEZONE:Asia/Shanghai
+BEGIN:VEVENT
+UID:30626ad9eec752cc@notice-radar
+DTSTART;VALUE=DATE:20270315
+DTEND;VALUE=DATE:20270316
+SUMMARY:【截止】关于2027年（上半年）拟毕业研究生毕业资格审查工作的通知
+DESCRIPTION:来源：生命与环境科学学院·通知公告\n原文：https://shxy.wzu.edu.cn/info/1040/166241.htm
+URL:https://shxy.wzu.edu.cn/info/1040/166241.htm
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:明天截止：关于2027年（上半年）拟毕业研究生毕业资格审查工作的通知
+END:VALARM
+END:VEVENT
+END:VCALENDAR

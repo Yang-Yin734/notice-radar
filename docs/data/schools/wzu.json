@@ -3,9 +3,14 @@
  "name": "温州大学",
  "province": "浙江省",
  "city": "温州市",
- "generatedAt": "2027-01-01T09:50:43.854Z",
- "total": 5,
+ "generatedAt": "2027-01-01T18:17:49.245Z",
+ "total": 10,
  "bySource": [
+  {
+   "sourceId": "life-tzgg",
+   "sourceName": "生命与环境科学学院·通知公告",
+   "count": 5
+  },
   {
    "sourceId": "jwc-tzgg",
    "sourceName": "教务处·教师/学生公告",
@@ -22,6 +27,14 @@
    "count": 5
   },
   {
+   "id": "生命与环境科学学院",
+   "name": "生命与环境科学学院",
+   "sources": [
+    "生命与环境科学学院·通知公告"
+   ],
+   "count": 5
+  },
+  {
    "id": "电气与电子工程学院",
    "name": "电气与电子工程学院",
    "sources": [],
@@ -30,12 +43,6 @@
   {
    "id": "化学与材料工程学院",
    "name": "化学与材料工程学院",
-   "sources": [],
-   "count": 0
-  },
-  {
-   "id": "生命与环境科学学院",
-   "name": "生命与环境科学学院",
    "sources": [],
    "count": 0
   }
@@ -69,14 +76,148 @@
  "sourceChecks": {
   "jwc-tzgg": {
    "name": "教务处·教师/学生公告",
-   "checkedAt": "2026-12-28T11:23:40.322Z",
+   "checkedAt": "2027-01-01T18:13:33.712Z",
    "lastSuccessAt": "2026-12-28T11:23:40.322Z",
+   "outcome": "network",
+   "status": null,
+   "items": 0
+  },
+  "chem-tzgg": {
+   "name": "化学与材料工程学院·通知公告",
+   "checkedAt": "2027-01-01T18:13:29.445Z",
+   "lastSuccessAt": null,
+   "outcome": "network",
+   "status": null,
+   "items": 0
+  },
+  "life-tzgg": {
+   "name": "生命与环境科学学院·通知公告",
+   "checkedAt": "2027-01-01T18:13:29.445Z",
+   "lastSuccessAt": "2027-01-01T18:13:29.445Z",
    "outcome": "ok",
    "status": 200,
-   "items": 16
+   "items": 22
+  },
+  "ee-tzgg": {
+   "name": "电气与电子工程学院·通知公告",
+   "checkedAt": "2027-01-01T18:13:29.445Z",
+   "lastSuccessAt": null,
+   "outcome": "network",
+   "status": null,
+   "items": 0
   }
  },
  "items": [
+  {
+   "id": "878a227696f7d5f0",
+   "sourceId": "life-tzgg",
+   "sourceName": "生命与环境科学学院·通知公告",
+   "school": "wzu",
+   "title": "关于做好2027年（上半年）硕士研究生毕业审查、论文（实践成果）评阅、答辩及学位授予工作的通知",
+   "url": "https://shxy.wzu.edu.cn/info/1040/166261.htm",
+   "date": "2026-12-31",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "attachments": [
+    {
+     "name": "2027年（上半年）硕士研究生毕业及学位授予相关附件.rar",
+     "url": "https://shxy.wzu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=2083831109&wbfileid=B3B37396B94A5EBFB0862ED47F5A769B"
+    }
+   ],
+   "tier": "urgent",
+   "firstSeenAt": "2027-01-01T18:13:29.488Z",
+   "unit": "生命与环境科学学院"
+  },
+  {
+   "id": "30626ad9eec752cc",
+   "sourceId": "life-tzgg",
+   "sourceName": "生命与环境科学学院·通知公告",
+   "school": "wzu",
+   "title": "关于2027年（上半年）拟毕业研究生毕业资格审查工作的通知",
+   "url": "https://shxy.wzu.edu.cn/info/1040/166241.htm",
+   "date": "2026-12-31",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2027-03-15",
+   "attachments": [
+    {
+     "name": "2027年（上半年）拟毕业资格预审查相关附件.zip",
+     "url": "https://shxy.wzu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=2083831109&wbfileid=8CABF674F89163DB269B872C9481B33B"
+    }
+   ],
+   "tier": "digest",
+   "firstSeenAt": "2027-01-01T18:13:29.488Z",
+   "unit": "生命与环境科学学院"
+  },
+  {
+   "id": "9fc9b0fdd853e502",
+   "sourceId": "life-tzgg",
+   "sourceName": "生命与环境科学学院·通知公告",
+   "school": "wzu",
+   "title": "关于举办温州大学生命与环境科学学院2026年全日制教育硕士专业学位研究生学科教学（生物）专业教学技能大赛的通知",
+   "url": "https://shxy.wzu.edu.cn/info/1040/159461.htm",
+   "date": "2026-07-01",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "attachments": [
+    {
+     "name": "关于举办2026年全国“田家炳杯”全日制教育硕士专业学位研究生学科教学（生物）专业教学技能大赛的通知.pdf",
+     "url": "https://shxy.wzu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=2083831109&wbfileid=6F57BB19C79FE6BB861A5D57E70832AF"
+    },
+    {
+     "name": "初赛评分标准.pdf",
+     "url": "https://shxy.wzu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=2083831109&wbfileid=4238002D443E2E79B3EC3C54A3D183F2"
+    }
+   ],
+   "tier": "urgent",
+   "firstSeenAt": "2027-01-01T18:13:29.488Z",
+   "unit": "生命与环境科学学院"
+  },
+  {
+   "id": "2dfc043ba2bb265b",
+   "sourceId": "life-tzgg",
+   "sourceName": "生命与环境科学学院·通知公告",
+   "school": "wzu",
+   "title": "2026年温州大学生命与环境科学学院专业学位研究生企（行）业导师选聘通知",
+   "url": "https://shxy.wzu.edu.cn/info/1040/159441.htm",
+   "date": "2026-07-01",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "attachments": [
+    {
+     "name": "2026年温州大学生命与环境科学学院专业学位企（行）业导师选聘附件.rar",
+     "url": "https://shxy.wzu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=2083831109&wbfileid=F994790F7443C23A4E31CC58409EECC0"
+    }
+   ],
+   "tier": "urgent",
+   "firstSeenAt": "2027-01-01T18:13:29.488Z",
+   "unit": "生命与环境科学学院"
+  },
+  {
+   "id": "3eeaab49fbbcb37e",
+   "sourceId": "life-tzgg",
+   "sourceName": "生命与环境科学学院·通知公告",
+   "school": "wzu",
+   "title": "关于开展2026年温州大学研究生优秀学位论文/实践成果推选工作的通知",
+   "url": "https://shxy.wzu.edu.cn/info/1040/158641.htm",
+   "date": "2026-06-12",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "attachments": [
+    {
+     "name": "2026年校优秀硕士学位论文附件.rar",
+     "url": "https://shxy.wzu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=2083831109&wbfileid=BF033794F283C05B9132C9CC7D07D8EB"
+    }
+   ],
+   "tier": "urgent",
+   "firstSeenAt": "2027-01-01T18:13:29.488Z",
+   "unit": "生命与环境科学学院"
+  },
   {
    "id": "fe9c4409585ebe42",
    "sourceId": "jwc-tzgg",

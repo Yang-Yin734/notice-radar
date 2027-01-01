@@ -3,18 +3,18 @@
  "name": "苏州大学",
  "province": "江苏省",
  "city": "苏州市",
- "generatedAt": "2027-01-01T09:50:43.854Z",
- "total": 36,
+ "generatedAt": "2027-01-01T18:17:49.245Z",
+ "total": 40,
  "bySource": [
+  {
+   "sourceId": "physics-tzgg",
+   "sourceName": "物理科学与技术学院·公示公告",
+   "count": 16
+  },
   {
    "sourceId": "jwc-tzgg",
    "sourceName": "教务处·通知公告",
    "count": 11
-  },
-  {
-   "sourceId": "physics-tzgg",
-   "sourceName": "物理科学与技术学院·公示公告",
-   "count": 14
   },
   {
    "sourceId": "chem-tzgg",
@@ -24,7 +24,7 @@
   {
    "sourceId": "math-tzgg",
    "sourceName": "数学科学学院·通知公告",
-   "count": 1
+   "count": 3
   }
  ],
  "units": [
@@ -34,7 +34,7 @@
    "sources": [
     "物理科学与技术学院·公示公告"
    ],
-   "count": 14
+   "count": 16
   },
   {
    "id": "教务处",
@@ -58,7 +58,7 @@
    "sources": [
     "数学科学学院·通知公告"
    ],
-   "count": 1
+   "count": 3
   },
   {
    "id": "计算机科学与技术学院",
@@ -102,7 +102,7 @@
  "sourceChecks": {
   "jwc-tzgg": {
    "name": "教务处·通知公告",
-   "checkedAt": "2026-12-26T13:47:18.242Z",
+   "checkedAt": "2027-01-01T18:11:11.160Z",
    "lastSuccessAt": "2026-12-14T04:22:04.130Z",
    "outcome": "network",
    "status": null,
@@ -110,7 +110,7 @@
   },
   "cs-tzgg": {
    "name": "计算机科学与技术学院·学工通知",
-   "checkedAt": "2026-12-26T13:47:17.256Z",
+   "checkedAt": "2027-01-01T18:11:10.083Z",
    "lastSuccessAt": "2026-12-14T04:22:02.772Z",
    "outcome": "network",
    "status": null,
@@ -118,30 +118,45 @@
   },
   "math-tzgg": {
    "name": "数学科学学院·通知公告",
-   "checkedAt": "2026-12-26T13:47:17.256Z",
-   "lastSuccessAt": "2026-12-26T13:47:17.256Z",
+   "checkedAt": "2027-01-01T18:11:10.083Z",
+   "lastSuccessAt": "2027-01-01T18:11:10.083Z",
    "outcome": "ok",
    "status": 200,
    "items": 10
   },
   "physics-tzgg": {
    "name": "物理科学与技术学院·公示公告",
-   "checkedAt": "2026-12-26T13:47:17.256Z",
-   "lastSuccessAt": "2026-12-14T03:51:28.542Z",
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2027-01-01T18:11:10.083Z",
+   "lastSuccessAt": "2027-01-01T18:11:10.083Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 14
   },
   "chem-tzgg": {
    "name": "材料与化学化工学部·通知公告",
-   "checkedAt": "2026-12-26T13:47:17.256Z",
+   "checkedAt": "2027-01-01T18:11:10.083Z",
    "lastSuccessAt": "2026-12-26T13:47:17.256Z",
-   "outcome": "ok",
-   "status": 200,
-   "items": 12
+   "outcome": "network",
+   "status": null,
+   "items": 0
   }
  },
  "items": [
+  {
+   "id": "fc364390d3d8c281",
+   "sourceId": "physics-tzgg",
+   "sourceName": "物理科学与技术学院·公示公告",
+   "school": "suda",
+   "title": "【公示】关于拟将陈紫冉等四名同志转为中共正式党员的公示",
+   "url": "https://physics.suda.edu.cn/20/58/c32917a729176/page.htm",
+   "date": "2026-12-11",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2027-01-01T18:11:10.124Z",
+   "unit": "物理科学与技术学院"
+  },
   {
    "id": "491d633c73fbd152",
    "sourceId": "jwc-tzgg",
@@ -186,6 +201,21 @@
    "tier": "digest",
    "firstSeenAt": "2026-12-13T07:37:46.591Z",
    "unit": "教务处"
+  },
+  {
+   "id": "0d14cb0538ad44c3",
+   "sourceId": "physics-tzgg",
+   "sourceName": "物理科学与技术学院·公示公告",
+   "school": "suda",
+   "title": "【公示】关于拟转为正式党员的杨玲玲同志的公示",
+   "url": "https://physics.suda.edu.cn/25/c1/c32917a730561/page.htm",
+   "date": "2026-12-07",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2027-01-01T18:11:10.124Z",
+   "unit": "物理科学与技术学院"
   },
   {
    "id": "daf38b26aae09526",
@@ -687,6 +717,36 @@
    "tier": "digest",
    "firstSeenAt": "2026-12-13T07:37:46.591Z",
    "unit": "教务处"
+  },
+  {
+   "id": "e2ddde8568f7552d",
+   "sourceId": "math-tzgg",
+   "sourceName": "数学科学学院·通知公告",
+   "school": "suda",
+   "title": "【公示】数学科学学院2025年省级、校级大学生创新创业训练计划拟推荐项目公示",
+   "url": "https://math.suda.edu.cn/1b/33/c10724a662323/page.htm",
+   "date": "2025-04-30",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2027-01-01T18:11:10.124Z",
+   "unit": "数学科学学院"
+  },
+  {
+   "id": "a995acf312a71afa",
+   "sourceId": "math-tzgg",
+   "sourceName": "数学科学学院·通知公告",
+   "school": "suda",
+   "title": "【公示】数学科学学院2025年国家级大学生创新创业训练计划拟推荐项目公示",
+   "url": "https://math.suda.edu.cn/17/37/c10724a661303/page.htm",
+   "date": "2025-04-21",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2027-01-01T18:11:10.124Z",
+   "unit": "数学科学学院"
   }
  ]
 }

@@ -3,18 +3,23 @@
  "name": "西北工业大学",
  "province": "陕西省",
  "city": "西安市",
- "generatedAt": "2027-01-01T09:50:43.854Z",
- "total": 54,
+ "generatedAt": "2027-01-01T18:17:49.245Z",
+ "total": 63,
  "bySource": [
   {
-   "sourceId": "math-tzgg",
-   "sourceName": "数学与统计学院·通知公告",
-   "count": 8
+   "sourceId": "cailiao-xs-tzgg",
+   "sourceName": "材料学院·学生通知公告",
+   "count": 3
   },
   {
    "sourceId": "marx-tzgg",
    "sourceName": "马克思主义学院·通知公告",
-   "count": 3
+   "count": 4
+  },
+  {
+   "sourceId": "math-tzgg",
+   "sourceName": "数学与统计学院·通知公告",
+   "count": 8
   },
   {
    "sourceId": "jiaowu-tzgg",
@@ -27,9 +32,9 @@
    "count": 3
   },
   {
-   "sourceId": "cailiao-xs-tzgg",
-   "sourceName": "材料学院·学生通知公告",
-   "count": 2
+   "sourceId": "hangkong-bks-tzgg",
+   "sourceName": "航空学院·本科教学通知公告",
+   "count": 7
   },
   {
    "sourceId": "dianzi-tzgg",
@@ -60,6 +65,14 @@
    "count": 8
   },
   {
+   "id": "航空学院",
+   "name": "航空学院",
+   "sources": [
+    "航空学院·本科教学通知公告"
+   ],
+   "count": 7
+  },
+  {
    "id": "航天学院",
    "name": "航天学院",
    "sources": [
@@ -68,20 +81,12 @@
    "count": 4
   },
   {
-   "id": "化学与化工学院",
-   "name": "化学与化工学院",
-   "sources": [
-    "化学与化工学院·通知公告"
-   ],
-   "count": 3
-  },
-  {
    "id": "马克思主义学院",
    "name": "马克思主义学院",
    "sources": [
     "马克思主义学院·通知公告"
    ],
-   "count": 3
+   "count": 4
   },
   {
    "id": "材料学院",
@@ -89,7 +94,15 @@
    "sources": [
     "材料学院·学生通知公告"
    ],
-   "count": 2
+   "count": 3
+  },
+  {
+   "id": "化学与化工学院",
+   "name": "化学与化工学院",
+   "sources": [
+    "化学与化工学院·通知公告"
+   ],
+   "count": 3
   },
   {
    "id": "电子信息学院",
@@ -102,12 +115,6 @@
   {
    "id": "航海学院",
    "name": "航海学院",
-   "sources": [],
-   "count": 0
-  },
-  {
-   "id": "航空学院",
-   "name": "航空学院",
    "sources": [],
    "count": 0
   }
@@ -171,7 +178,7 @@
  "sourceChecks": {
   "jiaowu-tzgg": {
    "name": "教务部·通知公告",
-   "checkedAt": "2026-12-26T13:45:13.770Z",
+   "checkedAt": "2027-01-01T18:09:19.217Z",
    "lastSuccessAt": "2026-12-14T03:49:57.734Z",
    "outcome": "network",
    "status": null,
@@ -179,39 +186,39 @@
   },
   "hangkong-bks-tzgg": {
    "name": "航空学院·本科教学通知公告",
-   "checkedAt": "2026-12-26T13:45:09.450Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2027-01-01T18:09:17.659Z",
+   "lastSuccessAt": "2027-01-01T18:09:17.659Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 19
   },
   "hangtian-tzgg": {
    "name": "航天学院·通知公告",
-   "checkedAt": "2026-12-26T13:45:09.450Z",
-   "lastSuccessAt": "2026-12-14T04:20:06.844Z",
+   "checkedAt": "2027-01-01T18:09:17.659Z",
+   "lastSuccessAt": "2027-01-01T18:09:17.659Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 10
+  },
+  "hanghai-tzgg": {
+   "name": "航海学院·通知公告",
+   "checkedAt": "2027-01-01T18:09:17.659Z",
+   "lastSuccessAt": "2026-12-26T13:45:09.450Z",
    "outcome": "network",
    "status": null,
    "items": 0
   },
-  "hanghai-tzgg": {
-   "name": "航海学院·通知公告",
-   "checkedAt": "2026-12-26T13:45:09.450Z",
-   "lastSuccessAt": "2026-12-26T13:45:09.450Z",
+  "cailiao-xs-tzgg": {
+   "name": "材料学院·学生通知公告",
+   "checkedAt": "2027-01-01T18:09:17.659Z",
+   "lastSuccessAt": "2027-01-01T18:09:17.659Z",
    "outcome": "ok",
    "status": 200,
    "items": 15
   },
-  "cailiao-xs-tzgg": {
-   "name": "材料学院·学生通知公告",
-   "checkedAt": "2026-12-26T13:45:09.450Z",
-   "lastSuccessAt": "2026-12-14T04:20:06.844Z",
-   "outcome": "network",
-   "status": null,
-   "items": 0
-  },
   "dianzi-tzgg": {
    "name": "电子信息学院·通知公告",
-   "checkedAt": "2026-12-26T13:45:09.450Z",
+   "checkedAt": "2027-01-01T18:09:17.659Z",
    "lastSuccessAt": "2026-12-14T04:20:06.844Z",
    "outcome": "network",
    "status": null,
@@ -219,15 +226,15 @@
   },
   "huaxue-tzgg": {
    "name": "化学与化工学院·通知公告",
-   "checkedAt": "2026-12-26T13:45:09.450Z",
+   "checkedAt": "2027-01-01T18:09:17.659Z",
    "lastSuccessAt": "2026-12-26T13:45:09.450Z",
-   "outcome": "ok",
-   "status": 200,
-   "items": 10
+   "outcome": "network",
+   "status": null,
+   "items": 0
   },
   "math-tzgg": {
    "name": "数学与统计学院·通知公告",
-   "checkedAt": "2026-12-26T13:45:09.450Z",
+   "checkedAt": "2027-01-01T18:09:17.659Z",
    "lastSuccessAt": "2026-12-14T04:20:06.844Z",
    "outcome": "network",
    "status": null,
@@ -235,14 +242,44 @@
   },
   "marx-tzgg": {
    "name": "马克思主义学院·通知公告",
-   "checkedAt": "2026-12-26T13:45:09.450Z",
-   "lastSuccessAt": "2026-12-26T13:45:09.450Z",
+   "checkedAt": "2027-01-01T18:09:17.659Z",
+   "lastSuccessAt": "2027-01-01T18:09:17.659Z",
    "outcome": "ok",
    "status": 200,
    "items": 10
   }
  },
  "items": [
+  {
+   "id": "8ed397e6b6b268c2",
+   "sourceId": "cailiao-xs-tzgg",
+   "sourceName": "材料学院·学生通知公告",
+   "school": "nwpu",
+   "title": "西北工业大学材料学院2027年第一次博士研究生拟录取名单公示",
+   "url": "https://cailiao.nwpu.edu.cn/info/1145/60546.htm",
+   "date": "2026-12-31",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2027-01-01T18:09:17.698Z",
+   "unit": "材料学院"
+  },
+  {
+   "id": "4a61125a5c3b34b3",
+   "sourceId": "marx-tzgg",
+   "sourceName": "马克思主义学院·通知公告",
+   "school": "nwpu",
+   "title": "马克思主义学院2027年博士研究生第一次招生拟录取名单",
+   "url": "https://marx.nwpu.edu.cn/info/1011/61241.htm",
+   "date": "2026-12-15",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2027-01-01T18:09:17.698Z",
+   "unit": "马克思主义学院"
+  },
   {
    "id": "d42b567755415851",
    "sourceId": "math-tzgg",
@@ -547,6 +584,36 @@
    "unit": "教务部"
   },
   {
+   "id": "68c48d817d336933",
+   "sourceId": "hangkong-bks-tzgg",
+   "sourceName": "航空学院·本科教学通知公告",
+   "school": "nwpu",
+   "title": "关于转发2026-2027学年秋季学期2026届本科结业生申请毕业工作的通知",
+   "url": "https://hangkong.nwpu.edu.cn/info/1362/56094.htm",
+   "date": "2026-11-04",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2026-11-04",
+   "attachments": [
+    {
+     "name": "关于2026-2027学年秋季学期2026届本科结业生申请毕业工作的通知.docx",
+     "url": "https://hangkong.nwpu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1711498536&wbfileid=F2C05EF96519150D074A21A6D7D2DB45"
+    },
+    {
+     "name": "附件1 西北工业大学毕业生领取证书申请表.doc",
+     "url": "https://hangkong.nwpu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1711498536&wbfileid=5A43811252CFD00259746B2AED1D52D4"
+    },
+    {
+     "name": "附件2 2026-2027学年秋季学期2026届本科结业生申请毕业名单.doc",
+     "url": "https://hangkong.nwpu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1711498536&wbfileid=886A235B835041BB3C60F0985BA018AE"
+    }
+   ],
+   "tier": "digest",
+   "firstSeenAt": "2027-01-01T18:09:17.698Z",
+   "unit": "航空学院"
+  },
+  {
    "id": "82835d7e0aea6311",
    "sourceId": "jiaowu-tzgg",
    "sourceName": "教务部·通知公告",
@@ -577,6 +644,35 @@
    "unit": "教务部"
   },
   {
+   "id": "ce994b3749e48c11",
+   "sourceId": "hangkong-bks-tzgg",
+   "sourceName": "航空学院·本科教学通知公告",
+   "school": "nwpu",
+   "title": "关于转发2027届本科毕业生学历证书图像采集的通知",
+   "url": "https://hangkong.nwpu.edu.cn/info/1362/55934.htm",
+   "date": "2026-10-30",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "attachments": [
+    {
+     "name": "关于2027届本科毕业生学历证书图像采集的通知.doc",
+     "url": "https://hangkong.nwpu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1711498536&wbfileid=CFF386F9316622FDC3721C97CFF670F2"
+    },
+    {
+     "name": "附件1 2027届本科毕业生图像采集时间安排表.doc",
+     "url": "https://hangkong.nwpu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1711498536&wbfileid=77EF64A3D84F2C402E63A31D46738E3D"
+    },
+    {
+     "name": "附件2 采集码获取途径.doc",
+     "url": "https://hangkong.nwpu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1711498536&wbfileid=1F088B068A3023A807E7C92A5E0F4694"
+    }
+   ],
+   "tier": "digest",
+   "firstSeenAt": "2027-01-01T18:09:17.698Z",
+   "unit": "航空学院"
+  },
+  {
    "id": "ee492f6d01b207ff",
    "sourceId": "math-tzgg",
    "sourceName": "数学与统计学院·通知公告",
@@ -604,6 +700,39 @@
    "alsoIn": [],
    "firstSeenAt": "2026-10-30T09:54:37.739Z",
    "unit": "教务部"
+  },
+  {
+   "id": "b24ecc68347641ef",
+   "sourceId": "hangkong-bks-tzgg",
+   "sourceName": "航空学院·本科教学通知公告",
+   "school": "nwpu",
+   "title": "关于转发举办西北工业大学第六届教师教学创新竞赛的通知",
+   "url": "https://hangkong.nwpu.edu.cn/info/1362/55914.htm",
+   "date": "2026-10-29",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "attachments": [
+    {
+     "name": "关于举办西北工业大学第六届教师教学创新竞赛的通知.pdf",
+     "url": "https://hangkong.nwpu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1711498536&wbfileid=ABCB4D07080BC6648C03216A6CFAF8E0"
+    },
+    {
+     "name": "附件3-创新成果报告模板.docx",
+     "url": "https://hangkong.nwpu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1711498536&wbfileid=AB10FE6CA9D2AECD6FD9725B6B84773D"
+    },
+    {
+     "name": "附件1-西北工业大学第六届教师教学创新竞赛报名汇总表.docx",
+     "url": "https://hangkong.nwpu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1711498536&wbfileid=40AAD3389839BC084E12B7496928DDD0"
+    },
+    {
+     "name": "附件2-评分标准.pdf",
+     "url": "https://hangkong.nwpu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1711498536&wbfileid=00CA00093D4FF3A0273814F1A7550FD3"
+    }
+   ],
+   "tier": "digest",
+   "firstSeenAt": "2027-01-01T18:09:17.698Z",
+   "unit": "航空学院"
   },
   {
    "id": "4a908afc38e91381",
@@ -827,6 +956,27 @@
    "unit": "教务部"
   },
   {
+   "id": "a2391233d6a2cead",
+   "sourceId": "hangkong-bks-tzgg",
+   "sourceName": "航空学院·本科教学通知公告",
+   "school": "nwpu",
+   "title": "关于转发开展2026级本科生学信网学籍信息自查的通知",
+   "url": "https://hangkong.nwpu.edu.cn/info/1362/55234.htm",
+   "date": "2026-09-23",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "attachments": [
+    {
+     "name": "关于开展2026级本科生学信网学籍信息自查的通知.doc",
+     "url": "https://hangkong.nwpu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1711498536&wbfileid=CA87306483B3535E346E031321304D43"
+    }
+   ],
+   "tier": "urgent",
+   "firstSeenAt": "2027-01-01T18:09:17.698Z",
+   "unit": "航空学院"
+  },
+  {
    "id": "74b51a885dda1cf8",
    "sourceId": "jiaowu-tzgg",
    "sourceName": "教务部·通知公告",
@@ -920,6 +1070,33 @@
    "unit": "教务部"
   },
   {
+   "id": "98f8b7c8cd1b48e6",
+   "sourceId": "hangkong-bks-tzgg",
+   "sourceName": "航空学院·本科教学通知公告",
+   "school": "nwpu",
+   "title": "关于转发做好2026年下半年全国大学英语四、六级考试报名工作的通知",
+   "url": "https://hangkong.nwpu.edu.cn/info/1362/54924.htm",
+   "date": "2026-09-09",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2026-09-09",
+   "attachments": [
+    {
+     "name": "关于做好2026年下半年全国大学英语四、六级考试报名工作的通知.pdf",
+     "url": "https://hangkong.nwpu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1711498536&wbfileid=406DBA7D0BFD71891E51B5C2CE3E1761"
+    },
+    {
+     "name": "附件：全国大学英语四、六级考试报名操作手册.pdf",
+     "url": "https://hangkong.nwpu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1711498536&wbfileid=B01BFE541231F3B3E61BB9E0A1991A25"
+    }
+   ],
+   "actionUrl": "https://hangkong.nwpu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1711498536&wbfileid=406DBA7D0BFD71891E51B5C2CE3E1761",
+   "tier": "urgent",
+   "firstSeenAt": "2027-01-01T18:09:17.698Z",
+   "unit": "航空学院"
+  },
+  {
    "id": "088cde2b1182b978",
    "sourceId": "jiaowu-tzgg",
    "sourceName": "教务部·通知公告",
@@ -948,6 +1125,43 @@
    "tier": "digest",
    "firstSeenAt": "2026-12-14T03:49:54.021Z",
    "unit": "数学与统计学院"
+  },
+  {
+   "id": "9481a9e71b6d42b4",
+   "sourceId": "hangkong-bks-tzgg",
+   "sourceName": "航空学院·本科教学通知公告",
+   "school": "nwpu",
+   "title": "航空学院2026年转专业录取名单公示",
+   "url": "https://hangkong.nwpu.edu.cn/info/1362/54344.htm",
+   "date": "2026-07-15",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2027-01-01T18:09:17.698Z",
+   "unit": "航空学院"
+  },
+  {
+   "id": "0c492d9eb136ad96",
+   "sourceId": "hangkong-bks-tzgg",
+   "sourceName": "航空学院·本科教学通知公告",
+   "school": "nwpu",
+   "title": "航空学院2025级航空航天类（航空）本科生专业确认的结果公示",
+   "url": "https://hangkong.nwpu.edu.cn/info/1362/53204.htm",
+   "date": "2026-05-26",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2026-05-26",
+   "attachments": [
+    {
+     "name": "附件：2025级航空航天类（航空）本科生专业确认名单(1).xlsx",
+     "url": "https://hangkong.nwpu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1711498536&wbfileid=1C4C45466E4CB37E950511BF5D8F7E22"
+    }
+   ],
+   "tier": "digest",
+   "firstSeenAt": "2027-01-01T18:09:17.698Z",
+   "unit": "航空学院"
   },
   {
    "id": "0c0f786d9c0d2187",
