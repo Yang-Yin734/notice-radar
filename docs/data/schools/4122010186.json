@@ -3,18 +3,18 @@
  "name": "长春理工大学",
  "province": "吉林省",
  "city": "长春市",
- "generatedAt": "2026-12-31T20:20:43.720Z",
- "total": 50,
+ "generatedAt": "2027-01-01T01:47:30.672Z",
+ "total": 51,
  "bySource": [
+  {
+   "sourceId": "econ-tzgg",
+   "sourceName": "经济管理学院·通知公告",
+   "count": 5
+  },
   {
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
    "count": 3
-  },
-  {
-   "sourceId": "econ-tzgg",
-   "sourceName": "经济管理学院·通知公告",
-   "count": 4
   },
   {
    "sourceId": "ee-tzgg",
@@ -63,7 +63,7 @@
    "sources": [
     "经济管理学院·通知公告"
    ],
-   "count": 4
+   "count": 5
   },
   {
    "id": "教务",
@@ -109,46 +109,62 @@
  "sourceChecks": {
   "jwc-tzgg": {
    "name": "教务·通知公告",
-   "checkedAt": "2026-12-31T03:35:27.280Z",
-   "lastSuccessAt": "2026-12-31T03:35:27.280Z",
+   "checkedAt": "2027-01-01T01:45:25.009Z",
+   "lastSuccessAt": "2027-01-01T01:45:25.009Z",
    "outcome": "ok",
    "status": 200,
    "items": 42
   },
   "econ-tzgg": {
    "name": "经济管理学院·通知公告",
-   "checkedAt": "2026-12-31T03:35:25.117Z",
-   "lastSuccessAt": "2026-12-30T23:01:56.392Z",
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2027-01-01T01:45:22.878Z",
+   "lastSuccessAt": "2027-01-01T01:45:22.878Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 24
   },
   "ee-tzgg": {
    "name": "电子工程学院·通知公告",
-   "checkedAt": "2026-12-31T03:35:25.117Z",
-   "lastSuccessAt": "2026-12-31T03:35:25.117Z",
+   "checkedAt": "2027-01-01T01:45:22.878Z",
+   "lastSuccessAt": "2027-01-01T01:45:22.878Z",
    "outcome": "ok",
    "status": 200,
    "items": 82
   },
   "cs-tzgg": {
    "name": "计算机科学技术学院·通知公告",
-   "checkedAt": "2026-12-31T03:35:25.117Z",
-   "lastSuccessAt": "2026-12-30T23:01:56.392Z",
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2027-01-01T01:45:22.878Z",
+   "lastSuccessAt": "2027-01-01T01:45:22.878Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 20
   },
   "law-tzgg": {
    "name": "法学院·通知公告",
-   "checkedAt": "2026-12-31T03:35:25.117Z",
-   "lastSuccessAt": "2026-12-30T23:01:56.392Z",
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2027-01-01T01:45:22.878Z",
+   "lastSuccessAt": "2027-01-01T01:45:22.878Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 18
   }
  },
  "items": [
+  {
+   "id": "c5aa31cb0823e04b",
+   "sourceId": "econ-tzgg",
+   "sourceName": "经济管理学院·通知公告",
+   "school": "4122010186",
+   "title": "2027！征兵报名火热进行中",
+   "url": "https://ems.cust.edu.cn/xsfc/ec2e74b78cc94b3ca4d2fa600bdea65c.htm",
+   "date": "2026-12-26",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2026-12-01",
+   "tier": "digest",
+   "firstSeenAt": "2027-01-01T01:45:22.945Z",
+   "unit": "经济管理学院"
+  },
   {
    "id": "cfbebacb8d6eb993",
    "sourceId": "jwc-tzgg",
