@@ -3,13 +3,23 @@
  "name": "北京印刷学院",
  "province": "北京市",
  "city": "",
- "generatedAt": "2027-01-01T18:17:49.245Z",
- "total": 3,
+ "generatedAt": "2027-01-02T00:13:44.691Z",
+ "total": 9,
  "bySource": [
   {
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
-   "count": 3
+   "count": 4
+  },
+  {
+   "sourceId": "info-tzgg",
+   "sourceName": "信息工程学院·通知公告",
+   "count": 4
+  },
+  {
+   "sourceId": "art-tzgg",
+   "sourceName": "设计艺术学院·通知公告",
+   "count": 1
   }
  ],
  "units": [
@@ -19,7 +29,23 @@
    "sources": [
     "教务·通知公告"
    ],
-   "count": 3
+   "count": 4
+  },
+  {
+   "id": "信息工程学院",
+   "name": "信息工程学院",
+   "sources": [
+    "信息工程学院·通知公告"
+   ],
+   "count": 4
+  },
+  {
+   "id": "设计艺术学院",
+   "name": "设计艺术学院",
+   "sources": [
+    "设计艺术学院·通知公告"
+   ],
+   "count": 1
   },
   {
    "id": "出版学院",
@@ -30,18 +56,6 @@
   {
    "id": "马克思主义学院",
    "name": "马克思主义学院",
-   "sources": [],
-   "count": 0
-  },
-  {
-   "id": "设计艺术学院",
-   "name": "设计艺术学院",
-   "sources": [],
-   "count": 0
-  },
-  {
-   "id": "信息工程学院",
-   "name": "信息工程学院",
    "sources": [],
    "count": 0
   }
@@ -81,15 +95,15 @@
  "sourceChecks": {
   "jwc-tzgg": {
    "name": "教务·通知公告",
-   "checkedAt": "2027-01-01T18:15:10.735Z",
-   "lastSuccessAt": "2026-12-14T03:55:41.625Z",
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2027-01-02T00:02:02.095Z",
+   "lastSuccessAt": "2027-01-02T00:02:02.095Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 15
   },
   "chuban-tzgg": {
    "name": "出版学院·通知公告",
-   "checkedAt": "2027-01-01T18:15:09.950Z",
+   "checkedAt": "2027-01-02T00:01:59.435Z",
    "lastSuccessAt": null,
    "outcome": "network",
    "status": null,
@@ -97,15 +111,15 @@
   },
   "art-tzgg": {
    "name": "设计艺术学院·通知公告",
-   "checkedAt": "2027-01-01T18:15:09.950Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2027-01-02T00:01:59.435Z",
+   "lastSuccessAt": "2027-01-02T00:01:59.435Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 29
   },
   "marxism-tzgg": {
    "name": "马克思主义学院·通知公告",
-   "checkedAt": "2027-01-01T18:15:09.950Z",
+   "checkedAt": "2027-01-02T00:01:59.435Z",
    "lastSuccessAt": null,
    "outcome": "network",
    "status": null,
@@ -113,14 +127,48 @@
   },
   "info-tzgg": {
    "name": "信息工程学院·通知公告",
-   "checkedAt": "2027-01-01T18:15:09.950Z",
-   "lastSuccessAt": null,
-   "outcome": "network",
-   "status": null,
-   "items": 0
+   "checkedAt": "2027-01-02T00:01:59.435Z",
+   "lastSuccessAt": "2027-01-02T00:01:59.435Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 23
   }
  },
  "items": [
+  {
+   "id": "40082fb4727fb4c3",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4111010015",
+   "title": "关于本科生2026-2027学年春季学期选课的通知",
+   "url": "https://jwc.bigc.edu.cn/jwgg/jxyx/10ab3eebdf114c4f8aaff91a61fc72b9.htm",
+   "date": "2026-12-29",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2026-12-29",
+   "attachments": [
+    {
+     "name": "附件4：零信任常见问题说明.docx",
+     "url": "https://jwc.bigc.edu.cn/docs//2026-12/7073f095ff3843eabf2feac7da00028b.docx"
+    },
+    {
+     "name": "附件3：2025级专业型辅修专业培养方案.pdf",
+     "url": "https://jwc.bigc.edu.cn/docs//2026-12/a0ae0081542344c1a48dd02ccf331d11.pdf"
+    },
+    {
+     "name": "附件2：2024级专业型辅修专业培养方案.pdf",
+     "url": "https://jwc.bigc.edu.cn/docs//2026-12/86a59d716ee849af840d7ce0afb70e10.pdf"
+    },
+    {
+     "name": "附件1：本科生选修课选课操作指南.docx",
+     "url": "https://jwc.bigc.edu.cn/docs//2026-12/a4f3dd484b7b47c68cde2c60a6efef54.docx"
+    }
+   ],
+   "tier": "urgent",
+   "firstSeenAt": "2027-01-02T00:02:02.141Z",
+   "unit": "教务"
+  },
   {
    "id": "8fa50ca68fd3b709",
    "sourceId": "jwc-tzgg",
@@ -153,6 +201,21 @@
    "unit": "教务"
   },
   {
+   "id": "3637dbf69eb66049",
+   "sourceId": "info-tzgg",
+   "sourceName": "信息工程学院·通知公告",
+   "school": "4111010015",
+   "title": "北京印刷学院2027届毕业生秋季综合双选会",
+   "url": "https://mie.bigc.edu.cn/tzgg/619a7244c52c4b53bb6f865ed8b4a894.htm",
+   "date": "2026-09-16",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2027-01-02T00:01:59.479Z",
+   "unit": "信息工程学院"
+  },
+  {
    "id": "da9fdb9642dd7900",
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
@@ -166,6 +229,66 @@
    "tier": "urgent",
    "firstSeenAt": "2026-12-14T03:55:41.637Z",
    "unit": "教务"
+  },
+  {
+   "id": "948481d079175b1e",
+   "sourceId": "info-tzgg",
+   "sourceName": "信息工程学院·通知公告",
+   "school": "4111010015",
+   "title": "学生学科竞赛—多模态机器人作品展示",
+   "url": "https://mie.bigc.edu.cn/tzgg/831662e6b4114b15b4314bc2162f197e.htm",
+   "date": "2026-05-27",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2027-01-02T00:01:59.479Z",
+   "unit": "信息工程学院"
+  },
+  {
+   "id": "4bd8aee014b90115",
+   "sourceId": "art-tzgg",
+   "sourceName": "设计艺术学院·通知公告",
+   "school": "4111010015",
+   "title": "通知公告就业宝典 | 毕业生常用求职网站使用指南",
+   "url": "https://art.bigc.edu.cn/tzgg/02b766a7c62943fcba5000965dcc10d3.htm",
+   "date": "2026-05-07",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2027-01-02T00:01:59.479Z",
+   "unit": "设计艺术学院"
+  },
+  {
+   "id": "65495ab0278a0595",
+   "sourceId": "info-tzgg",
+   "sourceName": "信息工程学院·通知公告",
+   "school": "4111010015",
+   "title": "转发：【邀请函】“京彩就业心有山海”北京印刷学院2026届毕业生春季双选会",
+   "url": "https://mie.bigc.edu.cn/tzgg/55137356d03349a48ff4994cb7e017c4.htm",
+   "date": "2026-03-10",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2027-01-02T00:01:59.479Z",
+   "unit": "信息工程学院"
+  },
+  {
+   "id": "43028a9e01b06ae2",
+   "sourceId": "info-tzgg",
+   "sourceName": "信息工程学院·通知公告",
+   "school": "4111010015",
+   "title": "北京印刷学院2026届毕业生秋季双选会",
+   "url": "https://mie.bigc.edu.cn/tzgg/808a941a04a04df4be92c494fae7f98a.htm",
+   "date": "2025-11-03",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2027-01-02T00:01:59.479Z",
+   "unit": "信息工程学院"
   }
  ]
 }
