@@ -3,16 +3,29 @@
  "name": "东华理工大学",
  "province": "江西省",
  "city": "抚州市",
- "generatedAt": "2027-01-02T00:13:44.691Z",
- "total": 6,
+ "generatedAt": "2027-01-02T07:11:33.299Z",
+ "total": 12,
  "bySource": [
   {
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
    "count": 6
+  },
+  {
+   "sourceId": "education-tzgg",
+   "sourceName": "创新创业教育学院·通知公告",
+   "count": 6
   }
  ],
  "units": [
+  {
+   "id": "创新创业教育学院",
+   "name": "创新创业教育学院",
+   "sources": [
+    "创新创业教育学院·通知公告"
+   ],
+   "count": 6
+  },
   {
    "id": "教务",
    "name": "教务",
@@ -24,12 +37,6 @@
   {
    "id": "测绘与空间信息工程学院",
    "name": "测绘与空间信息工程学院",
-   "sources": [],
-   "count": 0
-  },
-  {
-   "id": "创新创业教育学院",
-   "name": "创新创业教育学院",
    "sources": [],
    "count": 0
   },
@@ -105,11 +112,59 @@
  "sourceChecks": {
   "jwc-tzgg": {
    "name": "教务·通知公告",
-   "checkedAt": "2026-12-28T11:23:51.780Z",
+   "checkedAt": "2027-01-02T07:06:36.469Z",
    "lastSuccessAt": "2026-12-28T11:23:51.780Z",
+   "outcome": "network",
+   "status": null,
+   "items": 0
+  },
+  "civil-tzgg": {
+   "name": "土木与建筑工程学院·通知公告",
+   "checkedAt": "2027-01-02T07:06:33.806Z",
+   "lastSuccessAt": null,
+   "outcome": "network",
+   "status": null,
+   "items": 0
+  },
+  "info-tzgg": {
+   "name": "测绘与空间信息工程学院·通知公告",
+   "checkedAt": "2027-01-02T07:06:33.806Z",
+   "lastSuccessAt": null,
+   "outcome": "network",
+   "status": null,
+   "items": 0
+  },
+  "foreign-tzgg": {
+   "name": "外国语言与国际传播学院·通知公告",
+   "checkedAt": "2027-01-02T07:06:33.806Z",
+   "lastSuccessAt": null,
+   "outcome": "network",
+   "status": null,
+   "items": 0
+  },
+  "env-tzgg": {
+   "name": "水资源与环境工程学院·通知公告",
+   "checkedAt": "2027-01-02T07:06:33.806Z",
+   "lastSuccessAt": null,
+   "outcome": "network",
+   "status": null,
+   "items": 0
+  },
+  "education-tzgg": {
+   "name": "创新创业教育学院·通知公告",
+   "checkedAt": "2027-01-02T07:06:33.806Z",
+   "lastSuccessAt": "2027-01-02T07:06:33.806Z",
    "outcome": "ok",
    "status": 200,
-   "items": 15
+   "items": 14
+  },
+  "marxism-tzgg": {
+   "name": "马克思主义学院·通知公告",
+   "checkedAt": "2027-01-02T07:06:33.806Z",
+   "lastSuccessAt": null,
+   "outcome": "network",
+   "status": null,
+   "items": 0
   }
  },
  "items": [
@@ -159,6 +214,36 @@
    "unit": "教务"
   },
   {
+   "id": "d532e7310c45cd53",
+   "sourceId": "education-tzgg",
+   "sourceName": "创新创业教育学院·通知公告",
+   "school": "4136010405",
+   "title": "关于我校第十八批大学生创新创业孵化基地拟入驻项目遴选结果的公示",
+   "url": "https://cxcy.ecut.edu.cn/1c/90/c4143a138384/page.htm",
+   "date": "2026-03-31",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2027-01-02T07:06:33.874Z",
+   "unit": "创新创业教育学院"
+  },
+  {
+   "id": "c34aef06459d2e06",
+   "sourceId": "education-tzgg",
+   "sourceName": "创新创业教育学院·通知公告",
+   "school": "4136010405",
+   "title": "关于邀请相关培训机构参与我校2025年大学生创业培训遴选结果的公示",
+   "url": "https://cxcy.ecut.edu.cn/0d/47/c4143a134471/page.htm",
+   "date": "2025-10-28",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2027-01-02T07:06:33.874Z",
+   "unit": "创新创业教育学院"
+  },
+  {
    "id": "5f8e77a6e22f3676",
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
@@ -172,6 +257,21 @@
    "tier": "digest",
    "firstSeenAt": "2026-12-28T11:23:51.782Z",
    "unit": "教务"
+  },
+  {
+   "id": "487f6b67ec26bff6",
+   "sourceId": "education-tzgg",
+   "sourceName": "创新创业教育学院·通知公告",
+   "school": "4136010405",
+   "title": "关于公布我校2025年江西省大学生创新创业训练计划立项项目名单的通知",
+   "url": "https://cxcy.ecut.edu.cn/08/af/c4143a133295/page.htm",
+   "date": "2025-09-08",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2027-01-02T07:06:33.874Z",
+   "unit": "创新创业教育学院"
   },
   {
    "id": "836622e2f2678b74",
@@ -202,6 +302,63 @@
    "tier": "digest",
    "firstSeenAt": "2026-12-28T11:23:51.782Z",
    "unit": "教务"
+  },
+  {
+   "id": "aa9107d846fdd780",
+   "sourceId": "education-tzgg",
+   "sourceName": "创新创业教育学院·通知公告",
+   "school": "4136010405",
+   "title": "东华理工大学第十七批大学生创新创业孵化基地人驻项目名单",
+   "url": "https://cxcy.ecut.edu.cn/f7/a5/c4143a128933/page.htm",
+   "date": "2025-03-17",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "attachments": [
+    {
+     "name": "第十七批大学生创新创业孵化基地入驻项目名单.pdf",
+     "url": "https://cxcy.ecut.edu.cn/_upload/article/files/6f/5b/273b3b6a48b5950d2ff5c70d2f12/36912ab7-876a-4ad0-82fc-04336776a657.pdf"
+    }
+   ],
+   "tier": "digest",
+   "firstSeenAt": "2027-01-02T07:06:33.874Z",
+   "unit": "创新创业教育学院"
+  },
+  {
+   "id": "1f2f9c88a1579407",
+   "sourceId": "education-tzgg",
+   "sourceName": "创新创业教育学院·通知公告",
+   "school": "4136010405",
+   "title": "东华理工大学第十六批大学生创新创业孵化基地入驻项目名单",
+   "url": "https://cxcy.ecut.edu.cn/f7/a4/c4143a128932/page.htm",
+   "date": "2025-03-17",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "attachments": [
+    {
+     "name": "第十六批大学生创新创业孵化基地入驻项目名单.pdf",
+     "url": "https://cxcy.ecut.edu.cn/_upload/article/files/94/fa/814eaefc458cb7326fd0dd2b2760/d6929242-6f4e-428e-b4e3-e09827694aa0.pdf"
+    }
+   ],
+   "tier": "digest",
+   "firstSeenAt": "2027-01-02T07:06:33.874Z",
+   "unit": "创新创业教育学院"
+  },
+  {
+   "id": "fcd3945cc684efda",
+   "sourceId": "education-tzgg",
+   "sourceName": "创新创业教育学院·通知公告",
+   "school": "4136010405",
+   "title": "关于邀请相关培训机构参与我校2024年大学生创业培训遴选结果的公示",
+   "url": "https://cxcy.ecut.edu.cn/e0/f8/c4143a123128/page.htm",
+   "date": "2024-06-29",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2027-01-02T07:06:33.874Z",
+   "unit": "创新创业教育学院"
   }
  ]
 }

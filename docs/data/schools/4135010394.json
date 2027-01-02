@@ -3,13 +3,23 @@
  "name": "福建师范大学",
  "province": "福建省",
  "city": "福州市",
- "generatedAt": "2027-01-02T00:13:44.691Z",
- "total": 41,
+ "generatedAt": "2027-01-02T07:11:33.299Z",
+ "total": 46,
  "bySource": [
   {
    "sourceId": "education-tzgg",
    "sourceName": "教育学院·通知公告",
+   "count": 7
+  },
+  {
+   "sourceId": "math-tzgg",
+   "sourceName": "数学与统计学院·通知公告",
    "count": 6
+  },
+  {
+   "sourceId": "econ-tzgg",
+   "sourceName": "经济学院·通知公告",
+   "count": 8
   },
   {
    "sourceId": "info-tzgg",
@@ -17,19 +27,9 @@
    "count": 5
   },
   {
-   "sourceId": "math-tzgg",
-   "sourceName": "数学与统计学院·通知公告",
-   "count": 5
-  },
-  {
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
    "count": 1
-  },
-  {
-   "sourceId": "econ-tzgg",
-   "sourceName": "经济学院·通知公告",
-   "count": 5
   },
   {
    "sourceId": "jsjyxy-tzgg",
@@ -52,6 +52,22 @@
    "count": 13
   },
   {
+   "id": "经济学院",
+   "name": "经济学院",
+   "sources": [
+    "经济学院·通知公告"
+   ],
+   "count": 8
+  },
+  {
+   "id": "教育学院",
+   "name": "教育学院",
+   "sources": [
+    "教育学院·通知公告"
+   ],
+   "count": 7
+  },
+  {
    "id": "教师教育学院",
    "name": "教师教育学院",
    "sources": [
@@ -60,10 +76,10 @@
    "count": 6
   },
   {
-   "id": "教育学院",
-   "name": "教育学院",
+   "id": "数学与统计学院",
+   "name": "数学与统计学院",
    "sources": [
-    "教育学院·通知公告"
+    "数学与统计学院·通知公告"
    ],
    "count": 6
   },
@@ -72,22 +88,6 @@
    "name": "光电与信息工程学院",
    "sources": [
     "光电与信息工程学院·通知公告"
-   ],
-   "count": 5
-  },
-  {
-   "id": "经济学院",
-   "name": "经济学院",
-   "sources": [
-    "经济学院·通知公告"
-   ],
-   "count": 5
-  },
-  {
-   "id": "数学与统计学院",
-   "name": "数学与统计学院",
-   "sources": [
-    "数学与统计学院·通知公告"
    ],
    "count": 5
   },
@@ -147,62 +147,137 @@
  "sourceChecks": {
   "jwc-tzgg": {
    "name": "教务·通知公告",
-   "checkedAt": "2026-12-29T05:12:07.616Z",
-   "lastSuccessAt": "2026-12-29T05:12:07.616Z",
+   "checkedAt": "2027-01-02T07:03:36.846Z",
+   "lastSuccessAt": "2027-01-02T07:03:36.846Z",
    "outcome": "ok",
    "status": 200,
    "items": 16
   },
   "education-tzgg": {
    "name": "教育学院·通知公告",
-   "checkedAt": "2026-12-29T05:12:00.897Z",
-   "lastSuccessAt": "2026-12-29T05:12:00.897Z",
+   "checkedAt": "2027-01-02T07:03:31.664Z",
+   "lastSuccessAt": "2027-01-02T07:03:31.664Z",
    "outcome": "ok",
    "status": 200,
-   "items": 30
+   "items": 31
   },
   "info-tzgg": {
    "name": "光电与信息工程学院·通知公告",
-   "checkedAt": "2026-12-29T05:12:00.897Z",
-   "lastSuccessAt": "2026-12-29T05:12:00.897Z",
+   "checkedAt": "2027-01-02T07:03:31.664Z",
+   "lastSuccessAt": "2027-01-02T07:03:31.664Z",
    "outcome": "ok",
    "status": 200,
    "items": 14
   },
   "math-tzgg": {
    "name": "数学与统计学院·通知公告",
-   "checkedAt": "2026-12-29T05:12:00.897Z",
-   "lastSuccessAt": "2026-12-29T05:12:00.897Z",
+   "checkedAt": "2027-01-02T07:03:31.664Z",
+   "lastSuccessAt": "2027-01-02T07:03:31.664Z",
    "outcome": "ok",
    "status": 200,
    "items": 14
   },
   "econ-tzgg": {
    "name": "经济学院·通知公告",
-   "checkedAt": "2026-12-29T05:12:00.897Z",
-   "lastSuccessAt": "2026-12-29T05:12:00.897Z",
+   "checkedAt": "2027-01-02T07:03:31.664Z",
+   "lastSuccessAt": "2027-01-02T07:03:31.664Z",
    "outcome": "ok",
    "status": 200,
    "items": 22
   },
   "jsjyxy-tzgg": {
    "name": "教师教育学院·通知公告",
-   "checkedAt": "2026-12-29T05:12:00.897Z",
-   "lastSuccessAt": "2026-12-29T05:12:00.897Z",
+   "checkedAt": "2027-01-02T07:03:31.664Z",
+   "lastSuccessAt": "2027-01-02T07:03:31.664Z",
    "outcome": "ok",
    "status": 200,
    "items": 14
   },
   "physics-tzgg": {
    "name": "物理与能源学院·通知公告",
-   "checkedAt": "2026-12-29T05:12:00.897Z",
-   "lastSuccessAt": "2026-12-29T05:12:00.897Z",
+   "checkedAt": "2027-01-02T07:03:31.664Z",
+   "lastSuccessAt": "2027-01-02T07:03:31.664Z",
    "outcome": "ok",
    "status": 200,
    "items": 14
   }
  },
  "items": [
+  {
+   "id": "ab15e02faf0c0c4d",
+   "sourceId": "education-tzgg",
+   "sourceName": "教育学院·通知公告",
+   "school": "4135010394",
+   "title": "教育学院推荐优秀应届本科毕业生免试攻读研究生工作实施细则（修订）",
+   "url": "https://jyxy.fjnu.edu.cn/03/a5/c10950a459685/page.htm",
+   "date": "2026-12-30",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2027-01-02T07:03:31.746Z",
+   "unit": "教育学院"
+  },
+  {
+   "id": "f5de33987f0b8f5b",
+   "sourceId": "math-tzgg",
+   "sourceName": "数学与统计学院·通知公告",
+   "school": "4135010394",
+   "title": "福建师范大学数学与统计学院 2027 年博士研究生招生选拔考核结果公示",
+   "url": "https://math.fjnu.edu.cn/03/95/c14965a459669/page.htm",
+   "date": "2026-12-30",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2027-01-02T07:03:31.746Z",
+   "unit": "数学与统计学院"
+  },
+  {
+   "id": "a448398b8bb1663d",
+   "sourceId": "econ-tzgg",
+   "sourceName": "经济学院·通知公告",
+   "school": "4135010394",
+   "title": "福建师范大学经济学院2027年博士研究生招生进入考核名单公布",
+   "url": "https://jjxy.fjnu.edu.cn/03/c8/c3814a459720/page.htm",
+   "date": "2026-12-30",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2027-01-02T07:03:31.746Z",
+   "unit": "经济学院"
+  },
+  {
+   "id": "1518564f9b638cde",
+   "sourceId": "econ-tzgg",
+   "sourceName": "经济学院·通知公告",
+   "school": "4135010394",
+   "title": "福建师范大学经济学院2027年博士研究生招生报考资格审核名单",
+   "url": "https://jjxy.fjnu.edu.cn/03/48/c3814a459592/page.htm",
+   "date": "2026-12-29",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2027-01-02T07:03:31.746Z",
+   "unit": "经济学院"
+  },
+  {
+   "id": "943867c641f26061",
+   "sourceId": "econ-tzgg",
+   "sourceName": "经济学院·通知公告",
+   "school": "4135010394",
+   "title": "关于公布经济学院2026-2027学年“宿舍文化节”系列活动获奖名单的通知",
+   "url": "https://jjxy.fjnu.edu.cn/04/88/c3814a459912/page.htm",
+   "date": "2026-12-29",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2027-01-02T07:03:31.746Z",
+   "unit": "经济学院"
+  },
   {
    "id": "d2f95d8238a7f12d",
    "sourceId": "education-tzgg",

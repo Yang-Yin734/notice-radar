@@ -3,16 +3,52 @@
  "name": "赣东学院",
  "province": "江西省",
  "city": "抚州市",
- "generatedAt": "2027-01-02T00:13:44.691Z",
- "total": 9,
+ "generatedAt": "2027-01-02T07:11:33.299Z",
+ "total": 47,
  "bySource": [
+  {
+   "sourceId": "info-tzgg",
+   "sourceName": "信息工程学院·通知公告",
+   "count": 4
+  },
   {
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
    "count": 9
+  },
+  {
+   "sourceId": "me-tzgg",
+   "sourceName": "机械与电子工程学院·通知公告",
+   "count": 11
+  },
+  {
+   "sourceId": "econ-tzgg",
+   "sourceName": "经济管理学院·通知公告",
+   "count": 16
+  },
+  {
+   "sourceId": "literature-tzgg",
+   "sourceName": "人文学院·通知公告",
+   "count": 7
   }
  ],
  "units": [
+  {
+   "id": "经济管理学院",
+   "name": "经济管理学院",
+   "sources": [
+    "经济管理学院·通知公告"
+   ],
+   "count": 16
+  },
+  {
+   "id": "机械与电子工程学院",
+   "name": "机械与电子工程学院",
+   "sources": [
+    "机械与电子工程学院·通知公告"
+   ],
+   "count": 11
+  },
   {
    "id": "教务",
    "name": "教务",
@@ -22,28 +58,20 @@
    "count": 9
   },
   {
-   "id": "机械与电子工程学院",
-   "name": "机械与电子工程学院",
-   "sources": [],
-   "count": 0
-  },
-  {
-   "id": "经济管理学院",
-   "name": "经济管理学院",
-   "sources": [],
-   "count": 0
-  },
-  {
    "id": "人文学院",
    "name": "人文学院",
-   "sources": [],
-   "count": 0
+   "sources": [
+    "人文学院·通知公告"
+   ],
+   "count": 7
   },
   {
    "id": "信息工程学院",
    "name": "信息工程学院",
-   "sources": [],
-   "count": 0
+   "sources": [
+    "信息工程学院·通知公告"
+   ],
+   "count": 4
   }
  ],
  "sourceCatalog": [
@@ -81,14 +109,61 @@
  "sourceChecks": {
   "jwc-tzgg": {
    "name": "教务·通知公告",
-   "checkedAt": "2026-12-28T11:23:54.086Z",
-   "lastSuccessAt": "2026-12-28T11:23:54.086Z",
+   "checkedAt": "2027-01-02T07:09:26.305Z",
+   "lastSuccessAt": "2027-01-02T07:09:26.305Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 14
+  },
+  "info-tzgg": {
+   "name": "信息工程学院·通知公告",
+   "checkedAt": "2027-01-02T07:09:20.311Z",
+   "lastSuccessAt": "2027-01-02T07:09:20.311Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 6
+  },
+  "econ-tzgg": {
+   "name": "经济管理学院·通知公告",
+   "checkedAt": "2027-01-02T07:09:20.311Z",
+   "lastSuccessAt": "2027-01-02T07:09:20.311Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 18
+  },
+  "me-tzgg": {
+   "name": "机械与电子工程学院·通知公告",
+   "checkedAt": "2027-01-02T07:09:20.311Z",
+   "lastSuccessAt": "2027-01-02T07:09:20.311Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 14
+  },
+  "literature-tzgg": {
+   "name": "人文学院·通知公告",
+   "checkedAt": "2027-01-02T07:09:20.311Z",
+   "lastSuccessAt": "2027-01-02T07:09:20.311Z",
    "outcome": "ok",
    "status": 200,
    "items": 14
   }
  },
  "items": [
+  {
+   "id": "2a9853846ab1b08d",
+   "sourceId": "info-tzgg",
+   "sourceName": "信息工程学院·通知公告",
+   "school": "4136013432",
+   "title": "关于开展信息工程学院2026级学生转专业面试考核工作的通知",
+   "url": "https://xxgcx.gdc.edu.cn/2026/1225/c389a20322/page.htm",
+   "date": "2026-12-25",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2027-01-02T07:09:20.389Z",
+   "unit": "信息工程学院"
+  },
   {
    "id": "0bd0a937b2b36054",
    "sourceId": "jwc-tzgg",
@@ -103,6 +178,42 @@
    "tier": "digest",
    "firstSeenAt": "2026-12-28T11:23:54.089Z",
    "unit": "教务"
+  },
+  {
+   "id": "63a3e4a71c7ac246",
+   "sourceId": "info-tzgg",
+   "sourceName": "信息工程学院·通知公告",
+   "school": "4136013432",
+   "title": "信息工程学院2026-2027学年第二学期教材选用计划公示",
+   "url": "https://xxgcx.gdc.edu.cn/2026/1224/c389a20312/page.htm",
+   "date": "2026-12-24",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "attachments": [
+    {
+     "name": "附件：信息工程学院2026-2027学年第二学期教材选用计划.xls",
+     "url": "https://xxgcx.gdc.edu.cn/_upload/article/files/1b/af/a796f5784cc39cedf2bbe339f988/f4a6d322-984d-4b74-a537-635b285420c9.xls"
+    }
+   ],
+   "tier": "digest",
+   "firstSeenAt": "2027-01-02T07:09:20.389Z",
+   "unit": "信息工程学院"
+  },
+  {
+   "id": "9d16431b619ab464",
+   "sourceId": "me-tzgg",
+   "sourceName": "机械与电子工程学院·通知公告",
+   "school": "4136013432",
+   "title": "教材征订计划选用公示",
+   "url": "https://jxdzx.gdc.edu.cn/2026/1223/c324a20265/page.htm",
+   "date": "2026-12-23",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2027-01-02T07:09:20.389Z",
+   "unit": "机械与电子工程学院"
   },
   {
    "id": "2387c0625c82faf5",
@@ -150,6 +261,163 @@
    "unit": "教务"
   },
   {
+   "id": "467a9d4a24bd72bb",
+   "sourceId": "me-tzgg",
+   "sourceName": "机械与电子工程学院·通知公告",
+   "school": "4136013432",
+   "title": "汇晶铜业助学金名单公示",
+   "url": "https://jxdzx.gdc.edu.cn/2026/1116/c324a19987/page.htm",
+   "date": "2026-11-16",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2027-01-02T07:09:20.389Z",
+   "unit": "机械与电子工程学院"
+  },
+  {
+   "id": "1e00fdb6d314f4a0",
+   "sourceId": "econ-tzgg",
+   "sourceName": "经济管理学院·通知公告",
+   "school": "4136013432",
+   "title": "经济管理学院2025-2026学年评优评先公示",
+   "url": "https://jjglx.gdc.edu.cn/2026/1111/c426a19928/page.htm",
+   "date": "2026-11-11",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "attachments": [
+    {
+     "name": "附件1.经济管理学院2025-2026学年三好学生、学习标兵、优秀学生干部汇总表.xlsx",
+     "url": "https://jjglx.gdc.edu.cn/_upload/article/files/85/14/0b2f8e7240d7a9d8650497822b0d/95125c90-8a9e-4116-b00a-3cd6fe4840df.xlsx"
+    },
+    {
+     "name": "附件2.经济管理学院2025-2026学年先进文明班级、优良学风班级汇总表.xlsx",
+     "url": "https://jjglx.gdc.edu.cn/_upload/article/files/85/14/0b2f8e7240d7a9d8650497822b0d/436c78e1-a48a-4d80-81b6-aa66734391df.xlsx"
+    }
+   ],
+   "tier": "urgent",
+   "firstSeenAt": "2027-01-02T07:09:20.389Z",
+   "unit": "经济管理学院"
+  },
+  {
+   "id": "9a2d3d8426215713",
+   "sourceId": "info-tzgg",
+   "sourceName": "信息工程学院·通知公告",
+   "school": "4136013432",
+   "title": "关于拟推荐参加赣东学院第六届教师教学创新大赛团队名单的公示",
+   "url": "https://xxgcx.gdc.edu.cn/2026/1030/c389a19814/page.htm",
+   "date": "2026-10-30",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2027-01-02T07:09:20.389Z",
+   "unit": "信息工程学院"
+  },
+  {
+   "id": "419634651eccfe51",
+   "sourceId": "econ-tzgg",
+   "sourceName": "经济管理学院·通知公告",
+   "school": "4136013432",
+   "title": "2025-2026学年经济管理学院奖学金评选结果公示",
+   "url": "https://jjglx.gdc.edu.cn/2026/1009/c426a19586/page.htm",
+   "date": "2026-10-09",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "attachments": [
+    {
+     "name": "附件1：经济管理学院2025-2026学年学生奖学金审批汇总表.xls",
+     "url": "https://jjglx.gdc.edu.cn/_upload/article/files/ee/28/abe5633d4211bcdf542c8265dbb6/3b12af1f-0735-4ae8-869f-6073ad00374d.xls"
+    }
+   ],
+   "tier": "urgent",
+   "firstSeenAt": "2027-01-02T07:09:20.389Z",
+   "unit": "经济管理学院"
+  },
+  {
+   "id": "07aa8b28aeb80a91",
+   "sourceId": "econ-tzgg",
+   "sourceName": "经济管理学院·通知公告",
+   "school": "4136013432",
+   "title": "2025-2026学年经济管理学院国家励志奖学金学生名单公示",
+   "url": "https://jjglx.gdc.edu.cn/2026/1009/c426a19582/page.htm",
+   "date": "2026-10-09",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "attachments": [
+    {
+     "name": "附件1：经济管理学院2025-2026学年国家励志奖学金获奖学生初审名单表.xls",
+     "url": "https://jjglx.gdc.edu.cn/_upload/article/files/31/c0/7295500e4248892ead8afe94aed8/885514a7-c751-4321-8d58-4daa51377f4c.xls"
+    }
+   ],
+   "tier": "urgent",
+   "firstSeenAt": "2027-01-02T07:09:20.389Z",
+   "unit": "经济管理学院"
+  },
+  {
+   "id": "89678d4c753e6e47",
+   "sourceId": "me-tzgg",
+   "sourceName": "机械与电子工程学院·通知公告",
+   "school": "4136013432",
+   "title": "机械与电子工程学院2025-2026学年校长奖学金候选人名单公示",
+   "url": "https://jxdzx.gdc.edu.cn/2026/1008/c324a19581/page.htm",
+   "date": "2026-10-08",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2027-01-02T07:09:20.389Z",
+   "unit": "机械与电子工程学院"
+  },
+  {
+   "id": "42a375142cd4184d",
+   "sourceId": "me-tzgg",
+   "sourceName": "机械与电子工程学院·通知公告",
+   "school": "4136013432",
+   "title": "2026-2027年度机电学院贫困认定结果公示",
+   "url": "https://jxdzx.gdc.edu.cn/2026/1008/c324a19576/page.htm",
+   "date": "2026-10-08",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2027-01-02T07:09:20.389Z",
+   "unit": "机械与电子工程学院"
+  },
+  {
+   "id": "79d621014d762ee3",
+   "sourceId": "me-tzgg",
+   "sourceName": "机械与电子工程学院·通知公告",
+   "school": "4136013432",
+   "title": "机械与电子工程学院2025-2026学年国家奖学金候选人名单公示",
+   "url": "https://jxdzx.gdc.edu.cn/2026/0924/c324a19524/page.htm",
+   "date": "2026-09-24",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2027-01-02T07:09:20.389Z",
+   "unit": "机械与电子工程学院"
+  },
+  {
+   "id": "44fec49c5e7b3170",
+   "sourceId": "econ-tzgg",
+   "sourceName": "经济管理学院·通知公告",
+   "school": "4136013432",
+   "title": "2025-2026学年经济管理学院校长奖学金候选人公示",
+   "url": "https://jjglx.gdc.edu.cn/2026/0923/c426a19513/page.htm",
+   "date": "2026-09-23",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2027-01-02T07:09:20.389Z",
+   "unit": "经济管理学院"
+  },
+  {
    "id": "8f4e85d9f5f23d39",
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
@@ -163,6 +431,21 @@
    "tier": "urgent",
    "firstSeenAt": "2026-12-28T11:23:54.089Z",
    "unit": "教务"
+  },
+  {
+   "id": "a09c77a5e966e74f",
+   "sourceId": "econ-tzgg",
+   "sourceName": "经济管理学院·通知公告",
+   "school": "4136013432",
+   "title": "2025-2026学年经济管理学院国家奖学金候选人名单公示",
+   "url": "https://jjglx.gdc.edu.cn/2026/0918/c426a19456/page.htm",
+   "date": "2026-09-18",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2027-01-02T07:09:20.389Z",
+   "unit": "经济管理学院"
   },
   {
    "id": "9b7652fb92a82375",
@@ -210,19 +493,402 @@
    "unit": "教务"
   },
   {
+   "id": "f3098108af7ea446",
+   "sourceId": "info-tzgg",
+   "sourceName": "信息工程学院·通知公告",
+   "school": "4136013432",
+   "title": "关于2026年下半年全国大学英语四、六级考试报名的通知",
+   "url": "https://xxgcx.gdc.edu.cn/2026/0910/c389a19349/page.htm",
+   "date": "2026-09-10",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2027-01-02T07:09:20.389Z",
+   "unit": "信息工程学院"
+  },
+  {
    "id": "4461d77e8133516b",
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
    "school": "4136013432",
    "title": "关于2026下半年普通话测试报名工作的通知",
    "url": "https://jw.gdc.edu.cn/2026/0911/c128a19389/page.htm",
-   "date": "2026-09-11",
+   "date": "2026-09-10",
+   "tag": null,
+   "category": null,
+   "alsoIn": [
+    "信息工程学院·通知公告"
+   ],
+   "tier": "digest",
+   "firstSeenAt": "2026-12-28T11:23:54.089Z",
+   "unit": "教务"
+  },
+  {
+   "id": "207b5fd6dd2c9735",
+   "sourceId": "econ-tzgg",
+   "sourceName": "经济管理学院·通知公告",
+   "school": "4136013432",
+   "title": "经济管理学院2026级新生朋辈导师选聘公示",
+   "url": "https://jjglx.gdc.edu.cn/2026/0704/c426a10057/page.htm",
+   "date": "2026-07-04",
    "tag": null,
    "category": null,
    "alsoIn": [],
    "tier": "digest",
-   "firstSeenAt": "2026-12-28T11:23:54.089Z",
-   "unit": "教务"
+   "firstSeenAt": "2027-01-02T07:09:20.389Z",
+   "unit": "经济管理学院"
+  },
+  {
+   "id": "1aed4509a272606c",
+   "sourceId": "me-tzgg",
+   "sourceName": "机械与电子工程学院·通知公告",
+   "school": "4136013432",
+   "title": "2026-2027学年第一学期所选用的教材公示",
+   "url": "https://jxdzx.gdc.edu.cn/2026/0630/c324a10011/page.htm",
+   "date": "2026-06-30",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2027-01-02T07:09:20.389Z",
+   "unit": "机械与电子工程学院"
+  },
+  {
+   "id": "c55cb2e936261d55",
+   "sourceId": "me-tzgg",
+   "sourceName": "机械与电子工程学院·通知公告",
+   "school": "4136013432",
+   "title": "学院2026年暑期“三下乡” 社会实践团队及成员名单的公示",
+   "url": "https://jxdzx.gdc.edu.cn/2026/0624/c324a9968/page.htm",
+   "date": "2026-06-24",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2027-01-02T07:09:20.389Z",
+   "unit": "机械与电子工程学院"
+  },
+  {
+   "id": "7b343ccc9626e799",
+   "sourceId": "econ-tzgg",
+   "sourceName": "经济管理学院·通知公告",
+   "school": "4136013432",
+   "title": "经济管理学院2026届优秀毕业生名单公示",
+   "url": "https://jjglx.gdc.edu.cn/2026/0515/c426a9581/page.htm",
+   "date": "2026-05-15",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "attachments": [
+    {
+     "name": "经济管理学院2026届“优秀毕业生”审批汇总表.xlsx",
+     "url": "https://jjglx.gdc.edu.cn/_upload/article/files/db/62/1f5ae5724ec299118f2d18409158/6b3b6eef-d960-4f60-b66b-c5d64014801c.xlsx"
+    }
+   ],
+   "tier": "digest",
+   "firstSeenAt": "2027-01-02T07:09:20.389Z",
+   "unit": "经济管理学院"
+  },
+  {
+   "id": "cbed22c374b04e0f",
+   "sourceId": "literature-tzgg",
+   "sourceName": "人文学院·通知公告",
+   "school": "4136013432",
+   "title": "人文学院2026年上半年新发展团员名单公示",
+   "url": "https://rwysx.gdc.edu.cn/2026/0508/c461a9497/page.htm",
+   "date": "2026-05-08",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2027-01-02T07:09:20.389Z",
+   "unit": "人文学院"
+  },
+  {
+   "id": "0eb500ea5d55a675",
+   "sourceId": "literature-tzgg",
+   "sourceName": "人文学院·通知公告",
+   "school": "4136013432",
+   "title": "人文学院2026年上半年入团发展对象名单公示",
+   "url": "https://rwysx.gdc.edu.cn/2026/0428/c461a9449/page.htm",
+   "date": "2026-04-28",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2027-01-02T07:09:20.389Z",
+   "unit": "人文学院"
+  },
+  {
+   "id": "d24ff7aa582a5730",
+   "sourceId": "me-tzgg",
+   "sourceName": "机械与电子工程学院·通知公告",
+   "school": "4136013432",
+   "title": "赣东学院机械与电子工程学院 2026年上半年入团积极分子名单公示",
+   "url": "https://jxdzx.gdc.edu.cn/2026/0421/c324a9386/page.htm",
+   "date": "2026-04-21",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2027-01-02T07:09:20.389Z",
+   "unit": "机械与电子工程学院"
+  },
+  {
+   "id": "e3d0e43ee543db6f",
+   "sourceId": "literature-tzgg",
+   "sourceName": "人文学院·通知公告",
+   "school": "4136013432",
+   "title": "赣东学院人文学院2026年上半年入团积极分子名单公示",
+   "url": "https://rwysx.gdc.edu.cn/2026/0421/c461a9376/page.htm",
+   "date": "2026-04-21",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2027-01-02T07:09:20.389Z",
+   "unit": "人文学院"
+  },
+  {
+   "id": "0f6a10b80c0e1618",
+   "sourceId": "econ-tzgg",
+   "sourceName": "经济管理学院·通知公告",
+   "school": "4136013432",
+   "title": "2025年度赣东学院“五四红旗团支部”“优秀共青团员”“优秀共青团干部”“优秀青年志愿者”经济管理学院拟推荐名单公示",
+   "url": "https://jjglx.gdc.edu.cn/2026/0417/c426a9211/page.htm",
+   "date": "2026-04-17",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2027-01-02T07:09:20.389Z",
+   "unit": "经济管理学院"
+  },
+  {
+   "id": "808598fb8242b211",
+   "sourceId": "econ-tzgg",
+   "sourceName": "经济管理学院·通知公告",
+   "school": "4136013432",
+   "title": "经济管理学院2026年上半年推优情况公示",
+   "url": "https://jjglx.gdc.edu.cn/2026/0417/c426a9210/page.htm",
+   "date": "2026-04-17",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2027-01-02T07:09:20.389Z",
+   "unit": "经济管理学院"
+  },
+  {
+   "id": "a9a6f27a547b14b7",
+   "sourceId": "me-tzgg",
+   "sourceName": "机械与电子工程学院·通知公告",
+   "school": "4136013432",
+   "title": "关于2025年度赣东学院“五四红旗团支部”、“优秀共青团干部”、“优秀共青团员”、“优秀青年志愿者”机械与电子工程学院学院拟推荐名单公示",
+   "url": "https://jxdzx.gdc.edu.cn/2026/0414/c324a8789/page.htm",
+   "date": "2026-04-14",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2027-01-02T07:09:20.389Z",
+   "unit": "机械与电子工程学院"
+  },
+  {
+   "id": "6c402b8d52de702d",
+   "sourceId": "literature-tzgg",
+   "sourceName": "人文学院·通知公告",
+   "school": "4136013432",
+   "title": "2025年度赣东学院“五四红旗团支部”“优秀共青团员”“优秀共青团干部”“优秀青年志愿者”人文学院拟推荐名单公示",
+   "url": "https://rwysx.gdc.edu.cn/2026/0413/c461a8746/page.htm",
+   "date": "2026-04-13",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2027-01-02T07:09:20.389Z",
+   "unit": "人文学院"
+  },
+  {
+   "id": "9557fb6396cd38e7",
+   "sourceId": "literature-tzgg",
+   "sourceName": "人文学院·通知公告",
+   "school": "4136013432",
+   "title": "人文学院2026年上半年推优情况公示",
+   "url": "https://rwysx.gdc.edu.cn/2026/0409/c461a8113/page.htm",
+   "date": "2026-04-09",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2027-01-02T07:09:20.389Z",
+   "unit": "人文学院"
+  },
+  {
+   "id": "fc33fe45050c3291",
+   "sourceId": "literature-tzgg",
+   "sourceName": "人文学院·通知公告",
+   "school": "4136013432",
+   "title": "2025-2026学年第二学期教材征订公示",
+   "url": "https://rwysx.gdc.edu.cn/2026/0119/c461a7677/page.htm",
+   "date": "2026-01-19",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2027-01-02T07:09:20.389Z",
+   "unit": "人文学院"
+  },
+  {
+   "id": "3205994a657934f3",
+   "sourceId": "me-tzgg",
+   "sourceName": "机械与电子工程学院·通知公告",
+   "school": "4136013432",
+   "title": "教材征订计划选用公示",
+   "url": "https://jxdzx.gdc.edu.cn/2026/0116/c324a7666/page.htm",
+   "date": "2026-01-16",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2027-01-02T07:09:20.389Z",
+   "unit": "机械与电子工程学院"
+  },
+  {
+   "id": "846f974c560b6dfd",
+   "sourceId": "me-tzgg",
+   "sourceName": "机械与电子工程学院·通知公告",
+   "school": "4136013432",
+   "title": "关于我院拟申报教学成果奖项目的公示",
+   "url": "https://jxdzx.gdc.edu.cn/2025/1223/c324a7532/page.htm",
+   "date": "2025-12-23",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2027-01-02T07:09:20.389Z",
+   "unit": "机械与电子工程学院"
+  },
+  {
+   "id": "72deaca6a5d46c02",
+   "sourceId": "literature-tzgg",
+   "sourceName": "人文学院·通知公告",
+   "school": "4136013432",
+   "title": "关于开展人文学院2025级学生转专业面试考核工作的通知",
+   "url": "https://rwysx.gdc.edu.cn/2025/1223/c461a7540/page.htm",
+   "date": "2025-12-23",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2027-01-02T07:09:20.389Z",
+   "unit": "人文学院"
+  },
+  {
+   "id": "41d398de5ad6bb1b",
+   "sourceId": "econ-tzgg",
+   "sourceName": "经济管理学院·通知公告",
+   "school": "4136013432",
+   "title": "经管学院2024-2025学年三好学生、学习标兵、优秀学生干部、先进文明班级、优良学风班级公示",
+   "url": "https://jjglx.gdc.edu.cn/2025/1204/c426a7423/page.htm",
+   "date": "2025-12-04",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2027-01-02T07:09:20.389Z",
+   "unit": "经济管理学院"
+  },
+  {
+   "id": "6825e78ce2391785",
+   "sourceId": "econ-tzgg",
+   "sourceName": "经济管理学院·通知公告",
+   "school": "4136013432",
+   "title": "经济管理学院2024-2025学年学生奖学金公示",
+   "url": "https://jjglx.gdc.edu.cn/2025/1016/c426a6881/page.htm",
+   "date": "2025-10-16",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2027-01-02T07:09:20.389Z",
+   "unit": "经济管理学院"
+  },
+  {
+   "id": "a0ecadbef860c585",
+   "sourceId": "econ-tzgg",
+   "sourceName": "经济管理学院·通知公告",
+   "school": "4136013432",
+   "title": "经济管理学院2024—2025学年国家励志奖学金获奖学生初审名单公示",
+   "url": "https://jjglx.gdc.edu.cn/2025/1014/c426a6876/page.htm",
+   "date": "2025-10-14",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2027-01-02T07:09:20.389Z",
+   "unit": "经济管理学院"
+  },
+  {
+   "id": "7c1355537c659ab9",
+   "sourceId": "econ-tzgg",
+   "sourceName": "经济管理学院·通知公告",
+   "school": "4136013432",
+   "title": "2024-2025学年经济管理学院国家奖学金候选人名单公示",
+   "url": "https://jjglx.gdc.edu.cn/2025/0929/c426a6787/page.htm",
+   "date": "2025-09-29",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2027-01-02T07:09:20.389Z",
+   "unit": "经济管理学院"
+  },
+  {
+   "id": "124013fe20beba26",
+   "sourceId": "econ-tzgg",
+   "sourceName": "经济管理学院·通知公告",
+   "school": "4136013432",
+   "title": "2024-2025学年经济管理学院校长奖学金名单公示",
+   "url": "https://jjglx.gdc.edu.cn/2025/0929/c426a6786/page.htm",
+   "date": "2025-09-29",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2027-01-02T07:09:20.389Z",
+   "unit": "经济管理学院"
+  },
+  {
+   "id": "e4caa90590040a5d",
+   "sourceId": "econ-tzgg",
+   "sourceName": "经济管理学院·通知公告",
+   "school": "4136013432",
+   "title": "经济管理学院2025届校级优秀本科毕业论文拟推荐名单公示",
+   "url": "https://jjglx.gdc.edu.cn/2025/0604/c426a6113/page.htm",
+   "date": "2025-06-04",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2027-01-02T07:09:20.389Z",
+   "unit": "经济管理学院"
+  },
+  {
+   "id": "b33ac31cdde67d96",
+   "sourceId": "econ-tzgg",
+   "sourceName": "经济管理学院·通知公告",
+   "school": "4136013432",
+   "title": "经济管理第二届学院最美笔记评选结果公示",
+   "url": "https://jjglx.gdc.edu.cn/2025/0529/c426a6092/page.htm",
+   "date": "2025-05-29",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2027-01-02T07:09:20.389Z",
+   "unit": "经济管理学院"
   }
  ]
 }

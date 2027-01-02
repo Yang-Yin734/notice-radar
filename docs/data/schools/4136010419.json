@@ -3,16 +3,68 @@
  "name": "井冈山大学",
  "province": "江西省",
  "city": "吉安市",
- "generatedAt": "2027-01-02T00:13:44.691Z",
- "total": 2,
+ "generatedAt": "2027-01-02T07:11:33.299Z",
+ "total": 20,
  "bySource": [
   {
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
    "count": 2
+  },
+  {
+   "sourceId": "chemeng-tzgg",
+   "sourceName": "化学化工学院·通知公告",
+   "count": 5
+  },
+  {
+   "sourceId": "marxism-tzgg",
+   "sourceName": "马克思主义学院·通知公告",
+   "count": 4
+  },
+  {
+   "sourceId": "law-tzgg",
+   "sourceName": "政法学院·通知公告",
+   "count": 4
+  },
+  {
+   "sourceId": "literature-tzgg",
+   "sourceName": "人文学院·通知公告",
+   "count": 5
   }
  ],
  "units": [
+  {
+   "id": "化学化工学院",
+   "name": "化学化工学院",
+   "sources": [
+    "化学化工学院·通知公告"
+   ],
+   "count": 5
+  },
+  {
+   "id": "人文学院",
+   "name": "人文学院",
+   "sources": [
+    "人文学院·通知公告"
+   ],
+   "count": 5
+  },
+  {
+   "id": "马克思主义学院",
+   "name": "马克思主义学院",
+   "sources": [
+    "马克思主义学院·通知公告"
+   ],
+   "count": 4
+  },
+  {
+   "id": "政法学院",
+   "name": "政法学院",
+   "sources": [
+    "政法学院·通知公告"
+   ],
+   "count": 4
+  },
   {
    "id": "教务",
    "name": "教务",
@@ -20,30 +72,6 @@
     "教务·通知公告"
    ],
    "count": 2
-  },
-  {
-   "id": "化学化工学院",
-   "name": "化学化工学院",
-   "sources": [],
-   "count": 0
-  },
-  {
-   "id": "马克思主义学院",
-   "name": "马克思主义学院",
-   "sources": [],
-   "count": 0
-  },
-  {
-   "id": "人文学院",
-   "name": "人文学院",
-   "sources": [],
-   "count": 0
-  },
-  {
-   "id": "政法学院",
-   "name": "政法学院",
-   "sources": [],
-   "count": 0
   }
  ],
  "sourceCatalog": [
@@ -81,11 +109,43 @@
  "sourceChecks": {
   "jwc-tzgg": {
    "name": "教务·通知公告",
-   "checkedAt": "2026-12-28T11:23:52.748Z",
-   "lastSuccessAt": "2026-12-28T11:23:52.748Z",
+   "checkedAt": "2027-01-02T07:07:47.777Z",
+   "lastSuccessAt": "2027-01-02T07:07:47.777Z",
    "outcome": "ok",
    "status": 200,
    "items": 10
+  },
+  "law-tzgg": {
+   "name": "政法学院·通知公告",
+   "checkedAt": "2027-01-02T07:07:43.622Z",
+   "lastSuccessAt": "2027-01-02T07:07:43.622Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 10
+  },
+  "marxism-tzgg": {
+   "name": "马克思主义学院·通知公告",
+   "checkedAt": "2027-01-02T07:07:43.622Z",
+   "lastSuccessAt": "2027-01-02T07:07:43.622Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 41
+  },
+  "chemeng-tzgg": {
+   "name": "化学化工学院·通知公告",
+   "checkedAt": "2027-01-02T07:07:43.622Z",
+   "lastSuccessAt": "2027-01-02T07:07:43.622Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 66
+  },
+  "literature-tzgg": {
+   "name": "人文学院·通知公告",
+   "checkedAt": "2027-01-02T07:07:43.622Z",
+   "lastSuccessAt": "2027-01-02T07:07:43.622Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 21
   }
  },
  "items": [
@@ -118,6 +178,288 @@
    "tier": "digest",
    "firstSeenAt": "2026-12-28T11:23:52.759Z",
    "unit": "教务"
+  },
+  {
+   "id": "777ae89adaeca486",
+   "sourceId": "chemeng-tzgg",
+   "sourceName": "化学化工学院·通知公告",
+   "school": "4136010419",
+   "title": "2027年全国硕士研究生招生考试《生物化学》科目考试大纲",
+   "url": "https://chem.jgsu.edu.cn/info/1073/32117.htm",
+   "date": "2026-09-30",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2027-01-02T07:07:43.688Z",
+   "unit": "化学化工学院"
+  },
+  {
+   "id": "7d23899f3863939a",
+   "sourceId": "marxism-tzgg",
+   "sourceName": "马克思主义学院·通知公告",
+   "school": "4136010419",
+   "title": "马克思主义学院2027年硕士研究生招生考试《马克思主义中国化研究》考试大纲",
+   "url": "https://mksxy.jgsu.edu.cn/info/1440/20677.htm",
+   "date": "2026-09-29",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2027-01-02T07:07:43.688Z",
+   "unit": "马克思主义学院"
+  },
+  {
+   "id": "1c460b652e760204",
+   "sourceId": "marxism-tzgg",
+   "sourceName": "马克思主义学院·通知公告",
+   "school": "4136010419",
+   "title": "马克思主义学院2027年硕士研究生招生考试《马克思主义基本原理》考试大纲",
+   "url": "https://mksxy.jgsu.edu.cn/info/1440/20667.htm",
+   "date": "2026-09-29",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2027-01-02T07:07:43.688Z",
+   "unit": "马克思主义学院"
+  },
+  {
+   "id": "4cfdc8746acfed27",
+   "sourceId": "chemeng-tzgg",
+   "sourceName": "化学化工学院·通知公告",
+   "school": "4136010419",
+   "title": "2027年全国硕士研究生招生考试《普通化学》科目考试大纲",
+   "url": "https://chem.jgsu.edu.cn/info/1073/32107.htm",
+   "date": "2026-09-29",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2027-01-02T07:07:43.688Z",
+   "unit": "化学化工学院"
+  },
+  {
+   "id": "7f2e610854dde6cf",
+   "sourceId": "chemeng-tzgg",
+   "sourceName": "化学化工学院·通知公告",
+   "school": "4136010419",
+   "title": "2027年全国硕士研究生招生考试《材料科学基础》科目考试大纲",
+   "url": "https://chem.jgsu.edu.cn/info/1073/32097.htm",
+   "date": "2026-09-29",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2027-01-02T07:07:43.688Z",
+   "unit": "化学化工学院"
+  },
+  {
+   "id": "ab3ee9d209b17413",
+   "sourceId": "chemeng-tzgg",
+   "sourceName": "化学化工学院·通知公告",
+   "school": "4136010419",
+   "title": "化学化工学院2026年研究生国家奖学金评审结果公示",
+   "url": "https://chem.jgsu.edu.cn/info/1073/32027.htm",
+   "date": "2026-09-20",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2027-01-02T07:07:43.688Z",
+   "unit": "化学化工学院"
+  },
+  {
+   "id": "33eeb5b4657e3213",
+   "sourceId": "marxism-tzgg",
+   "sourceName": "马克思主义学院·通知公告",
+   "school": "4136010419",
+   "title": "井冈山大学2024年马克思主义理论硕士研究生招生第一批调剂拟录取名单公示",
+   "url": "https://mksxy.jgsu.edu.cn/info/1440/18477.htm",
+   "date": "2024-04-15",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "attachments": [
+    {
+     "name": "附件 井冈山大学2024年马克思主义理论硕士研究生招生第一批调剂拟录取名单公示【定稿】（1）.xlsx",
+     "url": "https://mksxy.jgsu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1930748041&wbfileid=D2F4A727F69D8A96A34ACBDE339C7B4F"
+    }
+   ],
+   "tier": "digest",
+   "firstSeenAt": "2027-01-02T07:07:43.688Z",
+   "unit": "马克思主义学院"
+  },
+  {
+   "id": "2de99d63aab2d3c2",
+   "sourceId": "law-tzgg",
+   "sourceName": "政法学院·通知公告",
+   "school": "4136010419",
+   "title": "政法学院2024年硕士研究生一志愿考生复试工作实施细则 (含复试人员名单）",
+   "url": "https://zfxy.jgsu.edu.cn/info/1555/38961.htm",
+   "date": "2024-03-21",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2027-01-02T07:07:43.688Z",
+   "unit": "政法学院"
+  },
+  {
+   "id": "ad53f7b6bef63da7",
+   "sourceId": "marxism-tzgg",
+   "sourceName": "马克思主义学院·通知公告",
+   "school": "4136010419",
+   "title": "井冈山大学2024年硕士研究生马克思主义理论一志愿复试名单",
+   "url": "https://mksxy.jgsu.edu.cn/info/1440/18357.htm",
+   "date": "2024-03-20",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "attachments": [
+    {
+     "name": "井冈山大学2024年硕士研究生马克思主义理论一志愿复试名单(1).xlsx",
+     "url": "https://mksxy.jgsu.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1930748041&wbfileid=8AB860BB74BC62AA6961E91529A5DD3E"
+    }
+   ],
+   "tier": "digest",
+   "firstSeenAt": "2027-01-02T07:07:43.688Z",
+   "unit": "马克思主义学院"
+  },
+  {
+   "id": "f8acfc49ab38517b",
+   "sourceId": "law-tzgg",
+   "sourceName": "政法学院·通知公告",
+   "school": "4136010419",
+   "title": "井冈山大学2023年社会工作硕士研究生招生拟录取名单公示（一志愿）",
+   "url": "https://zfxy.jgsu.edu.cn/info/1555/20991.htm",
+   "date": "2023-04-12",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2027-01-02T07:07:43.688Z",
+   "unit": "政法学院"
+  },
+  {
+   "id": "81024019d63fb6cf",
+   "sourceId": "law-tzgg",
+   "sourceName": "政法学院·通知公告",
+   "school": "4136010419",
+   "title": "政法学院2023年硕士研究生招生复试调剂考生名单",
+   "url": "https://zfxy.jgsu.edu.cn/info/1555/20981.htm",
+   "date": "2023-04-08",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2027-01-02T07:07:43.688Z",
+   "unit": "政法学院"
+  },
+  {
+   "id": "18de1fefb7da9a3b",
+   "sourceId": "law-tzgg",
+   "sourceName": "政法学院·通知公告",
+   "school": "4136010419",
+   "title": "政法学院2023年硕士研究生一志愿考生复试工作实施细则(含复试人员名单）",
+   "url": "https://zfxy.jgsu.edu.cn/info/1555/20961.htm",
+   "date": "2023-04-03",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2027-01-02T07:07:43.688Z",
+   "unit": "政法学院"
+  },
+  {
+   "id": "3d0d63983a2dc755",
+   "sourceId": "chemeng-tzgg",
+   "sourceName": "化学化工学院·通知公告",
+   "school": "4136010419",
+   "title": "化学化工学院2026年江西省政府研究生奖学金评审结果公示",
+   "url": "https://chem.jgsu.edu.cn/info/1073/30347.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2027-01-02T07:07:43.688Z",
+   "unit": "化学化工学院"
+  },
+  {
+   "id": "4ea549aaf7f679f0",
+   "sourceId": "literature-tzgg",
+   "sourceName": "人文学院·通知公告",
+   "school": "4136010419",
+   "title": "人文学院汉语言专业2027年春季本科生转专业面试名单",
+   "url": "https://rwxy.jgsu.edu.cn/info/1017/88541.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2027-01-02T07:07:43.688Z",
+   "unit": "人文学院"
+  },
+  {
+   "id": "6edee1b096dfb7f3",
+   "sourceId": "literature-tzgg",
+   "sourceName": "人文学院·通知公告",
+   "school": "4136010419",
+   "title": "关于公布井冈山大学2024年青年教师讲课比赛决赛入围名单的通知",
+   "url": "https://rwxy.jgsu.edu.cn/info/1017/66441.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2027-01-02T07:07:43.688Z",
+   "unit": "人文学院"
+  },
+  {
+   "id": "4ef02cfa879a5c3b",
+   "sourceId": "literature-tzgg",
+   "sourceName": "人文学院·通知公告",
+   "school": "4136010419",
+   "title": "关于推荐参加学校教学创新比赛复赛教师名单公示",
+   "url": "https://rwxy.jgsu.edu.cn/info/1017/63251.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2027-01-02T07:07:43.688Z",
+   "unit": "人文学院"
+  },
+  {
+   "id": "77d6e4a12f605f86",
+   "sourceId": "literature-tzgg",
+   "sourceName": "人文学院·通知公告",
+   "school": "4136010419",
+   "title": "关于举办人文学院师范专业2024届毕业生教学技能竞赛活动的通知",
+   "url": "https://rwxy.jgsu.edu.cn/info/1017/62771.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2027-01-02T07:07:43.688Z",
+   "unit": "人文学院"
+  },
+  {
+   "id": "2e1c036fcb212d8b",
+   "sourceId": "literature-tzgg",
+   "sourceName": "人文学院·通知公告",
+   "school": "4136010419",
+   "title": "人文学院师范专业2023届毕业生教学技能比赛通知",
+   "url": "https://rwxy.jgsu.edu.cn/info/1017/1046.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2027-01-02T07:07:43.688Z",
+   "unit": "人文学院"
   }
  ]
 }
