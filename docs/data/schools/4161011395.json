@@ -3,13 +3,13 @@
  "name": "榆林学院",
  "province": "陕西省",
  "city": "榆林市",
- "generatedAt": "2027-01-02T07:11:33.299Z",
- "total": 82,
+ "generatedAt": "2027-01-02T14:36:41.912Z",
+ "total": 84,
  "bySource": [
   {
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
-   "count": 10
+   "count": 12
   },
   {
    "sourceId": "chemeng-tzgg",
@@ -68,18 +68,18 @@
    "count": 13
   },
   {
-   "id": "化学与化工学院",
-   "name": "化学与化工学院",
-   "sources": [
-    "化学与化工学院·通知公告"
-   ],
-   "count": 10
-  },
-  {
    "id": "教务",
    "name": "教务",
    "sources": [
     "教务·通知公告"
+   ],
+   "count": 12
+  },
+  {
+   "id": "化学与化工学院",
+   "name": "化学与化工学院",
+   "sources": [
+    "化学与化工学院·通知公告"
    ],
    "count": 10
   },
@@ -147,62 +147,93 @@
  "sourceChecks": {
   "jwc-tzgg": {
    "name": "教务·通知公告",
-   "checkedAt": "2026-12-28T11:32:53.256Z",
-   "lastSuccessAt": "2026-12-28T11:32:53.256Z",
+   "checkedAt": "2027-01-02T14:33:05.017Z",
+   "lastSuccessAt": "2027-01-02T14:33:05.017Z",
    "outcome": "ok",
    "status": 200,
    "items": 10
   },
   "foreign-tzgg": {
    "name": "外国语学院·通知公告",
-   "checkedAt": "2026-12-28T11:32:56.565Z",
-   "lastSuccessAt": "2026-12-28T11:32:56.565Z",
+   "checkedAt": "2027-01-02T14:33:02.549Z",
+   "lastSuccessAt": "2027-01-02T14:33:02.549Z",
    "outcome": "ok",
    "status": 200,
    "items": 61
   },
   "sem-tzgg": {
    "name": "管理学院·通知公告",
-   "checkedAt": "2026-12-28T11:32:56.565Z",
-   "lastSuccessAt": "2026-12-28T11:32:56.565Z",
+   "checkedAt": "2027-01-02T14:33:02.549Z",
+   "lastSuccessAt": "2027-01-02T14:33:02.549Z",
    "outcome": "ok",
    "status": 200,
    "items": 15
   },
   "chemeng-tzgg": {
    "name": "化学与化工学院·通知公告",
-   "checkedAt": "2026-12-28T11:32:56.565Z",
-   "lastSuccessAt": "2026-12-28T11:32:56.565Z",
+   "checkedAt": "2027-01-02T14:33:02.549Z",
+   "lastSuccessAt": "2027-01-02T14:33:02.549Z",
    "outcome": "ok",
    "status": 200,
    "items": 10
   },
   "info-tzgg": {
    "name": "信息工程学院·通知公告",
-   "checkedAt": "2026-12-28T11:32:56.565Z",
-   "lastSuccessAt": "2026-12-28T11:32:56.565Z",
+   "checkedAt": "2027-01-02T14:33:02.549Z",
+   "lastSuccessAt": "2027-01-02T14:33:02.549Z",
    "outcome": "ok",
    "status": 200,
    "items": 10
   },
   "energy-tzgg": {
    "name": "能源工程学院·通知公告",
-   "checkedAt": "2026-12-28T11:32:56.565Z",
-   "lastSuccessAt": "2026-12-28T11:32:56.565Z",
+   "checkedAt": "2027-01-02T14:33:02.549Z",
+   "lastSuccessAt": "2027-01-02T14:33:02.549Z",
    "outcome": "ok",
    "status": 200,
    "items": 6
   },
   "arch-tzgg": {
    "name": "建筑工程学院·通知公告",
-   "checkedAt": "2026-12-28T11:32:56.565Z",
-   "lastSuccessAt": "2026-12-28T11:32:56.565Z",
+   "checkedAt": "2027-01-02T14:33:02.549Z",
+   "lastSuccessAt": "2027-01-02T14:33:02.549Z",
    "outcome": "ok",
    "status": 200,
    "items": 20
   }
  },
  "items": [
+  {
+   "id": "56e133186471ce1c",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4161011395",
+   "title": "学校召开2026—2027学年第一学期期末考试工作动员部署会议2026-12-30",
+   "url": "https://jwc.yulinu.edu.cn/info/1215/2901.htm",
+   "date": "2026-12-30",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2027-01-02T14:33:05.089Z",
+   "unit": "教务"
+  },
+  {
+   "id": "a18de7608bc5f618",
+   "sourceId": "jwc-tzgg",
+   "sourceName": "教务·通知公告",
+   "school": "4161011395",
+   "title": "2027年上半年陕西省全国计算机等级考试报名公告2026-12-29",
+   "url": "https://jwc.yulinu.edu.cn/info/1215/2900.htm",
+   "date": "2026-12-29",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2027-03-29",
+   "tier": "urgent",
+   "firstSeenAt": "2027-01-02T14:33:05.089Z",
+   "unit": "教务"
+  },
   {
    "id": "0176564bc70c5164",
    "sourceId": "jwc-tzgg",

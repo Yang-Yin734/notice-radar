@@ -3,16 +3,44 @@
  "name": "西安交通工程学院",
  "province": "陕西省",
  "city": "西安市",
- "generatedAt": "2027-01-02T07:11:33.299Z",
- "total": 11,
+ "generatedAt": "2027-01-02T14:36:41.912Z",
+ "total": 32,
  "bySource": [
   {
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
    "count": 11
+  },
+  {
+   "sourceId": "marxism-tzgg",
+   "sourceName": "马克思主义学院·通知公告",
+   "count": 1
+  },
+  {
+   "sourceId": "ai-tzgg",
+   "sourceName": "通信与人工智能学院·通知公告",
+   "count": 13
+  },
+  {
+   "sourceId": "me-tzgg",
+   "sourceName": "机械与电气工程学院·通知公告",
+   "count": 5
+  },
+  {
+   "sourceId": "transport-tzgg",
+   "sourceName": "交通运输学院·通知公告",
+   "count": 2
   }
  ],
  "units": [
+  {
+   "id": "通信与人工智能学院",
+   "name": "通信与人工智能学院",
+   "sources": [
+    "通信与人工智能学院·通知公告"
+   ],
+   "count": 13
+  },
   {
    "id": "教务",
    "name": "教务",
@@ -24,26 +52,26 @@
   {
    "id": "机械与电气工程学院",
    "name": "机械与电气工程学院",
-   "sources": [],
-   "count": 0
+   "sources": [
+    "机械与电气工程学院·通知公告"
+   ],
+   "count": 5
   },
   {
    "id": "交通运输学院",
    "name": "交通运输学院",
-   "sources": [],
-   "count": 0
+   "sources": [
+    "交通运输学院·通知公告"
+   ],
+   "count": 2
   },
   {
    "id": "马克思主义学院",
    "name": "马克思主义学院",
-   "sources": [],
-   "count": 0
-  },
-  {
-   "id": "通信与人工智能学院",
-   "name": "通信与人工智能学院",
-   "sources": [],
-   "count": 0
+   "sources": [
+    "马克思主义学院·通知公告"
+   ],
+   "count": 1
   }
  ],
  "sourceCatalog": [
@@ -81,8 +109,40 @@
  "sourceChecks": {
   "jwc-tzgg": {
    "name": "教务·通知公告",
-   "checkedAt": "2026-12-28T11:24:44.607Z",
-   "lastSuccessAt": "2026-12-28T11:24:44.607Z",
+   "checkedAt": "2027-01-02T14:34:15.343Z",
+   "lastSuccessAt": "2027-01-02T14:34:15.343Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 20
+  },
+  "ai-tzgg": {
+   "name": "通信与人工智能学院·通知公告",
+   "checkedAt": "2027-01-02T14:34:11.591Z",
+   "lastSuccessAt": "2027-01-02T14:34:11.591Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 20
+  },
+  "marxism-tzgg": {
+   "name": "马克思主义学院·通知公告",
+   "checkedAt": "2027-01-02T14:34:11.591Z",
+   "lastSuccessAt": "2027-01-02T14:34:11.591Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 20
+  },
+  "me-tzgg": {
+   "name": "机械与电气工程学院·通知公告",
+   "checkedAt": "2027-01-02T14:34:11.591Z",
+   "lastSuccessAt": "2027-01-02T14:34:11.591Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 20
+  },
+  "transport-tzgg": {
+   "name": "交通运输学院·通知公告",
+   "checkedAt": "2027-01-02T14:34:11.591Z",
+   "lastSuccessAt": "2027-01-02T14:34:11.591Z",
    "outcome": "ok",
    "status": 200,
    "items": 20
@@ -129,10 +189,27 @@
    "date": "2026-10-10",
    "tag": null,
    "category": null,
-   "alsoIn": [],
+   "alsoIn": [
+    "马克思主义学院·通知公告"
+   ],
    "tier": "urgent",
    "firstSeenAt": "2026-12-28T11:24:44.611Z",
    "unit": "教务"
+  },
+  {
+   "id": "435aaae4d47e0d93",
+   "sourceId": "marxism-tzgg",
+   "sourceName": "马克思主义学院·通知公告",
+   "school": "4161013569",
+   "title": "马克思主义学院2026年思政课教师“大练兵”主题活动决赛结果公示",
+   "url": "https://my.xjy.edu.cn/tzgg/2108735333765021698.html",
+   "date": "2026-10-09",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2027-01-02T14:34:11.674Z",
+   "unit": "马克思主义学院"
   },
   {
    "id": "82fdffa412c1b4df",
@@ -148,6 +225,21 @@
    "tier": "urgent",
    "firstSeenAt": "2026-12-28T11:24:44.611Z",
    "unit": "教务"
+  },
+  {
+   "id": "61d9dd148d00ef72",
+   "sourceId": "ai-tzgg",
+   "sourceName": "通信与人工智能学院·通知公告",
+   "school": "4161013569",
+   "title": "关于2025--2026学年国家奖学金评选结果公示",
+   "url": "https://znxy.xjy.edu.cn/tzgg/2108749756688826369.html",
+   "date": "2026-09-19",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2027-01-02T14:34:11.674Z",
+   "unit": "通信与人工智能学院"
   },
   {
    "id": "539da3c49dc50599",
@@ -253,6 +345,297 @@
    "tier": "urgent",
    "firstSeenAt": "2026-12-28T11:24:44.611Z",
    "unit": "教务"
+  },
+  {
+   "id": "c33058705c672882",
+   "sourceId": "me-tzgg",
+   "sourceName": "机械与电气工程学院·通知公告",
+   "school": "4161013569",
+   "title": "2026届毕业生注意啦：你的团员组织关系转接指南请查收",
+   "url": "https://jdxy.xjy.edu.cn/tzgg/tztg/2065341904607838209.html",
+   "date": "2026-06-06",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2027-01-02T14:34:11.674Z",
+   "unit": "机械与电气工程学院"
+  },
+  {
+   "id": "654903515cd3846b",
+   "sourceId": "me-tzgg",
+   "sourceName": "机械与电气工程学院·通知公告",
+   "school": "4161013569",
+   "title": "关于我校2027届高校毕业生一次性求职补贴申报有关工作的通知",
+   "url": "https://jdxy.xjy.edu.cn/tzgg/tztg/2065331888131735554.html",
+   "date": "2026-06-02",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2027-01-02T14:34:11.674Z",
+   "unit": "机械与电气工程学院"
+  },
+  {
+   "id": "0a1e8c96c535d477",
+   "sourceId": "me-tzgg",
+   "sourceName": "机械与电气工程学院·通知公告",
+   "school": "4161013569",
+   "title": "2026年上半年陕西省全国计算机应用水平考试成绩查询公告",
+   "url": "https://jdxy.xjy.edu.cn/tzgg/tztg/2065315585387986945.html",
+   "date": "2026-05-21",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2027-01-02T14:34:11.674Z",
+   "unit": "机械与电气工程学院"
+  },
+  {
+   "id": "3886cee3638f6d98",
+   "sourceId": "me-tzgg",
+   "sourceName": "机械与电气工程学院·通知公告",
+   "school": "4161013569",
+   "title": "关于做好 2026 届学生毕业资格和学位授予资格审核工作的通知",
+   "url": "https://jdxy.xjy.edu.cn/tzgg/tztg/2052385723589394433.html",
+   "date": "2026-05-06",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2027-01-02T14:34:11.674Z",
+   "unit": "机械与电气工程学院"
+  },
+  {
+   "id": "96f4c6fb43704896",
+   "sourceId": "me-tzgg",
+   "sourceName": "机械与电气工程学院·通知公告",
+   "school": "4161013569",
+   "title": "3月19日开始报名，别忘啦~",
+   "url": "https://jdxy.xjy.edu.cn/tzgg/tztg/2034270768717672450.html",
+   "date": "2026-03-16",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2027-01-02T14:34:11.674Z",
+   "unit": "机械与电气工程学院"
+  },
+  {
+   "id": "4654eeddb16646fc",
+   "sourceId": "transport-tzgg",
+   "sourceName": "交通运输学院·通知公告",
+   "school": "4161013569",
+   "title": "关于开展第五届“长安杯”陕西省大中小学国家安全知识竞赛的通知",
+   "url": "https://jyxy.xjy.edu.cn/xyxw/tzgg/2047364584609742850.html",
+   "date": "2026-03-04",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2027-01-02T14:34:11.674Z",
+   "unit": "交通运输学院"
+  },
+  {
+   "id": "f46c4738e0731df2",
+   "sourceId": "transport-tzgg",
+   "sourceName": "交通运输学院·通知公告",
+   "school": "4161013569",
+   "title": "今天上午9:00开始选课，请勿错过！",
+   "url": "https://jyxy.xjy.edu.cn/xyxw/tzgg/2029213151360233474.html",
+   "date": "2026-02-27",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2027-01-02T14:34:11.674Z",
+   "unit": "交通运输学院"
+  },
+  {
+   "id": "c12c0a3397202f73",
+   "sourceId": "ai-tzgg",
+   "sourceName": "通信与人工智能学院·通知公告",
+   "school": "4161013569",
+   "title": "关于2024-2025学年学校奖学金评选结果公示",
+   "url": "https://znxy.xjy.edu.cn/tzgg/2034513077359128578.html",
+   "date": "2025-12-03",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2027-01-02T14:34:11.674Z",
+   "unit": "通信与人工智能学院"
+  },
+  {
+   "id": "890e4475106d6310",
+   "sourceId": "ai-tzgg",
+   "sourceName": "通信与人工智能学院·通知公告",
+   "school": "4161013569",
+   "title": "关于2025年国家筑梦奖学金评选结果公示",
+   "url": "https://znxy.xjy.edu.cn/tzgg/2034513229255847938.html",
+   "date": "2025-10-30",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2027-01-02T14:34:11.674Z",
+   "unit": "通信与人工智能学院"
+  },
+  {
+   "id": "99e9dbfc7e3fc01d",
+   "sourceId": "ai-tzgg",
+   "sourceName": "通信与人工智能学院·通知公告",
+   "school": "4161013569",
+   "title": "关于2025年国家助学金评选结果公示",
+   "url": "https://znxy.xjy.edu.cn/tzgg/2034514632527360002.html",
+   "date": "2025-10-29",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2027-01-02T14:34:11.674Z",
+   "unit": "通信与人工智能学院"
+  },
+  {
+   "id": "c31fbd3ba9aff034",
+   "sourceId": "ai-tzgg",
+   "sourceName": "通信与人工智能学院·通知公告",
+   "school": "4161013569",
+   "title": "关于2025年国家励志奖学金评选结果公示",
+   "url": "https://znxy.xjy.edu.cn/tzgg/2034512836354420738.html",
+   "date": "2025-10-29",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2027-01-02T14:34:11.674Z",
+   "unit": "通信与人工智能学院"
+  },
+  {
+   "id": "7ff7033ab3287d49",
+   "sourceId": "ai-tzgg",
+   "sourceName": "通信与人工智能学院·通知公告",
+   "school": "4161013569",
+   "title": "关于2024--2025学年国家奖学金评选结果公示",
+   "url": "https://znxy.xjy.edu.cn/tzgg/2034513696899772417.html",
+   "date": "2025-09-18",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2027-01-02T14:34:11.674Z",
+   "unit": "通信与人工智能学院"
+  },
+  {
+   "id": "eac8f9128dd5e8dd",
+   "sourceId": "ai-tzgg",
+   "sourceName": "通信与人工智能学院·通知公告",
+   "school": "4161013569",
+   "title": "中兴通信学院2023届本科毕业设计（论文）答辩具体时间、场地、安排表",
+   "url": "https://znxy.xjy.edu.cn/tzgg/1927643343947341825.html",
+   "date": "2023-05-25",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "attachments": [
+    {
+     "name": "链接：中兴通信学院2023届本科毕业设计（论文）答辩具体时间、场地、安排表",
+     "url": "https://znxy.xjy.edu.cn/upload/txxy/2025/05/28/202505281629217383984.xlsx"
+    }
+   ],
+   "tier": "urgent",
+   "firstSeenAt": "2027-01-02T14:34:11.674Z",
+   "unit": "通信与人工智能学院"
+  },
+  {
+   "id": "a5608292fadeca11",
+   "sourceId": "ai-tzgg",
+   "sourceName": "通信与人工智能学院·通知公告",
+   "school": "4161013569",
+   "title": "西交院校发[2023]19号（关于组织开展第十四届“挑战杯” 陕汽集团陕西省大学生课外学术科技作品竞赛校内选拔赛的通知）",
+   "url": "https://znxy.xjy.edu.cn/tzgg/1927643344761036801.html",
+   "date": "2023-03-07",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2027-01-02T14:34:11.674Z",
+   "unit": "通信与人工智能学院"
+  },
+  {
+   "id": "8ba01bc31c641fec",
+   "sourceId": "ai-tzgg",
+   "sourceName": "通信与人工智能学院·通知公告",
+   "school": "4161013569",
+   "title": "西交院教函〔2023〕13号关于开展2022-2023学年第二学期公共选修课程选课安排的通知",
+   "url": "https://znxy.xjy.edu.cn/tzgg/1927643343091703810.html",
+   "date": "2023-03-07",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2027-01-02T14:34:11.674Z",
+   "unit": "通信与人工智能学院"
+  },
+  {
+   "id": "bb91152e5a7cc984",
+   "sourceId": "ai-tzgg",
+   "sourceName": "通信与人工智能学院·通知公告",
+   "school": "4161013569",
+   "title": "关于2022年陕西省高校教师岗前培训验收暨教师资格教育基础理论知识考试工作的通知",
+   "url": "https://znxy.xjy.edu.cn/tzgg/1927643342873600002.html",
+   "date": "2023-03-07",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2027-01-02T14:34:11.674Z",
+   "unit": "通信与人工智能学院"
+  },
+  {
+   "id": "03eb79a9b4dd72a3",
+   "sourceId": "ai-tzgg",
+   "sourceName": "通信与人工智能学院·通知公告",
+   "school": "4161013569",
+   "title": "西交院教函〔2023〕14号关于2022年下半年全国大学英语四、六级考试加考的通知",
+   "url": "https://znxy.xjy.edu.cn/tzgg/1927643343880232962.html",
+   "date": "2023-03-07",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2027-01-02T14:34:11.674Z",
+   "unit": "通信与人工智能学院"
+  },
+  {
+   "id": "e72a1229c069b091",
+   "sourceId": "ai-tzgg",
+   "sourceName": "通信与人工智能学院·通知公告",
+   "school": "4161013569",
+   "title": "关于做好 2022 年上半年全国大学英语四六级考试报名工作的通知",
+   "url": "https://znxy.xjy.edu.cn/tzgg/1927643340528984066.html",
+   "date": "2022-07-03",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2027-01-02T14:34:11.674Z",
+   "unit": "通信与人工智能学院"
+  },
+  {
+   "id": "80f922ef6227e0f6",
+   "sourceId": "ai-tzgg",
+   "sourceName": "通信与人工智能学院·通知公告",
+   "school": "4161013569",
+   "title": "西交院教函〔2022〕38号关于做好2022年专升本考试报名工作的通知",
+   "url": "https://znxy.xjy.edu.cn/tzgg/1927643341464313858.html",
+   "date": "2022-04-09",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2027-01-02T14:34:11.674Z",
+   "unit": "通信与人工智能学院"
   }
  ]
 }

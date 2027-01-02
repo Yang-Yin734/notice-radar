@@ -3,16 +3,73 @@
  "name": "西安建筑科技大学",
  "province": "陕西省",
  "city": "西安市",
- "generatedAt": "2027-01-02T07:11:33.299Z",
- "total": 1,
+ "generatedAt": "2027-01-02T14:36:41.912Z",
+ "total": 29,
  "bySource": [
+  {
+   "sourceId": "arch-tzgg",
+   "sourceName": "安德学院·通知公告",
+   "count": 7
+  },
+  {
+   "sourceId": "me-tzgg",
+   "sourceName": "机电工程学院·通知公告",
+   "count": 5
+  },
   {
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
    "count": 1
+  },
+  {
+   "sourceId": "materials-tzgg",
+   "sourceName": "材料科学与工程学院·通知公告",
+   "count": 10
+  },
+  {
+   "sourceId": "civil-tzgg",
+   "sourceName": "土木工程学院·通知公告",
+   "count": 5
+  },
+  {
+   "sourceId": "marxism-tzgg",
+   "sourceName": "马克思主义学院·通知公告",
+   "count": 1
   }
  ],
  "units": [
+  {
+   "id": "材料科学与工程学院",
+   "name": "材料科学与工程学院",
+   "sources": [
+    "材料科学与工程学院·通知公告"
+   ],
+   "count": 10
+  },
+  {
+   "id": "安德学院",
+   "name": "安德学院",
+   "sources": [
+    "安德学院·通知公告"
+   ],
+   "count": 7
+  },
+  {
+   "id": "机电工程学院",
+   "name": "机电工程学院",
+   "sources": [
+    "机电工程学院·通知公告"
+   ],
+   "count": 5
+  },
+  {
+   "id": "土木工程学院",
+   "name": "土木工程学院",
+   "sources": [
+    "土木工程学院·通知公告"
+   ],
+   "count": 5
+  },
   {
    "id": "教务",
    "name": "教务",
@@ -22,38 +79,16 @@
    "count": 1
   },
   {
-   "id": "安德学院",
-   "name": "安德学院",
-   "sources": [],
-   "count": 0
-  },
-  {
-   "id": "材料科学与工程学院",
-   "name": "材料科学与工程学院",
-   "sources": [],
-   "count": 0
-  },
-  {
-   "id": "机电工程学院",
-   "name": "机电工程学院",
-   "sources": [],
-   "count": 0
+   "id": "马克思主义学院",
+   "name": "马克思主义学院",
+   "sources": [
+    "马克思主义学院·通知公告"
+   ],
+   "count": 1
   },
   {
    "id": "坎特伯雷国际理工学院",
    "name": "坎特伯雷国际理工学院",
-   "sources": [],
-   "count": 0
-  },
-  {
-   "id": "马克思主义学院",
-   "name": "马克思主义学院",
-   "sources": [],
-   "count": 0
-  },
-  {
-   "id": "土木工程学院",
-   "name": "土木工程学院",
    "sources": [],
    "count": 0
   }
@@ -105,14 +140,218 @@
  "sourceChecks": {
   "jwc-tzgg": {
    "name": "教务·通知公告",
-   "checkedAt": "2026-12-28T11:24:40.768Z",
-   "lastSuccessAt": "2026-12-28T11:24:40.768Z",
+   "checkedAt": "2027-01-02T14:31:45.049Z",
+   "lastSuccessAt": "2027-01-02T14:31:45.049Z",
    "outcome": "ok",
    "status": 200,
    "items": 20
+  },
+  "arch-tzgg": {
+   "name": "安德学院·通知公告",
+   "checkedAt": "2027-01-02T14:31:42.121Z",
+   "lastSuccessAt": "2027-01-02T14:31:42.121Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 15
+  },
+  "materials-tzgg": {
+   "name": "材料科学与工程学院·通知公告",
+   "checkedAt": "2027-01-02T14:31:42.121Z",
+   "lastSuccessAt": "2027-01-02T14:31:42.121Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 15
+  },
+  "civil-tzgg": {
+   "name": "土木工程学院·通知公告",
+   "checkedAt": "2027-01-02T14:31:42.121Z",
+   "lastSuccessAt": "2027-01-02T14:31:42.121Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 23
+  },
+  "marxism-tzgg": {
+   "name": "马克思主义学院·通知公告",
+   "checkedAt": "2027-01-02T14:31:42.121Z",
+   "lastSuccessAt": "2027-01-02T14:31:42.121Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 20
+  },
+  "me-tzgg": {
+   "name": "机电工程学院·通知公告",
+   "checkedAt": "2027-01-02T14:31:42.121Z",
+   "lastSuccessAt": "2027-01-02T14:31:42.121Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 59
+  },
+  "isei-tzgg": {
+   "name": "坎特伯雷国际理工学院·通知公告",
+   "checkedAt": "2027-01-02T14:31:42.121Z",
+   "lastSuccessAt": "2027-01-02T14:31:42.121Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 6
   }
  },
  "items": [
+  {
+   "id": "b1b0c29edaad1e76",
+   "sourceId": "arch-tzgg",
+   "sourceName": "安德学院·通知公告",
+   "school": "4161010703",
+   "title": "安德学院2027年优秀本科毕业生免试攻读硕士研究生推荐名单公示",
+   "url": "https://ande.xauat.edu.cn/info/1045/13419.htm",
+   "date": "2026-09-10",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2027-01-02T14:31:42.193Z",
+   "unit": "安德学院"
+  },
+  {
+   "id": "0a855d4743f58991",
+   "sourceId": "arch-tzgg",
+   "sourceName": "安德学院·通知公告",
+   "school": "4161010703",
+   "title": "安德学院2027届推免生双创竞赛加分认定结果公示",
+   "url": "https://ande.xauat.edu.cn/info/1045/13409.htm",
+   "date": "2026-09-10",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2027-01-02T14:31:42.193Z",
+   "unit": "安德学院"
+  },
+  {
+   "id": "233d63adf04644c3",
+   "sourceId": "arch-tzgg",
+   "sourceName": "安德学院·通知公告",
+   "school": "4161010703",
+   "title": "招生工作|安德学院2026级硕士研究生自主招生拟录取情况公示",
+   "url": "https://ande.xauat.edu.cn/info/1045/13379.htm",
+   "date": "2026-09-01",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2027-01-02T14:31:42.193Z",
+   "unit": "安德学院"
+  },
+  {
+   "id": "5443836eb10e9aec",
+   "sourceId": "me-tzgg",
+   "sourceName": "机电工程学院·通知公告",
+   "school": "4161010703",
+   "title": "机电工程学院2026年转专业工作实施办法",
+   "url": "https://jdxy.xauat.edu.cn/info/1030/14966.htm",
+   "date": "2026-06-15",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2027-01-02T14:31:42.193Z",
+   "unit": "机电工程学院"
+  },
+  {
+   "id": "4527a647073da342",
+   "sourceId": "me-tzgg",
+   "sourceName": "机电工程学院·通知公告",
+   "school": "4161010703",
+   "title": "机电工程学院2026年研究生奖（助）学金管理办法修订公示结果说明",
+   "url": "https://jdxy.xauat.edu.cn/info/1030/14906.htm",
+   "date": "2026-06-04",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2027-01-02T14:31:42.193Z",
+   "unit": "机电工程学院"
+  },
+  {
+   "id": "e234b7efb469d79d",
+   "sourceId": "me-tzgg",
+   "sourceName": "机电工程学院·通知公告",
+   "school": "4161010703",
+   "title": "机电工程学院 2026 年研究生奖（助）学金管理办法修订公示",
+   "url": "https://jdxy.xauat.edu.cn/info/1030/14886.htm",
+   "date": "2026-05-26",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2027-01-02T14:31:42.193Z",
+   "unit": "机电工程学院"
+  },
+  {
+   "id": "917fa922ff1748f0",
+   "sourceId": "arch-tzgg",
+   "sourceName": "安德学院·通知公告",
+   "school": "4161010703",
+   "title": "安德学院2026届本科毕业生毕业/授位条件、延期毕业要求及办理程序",
+   "url": "https://ande.xauat.edu.cn/info/1045/12378.htm",
+   "date": "2026-04-21",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "attachments": [
+    {
+     "name": "安德学院本科生延期毕业结业手续办理相关表格.rar",
+     "url": "https://ande.xauat.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=2009119189&wbfileid=4B10DBD74D0D6CA922B90E133E74DE19"
+    }
+   ],
+   "tier": "digest",
+   "firstSeenAt": "2027-01-02T14:31:42.193Z",
+   "unit": "安德学院"
+  },
+  {
+   "id": "9178155a33f30db4",
+   "sourceId": "arch-tzgg",
+   "sourceName": "安德学院·通知公告",
+   "school": "4161010703",
+   "title": "安德学院推荐2026年优秀本科毕业生免试攻读硕士研究生名单递补公示",
+   "url": "https://ande.xauat.edu.cn/info/1045/7848.htm",
+   "date": "2025-09-17",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2027-01-02T14:31:42.193Z",
+   "unit": "安德学院"
+  },
+  {
+   "id": "a0e3acd2105c1844",
+   "sourceId": "arch-tzgg",
+   "sourceName": "安德学院·通知公告",
+   "school": "4161010703",
+   "title": "公示公告│安德学院推荐2026年优秀本科毕业生免试攻读硕士研究生名单公示",
+   "url": "https://ande.xauat.edu.cn/info/1045/7798.htm",
+   "date": "2025-09-10",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2027-01-02T14:31:42.193Z",
+   "unit": "安德学院"
+  },
+  {
+   "id": "f15fdf4cd6bae900",
+   "sourceId": "arch-tzgg",
+   "sourceName": "安德学院·通知公告",
+   "school": "4161010703",
+   "title": "公示公告│安德学院2026年推荐优秀毕业生免试攻读研究生双创竞赛加分认定公示",
+   "url": "https://ande.xauat.edu.cn/info/1045/7828.htm",
+   "date": "2025-09-10",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2027-01-02T14:31:42.193Z",
+   "unit": "安德学院"
+  },
   {
    "id": "4e470d6af0d8d604",
    "sourceId": "jwc-tzgg",
@@ -127,6 +366,290 @@
    "tier": "urgent",
    "firstSeenAt": "2026-12-28T11:24:40.772Z",
    "unit": "教务"
+  },
+  {
+   "id": "7c157fa048d02c39",
+   "sourceId": "materials-tzgg",
+   "sourceName": "材料科学与工程学院·通知公告",
+   "school": "4161010703",
+   "title": "材料科学与工程学院 2026—2027学年国家助学金拟资助学生名单公示",
+   "url": "https://clxy.xauat.edu.cn/info/1421/18042.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2027-11-06",
+   "attachments": [
+    {
+     "name": "2026材料科学与工程学院助学金公示.pdf",
+     "url": "https://clxy.xauat.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=2142854061&wbfileid=EBDC881E1F3D60F3E8269597FB0A1AF4"
+    }
+   ],
+   "tier": "urgent",
+   "firstSeenAt": "2027-01-02T14:31:42.193Z",
+   "unit": "材料科学与工程学院"
+  },
+  {
+   "id": "ef26a44a51320d8f",
+   "sourceId": "materials-tzgg",
+   "sourceName": "材料科学与工程学院·通知公告",
+   "school": "4161010703",
+   "title": "材料科学与工程学院2026年攻读博士学位研究生综合考核及录取工作办法",
+   "url": "https://clxy.xauat.edu.cn/info/1421/17641.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2027-01-02T14:31:42.193Z",
+   "unit": "材料科学与工程学院"
+  },
+  {
+   "id": "b70c7dda542be7d6",
+   "sourceId": "materials-tzgg",
+   "sourceName": "材料科学与工程学院·通知公告",
+   "school": "4161010703",
+   "title": "材料科学与工程学院2026年硕士研究生一志愿拟录取公示名单（不含推免）",
+   "url": "https://clxy.xauat.edu.cn/info/1421/17501.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2027-01-02T14:31:42.193Z",
+   "unit": "材料科学与工程学院"
+  },
+  {
+   "id": "8c6c56fb970dbf6c",
+   "sourceId": "materials-tzgg",
+   "sourceName": "材料科学与工程学院·通知公告",
+   "school": "4161010703",
+   "title": "关于材料科学与工程学院2026版本科人才培养方案的公示",
+   "url": "https://clxy.xauat.edu.cn/info/1721/18272.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "attachments": [
+    {
+     "name": "2026版培养方案.rar",
+     "url": "https://clxy.xauat.edu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=2142854061&wbfileid=7CFF60954D97C202A9B8FE6027595F20"
+    }
+   ],
+   "tier": "digest",
+   "firstSeenAt": "2027-01-02T14:31:42.193Z",
+   "unit": "材料科学与工程学院"
+  },
+  {
+   "id": "51deea97a530f47b",
+   "sourceId": "materials-tzgg",
+   "sourceName": "材料科学与工程学院·通知公告",
+   "school": "4161010703",
+   "title": "材料科学与工程学院关于2026届毕业生毕业资格审核相关事宜的公告",
+   "url": "https://clxy.xauat.edu.cn/info/1721/17601.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2027-06-12",
+   "tier": "digest",
+   "firstSeenAt": "2027-01-02T14:31:42.193Z",
+   "unit": "材料科学与工程学院"
+  },
+  {
+   "id": "64a3a2d0333d0f8d",
+   "sourceId": "materials-tzgg",
+   "sourceName": "材料科学与工程学院·通知公告",
+   "school": "4161010703",
+   "title": "2025级资源循环科学与工程专业本科培养方案",
+   "url": "https://clxy.xauat.edu.cn/info/1721/15681.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2027-01-02T14:31:42.193Z",
+   "unit": "材料科学与工程学院"
+  },
+  {
+   "id": "9a6e59e102331f9a",
+   "sourceId": "materials-tzgg",
+   "sourceName": "材料科学与工程学院·通知公告",
+   "school": "4161010703",
+   "title": "2025级功能材料专业本科培养方案",
+   "url": "https://clxy.xauat.edu.cn/info/1721/15691.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2027-01-02T14:31:42.193Z",
+   "unit": "材料科学与工程学院"
+  },
+  {
+   "id": "cb0407dd7d50e36c",
+   "sourceId": "materials-tzgg",
+   "sourceName": "材料科学与工程学院·通知公告",
+   "school": "4161010703",
+   "title": "2025级材料科学与工程专业（本硕）本科培养方案",
+   "url": "https://clxy.xauat.edu.cn/info/1721/15701.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2027-01-02T14:31:42.193Z",
+   "unit": "材料科学与工程学院"
+  },
+  {
+   "id": "931e4a9ff48a2663",
+   "sourceId": "materials-tzgg",
+   "sourceName": "材料科学与工程学院·通知公告",
+   "school": "4161010703",
+   "title": "2025级纳米材料与技术专业本科培养方案",
+   "url": "https://clxy.xauat.edu.cn/info/1721/15711.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2027-01-02T14:31:42.193Z",
+   "unit": "材料科学与工程学院"
+  },
+  {
+   "id": "25c783cd49920258",
+   "sourceId": "materials-tzgg",
+   "sourceName": "材料科学与工程学院·通知公告",
+   "school": "4161010703",
+   "title": "材料科学与工程学院2026级博士研究生拟录取名单公示",
+   "url": "https://clxy.xauat.edu.cn/info/1781/17841.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2027-01-02T14:31:42.193Z",
+   "unit": "材料科学与工程学院"
+  },
+  {
+   "id": "372cc9b9429e5a3b",
+   "sourceId": "civil-tzgg",
+   "sourceName": "土木工程学院·通知公告",
+   "school": "4161010703",
+   "title": "学位工作",
+   "url": "https://civil.xauat.edu.cn/yjspy1/xwgz/xwdt.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2027-01-02T14:31:42.193Z",
+   "unit": "土木工程学院"
+  },
+  {
+   "id": "7550495ea45d5ac9",
+   "sourceId": "civil-tzgg",
+   "sourceName": "土木工程学院·通知公告",
+   "school": "4161010703",
+   "title": "土木工程学院2026年攻读博士学位研究生补录结果公示",
+   "url": "https://civil.xauat.edu.cn/info/1044/41411.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2027-01-02T14:31:42.193Z",
+   "unit": "土木工程学院"
+  },
+  {
+   "id": "ed381402a2c9bf0d",
+   "sourceId": "civil-tzgg",
+   "sourceName": "土木工程学院·通知公告",
+   "school": "4161010703",
+   "title": "土木工程学院2026年博士拟录取情况公示",
+   "url": "https://civil.xauat.edu.cn/info/1044/41151.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2027-01-02T14:31:42.193Z",
+   "unit": "土木工程学院"
+  },
+  {
+   "id": "80bc1cb8795a9d5f",
+   "sourceId": "civil-tzgg",
+   "sourceName": "土木工程学院·通知公告",
+   "school": "4161010703",
+   "title": "2026年土木工程学院进入博士综合考核考生名单",
+   "url": "https://civil.xauat.edu.cn/info/1044/40971.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2027-01-02T14:31:42.193Z",
+   "unit": "土木工程学院"
+  },
+  {
+   "id": "e0f58e28e1256072",
+   "sourceId": "civil-tzgg",
+   "sourceName": "土木工程学院·通知公告",
+   "school": "4161010703",
+   "title": "土木工程学院2026年硕士研究生调剂复试拟录取名单公示",
+   "url": "https://civil.xauat.edu.cn/info/1044/40941.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2027-01-02T14:31:42.193Z",
+   "unit": "土木工程学院"
+  },
+  {
+   "id": "bfef9234827a92c0",
+   "sourceId": "marxism-tzgg",
+   "sourceName": "马克思主义学院·通知公告",
+   "school": "4161010703",
+   "title": "陕西省大中小学思想政治工作协同创新研究中心关于中学立德树人工作专项课题拟立项项目公示",
+   "url": "https://mkszyxy.xauat.edu.cn/info/1057/14842.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2027-01-02T14:31:42.193Z",
+   "unit": "马克思主义学院"
+  },
+  {
+   "id": "b4f60f6957c4aa2f",
+   "sourceId": "me-tzgg",
+   "sourceName": "机电工程学院·通知公告",
+   "school": "4161010703",
+   "title": "培养方案",
+   "url": "https://jdxy.xauat.edu.cn/yjspy/pyfa.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2027-01-02T14:31:42.193Z",
+   "unit": "机电工程学院"
+  },
+  {
+   "id": "135a5762133bd020",
+   "sourceId": "me-tzgg",
+   "sourceName": "机电工程学院·通知公告",
+   "school": "4161010703",
+   "title": "学位点",
+   "url": "https://jdxy.xauat.edu.cn/xkjs/xwd.htm",
+   "date": null,
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2027-01-02T14:31:42.193Z",
+   "unit": "机电工程学院"
   }
  ]
 }

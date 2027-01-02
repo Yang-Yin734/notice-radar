@@ -3,9 +3,39 @@
  "name": "陕西服装工程学院",
  "province": "陕西省",
  "city": "咸阳市",
- "generatedAt": "2027-01-02T07:11:33.299Z",
- "total": 12,
+ "generatedAt": "2027-01-02T14:36:41.912Z",
+ "total": 43,
  "bySource": [
+  {
+   "sourceId": "education-tzgg",
+   "sourceName": "教育学院·通知公告",
+   "count": 5
+  },
+  {
+   "sourceId": "info-tzgg",
+   "sourceName": "信息工程学院·通知公告",
+   "count": 5
+  },
+  {
+   "sourceId": "fzxy-tzgg",
+   "sourceName": "服装学院·通知公告",
+   "count": 7
+  },
+  {
+   "sourceId": "econ-tzgg",
+   "sourceName": "经济管理学院·通知公告",
+   "count": 5
+  },
+  {
+   "sourceId": "zgxy-tzgg",
+   "sourceName": "应用技术学院·通知公告",
+   "count": 6
+  },
+  {
+   "sourceId": "art-tzgg",
+   "sourceName": "艺术设计学院·通知公告",
+   "count": 3
+  },
   {
    "sourceId": "jwc-tzgg",
    "sourceName": "教务·通知公告",
@@ -24,38 +54,50 @@
   {
    "id": "服装学院",
    "name": "服装学院",
-   "sources": [],
-   "count": 0
-  },
-  {
-   "id": "教育学院",
-   "name": "教育学院",
-   "sources": [],
-   "count": 0
-  },
-  {
-   "id": "经济管理学院",
-   "name": "经济管理学院",
-   "sources": [],
-   "count": 0
-  },
-  {
-   "id": "信息工程学院",
-   "name": "信息工程学院",
-   "sources": [],
-   "count": 0
-  },
-  {
-   "id": "艺术设计学院",
-   "name": "艺术设计学院",
-   "sources": [],
-   "count": 0
+   "sources": [
+    "服装学院·通知公告"
+   ],
+   "count": 7
   },
   {
    "id": "应用技术学院",
    "name": "应用技术学院",
-   "sources": [],
-   "count": 0
+   "sources": [
+    "应用技术学院·通知公告"
+   ],
+   "count": 6
+  },
+  {
+   "id": "教育学院",
+   "name": "教育学院",
+   "sources": [
+    "教育学院·通知公告"
+   ],
+   "count": 5
+  },
+  {
+   "id": "经济管理学院",
+   "name": "经济管理学院",
+   "sources": [
+    "经济管理学院·通知公告"
+   ],
+   "count": 5
+  },
+  {
+   "id": "信息工程学院",
+   "name": "信息工程学院",
+   "sources": [
+    "信息工程学院·通知公告"
+   ],
+   "count": 5
+  },
+  {
+   "id": "艺术设计学院",
+   "name": "艺术设计学院",
+   "sources": [
+    "艺术设计学院·通知公告"
+   ],
+   "count": 3
   }
  ],
  "sourceCatalog": [
@@ -105,14 +147,537 @@
  "sourceChecks": {
   "jwc-tzgg": {
    "name": "教务·通知公告",
-   "checkedAt": "2026-12-28T11:24:44.759Z",
-   "lastSuccessAt": "2026-12-28T11:24:44.759Z",
+   "checkedAt": "2027-01-02T14:34:01.316Z",
+   "lastSuccessAt": "2027-01-02T14:34:01.316Z",
    "outcome": "ok",
    "status": 200,
    "items": 12
+  },
+  "info-tzgg": {
+   "name": "信息工程学院·通知公告",
+   "checkedAt": "2027-01-02T14:33:59.640Z",
+   "lastSuccessAt": "2027-01-02T14:33:59.640Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 24
+  },
+  "art-tzgg": {
+   "name": "艺术设计学院·通知公告",
+   "checkedAt": "2027-01-02T14:33:59.640Z",
+   "lastSuccessAt": "2027-01-02T14:33:59.640Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 29
+  },
+  "fzxy-tzgg": {
+   "name": "服装学院·通知公告",
+   "checkedAt": "2027-01-02T14:33:59.640Z",
+   "lastSuccessAt": "2027-01-02T14:33:59.640Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 29
+  },
+  "zgxy-tzgg": {
+   "name": "应用技术学院·通知公告",
+   "checkedAt": "2027-01-02T14:33:59.640Z",
+   "lastSuccessAt": "2027-01-02T14:33:59.640Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 23
+  },
+  "econ-tzgg": {
+   "name": "经济管理学院·通知公告",
+   "checkedAt": "2027-01-02T14:33:59.640Z",
+   "lastSuccessAt": "2027-01-02T14:33:59.640Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 24
+  },
+  "education-tzgg": {
+   "name": "教育学院·通知公告",
+   "checkedAt": "2027-01-02T14:33:59.640Z",
+   "lastSuccessAt": "2027-01-02T14:33:59.640Z",
+   "outcome": "ok",
+   "status": 200,
+   "items": 29
   }
  },
  "items": [
+  {
+   "id": "5c5958af24c48228",
+   "sourceId": "education-tzgg",
+   "sourceName": "教育学院·通知公告",
+   "school": "4161013125",
+   "title": "关于我院2026年度科研工作量积分公示",
+   "url": "https://jyxy.sxfu.cn/info/1008/13981.htm",
+   "date": "2026-12-21",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2027-01-02T14:33:59.718Z",
+   "unit": "教育学院"
+  },
+  {
+   "id": "41ab5543d9438a1c",
+   "sourceId": "info-tzgg",
+   "sourceName": "信息工程学院·通知公告",
+   "school": "4161013125",
+   "title": "信息工程学院2026年度教职工科研工作量公示",
+   "url": "https://xxgcxy.sxfu.cn/info/1008/15267.htm",
+   "date": "2026-12-18",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "attachments": [
+    {
+     "name": "附件2：陕西服装工程学院2026年度教师科研工作完成情况统计表.pdf",
+     "url": "https://xxgcxy.sxfu.cn/system/_content/download.jsp?urltype=news.DownloadAttachUrl&owner=1997757476&wbfileid=0E65BD4FB21A2606A03E785FB8350080"
+    }
+   ],
+   "tier": "digest",
+   "firstSeenAt": "2027-01-02T14:33:59.718Z",
+   "unit": "信息工程学院"
+  },
+  {
+   "id": "6e93480244737e4a",
+   "sourceId": "info-tzgg",
+   "sourceName": "信息工程学院·通知公告",
+   "school": "4161013125",
+   "title": "关于信息工程学院2027年陕西省哲学社会科学研究专项一般项目、青年项目申报评审结果公示",
+   "url": "https://xxgcxy.sxfu.cn/info/1008/15217.htm",
+   "date": "2026-12-11",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "actionUrl": "https://xxgcxy.sxfu.cn/info/1008/15307.htm",
+   "tier": "digest",
+   "firstSeenAt": "2027-01-02T14:33:59.718Z",
+   "unit": "信息工程学院"
+  },
+  {
+   "id": "16dd551c8bcd2bba",
+   "sourceId": "education-tzgg",
+   "sourceName": "教育学院·通知公告",
+   "school": "4161013125",
+   "title": "关于陕西省哲学社会科学研究专项申报项目拟推荐名单的公示",
+   "url": "https://jyxy.sxfu.cn/info/1008/13931.htm",
+   "date": "2026-12-11",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2027-01-02T14:33:59.718Z",
+   "unit": "教育学院"
+  },
+  {
+   "id": "e4ef702975627f6e",
+   "sourceId": "info-tzgg",
+   "sourceName": "信息工程学院·通知公告",
+   "school": "4161013125",
+   "title": "信息工程学院关于“智能通信终端测试”微专业招生报名的通知",
+   "url": "https://xxgcxy.sxfu.cn/info/1008/15307.htm",
+   "date": "2026-11-20",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "deadline": "2026-11-27",
+   "actionUrl": "https://xxgcxy.sxfu.cn/info/1008/15217.htm",
+   "tier": "digest",
+   "firstSeenAt": "2027-01-02T14:33:59.718Z",
+   "unit": "信息工程学院"
+  },
+  {
+   "id": "58b3ef1d20315f6b",
+   "sourceId": "fzxy-tzgg",
+   "sourceName": "服装学院·通知公告",
+   "school": "4161013125",
+   "title": "服装学院关于\"课程思政\"教学竞赛结果的公示",
+   "url": "https://fzxy.sxfu.cn/info/1008/20161.htm",
+   "date": "2026-09-23",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2027-01-02T14:33:59.718Z",
+   "unit": "服装学院"
+  },
+  {
+   "id": "e210ce4c711cd030",
+   "sourceId": "info-tzgg",
+   "sourceName": "信息工程学院·通知公告",
+   "school": "4161013125",
+   "title": "信息工程学院2025-2026学年国家奖学金评选学生名单公示",
+   "url": "https://xxgcxy.sxfu.cn/info/1008/14347.htm",
+   "date": "2026-09-20",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2027-01-02T14:33:59.718Z",
+   "unit": "信息工程学院"
+  },
+  {
+   "id": "844c092b01f913c0",
+   "sourceId": "info-tzgg",
+   "sourceName": "信息工程学院·通知公告",
+   "school": "4161013125",
+   "title": "信息工程学院关于课程思政教学竞赛结果的公示",
+   "url": "https://xxgcxy.sxfu.cn/info/1008/14367.htm",
+   "date": "2026-09-20",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2027-01-02T14:33:59.718Z",
+   "unit": "信息工程学院"
+  },
+  {
+   "id": "10259361bd65b612",
+   "sourceId": "econ-tzgg",
+   "sourceName": "经济管理学院·通知公告",
+   "school": "4161013125",
+   "title": "经济管理学院关于课程思政教学竞赛结果的公示",
+   "url": "https://jjglxy.sxfu.cn/info/1008/8022.htm",
+   "date": "2026-09-17",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2027-01-02T14:33:59.718Z",
+   "unit": "经济管理学院"
+  },
+  {
+   "id": "7debc590f7a34a6a",
+   "sourceId": "zgxy-tzgg",
+   "sourceName": "应用技术学院·通知公告",
+   "school": "4161013125",
+   "title": "陕西服装工程学院关于拟推荐2026年省级职业教育课程思政精品课程的公示",
+   "url": "https://zgxy.sxfu.cn/info/1009/4253.htm",
+   "date": "2026-09-14",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2027-01-02T14:33:59.718Z",
+   "unit": "应用技术学院"
+  },
+  {
+   "id": "ff8bf843eaae12d5",
+   "sourceId": "fzxy-tzgg",
+   "sourceName": "服装学院·通知公告",
+   "school": "4161013125",
+   "title": "关于服装学院2026年度教育教学改革研究项目评审结果的公示",
+   "url": "https://fzxy.sxfu.cn/info/1008/19911.htm",
+   "date": "2026-06-22",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "actionUrl": "http://mail.sxfu.cn/",
+   "tier": "digest",
+   "firstSeenAt": "2027-01-02T14:33:59.718Z",
+   "unit": "服装学院"
+  },
+  {
+   "id": "5d6759a891bd2559",
+   "sourceId": "econ-tzgg",
+   "sourceName": "经济管理学院·通知公告",
+   "school": "4161013125",
+   "title": "关于举办2026年一带一路暨金砖国家技能发展与技术创新大赛—第三届数智营销实战竞赛校级选拔赛的通知",
+   "url": "https://jjglxy.sxfu.cn/info/1008/7612.htm",
+   "date": "2026-06-11",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2027-01-02T14:33:59.718Z",
+   "unit": "经济管理学院"
+  },
+  {
+   "id": "bd8eb89c05c727b1",
+   "sourceId": "fzxy-tzgg",
+   "sourceName": "服装学院·通知公告",
+   "school": "4161013125",
+   "title": "2026届服装学院本科优秀毕业论文（设计）评选结果公示",
+   "url": "https://fzxy.sxfu.cn/info/1008/19891.htm",
+   "date": "2026-06-02",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2027-01-02T14:33:59.718Z",
+   "unit": "服装学院"
+  },
+  {
+   "id": "82f4b7719e353cfa",
+   "sourceId": "art-tzgg",
+   "sourceName": "艺术设计学院·通知公告",
+   "school": "4161013125",
+   "title": "关于举办第19届全国三维数字化创新设计大赛(年度竞赛)校内选拔赛的通知",
+   "url": "https://yssjxy.sxfu.cn/info/1008/17871.htm",
+   "date": "2026-05-19",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2027-01-02T14:33:59.718Z",
+   "unit": "艺术设计学院"
+  },
+  {
+   "id": "fae1e3325a2209b8",
+   "sourceId": "econ-tzgg",
+   "sourceName": "经济管理学院·通知公告",
+   "school": "4161013125",
+   "title": "关于举办2026年全国高校商业精英挑战赛会计与商业管理案例竞赛知识赛校赛的通知",
+   "url": "https://jjglxy.sxfu.cn/info/1008/7102.htm",
+   "date": "2026-04-08",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2027-01-02T14:33:59.718Z",
+   "unit": "经济管理学院"
+  },
+  {
+   "id": "b1ebc0fad7d97d9d",
+   "sourceId": "econ-tzgg",
+   "sourceName": "经济管理学院·通知公告",
+   "school": "4161013125",
+   "title": "2026年教育部认可的全国大学生学科竞赛目录清单",
+   "url": "https://jjglxy.sxfu.cn/info/1008/6962.htm",
+   "date": "2026-03-26",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2027-01-02T14:33:59.718Z",
+   "unit": "经济管理学院"
+  },
+  {
+   "id": "c664a499fd16fb26",
+   "sourceId": "zgxy-tzgg",
+   "sourceName": "应用技术学院·通知公告",
+   "school": "4161013125",
+   "title": "关于2026届毕业生岗位实习的公示",
+   "url": "https://zgxy.sxfu.cn/info/1009/3713.htm",
+   "date": "2025-12-29",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2027-01-02T14:33:59.718Z",
+   "unit": "应用技术学院"
+  },
+  {
+   "id": "96f5af6245fa5dd3",
+   "sourceId": "zgxy-tzgg",
+   "sourceName": "应用技术学院·通知公告",
+   "school": "4161013125",
+   "title": "关于2025年高职（专科）校级优质课程的公示",
+   "url": "https://zgxy.sxfu.cn/info/1009/2953.htm",
+   "date": "2025-12-03",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2027-01-02T14:33:59.718Z",
+   "unit": "应用技术学院"
+  },
+  {
+   "id": "3c00adde60360c40",
+   "sourceId": "zgxy-tzgg",
+   "sourceName": "应用技术学院·通知公告",
+   "school": "4161013125",
+   "title": "关于高职（专科）校级学生职业技能大赛拟获奖名单的公示",
+   "url": "https://zgxy.sxfu.cn/info/1009/2963.htm",
+   "date": "2025-12-03",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2027-01-02T14:33:59.718Z",
+   "unit": "应用技术学院"
+  },
+  {
+   "id": "222e07e74e2b8bf7",
+   "sourceId": "zgxy-tzgg",
+   "sourceName": "应用技术学院·通知公告",
+   "school": "4161013125",
+   "title": "关于应用技术学院2025年度教师系列职称评审资格审核通过人员的公示",
+   "url": "https://zgxy.sxfu.cn/info/1009/2733.htm",
+   "date": "2025-10-10",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2027-01-02T14:33:59.718Z",
+   "unit": "应用技术学院"
+  },
+  {
+   "id": "300e9029d645391f",
+   "sourceId": "fzxy-tzgg",
+   "sourceName": "服装学院·通知公告",
+   "school": "4161013125",
+   "title": "2025届服装学院本科优秀毕业论文（设计）评选结果公示",
+   "url": "https://fzxy.sxfu.cn/info/1008/17991.htm",
+   "date": "2025-06-06",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2027-01-02T14:33:59.718Z",
+   "unit": "服装学院"
+  },
+  {
+   "id": "c9318a01d6c9e322",
+   "sourceId": "econ-tzgg",
+   "sourceName": "经济管理学院·通知公告",
+   "school": "4161013125",
+   "title": "2025一带一路暨金砖国家技能发展与技术创新大赛之企业数智化管理赛项竞赛通知",
+   "url": "https://jjglxy.sxfu.cn/info/1008/5552.htm",
+   "date": "2025-06-04",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2027-01-02T14:33:59.718Z",
+   "unit": "经济管理学院"
+  },
+  {
+   "id": "ef57cd66351f78f0",
+   "sourceId": "art-tzgg",
+   "sourceName": "艺术设计学院·通知公告",
+   "school": "4161013125",
+   "title": "赛事通知丨2025年B类以上学科竞赛信息一览表",
+   "url": "https://yssjxy.sxfu.cn/info/1008/15251.htm",
+   "date": "2024-12-31",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2027-01-02T14:33:59.718Z",
+   "unit": "艺术设计学院"
+  },
+  {
+   "id": "e7cfd5752a6df132",
+   "sourceId": "fzxy-tzgg",
+   "sourceName": "服装学院·通知公告",
+   "school": "4161013125",
+   "title": "2024届服装学院本科优秀毕业论文（设计）评选结果公示",
+   "url": "https://fzxy.sxfu.cn/info/1008/14801.htm",
+   "date": "2024-06-11",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2027-01-02T14:33:59.718Z",
+   "unit": "服装学院"
+  },
+  {
+   "id": "e69f653024c16384",
+   "sourceId": "education-tzgg",
+   "sourceName": "教育学院·通知公告",
+   "school": "4161013125",
+   "title": "教育学院关于2024届校级优秀毕业论文优秀指导老师名单公示",
+   "url": "https://jyxy.sxfu.cn/info/1008/11471.htm",
+   "date": "2024-06-10",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2027-01-02T14:33:59.718Z",
+   "unit": "教育学院"
+  },
+  {
+   "id": "19a1d40231a856e7",
+   "sourceId": "education-tzgg",
+   "sourceName": "教育学院·通知公告",
+   "school": "4161013125",
+   "title": "教育学院2023年发展团员名单公示",
+   "url": "https://jyxy.sxfu.cn/info/1008/1541.htm",
+   "date": "2023-04-27",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2027-01-02T14:33:59.718Z",
+   "unit": "教育学院"
+  },
+  {
+   "id": "21ce141363f95099",
+   "sourceId": "education-tzgg",
+   "sourceName": "教育学院·通知公告",
+   "school": "4161013125",
+   "title": "教育学院2021-2022学年\"五四\"表彰公示",
+   "url": "https://jyxy.sxfu.cn/info/1008/1536.htm",
+   "date": "2022-04-29",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2027-01-02T14:33:59.718Z",
+   "unit": "教育学院"
+  },
+  {
+   "id": "0c8c8264892a0c19",
+   "sourceId": "art-tzgg",
+   "sourceName": "艺术设计学院·通知公告",
+   "school": "4161013125",
+   "title": "关于全国大学英语竞赛初赛通知",
+   "url": "https://yssjxy.sxfu.cn/info/1008/1018.htm",
+   "date": "2021-04-23",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2027-01-02T14:33:59.718Z",
+   "unit": "艺术设计学院"
+  },
+  {
+   "id": "053e78ad181c7841",
+   "sourceId": "fzxy-tzgg",
+   "sourceName": "服装学院·通知公告",
+   "school": "4161013125",
+   "title": "服装学院2019—2020学年国家励志奖学金获奖学生公示名单",
+   "url": "https://fzxy.sxfu.cn/info/1008/1018.htm",
+   "date": "2020-11-19",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2027-01-02T14:33:59.718Z",
+   "unit": "服装学院"
+  },
+  {
+   "id": "005415529232ef31",
+   "sourceId": "fzxy-tzgg",
+   "sourceName": "服装学院·通知公告",
+   "school": "4161013125",
+   "title": "关于服装学院评选2019-2020学年评优推荐名单",
+   "url": "https://fzxy.sxfu.cn/info/1008/1017.htm",
+   "date": "2020-11-07",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "urgent",
+   "firstSeenAt": "2027-01-02T14:33:59.718Z",
+   "unit": "服装学院"
+  },
+  {
+   "id": "6cd339cbe3327cd4",
+   "sourceId": "zgxy-tzgg",
+   "sourceName": "应用技术学院·通知公告",
+   "school": "4161013125",
+   "title": "关于公示2020年校级教学名师、教学骨干、优秀教师评选结果的通知",
+   "url": "https://zgxy.sxfu.cn/info/1009/1251.htm",
+   "date": "2020-10-08",
+   "tag": null,
+   "category": null,
+   "alsoIn": [],
+   "tier": "digest",
+   "firstSeenAt": "2027-01-02T14:33:59.718Z",
+   "unit": "应用技术学院"
+  },
   {
    "id": "f6406025afa43fb3",
    "sourceId": "jwc-tzgg",

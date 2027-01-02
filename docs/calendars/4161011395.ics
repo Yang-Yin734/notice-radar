@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//notice-radar//Campus DDL Calendar//ZH
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:榆林学院 · DDL 日历
+X-WR-CALDESC:榆林学院公开通知截止日期订阅日历（RFC 5545）
+X-WR-TIMEZONE:Asia/Shanghai
+BEGIN:VEVENT
+UID:a18de7608bc5f618@notice-radar
+DTSTART;VALUE=DATE:20270329
+DTEND;VALUE=DATE:20270330
+SUMMARY:【截止】2027年上半年陕西省全国计算机等级考试报名公告2026-12-29
+DESCRIPTION:来源：教务·通知公告\n原文：https://jwc.yulinu.edu.cn/info/1215/2900.htm
+URL:https://jwc.yulinu.edu.cn/info/1215/2900.htm
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:明天截止：2027年上半年陕西省全国计算机等级考试报名公告2026-12-29
+END:VALARM
+END:VEVENT
+END:VCALENDAR

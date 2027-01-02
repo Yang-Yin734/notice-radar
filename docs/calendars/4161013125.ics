@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//notice-radar//Campus DDL Calendar//ZH
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:陕西服装工程学院 · DDL 日历
+X-WR-CALDESC:陕西服装工程学院公开通知截止日期订阅日历（RFC 5545）
+X-WR-TIMEZONE:Asia/Shanghai
+BEGIN:VEVENT
+UID:e4ef702975627f6e@notice-radar
+DTSTART;VALUE=DATE:20261127
+DTEND;VALUE=DATE:20261128
+SUMMARY:【截止】信息工程学院关于“智能通信终端测试”微专业招生报名的通知
+DESCRIPTION:来源：信息工程学院·通知公告\n原文：https://xxgcxy.sxfu.cn/info/1008/15307.htm
+URL:https://xxgcxy.sxfu.cn/info/1008/15307.htm
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:明天截止：信息工程学院关于“智能通信终端测试”微专业招生报名的通知
+END:VALARM
+END:VEVENT
+END:VCALENDAR
